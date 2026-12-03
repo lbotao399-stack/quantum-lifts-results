@@ -1,0 +1,78 @@
+{
+  "schema": "f4-refined-source-character-v1",
+  "passed": true,
+  "source_taylor_partition": [
+    4,
+    4,
+    3,
+    3
+  ],
+  "ordinary_polarization_highest_weight": [
+    4,
+    4,
+    4,
+    2
+  ],
+  "arithmetic": "exact rational symmetric-group and integer F4 Weyl characters",
+  "rows": [
+    {
+      "length": 12,
+      "summands": [
+        {
+          "first_jets": 11,
+          "second_jets": 0,
+          "third_jets": 1,
+          "dimension": 904
+        },
+        {
+          "first_jets": 10,
+          "second_jets": 2,
+          "third_jets": 0,
+          "dimension": 9103
+        }
+      ],
+      "total": 10007
+    },
+    {
+      "length": 13,
+      "summands": [
+        {
+          "first_jets": 12,
+          "second_jets": 1,
+          "third_jets": 0,
+          "dimension": 3720
+        }
+      ],
+      "total": 3720
+    },
+    {
+      "length": 14,
+      "summands": [
+        {
+          "first_jets": 14,
+          "second_jets": 0,
+          "third_jets": 0,
+          "dimension": 704
+        }
+      ],
+      "total": 704
+    }
+  ],
+  "public_character_inputs": [
+    {
+      "path": "character_backend/b2_schur_complex.py",
+      "source_commit": "3b30b8ff242977debd90581c12f4a767d7875c6c",
+      "source_path": "reviews/independent-f4/sixth-glueball-classical-rank/b2_schur_complex.py",
+      "sha256": "24adfafd5d6d3354aa278ec82e23be19e680bc271439be17a24ad279da64343c"
+    },
+    {
+      "path": "character_backend/f4_singlet_characters.py",
+      "source_commit": "3b30b8ff242977debd90581c12f4a767d7875c6c",
+      "source_path": "reviews/independent-f4/sixth-glueball-classical-rank/f4_singlet_characters.py",
+      "sha256": "df4a47b6e39c5e7dc109eed97d17a2127f15e33e89b6e91b3e9947df11f8637b"
+    }
+  ],
+  "driver_sha256": "47d0429f78bffa256ccf5e184769f499c297bda1dcefb72343757d91241005cf",
+  "elapsed_seconds": 0.06694514999981038,
+  "scope": "Dimensions only. No native basis, incoming rank, cohomology or C04 completion is claimed."
+}

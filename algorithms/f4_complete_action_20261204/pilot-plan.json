@@ -1,0 +1,42 @@
+{
+  "schema": "f4-literal-action-pilot-v1",
+  "status": "prospective_not_a_completion_certificate",
+  "group": "F4",
+  "task": "Complete classical action in the sixth-power second-source block",
+  "native_weight_dotted_first": [4, 4, 2, 2, 2],
+  "Taylor_type": [4, 4, 3, 3],
+  "source_spaces": [
+    {"length": 12, "jet_content": "one independent third jet and11 first jets", "dimension": 904},
+    {"length": 12, "jet_content": "two independent exterior second jets and10 first jets", "dimension": 9103},
+    {"length": 13, "jet_content": "one second jet and12 first jets", "dimension": 3720},
+    {"length": 14, "jet_content": "14 first jets", "dimension": 704}
+  ],
+  "input_policy": "Only the100 authenticated public files in the existing F4 manifest and current public F4 packet. No quarantined/private input and no SU2 scans.",
+  "construction": {
+    "first_stage": "Literal full26 trace products, with explicit14-slot epsilon contractions of heights4,4,3,3; the second and third jets retain their actual independent native values. Every derivative is the literal graded Q0 rule.",
+    "extension": "Complete closed tensor networks built from the full native metric, bracket and Albert cubic; no colour-selection decorator or renamed idempotent.",
+    "native_conversion": "The exact eight-parameter Taylor substitution in polarization.py, retaining its native coefficients and the old third-jet sign.",
+    "coverage": "A nonzero sampled minor proves only independence. No basis is complete before all declared character dimensions saturate. Identities require exact symbolic proofs or complete rational/bounded-CRT verification. Incoming images of the904 and9103 predecessor summands must be combined in the same full3720-dimensional target."
+  },
+  "bounded_initial_profile": {
+    "construction_seed": 202612041,
+    "native_point_seeds": [202612042, 202612043, 202612044, 202612045],
+    "primes": [1009, 1013],
+    "maximum_candidates_per_jet_content": 16,
+    "maximum_total_cpu_seconds": 240,
+    "maximum_resident_memory_bytes": 2147483648,
+    "workers": 1,
+    "checkpoint": "Retain every attempted recipe, point, exact modular value, code/input hash, timing, failure and unsaturated dimension. No result is replaced by a historical minor."
+  },
+  "stop_rule": "Stop the bounded pilot at its explicit cap; a failed or unsaturated pilot remains a zero-credit partial result. A full completion run requires a separately recorded extension with exact coverage and resource accounting.",
+  "existing_rank_information": {
+    "outgoing_rank": 703,
+    "middle_kernel_dimension": 3017,
+    "incoming_rank_lower_bound": 3016,
+    "incoming_rank_upper_bound": 3017,
+    "middle_cohomology_dimension_possibilities": [0, 1],
+    "qualification": "The published closed product is not certified non-exact; no exact incoming rank is assumed."
+  },
+  "points_claimed": 0,
+  "ledger_edited": false
+}

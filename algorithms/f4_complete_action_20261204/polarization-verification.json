@@ -1,0 +1,151 @@
+{
+  "schema": "f4-literal-taylor-intertwiner-v1",
+  "passed": true,
+  "auxiliary_letters_checked": 14,
+  "letter_checks": [
+    {
+      "letter": [
+        0
+      ],
+      "native_terms": 3,
+      "action_terms": 0,
+      "passed": true
+    },
+    {
+      "letter": [
+        1
+      ],
+      "native_terms": 3,
+      "action_terms": 0,
+      "passed": true
+    },
+    {
+      "letter": [
+        2
+      ],
+      "native_terms": 3,
+      "action_terms": 0,
+      "passed": true
+    },
+    {
+      "letter": [
+        3
+      ],
+      "native_terms": 2,
+      "action_terms": 0,
+      "passed": true
+    },
+    {
+      "letter": [
+        0,
+        1
+      ],
+      "native_terms": 9,
+      "action_terms": 16,
+      "passed": true
+    },
+    {
+      "letter": [
+        0,
+        2
+      ],
+      "native_terms": 9,
+      "action_terms": 16,
+      "passed": true
+    },
+    {
+      "letter": [
+        0,
+        3
+      ],
+      "native_terms": 6,
+      "action_terms": 10,
+      "passed": true
+    },
+    {
+      "letter": [
+        1,
+        2
+      ],
+      "native_terms": 9,
+      "action_terms": 16,
+      "passed": true
+    },
+    {
+      "letter": [
+        1,
+        3
+      ],
+      "native_terms": 6,
+      "action_terms": 10,
+      "passed": true
+    },
+    {
+      "letter": [
+        2,
+        3
+      ],
+      "native_terms": 6,
+      "action_terms": 10,
+      "passed": true
+    },
+    {
+      "letter": [
+        0,
+        1,
+        2
+      ],
+      "native_terms": 27,
+      "action_terms": 130,
+      "passed": true
+    },
+    {
+      "letter": [
+        0,
+        1,
+        3
+      ],
+      "native_terms": 18,
+      "action_terms": 80,
+      "passed": true
+    },
+    {
+      "letter": [
+        0,
+        2,
+        3
+      ],
+      "native_terms": 18,
+      "action_terms": 80,
+      "passed": true
+    },
+    {
+      "letter": [
+        1,
+        2,
+        3
+      ],
+      "native_terms": 18,
+      "action_terms": 80,
+      "passed": true
+    }
+  ],
+  "native_letters_nilpotence_checked": 37,
+  "raising_commutators_checked": 42,
+  "highest_tensor": {
+    "auxiliary_column_stabilizer": 27648,
+    "retained_row_permutations": 576,
+    "minimum_contribution": 27648,
+    "maximum_contribution": 27648,
+    "substituted_highest_tensor_coefficient": 15925248,
+    "native_highest_tensor_coefficient": 4608,
+    "unnormalized_intertwiner_multiple": 3456,
+    "normalization": "No division by this multiple is applied to native cochains or Q0."
+  },
+  "pinned_native_letters_sha256": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5",
+  "source_sha256": {
+    "polarization.py": "03f9a91d84876ac80b959047dd0716240c8d91630e29c4e35a2d2970d78014da",
+    "native_jets.py": "4e0718902f8c1167192e5098c444ece117267bda8057fa695a75f5881fef042f"
+  },
+  "scope": "Exact Taylor conversion and word action only. Complete invariant bases and complete action matrices remain unconstructed; no C04 credit."
+}
