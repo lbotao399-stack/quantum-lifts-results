@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "assessment_date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "review_kind": "Independent decisive scientific review of five unchanged gates",
+  "reviewer_role": "Separate reviewer: implemented the independent generic-engine checker, independent complete SU3 frame checker, literal small orbit checker and authenticated inventory audit; reviewed other construction and proof code. This is implementation/mathematical independence, not an external peer-review claim.",
+  "baseline_main_commit": "ae0b6e5dad68d84df171d93af43ca415e302dba2",
+  "scientific_artifacts_commit": "6f94b5de74da751dbb2657552bb816ea07f3f600",
+  "immutable_source_test_commit": "cde4e5b59cc3a3af8224fe38805447a410c0d26a",
+  "score_before": 45,
+  "new_scientific_points_recommended": 5,
+  "score_after_if_recorded_under_unchanged_policy": 50,
+  "active_ledger_modified_by_reviewer": false,
+  "rubric_weights_or_scope_modified": false,
+  "registration_commits": {
+    "common_initial": "f1412a96cadfe3df621dba826cba853faad2cf40",
+    "common_prospective_import_scope_addendum": "0995a99d2c1a706c8e22efe92ff86fe0b0308a1c",
+    "scalar_rule_unbounded_domain_and_trial1": "8a0b10a6f4e47aba3a861109c16fd41e6d887bf3",
+    "scalar_trial2": "56c311f429143cf76844b077e6c97c066af1b0ee"
+  },
+  "gate_assessments": [
+    {
+      "gate": "L-C03",
+      "recommendation": "earned",
+      "points": 1,
+      "unchanged_scope": "Import one SU3, one orthogonal and one exceptional public calculation.",
+      "criteria": [
+        {
+          "criterion": "Represent complete bases, native maps, finite-colour identities, rational rank bounds, chains and full duals in one documented format.",
+          "satisfied": true,
+          "finding": "One documented characteristic-zero schema imports the complete SU3 lengths6/7/8 classical complex, the complete SO11 scalar relation complex, and the complete G2 spin10/9/8 endpoint complex. Native basis dictionaries, finite identities, both adjacent maps, complete cycles and full duals are represented. Quantum chains are empty because these three designated imports are classical calculations; no quantum conclusion is inferred."
+        },
+        {
+          "criterion": "Reject incompatible fields, coordinate frames, gradings and incomplete row coverage.",
+          "satisfied": true,
+          "finding": "The same verifier checks hashed inline or JSON-pointer payloads, rational coordinates, unique frames, intrinsic Q0 length/charge changes, every row, exact ranks, nilpotence and full cycle/dual pairing. Twelve corruptions (field, frame, grading, row coverage for each import) are rejected."
+        },
+        {
+          "criterion": "Independently reconstruct every minor entry required by these three designated imports, including the remaining G2 source entries.",
+          "satisfied": true,
+          "finding": "Every designated decisive minor entry is reconstructed by a distinct arithmetic implementation: all873523 SU3 signed integer entries; all441+289 SO11 source/target entries; all100 archived G2 source-image minor entries and all6724 new rational target-frame entries. SO11 also has357 independent native map entries and G2 has820 independent target-frame map coordinates. Shared native endpoint/matrix/letter inputs are explicitly disclosed; native rebuild receipts are retained."
+        }
+      ]
+    },
+    {
+      "gate": "L-C09",
+      "recommendation": "earned",
+      "points": 1,
+      "unchanged_scope": "SU3, SO7 and G2, each in a predeclared complete nontrivial block.",
+      "criteria": [
+        {
+          "criterion": "Change only the gauge realization and invariant-tensor input, not hand-written sector solvers.",
+          "satisfied": true,
+          "finding": "The same unchanged engine processes the prospectively registered theta=(2,2,2),n_plus=n_minus=0 full column for SU3, SO7 and G2. Only the gauge matrix/root data differ. No per-group sector solver is selected."
+        },
+        {
+          "criterion": "Certify full dimensions, relations, native differential identities and output equivalence in all three cases.",
+          "satisfied": true,
+          "finding": "Every length/spin, including empty spaces, is included. Exact evaluation rank saturates independently counted full native character dimensions. The complete finite-colour kernels, native Q0 maps, nilpotence, ranks, cohomology cycles and full duals agree with a separate implementation:132 frame entries,70 map coordinates,17 relations,51 formal nilpotence checks. Five corruption controls are rejected."
+        },
+        {
+          "criterion": "Document the mathematical assumptions needed for another compact gauge group.",
+          "satisfied": true,
+          "finding": "The README specifies the faithful matrix realization, adjoint root/zero-weight data and native trace assumptions for another compact group. It requires saturation of the complete character upper bound and refuses to certify an incomplete invariant trace span. No all-charge invariant-generation theorem is claimed."
+        }
+      ]
+    },
+    {
+      "gate": "F-D03",
+      "recommendation": "earned",
+      "points": 1,
+      "unchanged_scope": "At least twelve certified training sectors, at three ranks and two distinct levels.",
+      "criteria": [
+        {
+          "criterion": "Commit a new nonconstant exact rule for complete cohomology or primitive-fortuitous multiplicity, support of an identified cohomology family, first nonzero differential or specified all-order survival, in the existing physical variables.",
+          "satisfied": true,
+          "finding": "The frozen exact rule gives complete scalar flavour-SU3-singlet classical and formal-survivor multiplicities at gauge SU4,SU5,SU6, theta=(m,m,m), dotted degrees0, Y=3m, j=6m. It has nonconstant values across levels and ranks and uses the existing native normalization."
+        },
+        {
+          "criterion": "Publish the complete chosen-domain table, exclusions, failures and unresolved cases, and explain the finite-rank/symmetry/quantum-product mechanism the rule tests.",
+          "satisfied": true,
+          "finding": "The entire fixed training domain m=1,2,3,4 at each of the three groups is published, with all twelve exact target results. The unbounded domain, mathematical low-case conditions, the first trial novelty failure and the rejected orthogonal route are retained. The mechanism is the native commutator quotient and the rectangular Schur representation of the full finite-colour permutation action."
+        },
+        {
+          "criterion": "The rule must determine outputs without a per-sector lookup table or separately fitted coefficient for each case.",
+          "satisfied": true,
+          "finding": "SU4 uses the determinant/sign selection law; SU5 uses symmetric versus alternating polynomials and Vandermonde divisibility; SU6 uses one exact cycle-character/Jacobi--Trudi formula. No per-sector fit or lookup coefficient enters the predictor."
+        },
+        {
+          "criterion": "Freeze the rule, all parameters and its domain; this hypothesis gate earns no held-out prediction or universal-proof credit.",
+          "satisfied": true,
+          "finding": "The rule, its code hash and the full unbounded domain were fixed in registration commit8a0b10a6f4e47aba3a861109c16fd41e6d887bf3. This gate claims neither independent held-out credit nor proof credit by itself."
+        },
+        {
+          "criterion": "Every certified case in the frozen training domain must agree exactly. Exceptions require a fixed mathematical condition; a per-case exception list or contradicted hypothesis earns zero.",
+          "satisfied": true,
+          "finding": "All twelve complete training multiplicities match: SU4=(0,1,0,1), SU5=(0,1,0,2), SU6=(0,1,0,4). There are no omitted, failed or unresolved training cases."
+        },
+        {
+          "criterion": "The rule or its explicitly identified consequence must be new to the frozen evidence. Ambient basis dimensions, raw matrix sizes, known forbidden-charge zeros and rephrasing an existing theorem alone do not pass.",
+          "satisfied": true,
+          "finding": "The old scalar scheme theorem and generic protection are explicitly attributed to frozen np-index-n4-scalar-detector evidence. The new identified consequence is the evaluated complete SU4/5/6 rectangular-singlet series, SU5 first odd m=13 (j78,multiplicity1), SU6 first odd m=7 (j42,multiplicity3), and the exact unbounded recurrence. These are actual native cohomology dimensions, not ambient dimensions or merely the old protection theorem."
+        }
+      ]
+    },
+    {
+      "gate": "F-D04",
+      "recommendation": "earned",
+      "points": 1,
+      "unchanged_scope": "Twelve inequivalent sectors absent from the frozen public inventory and not computed, supplied or read by trial participants before registration, at three gauge-algebra ranks and two levels.",
+      "criteria": [
+        {
+          "criterion": "Commit the rule, all twelve sector IDs, exact predicted outputs and evidence exclusions before any answer is computed or read.",
+          "satisfied": true,
+          "finding": "Only trial2 is accepted. Commit56c311f429143cf76844b077e6c97c066af1b0ee fixes the unchanged rule, all twelve sectors SU4/SU5/SU6 with m=20,21,22,23, exact forecasts and evidence exclusions before independent target execution. Predictor-side coefficient derivation is a forecast, not a precomputed independent native answer. The target C++ source was also pinned in this commit."
+        },
+        {
+          "criterion": "All twelve predictions must match complete exact certificates; unresolved cases and failures are not dropped.",
+          "satisfied": true,
+          "finding": "All twelve target computations pass exactly, with no failures or omissions. The independent executable receives only N and m and imports no predictor, saved expected value, cycle character or Jacobi--Trudi determinant. Its literal monomial-multiset basis, trace removal and full flavour highest-weight extraction are justified by the complete native quotient theorem."
+        },
+        {
+          "criterion": "Predictions have at least two distinct outcomes for the eligible cohomological observable; at least one of the four beyond-frontier sectors has a nonzero scored outcome.",
+          "satisfied": true,
+          "finding": "The outcomes are SU4=(1,0,1,0), SU5=(28,7,34,10), SU6=(1425,1464,2324,2425). They are nonconstant; two SU4 beyond-frontier sectors have nonzero outcome1."
+        },
+        {
+          "criterion": "At least four complete native charge sectors lie beyond their frozen group's reference endpoint, with the same full-jet task scope; this does not require the entire lower-level census in C05.",
+          "satisfied": true,
+          "finding": "The four SU4 native sectors have j=120,126,132,138, each strictly beyond the fixed endpoint28. At these exact theta,dotted,length and representation grades the full-jet alphabet forces scalars; all classical predecessors and all finite-colour relations are retained. Other native summands sharing physical charges remain in the ambient theory and are not included in this specifically registered scalar multiplicity. No complete lower-level census or full-frontier advance is inferred."
+        },
+        {
+          "criterion": "Any revised rule begins a new twelve-case trial; every earlier failed trial remains visible.",
+          "satisfied": true,
+          "finding": "Trial1 remains byte-pinned with all twelve correct numerical results and explicit zero D04 credit because SU4 m5 and SU6 m5 overlap historical censuses. Trial2 replaces the whole twelve-case test, not selected failing cases; the rule and its unbounded domain are unchanged."
+        },
+        {
+          "criterion": "The twelve sectors are inequivalent under established gauge isomorphisms, field relabelings and symmetry/descendant identifications; transporting a known answer by such an equivalence does not count.",
+          "satisfied": true,
+          "finding": "Ranks3,4,5 are inequivalent. Within a rank, the distinct scalar degrees and levels cannot be identified by field relabeling or translations, and no established symmetry/descendant equivalence transports their complete multiplicities. Authenticated inventory review covers247 semantic claims,552 finite input records,49901 indexed tuple occurrences including adjacent/correction slots and255 distinct archived source contents, with explicit semantic exclusions of old infinite families and scalar theorems."
+        }
+      ]
+    },
+    {
+      "gate": "F-D05",
+      "recommendation": "earned",
+      "points": 1,
+      "unchanged_scope": "An unbounded rank or level domain fixed before the proof.",
+      "criteria": [
+        {
+          "criterion": "Derive a nontrivial rank threshold, selection rule, recurrence or first-hit/protection law from the native differential, finite-colour identities or matched quantum product.",
+          "satisfied": true,
+          "finding": "The complete native differential quotient reduces exactly, before taking any radical, to three copies of the traceless diagonal representation modulo S_N. The new finite-colour rectangular-singlet calculation yields the rank-dependent parity thresholds and exact recurrences. The scheme isomorphism and old generic protection are attributed inputs; the evaluated multiplicity consequences are new to the frozen evidence."
+        },
+        {
+          "criterion": "Prove the rule throughout the declared unbounded domain, including all exceptional low cases and correction freedoms.",
+          "satisfied": true,
+          "finding": "The original registration fixes all m>=1 for SU4,SU5,SU6 before the proof. SU4 and SU5 are proved analytically. For SU6, each character is a period-dividing60 quasipolynomial initially of degree<=12, and the actual Schur-representation dimension bound forces degree<=6 on every residue class. The true generating numerator over (1-t^60)^7 has degree<=421. Exact equality of422 coefficients therefore proves the full rational series, rather than extrapolating a finite fit. Every low m and the complete recurrence are included."
+        },
+        {
+          "criterion": "Derive at least one explicit consequence for a stated physical recombination, protected sector or duality relation, with its operator-comparison hypotheses recorded.",
+          "satisfied": true,
+          "finding": "Every outgoing native Q_r target has total Taylor degree3m-r but length3m+1-r and is empty; every positive-order incoming source would have dotted degrees(-r,-r). This covers all allowed bare kernels and all homogeneous correction freedom. The complete surviving multiplicities and first odd protected scalar sectors follow under the repository's explicitly recorded formal-to-physical operator comparison. No new instanton coefficient or unconditional finite-coupling spectrum is claimed."
+        },
+        {
+          "criterion": "A genuine no-go theorem may pass this mechanism gate; a finite unsuccessful search cannot.",
+          "satisfied": true,
+          "finding": "The result is an exact unbounded theorem with a nontrivial multiplicity/selection-law consequence, supported by the full native quotient proof, the finite identity degree bound and independent target counts. It is not an unsuccessful finite search."
+        }
+      ]
+    }
+  ],
+  "decisive_checks": {
+    "common_exact_verifier": {
+      "passed": true,
+      "schema": "common-exact-complex-v1",
+      "records": [
+        {
+          "group": "SU3",
+          "dimensions": [
+            1169,
+            1896,
+            1588
+          ],
+          "ranks": [
+            825,
+            1037
+          ],
+          "cohomology_dimension": 34,
+          "full_cycles": 34,
+          "full_duals": 34,
+          "all_native_rows_checked": 3065,
+          "finite_colour_relations": 9038,
+          "decisive_frame_entries_checked": 873523,
+          "exact_nilpotence": true,
+          "every_cycle_and_dual_verified": true,
+          "all_required_native_minor_entries_rebuilt": true
+        },
+        {
+          "group": "SO11",
+          "dimensions": [
+            21,
+            17,
+            0
+          ],
+          "ranks": [
+            16,
+            0
+          ],
+          "cohomology_dimension": 1,
+          "full_cycles": 1,
+          "full_duals": 1,
+          "all_native_rows_checked": 38,
+          "finite_colour_relations": 0,
+          "decisive_frame_entries_checked": 730,
+          "exact_nilpotence": true,
+          "every_cycle_and_dual_verified": true,
+          "all_required_native_minor_entries_rebuilt": true
+        },
+        {
+          "group": "G2",
+          "dimensions": [
+            0,
+            10,
+            82
+          ],
+          "ranks": [
+            0,
+            10
+          ],
+          "cohomology_dimension": 0,
+          "full_cycles": 0,
+          "full_duals": 0,
+          "all_native_rows_checked": 10,
+          "finite_colour_relations": 0,
+          "decisive_frame_entries_checked": 6724,
+          "exact_nilpotence": true,
+          "every_cycle_and_dual_verified": true,
+          "all_required_native_minor_entries_rebuilt": true
+        }
+      ],
+      "rejected_corruptions": {
+        "SU3": [
+          "field",
+          "frame",
+          "grading",
+          "row-coverage"
+        ],
+        "SO11": [
+          "field",
+          "frame",
+          "grading",
+          "row-coverage"
+        ],
+        "G2": [
+          "field",
+          "frame",
+          "grading",
+          "row-coverage"
+        ]
+      },
+      "implementation_sha256": "f6de5d0be37a8a822bfb0f05127dc82029d5470e1f2525f93ce09c21b6aab7ed",
+      "seconds": 44.94154152400006
+    },
+    "generic_engine_independent_groups": [
+      {
+        "group": "SU3",
+        "counts": {
+          "character_multiplicities": 7,
+          "complete_relation_vectors": 3,
+          "independently_evaluated_frame_entries": 46,
+          "independently_verified_map_coordinates": 36,
+          "stable_nilpotence_checks": 17
+        },
+        "cohomology_dimensions_spin0_through6": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "group": "SO7",
+        "counts": {
+          "character_multiplicities": 7,
+          "complete_relation_vectors": 6,
+          "independently_evaluated_frame_entries": 48,
+          "independently_verified_map_coordinates": 21,
+          "stable_nilpotence_checks": 17
+        },
+        "cohomology_dimensions_spin0_through6": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "group": "G2",
+        "counts": {
+          "character_multiplicities": 7,
+          "complete_relation_vectors": 8,
+          "independently_evaluated_frame_entries": 38,
+          "independently_verified_map_coordinates": 13,
+          "stable_nilpotence_checks": 17
+        },
+        "cohomology_dimensions_spin0_through6": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "complete_SU3_independent_frame_entries": 873523,
+    "complete_SO11_independent_frame_entries": 730,
+    "complete_SO11_independent_native_map_entries": 357,
+    "complete_G2_archived_source_minor_entries": 100,
+    "complete_G2_independent_rational_target_frame_entries": 6724,
+    "complete_G2_independent_source_map_coordinates": 820,
+    "scalar_training_successes": 12,
+    "scalar_trial1_exact_successes_retained_without_prediction_credit": 12,
+    "scalar_trial2_exact_successes": 12,
+    "scalar_trial2_complete_outcomes": [
+      {
+        "group": "SU(4)",
+        "m": 20,
+        "j": 120,
+        "complete_multiplicity": 1
+      },
+      {
+        "group": "SU(4)",
+        "m": 21,
+        "j": 126,
+        "complete_multiplicity": 0
+      },
+      {
+        "group": "SU(4)",
+        "m": 22,
+        "j": 132,
+        "complete_multiplicity": 1
+      },
+      {
+        "group": "SU(4)",
+        "m": 23,
+        "j": 138,
+        "complete_multiplicity": 0
+      },
+      {
+        "group": "SU(5)",
+        "m": 20,
+        "j": 120,
+        "complete_multiplicity": 28
+      },
+      {
+        "group": "SU(5)",
+        "m": 21,
+        "j": 126,
+        "complete_multiplicity": 7
+      },
+      {
+        "group": "SU(5)",
+        "m": 22,
+        "j": 132,
+        "complete_multiplicity": 34
+      },
+      {
+        "group": "SU(5)",
+        "m": 23,
+        "j": 138,
+        "complete_multiplicity": 10
+      },
+      {
+        "group": "SU(6)",
+        "m": 20,
+        "j": 120,
+        "complete_multiplicity": 1425
+      },
+      {
+        "group": "SU(6)",
+        "m": 21,
+        "j": 126,
+        "complete_multiplicity": 1464
+      },
+      {
+        "group": "SU(6)",
+        "m": 22,
+        "j": 132,
+        "complete_multiplicity": 2324
+      },
+      {
+        "group": "SU(6)",
+        "m": 23,
+        "j": 138,
+        "complete_multiplicity": 2425
+      }
+    ],
+    "independent_review_of_recorded_orbit_trace_Weyl_arithmetic_terms": 1728,
+    "literal_small_orbit_control_terms": 288,
+    "literal_small_orbit_unique_counts": 198,
+    "series_true_common_numerator_degree_bound": 421,
+    "series_exact_coefficients_proving_identity_per_group": 422,
+    "public_inventory_target_tuple_matches": []
+  },
+  "retained_zero_credit_work": [
+    "Trial1 numerical predictions all correct, but D04 ineligible because two sectors were already inside public census windows.",
+    "The arbitrary-multitrace SU3 shortcut spans all1896 cochains and cannot certify the proper-factor quotient; no score is claimed.",
+    "The proposed orthogonal64-descendant family did not establish a complete GL(3|2) module; no theorem, new family or score is claimed.",
+    "Fresh replay of baseline SO11/SU3 physical values alone earns no point; the accepted C03/C09 credit is the newly completed generic native construction/format and independent checks."
+  ],
+  "nonclaims": [
+    "No new fortuitous generator or positive quantum differential.",
+    "No full lower-level census or complete full-jet frontier increase.",
+    "No primitive SU3 proper-product quotient import or reconstruction of its114 factor matrices.",
+    "No reconstruction of the unimported larger G2 column.",
+    "No claim that the known scalar scheme theorem or generic protection is new.",
+    "No unconditional untwisted finite-coupling or instanton conclusion."
+  ],
+  "native_input_references_sha256": {
+    "algorithms/su3_generator_20261124/certificate/frames.json.gz": "268c11ecfc8dc4feebf74d4e9668a5db504bf89cd068280fb49159054fe0ec4d",
+    "algorithms/common_native_engine_20261204/SU3-independent-frames.json": "69305383146592ff81ad1f397e49d6993c06339c13cc95b8569921efabff9bb4",
+    "algorithms/su3_generator_20261124/certificate/basis.json.gz": "b490bc860f044331b3fe29ef477e2bb52d09d2dd4b439ca9dc8c60722960cbe1",
+    "algorithms/su3_generator_20261124/certificate/maps.json.gz": "ca6672bb5267f9bd98ac282b5e25edc9ba1795369996c58a7c956174be9fc37b",
+    "algorithms/su3_generator_20261124/certificate/generator.json.gz": "8f8235fd5a6903c1f97a78d9ca238ea7f692f1707475abac01929f7fe40a2530",
+    "algorithms/common_native_engine_20261204/SU3-native-replay.json": "5f4ea78d3dd0f747c1e9f64a137bb6726681df16dce94744c8feb6244b453f9e",
+    "algorithms/common_native_engine_20261204/SO11-independent-frames.json": "3c3af31a5cae1cf8c01ffd80e0b0b5fa80c00491235ce017a438e2f8b3f2c10b",
+    "algorithms/fortuitous_duals_20261123/so11/complete_scalar_relation_quotient.json": "9376132e8d7f5eaeeb4adc5293f9714a001fa175cd125a36d93fdd63d07b9c7e",
+    "algorithms/common_native_engine_20261204/SO11-native-replay.json": "7f349e0d01d8a8eaf66691e7701b99facbbb39170d8ee74c439217cdca833e46",
+    "algorithms/common_native_engine_20261204/independent-g2-import.json": "d9e70d56c9c4d7406fbd82b1c29da9162bf86de3e7f4e731be828803e444d04c",
+    "algorithms/common_native_engine_20261204/G2-endpoint-import.json": "fefa610e6017b5c6625899c2233595b87d830096dc9857f1d5ca97dc699fec06",
+    "algorithms/bmn_rank_certificates_20261117/g2_merged_product_evidence/frame_manifest.json": "fec63c0e07ab79582aed2a639c9bd506477d1b35e58916fde275d7acd6840420",
+    "algorithms/bmn_rank_certificates_20261117/g2_merged_product_evidence/s8.pkl": "930e2a26552cc3bf88a137024a3da00e79cb64d4d8523a3d68ebbcdc50730cba",
+    "algorithms/bmn_rank_certificates_20261117/g2_merged_product_evidence/s9.pkl": "134115deb4b77849564159ba3a503c5c9c262fe4db7c950c793b86e7f30b2085"
+  },
+  "reviewed_artifacts": [
+    {
+      "path": "algorithms/common_native_engine_20261204/ACCEPTANCE.md",
+      "bytes": 3550,
+      "sha256": "39c392285bf19dd8d0e7bc7994f6bf0f87e96382afe8009f01290bc7f195d527"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/G2-common.json.gz",
+      "bytes": 15111,
+      "sha256": "8bc1f2999664e8af1af9114fb3e8035443010cc16b02ac310c3ffa31d90a5a41"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/G2-complex.json",
+      "bytes": 10117,
+      "sha256": "70b1899b988f859e1b83e2b82dbb7dc8a8aea9babe66ca2893f42c33ad7be923"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/G2-endpoint-import.json",
+      "bytes": 143062,
+      "sha256": "fefa610e6017b5c6625899c2233595b87d830096dc9857f1d5ca97dc699fec06"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/README.md",
+      "bytes": 12656,
+      "sha256": "829a069e31447e645b74a3272832ec47d7e1ba1d881cce0a1f80e9c1e67bcca1"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/SCHEMA.md",
+      "bytes": 4583,
+      "sha256": "23de3ddad54ddaedbefcb637c10da7e6ea9b1dbf373af0fdbb71e02f45426d0b"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/SO11-common.json.gz",
+      "bytes": 3342,
+      "sha256": "c890b38436f2fce766bbc4feb2c8c27cf5a85a8eea4f39578f5c0eb39768f63b"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/SO11-independent-frames.json",
+      "bytes": 4928,
+      "sha256": "3c3af31a5cae1cf8c01ffd80e0b0b5fa80c00491235ce017a438e2f8b3f2c10b"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/SO11-native-replay.json",
+      "bytes": 1803,
+      "sha256": "7f349e0d01d8a8eaf66691e7701b99facbbb39170d8ee74c439217cdca833e46"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/SO7-complex.json",
+      "bytes": 11019,
+      "sha256": "2642ba1e9675c1ae5e693413cddf54c80f72735d4575a74e4bcf522620de5339"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/SU3-common.json.gz",
+      "bytes": 182906,
+      "sha256": "3509eea900e3129399bfd0569ab06df4880dcdb8f78cf8e21216fefa2e09e39a"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/SU3-complex.json",
+      "bytes": 8677,
+      "sha256": "2b27d33a3b2d7f9e5befecb2ddc3f8e179dff0e32a3e1e208b91dfa0bd7d8d3b"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/SU3-independent-frames.json",
+      "bytes": 16617,
+      "sha256": "69305383146592ff81ad1f397e49d6993c06339c13cc95b8569921efabff9bb4"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/SU3-native-replay.json",
+      "bytes": 2122,
+      "sha256": "5f4ea78d3dd0f747c1e9f64a137bb6726681df16dce94744c8feb6244b453f9e"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/adapters.py",
+      "bytes": 12552,
+      "sha256": "a45934c58844557cf073831dbaf69128075a311fdcbe37d098c51e95a27831db"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/common-verification.json",
+      "bytes": 1962,
+      "sha256": "7c36a2d8334e36f5052f5ef4efc7dd03aff132a8d7ef68c2215a4cdf0c94a88a"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/engine.py",
+      "bytes": 15195,
+      "sha256": "320565698da8cb681c97107ce7cdd0f0aefab7b2882e8806cbfaa7685f73b34f"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/gauge-data.json",
+      "bytes": 5038,
+      "sha256": "3cf5311cdb6854f652e1517c16e260e431fbe25a862a357b0dc2b8bec705ad66"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/import_g2.py",
+      "bytes": 7359,
+      "sha256": "dd705425876663314986660ac53e9bc692014da8b52a914ddb352d409df4f923"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/independent-g2-import.json",
+      "bytes": 1240,
+      "sha256": "d9e70d56c9c4d7406fbd82b1c29da9162bf86de3e7f4e731be828803e444d04c"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/independent-review.json",
+      "bytes": 7726,
+      "sha256": "814d91cdbd2915b508dce7e854fc0ade32ca23e42a91e5f17071bdbe399153ba"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/independent_g2_import.py",
+      "bytes": 3139,
+      "sha256": "76124c2844c3283b7bdfa7926968ef3a9484b5c4acfe69d973a2e2b9d48ecc97"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/independent_review.py",
+      "bytes": 23265,
+      "sha256": "5988f170c6907ddb0b0718b9a64e6dfca9c790e97b96aaeaa5605ee89369f61b"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/independent_so11_frames.py",
+      "bytes": 6796,
+      "sha256": "abc7670db645694b7ec93fe06e00f6f50da4cdd244cbae9ff37841d9e09252d8"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/independent_su3_frames.py",
+      "bytes": 5135,
+      "sha256": "b61087cb0364eb6c3704b117de965adba9e162eb7e4d357a00a9fee8b465d6ff"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/registration-addendum.json",
+      "bytes": 1649,
+      "sha256": "a68cbd310491366d329c26d6fd27dda77b420c783f04f1dee125bd30216cb413"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/registration.json",
+      "bytes": 2329,
+      "sha256": "0a36f3744770fbaf087b986fd6aed6649d25394af66d352b17efbe3904c32917"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/rejected-multitrace-shortcut.json",
+      "bytes": 1075,
+      "sha256": "b803d837acbb371ae5488e2f316e2ee65bdac7322f04f08e0ae18a8d74735798"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/reproduce.py",
+      "bytes": 1924,
+      "sha256": "27273ac5ad5924f0175e53fcf2296778621d32c96bf2739c8d48d4289b685284"
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/verify_common.py",
+      "bytes": 9918,
+      "sha256": "f6de5d0be37a8a822bfb0f05127dc82029d5470e1f2525f93ce09c21b6aab7ed"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/README.md",
+      "bytes": 4557,
+      "sha256": "e925a9535c4e29c4faf653266ac7310e374d749f605dba35352ccc13849e706a"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/inventory-review.json",
+      "bytes": 15527,
+      "sha256": "97080ab14bb95ef25079790a8ffe774a1829e8a0646a2e8b849c5290c4c9e708"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/inventory_review.py",
+      "bytes": 8448,
+      "sha256": "020659052ff2cb7fec53b404a9367a4219bed9c13428a56b4d4b9c3d69530686"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/native_proof.md",
+      "bytes": 12612,
+      "sha256": "54304be7ac95742fb0abb1f8b6497a19776085bb587a1bdcf903620276adc311"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/orbit_verifier.cpp",
+      "bytes": 5564,
+      "sha256": "5e991e5487c76b61d2f6dabb56d1a7011a79b0d58248f68197c8f2eed578c6a9"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/prediction_verification-trial2.json",
+      "bytes": 47531,
+      "sha256": "6079e24dafd3605e4e9d7709e80ee81faf07ca0e70c0f0f313a3962003404b9e"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/prediction_verification.json",
+      "bytes": 83298,
+      "sha256": "0f2ad69c8da7c89bd0ec1590558828b0dc9bcad5c3a219528603d57eb6391f1d"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/prove_series.py",
+      "bytes": 5299,
+      "sha256": "800ce4290a8eadec5ff7906b4128a8729af753f065bc7dab5c78a102566b4e56"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/registration-trial2.json",
+      "bytes": 16374,
+      "sha256": "106327097e25f7a695239d6a3153df29071949aba7c3814bce81326e384f9635"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/registration.json",
+      "bytes": 14762,
+      "sha256": "9049bab17e0efa9ade64e3addbea906356aff29d0654a9b230653167d962b181"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/rule.py",
+      "bytes": 4085,
+      "sha256": "fdff4ac3dea23c7ac0c168d18a9e8c65e4c7adde71ccd818b84909db2b1c3884"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/scope_and_novelty.md",
+      "bytes": 7476,
+      "sha256": "a46d1360933433c1dccd4279f35bca36c361d42fe1b3955d67e7a4f56de161f8"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/series_certificate.json",
+      "bytes": 22280,
+      "sha256": "37e87e6de4e07c0e08c81b92f35d8e4d6a504a6a00c7ce4195aa09779e0ee8bc"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/series_proof.md",
+      "bytes": 10849,
+      "sha256": "6147f504a2fb24af8c9c0781beaff1c8e3befed45f2b472edf7c162bbf7f3cd2"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/tiny-orbit-review.json",
+      "bytes": 2043,
+      "sha256": "ff2923fe21ef6a343287872e496134a189709a6bf59376202cc12e81e43d9adb"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/tiny_orbit_review.py",
+      "bytes": 4196,
+      "sha256": "df346fed672a24dc881400ad83e57796c5908d66c22203db35b13bd42288440a"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/training_predictions.json",
+      "bytes": 4376,
+      "sha256": "212ad6b74c42024d322512f63a93e1f0b1a2d099f7ae9ed9a799abe1826fb1f4"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/trial1_novelty_assessment.json",
+      "bytes": 726,
+      "sha256": "8a42695cec797ff16fded8dceae025c7f45578bb2849ae54a5ad715d256a210b"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/verify_predictions.py",
+      "bytes": 5561,
+      "sha256": "caef03b6d8d85d344b84e4937f7e3ba24ace0dd6e7f012c6f4efe644172260b4"
+    },
+    {
+      "path": "algorithms/physics_rule_20261204/verify_trial2.py",
+      "bytes": 7394,
+      "sha256": "e55d19328fa7530e211f2acce00b5f2d62b2d8baf31ed03dd5c3d8e5a6d52a0d"
+    },
+    {
+      "path": "research-roadmap/unified/source-tests.json",
+      "bytes": 103468,
+      "sha256": "de8e218b594962a11060e4aa543a55b1d908ceb48165859a01c7df93c1afcb38"
+    },
+    {
+      "path": "research-roadmap/unified/source-mapping.json",
+      "bytes": 1803,
+      "sha256": "0ce35d5623acc754833b803f8d3053a2cda56f1cf0bc5d1ed59e6153fac3dade"
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/independent_verify.py",
+      "bytes": 12939,
+      "sha256": "cbb95af798730c3772212b9e534a155345e52293cf58a3b2d50cdf40ebab0e27"
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/integer_frame.cpp",
+      "bytes": 8332,
+      "sha256": "f6e5c453674ddcfd0cfe69dcf2d2367f7729aaba1be62c74588ecd3806f33157"
+    },
+    {
+      "path": "research-roadmap/claim-ledger/ARTIFACTS.json",
+      "bytes": 8284,
+      "sha256": "63307702f9abd31f858970bc98e34ee4d9c3d593b89cc9b8928c751ce7637dd8"
+    }
+  ]
+}
