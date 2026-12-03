@@ -1,0 +1,34 @@
+{
+  "coefficient_field": "QQ(hbar)",
+  "rank_extension": "The same ranks hold over QQ((hbar)) for the supplied rational-function matrices.",
+  "scope": "generic cohomology after inverting hbar; not a regular power-series lattice",
+  "chain_complex_complete_asserted_by_caller": true,
+  "product_list_complete_asserted_by_caller": true,
+  "assumptions_not_verified_by_this_program": [
+    "The supplied adjacent chain spaces and differential matrices are complete for the intended physical charge sector.",
+    "Each product column is an actual protected quantum product under the fixed intended prescription, not merely an arbitrary closed vector.",
+    "If product_list_complete is true, the supplied columns span the entire intended protected-product image modulo boundaries."
+  ],
+  "middle_dimension": 2,
+  "incoming_rank": 0,
+  "outgoing_rank": 0,
+  "cohomology_dimension": 2,
+  "boundaries_plus_supplied_products_rank": 2,
+  "supplied_product_image_dimension_in_cohomology": 2,
+  "quantum_monotone_dimension": 2,
+  "quantum_monotone_dimension_bounds": {
+    "lower": 2,
+    "upper": 2
+  },
+  "quantum_fortuitous_dimension": 0,
+  "quantum_fortuitous_dimension_bounds": {
+    "lower": 0,
+    "upper": 0
+  },
+  "dimensions_determined": true,
+  "candidate_classification": "monotone",
+  "candidate_classification_meaning": "The nonzero candidate class belongs to the supplied protected-product image; additional products cannot change this membership.",
+  "pure_orthogonal_fortuitous_representative_decided": false,
+  "boundaries_plus_candidate_rank": 1,
+  "boundaries_plus_products_plus_candidate_rank": 2
+}

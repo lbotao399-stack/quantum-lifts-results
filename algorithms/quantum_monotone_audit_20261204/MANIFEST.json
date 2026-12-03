@@ -1,0 +1,124 @@
+{
+  "audit_date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "audited_commit": "c29c78dfa0dcb580f7572b0162c7ca2e2578fb83",
+  "incremental_check_commit": "b9590b6a79b47e9daff278690afb510bd0b6a8bb",
+  "kind": "conditional SO/Sp quantum-product classification and coverage audit",
+  "does_not_claim_new_native_physics_matrices": true,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 18922,
+      "sha256": "2330e57b11f0454c86a7c97955b2808ea37fca32455464bbd63236561e76d34a",
+      "git_blob_sha": "cd476d9d7d9e1e478bdb22e2fd76ce96ac255edd"
+    },
+    {
+      "path": "derive_coverage.py",
+      "bytes": 8683,
+      "sha256": "d44dbf6cde7fe76f739df6cb06b8b425bd029ef416b7dbc135a63ebcc5557865",
+      "git_blob_sha": "ace4ec3c1e9008b7d96aa75c81019fd432f5f2ed"
+    },
+    {
+      "path": "coverage.json",
+      "bytes": 26110,
+      "sha256": "629126c9df23b14cb626d780d288ebc2e813eda980b9cb5496de5b7d45a8dd8d",
+      "git_blob_sha": "2ead7dd4127a1186ea2ca0afd2866b0b2b400c90"
+    },
+    {
+      "path": "quantum_classifier.py",
+      "bytes": 12294,
+      "sha256": "88e425588bd9248d22bf52c4b9b44e205a7d5d8f7d8de37e001baa6efa3da86d",
+      "git_blob_sha": "d5e26e49b3d94532927459f05de070e1c0144044"
+    },
+    {
+      "path": "test_quantum_classifier.py",
+      "bytes": 10639,
+      "sha256": "ea2bf0c1fcc7c22aafe328c7334390259c31db7300b12f88112ab35a80b727f5",
+      "git_blob_sha": "27ca001c2a6b0842b1b071a3c93230af0d16346e"
+    },
+    {
+      "path": "quantum_classifier_selftest.json",
+      "bytes": 440,
+      "sha256": "dd69c21912882f92f7bc093dc5a06108d201ce1385a5e6a09ec73cc5d19e349a",
+      "git_blob_sha": "810a66f7464e6282cb52286db8b4eead297f199d"
+    },
+    {
+      "path": "quantum_classifier_example.json",
+      "bytes": 316,
+      "sha256": "6065b47a063447ca17be631e5588bf0a5a1ebdf1fe96ba597a698653a3bb5f42",
+      "git_blob_sha": "9a1ba5ae8b64a3a9defa47cb5b183647c07a0bc6"
+    },
+    {
+      "path": "quantum_classifier_example_result.json",
+      "bytes": 1611,
+      "sha256": "dc6b46a1a566754e7b436fadcb79bfcbaa190e30aa84597447dd66892b94a8af",
+      "git_blob_sha": "af26786ea8d8b3cf5c2fb00a82f5dc7e44b16e13"
+    },
+    {
+      "path": "CLASSIFIER_REVIEW.md",
+      "bytes": 7587,
+      "sha256": "42a747f9712670122c340d7e9bcd8d087eb03dd3e7dffb9fdd680e8b715aa546",
+      "git_blob_sha": "ac39e26c8fdc1c75593fb99d54f85f1fe0a229da"
+    },
+    {
+      "path": "INDEPENDENT_REVIEW.md",
+      "bytes": 12464,
+      "sha256": "3d6e704df744cb6ded0e7e61f4340e027dd0d0e991ce6f224b1744f9810bd1bb",
+      "git_blob_sha": "1533a885056ab4875c2ecb48cac8d62435171509"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 14,
+      "sha256": "25f9f1fb1988b230147a1d3092d34e09c069eb7a6c6d6df46b3973b9f2d36efc",
+      "git_blob_sha": "1ca5fd06160543f8bd736f1b51db6f42372c66f4"
+    },
+    {
+      "path": "numeric/audit_numeric.py",
+      "bytes": 8319,
+      "sha256": "447e7fe4357522c8991fc75eed64ddbd048835037a20aee175fb4c7298ed6356",
+      "git_blob_sha": "986c7b8c2ef3e16a7fbcffa1508af576cfe9102d"
+    },
+    {
+      "path": "numeric/numeric_audit.json",
+      "bytes": 38027,
+      "sha256": "d2da0d06564ab11733a7b8271b2a3bc44a28a7707156516c19a4215bcff0c039",
+      "git_blob_sha": "f8be54e6db8db143e0f87144ecdfad8ad16ec3b2"
+    },
+    {
+      "path": "numeric/README.md",
+      "bytes": 5687,
+      "sha256": "31ef8e333bc4f744aa08c728a4e312473d2e15c7b6fb4bf34e9004fb51747187",
+      "git_blob_sha": "368d4fc1f19c1dcbd27b7a24fd7c01bddb848269"
+    },
+    {
+      "path": "numeric/inputs/data/N4_SO_Sp_levels.csv",
+      "bytes": 8069,
+      "sha256": "909692fd00b964ee26765db093198d5b572a63d88eab589e6f8645b386cf9e24",
+      "git_blob_sha": "1efb066ae55d9e9c3247631510e3b278b9a7f526"
+    },
+    {
+      "path": "numeric/inputs/data/sdual_SO7_Sp3.txt",
+      "bytes": 1049,
+      "sha256": "db824d1820447e2dd6e1489f723511a51456e838e2324066cf6da0620539f393",
+      "git_blob_sha": "c9b32e2baab5eabb551af9a44ac4476fbf719111"
+    },
+    {
+      "path": "numeric/inputs/data/sdual_SO9_Sp4.txt",
+      "bytes": 743,
+      "sha256": "50ca048e286149bcc5ac80e078901477cb2a152add0d62905c95060640ad3636",
+      "git_blob_sha": "81782eb0896438aa00f759bba543d49468e5bf82"
+    },
+    {
+      "path": "numeric/inputs/supplement_sosp_excerpt.tex",
+      "bytes": 2081,
+      "sha256": "424bf22509e25fc7af410dc2c7c45d2cb3fe0204429595077a827aff802ec436",
+      "git_blob_sha": "8ab063cb66526b3be84a45442473758202d1ed27"
+    },
+    {
+      "path": "numeric/inputs/supplement_sosp_excerpt_source.json",
+      "bytes": 527,
+      "sha256": "bda53dc2810d25454a21633c107f6355f56e335dce80132fce95c031d7b061db",
+      "git_blob_sha": "2dbbc6a6a55c70ba763fefaa5af25483003938c1"
+    }
+  ]
+}
