@@ -1,0 +1,33 @@
+{
+  "status": "interrupted_development_trial",
+  "exit_code": 130,
+  "complete_stages": [
+    {
+      "stage": "construct_both_adjoint_rows",
+      "seconds": 18.182622623999123,
+      "exit_code": 0
+    },
+    {
+      "stage": "complete_adjoint_column_checks",
+      "seconds": 9.064696071000071,
+      "exit_code": 0
+    },
+    {
+      "stage": "construct_all_correction_relations",
+      "seconds": 141.5047900590016,
+      "exit_code": 0
+    },
+    {
+      "stage": "complete_lower_page_relation_space",
+      "seconds": 233.50456147800105,
+      "exit_code": 0
+    }
+  ],
+  "interrupted_stage": "complete_source_action",
+  "original_first_action_parent_count": 181596,
+  "reason": "Parent-directed graceful interruption after full natural-source correctness passed; original baseline remains incomplete and has no performance claim.",
+  "formal_timing_trial": false,
+  "usable_as_complete_baseline": false,
+  "score_or_timeout_credit": 0,
+  "log_sha256": "12ee5dd4514608fe69e8c86ce11c5015516e336489bf6e596276dc5e908eccde"
+}

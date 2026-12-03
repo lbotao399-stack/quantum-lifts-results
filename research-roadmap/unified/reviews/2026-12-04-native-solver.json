@@ -1,0 +1,806 @@
+{
+  "schema_version": 1,
+  "assessment_date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "review_kind": "Independent decisive review of a second complete fixed-panel implementation; supplemental evidence without duplicate gate credit",
+  "reviewer_role": "Separate score_audit agent reviewed construction/proof code, authored a distinct SO11 canonicalizer and complete position-table/contraction checker, audited the full Sp3 and SU3 packets, and compared the independently implemented original-Pfaffian native backend against the unchanged full Python checker. This describes implementation and mathematical independence, not external peer review.",
+  "session_start_main_commit": "4f6206a2e6a214ad55ce36ecc694696fdc956117",
+  "session_start_score": 50,
+  "requested_target_score": 55,
+  "concurrent_main_commit": "2a7be65b0a6a6984c15b8f62ede9a0196fb81e9a",
+  "concurrent_main_score": 51,
+  "scientific_artifacts_commit": "aaed36ef638eff5f178c2eb89d1e5addc4f91359",
+  "immutable_source_test_commit": "cde4e5b59cc3a3af8224fe38805447a410c0d26a",
+  "new_scientific_points_recommended": 0,
+  "score_after_if_recorded_under_unchanged_policy": 51,
+  "remaining_points_to_requested_target": 4,
+  "active_ledger_modified_by_reviewer": false,
+  "rubric_weights_or_scope_modified": false,
+  "registration_commits": {
+    "complete_panel": "56ea74f238757e8cd3126c2ea1393026aebd4ec1"
+  },
+  "duplicate_credit_reconciliation": {
+    "finding": "An exact comparison of the session-start and concurrent main ledgers found that F-B03 alone changed from open to met. The other changed gates were already met and acquired supporting or repaired evidence. The concurrent complete-panel award is preserved. This independent implementation supports the same one-point gate and adds zero further points.",
+    "concurrent_receipt_commit": "da1fa85f5c6856a4f687c330f1ccaf21072888fd",
+    "concurrent_review_path": "research-roadmap/unified/reviews/2026-12-04-complete-integration.json",
+    "concurrent_review_sha256": "d87e6a24709b7fe35c7a9f1315162c64c25111b9dbd2634350555afa3988c7f4",
+    "concurrent_panel_review_sha256": "3ad22dd86e44c76f40a07b8360039570a9eae871464a47af69130d31d532185f",
+    "concurrent_panel_receipt_sha256": "b8a757370ab82a2d039c5f0cad1195cf139fe4f9d328fde9ff21a78698672b50",
+    "attribution_limit": "The reviewer inspected the concurrent gate diff and published reviews to avoid duplicate credit; this packet does not claim a fresh replay of their larger G2 construction or revoke their accepted evidence."
+  },
+  "gate_assessments": [
+    {
+      "gate": "F-B03",
+      "recommendation": "retain_met_with_independently_sufficient_supplemental_evidence",
+      "gate_point_value": 1,
+      "new_points_recommended": 0,
+      "unchanged_scope": "All three fixed performance-panel tasks: Sp3 complete finite fortuity quotient, SU3 complete classical/proper-product quotient, and SO11 complete third-page chain/lower-page certificate.",
+      "criteria": [
+        {
+          "criterion": "Use one entry point taking group, complete charges and requested output; it constructs all required finite spaces and certificates.",
+          "satisfied": true,
+          "finding": "solver.py matches the exact native charge/output tuple in TASKS.json and executes all construction and decisive verification from an empty task workspace. The Sp3 and SU3 paths construct all adjacent complete spaces; the SO11 path uses proved complete quotient/homotopy/adjoint constructions in place of unnecessary dense maps. Unsupported tuples fail explicitly."
+        },
+        {
+          "criterion": "Finish all three tasks in their complete stated scopes without a hand-supplied result, source vector, kernel basis, rank or dual.",
+          "satisfied": true,
+          "finding": "All three successful common-entry receipts bind their complete native outputs. Sp3 generates both formal maps, complete finite identities, quotient, representative and detector; SU3 regenerates every proper-factor matrix and every graviton recipe, complete finite relations and both quotients; SO11 regenerates its normalized Pfaffian source, correction equations, both adjoints and character-complete lower relations. Mathematical formulas and generic native kernels are declared inputs; no archived task answer is used as construction input."
+        },
+        {
+          "criterion": "An exact theorem may avoid dense maps only if it certifies every omitted direction and all homogeneous corrections.",
+          "satisfied": true,
+          "finding": "Character-saturated full native frames certify all Sp3/SU3 finite directions and relations. SU3 complete Cartan injectivity removes every omitted opposite-colour-parity product channel. SO11 tensor-natural equivariance permits restriction only after constructing the full 257-coordinate quotient and its exact 10-dimensional simultaneous invariant kernel. Complete all-column adjoints, the full 29-dimensional finite-relation space, terminal homotopy and excess-one higher-kernel proof retain all earlier homogeneous corrections."
+        },
+        {
+          "criterion": "Retain task-specific mathematical formulas as explicit inputs; no hidden target-answer tables.",
+          "satisfied": true,
+          "finding": "The prospective registration supplies the native conventions and normalized degree-15 Pfaffian/reversal-homotopy formula, not an expanded source, solved correction, rank, pivot or answer. The raw 1/2 trace-log, raw reversal 1/2, defining SO11 trace and native quantum-kernel normalization are preserved. The value8640 is calculated and independently checked, not imposed."
+        }
+      ]
+    }
+  ],
+  "decisive_checks": {
+    "Sp3": {
+      "scientific_verdict": "accepted_complete_fixed_task",
+      "native_dimensions": [
+        2559,
+        2689,
+        1281
+      ],
+      "stable_dimensions": [
+        2624,
+        2870,
+        1455
+      ],
+      "stable_incoming_rank": 1672,
+      "stable_outgoing_rank": 1198,
+      "complete_central_relations": 181,
+      "relation_image_rank": 116,
+      "native_incoming_rank": 1607,
+      "native_outgoing_rank": 1081,
+      "complete_cohomology_identity": "2689 - 1607 - 1081 = 1",
+      "complete_fortuity_identity": "1198 - 116 - 1081 = 1",
+      "rational_representative_formal_coefficients": 588,
+      "native_trace_terms": 3180,
+      "representative_denominator": 864,
+      "detector_coordinates": 40,
+      "representative_detector_pairing": 1,
+      "independent_literal_Q0_and_nilpotence_inputs": 5494,
+      "complete_highest_weight_word_checks": 51012,
+      "native_frame_coordinates_checked": 16296101,
+      "exact_CRT_zero_coordinates_checked": 1465251,
+      "completeness_reason": "The global exact character upper bound equals the full nonzero native evaluation minor. Every homogeneous skeleton is retained; per-skeleton coefficient functionals are legitimate native linear functionals because independent letter rescaling preserves all colour identities. Rational free-coordinate identities span the entire finite kernel. Exact nilpotence, ranks, bounded-CRT closure and the full dual prove the complete one-dimensional quotient.",
+      "shared_inputs": "The native matrix/letter realization, exact character implementation and native evaluation backend are shared mathematical/computational inputs. The literal Q0 splitter and graded trace canonicalizer are separately implemented; dense native-letter controls, full integer bounds and characteristic-zero rank identities are retained.",
+      "source_provenance": "The clean run and certificate bundle bind the unchanged source files and all generated outputs. No supplied omega, native frame, kernel, rank or dual was read.",
+      "release_packet": {
+        "bundle": {
+          "path": "algorithms/native_solver_20261204/certificates/sp3/complete_certificate.tar.gz",
+          "sha256": "a8237b0f8757e9d57dd155e28af322a31540b1aa411900b45fec998665420c3d",
+          "bytes": 901296
+        },
+        "manifest": {
+          "path": "algorithms/native_solver_20261204/certificates/sp3/manifest.json",
+          "sha256": "29cc0109260f921aebd52a9597667b965fb8da1c070a1423336b7a41bd19d19c",
+          "bytes": 2532
+        },
+        "common_entry_receipt_sha256": "92ca6afdca3ed8d1f4e0ad12d1e6a529ef596bb61e969639193a501e13f5a826",
+        "complete_run_receipt_sha256": "aad3952a8d405abc59e81b51c26cae9111be77b6cd191a3e938b24eb2d487eb6",
+        "full_verification_sha256": "b44b881b662a1dcbe8fbf58e36b31557378bf4eefe6c57461c26c899636849bf",
+        "verified_bundle_members": 12
+      }
+    },
+    "SU3": {
+      "scientific_verdict": "accepted_complete_fixed_task",
+      "complete_native_dimensions": [
+        1169,
+        1896,
+        1588
+      ],
+      "complete_frames": 54,
+      "complete_finite_relations": 9038,
+      "exact_rational_incoming_rank": 825,
+      "outgoing_rank": 1037,
+      "complete_kernel_dimension": 859,
+      "cohomology_identity": "1896 - 825 - 1037 = 34",
+      "proper_product_identity": "858 - 825 = 33",
+      "primitive_identity": "34 - 33 = 1",
+      "relation_quotient_identity": "2311 - 2310 = 1",
+      "fresh_classical_factor_matrices": 114,
+      "factor_sectors": 112,
+      "factor_pairs": 56,
+      "live_factor_pairs": 26,
+      "generated_highest_weight_proper_product_cycles": 86,
+      "independent_native_minor_entries": 873523,
+      "independent_native_basis_polynomials": 4653,
+      "complete_representative_terms": 12224,
+      "stable_residual_terms": 39829,
+      "complete_target_coordinates": 1588,
+      "complete_boundary_columns": 1169,
+      "complete_product_columns": 86,
+      "representative_dual_pairing": 1,
+      "exact_incoming_upper_bound": "344 independent free-row rational relations are verified against every entry of the entire1169-row incoming differential, giving rank<=825; a nonzero native minor gives rank>=825.",
+      "opposite_parity_completion": {
+        "full_cohomology_dimension": 34,
+        "Cartan_rank": 34,
+        "independently_rebuilt_minor_entries": 1156,
+        "determinant": "-83383646364863947959756355951461285466182464028561708794461028352000",
+        "proof": "Literal diagonal letters diag(x,y,-x-y), with exterior odd variables, make every Q0 bracket vanish. On the Cartan, colour conjugation acts by(-1)^length. Every opposite-parity factor has zero Cartan image; therefore any closed product involving it has zero target image. The exact rank34 image on the complete34-dimensional target cohomology is injective, so every such product is a boundary. This closes both parity assignments without narrowing the full proper-product quotient.",
+        "independence": "The construction expands supercommutative monomials. A separate bounded-exponent/exterior-mask trace DP recomputes all1156 entries without importing the construction canonicalizer."
+      },
+      "source_provenance": "SOURCE_PINS.json is explicitly a post-run capture. The root agent reports it was the sole writer and that the files were unchanged during the clean run. No start-of-run hash snapshot is claimed. All38 source hashes and all60 packaged member hashes/sizes were checked. This is sufficient immutable correctness provenance for F-B03, without any performance or Pro-budget claim.",
+      "scope_difference_from_prior_awards": "The earlier common-format import supplied the complete classical block but did not generate the full proper-factor proof. This packet constructs that proof and closes the parity issue; no second L-C03 or L-C09 award is claimed.",
+      "release_packet": {
+        "bundle": {
+          "path": "algorithms/native_solver_20261204/certificates/su3/complete_certificate.tar.gz",
+          "sha256": "59813bf4cb8db01cadc13c46b20dec7d0e59725e5a524077145eb319568cd3d8",
+          "bytes": 12467788
+        },
+        "manifest": {
+          "path": "algorithms/native_solver_20261204/certificates/su3/manifest.json",
+          "sha256": "597694fe40d0394aa6f03abf71e2aef679a1eacfbf08cc6d18c173e76542b70f",
+          "bytes": 10845
+        },
+        "source_pins": {
+          "path": "algorithms/native_solver_20261204/certificates/su3/SOURCE_PINS.json",
+          "sha256": "7066427c8c550a4292009d0bd6bebb320cf17726a48e4af83bc3cb8437b20de8",
+          "bytes": 10801
+        },
+        "common_entry_receipt_sha256": "c15e51abde6e96c77dc566a2d107a9d1f8c9fee24005c4e7c951d6ac945cf511",
+        "complete_run_receipt_sha256": "b8637af81420552fe774e77da6d9568107aa3adbface12918e04e21d04bc62f6",
+        "full_verification_sha256": "823682d04dcc416551fedaa90ca8d43b08c698c9312692af10f26df949157aee",
+        "independent_polynomial_sha256": "05c0db7cadb039e0ce001d213de0f3f64561cbdb60e8f7db0dfbbf660d57fff1",
+        "independent_frames_sha256": "56adcef33f541335768910b1283f21e15d9e6187a2dfa92c57424531a3123acc",
+        "independent_Cartan_sha256": "782a3c03bfb873d82a8c064c33585f91d665dbb0c67f381b63700b32d3d041e6",
+        "verified_bundle_members": 60,
+        "verified_current_source_pins": 38
+      }
+    },
+    "SO11": {
+      "scientific_verdict": "accepted_complete_fixed_task",
+      "source_native_weight_plus_minus_theta": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_length": 14,
+      "target_native_weight_plus_minus_theta": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "target_length": 12,
+      "complete_first_quotient_coordinates": 257,
+      "complete_raising_rank": 247,
+      "complete_invariant_kernel_dimension": 10,
+      "generated_correction_relations": 56,
+      "correction_span_rank": 3,
+      "solved_nonzero_correction_coefficients": [
+        "135",
+        "-90",
+        "-90"
+      ],
+      "complete_lower_relation_dimensions": [
+        0,
+        0,
+        29
+      ],
+      "all_column_adjoint_counts": [
+        39,
+        1362
+      ],
+      "complete_direct_Q1_parents": 25221,
+      "source_coefficient_orbits": 2537,
+      "independent_inverse_homotopy_entries": 98316,
+      "nonzero_source_coefficients": 2380,
+      "independent_position_table_control_columns": 10080,
+      "original_correction_entries_recomputed": 28448,
+      "original_lower_relation_entries_recomputed": 10295,
+      "complete_terminal_words": 127,
+      "complete_terminal_primitive_words": 233,
+      "third_coordinate": "8640",
+      "source_coefficients_sha256": "d066df0dadb01f9b2abb59d090c43e8c0b400c24fac904854b1b389e56ec9c73",
+      "complete_contraction_weights_sha256": "f3a0bdb5e4ae680550602c0d5a5a3e934e944ce7fc8f9d17b2d121ac335f945c",
+      "complete_chain_reason": "The natural reversal homotopy is a tensor-natural right inverse on the full first-jet odd-trace ideal. Its explicit position-table transpose is independently reconstructed. Complete equivariance reconstructs every first-image coordinate. The generated finite correction cancels the whole commuting residual. The odd-length next section vanishes termwise; the terminal pure-ghost section is the computed coefficient ofS^6. Exact coefficient oracles define every correction. Full lower-page adjoints and finite-relation descent annihilate arbitrary homogeneous changes. At every correction grade the first-jet excess is one; on r+1 inputs there are at most r+2 flavour slots, less than3r for r>=2, so every omitted higher bare kernel vanishes on the complete spaces. The final correction has no flavour slots, hence its Q1 image vanishes.",
+      "independent_methods": "The checker has separate signed trace/multitrace canonicalization, complete commuting-basis enumeration and raising matrices, an abstract forward-bubble position-table inversion, direct evaluation of every Q1-parent incidence and complete terminal Q0 replay. It replaces the production marked cyclic transfer with the original ordered trace-log DP.",
+      "native_backend_validation": "The complete original-Python checker and the complete original-DP C++ wrapper agree on every non-timing original receipt field, every stage, every source coefficient and both decisive hashes. The native pass executes463961 raw calls and17444014 integer rows in86 catalogs. All narrowing inputs are checked before ctypes conversion; all signed products/sums are checked. A separate reviewer proves complete packed-state, no-carry and absolute-accumulator bounds. Compilation is inside the checker cost.",
+      "shared_inputs": "Pinned native single-letter Q0, native Q1/Fierz kernel and complete inverse-parent generator, Pfaffian catalogs, the original exact Cartan evaluator/plane conversion and orthogonal character arithmetic are shared inputs. Fresh re-evaluation using the same Cartan routine is not described as a distinct Cartan implementation. No independent derivation of the native quantum kernel itself is claimed.",
+      "original_python_receipt_sha256": "d3a8a1b4f308d695b14d68ca1b5292041a06ff542ece8b74dfaefdfcdce9ba41",
+      "native_crosscheck_receipt_sha256": "6c2ba99cdb23cb2e6513d164dcb229100b242518854d65169bf8da5a29a608f8",
+      "release_packet": {
+        "manifest": {
+          "path": "algorithms/native_solver_20261204/certificates/so11/MANIFEST.json",
+          "sha256": "9cf0ea4eaf241a7615de6375ca2414bc4ea60f7169a7466727a630112ea539be",
+          "bytes": 5758
+        },
+        "common_entry_receipt": {
+          "path": "algorithms/native_solver_20261204/certificates/so11/RUN.json",
+          "sha256": "781531bc891f47b366d9bd8bdd249fca1c6131e143d09328102d5262541fa861",
+          "bytes": 1470
+        },
+        "complete_run_receipt": {
+          "path": "algorithms/native_solver_20261204/certificates/so11/RECEIPT.json",
+          "sha256": "f075afab14b573a78c27ab63d442dd07ba17d718f268388dddd120d1bbaf8889",
+          "bytes": 1820
+        },
+        "independent_check": {
+          "path": "algorithms/native_solver_20261204/certificates/so11/INDEPENDENT_CHECK.json",
+          "sha256": "0b69b8d64240c6be9eea3883f8e0897069d67c18a038b2ff21443486adbd5a19",
+          "bytes": 4372
+        },
+        "complete_certificate": {
+          "path": "algorithms/native_solver_20261204/certificates/so11/certificate.json",
+          "sha256": "8ce5df7edb776ab51aa9e4be7ed32d5599ee8c32bebd30a2b89049b7df5028e3",
+          "bytes": 871913
+        },
+        "start_and_end_source_snapshot": {
+          "path": "algorithms/native_solver_20261204/certificates/so11/CODE_SNAPSHOT.json",
+          "sha256": "d2b1ca757cb1f44d2605e2db714730a2dea72c8d36e8d5544a142710454a9a4b",
+          "bytes": 827
+        },
+        "scientific_packet_comparison": {
+          "path": "algorithms/native_solver_20261204/certificates/so11/SCIENTIFIC_PACKET_COMPARISON.json",
+          "sha256": "7a0cc0ee9e7ede42a26a86701a6d7eda9a4411ae8fe9351fd51d7576e2d99abc",
+          "bytes": 864
+        },
+        "full_backend_comparison": {
+          "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/FULL_BACKEND_COMPARISON.json",
+          "sha256": "854d0854b2655a882e0a4d25267c454de4f90b4a4c809ce832f96cb08a7990e9",
+          "bytes": 1758
+        },
+        "native_backend_mathematical_review": {
+          "path": "algorithms/native_solver_20261204/SO11_NATIVE_BACKEND_AUDIT.md",
+          "sha256": "e565798c966ec78f977b9eb8563ec1d3da615a77ae92be62ade1d66df840dc98",
+          "bytes": 10190
+        },
+        "verified_manifest_members": 26,
+        "verified_unchanged_source_files": 9,
+        "complete_common_entry_wall_ns": 544925322215,
+        "exit_code": 0
+      }
+    }
+  },
+  "retained_zero_credit_work": [
+    {
+      "topic": "SO11 developmental inverse-homotopy error",
+      "finding": "A repeated unmerged even trace was undercounted: the Tr(ABC)^2 example had forward1/6 but obsolete inverse1/12. The missing multiplicity2 was repaired. The unfinished source-action run was invalidated before acceptance. Complete10080-column controls and the full source-contraction replays validate the repair.",
+      "points": 0
+    },
+    {
+      "topic": "SO11 developmental hash ambiguity and interrupted final attempt",
+      "finding": "The intermediate v2 packet read a hash after helper functions had been appended; it is not presented as the final pinned run. The first final common-entry attempt was interrupted before its independent checker finished and had no success receipt. Both histories remain visible; only the later fresh complete start/end-pinned run supports final acceptance.",
+      "points": 0
+    },
+    {
+      "topic": "SU3 partial-frame and parity gap history",
+      "finding": "Initial rank-deficient partial frames and the earlier v1 output are retained. The accepted v2 run includes the full native frames, all proper-factor construction, complete Cartan injectivity and its independent minor check.",
+      "points": 0
+    },
+    {
+      "topic": "F-B08 fixed-grade Sp(N) and SU(N) proposals",
+      "finding": "Rejected for credit. Applicable original uniform/stable algorithms already avoid rank-dependent dense evaluation. Comparing only to a slower literal matrix evaluator, or demanding unnecessary extra output, cannot prove the required asymptotic work ratio.",
+      "points": 0
+    },
+    {
+      "topic": "F-B04, F-B05 and L-C06",
+      "finding": "No complete frozen fastest-reference paired performance campaign establishes the required reduction. Individual development timings, source-kernel reductions and historical stage timings do not earn a performance point.",
+      "points": 0
+    },
+    {
+      "topic": "L-C04 and dependent F4 framework gates",
+      "finding": "The genuine full native10007→3720→704 F4 construction remains incomplete. The explicit proposal does not substitute colour projection or partial boundary banks for the missing native basis. No execution or point is claimed.",
+      "points": 0
+    },
+    {
+      "topic": "Sp4 potential seed and Pro trial",
+      "finding": "The read-only frozen-inventory audit supplies no cohomology answer. Complete native dimensions/frames, products and descendants, and all incoming quantum channels remain uncomputed. This is parked research, not a discovery. A later fresh Pro attempt is permitted by the unchanged protocol only with retained prior history, a frozen generic engine, full resource accounting and no reused case-specific outputs.",
+      "points": 0
+    },
+    {
+      "topic": "Pure half-BPS chaos substitute",
+      "finding": "Ineligible as the frozen target, which requires complete physical blocks containing fortuitous survivors. Such a protected block can only serve as a control for a separately eligible target.",
+      "points": 0
+    },
+    {
+      "topic": "Higher odd-order Pfaffian source availability",
+      "finding": "The degree observation for potential higher-order sources does not prove their coupled corrections, lower-page survival, nonzero quotient or all three named high-order target decisions.",
+      "points": 0
+    }
+  ],
+  "nonclaims": [
+    "No duplicate F-B03, L-C03, L-C09 or physics-rule award.",
+    "No new primitive fortuitous family, positive d2 or d4, complete census/frontier, certified performance reduction or Pro-budget discovery.",
+    "No bare-kernel theorem is generalized beyond the complete excess-one spaces actually proved.",
+    "The conclusions concern the pinned relative holomorphic jet complex and inherited operator-comparison hypotheses; no untwisted physical energy, instanton or chaos conclusion is added.",
+    "No currently supported tractable route supplies the remaining4 requested points. This is a statement about available evidence and completed work, not an impossibility theorem for the open research gates."
+  ],
+  "scientific_artifacts_tree": "599e5d854ec56a16cb64e65d6b46f71e5e4388a0",
+  "reviewed_artifacts": [
+    {
+      "path": "algorithms/native_solver_20261204/README.md",
+      "sha256": "4bd863233bfe75206fae99554dfad97a558961a79156f49316dc7f3379744997",
+      "bytes": 7522
+    },
+    {
+      "path": "algorithms/native_solver_20261204/REGISTRATION.json",
+      "sha256": "a1921ca9dc29b697298cd2664175269a0b96806af47b4d799e38a0c154387d90",
+      "bytes": 2384
+    },
+    {
+      "path": "algorithms/native_solver_20261204/SO11-independent-algebra.json",
+      "sha256": "47843d0b8139b00cf652e619de29fbdcf7ade9bb74aca7ce2293f6ce687ee571",
+      "bytes": 782
+    },
+    {
+      "path": "algorithms/native_solver_20261204/SO11_METHOD.md",
+      "sha256": "85c57da7fd3590cfaf206d9cab786d5586e7f0fd3d204d50e215430cafe3a856",
+      "bytes": 11778
+    },
+    {
+      "path": "algorithms/native_solver_20261204/SO11_NATIVE_BACKEND_AUDIT.md",
+      "sha256": "e565798c966ec78f977b9eb8563ec1d3da615a77ae92be62ade1d66df840dc98",
+      "bytes": 10190
+    },
+    {
+      "path": "algorithms/native_solver_20261204/SO11_README.md",
+      "sha256": "548cc1c0f4a6de7c21770c11af6301abd6016ac5b750c55c25d3ef63a7e5b7bb",
+      "bytes": 8282
+    },
+    {
+      "path": "algorithms/native_solver_20261204/SU3_METHOD.md",
+      "sha256": "bec86bd009dd684248aa97744146533eafd167a9ac555ce808244bd123bc8d64",
+      "bytes": 7305
+    },
+    {
+      "path": "algorithms/native_solver_20261204/TASKS.json",
+      "sha256": "3b42c74647591723e537c89edbb79d1bab07d3c2b13062fe57de39ee78c16e08",
+      "bytes": 1270
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/CODE_SNAPSHOT.json",
+      "sha256": "d2b1ca757cb1f44d2605e2db714730a2dea72c8d36e8d5544a142710454a9a4b",
+      "bytes": 827
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/COMMON_ENTRY.log.gz",
+      "sha256": "ddb203a4b61686914f02b596959b59d8c25c86e5a693e191c68b1c74b83bb2e3",
+      "bytes": 615
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/ENVIRONMENT.json",
+      "sha256": "095854b2a22745d84dcdf7628236fd43e48e74b6870baada4eb69d78c9a20dcb",
+      "bytes": 393
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/INDEPENDENT_CHECK.json",
+      "sha256": "0b69b8d64240c6be9eea3883f8e0897069d67c18a038b2ff21443486adbd5a19",
+      "bytes": 4372
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/MANIFEST.json",
+      "sha256": "9cf0ea4eaf241a7615de6375ca2414bc4ea60f7169a7466727a630112ea539be",
+      "bytes": 5758
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/README.md",
+      "sha256": "6fcfee94c1dc0c29d5f920d2da89e71713327e35f680cc6fb3345dc2fde7c956",
+      "bytes": 3818
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/RECEIPT.json",
+      "sha256": "f075afab14b573a78c27ab63d442dd07ba17d718f268388dddd120d1bbaf8889",
+      "bytes": 1820
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/RUN.json",
+      "sha256": "781531bc891f47b366d9bd8bdd249fca1c6131e143d09328102d5262541fa861",
+      "bytes": 1470
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/RUN_NATIVE.log.gz",
+      "sha256": "bfae9c7b16011a9aa26d0f7d6fe7ecce657400628a6fe563e78737a64505abbd",
+      "bytes": 2516
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/SCIENTIFIC_PACKET_COMPARISON.json",
+      "sha256": "7a0cc0ee9e7ede42a26a86701a6d7eda9a4411ae8fe9351fd51d7576e2d99abc",
+      "bytes": 864
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/certificate.json",
+      "sha256": "8ce5df7edb776ab51aa9e4be7ed32d5599ee8c32bebd30a2b89049b7df5028e3",
+      "bytes": 871913
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/generated-correction-relations.json",
+      "sha256": "3560268e049e6338952e7babd48bad15c2e3c5ce2f771104f962f126458a1913",
+      "bytes": 79352
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/generated-lower-relations.json",
+      "sha256": "776a7aa1aa46eb9a0bab98a3b56bbffc5c772dd7d4ba597be95fdc6c01786af0",
+      "bytes": 24408
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/source-inputs.json",
+      "sha256": "bbbd88b21686d5c2fd199e0c7ec9cdac5d02ef136f50e1d4f9aadc6dc3901ec5",
+      "bytes": 111475
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/CODE_SNAPSHOT.json",
+      "sha256": "0f8bc65d6c4a1850f8b9f7d0b12df310842e96028749e0f707e2f96fbd893d9d",
+      "bytes": 334
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/FINAL_ENTRY_INTERRUPTED.json",
+      "sha256": "673d436238f7fc54c027c57b8eae1524ebb8b4e4d7d89a25eeb78edaba934b7d",
+      "bytes": 2785
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/FINAL_ENTRY_INTERRUPTED.log.gz",
+      "sha256": "6cade9d3a0caddfece3507f486a154810d0076d2a4f34fb9252931c046b7a621",
+      "bytes": 687
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/FULL_BACKEND_COMPARISON.json",
+      "sha256": "854d0854b2655a882e0a4d25267c454de4f90b4a4c809ce832f96cb08a7990e9",
+      "bytes": 1758
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/INDEPENDENT_NATIVE_CHECK.json",
+      "sha256": "6c2ba99cdb23cb2e6513d164dcb229100b242518854d65169bf8da5a29a608f8",
+      "bytes": 4365
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/INDEPENDENT_PYTHON_CHECK.json",
+      "sha256": "d3a8a1b4f308d695b14d68ca1b5292041a06ff542ece8b74dfaefdfcdce9ba41",
+      "bytes": 2637
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/REFERENCE_INTERRUPTED.json",
+      "sha256": "e2bc44e5ce430912a50d1a7d9963d2e4ba48575989bb4f2bd7071a0ba503d6af",
+      "bytes": 1029
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/REFERENCE_INTERRUPTED.log.gz",
+      "sha256": "7f4c13a99277f53715c59402429c20278458d2ec2cf290c4a84187158d6e843a",
+      "bytes": 373
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/REJECTED_MULTIPLICITY_DRAFT.json",
+      "sha256": "73400d168f7f44f7d36d836ec23172a89769ccf43c1d69ea73e3343ace4ad271",
+      "bytes": 1523
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/certificate.json.gz",
+      "sha256": "733922dc8594712967e43e52ae09484048f5a5da6af9c06b637a3ad17b4cbd20",
+      "bytes": 36545
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/generated-correction-relations.json.gz",
+      "sha256": "1f938dffc9fd5874e8140d590590811eb6b3e9ded3ba3159fa96ac6eeac9cad1",
+      "bytes": 2918
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/generated-lower-relations.json.gz",
+      "sha256": "5e4a85eaf14dbfdadd4d3f6de88a54d9929ff610ad7e70cd8fe89db69c793611",
+      "bytes": 5180
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/so11/supplemental/production-source-snapshot.tar.gz",
+      "sha256": "6badb8ac51689b6f8f75aab2ea21a8029f442f795a33438b57ee8c0d5d9e3a13",
+      "bytes": 22300
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/sp3/common_entry_receipt.json",
+      "sha256": "92ca6afdca3ed8d1f4e0ad12d1e6a529ef596bb61e969639193a501e13f5a826",
+      "bytes": 1172
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/sp3/complete_certificate.tar.gz",
+      "sha256": "a8237b0f8757e9d57dd155e28af322a31540b1aa411900b45fec998665420c3d",
+      "bytes": 901296
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/sp3/complete_run.json",
+      "sha256": "aad3952a8d405abc59e81b51c26cae9111be77b6cd191a3e938b24eb2d487eb6",
+      "bytes": 518
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/sp3/finite_certificate.json",
+      "sha256": "c10408efe2405f508a4755bc56dc34f6974540bc4935ca985c4d92944c1fed90",
+      "bytes": 9117
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/sp3/manifest.json",
+      "sha256": "29cc0109260f921aebd52a9597667b965fb8da1c070a1423336b7a41bd19d19c",
+      "bytes": 2532
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/sp3/verification.json",
+      "sha256": "b44b881b662a1dcbe8fbf58e36b31557378bf4eefe6c57461c26c899636849bf",
+      "bytes": 665
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/DEVELOPMENT_HISTORY.json",
+      "sha256": "571de2bb530eb94d008001ae23f4bcd74736173d6b884dad387314514baddb4d",
+      "bytes": 1546
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/SOURCE_PINS.json",
+      "sha256": "7066427c8c550a4292009d0bd6bebb320cf17726a48e4af83bc3cb8437b20de8",
+      "bytes": 10801
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/cartan_independent_verification.json",
+      "sha256": "782a3c03bfb873d82a8c064c33585f91d665dbb0c67f381b63700b32d3d041e6",
+      "bytes": 671
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/cartan_injectivity.json",
+      "sha256": "7f0c395aeb6b317970fcf3ab7ef5fc11fc7d936457c8534f8553f8cd7b6e6801",
+      "bytes": 4773
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/common_entry_receipt.json",
+      "sha256": "c15e51abde6e96c77dc566a2d107a9d1f8c9fee24005c4e7c951d6ac945cf511",
+      "bytes": 1072
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/complete_certificate.tar.gz",
+      "sha256": "59813bf4cb8db01cadc13c46b20dec7d0e59725e5a524077145eb319568cd3d8",
+      "bytes": 12467788
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/complete_run.json",
+      "sha256": "b8637af81420552fe774e77da6d9568107aa3adbface12918e04e21d04bc62f6",
+      "bytes": 12436
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/independent-frames.json",
+      "sha256": "56adcef33f541335768910b1283f21e15d9e6187a2dfa92c57424531a3123acc",
+      "bytes": 16615
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/independent-polynomial.json",
+      "sha256": "05c0db7cadb039e0ce001d213de0f3f64561cbdb60e8f7db0dfbbf660d57fff1",
+      "bytes": 2255
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/manifest.json",
+      "sha256": "597694fe40d0394aa6f03abf71e2aef679a1eacfbf08cc6d18c173e76542b70f",
+      "bytes": 10845
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/summary.json",
+      "sha256": "cbd47017e7c3ac46adb6cd405678d6998631b0e0572ec3df76ea53bc551fa77a",
+      "bytes": 569
+    },
+    {
+      "path": "algorithms/native_solver_20261204/certificates/su3/verification.json",
+      "sha256": "823682d04dcc416551fedaa90ca8d43b08c698c9312692af10f26df949157aee",
+      "bytes": 691
+    },
+    {
+      "path": "algorithms/native_solver_20261204/f4-native-proposal.json",
+      "sha256": "5e6e0ccfb77a83c0cae5dc273b554a844713a792f79e360045b42c8510a281b4",
+      "bytes": 7113
+    },
+    {
+      "path": "algorithms/native_solver_20261204/public_inputs.py",
+      "sha256": "4b887a0ea8967cb0553a04a943df2671ab39b06446537e1f0966da0461a93ae6",
+      "bytes": 3509
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11-task-proposal.json",
+      "sha256": "0fd80d5ee9e2ad2a5b799632f27038105ec9e1307b9ca60bc528d402aad93fac",
+      "bytes": 8098
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11.py",
+      "sha256": "09b5c113b1da2c73d0caf32fdbbc3acb4ea20196a7f72aeff211e714e4f8e554",
+      "bytes": 23853
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11_algebra.py",
+      "sha256": "14f30319584c1c590cc7ccbad6ed86373b2ec62a7b029d1b48aa61683f50b54e",
+      "bytes": 12551
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11_independent_algebra.py",
+      "sha256": "3321bc9629bc710c62a828bdb9d408d4427cb9782c91b20d3941c2e85608ff9f",
+      "bytes": 8865
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11_independent_certificate.py",
+      "sha256": "1623241510c78a389420574027d66700306698d962e4a05ff87dc8a8f1d14be6",
+      "bytes": 32030
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11_independent_certificate_native.py",
+      "sha256": "faaaf6ea1643969b7d4f60d5caf8370b5b79a04232d0e45ae5404ba07eb19610",
+      "bytes": 3213
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11_oracle.py",
+      "sha256": "4f4af70e27ea775e8db0a980bc1a0e9e220f110fca60fe18c130a9abdf3db2fa",
+      "bytes": 5141
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11_pfaffian.py",
+      "sha256": "a1e32d22ad704acfef2b1d6ac78e9c3f312d9c4b64750713a4fe31e17ea34f7d",
+      "bytes": 4583
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11_pfaffian_native.cpp",
+      "sha256": "5161646398e5c8d2a8fc8de60b20391ee7f08ef388691c80f88d41fc1fe5db57",
+      "bytes": 6883
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11_pfaffian_native.py",
+      "sha256": "584314189adf96362754e2c4dac2c78493e391d6cfff36c2be076962bb671066",
+      "bytes": 5841
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11_reference_inventory.json",
+      "sha256": "880d691abd7473e5d0e605deb123176c2debd971dc52637f5df7a79b8913b22d",
+      "bytes": 6273
+    },
+    {
+      "path": "algorithms/native_solver_20261204/so11_validate_algebra.py",
+      "sha256": "6f88eecdfffa7b568e8b1ba9f9957ddd9b6bd740abb44bdf07dcb4ef01a28f75",
+      "bytes": 2334
+    },
+    {
+      "path": "algorithms/native_solver_20261204/solver.py",
+      "sha256": "d18aa32c12aef1e7fa6b21b8a8cf17765a7f7714f79e905dc04a6d24af114df0",
+      "bytes": 3720
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp3.py",
+      "sha256": "2df07d7be7c4b13df2233565037a1e98e9a20d25fe05269291b55b1f82f81215",
+      "bytes": 26378
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp3_blocks.py",
+      "sha256": "faa1a54949b4f3af4c3940561378be9858d8f50c75b16f04e09cbcbf758fd13e",
+      "bytes": 4705
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp3_method.md",
+      "sha256": "c7618752498ad88964c38c649517c97b366650f301bcaad0a94c71f219ed17d3",
+      "bytes": 15348
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp3_native.py",
+      "sha256": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+      "bytes": 20799
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp3_reference_inventory.json",
+      "sha256": "532b45ff4e6cb3676362f8ae32621619e0d3b10a9cadf10142a9e675af4dcaf9",
+      "bytes": 6019
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp3_results.md",
+      "sha256": "38fa8fab824574e741c35ba410fe207cf5044c32ce2f439300aedd93d6c6cc4f",
+      "bytes": 5393
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp3_scope.json",
+      "sha256": "67a9034e81647cdc3222e831c9fc5a9eeb22244073a59a75a6c0c4add00e1682",
+      "bytes": 3428
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp3_structural_assessment.json",
+      "sha256": "5e416d8d98dafaed9a375361277ff8f9fc424930e5df0ec64bfd4ee90e79465a",
+      "bytes": 1140
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp3_verify.py",
+      "sha256": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+      "bytes": 15688
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp4-pretrial-inventory.json",
+      "sha256": "c081c8f8c359181ce986609f8ae38a2f0d986af49fe48460caeb63b0d89bd874",
+      "bytes": 6788
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp4_pretrial_inventory.py",
+      "sha256": "d04e4d3e5d3997461cd14bb774c984bd4668d664908a78523863791159b3bb63",
+      "bytes": 7559
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3.py",
+      "sha256": "dcaf1ad09d63731575277d5228f492e7d6d23bf79f23460ff88ecc41615a3d5b",
+      "bytes": 6901
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_cartan.py",
+      "sha256": "23cf7f062887d78efa535926586af273e29d0a9990a2d69f7a97bd97f8233b43",
+      "bytes": 5237
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_cartan_verify.py",
+      "sha256": "08edbc78faaf5faa9397fd309d97aa55cd5befc41aef3d8b2551b53620835290",
+      "bytes": 5768
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_factors.py",
+      "sha256": "1ad90a6b315a60713e0c1b307c5582bd7256808e21c994da035f27a378fa937f",
+      "bytes": 4885
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_optimized.py",
+      "sha256": "6124f8efa985b9b4f67d50b2bce82fb94fb83b20825dcc9d3c4dffb2c510b90d",
+      "bytes": 17530
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_scope.json",
+      "sha256": "df225dfd2a3329202f737e79766ff6ab275956185373d338af61c17e8fdc9f61",
+      "bytes": 4405
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_solve.py",
+      "sha256": "93c89cf8f642f530d4e43092720d6404f933febcc82f5bf6abeb4abb3a0368c1",
+      "bytes": 13891
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_verify.py",
+      "sha256": "4b6d97dc1eaff230824a02f398988f3c66df370e27d80a7587d0269937a40406",
+      "bytes": 10062
+    },
+    {
+      "path": "algorithms/native_solver_20261204/superseding-scope-audit.json",
+      "sha256": "a3f1a2b9aa7e4c910c297325c6344bb6989bdba349cbc565b4313eaf7e7aba40",
+      "bytes": 8564
+    },
+    {
+      "path": "research-roadmap/history/retired-2026-12-04/focused/README.md",
+      "sha256": "bd2a5b9f6c63ade2085dd736a5f60fa48116982644a52d9ff22f87c10ee79d28",
+      "bytes": 20688
+    },
+    {
+      "path": "research-roadmap/unified/source-tests.json",
+      "sha256": "de8e218b594962a11060e4aa543a55b1d908ceb48165859a01c7df93c1afcb38",
+      "bytes": 103468
+    }
+  ],
+  "final_release_check": {
+    "all_three_common_entries_passed": true,
+    "all_registered_mathematical_scopes_complete": true,
+    "complete_decisive_verification_executed": true,
+    "artifact_and_code_hashes_reconciled": true,
+    "reviewed_artifacts_count": 90,
+    "all_local_native_release_files_identical_to_science_commit": true,
+    "source_tests_sha256": "de8e218b594962a11060e4aa543a55b1d908ceb48165859a01c7df93c1afcb38",
+    "source_tests_unchanged_from_concurrent_main": true,
+    "performance_or_Pro_receipt_claimed": false,
+    "review_location_outside_packet_manifests": true
+  }
+}
+

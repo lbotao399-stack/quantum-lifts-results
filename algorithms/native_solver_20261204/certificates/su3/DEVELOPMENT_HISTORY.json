@@ -1,0 +1,22 @@
+{
+  "schema": "su3-development-history-v1",
+  "not_performance_trials": true,
+  "not_additional_scientific_points": true,
+  "attempts": [
+    {
+      "run": "su3-complete-dev1",
+      "result": "Two development frame failures before completion. First fixed evaluation point count did not saturate the independent character bound; replaced by adaptive fresh points and retained attempts. Second assertion incorrectly required absent zero-dimensional skeletons to appear; fixed exact coverage with zero-character allowance.",
+      "retained_failed_partial_frames": "development/frame6-first-deficient-attempt/"
+    },
+    {
+      "run": "panel-clean-su3-v1",
+      "result": "Initial successful classical run was not sufficient for the complete proper-product claim. Review found that opposite colour-parity factor channels additionally need full cohomology Cartan injectivity. An addendum was generated and independently checked, then included in a new clean run; v1 is superseded, not used for F-B03 acceptance."
+    },
+    {
+      "run": "panel-clean-su3-v2",
+      "result": "Complete accepted run, including fresh Cartan injectivity and independent all-entry verification as timed stages."
+    }
+  ],
+  "rational_reconstruction_failures": "The two failed smaller-modulus reconstructions are retained verbatim in native/certificate/incoming_rank_relations.json.gz. Full exact rational matrix equality is the final acceptance test.",
+  "frame_attempts": "All attempts for every final frame are retained in native/certificate/frames.json.gz."
+}

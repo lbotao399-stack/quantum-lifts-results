@@ -1,0 +1,42 @@
+{
+  "task": "SU3-j30-primitive-generator",
+  "group": "SU3",
+  "charges": {
+    "theta": [
+      3,
+      0,
+      0
+    ],
+    "dotted": [
+      4,
+      4
+    ],
+    "length": 7,
+    "colour_conjugation": -1,
+    "dotted_spin": 0,
+    "flavour_highest_weight": [
+      3,
+      0
+    ]
+  },
+  "requested_output": "complete-primitive-generator",
+  "mode": "optimized",
+  "workers": 1,
+  "passed": true,
+  "exit_code": 0,
+  "wall_ns": 272391208845,
+  "parent_cpu_ns": 6827568,
+  "completed_process_tree_child_cpu_seconds": 270.447702,
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+    "--mode",
+    "optimized",
+    "--workdir",
+    "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native"
+  ],
+  "registration_commit": "56ea74f238757e8cd3126c2ea1393026aebd4ec1",
+  "task_specific_answers_supplied": false,
+  "input_manifest_sha256": "3b42c74647591723e537c89edbb79d1bab07d3c2b13062fe57de39ee78c16e08"
+}

@@ -1,0 +1,64 @@
+{
+  "task": "SO11-j36-S6-d3",
+  "group": "SO11",
+  "charges": {
+    "source": {
+      "theta": [
+        3,
+        3,
+        3
+      ],
+      "dotted": [
+        3,
+        3
+      ],
+      "length": 14,
+      "dotted_spin": 0,
+      "flavour_highest_weight": [
+        0,
+        0
+      ]
+    },
+    "target": {
+      "theta": [
+        0,
+        0,
+        0
+      ],
+      "dotted": [
+        6,
+        6
+      ],
+      "length": 12,
+      "dotted_spin": 0,
+      "flavour_highest_weight": [
+        0,
+        0
+      ]
+    }
+  },
+  "requested_output": "complete-d3-certificate",
+  "mode": "optimized",
+  "workers": 2,
+  "passed": true,
+  "exit_code": 0,
+  "wall_ns": 544925322215,
+  "parent_cpu_ns": 140503835,
+  "completed_process_tree_child_cpu_seconds": 669.187673,
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/so11.py",
+    "--sources",
+    "/workspace/scratch/5464ebb5158b/runs/so11-final-common-v2/definitions/algorithms/dual_singlets_20261118",
+    "--work",
+    "/workspace/scratch/5464ebb5158b/runs/so11-final-common-v2/native",
+    "--mode",
+    "optimized",
+    "--workers",
+    "2"
+  ],
+  "registration_commit": "56ea74f238757e8cd3126c2ea1393026aebd4ec1",
+  "task_specific_answers_supplied": false,
+  "input_manifest_sha256": "3b42c74647591723e537c89edbb79d1bab07d3c2b13062fe57de39ee78c16e08"
+}

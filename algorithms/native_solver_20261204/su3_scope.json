@@ -1,0 +1,51 @@
+{
+  "schema": "native-solver-su3-prospective-scope-v1",
+  "task_id": "SU3-j30-primitive-generator",
+  "group": "SU(3)",
+  "native_weight_order": ["theta_1", "theta_2", "theta_3", "z_plus", "z_minus"],
+  "native_weight": [3, 0, 0, 4, 4],
+  "centre_length": 7,
+  "all_adjacent_lengths": [6, 7, 8],
+  "colour_conjugation": -1,
+  "dotted_spin": 0,
+  "requested_output": "Complete rational classical and proper-product quotient, generated primitive representative and separating dual, all finite-colour identities and complete stable/finite connecting-map quotient",
+  "permitted_inputs": {
+    "complete_source_code": "algorithms/su3_generator_20261124 at 4f6206a2e6a214ad55ce36ecc694696fdc956117",
+    "factor_enumerator": "algorithms/su3_j30_classical_ranks/instanton_probe/outgoing_factors.py at a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+    "native_factor_matrix_source": "algorithms/dual_singlets_20261118/taylor_hooks/unitary_parity.cpp and its explicit include closure at a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+    "factor_character_and_graviton_definitions": "Generic Python definitions from algorithms/dual_singlets_20261118 at a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+    "runtime": "Native letters, full Q0 and exact symmetric-group character code in the tracked runtime"
+  },
+  "excluded_inputs": [
+    "All archived candidate, proper-product recipes, kernel, relation, rank, minor, frame and dual files",
+    "The original outgoing_factor_minors.json.gz as a computational input",
+    "All previous reconstruction work directories",
+    "Private and HIGHLY_INNOVATIVE research"
+  ],
+  "construction": [
+    "Enumerate every native word at all adjacent lengths, solve every dotted raising and conjugation equation, and certify dimensions independently by characters.",
+    "Generate all native finite frames and all finite identities from deterministic fresh integer matrix evaluations; build both complete Q0 maps.",
+    "Generate every graviton recipe in the grading and solve every raising equation. Each recipe used as a proper product must contain at least two positive-length factors.",
+    "Enumerate every possible proper-factor charge and equal-spin coupling from tracelessness and charge conservation. Generate every required complete adjacent native differential matrix and certify each factor cohomology by matching its upper bound to the native graviton lower bound.",
+    "Extract the full quotient and a representative by elimination, construct a rational separating dual, and verify complete polynomial closure and all boundary/product annihilations.",
+    "Determine the entire stable-cycle image and finite-relation connecting-map quotient; retain every finite-colour relation."
+  ],
+  "frame_parameters": {
+    "main_frame_formula": "Original deterministic bounded integer frames: seed=240511+997*length+17191*block, prime=1000003; frame indices and ranks are computed, not supplied.",
+    "factor_matrix_prime": 2147483647,
+    "factor_matrix_seed_formula": "2026120400 + 1009 * position in the newly generated sorted required-matrix list",
+    "cold_workspace": true,
+    "native_factor_workers": 1
+  },
+  "reference": {
+    "algorithm": "Original complete source enumeration, rational finite frames, rational stable/finite maps, generator extraction and complete relation quotient; candidate-free adapter regenerates graviton recipes and all proper-factor matrices within every run.",
+    "performance_inventory": "All valid original code paths must be listed and frozen in a separate performance registration before formal paired timing. The fastest valid median is the reference."
+  },
+  "optimizations_to_investigate": [
+    "Exact integer arithmetic after clearing the independently constructed finite-frame denominators, with rational output restored exactly.",
+    "Shared canonical trace arithmetic and exact sparse polynomial operations.",
+    "Complete algebraic certificates for omitted redundant computations, never omitted cochain directions or homogeneous freedom."
+  ],
+  "prior_observations": "The sector was solved previously. Its archived dimensions and results are public baseline observations, not predictive discoveries. This experiment tests complete candidate-free generation and measured algorithms; it claims no new seed for replaying the old result.",
+  "performance_status": "No formal paired timing or new points claimed at registration."
+}

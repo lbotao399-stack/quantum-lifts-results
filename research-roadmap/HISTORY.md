@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Additional complete native implementation — 2026-12-04 — score unchanged at 51/100
+
+- [Complete scientific packet](https://github.com/lbotao399-stack/quantum-lifts-results/commit/aaed36ef638eff5f178c2eb89d1e5addc4f91359) and [independent review](https://github.com/lbotao399-stack/quantum-lifts-results/commit/e69de3f881e94687c1ad5acab01401f907abd550) precede the supplemental evidence update. The separate implementation constructs all three fixed panel tasks without supplied answer vectors or ranks and includes complete finite-colour relations, exact proper-product quotients and homogeneous quantum corrections.
+- Sp3: **2689−1607−1081=1**. SU3: **1896−825−1037=34**, then **34−33=1**; a complete independently checked Cartan rank certificate closes the opposite-parity product issue. SO11: **−17280+135×288−90×192−90×(−48)=8640**; all **2,537** required source coefficients and all full correction/earlier-page checks pass both original-Pfaffian verification implementations. The review binds **90** artifact hashes to the science commit.
+- [GitHub Actions correctness run](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/47183422882): **Sp3, SU3 and SO11 all successful**, including independent verification and unchanged-checkout checks. The first invalid workflow configuration, interrupted development runs, corrected multiplicity defect and honest post-run SU3 source pins remain documented. These are not formal performance measurements.
+- Concurrent main already accepted F-B03 while this implementation was being completed. It therefore earns **zero marginal points**. Session-start score **50**, current score **51**, requested target **55**, remaining **4**. No new family, Pro-budget discovery, speedup or structural-asymptotic gate is claimed. All weights, dependencies, source tests and the policy hash remain unchanged.
+
 ## Complete native panel and full G2 reconstruction — 2026-12-04 — 51/100
 
 - One active score: **45 + 6 = 51**, with **24/67** gates met. Exact track arithmetic: **13 + 9 + 9 + 8 + 10 + 2 + 0 = 51**. The sole new award relative to the preceding ledger is **F-B03 (+1)**. The six post-merger gates are L-C03, L-C09, F-B03, F-D03, F-D04 and F-D05, each counted once.

@@ -1,0 +1,100 @@
+{
+  "status": "proposal_pending_parent_registration_and_review",
+  "task_id": "SO11-j36-S6-d3",
+  "gate": "F-B03",
+  "group": "SO(11)",
+  "level": 36,
+  "representation": "defining real orthogonal representation of dimension 11, complexified for exact polynomial calculations",
+  "native_weight_order": ["z_plus", "z_minus", "theta_1", "theta_2", "theta_3"],
+  "source_physical_doubled_charges": [1, 1, 12, 12, 12],
+  "target_physical_doubled_charges": [0, 0, 12, 12, 12],
+  "cochains": [
+    {"name": "O0", "native_weight": [3, 3, 3, 3, 3], "length": 14},
+    {"name": "O1", "native_weight": [4, 4, 2, 2, 2], "length": 13},
+    {"name": "O2", "native_weight": [5, 5, 1, 1, 1], "length": 12},
+    {"name": "O3", "native_weight": [6, 6, 0, 0, 0], "length": 11},
+    {"name": "S^6", "native_weight": [6, 6, 0, 0, 0], "length": 12}
+  ],
+  "normalization": {
+    "target": "S = Tr_11(lambda_dot_plus lambda_dot_minus), target S^6",
+    "source": "The degree-15 coefficient of the original normalized Pfaffian series exp(1/2 Tr log(1+A)), with the original H,E,F auxiliary matrices, scalar determinant differential of order 3, all six single odd auxiliary markers in their original order and zero double-ghost tiles, followed by the tensor-natural reversal homotopy defined below. The resulting coefficient is computed; the archived value 8640 is not an input or a required forced normalization.",
+    "natural_reversal_homotopy": "For each odd-length trace, average the raw reversal-bubble primitive, including its original factor 1/2, over all 2*length cyclic/reversal presentations with their native orthogonal orientation signs. Apply this trace homotopy at every odd trace factor with the graded Leibniz sign, sum, and divide by the number of odd trace factors. Every summand differentiates to the original word; hence Q0 h = id on the entire odd-trace ideal. All weights depend only on trace lengths and parities, so this tensor operation commutes with the scalar and dotted linear actions. It defines an operator on cyclic trace equivalence classes and is not a physical state projector.",
+    "quantum_kernel": "The unchanged exact rational q1d_exact.py kernel at the pinned runtime; no coupling rescaling.",
+    "supplied_source_vector": false,
+    "supplied_correction_coefficients": false,
+    "supplied_dual_rows": false,
+    "supplied_ranks": false,
+    "supplied_answer": false
+  },
+  "allowed_mathematical_inputs": [
+    "Native letter definitions, Q0 and rational Q1 rules, orthogonal cyclic/reversal signs.",
+    "The explicit polarized Pfaffian generating formula, not its expanded coefficients.",
+    "The terminating ordered-trace tree homotopy and its coefficient-level identity Q0 h = id - section.",
+    "Orthogonal invariant-tensor character formula and the defining-dimension cutoff on vector pairings.",
+    "Deterministic generic path/specification enumeration of finite-colour Pfaffian relations.",
+    "The bare higher-order fan flavour-slot bound, checked separately on every cochain family used."
+  ],
+  "code_pins": [
+    {
+      "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+      "root": "algorithms/dual_singlets_20261118",
+      "files": [
+        "orthogonal_odd_trace_primitive.py",
+        "orthogonal_glueball_first_pair.py",
+        "orthogonal_glueball_second_pair.py",
+        "orthogonal_glueball_second_sources.py",
+        "orthogonal_glueball_third_pair.py",
+        "orthogonal_glueball_adjoint_replay.py",
+        "orthogonal_glueball_cartan_basis.py",
+        "orthogonal_glueball_relation_span.py",
+        "orthogonal_glueball_sources.py",
+        "b2_schur_complex.py",
+        "terminal_commutators.py"
+      ]
+    },
+    {
+      "commit": "082be7070d207e2cdecfd0a91b03d5e014fd303d",
+      "root": "algorithms/su3_independent_prime_20261118/runtime",
+      "purpose": "Native letters, trace canonicalization, Q0 and exact Q1, with required code dependencies only."
+    }
+  ],
+  "forbidden_algorithm_inputs": [
+    "first.json.gz", "second.json.gz", "forward.json.gz", "adjoint.json.gz",
+    "relations11.json.gz", "relations13.json.gz",
+    "Archived selected relation indices, source/correction coefficient rows, ranks, pivots or dual vectors."
+  ],
+  "outputs": [
+    "Full dynamically enumerated commuting quotient and exact trace-to-distinct-plane matrix.",
+    "Both dynamically constructed adjoint rows and exhaustive inverse-column factorization checks.",
+    "All generated correction-relation rows, their exact evaluations and a dynamically solved correction.",
+    "A complete lower-page finite-relation basis, all its native coordinate entries, exact independence minor, and independent character upper bound.",
+    "Complete first-action coordinates on the original commuting quotient, reconstructed natively without supplied output.",
+    "Exact source and correction coefficient oracles, terminating homotopy identities, and all bare higher-kernel vanishing arguments.",
+    "Exact third-page pairing and terminal primitive, preserving all earlier-image and homogeneous-correction freedom.",
+    "Independent decisive verification receipt and whole-process resource accounting."
+  ],
+  "baseline": {
+    "method": "The original generative ordered-trace/transpose algorithm; reconstruct every required coordinate, dual and finite relation during the run.",
+    "validity": "The archived verify.py by itself is not a valid baseline because it imports task-specific answers. The new baseline driver must invoke the original generative functions without reading those archives."
+  },
+  "optimization_candidates": [
+    {
+      "method": "Compute the complete bosonic-symmetry invariant kernel of the full commuting quotient, restrict to a proven injective coordinate frame, and reconstruct all original coordinates.",
+      "mandatory_proof": "The tensor-natural source/homotopy composition must be proved equivariant on the complete relevant quotient; construct the full simultaneous raising kernel and a full-rank restriction frame. An observed archived-vector symmetry check is not such a proof. If this proof is unavailable, retain all coordinates."
+    },
+    {
+      "method": "Replace coefficient arithmetic by an exact compiled Pfaffian polynomial engine with identical canonical traces, orientation signs, rational coefficients and complete output.",
+      "mandatory_proof": "Reconstruct and compare every decisive coefficient and complete output with an independent implementation; include compilation and all verification in timed runs."
+    },
+    {
+      "method": "Group first-action and third-pairing parent words under the flavour/dotted permutation group S3 times S2, then accumulate all requested action coordinates as simultaneous right-hand sides before evaluating each source coefficient once.",
+      "mandatory_proof": "The scalar determinant differential and six-ghost top exterior component have determinant characters of degree three under each permutation group. The tensor-natural homotopy intertwines them. Native exterior-slot and trace-canonicalization signs determine every orbit coefficient; conflicting signed stabilizers force zero. Every original parent contribution remains in the accumulated exact contraction. No group-orbit sample replaces the complete parent set."
+    }
+  ],
+  "proposal_history": [
+    "The initial proposal used the archived first-canonical-odd-trace primitive. Before registration, the parent approved the explicit tensor-natural formula above. This change is declared prospectively and does not rescale a calculated source or change the native supercharge.",
+    "An exploratory calculation found a ten-dimensional joint invariant kernel in the complete 257-dimensional commuting quotient and checked that the historical first-action vector is in it. This observation is not used as a supplied vector, dimension or proof in the solver."
+  ],
+  "performance": "No performance claim before a frozen valid reference and the required alternating fresh-process trials. Failed candidates and exploratory timings are retained separately.",
+  "scientific_points_claimed": 0
+}

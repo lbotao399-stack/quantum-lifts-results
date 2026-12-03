@@ -1,0 +1,359 @@
+{
+  "passed": true,
+  "group": "SU3",
+  "charges": {
+    "theta": [
+      3,
+      0,
+      0
+    ],
+    "dotted": [
+      4,
+      4
+    ],
+    "length": 7,
+    "colour_conjugation": -1,
+    "dotted_spin": 0,
+    "flavour_highest_weight": [
+      3,
+      0
+    ]
+  },
+  "requested_output": "complete-primitive-generator",
+  "mode": "optimized",
+  "summary": {
+    "all_homogeneous_classical_directions": true,
+    "candidate_free": true,
+    "cohomology": 34,
+    "factor_coverage": {
+      "classical_matrices": 114,
+      "factor_pairs": 56,
+      "factor_sectors": 112,
+      "pairs_with_both_factors_nonzero": 26
+    },
+    "formal_dimensions": [
+      2091,
+      4991,
+      6609
+    ],
+    "fortuitous_quotient": 1,
+    "image_of_source_relations": 2310,
+    "incoming_rank": 825,
+    "native_dimensions": [
+      1169,
+      1896,
+      1588
+    ],
+    "outgoing_rank": 1037,
+    "primitive_quotient": 1,
+    "proper_products": 33,
+    "source_relations": 3095,
+    "source_relations_closed": 785,
+    "stable_cycles_finite_image": 858,
+    "stable_kernel": 1643,
+    "target_relations_in_stable_image": 2311
+  },
+  "wall_ns": 272044634812,
+  "parent_cpu_ns": 53608110,
+  "child_cpu_seconds": 270.117615,
+  "stages": [
+    {
+      "name": "public_code_inputs",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/public_inputs.py",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/definitions",
+        "--manifest",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/source-inputs.json"
+      ],
+      "wall_ns": 481651119,
+      "exit_code": 0
+    },
+    {
+      "name": "native_characters",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/su3_generator_20261124/characters.py"
+      ],
+      "wall_ns": 310800380,
+      "exit_code": 0
+    },
+    {
+      "name": "prepare6",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+        "--stage",
+        "prepare",
+        "--workdir",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native",
+        "--length",
+        "6"
+      ],
+      "wall_ns": 10422204459,
+      "exit_code": 0
+    },
+    {
+      "name": "prepare7",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+        "--stage",
+        "prepare",
+        "--workdir",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native",
+        "--length",
+        "7"
+      ],
+      "wall_ns": 13601180681,
+      "exit_code": 0
+    },
+    {
+      "name": "prepare8",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+        "--stage",
+        "prepare",
+        "--workdir",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native",
+        "--length",
+        "8"
+      ],
+      "wall_ns": 9697848204,
+      "exit_code": 0
+    },
+    {
+      "name": "frames6",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+        "--stage",
+        "frames",
+        "--workdir",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native",
+        "--length",
+        "6"
+      ],
+      "wall_ns": 4529346675,
+      "exit_code": 0
+    },
+    {
+      "name": "frames7",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+        "--stage",
+        "frames",
+        "--workdir",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native",
+        "--length",
+        "7"
+      ],
+      "wall_ns": 9510584129,
+      "exit_code": 0
+    },
+    {
+      "name": "frames8",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+        "--stage",
+        "frames",
+        "--workdir",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native",
+        "--length",
+        "8"
+      ],
+      "wall_ns": 13953113601,
+      "exit_code": 0
+    },
+    {
+      "name": "maps6",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+        "--stage",
+        "maps",
+        "--workdir",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native",
+        "--length",
+        "6"
+      ],
+      "wall_ns": 10151068930,
+      "exit_code": 0
+    },
+    {
+      "name": "maps7",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+        "--stage",
+        "maps",
+        "--workdir",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native",
+        "--length",
+        "7"
+      ],
+      "wall_ns": 17589644326,
+      "exit_code": 0
+    },
+    {
+      "name": "proper_factor_native_matrices",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3_factors.py",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/definitions",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/factors.json.gz"
+      ],
+      "wall_ns": 33670197694,
+      "exit_code": 0
+    },
+    {
+      "name": "products",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+        "--stage",
+        "products",
+        "--workdir",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native",
+        "--mode",
+        "optimized"
+      ],
+      "wall_ns": 2216279264,
+      "exit_code": 0
+    },
+    {
+      "name": "solve",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+        "--stage",
+        "solve",
+        "--workdir",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native",
+        "--mode",
+        "optimized"
+      ],
+      "wall_ns": 37931257666,
+      "exit_code": 0
+    },
+    {
+      "name": "export",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3.py",
+        "--stage",
+        "export",
+        "--workdir",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native",
+        "--mode",
+        "optimized"
+      ],
+      "wall_ns": 22238269404,
+      "exit_code": 0
+    },
+    {
+      "name": "complete_Cartan_injectivity",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3_cartan.py",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/certificate"
+      ],
+      "wall_ns": 6108861054,
+      "exit_code": 0
+    },
+    {
+      "name": "independent_complete_Cartan_minor",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3_cartan_verify.py",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/certificate"
+      ],
+      "wall_ns": 7965295486,
+      "exit_code": 0
+    },
+    {
+      "name": "complete_exact_verification",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/su3_verify.py",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/certificate",
+        "--receipt",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/verification.json"
+      ],
+      "wall_ns": 35939614759,
+      "exit_code": 0
+    },
+    {
+      "name": "independent_complete_polynomial",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/su3_generator_20261124/independent_verify.py",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/certificate",
+        "--receipt",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/independent-polynomial.json"
+      ],
+      "wall_ns": 18865637234,
+      "exit_code": 0
+    },
+    {
+      "name": "independent_all_frame_minors",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/common_native_engine_20261204/independent_su3_frames.py",
+        "--certificate",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/certificate",
+        "--output",
+        "/workspace/scratch/5464ebb5158b/runs/panel-clean-su3-v2/native/independent-frames.json"
+      ],
+      "wall_ns": 16825359875,
+      "exit_code": 0
+    }
+  ],
+  "native_reconstruction_included": true,
+  "all_114_factors_generated": true,
+  "archived_task_answer_inputs": false,
+  "all_decisive_verification_included": true,
+  "certificate_sha256": {
+    "FILES.json": "aa8d97bc225bea22bdac18a7fa05ebb173e0a58a6ab63242da6d38ad404e92f5",
+    "basis.json.gz": "bfe20282e268e0b7972276009266d89c72ed4a198f6214904d6ec8d56bcd4484",
+    "cartan_independent_verification.json": "782a3c03bfb873d82a8c064c33585f91d665dbb0c67f381b63700b32d3d041e6",
+    "cartan_injectivity.json": "7f0c395aeb6b317970fcf3ab7ef5fc11fc7d936457c8534f8553f8cd7b6e6801",
+    "closure_relation.json": "18a2e048bca66d6f1121ce8b41784a934f5ccd80f8deed45053aa0af1282b872",
+    "complete_graviton_recipes.json": "7fab01d96b9744feb7fd4a4d6f8e7ded0fc09d18b74bfd37582d9e6953641f19",
+    "factors.json.gz": "f0793040cb71732b889407afe4e4851b29ac96079400ad29cfbe67317caa649d",
+    "frames.json.gz": "efc4ac8094429fc96c1078ed7567eead91f7ecbdc56ff5f57423bfd23afeeca0",
+    "generator.json.gz": "48c552200a9033da72be5905ff5a29571b079ee5c137ed7bae8e1c9ece43b18d",
+    "incoming_rank_relations.json.gz": "9f85d41ec9ee44b5f5e2b261407810ee14a73daa8ad54752f8d0704f7e50785d",
+    "maps.json.gz": "274b12e27b237d5a5a5760a9a2b76a9cc5f400f88f644f77ce7e5067463925ac",
+    "proper_product_recipes.json": "c355f2d193d55d0720d1ea2dff3b9a886191308b6169d6b3ca5127c6e494d937",
+    "rank_certificates.json": "1e06de57bb7b57a75c7f923acf0747aeecd14e50b77d8956733d297a144e524e",
+    "summary.json": "cbd47017e7c3ac46adb6cd405678d6998631b0e0572ec3df76ea53bc551fa77a"
+  },
+  "verification_sha256": {
+    "verification.json": "823682d04dcc416551fedaa90ca8d43b08c698c9312692af10f26df949157aee",
+    "independent-polynomial.json": "05c0db7cadb039e0ce001d213de0f3f64561cbdb60e8f7db0dfbbf660d57fff1",
+    "independent-frames.json": "56adcef33f541335768910b1283f21e15d9e6187a2dfa92c57424531a3123acc"
+  }
+}

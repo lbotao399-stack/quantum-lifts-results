@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "original_python_receipt_sha256": "d3a8a1b4f308d695b14d68ca1b5292041a06ff542ece8b74dfaefdfcdce9ba41",
+  "native_original_DP_receipt_sha256": "6c2ba99cdb23cb2e6513d164dcb229100b242518854d65169bf8da5a29a608f8",
+  "compared_original_receipt_keys": [
+    "all_direct_quantum_parents",
+    "all_orbit_weights_sha256",
+    "certificate_sha256",
+    "complete_first_coordinates",
+    "complete_terminal_primitive_words",
+    "complete_terminal_words",
+    "first_correction_coordinates",
+    "independence",
+    "independent_adjoint_checks",
+    "independent_algebra_sha256",
+    "independent_inverse_entries",
+    "independent_position_table_columns",
+    "negative_stabilizer_nonzero_query_parents",
+    "nonzero_query_parents",
+    "nonzero_source_coefficients",
+    "original_correction_entries",
+    "original_lower_relation_entries",
+    "scope",
+    "shared_mathematical_inputs",
+    "source_coefficients_sha256",
+    "source_orbits",
+    "status",
+    "third_coordinate",
+    "verifier_sha256"
+  ],
+  "excluded_original_receipt_keys": [
+    "wall_ns",
+    "stages"
+  ],
+  "identical_stage_names": [
+    "complete_position_table_controls",
+    "complete_independent_invariant_frame",
+    "all_independent_adjoint_columns",
+    "independent_quotient_functional",
+    "all_original_Pfaffian_correction_entries",
+    "all_original_Pfaffian_lower_relation_entries",
+    "all_independent_source_contractions",
+    "all_first_correction_coordinates",
+    "complete_independent_terminal_homotopy"
+  ],
+  "mismatch_count": 0,
+  "mismatches": [],
+  "native_additional_fields": [
+    "checker_without_compile_wall_ns",
+    "native_original_DP"
+  ],
+  "certificate_sha256": "6a2c7f15377efbd51122d9d3658dcb6f64b1eb677a937ccf47c53ea33c13199a"
+}

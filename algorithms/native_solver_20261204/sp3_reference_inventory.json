@@ -1,0 +1,99 @@
+{
+  "schema": "sp3-reference-inventory-v1",
+  "status": "Source inventory before formal timing; no fastest median claimed.",
+  "original_source_files": [
+    {
+      "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+      "path": "algorithms/fortuitous_duals_20261123/positive_sector/probe_stable.py",
+      "bytes": 3571,
+      "sha256": "7e7e74ea56da679dacc738a2f309f729c961303eaa5acb4ba873504a27a1e9a5"
+    },
+    {
+      "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+      "path": "algorithms/fortuitous_duals_20261123/positive_sector/build_native_frames.py",
+      "bytes": 3602,
+      "sha256": "a8bfd7e3dd430938b171b39d7f8135b556fc73d6e22f495b6bc1a6331e5283a3"
+    },
+    {
+      "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+      "path": "algorithms/fortuitous_duals_20261123/positive_sector/relation_image.py",
+      "bytes": 3053,
+      "sha256": "3d96be90326a81b6f89a0bf30e9a0cce8057e42a7a0e481e3e8286d40b73951b"
+    },
+    {
+      "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+      "path": "algorithms/fortuitous_duals_20261123/positive_sector/certify_rational_relations.py",
+      "bytes": 6018,
+      "sha256": "e5303f900f480459b2a46a9080db714be98d4f8fc9951598bd7b28005e88282a"
+    },
+    {
+      "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+      "path": "algorithms/fortuitous_duals_20261123/rank_persistence/sp4_outgoing_rank.py",
+      "bytes": 4090,
+      "sha256": "9241bfcd7e106615324f834c5d884fa7d973798b83c37e5964e082c9ba582180"
+    },
+    {
+      "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+      "path": "algorithms/fortuitous_duals_20261123/rank_persistence/lower_rank_scan.py",
+      "bytes": 3398,
+      "sha256": "2383af5657bd818f4a9fc59d2dc4a2a208e047b975e1cc33e6fc55ae33a220c0"
+    },
+    {
+      "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+      "path": "algorithms/fortuitous_duals_20261123/enumeration/sp3_intrinsic_dual.py",
+      "bytes": 9768,
+      "sha256": "407f4fa5feaa8528b31ecbab958d65e1b48e972c6ca9073d86ca485b6486f908"
+    },
+    {
+      "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+      "path": "algorithms/fortuitous_duals_20261123/transpose_detector/score_candidate.py",
+      "bytes": 2583,
+      "sha256": "606f3a26b8843ca616f5a0d5b026d6575bd9568c847e941de491ebaee2647b86"
+    }
+  ],
+  "complete_reference_adapters": [
+    {
+      "id": "positive-full-native",
+      "mode": "baseline",
+      "origin": "positive_sector/probe_stable.py constructs both full dense formal matrices; build_native_frames.py evaluates all centre and predecessor-image rows and the complete finite outgoing basis.",
+      "required_adapter": "Regenerate all frame and basis choices from group and charges; reconstruct the full relation space and candidate-free quotient/kernel/dual instead of reading archived omega, ranks or functionals. Include complete independent verifier."
+    },
+    {
+      "id": "rank-reduced-native",
+      "mode": "baseline-reduced",
+      "origin": "rank_persistence/lower_rank_scan.py and sp4_outgoing_rank.py already evaluate only generated formal differential image bases.",
+      "required_adapter": "Single requested rank>=3 only, never the original Sp1/Sp2 driver loop. Regenerate stable rows and rank selections, all three complete native spaces, finite identities, representatives and detectors from scratch; retain native2N matrix construction. Include complete independent verifier."
+    },
+    {
+      "id": "published-Sp4-uniform-quotient",
+      "domain": "N>=4 in the same native fixed weight",
+      "origin": "rank_persistence/sp4_outgoing_rank.py and the public uniform source-injectivity proof",
+      "required_adapter": "Regenerate the formal adjacent complex and fixed Sp4 outgoing witness and source injectivity before applying the exact block-embedding theorem. Do not load saved ranks or minors.",
+      "asymptotic_cost": "constant plus polynomial in log N, including complete quotient verification",
+      "panel_Sp3_applicability": "Not applicable at N=3; it is decisive against the proposed structural comparison on the larger-rank family."
+    }
+  ],
+  "original_variants_without_complete_panel_output": [
+    {
+      "id": "sp3_intrinsic_dual",
+      "reason": "Detector-only path consumes certified relation matrix and archived rational omega; its exact elimination is retained in candidate-free adapters but it is not by itself a complete panel solver."
+    },
+    {
+      "id": "transpose_detector",
+      "reason": "Scores supplied candidate coefficients; does not establish closure, finite-space completeness or produce a representative."
+    },
+    {
+      "id": "upstream_omega_actions_and_replay",
+      "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+      "reason": "Explicitly requires target.json/cycle.json and stored frame, minor and functional values; studies quantum actions and descendants rather than generating the complete unseeded classical quotient."
+    },
+    {
+      "id": "enumeration_20261122",
+      "commit": "715d185f85e9277c7cc7a54cec80e6bdb2a65544",
+      "reason": "Published replacement is for even labelled/distinct or fixed-content dihedral traces and the F4 catalogue; it expressly excludes arbitrary odd superletters and does not supply this complete solver."
+    }
+  ],
+  "comparison_rule": "Run every valid complete reference adapter three times cold with identical thread limits and include the same decisive verification; use the fastest valid original median. A slower new dense mode is not sufficient by itself.",
+  "structural_reference": "The original dense native Frame(group=Sp,N) allocates2N-by-2N matrices; its actual initial4N^2 entry writes give the lower bound used for the unbounded family. The new algorithm rebuilds completeSp5frames inside each run and verifies the full block embedding symbolically.",
+  "structural_assessment": "REJECTED for F-B08: old valid Sp4-uniform-quotient reference already has rank-independent cost. Extra full C10 tables cannot enlarge the required output to exclude it."
+}

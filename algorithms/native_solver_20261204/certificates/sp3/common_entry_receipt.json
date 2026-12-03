@@ -1,0 +1,53 @@
+{
+  "task": "Sp3-omega-full-quotient",
+  "group": "Sp3",
+  "charges": {
+    "theta": [
+      5,
+      0,
+      0
+    ],
+    "dotted": [
+      3,
+      3
+    ],
+    "length": 9,
+    "dotted_spin": 0,
+    "flavour_highest_weight": [
+      5,
+      0
+    ]
+  },
+  "requested_output": "complete-fortuity-quotient",
+  "mode": "optimized",
+  "workers": 1,
+  "passed": true,
+  "exit_code": 0,
+  "wall_ns": 411113808742,
+  "parent_cpu_ns": 5877415,
+  "completed_process_tree_child_cpu_seconds": 410.16466099999997,
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/native_solver_20261204/sp3.py",
+    "--rank",
+    "3",
+    "--weight",
+    "3",
+    "3",
+    "5",
+    "0",
+    "0",
+    "--length",
+    "9",
+    "--output",
+    "complete-fortuity-quotient",
+    "--mode",
+    "optimized",
+    "--workdir",
+    "/runs/panel-clean-sp3-v1/native"
+  ],
+  "registration_commit": "56ea74f238757e8cd3126c2ea1393026aebd4ec1",
+  "task_specific_answers_supplied": false,
+  "input_manifest_sha256": "3b42c74647591723e537c89edbb79d1bab07d3c2b13062fe57de39ee78c16e08"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "final_certificate_sha256": "8ce5df7edb776ab51aa9e4be7ed32d5599ee8c32bebd30a2b89049b7df5028e3",
+  "original_crosschecked_draft_sha256": "6a2c7f15377efbd51122d9d3658dcb6f64b1eb677a937ccf47c53ea33c13199a",
+  "compared_top_level_keys": [
+    "adjoint_checks",
+    "all_homogeneous_corrections_retained",
+    "contractions",
+    "correction_relations_sha256",
+    "dual",
+    "first_correction",
+    "group",
+    "level",
+    "lower_relations_sha256",
+    "native_correction_recipes",
+    "no_task_specific_answer_inputs",
+    "source_definition",
+    "task_id",
+    "terminal"
+  ],
+  "excluded_key": "code_snapshot",
+  "reason_for_exclusion": "The final entry selects and pins the fully validated original-DP native verifier; mathematical packet content is unchanged.",
+  "mismatch_count": 0,
+  "all_mathematical_payloads_identical": true
+}

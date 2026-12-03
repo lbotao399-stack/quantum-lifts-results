@@ -1,0 +1,28 @@
+{
+  "schema": "complete-native-solver-inputs-v1",
+  "registration_commit": "56ea74f238757e8cd3126c2ea1393026aebd4ec1",
+  "tasks": [
+    {
+      "id": "Sp3-omega-full-quotient",
+      "group": "Sp3",
+      "charges": {"theta": [5, 0, 0], "dotted": [3, 3], "length": 9, "dotted_spin": 0, "flavour_highest_weight": [5, 0]},
+      "requested_output": "complete-fortuity-quotient"
+    },
+    {
+      "id": "SU3-j30-primitive-generator",
+      "group": "SU3",
+      "charges": {"theta": [3, 0, 0], "dotted": [4, 4], "length": 7, "colour_conjugation": -1, "dotted_spin": 0, "flavour_highest_weight": [3, 0]},
+      "requested_output": "complete-primitive-generator"
+    },
+    {
+      "id": "SO11-j36-S6-d3",
+      "group": "SO11",
+      "charges": {
+        "source": {"theta": [3, 3, 3], "dotted": [3, 3], "length": 14, "dotted_spin": 0, "flavour_highest_weight": [0, 0]},
+        "target": {"theta": [0, 0, 0], "dotted": [6, 6], "length": 12, "dotted_spin": 0, "flavour_highest_weight": [0, 0]}
+      },
+      "requested_output": "complete-d3-certificate",
+      "mathematical_formula": "The normalized Pfaffian generating formula and tensor-natural reversal homotopy registered in so11-task-proposal.json; no expanded source, correction or answer is supplied."
+    }
+  ]
+}
