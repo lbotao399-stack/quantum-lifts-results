@@ -1,0 +1,43 @@
+{
+  "schema": "common-native-registration-v1",
+  "baseline_commit": "ae0b6e5dad68d84df171d93af43ca415e302dba2",
+  "registration_date": "2026-12-04",
+  "certificate_imports": [
+    {
+      "group": "SU(3)",
+      "path": "algorithms/su3_generator_20261124",
+      "scope": "The complete published length-six/seven/eight native source, differential, relation and primitive-generator certificate at level30. All required frame minors must be freshly reconstructed."
+    },
+    {
+      "group": "SO(11)",
+      "path": "algorithms/fortuitous_duals_20261123/so11",
+      "scope": "The complete scalar predecessor/terminal relation complex in highest weight(5,5,5), dimensions21 and17. No post-return sector completion is asserted."
+    },
+    {
+      "group": "G2",
+      "path": "algorithms/bmn_rank_certificates_20261117/g2_merged_product_evidence/s9.pkl",
+      "scope": "The complete endpoint cochain block at BMN spin9, highest weight(5,5,5), level30: all ten rational source recipes and every entry of the required ten-by-ten outgoing minor. No other source minor of the larger column is imported."
+    }
+  ],
+  "common_engine_tasks": {
+    "groups": ["SU3", "SO7", "G2"],
+    "theta": [2, 2, 2],
+    "dotted_degrees": [0, 0],
+    "level": 12,
+    "spin_range_inclusive": [0, 6],
+    "scope": "Every native length, letter content and fermion degree in this highest-weight column. A block with negative dimension or uncovered character multiplicity fails. These zero dotted degrees specify an actual native block; they are not a projection of a block with allowed derivative directions.",
+    "required_outputs": [
+      "Complete native cochain bases and all finite-colour relations",
+      "Exact classical maps and nilpotence",
+      "Exact cohomology dimensions and explicit cycles and full duals",
+      "Independent character dimension and exact coordinate checks"
+    ],
+    "allowed_group_variation": "Only the defining matrix realization, adjoint roots and invariant tensor input change; enumeration, raising equations, differential, finite relations, linear algebra and verification are common."
+  },
+  "claims_excluded": [
+    "New fortuitous family",
+    "New quantum differential",
+    "The entire G2 level30 column being reconstructed",
+    "A full physical inner product or renormalized operator comparison"
+  ]
+}
