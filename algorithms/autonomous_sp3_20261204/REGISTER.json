@@ -1,0 +1,20 @@
+{
+  "task": "Sp3-omega-full-quotient",
+  "scope": "Complete finite-rank fortuitous quotient in the native highest-weight full-jet block, with an autonomously extracted closed representative and exact detector.",
+  "registration_date": "2026-12-04",
+  "group": "Sp",
+  "rank": 3,
+  "defining_dimension": 6,
+  "native_weight": [3, 3, 5, 0, 0],
+  "native_weight_order": ["dotted plus", "dotted minus", "theta1", "theta2", "theta3"],
+  "length": 9,
+  "complete_adjacent_lengths": [8, 9, 10],
+  "level": 28,
+  "seed": 20261204,
+  "source_commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+  "runtime_commit": "082be7070d207e2cdecfd0a91b03d5e014fd303d",
+  "allowed_inputs": "Native generic algebra, complete trace enumeration, invariant characters and matrix evaluation code; numerical group and charge parameters. Only source code is materialized.",
+  "excluded_inputs": "All stored target/source vectors, cycle coefficients, dual coefficients, basis selections, frame samples, rank/minor data, rational identities and task answer files. In particular no target.json.gz, cycle.json.gz or omega_rational.json.gz is read.",
+  "exact_method": "Character-saturated finite frames, bounded-CRT identities, complete classical differential, autonomous kernel/finite-relation quotient and exact rational detector.",
+  "claims": "Known-sector autonomous reconstruction only; no new primitive family, quantum lift, measured speedup, Pro-budget result or B03 award by this one panel member."
+}

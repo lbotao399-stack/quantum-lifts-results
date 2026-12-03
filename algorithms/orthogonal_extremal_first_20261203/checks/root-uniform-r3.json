@@ -1,0 +1,581 @@
+{
+  "passed": true,
+  "domain": "r=3, every integer p>=6; native orthogonal defining trace",
+  "common_factor": "2^(p-6)/(p-6)!; an algebraic factor, not a source rescaling",
+  "polynomial_key": "power of (p-6), power of N",
+  "finite_p_samples_used": 0,
+  "complete_active_orientations": 19,
+  "zero_quantum_orientations": 3,
+  "groups": {
+    "three_scalars": {
+      "0,0": "-90",
+      "0,1": "45"
+    },
+    "three_scalars_two_ghosts": {
+      "0,0": "-270",
+      "1,0": "-135/2"
+    },
+    "five_scalars": {
+      "0,0": "-270"
+    }
+  },
+  "total": {
+    "0,0": "-630",
+    "0,1": "45",
+    "1,0": "-135/2"
+  },
+  "expanded_formula": "2^(p-6)/(p-6)! * (45*N - (135/2)*(p-6) - 630)",
+  "equivalent_original_formula": "45*2^(p-7)/(p-6)! * (2*N-3*p-10)",
+  "rows": [
+    {
+      "active": [
+        0,
+        1,
+        2
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 18,
+      "source_after_common_factor": {
+        "0": "-45/2"
+      },
+      "quantum_colour_polynomial": {
+        "0": "4",
+        "1": "-2"
+      },
+      "contribution": {
+        "0,0": "-90",
+        "0,1": "45"
+      }
+    },
+    {
+      "active": [
+        0,
+        1,
+        2,
+        4,
+        3
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 54,
+      "source_after_common_factor": {
+        "0": "135/2",
+        "1": "45/4"
+      },
+      "quantum_colour_polynomial": {
+        "0": "-1"
+      },
+      "contribution": {
+        "0,0": "-135/2",
+        "1,0": "-45/4"
+      }
+    },
+    {
+      "active": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 54,
+      "source_after_common_factor": {
+        "0": "-135/2",
+        "1": "-45/4"
+      },
+      "quantum_colour_polynomial": {
+        "0": "1"
+      },
+      "contribution": {
+        "0,0": "-135/2",
+        "1,0": "-45/4"
+      }
+    },
+    {
+      "active": [
+        0,
+        1,
+        4,
+        2,
+        3
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 24,
+      "source_after_common_factor": {
+        "0": "-45/2"
+      },
+      "quantum_colour_polynomial": {
+        "0": "-1"
+      },
+      "contribution": {
+        "0,0": "45/2"
+      }
+    },
+    {
+      "active": [
+        0,
+        1,
+        4,
+        3,
+        2
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 54,
+      "source_after_common_factor": {
+        "0": "135/2",
+        "1": "45/4"
+      },
+      "quantum_colour_polynomial": {
+        "0": "-1"
+      },
+      "contribution": {
+        "0,0": "-135/2",
+        "1,0": "-45/4"
+      }
+    },
+    {
+      "active": [
+        0,
+        1,
+        3,
+        2,
+        4
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 24,
+      "source_after_common_factor": {
+        "0": "45/2"
+      },
+      "quantum_colour_polynomial": {
+        "0": "1"
+      },
+      "contribution": {
+        "0,0": "45/2"
+      }
+    },
+    {
+      "active": [
+        0,
+        1,
+        3,
+        4,
+        2
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 54,
+      "source_after_common_factor": {
+        "0": "-135/2",
+        "1": "-45/4"
+      },
+      "quantum_colour_polynomial": {
+        "0": "1"
+      },
+      "contribution": {
+        "0,0": "-135/2",
+        "1,0": "-45/4"
+      }
+    },
+    {
+      "active": [
+        0,
+        2,
+        1,
+        4,
+        3
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 54,
+      "source_after_common_factor": {
+        "0": "-135/2",
+        "1": "-45/4"
+      },
+      "quantum_colour_polynomial": {
+        "0": "1"
+      },
+      "contribution": {
+        "0,0": "-135/2",
+        "1,0": "-45/4"
+      }
+    },
+    {
+      "active": [
+        0,
+        2,
+        1,
+        3,
+        4
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 54,
+      "source_after_common_factor": {
+        "0": "135/2",
+        "1": "45/4"
+      },
+      "quantum_colour_polynomial": {
+        "0": "-1"
+      },
+      "contribution": {
+        "0,0": "-135/2",
+        "1,0": "-45/4"
+      }
+    },
+    {
+      "active": [
+        0,
+        2,
+        4,
+        1,
+        3
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 24,
+      "source_after_common_factor": {
+        "0": "45/2"
+      },
+      "quantum_colour_polynomial": {
+        "0": "1"
+      },
+      "contribution": {
+        "0,0": "45/2"
+      }
+    },
+    {
+      "active": [
+        0,
+        2,
+        3,
+        1,
+        4
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 24,
+      "source_after_common_factor": {
+        "0": "-45/2"
+      },
+      "quantum_colour_polynomial": {
+        "0": "-1"
+      },
+      "contribution": {
+        "0,0": "45/2"
+      }
+    },
+    {
+      "active": [
+        0,
+        4,
+        1,
+        2,
+        3
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 24,
+      "source_after_common_factor": {
+        "0": "-45/2"
+      },
+      "quantum_colour_polynomial": {
+        "0": "-1"
+      },
+      "contribution": {
+        "0,0": "45/2"
+      }
+    },
+    {
+      "active": [
+        0,
+        4,
+        2,
+        1,
+        3
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "marker_occupancy_terms": 24,
+      "source_after_common_factor": {
+        "0": "45/2"
+      },
+      "quantum_colour_polynomial": {
+        "0": "1"
+      },
+      "contribution": {
+        "0,0": "45/2"
+      }
+    },
+    {
+      "active": [
+        0,
+        0,
+        0,
+        1,
+        2
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "marker_occupancy_terms": 18,
+      "source_after_common_factor": {
+        "0": "45"
+      },
+      "quantum_colour_polynomial": {
+        "0": "-2"
+      },
+      "contribution": {
+        "0,0": "-90"
+      }
+    },
+    {
+      "active": [
+        0,
+        0,
+        1,
+        0,
+        2
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "marker_occupancy_terms": 18,
+      "source_after_common_factor": {
+        "0": "-45"
+      },
+      "quantum_colour_polynomial": {},
+      "contribution": {}
+    },
+    {
+      "active": [
+        0,
+        1,
+        1,
+        1,
+        2
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "marker_occupancy_terms": 18,
+      "source_after_common_factor": {
+        "0": "45"
+      },
+      "quantum_colour_polynomial": {
+        "0": "-2"
+      },
+      "contribution": {
+        "0,0": "-90"
+      }
+    },
+    {
+      "active": [
+        0,
+        1,
+        1,
+        2,
+        1
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "marker_occupancy_terms": 18,
+      "source_after_common_factor": {
+        "0": "-45"
+      },
+      "quantum_colour_polynomial": {},
+      "contribution": {}
+    },
+    {
+      "active": [
+        0,
+        1,
+        2,
+        2,
+        2
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "marker_occupancy_terms": 18,
+      "source_after_common_factor": {
+        "0": "45"
+      },
+      "quantum_colour_polynomial": {
+        "0": "-2"
+      },
+      "contribution": {
+        "0,0": "-90"
+      }
+    },
+    {
+      "active": [
+        0,
+        2,
+        1,
+        2,
+        2
+      ],
+      "pairs": [
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "marker_occupancy_terms": 18,
+      "source_after_common_factor": {
+        "0": "-45"
+      },
+      "quantum_colour_polynomial": {},
+      "contribution": {}
+    }
+  ],
+  "coefficient_inputs_sha256": "96f13b304ca82249064205e35f01430fb5e931be46842fdadd74de5462b6246a",
+  "review_code_sha256": "c710b486c5ab86139250e85f617f391842716e79616ae9d206b61a2ab1fa837a",
+  "scope": "Exact unbounded coefficient identity. Cohomological nonzero/zero statements additionally require the complete-target proof and the full SO14 image certificate."
+}

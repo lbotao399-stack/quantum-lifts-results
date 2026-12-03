@@ -1,0 +1,21 @@
+{
+  "registered_before_execution": true,
+  "principal_gate": "L-C09",
+  "claim": "One common native classical engine, with only gauge realization and invariant/root data changed, on SU3, SO7 and G2.",
+  "groups": ["SU3", "SO7", "G2"],
+  "complete_tasks": [
+    {"theta_degrees": [1, 1, 1], "dotted_degrees": [0, 0], "all_lengths": [1, 2, 3]},
+    {"theta_degrees": [0, 0, 0], "dotted_degrees": [1, 1], "all_lengths": [1, 2]}
+  ],
+  "required_outputs": [
+    "All admissible native letters and all contents in both complete charge blocks.",
+    "Independent exact Weyl-character invariant dimensions and complete trace bases with exact finite-representation relations.",
+    "Every native Q0 matrix, full kernels/images/cohomology dimensions and explicit exact representatives.",
+    "Lie closure, complete adjoint root weights, invariant-tensor covariance, classical nilpotence and an independent native-word comparison.",
+    "The same engine code for every group; no group-specific sector solver or expected-answer table."
+  ],
+  "native_conventions": "Repository Taylor letters (a,b,S), with the existing Q_letter formula and defining matrix traces; no letter or differential rescaling.",
+  "quantum_extension": "Not part of the initial C09 claim. A G2 Q1 coefficient will not be assigned without an existing pinned invariant-form normalization.",
+  "scope_limits": "These are small complete nontrivial native blocks, not a full-level census, new fortuitous discovery or physical loop claim. Unsupported higher-degree invariant spaces must fail the character-completeness check.",
+  "prerequisite": "The unified L-C03 certificate-format gate must be completed before L-C09 is scored."
+}
