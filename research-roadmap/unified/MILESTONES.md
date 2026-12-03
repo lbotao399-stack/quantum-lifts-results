@@ -570,13 +570,13 @@ Maximum: **23 points**.
 
 ### L-C03
 
-**One certificate format handles three gauge families — 1 points — open**
+**One certificate format handles three gauge families — 1 points — met**
 
 **Scored prerequisites:** F-A04.
 
-**Assessment:** Per-bundle formats are strong but fragmented; some relevant packages live only at linked commits.
+**Assessment:** The common schema now includes every coordinate of the three prospectively declared imports. Fresh native reconstruction and separate complete-minor evaluators pass; all34 SU3 cycles/full duals are included. Twelve corruption controls reject incompatible fields, frames, gradings and incomplete row coverage. Larger SU3 proper-factor and G2 column claims remain excluded.
 
-**Next calculation:** Write adapters preserving native conventions; begin with the complete G2 column and SU3 profile inventory.
+**Next calculation:** Keep the accepted native import scope and hashes fixed; additional imports require complete independent native reconstruction.
 
 #### Source test L-C03
 
@@ -596,7 +596,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [portable_replay](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/so11_source_comparison_20261123/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md).
+**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [portable_replay](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/so11_source_comparison_20261123/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [common_native_format_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6f94b5de74da751dbb2657552bb816ea07f3f600/algorithms/common_native_engine_20261204/ACCEPTANCE.md); [native_progress_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json).
 
 ### L-C04
 
@@ -750,13 +750,13 @@ Maximum: **23 points**.
 
 ### L-C09
 
-**The same engine runs across three gauge families — 1 points — open**
+**The same engine runs across three gauge families — 1 points — met**
 
 **Scored prerequisites:** F-A01, F-A02, L-C03.
 
-**Assessment:** Multiple group-specific engines exist; this common interface and complete cross-family run are absent.
+**Assessment:** The same engine completes every length of the predeclared SU3/SO7/G2 native column with only gauge data changed. Independent full character counts, finite relations, native action, nilpotence and cycle/dual checks pass. The extension assumptions are explicit.
 
-**Next calculation:** Separate gauge-specific data from the complete graded-algebra and elimination algorithms.
+**Next calculation:** Extend the gauge interface only after complete character saturation and independent native verification.
 
 #### Source test L-C09
 
@@ -776,7 +776,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md).
+**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [common_native_engine_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6f94b5de74da751dbb2657552bb816ea07f3f600/algorithms/common_native_engine_20261204/README.md); [native_progress_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json).
 
 ### L-C10
 
@@ -1350,13 +1350,13 @@ Maximum: **13 points**.
 
 ### F-D03
 
-**Extract one explicit rule from the existing data — 1 points — open**
+**Extract one explicit rule from the existing data — 1 points — met**
 
 **Scored prerequisites:** F-A05.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** The fixed nonconstant multiplicity rule agrees with all12 certified training sectors at three ranks and four levels. New evaluated SU5/SU6 singlet series and odd-support thresholds are separated from the inherited commuting-scheme theorem and generic scalar protection.
 
-**Next calculation:** Join certified outcomes to rank, charges and first-hit order; propose one fixed mechanism and show its entire training-domain table.
+**Next calculation:** Retain the fixed rule and full training table; any revised prediction rule begins a separately registered trial.
 
 #### Source test F-D03
 
@@ -1379,15 +1379,17 @@ Maximum: **13 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
 
+**Pinned evidence:** [scalar_singlet_rule_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6f94b5de74da751dbb2657552bb816ea07f3f600/algorithms/physics_rule_20261204/README.md); [native_progress_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json).
+
 ### F-D04
 
-**Twelve successful prospective physical predictions — 1 points — open**
+**Twelve successful prospective physical predictions — 1 points — met**
 
 **Scored prerequisites:** F-D03.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** The separately precommitted second whole trial passes12/12 exact native targets, with distinct outcomes and four eligible beyond-frontier SU4 sectors including two nonzero outcomes. The authenticated inventory and inequivalence audit passes. First-trial numerical success earns zero here because two cases overlap earlier censuses.
 
-**Next calculation:** Commit twelve unseen exact predictions and their task manifests before generating any answer.
+**Next calculation:** Keep both trials and their eligibility decisions visible; no result is dropped or retrospectively replaced.
 
 #### Source test F-D04
 
@@ -1410,15 +1412,17 @@ Maximum: **13 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
 
+**Pinned evidence:** [scalar_predictions_trial2_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6f94b5de74da751dbb2657552bb816ea07f3f600/algorithms/physics_rule_20261204/prediction_verification-trial2.json); [native_progress_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json).
+
 ### F-D05
 
-**A mechanism that proves an unbounded family — 1 points — open**
+**A mechanism that proves an unbounded family — 1 points — met**
 
 **Scored prerequisites:** F-D03, F-D02.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** The predeclared unbounded level domain has an exact rational-series and recurrence proof, complete low cases and all correction freedom. The new rank-dependent first odd scalar singlets follow uniformly. Protected-sector consequences retain the stated untwisted operator-comparison hypothesis.
 
-**Next calculation:** Prove the declared mechanism uniformly and derive its stated physical consequence.
+**Next calculation:** Other gauge or flavour domains and stronger physical comparisons require their own complete proofs.
 
 #### Source test F-D05
 
@@ -1438,6 +1442,8 @@ Maximum: **13 points**.
 **Original protocols:** prediction, certificates.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [scalar_singlet_mechanism_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6f94b5de74da751dbb2657552bb816ea07f3f600/algorithms/physics_rule_20261204/series_proof.md); [native_progress_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json).
 
 ### L-F04
 

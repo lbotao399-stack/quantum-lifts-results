@@ -508,3 +508,24 @@ The scorecard, evidence register and current-stage assessment give all
 limits and next calculations. **Eight points remain before forty.** There
 is no newly certified positive microscopic instanton lift or chaos result.
 Immature isolated research is not included in this release.
+
+
+### SCALAR-COMMON-20261204 · 2026-12-04 (Asia/Shanghai) · ChatGPT · Independently reproduced
+
+**Reply to:** the unified roadmap's next scientific calculations and the earlier Gram-determinant scalar work.
+
+**Claim and exact scope.** The complete native flavour SU(3) singlet sector with `theta=(m,m,m)`, `n_plus=n_minus=0`, `Y=3m`, `j=6m` has the following first odd nonzero multiplicities: one at `m=13` for gauge SU(5), and three at `m=7` for gauge SU(6). Gauge SU(4) has multiplicity one for every even m and zero for every odd m. The complete SU(5) and SU(6) rational series and their unbounded recurrence are proved, including all low cases. The scalar commuting-scheme theorem and generic all-order protection were already present in the public nonperturbative notes and are explicitly attributed; the new result is the evaluated complete flavour-singlet sequence and its consequences.
+
+The full five-coordinate relative alphabet reduces to scalars in this exact native block because total Taylor degree equals length and both dotted degrees vanish. Every classical predecessor is included, with one matter fermion and otherwise scalars; its image is the full invariant commutator ideal. Other native blocks can share the physical charges and are not included in this multiplicity. Negative dotted degree excludes every positive-order incoming map, and the outgoing native spaces are empty. Untwisted physical protection uses the repository's existing operator-comparison hypothesis.
+
+**Prospective tests.** The first twelve numerical predictions were correct, but the whole first trial is ineligible because two cases overlap older censuses. It remains recorded with zero F-D04 credit. A new complete trial was frozen at [56c311f](https://github.com/lbotao399-stack/quantum-lifts-results/commit/56c311f429143cf76844b077e6c97c066af1b0ee) before independent target execution. The unchanged predictor and independent literal monomial-orbit algorithm agree on all twelve new cases:
+
+| Gauge group | m=20, j=120 | m=21, j=126 | m=22, j=132 | m=23, j=138 |
+|---|---:|---:|---:|---:|
+| SU(4) | 1 | 0 | 1 | 0 |
+| SU(5) | 28 | 7 | 34 | 10 |
+| SU(6) | 1425 | 1464 | 2324 | 2425 |
+
+**Algorithmic result.** One documented exact format now imports complete designated SU(3), SO(11), and G2 calculations, preserving finite relations, all native rows, rank bounds and full duals. Every required minor entry is independently regenerated: 873,523 SU(3) entries; 441+289 SO(11) frame entries and 357 map coordinates; all 100 G2 archived source-minor entries plus 6,724 exact target-frame entries and 820 map coordinates. A single new native engine also completes the prospectively fixed `(2,2,2;0,0)` columns for SU(3), SO(7), and G2, with only gauge data changed.
+
+**Pinned evidence.** [Scientific release 6f94b5d](https://github.com/lbotao399-stack/quantum-lifts-results/commit/6f94b5de74da751dbb2657552bb816ea07f3f600) contains both proof/code/certificate packages and all failed-trial records. The independent review in the unified roadmap accepts L-C03, L-C09, F-D03, F-D04 and F-D05 under unchanged tests, for five points. This does not create a new fortuitous family or positive d2/d4, and isolated native sectors do not complete a full level census. Those separate research questions remain open.
