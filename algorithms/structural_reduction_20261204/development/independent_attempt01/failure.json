@@ -1,0 +1,24 @@
+{
+  "status": "terminated_without_acceptance",
+  "exit_code": 137,
+  "last_reported_complete_source_contractions": 1280,
+  "required_source_contractions": 2537,
+  "completed_stages": [
+    "complete_scalar_source",
+    "complete_inverse_controls",
+    "complete_invariant_frame",
+    "all_adjoint_columns",
+    "all_56_original_log_relation_rows",
+    "all_25221_direct_Q1_parents"
+  ],
+  "termination_cause": "Exit137 was observed. External termination cause was not independently identified. Unbounded inherited polynomial caches motivated the next bounded-storage implementation.",
+  "mathematical_result_claim": false,
+  "source_sha256": {
+    "verify.py": "969cac66563c27697ed2f3b87f59c26204ee508bb4e21edd169a8b3722b7ee37",
+    "raw_backend.py": "d1ef883d39de445ece68c9f5750c6b427ece2991347116fbbcf6385f0cc013f8",
+    "raw_pfaffian.cpp": "fe202420d9ac93eaf35c61de8aab3ba7219bcf7a3ea15fbb50a774e596605b81",
+    "bootstrap.py": "a46933acf5e7795adc44069e79ae6f71c52b86db732ba2440131a4cf99122e8b",
+    "authenticate.py": "e610ac5bc8f4b1ca6b77e5e87bbf3e80174ce1089f635186509fd93abf1bc903"
+  },
+  "constructed_packet_sha256": "32b131980fe2417eded5f5c3a0350973d9ab239b0f12c9292c425f5a208334ba"
+}

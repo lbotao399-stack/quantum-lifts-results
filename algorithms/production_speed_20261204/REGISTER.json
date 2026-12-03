@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "purpose": "Prospective L-C06 production speed attempt; no point is awarded by registration.",
+  "gate": "L-C06",
+  "baseline_commit": "8ac5769be648107b95f1fa5c2628c31fe35c6bd1",
+  "status": "Family/task registration before optimization or performance trials. Exact final implementations, machine affinity, comparison extractor, and verifier will be sealed before acceptance trials.",
+  "tasks": [
+    {
+      "id": "Sp3-omega-full-quotient",
+      "group": "Sp(3)",
+      "native_charges": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ],
+      "charge_order": [
+        "dotted_plus",
+        "dotted_minus",
+        "theta1",
+        "theta2",
+        "theta3"
+      ],
+      "lengths": [
+        8,
+        9,
+        10
+      ],
+      "level": 28,
+      "baseline_command": "python -B algorithms/autonomous_sp3_20261204/run.py --repo REPO --work EMPTY_WORK --group Sp3 --charges [3,3,5,0,0] --output fortuitous_quotient",
+      "complete_output": "All stable/finite bases, incoming/outgoing maps, all finite relations, full classical and fortuitous quotient, autonomously extracted rational representative and detector, exact rank and zero certificates, and independent decisive verification. Native recipes and complete construction boundary are unchanged."
+    },
+    {
+      "id": "SO11-j36-S6-d3",
+      "group": "SO(11)",
+      "native_target_charges": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "native_source_charges": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "native_source_length": 14,
+      "level": 36,
+      "baseline_command": "python -B algorithms/orthogonal_extremal_first_20261203/so11_task.py --work EMPTY_WORK --sources REPO",
+      "complete_output": "All seven current stages, including complete directly generated first image, source construction, all correction/finite-relation and homogeneous ambiguity checks, exact normalized d3 certificate, full terminal result, established whole-chain singlet prescription and verification. No probe-only first image."
+    }
+  ],
+  "mathematical_equality": {
+    "output_hashes": "BASELINE_HASHES.json pins every existing complete mathematical artifact. All scientific coefficients, complete bases, relation spans, equations, ranks and complete-image conclusions remain required.",
+    "canonical_comparison": "Strip only run timings, absolute paths and code-provenance hashes. A changed complete representation requires an exact native equivalence certificate in both directions; equality of summary ranks or selected pairings is insufficient. If a smaller universal certificate replaces enumeration, its proof must cover every old mathematical output.",
+    "construction_boundary": "Fresh empty task directory and new process; regenerate task-dependent basis, frames, relations, maps, representatives, duals, compiler products and verification. No historical scientific answer file may be read by either solver. Reference outputs may be read only afterward by the separate comparison process, whose cost is included equally.",
+    "multiple_representatives": "The new public Sp3 solver returns a different exact representative. Neither representative is privileged. Complete native changes of basis and relation/boundary equivalence must establish the same full scientific output."
+  },
+  "baseline_audit": {
+    "required": "Audit every existing valid complete constructor at the baseline; use the best reproducible pinned implementation separately for each task, and preserve exclusions with exact scope. No deliberately slow reference, unmeasured timeout, partial kernel or answer replay qualifies.",
+    "current_candidates": [
+      "autonomous_sp3_20261204/run.py complete cold construction",
+      "orthogonal_extremal_first_20261203/so11_task.py complete seven-stage cold construction",
+      "native_solver_20261204/solver.py Sp3 optimized, baseline, and baseline-reduced modes",
+      "native_solver_20261204/solver.py SO11 complete optimized and baseline modes; retain all independent checks"
+    ],
+    "other_public_routes": "Prior Sp3 relation/cycle verifiers use supplied scientific certificates and do not autonomously construct this full quotient; partial SO11 raw/probe-only or incomplete stage coordinators are not equivalent complete constructors. Any discovered alternative that meets the full input/output contract must be timed and compared.",
+    "included_inventories": [
+      "algorithms/native_solver_20261204/sp3_reference_inventory.json",
+      "algorithms/native_solver_20261204/so11_reference_inventory.json"
+    ]
+  },
+  "trials": {
+    "pairs_per_task": 5,
+    "fresh_process": true,
+    "order": "AB, BA, AB, BA, AB; A=reference B=new. Both implementations run serially within each task on the same pinned CPU affinity.",
+    "total_cpu": "Total user plus system CPU of the complete process tree, including construction, compilation, all solving, certificate production, independent verification and exact comparison. Record integer nanoseconds where available and original OS accounting precision.",
+    "success": "For BOTH production tasks median(new total CPU)*10 <= median(best reference total CPU), with whole-process peak resident memory not increasing. All exact outputs and every required certificate must pass.",
+    "memory": "Record simultaneous whole-tree RSS with high-frequency process-tree sampling, plus self/child OS high-water receipts and audited concurrency. Do not treat sampled maxima as exact upper bounds. A rigorous within-run upper bound from the actual execution topology may certify new peak <= an observed reference lower bound; report it as a bound, not as a measured aggregate peak. Never add historical unrelated-run maxima. If neither complete accounting nor a valid bound is available, no performance point.",
+    "resources": "Same hardware and fixed four logical CPUs, OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1; no remote solver/cluster/GPU and no run-specific task data cache. Record machine, source hashes, environment versions and all attempts.",
+    "development": "Development/profiling runs are separately labelled and cannot count toward the five acceptance pairs. Freeze final implementations and complete comparison/verifier before the five pairs."
+  },
+  "planned_generic_optimizations": [
+    "Shared trace-prefix and exterior-product evaluation with exact arithmetic and the same complete frames",
+    "Reduced copying and sparse exact contractions; preserve every native cochain and homogeneous direction",
+    "Proved complete active-core representation for the SO11 task, if its separate structural attempt succeeds"
+  ],
+  "exclusions": [
+    "No scoring-policy edits",
+    "No new SU2/Sp1/SO3 scan",
+    "No quarantined HIGHLY_INNOVATIVE/private inputs",
+    "No claim of F-B04 or F-B05 from a two-task test",
+    "No L-C06 claim if either complete task or either ratio/memory test fails"
+  ],
+  "concurrent_reference_update": {
+    "previous_unmerged_registration_commit": "212556df54a11f9b96a006721865e631a7b98a3c",
+    "reason": "Main concurrently added an independently constructed complete native solver panel before optimization. Preserve the same tasks and add every newly public valid reference.",
+    "development_before_update": "One cProfile run of the unchanged prior Sp3 build was started solely to identify its bottleneck; no optimization or acceptance trial was run."
+  }
+}
