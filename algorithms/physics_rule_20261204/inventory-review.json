@@ -1,0 +1,268 @@
+{
+  "passed_inventory_exclusion_review": true,
+  "score_awarded_by_this_receipt": 0,
+  "frozen_scientific_baseline_commit": "ae0b6e5dad68d84df171d93af43ca415e302dba2",
+  "trial2_registration_commit": "56c311f429143cf76844b077e6c97c066af1b0ee",
+  "trial2_registration_sha256": "106327097e25f7a695239d6a3153df29071949aba7c3814bce81326e384f9635",
+  "inventory_baseline_commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+  "frozen_inventory_document_occurrences": 764,
+  "distinct_archived_public_contents_reviewed_for_literal_target_tuples": 255,
+  "canonical_semantic_claims": 247,
+  "indexed_finite_native_inputs": 552,
+  "indexed_quantified_domains": 247,
+  "all_recursive_native_weight_occurrences_checked": 49901,
+  "exact_target_tuple_matches_including_adjacent_and_correction_slots": [],
+  "literal_target_triple_matches": [],
+  "semantic_scope_exclusions": [
+    {
+      "claim_id": "historical-frontier-su4",
+      "group": "SU(4)",
+      "reviewed_scope": {
+        "completeness": "stated complete block",
+        "description": "Supplement, sec-E-SU-frontier; this is a dated claimed frontier, not the new level-36 coverage denominator.",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "decision": "Complete full-jet census ends at j=28; the separately recorded BMN census reaches j=30. Neither contains j=120,126,132,138.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "historical-frontier-su5",
+      "group": "SU(5)",
+      "reviewed_scope": {
+        "completeness": "stated complete block",
+        "description": "Supplement, sec-E-SU-frontier; this is a dated claimed frontier, not the new level-36 coverage denominator.",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "decision": "Complete census ends at j=28 with partial j=29,30; the new four levels lie outside all these windows.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "historical-frontier-su6",
+      "group": "SU(6)",
+      "reviewed_scope": {
+        "completeness": "stated complete block",
+        "description": "Supplement, sec-E-SU-frontier; this is a dated claimed frontier, not the new level-36 coverage denominator.",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "decision": "Complete census ends at j=30 with a partial j=31; the new four levels lie outside all these windows.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-status-md",
+      "group": "SU(4)",
+      "reviewed_scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "November12partial computation snapshot. The November18BMN/SU3paragraphs are joined to their detailed packets. A historical job state does not assert that a job is running now.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "decision": "The historical unfinished SU4 calculations concern j=28,29,30; no high-charge target answer is supplied.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "STATUS.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/STATUS.md"
+        },
+        {
+          "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+          "kind": "git",
+          "path": "STATUS.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/STATUS.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "np-index-n4-scalar-detector",
+      "group": "SU(N)",
+      "reviewed_scope": {
+        "completeness": "Exactly the stated quantified theorem and hypotheses; no extension to all nonscalar classes.",
+        "description": "Gauge-invariant pure-scalar quotient of three commuting traceless matrices",
+        "physical_identification": "As explicitly stated in the source claim, including its conditions."
+      },
+      "decision": "The native scalar quotient, scheme-level Cartan identification and protection are old inputs. This theorem does not evaluate the complete rectangular SU3-singlet multiplicities or their first odd thresholds.",
+      "immutable_references": [
+        {
+          "anchor": "np-fc53eb8790b564e6-1",
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/research/22-n4-sym.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/research/22-n4-sym.md#np-fc53eb8790b564e6-1"
+        },
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/sources/notes/duality_nonpert/n4_nonpert_constraints.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/sources/notes/duality_nonpert/n4_nonpert_constraints.md"
+        },
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/sources/LITERATURE.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/sources/LITERATURE.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "np-index-n4-total-descendants",
+      "group": "SU(N)",
+      "reviewed_scope": {
+        "completeness": "Exactly the stated quantified theorem and hypotheses; no extension to all nonscalar classes.",
+        "description": "Total holomorphic derivatives of one-complex-scalar half-BPS primaries of degree p\u22652",
+        "physical_identification": "As explicitly stated in the source claim, including its conditions."
+      },
+      "decision": "Counts one-complex-scalar half-BPS primaries and their total translations. These are not the complete three-flavour rectangular singlet spaces. Translations do not identify the twelve n_plus=n_minus=0 scalar sectors.",
+      "immutable_references": [
+        {
+          "anchor": "n4-descendant-detector",
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/research/22-n4-sym.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/research/22-n4-sym.md#n4-descendant-detector"
+        },
+        {
+          "anchor": "np-fc53eb8790b564e6-1",
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/research/22-n4-sym.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/research/22-n4-sym.md#np-fc53eb8790b564e6-1"
+        },
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/checks/translation_jets.py",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/checks/translation_jets.py"
+        },
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/sources/LITERATURE.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/sources/LITERATURE.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-unitary-readme-md",
+      "group": "SU(N), every integer N>=2",
+      "reviewed_scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "The entire theta1-saturated family at every unitary rank, plus exact rational trace/transpose character formula and finite controls. This is an invariant-family theorem, not a complete census of neighboring theta1-deficit1 sources.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "decision": "Its quantified family has Y=theta1. The registered scalar family has Y=3m and theta1=m with m>=1, so none of the twelve sectors belongs to that old family.",
+      "immutable_references": [
+        {
+          "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/unitary/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/unitary/README.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-notes-gram-determinants-commuting-schemes-tex",
+      "group": "Every simple gauge Lie algebra over characteristic zero",
+      "reviewed_scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Theorem Gram component, natural Cartan restriction, all N4super-commuting consequences, exact low-degree examples and supporting invariant-theory counterexamples. External CDSW and super Schur-Weyl results remain explicitly attributed prerequisites.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "decision": "The Gram theorem treats total degree 2d and shape (2 repeated d times); its pure three-flavour scalar component is m=2. It does not give the general rectangular multiplicity series at m>=20.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "notes/Gram_determinants_commuting_schemes.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/notes/Gram_determinants_commuting_schemes.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-readme-md",
+      "group": [
+        "SU(N),2<=N<=15",
+        "SO(2N+1),1<=N<=5",
+        "Sp(N),1<=N<=5",
+        "G2"
+      ],
+      "reviewed_scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Every undeformed-N4 root table row, Notes assertion and campaign paragraph. The shared SU4 physical charges and its derivative-free summands are distinguished exactly.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "decision": "The SU4 BMN census through30 invalidates the m=5 case in trial1. It supplies no full scalar answer at the four new levels.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/README.md"
+        },
+        {
+          "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+          "kind": "git",
+          "path": "README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-supplement-supplement-tex",
+      "group": [
+        "SU(2)",
+        "SU(3)",
+        "SU(4)",
+        "SU(N),5<=N<=15",
+        "SO(2N+1)",
+        "Sp(N)",
+        "G2",
+        "all simple Lie algebras for the Gram theorem"
+      ],
+      "reviewed_scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Complete undeformed-N4 content in Sections S1-S5, the explicit N4point controls inside S6, and Sections S8.2-S8.3; all original rows are preserved and linked. The current canonical status supersedes dated campaign statements.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "decision": "The general census algorithm is reusable input, not precomputed target data. Its finite tables and linked canonical census records do not reach the new levels for SU4/5/6.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ]
+    }
+  ],
+  "trial1_status": "Retained: all12 exact results agree, but D04 credit is zero because SU4 m=5 and SU6 m=5 were inside historical computed census windows.",
+  "prospective_boundary": "Rule calculations are forecasts. The independent native monomial-orbit target calculation for these12 sectors is permitted only after the recorded trial2 registration; this audit performs no such target calculation.",
+  "equivalence_review": "Gauge-algebra ranks3,4,5 differ. Within a rank the four total scalar degrees60,63,66,69 and physical levels120,126,132,138 differ; field relabeling preserves them and total translations add dotted degree. No established symmetry/descendant identification transports one complete scalar multiplicity to another.",
+  "novelty_limit": "New relative to the frozen public project inventory and declared participant provenance. No external-literature priority claim and no assertion about private calculations elsewhere.",
+  "input_sha256": {
+    "claims.json": "ac0b371203325cc6a6ef53eb184b0d6c0272b79a05aa039ccfc98d8bc5de29b4",
+    "advertised-native-inputs.json": "3fac5429a4604e8ad99ed7c64236005908315104efcd9fd84b5e3edb21367e46",
+    "inventory/manifest.json": "294242e04a3e298c958e4aca6baff6748e82a9362a76b83174284b60cb1244c3",
+    "inventory/public_sources.json.gz": "0443ebe0967b39dd856c69a591a3fa9df9258673ed604485c9cb2c8754d4eb6d"
+  },
+  "script_sha256": "020659052ff2cb7fec53b404a9367a4219bed9c13428a56b4d4b9c3d69530686"
+}

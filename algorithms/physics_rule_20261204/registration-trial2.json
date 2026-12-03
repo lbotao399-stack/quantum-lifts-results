@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "task": "Complete scalar flavour-singlet multiplicities and formal all-order survival",
+  "assessment_date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "registration_kind": "Second complete prospective twelve-sector trial; unchanged predictor; publish before any independent target computation",
+  "frozen_baseline_commit": "ae0b6e5dad68d84df171d93af43ca415e302dba2",
+  "scientific_points_at_registration": 0,
+  "unbounded_domain_fixed_before_proof": {
+    "groups": [
+      "SU(4)",
+      "SU(5)",
+      "SU(6)"
+    ],
+    "equal_flavour_charge": "every integer m>=1",
+    "native_theta": [
+      "m",
+      "m",
+      "m"
+    ],
+    "native_n_plus": 0,
+    "native_n_minus": 0,
+    "native_length": "Y=3m",
+    "native_level": "j=6m",
+    "representation": "complete SU(3) flavour singlet"
+  },
+  "rule": {
+    "SU(4)": "1 for even m, 0 for odd m",
+    "SU(5)": "For even m, coefficient of t^m in 1/((1-t^2)(1-t^3)(1-t^4)(1-t^5)); for odd m, coefficient of t^(m-10) in the same series, with negative coefficients interpreted as zero.",
+    "SU(6)": "Sum over cycle partitions mu of 6 of det(h_(m-i+j)(mu)) for i,j=1,2,3, divided by z_mu. Here h_r(mu) is the coefficient of t^r in (1-t)/product_(l in mu)(1-t^l), h_0=1, and h_r=0 for r<0; z_mu=product_l l^(multiplicity_l)*multiplicity_l!.",
+    "survival": "The complete formal all-order survivor multiplicity equals the stated classical multiplicity in this exact native sector.",
+    "SU(6)_unbounded_consequence": "The full sequence is a quasipolynomial of period dividing 60 and degree at most 6; the seventh forward difference with step 60 vanishes for m>=2. Initial m=1 is separately included and certified.",
+    "first_odd_support_predictions": {
+      "SU(4)": "none at every odd m",
+      "SU(5)": {
+        "m": 13,
+        "j": 78,
+        "multiplicity": 1
+      },
+      "SU(6)": {
+        "m": 7,
+        "j": 42,
+        "multiplicity": 3
+      }
+    }
+  },
+  "training_sectors": [
+    {
+      "group": "SU(4)",
+      "gauge_algebra_rank": 3,
+      "theta": [
+        1,
+        1,
+        1
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 3,
+      "j": 6,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 0,
+      "predicted_complete_formal_survivor_multiplicity": 0
+    },
+    {
+      "group": "SU(4)",
+      "gauge_algebra_rank": 3,
+      "theta": [
+        2,
+        2,
+        2
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 6,
+      "j": 12,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 1,
+      "predicted_complete_formal_survivor_multiplicity": 1
+    },
+    {
+      "group": "SU(4)",
+      "gauge_algebra_rank": 3,
+      "theta": [
+        3,
+        3,
+        3
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 9,
+      "j": 18,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 0,
+      "predicted_complete_formal_survivor_multiplicity": 0
+    },
+    {
+      "group": "SU(4)",
+      "gauge_algebra_rank": 3,
+      "theta": [
+        4,
+        4,
+        4
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 12,
+      "j": 24,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 1,
+      "predicted_complete_formal_survivor_multiplicity": 1
+    },
+    {
+      "group": "SU(5)",
+      "gauge_algebra_rank": 4,
+      "theta": [
+        1,
+        1,
+        1
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 3,
+      "j": 6,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 0,
+      "predicted_complete_formal_survivor_multiplicity": 0
+    },
+    {
+      "group": "SU(5)",
+      "gauge_algebra_rank": 4,
+      "theta": [
+        2,
+        2,
+        2
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 6,
+      "j": 12,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 1,
+      "predicted_complete_formal_survivor_multiplicity": 1
+    },
+    {
+      "group": "SU(5)",
+      "gauge_algebra_rank": 4,
+      "theta": [
+        3,
+        3,
+        3
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 9,
+      "j": 18,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 0,
+      "predicted_complete_formal_survivor_multiplicity": 0
+    },
+    {
+      "group": "SU(5)",
+      "gauge_algebra_rank": 4,
+      "theta": [
+        4,
+        4,
+        4
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 12,
+      "j": 24,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 2,
+      "predicted_complete_formal_survivor_multiplicity": 2
+    },
+    {
+      "group": "SU(6)",
+      "gauge_algebra_rank": 5,
+      "theta": [
+        1,
+        1,
+        1
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 3,
+      "j": 6,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 0,
+      "predicted_complete_formal_survivor_multiplicity": 0
+    },
+    {
+      "group": "SU(6)",
+      "gauge_algebra_rank": 5,
+      "theta": [
+        2,
+        2,
+        2
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 6,
+      "j": 12,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 1,
+      "predicted_complete_formal_survivor_multiplicity": 1
+    },
+    {
+      "group": "SU(6)",
+      "gauge_algebra_rank": 5,
+      "theta": [
+        3,
+        3,
+        3
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 9,
+      "j": 18,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 0,
+      "predicted_complete_formal_survivor_multiplicity": 0
+    },
+    {
+      "group": "SU(6)",
+      "gauge_algebra_rank": 5,
+      "theta": [
+        4,
+        4,
+        4
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 12,
+      "j": 24,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 4,
+      "predicted_complete_formal_survivor_multiplicity": 4
+    }
+  ],
+  "held_out_sectors": [
+    {
+      "group": "SU(4)",
+      "gauge_algebra_rank": 3,
+      "theta": [
+        20,
+        20,
+        20
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 60,
+      "j": 120,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 1,
+      "predicted_complete_formal_survivor_multiplicity": 1,
+      "reference_endpoint": 28,
+      "counts_toward_four_beyond_frozen_frontier": true,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    },
+    {
+      "group": "SU(4)",
+      "gauge_algebra_rank": 3,
+      "theta": [
+        21,
+        21,
+        21
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 63,
+      "j": 126,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 0,
+      "predicted_complete_formal_survivor_multiplicity": 0,
+      "reference_endpoint": 28,
+      "counts_toward_four_beyond_frozen_frontier": true,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    },
+    {
+      "group": "SU(4)",
+      "gauge_algebra_rank": 3,
+      "theta": [
+        22,
+        22,
+        22
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 66,
+      "j": 132,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 1,
+      "predicted_complete_formal_survivor_multiplicity": 1,
+      "reference_endpoint": 28,
+      "counts_toward_four_beyond_frozen_frontier": true,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    },
+    {
+      "group": "SU(4)",
+      "gauge_algebra_rank": 3,
+      "theta": [
+        23,
+        23,
+        23
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 69,
+      "j": 138,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 0,
+      "predicted_complete_formal_survivor_multiplicity": 0,
+      "reference_endpoint": 28,
+      "counts_toward_four_beyond_frozen_frontier": true,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    },
+    {
+      "group": "SU(5)",
+      "gauge_algebra_rank": 4,
+      "theta": [
+        20,
+        20,
+        20
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 60,
+      "j": 120,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 28,
+      "predicted_complete_formal_survivor_multiplicity": 28,
+      "reference_endpoint": null,
+      "counts_toward_four_beyond_frozen_frontier": false,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    },
+    {
+      "group": "SU(5)",
+      "gauge_algebra_rank": 4,
+      "theta": [
+        21,
+        21,
+        21
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 63,
+      "j": 126,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 7,
+      "predicted_complete_formal_survivor_multiplicity": 7,
+      "reference_endpoint": null,
+      "counts_toward_four_beyond_frozen_frontier": false,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    },
+    {
+      "group": "SU(5)",
+      "gauge_algebra_rank": 4,
+      "theta": [
+        22,
+        22,
+        22
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 66,
+      "j": 132,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 34,
+      "predicted_complete_formal_survivor_multiplicity": 34,
+      "reference_endpoint": null,
+      "counts_toward_four_beyond_frozen_frontier": false,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    },
+    {
+      "group": "SU(5)",
+      "gauge_algebra_rank": 4,
+      "theta": [
+        23,
+        23,
+        23
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 69,
+      "j": 138,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 10,
+      "predicted_complete_formal_survivor_multiplicity": 10,
+      "reference_endpoint": null,
+      "counts_toward_four_beyond_frozen_frontier": false,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    },
+    {
+      "group": "SU(6)",
+      "gauge_algebra_rank": 5,
+      "theta": [
+        20,
+        20,
+        20
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 60,
+      "j": 120,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 1425,
+      "predicted_complete_formal_survivor_multiplicity": 1425,
+      "reference_endpoint": null,
+      "counts_toward_four_beyond_frozen_frontier": false,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    },
+    {
+      "group": "SU(6)",
+      "gauge_algebra_rank": 5,
+      "theta": [
+        21,
+        21,
+        21
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 63,
+      "j": 126,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 1464,
+      "predicted_complete_formal_survivor_multiplicity": 1464,
+      "reference_endpoint": null,
+      "counts_toward_four_beyond_frozen_frontier": false,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    },
+    {
+      "group": "SU(6)",
+      "gauge_algebra_rank": 5,
+      "theta": [
+        22,
+        22,
+        22
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 66,
+      "j": 132,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 2324,
+      "predicted_complete_formal_survivor_multiplicity": 2324,
+      "reference_endpoint": null,
+      "counts_toward_four_beyond_frozen_frontier": false,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    },
+    {
+      "group": "SU(6)",
+      "gauge_algebra_rank": 5,
+      "theta": [
+        23,
+        23,
+        23
+      ],
+      "n_plus": 0,
+      "n_minus": 0,
+      "Y": 69,
+      "j": 138,
+      "flavour_representation": "SU(3) singlet",
+      "predicted_complete_classical_multiplicity": 2425,
+      "predicted_complete_formal_survivor_multiplicity": 2425,
+      "reference_endpoint": null,
+      "counts_toward_four_beyond_frozen_frontier": false,
+      "target_answer_status_at_registration": "not independently computed or read; the value is an evaluation of the unchanged previously frozen prediction rule"
+    }
+  ],
+  "prediction_only_code_sha256": "fdff4ac3dea23c7ac0c168d18a9e8c65e4c7adde71ccd818b84909db2b1c3884",
+  "fixed_validation_requirements": [
+    "Supply the complete scheme-level native scalar quotient proof, including all invariant classical predecessors, finite-rank relations, and the full flavour highest-weight condition.",
+    "Prove every allowed higher kernel vanishes on each representative and prove there is no positive-order incoming source at n_plus=n_minus=0.",
+    "Independently compute every held-out multiplicity without importing rule.py or the saved expected values as target-answer input.",
+    "Retain all twelve outcomes and every failure; replacing a sector or changing the rule begins a new registered trial.",
+    "Verify inequivalence and absence of the complete target answer in the frozen public inventory. Known Gram-product examples do not by themselves certify the complete higher-charge multiplicity.",
+    "For a scored result, provide immutable source/code pins, exact receipts and an independent decisive review under the unchanged unified rubric."
+  ],
+  "nonclaims": [
+    "No new fortuitous generator is claimed.",
+    "No complete frontier census is claimed.",
+    "The SU5/SU6 cases do not count as beyond-frontier cases; only the four SU4 cases do.",
+    "No finite-coupling untwisted physical spectrum claim follows without the declared operator comparison."
+  ],
+  "provenance": "The existing exact formula was evaluated to record predictions. No independent monomial-orbit, native matrix, Burnside target count, or target certificate has been executed or read at any of these twelve sectors. Earlier evaluations of the prediction rule are predictions, not independent target answers. All target levels 120,126,132,138 exceed every relevant published rank endpoint. The twelve sectors are distinct native degrees at three nonisomorphic gauge algebras; no gauge/field relabeling or spacetime/flavour symmetry identifies them.",
+  "trial_id": 2,
+  "prior_trial": {
+    "registration_commit": "8a0b10a6f4e47aba3a861109c16fd41e6d887bf3",
+    "registration_path": "registration.json",
+    "registration_sha256": "9049bab17e0efa9ade64e3addbea906356aff29d0654a9b230653167d962b181",
+    "exact_prediction_successes": 12,
+    "F_D04_credit": 0,
+    "status": "ineligible for prospective novelty despite all twelve correct outputs",
+    "reason": "SU(4), m=5 lies in the previously completed BMN level-30 census and SU(6), m=5 lies in the previously completed level-30 census. The entire original trial is retained and earns no F-D04 point."
+  },
+  "unchanged_predictor_sha256": "fdff4ac3dea23c7ac0c168d18a9e8c65e4c7adde71ccd818b84909db2b1c3884"
+}

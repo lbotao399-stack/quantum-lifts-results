@@ -473,13 +473,15 @@
     {
       "title": "One certificate format handles three gauge families",
       "scope": "Import one SU3, one orthogonal and one exceptional public calculation.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "g2_column",
         "portable_replay",
-        "coupled_solver"
+        "coupled_solver",
+        "common_native_format_20261204",
+        "native_progress_review_20261204"
       ],
-      "next_action": "Write adapters preserving native conventions; begin with the complete G2 column and SU3 profile inventory.",
+      "next_action": "Keep the accepted native import scope and hashes fixed; additional imports require complete independent native reconstruction.",
       "id": "L-C03",
       "track": "B",
       "points": 1,
@@ -489,8 +491,17 @@
       "dependencies": [
         "F-A04"
       ],
-      "receipts": [],
-      "assessment": "Per-bundle formats are strong but fragmented; some relevant packages live only at linked commits."
+      "receipts": [
+        {
+          "command": "python -B algorithms/common_native_engine_20261204/verify_common.py --self-test",
+          "commit": "6f94b5de74da751dbb2657552bb816ea07f3f600",
+          "path": "algorithms/common_native_engine_20261204/common-verification.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        }
+      ],
+      "assessment": "The common schema now includes every coordinate of the three prospectively declared imports. Fresh native reconstruction and separate complete-minor evaluators pass; all34 SU3 cycles/full duals are included. Twelve corruption controls reject incompatible fields, frames, gradings and incomplete row coverage. Larger SU3 proper-factor and G2 column claims remain excluded.",
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "The complete F4 sixth-power source is usable natively",
@@ -610,13 +621,15 @@
     {
       "title": "The same engine runs across three gauge families",
       "scope": "SU3, SO7 and G2, each in a predeclared complete nontrivial block.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "g2_column",
         "coupled_solver",
-        "conventions"
+        "conventions",
+        "common_native_engine_20261204",
+        "native_progress_review_20261204"
       ],
-      "next_action": "Separate gauge-specific data from the complete graded-algebra and elimination algorithms.",
+      "next_action": "Extend the gauge interface only after complete character saturation and independent native verification.",
       "id": "L-C09",
       "track": "B",
       "points": 1,
@@ -628,8 +641,17 @@
         "F-A02",
         "L-C03"
       ],
-      "receipts": [],
-      "assessment": "Multiple group-specific engines exist; this common interface and complete cross-family run are absent."
+      "receipts": [
+        {
+          "command": "python -B algorithms/common_native_engine_20261204/independent_review.py",
+          "commit": "6f94b5de74da751dbb2657552bb816ea07f3f600",
+          "path": "algorithms/common_native_engine_20261204/independent-review.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        }
+      ],
+      "assessment": "The same engine completes every length of the predeclared SU3/SO7/G2 native column with only gauge data changed. Independent full character counts, finite relations, native action, nilpotence and cycle/dual checks pass. The extension assumptions are explicit.",
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "The improved framework moves the completed frontier",
@@ -944,11 +966,22 @@
     {
       "title": "Extract one explicit rule from the existing data",
       "scope": "At least twelve certified training sectors, at three ranks and two distinct levels.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Join certified outcomes to rank, charges and first-hit order; propose one fixed mechanism and show its entire training-domain table.",
+      "status": "met",
+      "evidence": [
+        "scalar_singlet_rule_20261204",
+        "native_progress_review_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/physics_rule_20261204/verify_predictions.py",
+          "commit": "6f94b5de74da751dbb2657552bb816ea07f3f600",
+          "path": "algorithms/physics_rule_20261204/prediction_verification.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        }
+      ],
+      "assessment": "The fixed nonconstant multiplicity rule agrees with all12 certified training sectors at three ranks and four levels. New evaluated SU5/SU6 singlet series and odd-support thresholds are separated from the inherited commuting-scheme theorem and generic scalar protection.",
+      "next_action": "Retain the fixed rule and full training table; any revised prediction rule begins a separately registered trial.",
       "id": "F-D03",
       "track": "D",
       "points": 1,
@@ -957,16 +990,28 @@
       ],
       "dependencies": [
         "F-A05"
-      ]
+      ],
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "Twelve successful prospective physical predictions",
       "scope": "Twelve inequivalent sectors absent from the frozen public inventory and not computed, supplied or read by trial participants before registration, at three gauge-algebra ranks and two levels.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Commit twelve unseen exact predictions and their task manifests before generating any answer.",
+      "status": "met",
+      "evidence": [
+        "scalar_predictions_trial2_20261204",
+        "native_progress_review_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/physics_rule_20261204/verify_trial2.py",
+          "commit": "6f94b5de74da751dbb2657552bb816ea07f3f600",
+          "path": "algorithms/physics_rule_20261204/prediction_verification-trial2.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        }
+      ],
+      "assessment": "The separately precommitted second whole trial passes12/12 exact native targets, with distinct outcomes and four eligible beyond-frontier SU4 sectors including two nonzero outcomes. The authenticated inventory and inequivalence audit passes. First-trial numerical success earns zero here because two cases overlap earlier censuses.",
+      "next_action": "Keep both trials and their eligibility decisions visible; no result is dropped or retrospectively replaced.",
       "id": "F-D04",
       "track": "D",
       "points": 1,
@@ -975,16 +1020,28 @@
       ],
       "dependencies": [
         "F-D03"
-      ]
+      ],
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "A mechanism that proves an unbounded family",
       "scope": "An unbounded rank or level domain fixed before the proof.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Prove the declared mechanism uniformly and derive its stated physical consequence.",
+      "status": "met",
+      "evidence": [
+        "scalar_singlet_mechanism_20261204",
+        "native_progress_review_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/physics_rule_20261204/prove_series.py",
+          "commit": "6f94b5de74da751dbb2657552bb816ea07f3f600",
+          "path": "algorithms/physics_rule_20261204/series_certificate.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        }
+      ],
+      "assessment": "The predeclared unbounded level domain has an exact rational-series and recurrence proof, complete low cases and all correction freedom. The new rank-dependent first odd scalar singlets follow uniformly. Protected-sector consequences retain the stated untwisted operator-comparison hypothesis.",
+      "next_action": "Other gauge or flavour domains and stronger physical comparisons require their own complete proofs.",
       "id": "F-D05",
       "track": "D",
       "points": 1,
@@ -994,7 +1051,8 @@
       "dependencies": [
         "F-D03",
         "F-D02"
-      ]
+      ],
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "One lifted fortuitous class has an explicit recombining multiplet",
@@ -1681,11 +1739,9 @@
   ],
   "priority_queue": [
     "F-B03",
-    "F-D03",
     "F-C04",
     "F-B04",
     "F-B06",
-    "F-D04",
     "F-E05",
     "F-E06",
     "F-C05",
@@ -1693,9 +1749,7 @@
     "F-B05",
     "F-B07",
     "F-C06",
-    "F-D05",
     "L-D04",
-    "L-C03",
     "L-C04",
     "L-F04",
     "L-E03",

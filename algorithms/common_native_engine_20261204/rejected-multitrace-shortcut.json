@@ -1,0 +1,27 @@
+{
+  "status": "rejected exploratory simplification; no score credit",
+  "scope": "SU3 native length-seven finite cochain space, dimension1896",
+  "proposal": "Replace the complete proper-closed-product quotient by annihilating all decomposable multitrace cochains.",
+  "reason_rejected": "All decomposable multitrace cochains already span the entire finite cochain space; this is not the span of products of closed cohomology factors.",
+  "checks": {
+    "1000003": {
+      "prime": 1000003,
+      "multitrace_rank": 1896,
+      "with_boundaries_rank": 1896,
+      "augmented_candidate_rank": 1896,
+      "passes": false,
+      "entire_source_spanned": true,
+      "elapsed": 15.412690749999456
+    },
+    "1000033": {
+      "prime": 1000033,
+      "multitrace_rank": 1896,
+      "with_boundaries_rank": 1896,
+      "augmented_candidate_rank": 1896,
+      "passes": false,
+      "entire_source_spanned": true,
+      "elapsed": 26.989843073000884
+    }
+  },
+  "scientific_claim_limit": "Exploratory rejection receipt; not used as an acceptance certificate for either gate."
+}

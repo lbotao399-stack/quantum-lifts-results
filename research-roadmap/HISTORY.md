@@ -1,5 +1,14 @@
 # Roadmap history
 
+## Native methods and exact scalar predictions — 2026-12-04 — 50/100
+
+- Accepted five unchanged one-point gates: **L-C03, L-C09, F-D03, F-D04, F-D05**. Exact score: **45 + 5 = 50**, with **23/67** gates met. Track arithmetic: **13 + 8 + 9 + 8 + 10 + 2 + 0 = 50**. The immutable baseline, policy hash, all 90 source tests, weights and dependencies are unchanged.
+- Science is pinned to [`6f94b5de74da751dbb2657552bb816ea07f3f600`](https://github.com/lbotao399-stack/quantum-lifts-results/commit/6f94b5de74da751dbb2657552bb816ea07f3f600). The [independent assessment](unified/reviews/2026-12-04-native-progress.json) maps every accepted clause to complete native evidence and its separate decisive checks.
+- **L-C03/L-C09:** one exact schema imports the complete declared SU(3), SO(11), and G2 calculations. All required native minor entries are independently reconstructed, including 873,523 SU(3) entries and all 100 formerly retained G2 source-minor entries. The same new engine completes the predeclared SU(3), SO(7), and G2 native columns, changing only gauge data. Known control cohomology values earn no discovery credit.
+- **F-D03/F-D05:** exact complete scalar flavour-singlet multiplicities for SU(4), SU(5), and SU(6), with 12 certified training sectors and proved unbounded rational series. First odd support is SU(5), j=78, multiplicity one, and SU(6), j=42, multiplicity three. The commuting-scheme reduction and generic scalar protection are attributed inherited inputs; the newly evaluated multiplicities, thresholds and recurrence are the accepted results.
+- **F-D04:** the whole second trial was committed at [`56c311f429143cf76844b077e6c97c066af1b0ee`](https://github.com/lbotao399-stack/quantum-lifts-results/commit/56c311f429143cf76844b077e6c97c066af1b0ee) before independent native target execution. All 12 cases at m=20,21,22,23 and three gauge ranks passed. Four SU(4) cases exceed the fixed j=28 endpoint; two are nonzero. The first trial remains visible with twelve correct answers but **zero** prediction credit because two sectors overlapped old censuses.
+- Independent orbit counting, full character and matrix reconstructions, all exact duals, integer bounds, failed approaches, and the public-inventory audit are retained. No positive d2/d4, new primitive fortuitous family, full frontier increase, instanton decision, or chaos result is claimed. Physical interpretation retains the existing operator-comparison hypothesis.
+
 ## One unified instrument — 2026-12-04 — baseline 45/100
 
 - Merged the broad and focused scores at the user's request. All 90 original scientific source tests remain verbatim and map uniquely to 67 scored gates.
