@@ -1,0 +1,278 @@
+{
+  "all_augmented_minor_entries_independently_reconstructed": true,
+  "all_product_values_independently_reconstructed": true,
+  "all_source_minor_entries_independently_reconstructed": true,
+  "augmented_minor_count": 4,
+  "augmented_minor_entries": 4771521,
+  "augmented_minors": [
+    {
+      "minor_determinant": 957197,
+      "minor_sha256": "ed3494a07227f6de15ad8259ae8cff168cf9fa887c46fd62f4e801e735473c85",
+      "rank": 331,
+      "reconstructed_entries": 109561,
+      "selected_product_rows": [],
+      "spin": 1
+    },
+    {
+      "minor_determinant": 308423,
+      "minor_sha256": "f12f275c1923df424ce6adac2b89d6bd0c5cfb4fb0554445070058161931556e",
+      "rank": 1874,
+      "reconstructed_entries": 3511876,
+      "selected_product_rows": [],
+      "spin": 3
+    },
+    {
+      "minor_determinant": 255595,
+      "minor_sha256": "74a2a0ac7cbe8b97877fe0738ca8fea178e62cec383c8aec99ae623e265f7224",
+      "rank": 1070,
+      "reconstructed_entries": 1144900,
+      "selected_product_rows": [
+        0,
+        2,
+        3,
+        8
+      ],
+      "spin": 5
+    },
+    {
+      "minor_determinant": 770071,
+      "minor_sha256": "3fd2daec61912a3717c96b2d83595efd9cb49b8ff9ad91b950f1d2fd0961dd61",
+      "rank": 72,
+      "reconstructed_entries": 5184,
+      "selected_product_rows": [],
+      "spin": 7
+    }
+  ],
+  "complete_basis": [
+    {
+      "closed_product_representatives": 0,
+      "complete_basis_certified": true,
+      "degree_dimensions": {
+        "0": 85
+      },
+      "dimension": 85,
+      "literal_Q0_images_of_next_spin_recipes": 85,
+      "product_rows": [],
+      "projected_source_recipes": 0,
+      "spin": 0
+    },
+    {
+      "closed_product_representatives": 0,
+      "complete_basis_certified": true,
+      "degree_dimensions": {
+        "1": 416
+      },
+      "dimension": 416,
+      "literal_Q0_images_of_next_spin_recipes": 331,
+      "product_rows": [],
+      "projected_source_recipes": 85,
+      "spin": 1
+    },
+    {
+      "closed_product_representatives": 0,
+      "complete_basis_certified": true,
+      "degree_dimensions": {
+        "0": 66,
+        "2": 1234
+      },
+      "dimension": 1300,
+      "literal_Q0_images_of_next_spin_recipes": 969,
+      "product_rows": [],
+      "projected_source_recipes": 331,
+      "spin": 2
+    },
+    {
+      "closed_product_representatives": 0,
+      "complete_basis_certified": true,
+      "degree_dimensions": {
+        "1": 574,
+        "3": 2269
+      },
+      "dimension": 2843,
+      "literal_Q0_images_of_next_spin_recipes": 1874,
+      "product_rows": [],
+      "projected_source_recipes": 969,
+      "spin": 3
+    },
+    {
+      "closed_product_representatives": 0,
+      "complete_basis_certified": true,
+      "degree_dimensions": {
+        "0": 94,
+        "2": 1483,
+        "4": 2257
+      },
+      "dimension": 3834,
+      "literal_Q0_images_of_next_spin_recipes": 1960,
+      "product_rows": [],
+      "projected_source_recipes": 1874,
+      "spin": 4
+    },
+    {
+      "closed_product_representatives": 4,
+      "complete_basis_certified": true,
+      "degree_dimensions": {
+        "1": 321,
+        "3": 1619,
+        "5": 1090
+      },
+      "dimension": 3030,
+      "literal_Q0_images_of_next_spin_recipes": 1066,
+      "product_rows": [
+        0,
+        2,
+        3,
+        8
+      ],
+      "projected_source_recipes": 1960,
+      "spin": 5
+    },
+    {
+      "closed_product_representatives": 0,
+      "complete_basis_certified": true,
+      "degree_dimensions": {
+        "0": 13,
+        "2": 416,
+        "4": 749,
+        "6": 209
+      },
+      "dimension": 1387,
+      "literal_Q0_images_of_next_spin_recipes": 321,
+      "product_rows": [],
+      "projected_source_recipes": 1066,
+      "spin": 6
+    },
+    {
+      "closed_product_representatives": 0,
+      "complete_basis_certified": true,
+      "degree_dimensions": {
+        "1": 53,
+        "3": 217,
+        "5": 115,
+        "7": 8
+      },
+      "dimension": 393,
+      "literal_Q0_images_of_next_spin_recipes": 72,
+      "product_rows": [],
+      "projected_source_recipes": 321,
+      "spin": 7
+    },
+    {
+      "closed_product_representatives": 0,
+      "complete_basis_certified": true,
+      "degree_dimensions": {
+        "0": 6,
+        "2": 44,
+        "4": 28,
+        "6": 4
+      },
+      "dimension": 82,
+      "literal_Q0_images_of_next_spin_recipes": 10,
+      "product_rows": [],
+      "projected_source_recipes": 72,
+      "spin": 8
+    },
+    {
+      "closed_product_representatives": 0,
+      "complete_basis_certified": true,
+      "degree_dimensions": {
+        "1": 5,
+        "3": 5
+      },
+      "dimension": 10,
+      "literal_Q0_images_of_next_spin_recipes": 0,
+      "product_rows": [],
+      "projected_source_recipes": 10,
+      "spin": 9
+    }
+  ],
+  "completion_code_sha256": "8e17523a93977d42aea816da260487877d25919c330bed965b476feeec7184b4",
+  "cpu_seconds": 460.347652836,
+  "exact_Q0_flavour_root_commutator_identities": 42,
+  "exact_Q0_squared_free_letter_identities": 7,
+  "exact_closed_generators": 185,
+  "exact_spin10_character_dimension": 0,
+  "group": "G2",
+  "integral_G2_lie_algebra_controls": {
+    "basis_sha256": "2e513ea1fa810585c751f94caf918420512b408221f7c2226f7a8b90350ea3f6",
+    "dimension": 14,
+    "exact_bracket_closure_checks": 91,
+    "exact_three_form_checks": 14,
+    "stabilizer_constraint_rank": 7
+  },
+  "j": 30,
+  "modular_highest_weight_product_rows": 97,
+  "native_source_recipe_gradings_checked": 6688,
+  "no_new_fortuitous_or_quantum_lift_claim": true,
+  "nonzero_determinants": 13,
+  "payload_hash_manifest_sha256": "d5e724cdf734d4a22215a8c9d098d00792a8763f9710e556ee3404b47278db01",
+  "peak_rss_kib": 1879796,
+  "prime": 1000003,
+  "product_coordinates": 246078,
+  "product_reconstruction_receipt_sha256": "7bd2373fbe2a478a2203f0b2791c2561acb8d699d0865ea9695644fffad3dbe5",
+  "projector_denominators_invertible_at_prime": true,
+  "projector_elementary_denominator_bound": 255,
+  "rational_controls": [
+    {
+      "probe_coordinates": 6,
+      "rational_recipes": 3,
+      "spin": 1
+    },
+    {
+      "probe_coordinates": 18,
+      "rational_recipes": 3,
+      "spin": 2
+    },
+    {
+      "probe_coordinates": 42,
+      "rational_recipes": 3,
+      "spin": 3
+    },
+    {
+      "probe_coordinates": 78,
+      "rational_recipes": 3,
+      "spin": 4
+    },
+    {
+      "probe_coordinates": 132,
+      "rational_recipes": 3,
+      "spin": 5
+    },
+    {
+      "probe_coordinates": 204,
+      "rational_recipes": 3,
+      "spin": 6
+    },
+    {
+      "probe_coordinates": 300,
+      "rational_recipes": 3,
+      "spin": 7
+    },
+    {
+      "probe_coordinates": 312,
+      "rational_recipes": 3,
+      "spin": 8
+    },
+    {
+      "probe_coordinates": 216,
+      "rational_recipes": 3,
+      "spin": 9
+    }
+  ],
+  "recipe_commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+  "scope": "Complete independent reconstruction of the existing G2 (5,5,5) certificate, with an explicit complete rational cochain-basis construction from outgoing source recipes, literal Q0 images, and four projected known-product representatives. No new differential beyond Q0 is evaluated.",
+  "source_manifest_sha256": "10a1e5fcdd50afd65398b7e1b73f7d7899dd71973f4591970cc6d46846e06492",
+  "source_minor_count": 9,
+  "source_minor_entries": 9653904,
+  "source_reconstruction_code_sha256": "3648a593a194951c53f6c129a500056111cd6e7ef1ded794b8bb571b81436201",
+  "source_reconstruction_receipt_sha256": "124a85a4e58f47a930fdf74e7073c2b64929f422539b3b169d926dfc345509d3",
+  "status": "complete_G2_source_and_augmented_minor_reconstruction",
+  "supplemental_source_entries": 4264,
+  "total_complete_basis_dimension": 13380,
+  "wall_seconds": 461.49550477199955,
+  "weights": [
+    5,
+    5,
+    5
+  ]
+}
