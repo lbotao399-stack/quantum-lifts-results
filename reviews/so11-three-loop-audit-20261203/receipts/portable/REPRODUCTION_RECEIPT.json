@@ -1,0 +1,145 @@
+{
+  "passed": true,
+  "fresh_full_source_replayed": false,
+  "fresh_transposed_source_replayed": false,
+  "series_source_replayed": false,
+  "authenticated_files": 347,
+  "seconds": 108.807,
+  "checks": [
+    {
+      "name": "finite_relations",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-u",
+        "verify.py",
+        "--rebuild-relations",
+        "--workers",
+        "4"
+      ],
+      "exit_code": 0,
+      "seconds": 87.214,
+      "stdout_sha256": "7919d1600764e8a12c8da0c825df475a26152eb58819cf609425ed236baafbc9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "terminal_export",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "terminal_primitive.py",
+        "--terminal-map"
+      ],
+      "exit_code": 0,
+      "seconds": 0.545,
+      "stdout_sha256": "cfca9629f2608ab8c42106d9d607db489d53b362a6bc21eba656d31894ca078e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "q1_export",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/workspace/scratch/f1d74683f8f2/audit_work/portable_release/independent/export_q1_samples.py",
+        "--source-directory",
+        "/workspace/scratch/f1d74683f8f2/audit_work/portable_release/sources/algorithms/dual_singlets_20261118/orthogonal_glueballs/so11_j36"
+      ],
+      "exit_code": 0,
+      "seconds": 0.524,
+      "stdout_sha256": "2044bd7478fba8c4fbbbe9d5139ed569bbe1b3e1886f3b74f9a6c081920c443f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "independent_terminal",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "independent_terminal.py",
+        "--exported",
+        "upstream_terminal_map.json"
+      ],
+      "exit_code": 0,
+      "seconds": 0.337,
+      "stdout_sha256": "872e6501e5bb102967ee68fe6393c3e7743091839f27e38a7cadb313f36df909",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "independent_q1",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "independent_q1_matrices.py"
+      ],
+      "exit_code": 0,
+      "seconds": 14.886,
+      "stdout_sha256": "7ef8c0c48a11b760b656c41a164d5845185402791f0363968e87ee32ed09a98c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "independent_character",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "independent_character_check.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.189,
+      "stdout_sha256": "6f633c1433d028070dfdb09dc2fc948b40204d94ebf0c7387b6e58b21c99b41e",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "independent_so13_character",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "independent_so13_character_check.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.317,
+      "stdout_sha256": "8e254d09c58c19c757b8dd6c97b457d0b30bb9a7a65bf258279155f59b3570ae",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "independent_rational",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "independent_rational_checks.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.167,
+      "stdout_sha256": "d66c4a171b74769291f0c01aadd55f222d1ad8e1c60676ba9a08dbeda93e1753",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "predecessor_schur_count",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "check_predecessor_dimensions.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.165,
+      "stdout_sha256": "20f1296d95e5d720111a0f848cabcbc6b21492da44a7bafd3c36d817c69772c9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "predecessor_weight_count",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "independent_predecessor_weight_check.py"
+      ],
+      "exit_code": 0,
+      "seconds": 0.133,
+      "stdout_sha256": "1e7b94f03869123a959cd8def00e9452dbbd62334cd67c5ecd42d4971e288863",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "json_pattern_fix",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "/workspace/scratch/f1d74683f8f2/quantum-lifts-results/reviews/so11-three-loop-audit-20261203/check_closed_pattern_roundtrip.py",
+        "--source-dir",
+        "/workspace/scratch/f1d74683f8f2/audit_work/portable_release/sources/algorithms/dual_singlets_20261118",
+        "--out",
+        "/workspace/scratch/f1d74683f8f2/audit_work/portable_release/json_pattern_fix.json"
+      ],
+      "exit_code": 0,
+      "seconds": 4.189,
+      "stdout_sha256": "05d7c31383d045e1a49f770b8e51f338e1f0865cb3cd2a694b147f75d21182d9",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "scope": "Formal relative holomorphic jet complex; physical quantum comparison is separate."
+}

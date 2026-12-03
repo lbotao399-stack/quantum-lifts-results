@@ -1,0 +1,12 @@
+diff --git a/algorithms/dual_singlets_20261118/orthogonal_glueball_second_sources.py b/algorithms/dual_singlets_20261118/orthogonal_glueball_second_sources.py
+--- a/algorithms/dual_singlets_20261118/orthogonal_glueball_second_sources.py
++++ b/algorithms/dual_singlets_20261118/orthogonal_glueball_second_sources.py
+@@ -37,7 +37,7 @@
+
+ class Relation:
+     def __init__(self,power,spec):
+-        self.closed=spec['pattern']==('closed',)
++        self.closed=tuple(spec['pattern'])==('closed',)
+         self.project=PfaffianCoefficient(2,0)
+         self.catalog=defaultdict(list)
+         self.mask=sum(1<<i for i in spec['plus'])+sum(1<<(3+i) for i in spec['minus'])

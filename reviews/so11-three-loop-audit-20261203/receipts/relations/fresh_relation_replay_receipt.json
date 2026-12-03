@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "command": [
+    "python3",
+    "-u",
+    "verify.py",
+    "--rebuild-relations",
+    "--workers",
+    "1"
+  ],
+  "working_directory": "sources/algorithms/dual_singlets_20261118/orthogonal_glueballs/so11_j36",
+  "source_pin": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+  "runtime_pin": "082be7070d207e2cdecfd0a91b03d5e014fd303d",
+  "exit_code": 0,
+  "authenticated_unchanged_files": 347,
+  "observed_stdout": [
+    {
+      "colours": 11,
+      "power": 6,
+      "finite_relations": 29,
+      "nonzero_minor": "5983560995463773616373296508630663618556816636006891520",
+      "adjoint_columns": [
+        39,
+        1362
+      ]
+    },
+    {
+      "colours": 13,
+      "power": 7,
+      "finite_relations": 3,
+      "nonzero_minor": "9289728",
+      "adjoint_columns": [
+        39,
+        1362
+      ]
+    },
+    {
+      "group": "SO(11)",
+      "level": 36,
+      "first_coordinates": 257,
+      "pivot_rows": [
+        1,
+        9,
+        18
+      ],
+      "finite_correction": "25920",
+      "uncorrected": "-17280",
+      "third_coordinate": "8640"
+    }
+  ],
+  "fresh_reconstructions": [
+    "all29x100 SO11 recorded ordered-trace probe entries and each full255-support corrected-dual pairing",
+    "all3x100 SO13 recorded ordered-trace probe entries and each full corrected-dual pairing",
+    "both dual adjoint equations via full inverse-support columns",
+    "three selected SO11 correction rows, commuting coordinates and second pairings",
+    "character upper bounds and exact minors"
+  ],
+  "not_fresh_in_this_command": [
+    "complete forward first action",
+    "forward uncorrected third action",
+    "transposed complete third action"
+  ],
+  "completeness_basis": "Literal over-degree Pfaffian relation membership, independent exact character upper bound29, and nonzero rational29x29 probe minor; no dense raw-trace expansion asserted"
+}

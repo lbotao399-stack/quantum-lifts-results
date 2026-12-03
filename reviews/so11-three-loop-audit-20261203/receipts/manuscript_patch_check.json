@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "source_repository": "lbotao399-stack/All-loop-holomorphic-kernels",
+  "source_commit": "f927e3492c1c8b730026041478fcc8ab62741a4a",
+  "source_file": "main.tex",
+  "source_sha256": "761edd4f52592279ede91e997fa79c4a67b670c50e8783a0b0d86f28f81e50e4",
+  "patch_sha256": "fcfa5b9ab4a649e47e0ddef0c0dbaf4c2631040453bfbadd3cec511121abe7b9",
+  "command": [
+    "git",
+    "apply",
+    "--check",
+    "manuscript_dual_space_labels.patch"
+  ],
+  "exit_code": 0,
+  "changes": [
+    "(1,1,1;p-1,p-1) length 2p -> 2p+1",
+    "(2,2,2;p-2,p-2) length 2p+1 -> 2p+2"
+  ]
+}

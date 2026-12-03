@@ -1,0 +1,217 @@
+{
+  "audit_date": "2026-12-03",
+  "repository": "lbotao399-stack/quantum-lifts-results",
+  "main_snapshot": "8f546baf1b60121e15b0806ef87f02aeee190068",
+  "branch": "review/so11-three-loop-audit-20261203",
+  "primary_question": "Verify the undeformed N=4 SYM SO(11) level-36 third differential, including the complete finite quotient and all homogeneous correction freedom.",
+  "principal_verdict": "PASS in the declared relative holomorphic jet complex",
+  "existing_conventions": {
+    "SO11_target": "S = Tr_11(bar_lambda_dot_plus bar_lambda_dot_minus)",
+    "source_and_differential": "Original pinned Pfaffian source and rational Q0/Q1; no rescaling",
+    "identity": "Q(O0 + hbar O1 + hbar^2 O2 + hbar^3 O3) = 8640 hbar^3 S^6",
+    "third_differential": "d3[O0] = 8640[S^6] != 0",
+    "higher_bare_orders": "All Qr with r >= 2 vanish on the full source/correction sectors; every Qr with r >= 1 vanishes on O3."
+  },
+  "source_pins": {
+    "pfaffian_source": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+    "trace_runtime": "082be7070d207e2cdecfd0a91b03d5e014fd303d",
+    "native_dot_archives": "e1d184d388c588c0a5a825a19ecbca4e24427242",
+    "companion_manuscript_repository": "lbotao399-stack/All-loop-holomorphic-kernels",
+    "companion_manuscript_commit": "f927e3492c1c8b730026041478fcc8ab62741a4a"
+  },
+  "SO11_fresh_forward": {
+    "completed": true,
+    "leading_words_in_complete_inverse_support": 109525,
+    "disjoint_chunks": 1565,
+    "contributing_rows": 85417,
+    "nonzero_pfaffian_coefficients_on_contributing_rows": 71843,
+    "complete_first_residue_coordinates": 257,
+    "all_coordinates_match": true,
+    "uncorrected_third": "-17280",
+    "selected_finite_rows_zero_based": [
+      1,
+      9,
+      18
+    ],
+    "finite_weights": [
+      "135",
+      "-90",
+      "-90"
+    ],
+    "finite_second_pairings": [
+      "288",
+      "192",
+      "-48"
+    ],
+    "finite_correction": "25920",
+    "final_third": "8640",
+    "selected_minor": "-2717908992",
+    "receipt": "receipts/forward/result.json",
+    "chunks": "receipts/forward/chunks.jsonl.gz",
+    "complete_support": "receipts/forward/source_support.json.gz",
+    "reaggregation_receipt": "receipts/forward/reaggregation.json",
+    "scope": "Full functional support, not a dense expansion of all possible leading trace words; unchanged production kernel with independent checks below."
+  },
+  "SO11_full_finite_quotient": {
+    "freshly_rebuilt": true,
+    "finite_relation_dimensions": [
+      0,
+      0,
+      29
+    ],
+    "independent_character_algorithm": "Actual-cell connected rim strips, distinct from the source bead algorithm",
+    "literal_pfaffian_relations": 29,
+    "ordered_probe_entries_per_relation": 100,
+    "corrected_dual_support": 255,
+    "complete_adjoint_column_counts": [
+      39,
+      1362
+    ],
+    "relation_minor": "5983560995463773616373296508630663618556816636006891520",
+    "full_homogeneous_freedom_covered": true,
+    "target_nonzero_on_third_page": true,
+    "receipt": "receipts/relations/fresh_relation_replay_receipt.json",
+    "independent_character_receipt": "independent/independent_character_check.json"
+  },
+  "SO11_independent_terminal": {
+    "cyclic_words": 345,
+    "orthogonal_words": 127,
+    "complete_predecessor_words": 937,
+    "classical_matrix_nonzero_entries": 983,
+    "exact_rational_rank": 126,
+    "terminal_quotient_dimension": 1,
+    "upstream_homotopy_columns_independently_checked": 127,
+    "distinct_primitive_words_in_upstream_columns": 233,
+    "receipt": "independent/independent_terminal_result.json"
+  },
+  "SO11_independent_one_loop": {
+    "explicit_antisymmetric_generators": 55,
+    "complete_colour_tensor_entries": 14641,
+    "casimir_basis_equations": 55,
+    "adjoint_casimir": 18,
+    "ordered_active_pair_checks": 6,
+    "Q1_Tr_aA_over_Tr_minus_plus": "-36",
+    "complete_trace_polynomial_controls": 159,
+    "exact_exterior_matrix_assignments": 2,
+    "control_comparisons": 318,
+    "scope": "Exhaustive colour tensor/Casimir identities; polynomial evaluations are additional controls, not exhaustive identities in all spectator variables.",
+    "receipt": "independent/independent_q1_matrix_result.json"
+  },
+  "SO11_native_dot_source": {
+    "original_full_replay_completed": true,
+    "coefficient_in_original_convention": "3072000",
+    "all_three_raw_banks_and_projected_data_byte_identical": true,
+    "source_distinct_from_pfaffian_source": true,
+    "new_target_families_added": 0,
+    "receipt": "receipts/dot_so11/full_replay_receipt.json",
+    "byte_comparison": "receipts/dot_so11/fresh_outputs_comparison.json"
+  },
+  "SO13_level42": {
+    "original_full_replay_completed": true,
+    "coefficient": "-921600",
+    "ordered_target": "Tr_13(lambda_minus lambda_plus)^7",
+    "same_source_and_Q1_coefficient_on_reversed_target": "+921600",
+    "combination": "(5/2)*1843200 - 5529600 = -921600",
+    "two_primitives_identical": true,
+    "complete_commuting_coordinates": 257,
+    "nonzero_commuting_coordinates": 122,
+    "genuine_pfaffian_degree": 14,
+    "dot_tail_over_genuine_pfaffian_in_commuting_quotient": "-64",
+    "source_first_image_over_genuine_pfaffian_in_commuting_quotient": "-153600",
+    "finite_tail_source_rebuilt": true,
+    "endpoint_templates": 9,
+    "det_squared_role_assignments": 21,
+    "symmetry_residuals_checked": 32,
+    "nonzero_symmetry_residuals": 0,
+    "fresh_earlier_page_relation_dimensions": [
+      0,
+      0,
+      3
+    ],
+    "finite_relation_minor": "9289728",
+    "complete_adjoint_column_counts": [
+      39,
+      1362
+    ],
+    "complete_dual_bridge_candidates": 432,
+    "bridge_nonzero": 251,
+    "bridge_zero": 181,
+    "bridge": "zeta_Dot = -1/4 * (second_Codex - site_zero/320)",
+    "full_homogeneous_freedom_covered": true,
+    "receipt": "series/so13/full_replay_receipt.json",
+    "theory": "series/so13/theoretical_audit.md",
+    "portable_saturation_receipt": "series/so13/SATURATION_REPLAY_RECEIPT.json"
+  },
+  "SO12_level42": {
+    "original_source_and_all_tails_freshly_replayed": true,
+    "source_partitions": 13,
+    "tail_partitions": 26,
+    "alternate_primitives_agree": true,
+    "complete_first_fit_coordinates": 121,
+    "nonzero_first_fit_residuals": 0,
+    "tail_rank": 2,
+    "tail_minor": "8388608/27",
+    "coefficient_in_original_convention": "-33177600",
+    "exact_coefficient_division": "-5072270477230080000 / 152882380800",
+    "historical_304_seed_earlier_page_bank_freshly_rebuilt": false,
+    "verdict": "Source and correction arithmetic PASS; earlier-page completeness retains archived evidence.",
+    "receipt": "series/so12/fresh_replay_result.json",
+    "independent_arithmetic": "series/so12/independent_tail_check.json"
+  },
+  "findings": [
+    {
+      "kind": "Auxiliary JSON round-trip bug",
+      "file": "orthogonal_glueball_second_sources.py",
+      "affected_saved_row_zero_based": 55,
+      "unpatched_nonzero_coordinates": 0,
+      "corrected_nonzero_coordinates": 87,
+      "coordinates_checked": 257,
+      "fixed_second_pairing": "0",
+      "affects_selected_SO11_chain": false,
+      "tested_patch": "patches/orthogonal_relation_json.patch",
+      "receipt": "receipts/json_pattern_fix.json"
+    },
+    {
+      "kind": "Manuscript image-space length labels",
+      "repository": "lbotao399-stack/All-loop-holomorphic-kernels",
+      "file": "main.tex",
+      "corrections": [
+        "(1,1,1;p-1,p-1): 2p -> 2p+1",
+        "(2,2,2;p-2,p-2): 2p+1 -> 2p+2"
+      ],
+      "SO11_correct_image_length": 14,
+      "SO11_correct_relation_dimension": 29,
+      "printed_predecessor_length": 13,
+      "actual_balanced_predecessor_dimension": 50,
+      "actual_dotted_singlet_predecessor_dimension": 15,
+      "affects_implemented_quotient": false,
+      "tested_patch": "patches/manuscript_dual_space_labels.patch",
+      "receipt": "receipts/manuscript_patch_check.json"
+    }
+  ],
+  "input_integrity": {
+    "authenticated_public_files": 347,
+    "all_unchanged_after_calculation": true,
+    "manifest": "inputs/INPUT_MANIFEST.json",
+    "final_receipt": "receipts/final_input_integrity.json"
+  },
+  "explicit_limits": [
+    "The companion manuscript assumes comparison with the renormalized untwisted physical local-operator complex. This audit proves the declared formal d3 statement and does not separately prove that comparison or compute anomalous dimensions.",
+    "The optional transposed 18035-parent calculation was stopped with exit 130 before completion and is not counted as fresh evidence. The complete forward source replay finished.",
+    "The SO12 historical 304-seed earlier-page bank was not freshly rebuilt.",
+    "No claims are made here about other target powers or scalar-dressed cases.",
+    "The supplied patches preserve immutable original input archives and are reviewable changes to those historical sources."
+  ],
+  "transposed_attempt_receipt": "receipts/transposed_action_attempt.json",
+  "portable_driver": "reproduce.py",
+  "portable_run_receipt": "receipts/portable/REPRODUCTION_RECEIPT.json",
+  "portable_verification": {
+    "passed": true,
+    "fresh_default_commands": 11,
+    "seconds": 108.807,
+    "fresh_default_receipt": "receipts/portable/REPRODUCTION_RECEIPT.json",
+    "SO13_extra_saturation_helper_passed": true,
+    "SO13_saturation_seconds": 19.438,
+    "optional_transposed_completed": false
+  }
+}

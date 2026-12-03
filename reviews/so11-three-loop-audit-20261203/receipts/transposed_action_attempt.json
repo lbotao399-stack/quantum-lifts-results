@@ -1,0 +1,30 @@
+{
+  "completed": false,
+  "fresh_action_verified": false,
+  "exit_code": 130,
+  "stopped_by": "SIGINT through the execution-session control",
+  "reason": "The complete 109525-word forward source action and independent decisive checks finished; the redundant transposed run was stopped before delivery.",
+  "command": [
+    "python3",
+    "-u",
+    "orthogonal_glueball_adjoint_replay.py",
+    "orthogonal_glueballs/so11_j36/second.json.gz",
+    "--workers",
+    "1",
+    "--out",
+    "fresh_adjoint.json"
+  ],
+  "source_pin": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+  "observed_startup_only": {
+    "dual_support": 255,
+    "quantum_parents_enumerated": 18035
+  },
+  "completed_output_file_present": false,
+  "not_claimed": [
+    "fresh verification of all 18035 quantum parents",
+    "fresh 12362 nonzero contribution count",
+    "fresh transposed 8640 output"
+  ],
+  "decisive_completed_forward_receipt": "../codex_full_source/result.json",
+  "source_files_unchanged": 347
+}

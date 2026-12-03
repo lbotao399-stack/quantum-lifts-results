@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "arithmetic": "fractions.Fraction",
+  "independent_of_upstream_solver": true,
+  "source_factors": {
+    "5": 5,
+    "6": 30,
+    "7": 54
+  },
+  "tail_factors": {
+    "5": 5,
+    "6": 30,
+    "7": 54,
+    "8": 32
+  },
+  "complete_union_coordinates": 121,
+  "nonzero_residuals": 0,
+  "tail_rank": 2,
+  "nonzero_minor": {
+    "coordinates": [
+      "AB.AB.AB.AB.AB.CC.DD.EE",
+      "AB.AB.AB.AB.ABCC.DD.EE"
+    ],
+    "determinant": "8388608/27"
+  },
+  "source_equals": "374400 * Tail14 - 187200 * Tail146",
+  "native_third_coefficient": "-33177600",
+  "alternate_homotopy_agrees": true,
+  "scope": "Native source/correction arithmetic only; historical earlier-page quotient completeness is not freshly regenerated here."
+}

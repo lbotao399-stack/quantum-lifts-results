@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "independent_matrix_engine": true,
+  "matrix_size": 11,
+  "generator_count": 55,
+  "complete_tensor_entries_checked": 14641,
+  "adjoint_casimir_basis_checks": 55,
+  "adjoint_casimir": 18,
+  "ordered_active_pairs": [
+    {
+      "input_flavours": [
+        [
+          1,
+          2
+        ],
+        [
+          0
+        ]
+      ],
+      "ordered_dotted_coefficient": -1
+    },
+    {
+      "input_flavours": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "ordered_dotted_coefficient": -1
+    },
+    {
+      "input_flavours": [
+        [
+          0,
+          2
+        ],
+        [
+          1
+        ]
+      ],
+      "ordered_dotted_coefficient": 1
+    },
+    {
+      "input_flavours": [
+        [
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "ordered_dotted_coefficient": 1
+    },
+    {
+      "input_flavours": [
+        [
+          0,
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "ordered_dotted_coefficient": -1
+    },
+    {
+      "input_flavours": [
+        [
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "ordered_dotted_coefficient": -1
+    }
+  ],
+  "trace_aA_to_minus_plus": -36,
+  "exact_integer_controls": [
+    {
+      "seed": 20261203,
+      "complete_words": 159,
+      "nonzero_evaluations": 138,
+      "largest_output_integer": 186384
+    },
+    {
+      "seed": 20261204,
+      "complete_words": 159,
+      "nonzero_evaluations": 138,
+      "largest_output_integer": 165288
+    }
+  ],
+  "integer_arithmetic": "All variable-length multitrace products check int64 bounds before execution; generator and commutator entries have direct bounds 1 and 2; scalar accumulation uses Python integers.",
+  "seconds": 18.473
+}
