@@ -1,0 +1,112 @@
+{
+  "status": "prospective_target_generation_registration_after_declared_dimension_feasibility",
+  "registered_at_utc": "2026-12-03T23:48:54Z",
+  "registered_at_client_timezone": "2026-12-04T07:48:54+08:00",
+  "principal_gate": "F-C04",
+  "requested_points_if_and_only_if_all_unchanged_conditions_pass": 1,
+  "task": "Generate and decide the complete native classical Sp(4) fortuity quotient at the stated target, then decide its full primitive quotient.",
+  "domain": {
+    "group": "Sp(4)=USp(8)",
+    "rank": 4,
+    "native_dotted_first_weight": [
+      3,
+      3,
+      7,
+      0,
+      0
+    ],
+    "native_flavour_first_weight": [
+      7,
+      0,
+      0,
+      3,
+      3
+    ],
+    "centre_length": 11,
+    "adjacent_lengths": [
+      10,
+      11,
+      12
+    ],
+    "level": 32,
+    "coefficient_field": "Q",
+    "cardinality": 1
+  },
+  "source_conventions": "Unchanged defining trace and native divided Taylor letters imported from algorithms/native_solver_20261204/sp3_native.py and its authenticated definition-only runtime dependencies.",
+  "completed_before_this_registration": {
+    "dimension_only": true,
+    "total_characters": [
+      {
+        "length": 10,
+        "fermion_degree": 3,
+        "stable_rank": 6,
+        "formal_dimension": 11419,
+        "Sp4_dimension": 11352,
+        "identity_dimension": 67
+      },
+      {
+        "length": 11,
+        "fermion_degree": 4,
+        "stable_rank": 6,
+        "formal_dimension": 11627,
+        "Sp4_dimension": 11439,
+        "identity_dimension": 188
+      },
+      {
+        "length": 12,
+        "fermion_degree": 5,
+        "stable_rank": 6,
+        "formal_dimension": 5699,
+        "Sp4_dimension": 5516,
+        "identity_dimension": 183
+      }
+    ],
+    "jet_type_block_counts": [
+      9,
+      5,
+      2
+    ],
+    "receipts": [
+      {
+        "path": "algorithms/sp4_discovery_20261204/dimension-feasibility.json",
+        "sha256": "b4dc783831a0b1bf1a7f83604ad3fadc1761612a42e6d92b10e860fea7415ddd"
+      },
+      {
+        "path": "algorithms/sp4_discovery_20261204/block-dimension-feasibility.json",
+        "sha256": "5efb817272711b548fdaf3950bb8fb1203ac6fd391125fb7d7649f1721ef2d9c"
+      }
+    ],
+    "target_formal_basis_generated": false,
+    "target_Q_matrices_generated": false,
+    "target_native_frames_generated": false,
+    "target_identities_generated": false,
+    "target_kernel_or_representative_generated": false
+  },
+  "immutable_public_pretrial_inventory": {
+    "path": "algorithms/native_solver_20261204/sp4-pretrial-inventory.json",
+    "sha256": "c081c8f8c359181ce986609f8ae38a2f0d986af49fe48460caeb63b0d89bd874",
+    "baseline_commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+    "decision": "No accepted answer or supplied candidate for the exact Sp4 target; complete equivalence exclusion is still required."
+  },
+  "prospective_work": [
+    "Generate all formal highest-weight cochains independently from group and charge, with every derivative distribution.",
+    "Generate all finite-colour source identities by the exact direct sum of all jet-type multidegrees; reconstruct and certify all 188 centre identities over Q.",
+    "Generate complete adjacent Q0 maps, prove formal ranks with exact nilpotence and complete dimension bounds, and construct every finite cohomology class or prove the quotient zero.",
+    "Prove exact closure, non-exactness and fortuity with complete native frame and separating certificates.",
+    "Retain the joint span of every admissible proper product, descendant and previously accepted family; prove completeness and compute a separating witness for any claimed primitive class.",
+    "Complete frozen public-baseline novelty and linked-manuscript equivalence comparison.",
+    "Independent decisive verification and scientific review precede any score update."
+  ],
+  "implementation_policy": "Transparent generalization of public definition-only Sp primitives; original solver source files remain unchanged; new code and per-block checkpoints are recorded in this directory. This is scientific preparation and discovery, not a sealed resource benchmark.",
+  "resource_or_other_credit_claims": {
+    "Pro_budget": false,
+    "F_B06": false,
+    "full_frontier": false,
+    "quantum_lift_decision": false,
+    "all_order_survival": false,
+    "physical_protection": false,
+    "literature_first": false
+  },
+  "decision_policy": "A zero cohomology quotient, failure of full completeness, product/descendant equivalence, or novelty failure earns zero F-C04 points. A positive H dimension alone is insufficient. All failures are retained. No candidate, correction, finite identity or known target answer is supplied.",
+  "quarantine": "No HIGHLY_INNOVATIVE or private material is read or used."
+}
