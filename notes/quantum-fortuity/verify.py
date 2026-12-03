@@ -80,6 +80,16 @@ def native_rank_maps(repo, tmp):
         print(f"{group} {sizes}: {tuple(map(int, coefficients))}; "
               f"upper-to-middle off-diagonal {correction} * hbar")
 
+    # The p=4 Pfaffian spectator extraction multiplies the native bilinear
+    # action by -3/4. The five-letter contribution is -18 at each dimension.
+    # replay.py independently rebuilds every active Pfaffian orientation.
+    fourth_power = []
+    for dimension in (8, 7):
+        action = canonical(orthogonal(x, dimension, "SO_odd"))
+        fourth_power.append(-Fraction(3, 4) * action[gauginos] - 18)
+    assert fourth_power == [0, -3] and fourth_power[0] - fourth_power[1] == 3
+    print("SO(8) to SO(7) first-page defect: +3 times [S^4].")
+
 
 def product_receipts(repo):
     def record(filename):

@@ -1,4 +1,148 @@
-# Quantum fortuity at two weak-coupling cusps
+# Quantum fortuity and rank restriction
+
+[Download the 13-page PNG handout](quantum-fortuity-images.zip)
+
+## Ordinary rank restriction fails at one loop
+
+In the orthogonal trace complex, let $D$ be the defining dimension. The loop parameter $\hbar$ orders the supercharge $\mathbf Q_D=Q_{0,D}+\hbar Q_{1,D}+\cdots$. On tree cohomology, brackets denote classes and $d_{1,D}[X]=[Q_{1,D}X]$.
+
+Let $S=\operatorname{Tr}_D(\lambda_+\lambda_-)$ for the two first gaugino jets. Take the same fourth-power Pfaffian source $O_0$ at both dimensions. Reversing its odd trace gives a tree variation of Pfaffian degree nine, which vanishes for $D=7,8$. The native trace contractions give
+
+$$
+\begin{array}{c|r|r|c}
+D&\text{three-letter trace}&\text{five-letter traces}&d_{1,D}[O_0]\\ \hline
+8&18&-18&0\\
+7&15&-18&-3[S^4]
+\end{array}
+$$
+
+Ordinary block restriction $\pi_0$ sends $O_0,S$ to their evaluations at seven colours. Write $H(\pi_0)$ for its action on tree classes. The classical glueball theorem gives $[S^4]\ne0$ since $4<7-2$. Hence
+
+$$
+\bigl(H(\pi_0)d_{1,8}-d_{1,7}H(\pi_0)\bigr)[O_0]
+=3[S^4]\ne0 .
+$$
+
+For a filtered chain map $\pi_0+\hbar\pi_1+\cdots$, the right side would be represented by a tree boundary. Thus ordinary $\mathrm{SO}(8)\to\mathrm{SO}(7)$ restriction has no filtered quantum lift. The zero upper image and nonzero lower image persist under any invertible first-order coupling change.
+
+[Pfaffian source and coefficient](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/orthogonal_glueballs/first_family.md) · [Classical glueball theorem](https://arxiv.org/abs/math/0312452)
+
+## Free and torsion quantum fortuity
+
+At gauge rank $N$, let $\pi_N$ evaluate universal trace polynomials, including their closed colour loops, in the defining representation. This chain map induces $H(\pi_N)$ over the regular series $\mathbb Q[[\hbar]]$. A class is quantum monotone for this cover when it is in that image. Quantum fortuity is measured by the quotient.
+
+$$
+\begin{array}{c|c|c}
+ & H(\mathbf Q_N)/\operatorname{im}H(\pi_N)
+ & \text{after inverting }\hbar \\ \hline
+\mathrm{USp}(2)\text{ threshold singlet}
+ & \mathbb Q[[\hbar]] & \mathbb Q((\hbar))\\
+\mathrm{USp}(6)\text{ product block}
+ & \mathbb Q[[\hbar]]/(\hbar) & 0\\
+\mathrm{SO}(7)\text{ same product block}
+ & 0 & 0
+\end{array}
+$$
+
+The rank-one row has energy and spins $(E,J_L,J_R)=(19/2,5/2,0)$ and R-charges $(3/2,3/2,3/2)$. The two rank-three rows have $(E,J_L,J_R)=(11,1,0)$ and R-charges $(5,2,2)$.
+
+For $\mathrm{USp}(6)$, a marked graviton product $P(\hbar)$ and a finite-colour cochain $K$ with $Q_0K=P(0)$ give the closed class
+
+$$
+\mathcal O=\frac{P(\hbar)-\mathbf QK}{\hbar},\qquad
+[\mathcal O]\notin\operatorname{im}H(\pi_N),\qquad
+\hbar[\mathcal O]=[P(\hbar)] .
+$$
+
+Torsion can also occur in cohomology itself. In the separate $\mathrm{SO}(7)$ glueball sector, $S^4$ is universally closed. Its tree class is nonzero, and the Pfaffian source supplies a finite-colour primitive for $-3\hbar S^4$. Thus $[S^4]$ is a nonzero monotone class killed by $\hbar$.
+
+[Threshold and rank replays](https://github.com/lbotao399-stack/quantum-lifts-results/blob/research/quantum-fortuity-rank-specialization/notes/quantum-fortuity/replay.py) · [Symplectic product relation](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/taylor_hooks/bmn_633/README.md)
+
+## All five threshold singlet slices
+
+In $\mathrm{USp}(2)=\mathrm{SU}(2)$, fix the threshold charges and the flavour and dotted-spin singlet. At $t$ derivatives of each dotted sign, the three flavour degrees are $(4-t,4-t,4-t)$ and the letter number is $Y=7-t$. The two ranks are the incoming and outgoing tree ranks.
+
+$$
+\begin{array}{c|c|r|rr|r}
+t&Y&\dim C&\mathrm{in}&\mathrm{out}&\dim H(Q_0)\\ \hline
+0&7&11&4&6&1\\
+1&6&124&42&77&5\\
+2&5&223&76&147&0\\
+3&4&77&11&60&6\\
+4&3&3&0&3&0
+\end{array}
+$$
+
+At $t=1,3$, products of quadratic gravitons give square Cartan minors with integer determinants $32\,614\,907\,904$ and $97\,844\,723\,712$. At $t=0$, a rational functional annihilates all 197 predecessor traces and takes value $-20$ on the archived threshold core. These lower bounds meet the cohomology upper bounds from the two modular rank calculations.
+
+Let $\mathcal O$ be the completed threshold core. Its four corrections have derivative counts $(1,1)$ through $(4,4)$. Projecting coefficientwise to zero derivatives sends $\mathbf Q$ to $Q_0$. Stable symplectic tree cohomology at seven letters vanishes because its graviton generators have even length. For any power series $f$,
+
+$$
+f[\mathcal O]\in\operatorname{im}H(\pi_N)
+\quad\Longrightarrow\quad -20f=0
+\quad\Longrightarrow\quad f=0 .
+$$
+
+The eleven product completions and the core span by successive subtraction of the leading tree class. The quotient on the entire threshold singlet is therefore freely generated by the core.
+
+[Singlet product witnesses](https://github.com/lbotao399-stack/quantum-lifts-results/blob/research/quantum-fortuity-rank-specialization/notes/quantum-fortuity/threshold-products.json.gz) · [Four-correction threshold representative](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/supplement/supplement.tex#L2167)
+
+## How many powers can hide fortuity?
+
+Let $x$ be a homogeneous quantum cocycle whose tree term has Taylor derivative counts $(n_+,n_-)$. The order-$r$ supercharge $Q_r$ adds $r$ to both counts. Thus each differential preserves the two counts minus the power of $\hbar$.
+
+Suppose $\hbar^k[x]$ has a stable preimage. For a stable cocycle $Z$ and a finite-rank cochain $U$, this says
+
+$$
+\hbar^k x=\pi_N Z-\mathbf Q_N U,\qquad \mathbf Q Z=0 .
+$$
+
+Project all three terms to the two preserved degrees of $\hbar^kx$. In the coefficient of $\hbar^j$, the required derivative counts of $Z$ and $U$ are
+
+$$
+(n_+-k+j,\;n_--k+j).
+$$
+
+If $k>\min(n_+,n_-)$, one count at $j=0$ is negative. Then $Z$ and $U$ are both divisible by $\hbar$. Cochains are power series, so dividing their identity by $\hbar$ gives a closed stable preimage at exponent $k-1$. Iteration gives
+
+$$
+\begin{aligned}
+&\exists\,k\ge0:\quad\hbar^k[x]\in\operatorname{im}H(\pi_N)\\
+&\qquad\Longleftrightarrow\quad
+\hbar^{\min(n_+,n_-)}[x]\in\operatorname{im}H(\pi_N).
+\end{aligned}
+$$
+
+The nine-letter $\mathrm{USp}(6)$ class has $(n_+,n_-)=(1,1)$ and needs exactly one power. At $n_+=0$ or $n_-=0$, a completed class with a fortuitous leading tree class remains fortuitous over Laurent series.
+
+[Taylor-degree selection rule](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/supplement/supplement.tex#L211) · [Coefficient of the symplectic class](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/taylor_hooks/bmn_633/README.md)
+
+## Inside the odd orthogonal tower
+
+For $\mathrm{SO}(15)\to\mathrm{SO}(13)$, take $O_0$ from three scalar-marker determinants, six single gaugino paths and one double path. Its tree variation has Pfaffian degree 16 and vanishes at both dimensions. Evaluate $(Q_{1,15}-Q_{1,13})O_0$ on this trace expression before imposing the thirteen-colour relations.
+
+The target has five gauginos of each sign and two scalars of each flavour. Sorting each trace modulo tree commutators gives 257 multitrace coordinates. Write $R$ for row 2, counted from zero, of the archived thirteen-colour Pfaffians. Its degree is 14, so $R|_{13}=0$. The full rational calculation gives
+
+$$
+\begin{aligned}
+\operatorname{section}\bigl((Q_{1,15}-Q_{1,13})O_0\bigr)&=-120\operatorname{section}(R),\\
+\#\{\text{nonzero coordinates after sorting}\}&=122 .
+\end{aligned}
+$$
+
+For example, on the product of five gaugino bilinears and the three diagonal scalar bilinears the entries are $180$ and $-3/2$. The tree homotopy $h$ replaces a graded commutator by its second jet, with $Q_0h(w)=w-\operatorname{section}(w)$ on first-jet words. It gives an explicit correction on this source,
+
+$$
+\begin{aligned}
+\pi_1 O_0&=h\bigl((Q_{1,15}-Q_{1,13})O_0+120R\bigr)\big|_{13},\\
+Q_{0,13}\pi_1 O_0
+&=\pi_0Q_{1,15}O_0-Q_{1,13}\pi_0 O_0 .
+\end{aligned}
+$$
+
+This square commutes on the chosen tree class. Existence of a chain map on the whole odd orthogonal complex, or on the whole symplectic tower, remains open.
+
+[All 257 coordinates](https://github.com/lbotao399-stack/quantum-lifts-results/blob/research/quantum-fortuity-rank-specialization/notes/quantum-fortuity/odd_restriction.py) · [Thirteen-colour Pfaffians](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/orthogonal_glueballs/so11_j36/relations13.json.gz)
 
 ## One graviton product at two cusps
 
@@ -65,7 +209,7 @@ $$
 \end{aligned}
 $$
 
-An isomorphism of these two 150-dimensional survivor spaces must take some orthogonal direction outside the symplectic tree-monotone subspace. Applying this to an exact interacting state requires its survival and a physical transport identifying the two cusp limits. The formal product above supplies an operator to test for that identification.
+An isomorphism of these two 150-dimensional survivor spaces must take some orthogonal direction outside the symplectic tree-monotone subspace. Applying this to an exact interacting state requires its survival and a physical transport identifying the two cusp limits. The formal product in the preceding calculation supplies an operator to test for that identification.
 
 [Full charge-block audit](https://github.com/lbotao399-stack/quantum-lifts-results/blob/39a31d7542ae66760a46e1b9bfee4d7c44a287f8/algorithms/dual_singlets_20261118/l24-so7-sp3/README.md) · [Classical SO/Sp comparison](https://arxiv.org/abs/2510.24008)
 
@@ -191,7 +335,14 @@ $$
 \end{cases}
 $$
 
-The symplectic image therefore has 149 unit diagonal entries and one entry $\hbar$ in suitable power-series bases. Allowing Laurent series $\mathbb Q((\hbar))$ makes $\hbar$ invertible. The quotient then vanishes at both cusps. The state $[\mathcal O]$ itself survives.
+Identify the two formal parameters up to an invertible change. Let $T$ be any regular linear map taking the orthogonal stable image onto the symplectic stable image. Since the former is the whole module, the diagonal form and determinant in suitable bases are
+
+$$
+\operatorname{diag}(\underbrace{1,\ldots,1}_{149},\hbar),\qquad
+\det T=\hbar\,u(\hbar),\qquad u(0)\ne0 .
+$$
+
+Over Laurent series the inverse has a simple pole in one direction. Both quotients then vanish, and the symplectic state $[\mathcal O]$ survives. The calculation gives a condition on cusp transport carrying these two stable images onto each other.
 
 [Finite-colour product relation](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/taylor_hooks/bmn_633/README.md#the-first-quantum-product-relation-in-this-sector) · [Full charge-block audit](https://github.com/lbotao399-stack/quantum-lifts-results/blob/39a31d7542ae66760a46e1b9bfee4d7c44a287f8/algorithms/dual_singlets_20261118/l24-so7-sp3/README.md)
 
@@ -309,3 +460,81 @@ The compact replay uses two public commits in this repository and requires Pytho
 The script computes the six native two-letter coefficients, runs the rational tree-representative replay, and checks the pinned rank, coefficient and full-block records. The full native replays of the product reconstruction, the 1,832-coordinate symplectic primitive and the 2,689-coordinate returned boundary were also run for this note. They reproduce the archived receipts byte for byte. The full-block survivor count uses the cited audit, including its identification of the nonzero orthogonal descendant differential. [Product and primitive replay commands](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/taylor_hooks/bmn_633/README.md#replay) · [Full-block argument and representatives](https://github.com/lbotao399-stack/quantum-lifts-results/blob/39a31d7542ae66760a46e1b9bfee4d7c44a287f8/algorithms/dual_singlets_20261118/l24-so7-sp3/README.md)
 
 For the operator-level S-duality question, the remaining observable is the projection of the physically transported $\mathrm{SO}(7)$ product onto the $\mathrm{USp}(6)$ nine-letter quotient after fixing regular cusp representatives. The value $-112$ is the coefficient for the same **formal product recipe** in the symplectic trace complex. The protected-correlator dictionary and exact survival at finite coupling remain open for this comparison. [Operator-level S-duality milestone F06](https://github.com/lbotao399-stack/quantum-lifts-results/blob/8f546baf1b60121e15b0806ef87f02aeee190068/research-roadmap/MILESTONES.md#f06)
+
+## The Pfaffian family at two defining dimensions
+
+For $p\ge4$, the source has one scalar-marker determinant, six single gaugino paths and $p-4$ double paths. The logarithm of the normalized auxiliary Pfaffian gives the same trace expression at every $D$. Its tree variation has Pfaffian degree $p+5$, hence vanishes at $D=p+3,p+4$. The three-letter and five-letter contributions to its first image, in the defining-trace orientation, add to
+
+$$
+\begin{aligned}
+d_{1,D}[O_0]
+&=\frac{2^{p-4}}{(p-4)!}
+   \left(3(D-2)-18-\frac92(p-4)\right)[S^p]\\
+&=\frac{3\,2^{p-5}}{(p-4)!}(2D-3p-4)[S^p],\\
+\bigl(H(\pi_0)d_{1,p+4}-d_{1,p+3}H(\pi_0)\bigr)[O_0]
+&=\frac{6\,2^{p-5}}{(p-4)!}[S^p]\ne0 .
+\end{aligned}
+$$
+
+The lower target is nonzero because $p<(p+3)-2$. In even defining dimension all calculations take place in the reflection-even trace sector. Averaging a possible primitive over the colour reflection preserves its boundary. The result therefore also obstructs an extension on the full complex. The two dimensions are consecutive and alternate orthogonal types $B$ and $D$. [Native source and trace weights](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/orthogonal_glueballs/first_family.md) · [Classical glueball theorem](https://arxiv.org/abs/math/0312452)
+
+The obstruction has an all-order consequence on the source. Specialize the colour parameter in the first action, keeping its output as an ordered trace expression. Put $K_D=h(Q_{1,D}O_0)|_D$, using the tree homotopy on pure gaugino words. The input $O_0$ has just three flavour slots. Its first image and $K_D$ have zero flavour slots. The $r$-th quantum action requires $3r$ slots. Thus at $p=4$
+
+$$
+\begin{aligned}
+\mathbf Q_8(O_0-\hbar K_8)&=0,\\
+\mathbf Q_7(O_0-\hbar K_7)&=-3\hbar S^4 .
+\end{aligned}
+$$
+
+The upper cocycle is nonexact over regular series. A tree primitive at $D=8$ would restrict to a tree primitive at $D=7$, where $d_{1,7}[O_0]\ne0$. At $D=7$ the universally closed $S^4$ gives a nonzero regular cohomology class annihilated by $\hbar$. This is torsion already in cohomology. In the rank-three symplectic product block the class with leading term $-112[\omega_{\rm low}]$ survives Laurent extension and its *coset* has annihilator $(\hbar)$. [Tree homotopy on ordered traces](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/orthogonal_glueball_second_pair.py#L20)
+
+## The 257-coordinate odd orthogonal calculation
+
+For the cubic determinant source at $p=7$, an empty closed colour loop is the only term in the first trace action that can distinguish $D=15$ and $D=13$ before evaluation. It keeps both active inputs on one trace. In a surviving sorted output that trace contains one gaugino of each sign, with all its other letters scalar. A repeated odd letter in a sorted trace is zero. Every surviving spectator is an even-length sorted trace. These conditions enumerate the dimension-dependent part of the first action.
+
+For each target choose each distinct trace containing both gauginos in turn. In its Pfaffian precursor replace the two gauginos by the three scalar flavours. Evaluate the odd-trace reversal primitive on every orientation and take $Q_{1,15}-Q_{1,13}$. Multiply its marker polynomial by the sorted spectator marker polynomials. Extract all six ordered odd markers, the cube of the scalar determinant and one double-path marker. Repeated identical spectators carry the factorial denominator of the trace exponential. This computes each coordinate in the full sorted basis of weight $(5,5;2,2,2)$. The calculation gives 122 nonzero entries and 135 zeros.
+
+For the three archived finite-colour Pfaffians, sorting gives two zero vectors and one nonzero vector. Row 2 has the two paths $(-,+)$ and $(+,-)$, singles $(1,2,0)$ and $(2,1,0)$, and auxiliary matrix coefficients $(-2,2,1,1)$ and $(1,1,1,1)$ in the archived basis $(H,E,F,1)$. With $R$ equal to that ordered trace relation, five independent full-multitrace evaluations of the first-action difference give
+
+$$
+\begin{array}{c|rrrrr}
+\text{coordinate (zero-based)}&0&2&6&10&255\\ \hline
+\operatorname{section}((Q_{1,15}-Q_{1,13})O_0)&180&-2520&5040&5040&-604800
+\end{array}
+$$
+
+All 257 entries of $\operatorname{section}((Q_{1,15}-Q_{1,13})O_0+120R)$ vanish over the rationals. Since $R$ has Pfaffian degree 14, its value in thirteen colours is zero. Applying $h$ before evaluation gives the displayed primitive there. This one-input calculation leaves higher extension equations and other inputs open. [Archived Pfaffian specifications](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/orthogonal_glueballs/so11_j36/relations13.json.gz) · [Complete contraction and direct checks](odd_restriction.py)
+
+## An independent survival check for the threshold singlet
+
+For the threshold core the outgoing $d_r$ target has $t=r$ and $Y=8-r$. For $r=1,2,3,4$ the native engine gives the following joint rank test. Here $\rho_C$ restricts leading representatives to Cartan-valued letters, $\dim C$ is an integer-character dimension, and the displayed ranks are computed at both primes.
+
+$$
+\begin{array}{c|c|r|r|r|r}
+r&Y&\dim C&\operatorname{rank}Q_{0,\rm in}
+ &\operatorname{rank}Q_{0,\rm out}&\operatorname{rank}(\rho_C|_{\ker Q_0})\\ \hline
+1&7&116&77&39&0\\
+2&6&258&147&100&11\\
+3&5&109&60&49&0\\
+4&4&8&3&4&1
+\end{array}
+$$
+
+The sum of the last two columns is the rank of the stacked outgoing and Cartan map. Together with the incoming rank it equals $\dim C$ on all four rows, proving that the rational Cartan kernel on tree cohomology is zero. Every positive-page image has zero Cartan restriction by the marked-product discriminant identity. A later page in each of these targets still injects into its Cartan polynomials. Thus all four outgoing differentials of the core vanish. Higher orders would require a negative flavour degree. Incoming orders into the zero-derivative core would require a negative dotted degree. [Cartan-image proof](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md) · [Index-partner calculations](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/su2_threshold_index/README.md)
+
+The eleven product directions have nonzero independent Cartan evaluations within their two respective derivative slices. Hence they have zero intersection with incoming images, and their marked-product completions exclude outgoing differentials. Together with the core this gives twelve independent Laurent classes in the threshold singlet. The twelve classes also generate regular cohomology by completeness. A surjection from a free module on twelve generators to a module of rank twelve has zero kernel over $\mathbb Q[[\hbar]]$. Projection to seven letters at zero derivatives annihilates the whole stable image and pairs with the core by a unit. Consequently
+
+$$
+H(\mathbf Q_N)\cong\mathbb Q[[\hbar]]^{12},\qquad
+\operatorname{im}H(\pi_N)\cong\mathbb Q[[\hbar]]^{11},\qquad
+H(\mathbf Q_N)/\operatorname{im}H(\pi_N)\cong\mathbb Q[[\hbar]].
+$$
+
+## Replaying the new calculations
+
+The native replay needs a local calculation checkout at commit `c778cd7c3ceb72ad8082d791b2aee5f0df082164`, its Python environment with NumPy, SciPy and python-flint, and a C++17 compiler. From the checkout of this note run
+
+    python3 notes/quantum-fortuity/replay.py --native-repo /path/to/calculation-checkout
+
+The replay rebuilds the one- and twelve-orientation contractions at defining dimensions 7, 8 and 11, the Pfaffian coefficients on both diagonals for $4\le p\le14$, and the full odd-family defect. It recomputes the rational threshold functional, both singlet runs at primes 1000003 and 2147483647, and the two integer product determinants from the [eleven saved highest-weight combinations](threshold-products.json.gz). Every factor of every product is checked in the nonabelian trace complex for tree closure and its raising action. The combinations have zero raising, and each Cartan determinant uses the expanded defining traces. The character dimensions and modular rank lower bounds give rational cohomology upper bounds. The explicit rational core and products attain them. The four-correction completion of the core is the one in the cited supplement. [Native singlet engine](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/taylor_hooks/native/engine.cpp) · [Threshold completion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/supplement/supplement.tex#L2167)
