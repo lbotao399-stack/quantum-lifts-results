@@ -362,11 +362,22 @@
     {
       "title": "One reusable complete solver",
       "scope": "All three fixed performance-panel tasks in the protocol.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Build a complete group/charge-driven SO(11) certificate path, then implement the same input contract for the other two fixed tasks.",
+      "status": "met",
+      "evidence": [
+        "complete_integration_review_20261204",
+        "autonomous_complete_panel_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "python3 -B algorithms/reusable_solver_20261204/verify_panel.py",
+          "path": "algorithms/reusable_solver_20261204/receipts/complete-panel.json",
+          "commit": "da1fa85f5c6856a4f687c330f1ccaf21072888fd",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/da1fa85f5c6856a4f687c330f1ccaf21072888fd/algorithms/reusable_solver_20261204/INDEPENDENT_PANEL_REVIEW.md"
+        }
+      ],
+      "assessment": "One group/complete-charge/output entry point constructs all three frozen panel tasks without supplied answer vectors, ranks, kernels or duals. SU3 includes all proper-factor charge/parity channels; Sp3 includes the complete finite relation and fortuitous quotient; SO11 includes exhaustive first-image coordinates, complete lower-page target quotients, homogeneous freedoms and explicit whole-chain singlet projection. Separate decisive scientific reviews pass. This earns one point, with no speedup, Pro-budget or discovery award.",
+      "next_action": "Freeze complete reference implementations and comparable end-to-end cold measurements before attempting F-B04/F-B05; a reusable solver is not itself a performance or Pro-discovery result.",
       "id": "F-B03",
       "track": "B",
       "points": 1,
@@ -377,7 +388,8 @@
         "F-A01",
         "F-A02",
         "F-A03"
-      ]
+      ],
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "Tenfold end-to-end CPU reduction",
@@ -479,9 +491,12 @@
         "portable_replay",
         "coupled_solver",
         "common_native_format_20261204",
-        "native_progress_review_20261204"
+        "native_progress_review_20261204",
+        "complete_integration_review_20261204",
+        "complete_common_certificates_20261204",
+        "complete_g2_reconstruction_20261204"
       ],
-      "next_action": "Keep the accepted native import scope and hashes fixed; additional imports require complete independent native reconstruction.",
+      "next_action": "Preserve the complete native imports, all source reconstruction provenance and exact rational scope; any further import must meet the same complete-entry requirement.",
       "id": "L-C03",
       "track": "B",
       "points": 1,
@@ -498,9 +513,37 @@
           "path": "algorithms/common_native_engine_20261204/common-verification.json",
           "exit_code": 0,
           "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        },
+        {
+          "command": "python algorithms/common_certificates_20261204/verify.py /tmp/lbt_common_certificates_20261204/su3.json.gz --receipt /tmp/lbt_common_certificates_20261204/su3-verification.json",
+          "path": "algorithms/common_certificates_20261204/receipts/su3-verification.json",
+          "commit": "19519fee406112ca3246a97870cba817db5cb463",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19519fee406112ca3246a97870cba817db5cb463/research-roadmap/unified/reviews/2026-12-04-complete-integration.json"
+        },
+        {
+          "command": "python algorithms/common_certificates_20261204/verify.py /tmp/lbt_common_certificates_20261204/so11.json.gz --receipt /tmp/lbt_common_certificates_20261204/so11-verification.json --mutation-tests",
+          "path": "algorithms/common_certificates_20261204/receipts/so11-verification.json",
+          "commit": "19519fee406112ca3246a97870cba817db5cb463",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19519fee406112ca3246a97870cba817db5cb463/research-roadmap/unified/reviews/2026-12-04-complete-integration.json"
+        },
+        {
+          "command": "python algorithms/common_certificates_20261204/verify.py /tmp/lbt_common_certificates_20261204/g2.json.gz --receipt /tmp/lbt_common_certificates_20261204/g2-verification.json",
+          "path": "algorithms/common_certificates_20261204/receipts/g2-verification.json",
+          "commit": "19519fee406112ca3246a97870cba817db5cb463",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19519fee406112ca3246a97870cba817db5cb463/research-roadmap/unified/reviews/2026-12-04-complete-integration.json"
+        },
+        {
+          "command": "python algorithms/algorithm_attack_20261204/verify_g2_complete_certificate.py --inputs /tmp/algorithm_attack_g2_inputs --reconstruction /tmp/algorithm_attack_g2_final",
+          "path": "algorithms/algorithm_attack_20261204/receipts/complete-certificate.json",
+          "commit": "19519fee406112ca3246a97870cba817db5cb463",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19519fee406112ca3246a97870cba817db5cb463/research-roadmap/unified/reviews/2026-12-04-complete-integration.json"
         }
       ],
-      "assessment": "The common schema now includes every coordinate of the three prospectively declared imports. Fresh native reconstruction and separate complete-minor evaluators pass; all34 SU3 cycles/full duals are included. Twelve corruption controls reject incompatible fields, frames, gradings and incomplete row coverage. Larger SU3 proper-factor and G2 column claims remain excluded.",
+      "assessment": "The full frozen scope is now met: complete SU3, orthogonal relation-ideal and entire G2-column certificates share one exact format and verifier. Every required minor entry is independently reconstructed, including all 9,653,904 primary G2 source entries and4,264 supplemental entries. All4771521 G2 augmented entries, full rational basis/duals, all native row coverage and ten corruption controls pass. This closes the larger-G2 gap explicitly excluded by the prior narrow import; it earns no second C03 point.",
       "accepted_date": "2026-12-04"
     },
     {
@@ -627,7 +670,9 @@
         "coupled_solver",
         "conventions",
         "common_native_engine_20261204",
-        "native_progress_review_20261204"
+        "native_progress_review_20261204",
+        "complete_integration_review_20261204",
+        "complete_native_matrix_engine_20261204"
       ],
       "next_action": "Extend the gauge interface only after complete character saturation and independent native verification.",
       "id": "L-C09",
@@ -648,9 +693,16 @@
           "path": "algorithms/common_native_engine_20261204/independent-review.json",
           "exit_code": 0,
           "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        },
+        {
+          "command": "python algorithms/common_native_matrix_engine_20261204/run.py --reference-root . --output /tmp/common-native-engine-results.json",
+          "path": "algorithms/common_native_matrix_engine_20261204/checks/exact-comparison.json",
+          "commit": "da1fa85f5c6856a4f687c330f1ccaf21072888fd",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/da1fa85f5c6856a4f687c330f1ccaf21072888fd/algorithms/common_native_matrix_engine_20261204/checks/ROOT_REPLAY_REVIEW.md"
         }
       ],
-      "assessment": "The same engine completes every length of the predeclared SU3/SO7/G2 native column with only gauge data changed. Independent full character counts, finite relations, native action, nilpotence and cycle/dual checks pass. The extension assumptions are explicit.",
+      "assessment": "The same engine completes every length of the predeclared SU3/SO7/G2 native column with only gauge data changed. Independent full character counts, finite relations, native action, nilpotence and cycle/dual checks pass. The extension assumptions are explicit. The separate complete matrix-engine replay agrees on all 2,801 mathematical fields. Its C03 dependency now includes the full larger G2 reconstruction; additional supporting implementations earn no extra point.",
       "accepted_date": "2026-12-04"
     },
     {
@@ -969,7 +1021,10 @@
       "status": "met",
       "evidence": [
         "scalar_singlet_rule_20261204",
-        "native_progress_review_20261204"
+        "native_progress_review_20261204",
+        "complete_integration_review_20261204",
+        "concurrent_physics_reaudit_20261204",
+        "orthogonal_first_rule_20261204"
       ],
       "receipts": [
         {
@@ -980,7 +1035,7 @@
           "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
         }
       ],
-      "assessment": "The fixed nonconstant multiplicity rule agrees with all12 certified training sectors at three ranks and four levels. New evaluated SU5/SU6 singlet series and odd-support thresholds are separated from the inherited commuting-scheme theorem and generic scalar protection.",
+      "assessment": "The fixed nonconstant multiplicity rule agrees with all12 certified training sectors at three ranks and four levels. New evaluated SU5/SU6 singlet series and odd-support thresholds are separated from the inherited commuting-scheme theorem and generic scalar protection. A separate exact orthogonal support rule supplies additional training/mechanism evidence, with no duplicate point.",
       "next_action": "Retain the fixed rule and full training table; any revised prediction rule begins a separately registered trial.",
       "id": "F-D03",
       "track": "D",
@@ -999,7 +1054,9 @@
       "status": "met",
       "evidence": [
         "scalar_predictions_trial2_20261204",
-        "native_progress_review_20261204"
+        "native_progress_review_20261204",
+        "complete_integration_review_20261204",
+        "concurrent_physics_reaudit_20261204"
       ],
       "receipts": [
         {
@@ -1029,7 +1086,10 @@
       "status": "met",
       "evidence": [
         "scalar_singlet_mechanism_20261204",
-        "native_progress_review_20261204"
+        "native_progress_review_20261204",
+        "complete_integration_review_20261204",
+        "concurrent_physics_reaudit_20261204",
+        "orthogonal_unbounded_proof_20261204"
       ],
       "receipts": [
         {
@@ -1040,7 +1100,7 @@
           "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
         }
       ],
-      "assessment": "The predeclared unbounded level domain has an exact rational-series and recurrence proof, complete low cases and all correction freedom. The new rank-dependent first odd scalar singlets follow uniformly. Protected-sector consequences retain the stated untwisted operator-comparison hypothesis.",
+      "assessment": "The predeclared unbounded level domain has an exact rational-series and recurrence proof, complete low cases and all correction freedom. The new rank-dependent first odd scalar singlets follow uniformly. Protected-sector consequences retain the stated untwisted operator-comparison hypothesis. The separately proved odd-r orthogonal positive domain strengthens this gate without an additional award; its unresolved zero corners are retained.",
       "next_action": "Other gauge or flavour domains and stronger physical comparisons require their own complete proofs.",
       "id": "F-D05",
       "track": "D",

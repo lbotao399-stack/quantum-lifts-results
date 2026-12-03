@@ -2,26 +2,26 @@
 
 # Current unified research score
 
-**50/100**; raw earned points **50/100**; **23/67** gates met.
+**51/100**; raw earned points **51/100**; **24/67** gates met.
 
 Rubric 1.0 · 2026-12-04 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **5**. Net official change from the fixed baseline: **+5**.
+New scientific gate points after the merger: **6**. Net official change from the fixed baseline: **+6**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
 | Area | Earned | Maximum |
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
-| B · Algorithms and Pro discovery / 算法 | 8 | 23 |
+| B · Algorithms and Pro discovery / 算法 | 9 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 9 | 17 |
 | D · Physical understanding and prediction / 物理 | 8 | 13 |
 | E · Perturbative lifts / 微扰提升 | 10 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 0 | 6 |
-| **Total** | **50** | **100** |
+| **Total** | **51** | **100** |
 
 ## High-score thresholds
 
@@ -42,7 +42,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-A05](MILESTONES.md#f-a05) | Finite claim inventory and honest coverage | 2 / 2 | met |
 | [F-B01](MILESTONES.md#f-b01) | Dimension-complete production input construction | 3 / 3 | met |
 | [F-B02](MILESTONES.md#f-b02) | Lossless distributed assembly | 3 / 3 | met |
-| [F-B03](MILESTONES.md#f-b03) | One reusable complete solver | 0 / 1 | open |
+| [F-B03](MILESTONES.md#f-b03) | One reusable complete solver | 1 / 1 | met |
 | [F-B04](MILESTONES.md#f-b04) | Tenfold end-to-end CPU reduction | 0 / 1 | open |
 | [F-B05](MILESTONES.md#f-b05) | Hundredfold CPU and tenfold memory reduction | 0 / 1 | open |
 | [F-B06](MILESTONES.md#f-b06) | A Pro-budget new discovery and complete lift decision | 0 / 3 | open |
@@ -107,14 +107,13 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
-| F-B03 | None | Build a complete group/charge-driven SO(11) certificate path, then implement the same input contract for the other two fixed tasks. |
 | F-C04 | None | Search a declared new full-jet sector with the complete known-family and proper-product quotient retained. |
-| F-B04 | F-B03 | Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio. |
-| F-B06 | F-B03, F-C04 | After the generic engine exists, freeze an unseen SO(11) search window and run one fully logged budgeted discovery trial. |
+| F-B04 | None | Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio. |
+| F-B06 | F-C04 | After the generic engine exists, freeze an unseen SO(11) search window and run one fully logged budgeted discovery trial. |
 | F-E05 | None | Choose a complete d1-surviving source/target channel and decide its full d2 quotient. |
 | F-E06 | None | Choose a complete source/target channel surviving d1,d2,d3 and decide its full d4 quotient. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
-| F-B08 | F-B03 | Replace the dominant enumeration/elimination with a proved complete reduction and derive explicit work counts. |
+| F-B08 | None | Replace the dominant enumeration/elimination with a proved complete reduction and derive explicit work counts. |
 | F-B05 | F-B04 | Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks. |
 | F-B07 | F-B06 | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
 | F-C06 | F-C04 | Build a family registry with common constructions, three members per family and explicit equivalence exclusions. |
