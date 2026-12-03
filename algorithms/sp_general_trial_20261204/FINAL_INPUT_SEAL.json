@@ -1,0 +1,84 @@
+{
+  "all_other_agents_paused": true,
+  "artifacts": [
+    {
+      "bytes": 1128,
+      "path": "trials/attempt-01/LAUNCHER_BUILD.json",
+      "sha256": "9fb4faa429d2f8912b9797872323a44c08483d7264b0df7ba50dcfe868a7b7f3"
+    },
+    {
+      "bytes": 275295,
+      "path": "trials/attempt-01/frozen_input.tar.gz",
+      "sha256": "bf412d9948670af21b5d96dea011eff3c33da0e6fc3e2c504863911ac0fd4da3"
+    },
+    {
+      "bytes": 12252,
+      "path": "trials/attempt-01/input-manifest.json",
+      "sha256": "3a6bc10cac7326f83018b56d6b42d124f64c01fc41c86c887a6b59a868d63799"
+    },
+    {
+      "bytes": 17156,
+      "path": "trials/attempt-01/preparation-spec.json",
+      "sha256": "b5baed93ae547897fc6c7b95f1b3910599b9c53415a65a6c99734b0e82b027ed"
+    }
+  ],
+  "bootstrap_sha256": "3efd8b6d0d85f0542ed986ed8c9ece972c055697630ae64f05747d5334c7a9a0",
+  "complete_prepared_files": 50,
+  "dependency_bytes": 250434243,
+  "dependency_files": 2708,
+  "dependency_manifest_sha256": "51642a5f92633583c64d90ce1ef60d9ab4558cc2e53b6062446dd1ea4951426d",
+  "family_coverage_sha256": "1826bd2bbb777ade211381fd7be208c40fb48dea9bf72d2a4ee3e4606ec2923e",
+  "generic_runtime_library_sha256": "f196f22965573812ca9c211275b34325afeca231ed15bad4ca45e4403f8107fd",
+  "input_manifest_sha256": "3a6bc10cac7326f83018b56d6b42d124f64c01fc41c86c887a6b59a868d63799",
+  "launch_command": "exec taskset --cpu-list 0,1,2,3 /workspace/scratch/5464ebb5158b/runs/pro-sp4-attempt-01-launcher /workspace/scratch/5464ebb5158b/runs/pro-sp4-attempt-01-input /workspace/scratch/5464ebb5158b/runs/pro-sp4-attempt-01-output /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python 3a6bc10cac7326f83018b56d6b42d124f64c01fc41c86c887a6b59a868d63799 formal",
+  "launcher_binary_sha256": "c596b2e441dcdbcecc88158ebbfb8351f326d515f02b34867b33821b604b86e2",
+  "launcher_source_sha256": "83f7a237fa2638b86db0faaeb8b94f8d8062d5094e2a87ff9fa9a7619475ff06",
+  "materialization_metadata_changes": [
+    "all_other_agents_tool_work_paused",
+    "prospective_registration_commit",
+    "status"
+  ],
+  "pause_evidence": {
+    "common_engine": "Explicit pause acknowledgement, no outstanding tool or process.",
+    "physics_rule": "All checks complete; explicit pause, no running process.",
+    "score_audit": "Final45-entry registration review PASS and explicit pause, no running process."
+  },
+  "prelaunch_checks": {
+    "dependencies_equal_accepted_sandbox_snapshot": true,
+    "every_input_hash_verified": true,
+    "exact_registered_CPU_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "fresh_output_absent": true,
+    "launcher_equal_accepted_sandbox_binary": true,
+    "no_changed_scientific_input": true,
+    "no_extra_input_or_symlink": true,
+    "target_calculations": 0
+  },
+  "preparer_sha256": "157677d9a4e950a7f263ad4c57eab64f67487f3c8dcb82ff9e482f8666e3ccc7",
+  "prospective_registration_commit": "9f7e9ba1af2d1aff9e760878cd22449aedc1248f",
+  "schema": "final-source-only-pro-input-seal-v1",
+  "scientific_points_awarded": 0,
+  "source_freeze_commit": "b4e200f8a5182be33f95513a633fc38538c60253",
+  "source_freeze_field_handling": "The unused null field in the draft spec is unchanged; the real immutable source freeze is bound by the registration and this seal. No scientific byte was changed.",
+  "status": "sealed_before_target_execution",
+  "task": {
+    "control_only": false,
+    "first_identity_reduction": true,
+    "group": "Sp",
+    "input_kind": "group_and_complete_charges_only",
+    "length": 11,
+    "rank": 4,
+    "weight_dot_first": [
+      1,
+      1,
+      7,
+      2,
+      2
+    ]
+  },
+  "unchanged_reviewed_source_entries": 45
+}
