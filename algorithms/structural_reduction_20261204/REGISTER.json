@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "registration_date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "purpose": "Prospective attempt at frozen unified gate F-B08; lbt tests GPT-assisted mathematical exploration.",
+  "status_before_remote_commit": "Prospective family registration; sealed by the GitHub commit containing this exact file. Implementation supplement and all scientific results remain pending.",
+  "gate": "F-B08",
+  "policy_file": "research-roadmap/unified/source-tests.json",
+  "policy_entry": "F-B08",
+  "baseline_repository_commit": "2a7be65b0a6a6984c15b8f62ede9a0196fb81e9a",
+  "family": {
+    "existing_parameter": "p, the native pure-glueball power",
+    "domain": "Every integer p >= 6",
+    "gauge_group": "SO(p+5)",
+    "defining_dimension": "N=p+5",
+    "gauge_algebra_rank": "floor((p+5)/2)",
+    "native_target": "S^p, S=Tr_N(lambda_+ lambda_-)",
+    "native_target_charges": "(p,p;0,0,0)",
+    "native_level": "j=6p",
+    "requested_page": 3,
+    "reflection_scope": "Complete colour-reflection-even sector at even N; the odd sector cannot map to the even target.",
+    "derivative_scope": "Complete native W=1 source/correction spaces, all applicable first/second Taylor jets, all lower-page target ambiguities. The pure target has W=0.",
+    "output": "Full native source and correction construction, complete lower-page target checks, exact nonzero d3 coefficient in the original source normalization, whole-chain singlet prescription, all allowed bare-kernel exclusions, and independent characteristic-zero verification.",
+    "no_success_assumed": true
+  },
+  "tasks": [
+    {
+      "role": "fixed_panel",
+      "panel_id": "SO11-j36-S6-d3",
+      "N": 11,
+      "p": 6,
+      "j": 36,
+      "known_answer_status": "Published control"
+    },
+    {
+      "role": "new_harder_task",
+      "N": 14,
+      "p": 9,
+      "j": 54,
+      "known_answer_status": "No answer computed or read by the attempt participant before this registration"
+    },
+    {
+      "role": "new_harder_task",
+      "N": 15,
+      "p": 10,
+      "j": 60,
+      "known_answer_status": "No answer computed or read by the attempt participant before this registration"
+    }
+  ],
+  "known_development_controls": [
+    {
+      "N": 11,
+      "p": 6,
+      "j": 36
+    },
+    {
+      "N": 12,
+      "p": 7,
+      "j": 42
+    },
+    {
+      "N": 13,
+      "p": 7,
+      "j": 42
+    },
+    {
+      "N": 13,
+      "p": 8,
+      "j": 48
+    }
+  ],
+  "mathematical_method": {
+    "source": "Generate the scalar determinant-cube projector from complete raising equations; insert all six original single ghost markers and p-6 original double ghost paths. Use the published trace-log Pfaffian coefficient and literal odd-trace reversal homotopy.",
+    "complete_first_image": "Enumerate the full ordered quotient and every inverse-Fierz/reversal parent through a bounded active-core plus S-spectator representation. No symmetry-probe reconstruction or covariance of the chosen homotopy is assumed.",
+    "lower_adjoint": "Generate the first and second adjoints from the target, enumerate every entering Q0/Q1 column, and check both identities exactly.",
+    "finite_relations": "Use the complete orthogonal second fundamental theorem. At grade2, the ghost-capacity slack is exactly2. Enumerate every bounded exceptional path core and every permitted occupation of the ten repeatable quadratic ghost path species; retain all scalar and dotted data. Prove grade0 and grade1 full-weight relation spaces vanish by strict ghost-capacity inequalities.",
+    "correction_freedom": "Solve the complete ordered first-image equality. A corrected second adjoint must annihilate every SFT spanning generator, either explicitly or by a complete symbolic coefficient identity. Preserve every homogeneous correction freedom.",
+    "terminal": "Use the native adjacent-commutator homotopy with a universal telescoping certificate on all pure-gaugino traces; certify that only S^p remains as its section and every terminal primitive has zero positive-order quantum image.",
+    "higher_kernels": "Verify the complete W=1 applicability argument: at most k+2 flavour slots occur on k+1 inputs, while Q_k requires3k, hence Q_k vanishes for every k>=2.",
+    "source_normalization": "No field, trace, source or supercharge rescaling. Repeated even-path counts retain the exact original coefficient/factorial convention.",
+    "independent_check": "A second implementation of the decisive path/Fierz or source-coefficient operation and exact complete certificates; a wrapper calling the same kernel alone is insufficient."
+  },
+  "reference_inventory": {
+    "principal_complete_native_driver": "algorithms/orthogonal_extremal_first_20261203/so11_task.py at baseline_repository_commit",
+    "principal_full_terminal_stage": "algorithms/orthogonal_extremal_first_20261203/terminal_native.py at baseline_repository_commit",
+    "source_hash_manifest": "reference-source-hashes.json",
+    "original_forward_and_transposed_methods": [
+      "Published SO11 full forward ordered-source pairing and native first-image construction",
+      "Published SO11 transposed inverse-Fierz/odd-reversal pairing",
+      "Published complete source/correction/finite-relation construction incorporated in so11_task.py"
+    ],
+    "scope_extension": "Only charge/rank parameters and complete inventories may extend beyond the panel. Any replacement of an original enumeration/elimination method by the proposed reduction belongs to the new algorithm, not the reference.",
+    "required_preacceptance_audit": "Inventory every valid original complete reference, identify any existing universally compressed terminal or relation certificate, and prove the chosen exponential lower bound applies to the fixed reference that the frozen protocol admits. No deliberately slow reference or unmeasured timeout is admissible."
+  },
+  "work_comparison": {
+    "reference_lower_bound": "At least4^p/[8p(2p+1)] nonzero aperiodic non-reflection-fixed balanced single traces for every p>=16 in the enumerating terminal stage. Include every other reference stage and all exact verification costs.",
+    "new_upper_bound_requirement": "Derive an explicit polynomial bound in p for construction, exact rational arithmetic, complete SFT-generator checks, output production, and independent verification. Specify all coefficient bit-length and determinant bounds.",
+    "ratio_requirement": "Prove new_upper_bound/reference_lower_bound tends to zero as the same p tends to infinity.",
+    "timing_claim": "No F-B04/F-B05/L-C06 timing credit is claimed by this registration. Timings remain execution evidence and cannot substitute for the asymptotic proof.",
+    "resource_record": "Record wall time, total process-tree CPU, simultaneous memory accounting method, machine information, exit status and every failed/restarted attempt."
+  },
+  "input_exclusions": [
+    "No stored answer, source vector, correction, dual, rank or pairing for either p9/p10 task.",
+    "No new SU2/Sp1/SO3 scan.",
+    "No quarantined HIGHLY_INNOVATIVE or private research.",
+    "No remote cluster, GPU or remote mathematical solver.",
+    "No finite-relation truncation, omitted derivatives, frozen homogeneous freedom, or extrapolation from selected symmetry coordinates."
+  ],
+  "trial_rules": {
+    "before_remote_seal": "No p9/p10 answer computation or reading is permitted.",
+    "development": "Generic implementation and the listed already-published controls are permitted after the family registration. Preserve source versions and failures.",
+    "before_final_harder_runs": "Freeze source, independent verifier, exact input hashes, reproduction commands and output schema in a dated implementation supplement. No task-specific expected data may be imported.",
+    "failure": "Retain every failed or unresolved case. A revised family or replacement task requires a fresh prospective registration. Partial completion earns zero.",
+    "acceptance": "All four unchanged F-B08 conditions and its F-B03 prerequisite must pass independent review before any score change."
+  }
+}
