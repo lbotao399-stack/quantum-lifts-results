@@ -1,0 +1,87 @@
+{
+  "status": "prospective_parent_transport_and_complete_primitive_audit_amendment",
+  "registered_at_utc": "2026-12-03T23:56:18Z",
+  "parent_registration_commit": "b9590b6a79b47e9daff278690afb510bd0b6a8bb",
+  "parent_registration_sha256": "ade7aa577bf41e484f423c3bfa7dac450546575e04378dcbccaba92a59a94639",
+  "principal_gate": "F-C04",
+  "reason": "The omega target may be a symmetry descendant. Its nonzero cohomology alone would then fail the unchanged full primitive quotient. This amendment registers a potential lower representative and its own complete descendant audit before any parent construction.",
+  "completed_before_amendment": {
+    "omega_complete_formal_source_generation": true,
+    "omega_formal_dimension": 11627,
+    "omega_native_dimension_from_character": 11439,
+    "omega_source_identities_certified_in_first_three_blocks": 50,
+    "omega_remaining_source_blocks": "running",
+    "omega_full_adjacent_complex": "running",
+    "omega_finite_cohomology_decision": false,
+    "parent_sector_dimension_calculation": false,
+    "parent_representative_construction": false,
+    "parent_maps_or_return_composition_calculated": false
+  },
+  "candidate_parent_domain": {
+    "group": "Sp(4)=USp(8)",
+    "rank": 4,
+    "native_dotted_first_weight": [
+      1,
+      1,
+      7,
+      2,
+      2
+    ],
+    "native_flavour_first_weight": [
+      7,
+      2,
+      2,
+      1,
+      1
+    ],
+    "length": 11,
+    "level": 28,
+    "cardinality": 1
+  },
+  "fixed_literal_operator_order": [
+    {
+      "flavour_index_zero_based": 1,
+      "dotted_direction": "plus",
+      "operator": "theta_2 partial_z_plus"
+    },
+    {
+      "flavour_index_zero_based": 1,
+      "dotted_direction": "minus",
+      "operator": "theta_2 partial_z_minus"
+    },
+    {
+      "flavour_index_zero_based": 2,
+      "dotted_direction": "plus",
+      "operator": "theta_3 partial_z_plus"
+    },
+    {
+      "flavour_index_zero_based": 2,
+      "dotted_direction": "minus",
+      "operator": "theta_3 partial_z_minus"
+    }
+  ],
+  "native_letter_action": {
+    "theta_i_partial_z_plus": "Zero unless a>0 and i absent from theta; otherwise (a,b,theta) maps to (a-1,b,sorted(theta union {i})) with coefficient (-1)^(number of existing theta entries smaller than i).",
+    "theta_i_partial_z_minus": "Same insertion rule with b>0 and b decreased by one.",
+    "z_plus_partial_theta_i": "Zero unless i present; remove i and raise a by one, with coefficient (a+1)*(-1)^(position of i in the sorted theta list, starting from zero).",
+    "z_minus_partial_theta_i": "Same removal rule, raise b by one, and coefficient (b+1).",
+    "word_action": "Odd graded derivation with sign (-1)^(sum of native fermion parities of all preceding letters), followed by unchanged signed symplectic trace canonicalization.",
+    "convention_policy": "These literal definitions must pass independent commutation with the native Q0 and native weight/canonicalization checks. No normalization is changed."
+  },
+  "prospective_required_checks": [
+    "Construct the omega quotient without a supplied representative and finish all complete native source identities and adjacent maps.",
+    "Apply exactly the registered four literal operators to each newly generated omega representative; retain all terms and every finite-colour relation.",
+    "Prove each operator commutes with the native differential with the correct graded sign, preserves the finite trace ideal, and obeys the derivation rule on every proper product.",
+    "Apply the reverse ordered four z partial_theta operators and certify an exact nonzero return in the complete omega cohomology quotient, allowing all boundaries and identities.",
+    "Derive parent closure, non-exactness and fortuity by that explicit return certificate; if needed compute the complete parent block rather than infer missing conditions.",
+    "Prove parent proper-product independence against the full joint product span, either directly or by the complete return image of every admissible factorization.",
+    "Enumerate and certify the entire admissible descendant image into the parent sector. Being lower than omega or having nonzero return is not sufficient. Supply an exact separating certificate or a proved complete vanishing theorem.",
+    "Complete old-family equivalence and frozen public/linked-manuscript novelty checks for the parent family. The original omega target is not relabeled primitive if it is a descendant.",
+    "Independent decisive verification and scientific review precede any score update."
+  ],
+  "failure_semantics": "If the maps fail the native checks, the return vanishes, any cohomology certificate is incomplete, or the parent is in the joint span of proper products, descendants or prior families, F-C04 remains open. Preserve all failed attempts. No new score rule or normalization is introduced.",
+  "points_awarded_by_this_amendment": 0,
+  "Pro_budget_credit_claim": false,
+  "quantum_lift_or_physical_protection_claim": false,
+  "registered_at_client_timezone": "2026-12-04T07:56:18+08:00"
+}
