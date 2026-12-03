@@ -236,3 +236,11 @@ these control spaces have no nonzero finite identities. Thus the final
 review accepts complete block elimination conditional on the stated native
 operator theorem, without claiming that the small controls themselves
 prove that theorem or verify a new finite-rank identity sector.
+
+One subsequent source-provenance-only change in `quantum_native.py`
+(SHA256 `9e63c6e1f681f113d5831726f8997ef78ec56f3e98e577c42bbf20d42aa9a7f2`)
+imports supplied authenticated kernel definitions directly from their
+read-only source root. Copies in the writable output tree are artifacts
+only. The operators, charge cutoffs and exact arithmetic are unchanged.
+The preserved v5 execution remains pinned to its earlier wrapper hash;
+the later sandbox-control receipt authenticates the admitted loader path.

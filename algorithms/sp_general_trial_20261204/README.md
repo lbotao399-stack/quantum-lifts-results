@@ -63,3 +63,21 @@ input-manifest pin must precede target execution.
 No instanton decision, physical energy shift or new normalization follows
 from a formal perturbative result. The physical-comparison hypotheses of the
 unified research protocol remain in force.
+
+## Registered attempt 01: failed, zero credit
+
+The source freeze, prospective registration and final input seal were
+published before the Sp4 lower-primary trial. Its complete retained record
+is [trials/attempt-01/RESULT.json](trials/attempt-01/RESULT.json). The
+authenticated worker attempted a dense full-weight evaluation table with
+308,274 rows and 306,511 columns; the enforced address-space limit prevented
+that allocation. It returned `unknown`, with no complete cohomology,
+primitive candidate or quantum decision.
+
+Elapsed time was 34,538,667,380 ns and aggregate process CPU was
+34,553,472,000 ns. Both inner statuses and the outer resource receipt agree
+on failure. The complete output archive, exact exposed launch/poll log and
+resource receipts are retained. No later calculation can repair this
+bounded attempt. A fresh attempt must be separately registered and must
+not import any partial target data from this one. The research score is
+unchanged by this trial.
