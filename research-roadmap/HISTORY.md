@@ -1,5 +1,13 @@
 # Roadmap history
 
+## One unified instrument — 2026-12-04 — baseline 45/100
+
+- Merged the broad and focused scores at the user's request. All 90 original scientific source tests remain verbatim and map uniquely to 67 scored gates.
+- One active ledger and calculator now live in `unified/`; old files are archived under `history/retired-2026-12-04/`. Compatibility commands and links point to the single live score.
+- Exact baseline: **13+6+9+5+10+2+0=45**. Merger research points: **0**. Algorithms, discovery, physical understanding, perturbative lifts, instantons and chaos are all retained.
+- Weights, scientific conditions, dependencies and high-score ceilings are frozen before accepting further research. The new scientific-point counter cannot be increased by baseline replays or documentation.
+- Next authorized objective: earn at least five new scientific points. New complete-minor calculations and a sealed prospective orthogonal source test are in progress; no new result is accepted by this merger.
+
 ## Focused lbt GPT exploration benchmark 1.0 — 2026-12-03 — 45/100
 
 - At lbt's request, added a separate [personal benchmark](lbt-gpt-benchmark/README.md): “lbt 试图测试利用 GPT 的刷题能力进行一些探索。”

@@ -1,18 +1,7 @@
 # Research programme
 
-For new quantum-lift research, begin with the versioned programme in
-`research-roadmap/README.md`, its current `SCORECARD.md`, and the applicable
-completion test in `MILESTONES.md`. Select one principal milestone and record
-its concrete next calculation. The latest user instructions override the
-roadmap; better methods and revised scientific questions are welcome.
+Begin new quantum-lift research with research-roadmap/unified/README.md, its sole current SCORECARD.md, and the relevant MILESTONES.md gate. Follow research-roadmap/AGENTS.md. The latest user instructions override the programme.
 
-Follow `research-roadmap/AGENTS.md` when updating progress or accepting a
-milestone. Preserve exact evidence, complete native spaces and homogeneous
-correction freedom. Keep formal cohomology, physical operators, instanton
-maps and chaos observables distinct. Existing more specific instructions in
-subdirectories continue to apply.
+The former broad and focused scoring instruments are retired history. Do not maintain two current scores or award points for merging them. Preserve complete native spaces, all finite-colour relations and homogeneous correction freedom. Keep formal cohomology, physical operator comparisons, instantons and chaos distinct.
 
-Respect the user's quarantine of immature highly innovative work. A public
-roadmap audit does not authorize reading, delegating or publishing isolated
-research. This roadmap release contains only established public evidence
-and prospective research goals.
+Respect the user quarantine of isolated immature HIGHLY_INNOVATIVE/private work. Public scoring and research tasks do not authorize reading or publishing that quarantined material. Existing more specific scientific experiment instructions continue to apply.
