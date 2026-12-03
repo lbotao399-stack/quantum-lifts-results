@@ -1,0 +1,80 @@
+{
+  "attempts": [
+    {
+      "driver_sha256": "a3eddb5c37469c16266c1699fa51edec3a299fc7b536bd497e9a0a496b1d9972",
+      "method": "initial NumPy trace-cache prototype",
+      "reason": "Review found that LRU insertion could evict a value needed later in the same request. No rows from this prototype enter the final result.",
+      "status": "interrupted_and_discarded"
+    },
+    {
+      "driver_sha256": "4625ae06a0ff0685fe7d6f722c0b219830c2b7c1f0a493e8351972302c0b0ca8",
+      "method": "corrected NumPy cache and selected-point evaluation",
+      "receipt_manifest": "numpy-prefix-manifest.json",
+      "status": "validated_completed_prefixes_preserved"
+    },
+    {
+      "driver_sha256": "dd993caaf2ff5a2e167bc11b00ddfb753a95f4ca526f5c81ceb4574139d566ba",
+      "method": "independent integer C++ full matrix multiplication",
+      "receipt_manifest": "first-cpp-prefix-manifest.json",
+      "status": "validated_completed_prefixes_preserved"
+    },
+    {
+      "cause": "Not exposed by the execution service. Memory pressure is a possibility, not an established diagnosis.",
+      "driver_sha256": "d4d8a584b886ffc67c9156d49025dd965f1ad06df4cebea997b75b92afd46e07",
+      "last_completed_rows": {
+        "3": 209,
+        "4": 266,
+        "5": 459
+      },
+      "method": "independent integer C++ direct final trace contraction",
+      "observed_exception": "concurrent.futures.process.BrokenProcessPool",
+      "receipt_manifest": "second-cpp-prefix-manifest.json",
+      "status": "abrupt_worker_termination_after_checkpointed_progress"
+    },
+    {
+      "all_source_entries_required": 9653904,
+      "controls": "derived-backend-controls.json",
+      "driver_sha256": "6338df5462e297120d031c3b1cfe252ad34cd0a30036e119fc6f3df59ea6c270",
+      "execution": "Two main workers, isolated spin5, and a small-spin queue. All were gracefully interrupted after checkpointing; no in-flight uncommitted rows are used.",
+      "last_completed_rows": {
+        "1": 68,
+        "2": 96,
+        "3": 642,
+        "4": 1174,
+        "5": 1606,
+        "6": 1066,
+        "7": 321,
+        "8": 72,
+        "9": 10
+      },
+      "method": "literal Q0 matrix factors and shared left/right trace halves",
+      "receipt_manifest": "derived-range-prefix-manifest.json",
+      "status": "validated_completed_prefixes_preserved_for_disjoint_tail_scheduling",
+      "supplemental_source_entries_required": 4264
+    },
+    {
+      "all_remaining_rows": 1633,
+      "all_retained_rows_have_exact_coverage_and_provenance": true,
+      "augmented_minor_entries": 4771521,
+      "completed_intervals": 45,
+      "controls": "chunked-row-controls.json",
+      "dense_word_value_budget_bytes": 33554432,
+      "interval_plan": "interval-plan.json",
+      "maximum_workers": 6,
+      "method": "bounded monomial evaluation chunks and disjoint source-row intervals",
+      "native_completion_receipt": "complete-certificate.json",
+      "no_performance_gate_claim": true,
+      "range_driver_sha256": "2135150abf0061d8da4452f6c460285678b0837b3bec414af88dbf64d9c9667f",
+      "schedule_receipt": "schedule-receipt.json",
+      "scheduler_sha256": "4798910be5861a8d1774955deb568677e3d9e97d51e79791db75481870d91f61",
+      "source_minor_entries": 9653904,
+      "source_reconstruction_receipt": "reconstruction.json",
+      "status": "complete_all_source_augmented_and_native_checks_passed",
+      "supplemental_source_entries": 4264
+    }
+  ],
+  "date": "2026-12-04",
+  "final_status": "complete_native_and_common_verification_passed",
+  "no_partial_scientific_credit": true,
+  "no_performance_gate_claim": true
+}

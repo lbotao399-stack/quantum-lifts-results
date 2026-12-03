@@ -1,0 +1,1494 @@
+{
+  "passed": true,
+  "group": "SU3",
+  "requested_output": "primitive_generator",
+  "complete_native_charges": {
+    "theta": [
+      3,
+      0,
+      0
+    ],
+    "dotted": [
+      4,
+      4
+    ],
+    "dotted_spin": 0,
+    "charge_conjugation": -1,
+    "lengths": [
+      6,
+      7,
+      8
+    ]
+  },
+  "supplied_state": false,
+  "supplied_kernel": false,
+  "supplied_rank": false,
+  "supplied_dual": false,
+  "answer_artifacts_read": false,
+  "proper_factors_fresh": {
+    "passed": true,
+    "answer_artifacts_read": false,
+    "complete_factor_pairs": 56,
+    "complete_factor_sectors": 112,
+    "complete_native_maps": 114,
+    "regenerated_rank_minor_entries": 192519,
+    "all_factors_exhausted_by_closed_native_products": true,
+    "factors": [
+      {
+        "sector": [
+          2,
+          0,
+          1,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          0,
+          2,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          0,
+          3,
+          0
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          0,
+          3,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          2,
+          0,
+          3,
+          3
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          2,
+          0,
+          4,
+          0
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          2,
+          0,
+          4,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          0,
+          4,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          2,
+          1,
+          1,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          1,
+          1,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          1,
+          2,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          1,
+          2,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          2,
+          1,
+          3,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          1,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          1,
+          3,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          2,
+          1,
+          4,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          2,
+          0,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          2,
+          1,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          2,
+          2,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          2,
+          2,
+          3,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          2,
+          2,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          2,
+          2,
+          4,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          0,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          0,
+          3,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          0,
+          3,
+          3
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          0,
+          4,
+          1
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          0,
+          4,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          0,
+          4,
+          3
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          1,
+          2,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          1,
+          2,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          1,
+          3,
+          0
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          1,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          1,
+          3,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          1,
+          3,
+          3
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          1,
+          4,
+          0
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          1,
+          4,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          2,
+          1,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          2,
+          2,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          2,
+          2,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          2,
+          2,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          2,
+          3,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          2,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          2,
+          3,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          2,
+          4,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          3,
+          0,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          3,
+          1,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          3,
+          2,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          3,
+          3,
+          2,
+          1
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          3,
+          2,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          3,
+          3,
+          3,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          4,
+          0,
+          2,
+          2
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          4,
+          0,
+          3,
+          2
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          4,
+          0,
+          4,
+          1
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          4,
+          0,
+          4,
+          2
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          4,
+          0,
+          4,
+          3
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          4,
+          0,
+          4,
+          4
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          4,
+          1,
+          2,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          4,
+          1,
+          2,
+          2
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          4,
+          1,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          4,
+          1,
+          3,
+          2
+        ],
+        "complete_cohomology_dimension": 4,
+        "closed_native_graviton_Cartan_rank_difference": 4
+      },
+      {
+        "sector": [
+          4,
+          1,
+          3,
+          3
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          4,
+          1,
+          4,
+          0
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          4,
+          1,
+          4,
+          1
+        ],
+        "complete_cohomology_dimension": 3,
+        "closed_native_graviton_Cartan_rank_difference": 3
+      },
+      {
+        "sector": [
+          4,
+          1,
+          4,
+          2
+        ],
+        "complete_cohomology_dimension": 6,
+        "closed_native_graviton_Cartan_rank_difference": 6
+      },
+      {
+        "sector": [
+          4,
+          1,
+          4,
+          3
+        ],
+        "complete_cohomology_dimension": 4,
+        "closed_native_graviton_Cartan_rank_difference": 4
+      },
+      {
+        "sector": [
+          4,
+          2,
+          1,
+          1
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          4,
+          2,
+          2,
+          1
+        ],
+        "complete_cohomology_dimension": 4,
+        "closed_native_graviton_Cartan_rank_difference": 4
+      },
+      {
+        "sector": [
+          4,
+          2,
+          2,
+          2
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          4,
+          2,
+          3,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          4,
+          2,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 7,
+        "closed_native_graviton_Cartan_rank_difference": 7
+      },
+      {
+        "sector": [
+          4,
+          2,
+          3,
+          2
+        ],
+        "complete_cohomology_dimension": 6,
+        "closed_native_graviton_Cartan_rank_difference": 6
+      },
+      {
+        "sector": [
+          4,
+          2,
+          3,
+          3
+        ],
+        "complete_cohomology_dimension": 4,
+        "closed_native_graviton_Cartan_rank_difference": 4
+      },
+      {
+        "sector": [
+          4,
+          2,
+          4,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          4,
+          2,
+          4,
+          1
+        ],
+        "complete_cohomology_dimension": 9,
+        "closed_native_graviton_Cartan_rank_difference": 9
+      },
+      {
+        "sector": [
+          4,
+          3,
+          1,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          4,
+          3,
+          1,
+          1
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          4,
+          3,
+          2,
+          0
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          4,
+          3,
+          2,
+          1
+        ],
+        "complete_cohomology_dimension": 4,
+        "closed_native_graviton_Cartan_rank_difference": 4
+      },
+      {
+        "sector": [
+          4,
+          3,
+          3,
+          0
+        ],
+        "complete_cohomology_dimension": 3,
+        "closed_native_graviton_Cartan_rank_difference": 3
+      },
+      {
+        "sector": [
+          4,
+          3,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 6,
+        "closed_native_graviton_Cartan_rank_difference": 6
+      },
+      {
+        "sector": [
+          5,
+          1,
+          2,
+          2
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          5,
+          1,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          5,
+          1,
+          3,
+          2
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          5,
+          1,
+          4,
+          0
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          5,
+          1,
+          4,
+          1
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          5,
+          1,
+          4,
+          2
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          5,
+          1,
+          4,
+          3
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          5,
+          1,
+          4,
+          4
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          5,
+          2,
+          2,
+          1
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          5,
+          2,
+          2,
+          2
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          5,
+          2,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 3,
+        "closed_native_graviton_Cartan_rank_difference": 3
+      },
+      {
+        "sector": [
+          5,
+          2,
+          3,
+          2
+        ],
+        "complete_cohomology_dimension": 6,
+        "closed_native_graviton_Cartan_rank_difference": 6
+      },
+      {
+        "sector": [
+          5,
+          2,
+          3,
+          3
+        ],
+        "complete_cohomology_dimension": 4,
+        "closed_native_graviton_Cartan_rank_difference": 4
+      },
+      {
+        "sector": [
+          5,
+          2,
+          4,
+          0
+        ],
+        "complete_cohomology_dimension": 0,
+        "closed_native_graviton_Cartan_rank_difference": 0
+      },
+      {
+        "sector": [
+          5,
+          2,
+          4,
+          1
+        ],
+        "complete_cohomology_dimension": 5,
+        "closed_native_graviton_Cartan_rank_difference": 5
+      },
+      {
+        "sector": [
+          5,
+          2,
+          4,
+          2
+        ],
+        "complete_cohomology_dimension": 10,
+        "closed_native_graviton_Cartan_rank_difference": 10
+      },
+      {
+        "sector": [
+          5,
+          2,
+          4,
+          3
+        ],
+        "complete_cohomology_dimension": 8,
+        "closed_native_graviton_Cartan_rank_difference": 8
+      },
+      {
+        "sector": [
+          5,
+          3,
+          1,
+          1
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          5,
+          3,
+          2,
+          0
+        ],
+        "complete_cohomology_dimension": 1,
+        "closed_native_graviton_Cartan_rank_difference": 1
+      },
+      {
+        "sector": [
+          5,
+          3,
+          2,
+          1
+        ],
+        "complete_cohomology_dimension": 6,
+        "closed_native_graviton_Cartan_rank_difference": 6
+      },
+      {
+        "sector": [
+          5,
+          3,
+          3,
+          0
+        ],
+        "complete_cohomology_dimension": 2,
+        "closed_native_graviton_Cartan_rank_difference": 2
+      },
+      {
+        "sector": [
+          5,
+          3,
+          3,
+          1
+        ],
+        "complete_cohomology_dimension": 11,
+        "closed_native_graviton_Cartan_rank_difference": 11
+      },
+      {
+        "sector": [
+          5,
+          3,
+          3,
+          2
+        ],
+        "complete_cohomology_dimension": 11,
+        "closed_native_graviton_Cartan_rank_difference": 11
+      },
+      {
+        "sector": [
+          5,
+          3,
+          3,
+          3
+        ],
+        "complete_cohomology_dimension": 6,
+        "closed_native_graviton_Cartan_rank_difference": 6
+      },
+      {
+        "sector": [
+          5,
+          3,
+          4,
+          0
+        ],
+        "complete_cohomology_dimension": 3,
+        "closed_native_graviton_Cartan_rank_difference": 3
+      },
+      {
+        "sector": [
+          5,
+          3,
+          4,
+          1
+        ],
+        "complete_cohomology_dimension": 16,
+        "closed_native_graviton_Cartan_rank_difference": 16
+      }
+    ],
+    "wall_seconds": 38.008932327000366,
+    "parent_cpu_nanoseconds": 4006170146,
+    "child_user_seconds": 34.787403,
+    "child_system_seconds": 1.860293,
+    "scope": "Full proper-factor classification for this fixed native charge block; no instanton or physical primary claim."
+  },
+  "proper_product_representatives_fresh": 33,
+  "summary": {
+    "boundary_pairings_nonzero": 0,
+    "candidate_pairing": 1,
+    "cohomology": 34,
+    "dual_nonzero_coordinates": 349,
+    "fortuitous_quotient": 1,
+    "image_of_source_relations": 2310,
+    "incoming_rank": 825,
+    "outgoing_rank": 1037,
+    "proper_product_pairings_nonzero": 0,
+    "proper_products": 33,
+    "representative_finite_terms": 848,
+    "representative_trace_terms": 12224,
+    "ring_generator_quotient": 1,
+    "source_finite": 1896,
+    "source_relations": 3095,
+    "source_relations_closed": 785,
+    "source_stable": 4991,
+    "stable_cycles_finite_image": 858,
+    "stable_graviton_pairings_nonzero": 0,
+    "stable_kernel": 1643,
+    "stable_outgoing_rank": 3348,
+    "stable_residual_terms": 39829,
+    "target_finite": 1588,
+    "target_relations": 5021,
+    "target_relations_in_stable_image": 2311,
+    "target_stable": 6609
+  },
+  "exact_verification": {
+    "verified": true,
+    "manifest_counts": null,
+    "complete_finite_frames": 54,
+    "complete_source_relations": 3095,
+    "complete_target_relations": 5021,
+    "finite_ranks": {
+      "incoming": 825,
+      "outgoing": 1037,
+      "boundaries_and_proper_products": 858,
+      "closed_span_with_representative": 859
+    },
+    "representative_pairing": 1,
+    "all_boundary_pairings_zero": true,
+    "all_proper_product_pairings_zero": true,
+    "full_stable_kernel": 1643,
+    "stable_kernel_finite_image": 858,
+    "complete_relation_quotient": "2311 - 2310 = 1",
+    "rational_rank_recalculation": true,
+    "source_rebuilt": false,
+    "scope": "Archived exact coefficients, complete frame minors, exact map identities and all decisive ranks; source rebuilding is reproduce.py.",
+    "seconds": 132.9809613769994,
+    "maximum_resident_set_kib": 1188948
+  },
+  "independent_verification": {
+    "independent_implementation": true,
+    "operator_terms": 12224,
+    "stable_residual_terms": 39829,
+    "integral_operator_denominator": 2687385600,
+    "all_charge_checks": true,
+    "dotted_raising_residual_terms": 0,
+    "dotted_lowering_residual_terms": 0,
+    "colour_conjugation_residual_terms": 0,
+    "full_target_coordinates_checked": 1588,
+    "full_polynomial_residual_nonzero": 0,
+    "boundary_columns_checked": 1169,
+    "proper_product_columns_checked": 33,
+    "all_stable_graviton_columns_checked": 86,
+    "representative_dual_pairing": 1,
+    "blocks": [
+      {
+        "block": 0,
+        "polynomial_terms": 3797,
+        "coordinates": 98,
+        "nonzero_residuals": 0
+      },
+      {
+        "block": 1,
+        "polynomial_terms": 5640,
+        "coordinates": 160,
+        "nonzero_residuals": 0
+      },
+      {
+        "block": 2,
+        "polynomial_terms": 15276,
+        "coordinates": 451,
+        "nonzero_residuals": 0
+      },
+      {
+        "block": 3,
+        "polynomial_terms": 6676,
+        "coordinates": 318,
+        "nonzero_residuals": 0
+      },
+      {
+        "block": 4,
+        "polynomial_terms": 4400,
+        "coordinates": 216,
+        "nonzero_residuals": 0
+      },
+      {
+        "block": 5,
+        "polynomial_terms": 3354,
+        "coordinates": 147,
+        "nonzero_residuals": 0
+      },
+      {
+        "block": 6,
+        "polynomial_terms": 392,
+        "coordinates": 12,
+        "nonzero_residuals": 0
+      },
+      {
+        "block": 7,
+        "polynomial_terms": 294,
+        "coordinates": 123,
+        "nonzero_residuals": 0
+      },
+      {
+        "block": 8,
+        "polynomial_terms": 0,
+        "coordinates": 29,
+        "nonzero_residuals": 0
+      },
+      {
+        "block": 9,
+        "polynomial_terms": 0,
+        "coordinates": 34,
+        "nonzero_residuals": 0
+      }
+    ],
+    "coefficient_arithmetic": "unbounded Python integers and exact Fraction",
+    "seconds": 22.782940606999546,
+    "maximum_resident_set_kib": 749648,
+    "input_sha256": {
+      "basis.json.gz": "b490bc860f044331b3fe29ef477e2bb52d09d2dd4b439ca9dc8c60722960cbe1",
+      "maps.json.gz": "ca6672bb5267f9bd98ac282b5e25edc9ba1795369996c58a7c956174be9fc37b",
+      "frames.json.gz": "268c11ecfc8dc4feebf74d4e9668a5db504bf89cd068280fb49159054fe0ec4d",
+      "generator.json.gz": "d9d4ef1b603fc613605424c5048504677688bac887679d91a19ffbb8b6be7660"
+    }
+  },
+  "source_inputs": [
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/taylor_hooks/native/batch.h",
+      "git_blob": "65bab5ce01f238e03e7f0f774addd2bd69684865",
+      "sha256": "e14ebe2d7af80db3eab7ffd4d28e41c51a27d703796169a3afa86ebcbe2edf19",
+      "bytes": 9092
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/taylor_hooks/native/core.h",
+      "git_blob": "3c2b4ebdffbb193c1800650bc9c8b23cd7201044",
+      "sha256": "99d7f3a7defa28bc7856d805afcdcacee00de886c93d66c89debaf2e1e22f226",
+      "bytes": 18681
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/taylor_hooks/native/d1.h",
+      "git_blob": "94c098c24fa3fc9ab91787c7c52059f64625c189",
+      "sha256": "8f67e1241a80a345e168ebe88ae854895c933d66499920ac41aa6936ce553aec",
+      "bytes": 12630
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/taylor_hooks/native/engine.cpp",
+      "git_blob": "a1e4b90432dfeaa02ec059f1905037730cbee172",
+      "sha256": "70696f6615383c3d88e585b69570cd4256145da2db58e222faec29aa21ed12ae",
+      "bytes": 6897
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/taylor_hooks/native/levels.h",
+      "git_blob": "4b72913d7d79af42594edc4f45dd4f2e18821edf",
+      "sha256": "ea2d3498ff69cdd3ff8d0ae3abd39db797caab2746555b51b34cb1c9158b4161",
+      "bytes": 10500
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/taylor_hooks/native/linalg.h",
+      "git_blob": "f6e6f9c3f3a73c0fbdcd9d1c40da7ec211b6f79b",
+      "sha256": "1db225bdc51d3c1fce0647a70b9eb77dcacdd522b7c06bf691eb410b0a338777",
+      "bytes": 3002
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/taylor_hooks/native/q1.h",
+      "git_blob": "542a0eeff59eaed7247e6ddade85407e586aac97",
+      "sha256": "4f278a520159d500e5d94ecf5cff512d03e5e976e1f3d511fbf9bbaa43b03ead",
+      "bytes": 20832
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/taylor_hooks/native/trace.h",
+      "git_blob": "4245543d96058d837bfc17cebd25b7065d8952d1",
+      "sha256": "57eaf1989bf2dd2fdd7861a896c0095bae5effd17f20aad940922655ba95d900",
+      "bytes": 19182
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/taylor_hooks/unitary_parity.cpp",
+      "git_blob": "ec5657c7e47a462589808052f0fe1bcb4433397f",
+      "sha256": "b84e5afc7d3164867917d37c653bd425487c45eeec2c743bdbcc3316d9c1185c",
+      "bytes": 6328
+    }
+  ],
+  "stages": [
+    {
+      "script": "algorithms/reusable_solver_20261204/proper_factors.py",
+      "sha256": "362e523e4c3658b26495cf37eeb654b0d2126d2b263abedf8fb1a366eaf7b57b",
+      "wall_seconds": 38.36257111499981,
+      "log": "00-proper_factors.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/reusable_solver_20261204/proper_products.py",
+      "sha256": "6976b54f95a08718a24f8152bd540ce64ef28dac80434f0c59f7e2ab35875793",
+      "wall_seconds": 22.515629882998837,
+      "log": "01-proper_products.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/characters.py",
+      "sha256": "4303d51263ab1feda1af4b9a4377b227c5aa06234afbfadf0f4009b3c250174d",
+      "wall_seconds": 0.39278713099884044,
+      "log": "02-characters.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/prepare.py",
+      "sha256": "4c6fe65a59acb397d29bed697469c62c9e06eb0bdabc4291f209d86de66023f3",
+      "wall_seconds": 52.418655892999595,
+      "log": "03-prepare.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/prepare.py",
+      "sha256": "4c6fe65a59acb397d29bed697469c62c9e06eb0bdabc4291f209d86de66023f3",
+      "wall_seconds": 90.44905858799939,
+      "log": "04-prepare.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/prepare.py",
+      "sha256": "4c6fe65a59acb397d29bed697469c62c9e06eb0bdabc4291f209d86de66023f3",
+      "wall_seconds": 61.88113791399883,
+      "log": "05-prepare.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/finite_frame.py",
+      "sha256": "215736f86b38a9b54357c9cbe6cdec6b3f30b9d9c9b4214b8fe303cccaf337ca",
+      "wall_seconds": 5.919639142999586,
+      "log": "06-finite_frame.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/finite_frame.py",
+      "sha256": "215736f86b38a9b54357c9cbe6cdec6b3f30b9d9c9b4214b8fe303cccaf337ca",
+      "wall_seconds": 15.495943867999813,
+      "log": "07-finite_frame.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/finite_frame.py",
+      "sha256": "215736f86b38a9b54357c9cbe6cdec6b3f30b9d9c9b4214b8fe303cccaf337ca",
+      "wall_seconds": 52.13694079099878,
+      "log": "08-finite_frame.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/maps.py",
+      "sha256": "1caf75d1a5aad5f3e2783bdec3bbedd18e6f8a4267dc3482fc0f9928ad823294",
+      "wall_seconds": 76.47100107599908,
+      "log": "09-maps.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/maps.py",
+      "sha256": "1caf75d1a5aad5f3e2783bdec3bbedd18e6f8a4267dc3482fc0f9928ad823294",
+      "wall_seconds": 275.5224073770005,
+      "log": "10-maps.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/products.py",
+      "sha256": "a9fc0ef1618329a3ca89232607a881943fe962a5d07d711c6abfb252df41ec03",
+      "wall_seconds": 3.871371598999758,
+      "log": "11-products.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/extract.py",
+      "sha256": "c46ba7dc378c6b8ec66a66f69b60d29d63fd1850dc02b0295385abdc917dbd9f",
+      "wall_seconds": 29.579182909999872,
+      "log": "12-extract.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/relation_test.py",
+      "sha256": "c6cf88c8db26a790352b029f98cd4c68725054e594b0b7a45d685ba137db617b",
+      "wall_seconds": 82.98943649300054,
+      "log": "13-relation_test.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/export.py",
+      "sha256": "9c31132cbb58e2c7fa24bafc303cf4a07a56a5aea48b1efe1b916deeb48dcf2c",
+      "wall_seconds": 43.778813532999266,
+      "log": "14-export.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/verify.py",
+      "sha256": "abcd0ead3a698f3a603e79fc210d2864111b91f706a5705339fc62668b6ba2db",
+      "wall_seconds": 134.1533163389995,
+      "log": "15-verify.log",
+      "exit_code": 0
+    },
+    {
+      "script": "algorithms/su3_generator_20261124/independent_verify.py",
+      "sha256": "cbb95af798730c3772212b9e534a155345e52293cf58a3b2d50cdf40ebab0e27",
+      "wall_seconds": 23.32969784800116,
+      "log": "16-independent_verify.log",
+      "exit_code": 0
+    }
+  ],
+  "wall_seconds": 1009.2790578790009,
+  "child_user_seconds": 904.471797,
+  "child_system_seconds": 25.564728,
+  "comparison_scope": "Complete native charge block, all proper-factor channels, all finite-colour relations, primitive representative and full exact dual. Original result numbers in source assertions are post-computation controls, not rank or vector inputs."
+}

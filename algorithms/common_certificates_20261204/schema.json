@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "lbt-common-native-certificate-1",
+  "title": "Complete rational native complex",
+  "type": "object",
+  "required": ["schema_version", "field", "group", "scope", "grading_axes", "differential_degree", "conventions", "reconstruction", "character_dimensions", "spaces", "maps", "minors", "quotients", "ambient_maps", "cycles", "duals", "relations", "basis_proofs", "inputs"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "field": {"const": "Q"},
+    "group": {"type": "string", "minLength": 1},
+    "scope": {"type": "string", "minLength": 1},
+    "grading_axes": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "differential_degree": {"type": "array", "items": {"type": "integer"}, "minItems": 1},
+    "conventions": {"type": "object"},
+    "reconstruction": {"type": "object"},
+    "character_dimensions": {"type": "object", "additionalProperties": {"type": "integer", "minimum": 0}},
+    "spaces": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/space"}},
+    "maps": {"type": "array", "items": {"$ref": "#/$defs/map"}},
+    "minors": {"type": "array", "items": {"type": "object", "required": ["id", "field", "prime", "matrix", "rank", "determinant", "row_recipes", "columns", "reconstruction"]}},
+    "quotients": {"type": "array", "items": {"type": "object", "required": ["space", "ambient_dimension", "ambient_basis", "basis_indices", "coordinates", "relations"]}},
+    "ambient_maps": {"type": "array", "items": {"type": "object", "required": ["map", "rows"]}},
+    "cycles": {"type": "array", "items": {"type": "object", "required": ["id", "space", "frame", "coefficients", "outgoing"]}},
+    "duals": {"type": "array", "items": {"type": "object", "required": ["id", "space", "frame", "coefficients", "annihilates", "pairings"]}},
+    "relations": {"type": "array"},
+    "basis_proofs": {"type": "array", "items": {"type": "object", "required": ["kind", "space", "character_dimension"]}},
+    "inputs": {"type": "array", "items": {"type": "object", "required": ["name", "role", "sha256"]}}
+  },
+  "$defs": {
+    "entry": {"type": "array", "prefixItems": [{"type": "integer", "minimum": 0}, {"type": "integer"}, {"type": "integer", "minimum": 1}], "minItems": 3, "maxItems": 3},
+    "row": {"type": "array", "items": {"$ref": "#/$defs/entry"}},
+    "space": {"type": "object", "required": ["id", "dimension", "grade", "basis", "complete_dimension", "frame"], "properties": {"id": {"type": "string"}, "dimension": {"type": "integer", "minimum": 0}, "grade": {"type": "array", "items": {"type": "integer"}}, "basis": {"type": "array"}, "complete_dimension": {"type": "integer", "minimum": 0}, "frame": {"type": "string", "pattern": "^[0-9a-f]{64}$"}}},
+    "map": {"type": "object", "required": ["id", "source", "target", "source_frame", "target_frame", "rows", "rank", "rank_method"], "properties": {"rows": {"type": "array", "items": {"$ref": "#/$defs/row"}}, "rank": {"type": "integer", "minimum": 0}, "rank_method": {"enum": ["rational_elimination", "distinct_unit_rows"]}}}
+  },
+  "$comment": "verify.py additionally enforces complete dimensions and rows, exact coordinate-frame digests, grading shifts, finite-colour quotient identities, rational ranks, complete dual annihilation and mathematical completeness proofs. JSON shape validation alone is insufficient."
+}

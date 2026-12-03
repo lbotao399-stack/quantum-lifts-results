@@ -1,0 +1,144 @@
+{
+  "all_minor_entries_independently_reconstructed": true,
+  "backend": "authenticated_gap_free_assembly_of_independently_computed_source_rows",
+  "code_sha256": "3648a593a194951c53f6c129a500056111cd6e7ef1ded794b8bb571b81436201",
+  "completed_rows": 10,
+  "construction_parts": [
+    {
+      "first_row": 0,
+      "kind": "authenticated_completed_prefix",
+      "receipt": {
+        "all_minor_entries_independently_reconstructed": true,
+        "code_sha256": "4625ae06a0ff0685fe7d6f722c0b219830c2b7c1f0a493e8351972302c0b0ca8",
+        "completed_rows": 10,
+        "cpu_seconds": 0.05827174300000004,
+        "extra_columns": [],
+        "frame_restrictions": [
+          {
+            "degree": 0,
+            "evaluated_points": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "local_columns": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "original_points": 30,
+            "output_positions": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "degree": 2,
+            "evaluated_points": [
+              0
+            ],
+            "local_columns": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "original_points": 12,
+            "output_positions": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "group": "G2",
+        "input_sha256": "134115deb4b77849564159ba3a503c5c9c262fe4db7c950c793b86e7f30b2085",
+        "minor_determinant": 935153,
+        "peak_rss_kib": 56052,
+        "prime": 1000003,
+        "rank": 10,
+        "reconstructed_entries": 100,
+        "reconstructed_matrix_sha256": "6db5652bbe364c6570ea3da85d85d959906b915f7366e809b7ed45d3be2b1397",
+        "scope": "All completed rows are regenerated from the frozen integer source recipes, modular reduction of the prescribed rational SU3 extremal projector, symbolic Q0, and NumPy dense matrix/exterior products. No production C++ Q0 or source matrix entries enter reconstruction; archived entries are compared only afterwards.",
+        "selected_columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          30,
+          31,
+          32,
+          33,
+          34
+        ],
+        "spin": 9,
+        "status": "complete",
+        "supplemental_entries": 0,
+        "trace_cache_hits": 30,
+        "trace_cache_misses": 254,
+        "wall_seconds": 0.05827092299932701,
+        "weights": [
+          5,
+          5,
+          5
+        ]
+      },
+      "receipt_sha256": "01e2f877135bb43175df1456c0d979da090ff8c09d8eb67833fd6cc7ddf8aa37",
+      "stop_row": 10
+    }
+  ],
+  "cpu_seconds": 0.05827174300000004,
+  "exact_gap_free_row_coverage": [
+    [
+      0,
+      10
+    ]
+  ],
+  "extra_columns": [],
+  "group": "G2",
+  "input_sha256": "134115deb4b77849564159ba3a503c5c9c262fe4db7c950c793b86e7f30b2085",
+  "minor_determinant": 935153,
+  "native_recipe_gradings_checked": 10,
+  "peak_rss_kib": 56052,
+  "prime": 1000003,
+  "rank": 10,
+  "reconstructed_entries": 100,
+  "reconstructed_matrix_sha256": "6db5652bbe364c6570ea3da85d85d959906b915f7366e809b7ed45d3be2b1397",
+  "scope": "Every source row belongs to exactly one authenticated prefix or independently evaluated interval. All primary and supplemental coordinates are checked. All predecessor code, backend and prefix lineage is retained without substituting archived numeric entries.",
+  "selected_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "source_part_drivers": [
+    "4625ae06a0ff0685fe7d6f722c0b219830c2b7c1f0a493e8351972302c0b0ca8"
+  ],
+  "spin": 9,
+  "status": "complete",
+  "supplemental_entries": 0,
+  "timing_semantics": "Wall seconds are the sum of part wall times, including historical validated prefixes; parallel intervals overlap in real time. Peak is the largest recorded part process, not aggregate machine RSS. No performance gate is claimed.",
+  "wall_seconds": 0.05827092299932701,
+  "weights": [
+    5,
+    5,
+    5
+  ]
+}

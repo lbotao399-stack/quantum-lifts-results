@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "principal_gate": "F-B03",
+  "complete_panel_tasks": 3,
+  "input_contract": "one entry point; group, native charges, requested output, empty work directory",
+  "SU3": {
+    "classical_cohomology": 34,
+    "proper_products": 33,
+    "primitive_quotient": 1,
+    "complete_parity_channels": 130
+  },
+  "Sp3": {
+    "classical_cohomology": 1,
+    "fortuitous_quotient": 1,
+    "independent_target_coordinates": 1281
+  },
+  "SO11": {
+    "third_differential": "8640",
+    "complete_first_coordinates": 257,
+    "complete_first_inverse_parents": 181596,
+    "whole_chain_singlet_projection": true
+  },
+  "receipt_hashes": {
+    "so11-construction.json": "c2d5c94cd08ae9074a9e59b563ee990552944b586050aa4fa883cc2281c7d00f",
+    "so11-raw-construction.json": "49d35e219a952773cb1e4dadd00ba860e64d347c3244fb3da677df89a59748e3",
+    "so11-runtime-verification.json": "f304c39908cfa325e709a6b36ef648d9548170cffde1d8a2030cf5f40f77d767",
+    "so11-singlet-projection.json": "3d8d11e9c2c4a6152e8cc1ba9aac70a6659096d94cc121b95f7e4222076003d1",
+    "sp3-execution.json": "0f8d3e621b0f59c551534f5a1e16210b3d700d894eacfe9be87362058ce3c232",
+    "sp3-independent.json": "5fabe65dfa5a704f651f50659d5d5eac4f977c7762f221085c536537cbd0ec26",
+    "sp3-result.json": "f327c0af2dd52f86c6e923dcd753cac3c41a2f3d83f3fae037581636209cf3e4",
+    "su3-complete-parity-channels.json": "2ac0166f697b6db12e8defa3cfc8ea8d0c9766ce233f6b49449b7895e1bebbf6",
+    "su3-exact.json": "1c3dbe1df1c15b4d93f2ff7eef952e5d4573a7eecbb609509d5db1a803055da6",
+    "su3-independent.json": "6b79bc9253b0722bec399554d9d6e6a7cf25f1fd5926bcac5f437b6821893efe",
+    "su3-proper-factors.json": "a17085b557871858fc1cd7f40d9deb93bac474720f3a6a92a225e77e027bb24a",
+    "su3-task.json": "e6c75c62526d425a559d1bd8c95692cef82772924b3e658f6634e9df680a636a"
+  },
+  "independent_review_hashes": {
+    "algorithms/reusable_solver_20261204/SU3_INDEPENDENT_REVIEW.md": "dee716b723b176be65da40aeed507654a27f218209b42d08eaf6f4d1c1fe2697",
+    "algorithms/autonomous_sp3_20261204/checks/INDEPENDENT_REVIEW.md": "6e5f39fd6bbcb3f70d50161727c3835046940a24bb046ce75b474c1637965330",
+    "algorithms/orthogonal_extremal_first_20261203/SO11_COMPLETE_CHAIN.md": "84e8262981ebb85c9082ec1122749baaf07a5a7dd40dfc8519dcf39478b38f76",
+    "algorithms/reusable_solver_20261204/INDEPENDENT_PANEL_REVIEW.md": "3ad22dd86e44c76f40a07b8360039570a9eae871464a47af69130d31d532185f"
+  },
+  "assembly_verifier_sha256": "80fc90f0c8de1cb58d628a809651456e1fc21c81660b77b15eb98eebfb6c2822",
+  "scope": "Assembly and source/artifact binding only. Each task has its own complete scientific construction and independent decisive verification. No speedup, Pro-budget, new-family or d2/d4 award."
+}

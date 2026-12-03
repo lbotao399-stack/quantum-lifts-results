@@ -1,0 +1,113 @@
+{
+  "original_registration_sha256": "2d2f79150e5d3fc5a5d9e65b091e2672ec050727a5ee93feb1ce2c4b1f3201ac",
+  "original_registration_remote_seal_commit": "ae0b6e5dad68d84df171d93af43ca415e302dba2",
+  "attempts": [
+    {
+      "file": "so14-third-partial-old-block-cache.json",
+      "sha256": "f0063ba46debe666ccd9a121751d985e4a6a815ad501f160ce57fd1dfdf56148",
+      "complete": false,
+      "measurements": {
+        "elapsed_seconds": 658.2909054380007,
+        "processed_range": [
+          0,
+          1440
+        ]
+      },
+      "interpretation": "Stopped correct partial contraction to replace repeatedly cleared caches; no physical result was inferred from its partial sum."
+    },
+    {
+      "file": "native-third-partial-unbounded-cache.json",
+      "sha256": "f9385012055e8122e09165e00ed31c6ee2a9e187fad162b8edae06e17f2d2bcd",
+      "complete": false,
+      "measurements": {
+        "wall_seconds": 297.1305684069994,
+        "cpu_seconds": 257.561352366,
+        "peak_rss_kib": 734404,
+        "processed_parent_count": 880
+      },
+      "interpretation": "Stopped correct partial contraction to replace the repeated orientation expansion and bound caches; its overlapping blocks were checked against the optimized run."
+    },
+    {
+      "file": "native-first-images.json",
+      "sha256": "76e511932b0254e8ee65d0775a648fb5b33210490d16256495e48b7c2525303b",
+      "complete": true,
+      "measurements": {
+        "wall_seconds": 94.18517442700067,
+        "cpu_seconds": 91.86967638499999,
+        "peak_rss_kib": 352844
+      },
+      "interpretation": "Initial10-probe native reconstruction. Its homotopy covariance omission was identified in independent review; later full direct verification is mandatory."
+    },
+    {
+      "file": "native-first-generated-projector.json",
+      "sha256": "e0bcec854536c5292e1b669349f891aaacfd305bd5806cf0f22ce3c532289596",
+      "complete": true,
+      "measurements": {
+        "wall_seconds": 52.35086536600102,
+        "cpu_seconds": 49.800364623,
+        "peak_rss_kib": 93756
+      },
+      "interpretation": "Generated1000-monomial scalar projector and bounded single-orbit coefficient implementation; same10-probe reconstruction, still requiring direct completeness check."
+    },
+    {
+      "file": "native-third-images.json",
+      "sha256": "bc03ff4cdf99015daaec899b493e89f4c57dbf380a3f50b579b07b2b31804f42",
+      "complete": true,
+      "measurements": {
+        "wall_seconds": 361.0813933850004,
+        "cpu_seconds": 345.399290392,
+        "peak_rss_kib": 157116,
+        "processed_parent_count": 17838
+      },
+      "interpretation": "Complete native third contractions atSO11/SO14, with freshly generated lower duals and all adjoint columns. SO14zero establishes a closed continuation, not protection from incoming maps."
+    },
+    {
+      "file": "native-finite-correction.json",
+      "sha256": "b9d052148d34812316ff7d75704d69f21b5dca388079f3e60f3819fe5740bf28",
+      "complete": true,
+      "measurements": {
+        "wall_seconds": 615.9244885280004,
+        "cpu_seconds": 571.609381545,
+        "peak_rss_kib": 167648
+      },
+      "interpretation": "Complete fresh56-row solve and29-dimensional lower relation certificate; no preselected row indices or correction coefficients."
+    },
+    {
+      "file": "so14-terminal-map.json",
+      "sha256": "504cdd87ab0c8b687ff3d9c07ebe32720adedfc3de0fc56b5a7e68b5153c4d6c",
+      "complete": true,
+      "measurements": {
+        "wall_seconds": 0.6927166519999446
+      },
+      "interpretation": "Complete terminal homotopy verification."
+    },
+    {
+      "file": "full-first-direct.json",
+      "sha256": "3ace362c6fa9d399075039c70b880e54552e01ca54574ce55c7b8e6967ed0c90",
+      "complete": true,
+      "measurements": {
+        "wall_seconds": 1285.4232530259997,
+        "parent_cpu_seconds": 98.46201321,
+        "child_user_seconds": 2383.222467,
+        "child_system_seconds": 3.812039,
+        "parent_peak_rss_kib": 216372,
+        "largest_worker_peak_rss_kib": 241456
+      },
+      "interpretation": "Required direct completeness verification after independent review rejected unproved covariance omission."
+    }
+  ],
+  "full_direct_checker": "Completed fresh direct full first image at both SO11 and SO14: 181596 parents, 1972 ordered words, 257 coordinates. All block coverage and sums verified; every coordinate agrees with the short construction. No covariance assumption.",
+  "verification_of_optimization": "All18 SO14 original-cache blocks and all11 two-colour unbounded-cache blocks match complete values, hit counts and SHA256 digests of the bounded optimized contraction.",
+  "honest_scope_changes": [
+    "All-order survivor wording was withdrawn: only exact formal closed continuation is proved; incoming maps and hbar-torsion remain open.",
+    "The old12 selected-coordinate registered cases are not a12-sector complete cohomology prediction success.",
+    "The r3,p>=6 support rule is a separate narrower training result; no F-D04 point is claimed.",
+    "No primitive-family independence or proper-product independence is claimed.",
+    "The canonical-word source is not assumed literally singlet. The final SO11 output is an explicit finite Casimir projection of the entire chain; its derivative and third target coefficient remain unchanged, while equality of the projected and unprojected leading classes is not asserted."
+  ],
+  "read_only_post_controls": [
+    "Generated scalar projector equals the public determinant differential in all54 weights and3346 divisor weights.",
+    "Generated first image equals the archived SO11 first vector only in a subsequent comparison; that vector is not read by the native solvers.",
+    "SO11 raw-17280 and solved correction25920 reproduce existing control8640, rather than a newly discovered differential."
+  ]
+}

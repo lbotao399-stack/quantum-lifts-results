@@ -4,7 +4,7 @@ Version 1.0, fixed on 2026-11-24. The machine-readable companion is [scope.json]
 
 ## What 100 points means
 
-One hundred points means that all sixty declared deliverables have passed their acceptance tests. The programme combines a large finite census, explicit unbounded-family theorems, physical operator/current matching, and a controlled chaos investigation. It does **not** mean classification at every gauge rank, every charge, every perturbative order and every instanton number. No inspected result gives a finite cutoff for that entire infinite problem.
+The sole active score is [the unified scorecard](unified/SCORECARD.md). One hundred points means that all 67 unified gates, retaining all 90 original acceptance tests, have passed. This file retains the original scientific scope definitions used by those tests. The programme combines a large finite census, explicit unbounded-family theorems, physical operator/current matching, and a controlled chaos investigation. It does **not** mean classification at every gauge rank, every charge, every perturbative order and every instanton number. No inspected result gives a finite cutoff for that entire infinite problem.
 
 “Almost all” has an exact denominator only after a search universe is frozen. Below, it means at least **99% by nonzero charge blocks and 99% by classical cohomology dimension**, with every omitted block listed. The uniform-family gates separately address infinitely many ranks or charges. There is no probability attached to these thresholds.
 

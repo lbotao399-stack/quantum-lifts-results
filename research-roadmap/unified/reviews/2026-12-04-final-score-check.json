@@ -1,0 +1,103 @@
+{
+  "assessment_date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "scientific_commit": "19519fee406112ca3246a97870cba817db5cb463",
+  "policy_sha256": "9e290cf371b917f810f51301e2c8d89af7964a8c59d48f28e04e9edefe327df1",
+  "scope": "Policy, arithmetic, generated-document and single-active-score validation. Scientific correctness is established by the separately committed native calculations and independent reviews.",
+  "unified": {
+    "official_score": 51,
+    "raw_points": 51,
+    "maximum": 100,
+    "met_gates": 24,
+    "gate_count": 67,
+    "new_research_points": 6,
+    "net_official_change_from_baseline": 6,
+    "tracks": {
+      "A": {
+        "earned": 13,
+        "maximum": 13
+      },
+      "B": {
+        "earned": 9,
+        "maximum": 23
+      },
+      "C": {
+        "earned": 9,
+        "maximum": 17
+      },
+      "D": {
+        "earned": 8,
+        "maximum": 13
+      },
+      "E": {
+        "earned": 10,
+        "maximum": 20
+      },
+      "F": {
+        "earned": 2,
+        "maximum": 8
+      },
+      "G": {
+        "earned": 0,
+        "maximum": 6
+      }
+    },
+    "unmet_thresholds": [
+      {
+        "maximum": 69,
+        "requires_all": [
+          "F-B06"
+        ],
+        "reason": "70 requires a new Pro-budget fortuitous discovery with a complete lift decision.",
+        "missing": [
+          "F-B06"
+        ]
+      },
+      {
+        "maximum": 89,
+        "requires_all": [
+          "F-C05",
+          "F-E05",
+          "F-E06"
+        ],
+        "reason": "90 requires the complete frontier increase and both positive undeformed-N4 d2 and d4 certificates.",
+        "missing": [
+          "F-C05",
+          "F-E05",
+          "F-E06"
+        ]
+      }
+    ],
+    "validation": "passed",
+    "rubric_version": "1.0",
+    "assessment_date": "2026-12-04",
+    "self_test": {
+      "rejected_corruptions": [
+        "changed weight",
+        "duplicate gate",
+        "unsubstantiated d4 award",
+        "lost original test",
+        "silent budget relaxation",
+        "prerequisite cycle"
+      ],
+      "score_controls": "0, 69, 79, 89, 100 passed"
+    }
+  },
+  "compatibility_entrypoints": [
+    {
+      "path": "research-roadmap/score.py",
+      "official_score": 51,
+      "new_research_points": 6,
+      "met_gates": 24,
+      "validation": "passed"
+    },
+    {
+      "path": "research-roadmap/lbt-gpt-benchmark/score.py",
+      "official_score": 51,
+      "new_research_points": 6,
+      "met_gates": 24,
+      "validation": "passed"
+    }
+  ]
+}
+

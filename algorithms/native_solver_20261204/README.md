@@ -11,6 +11,13 @@ with unified score 50/100. The scoring policy and all scientific tests are
 unchanged. Acceptance is recorded in the independent review and unified
 ledger, not inferred from a script's success flag.
 
+During this work, concurrent main commit
+`2a7be65b0a6a6984c15b8f62ede9a0196fb81e9a` accepted F-B03 using a separate
+complete implementation and raised the repository score to 51/100. This
+release supplies additional independently verified construction and complete
+clean-run evidence for that same gate. It earns **zero marginal points**;
+F-B03 is counted once. The requested 55-point target remains incomplete.
+
 ## One input contract
 
 `solver.solve(group, charges, requested_output, empty_workdir)` is the
@@ -123,6 +130,8 @@ the original run-relative paths. For example, extract the SU3 archive into
 an empty directory and pass its `native/certificate` subdirectory to the
 verifiers listed in [SU3_METHOD.md](SU3_METHOD.md). Construction reruns use
 the common entry above and do not read these answer packets.
+`certificates/so11` contains the complete final packet directly, its manifest,
+the successful shared-entry receipt and both independent checker histories.
 
 The SU3 code pins were captured after its successful clean run, with this
 limitation explicitly recorded in `certificates/su3/SOURCE_PINS.json`.

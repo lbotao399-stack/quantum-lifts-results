@@ -1,0 +1,721 @@
+{
+  "passed": true,
+  "group": "SO11",
+  "requested_output": "third_differential",
+  "complete_native_charges": {
+    "target": [
+      6,
+      6,
+      0,
+      0,
+      0
+    ],
+    "source": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "source_length": 14,
+    "scalar_flavour_singlet": true,
+    "dotted_singlet": true,
+    "colour_reflection": "even"
+  },
+  "supplied_state": false,
+  "supplied_kernel": false,
+  "supplied_rank": false,
+  "supplied_dual": false,
+  "answer_artifacts_read": false,
+  "summary": {
+    "source_marker_monomials": 1000,
+    "source_raising_rank": 999,
+    "source_candidates_in_first_stratum": 1,
+    "first_target_coordinates": 257,
+    "first_target_singlets": 10,
+    "generated_finite_recipes": 56,
+    "complete_lower_relations": 29,
+    "raw_third_pairing": "-17280",
+    "solved_finite_correction": "25920",
+    "third_differential": "8640",
+    "terminal_columns": 127,
+    "first_target_direct_inverse_parents": 181596
+  },
+  "homogeneous_scope": "The corrected second dual annihilates the character-complete balanced-dotted, SL3-singlet relation space before dotted-singlet restriction.",
+  "source_inputs": [
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/b2_level36_second.py",
+      "local_path": "native_inputs/b2_level36_second.py",
+      "sha256": "b9318640c2af2f87f98f8818f99aefa5e78b71b8d02946682d69cb77c33c396f",
+      "bytes": 4078,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "68b05fbba24b6bcce001792b7052eb872044b5b2"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/b2_levi_core.py",
+      "local_path": "native_inputs/b2_levi_core.py",
+      "sha256": "b9260948a908777502f39d429e5ae64f22fe3f7a211b8e7c27d76e210040e36f",
+      "bytes": 7134,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "853a537e6b61972a58c5e788e2a7e1eb89028375"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/b2_odd_frontier.py",
+      "local_path": "native_inputs/b2_odd_frontier.py",
+      "sha256": "4886eed0b7a09800c187dbf4f5a6be4d0141c0286c39711df7dd79e5785cada8",
+      "bytes": 2394,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "82d4ffd0b25d103c5d07da11a8e0714e16eaff34"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/b2_schur_complex.py",
+      "local_path": "native_inputs/b2_schur_complex.py",
+      "sha256": "24adfafd5d6d3354aa278ec82e23be19e680bc271439be17a24ad279da64343c",
+      "bytes": 5611,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "ee1ebacf2e4f2dd7242e52b9db3e18ee97bb214f"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/b2_short_image.py",
+      "local_path": "native_inputs/b2_short_image.py",
+      "sha256": "3d7ce05706a7c8947ccc3ca8854c64c491c8910183a51ade40967005b202c897",
+      "bytes": 3482,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "4fe8e07e08d95ec98c80a853f8b37b81fb0c0b28"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/b2_wall_dressing.py",
+      "local_path": "native_inputs/b2_wall_dressing.py",
+      "sha256": "4489d77621d4cb6c1735f6bf711dce84c614f4d5e438717ac31835b7f57a5176",
+      "bytes": 1208,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "11ba4486b5e87b1a790738567601b0ddec371371"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/bmn_primary_index.py",
+      "local_path": "native_inputs/bmn_primary_index.py",
+      "sha256": "68b2526b9c185c025398d4a86e6055ba8d09691fb3bd431c2722f1c17e7b51ef",
+      "bytes": 7459,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "3d50f3762443054764748a5a162381e297596966"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/bmn_primary_products.py",
+      "local_path": "native_inputs/bmn_primary_products.py",
+      "sha256": "4ad876ce6ab4f9444ecbd5b6e8fa7abdf87fe2a64e0a214ac2e0a18649ef5e99",
+      "bytes": 4848,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "6d8df5910946a747564feb0384c26d26bed1dc1d"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/charge_maps.py",
+      "local_path": "native_inputs/charge_maps.py",
+      "sha256": "8a0baa9e89905023cda4a0dc6a95ddfbc155bf8c9b47a24f05a82b3dfb08fb0b",
+      "bytes": 1840,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "09928f2dc2cb0b07b4048c11d4fd973e811b839e"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/check_filtered_ranks.py",
+      "local_path": "native_inputs/check_filtered_ranks.py",
+      "sha256": "9298cf87a393041fe2920f0cc8a6193e5fab68ceb87f7fed7195cb71c0ee8b7d",
+      "bytes": 1960,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "d9969b85746a70894f4e6dbad6d09e9a7c1ae6c0"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/check_saturated_flavour.py",
+      "local_path": "native_inputs/check_saturated_flavour.py",
+      "sha256": "76e05882a2ef18b550f7016e50721d02641e7cfe8b8e5b7406bf940a18116c0c",
+      "bytes": 3879,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "facbe311fda6cb73ba8ea9ba95f5fa3ab991aa13"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/dual633_pairing.py",
+      "local_path": "native_inputs/dual633_pairing.py",
+      "sha256": "85f8cf9c176ee8ef678b44f45f534c1398937038f83dcce680ed235b870842d2",
+      "bytes": 7142,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "ee9b71423ca6497d968e5aefcb42915c2b63f8be"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/dual_charge_bands.py",
+      "local_path": "native_inputs/dual_charge_bands.py",
+      "sha256": "16adf44ef14620e885fb9773f6d681c955787942d8f89916ac40679e5abb4643",
+      "bytes": 7918,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "95401c0dbaa19658b00577f70dc606ba5cf73d9a"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/f4_a2_equation.py",
+      "local_path": "native_inputs/f4_a2_equation.py",
+      "sha256": "d97b07951bb77e58561bcfd0155121fc736777f89e6445335f6e9ac72098e285",
+      "bytes": 4184,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "973f928cbac6229edde8bb638a213dbc9df1acc5"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/f4_adjoint_product.py",
+      "local_path": "native_inputs/f4_adjoint_product.py",
+      "sha256": "bd8ed0c82bc2a2f8dd2897b6165a1d6c147863ffb6e351cdbd759ae38c2d6957",
+      "bytes": 6047,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "7b925413b7f65e7fce17b99a7743d7f8278c8ade"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/mixed33_exact.py",
+      "local_path": "native_inputs/mixed33_exact.py",
+      "sha256": "6a28ecaacd51cbccf62c4cf44a55e370659291a414136482ecd0df4aeb5dbb2c",
+      "bytes": 5037,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "a0f376ade441472e4a3f4be2fd0a15aecb3bd733"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/mixed_incoming.py",
+      "local_path": "native_inputs/mixed_incoming.py",
+      "sha256": "b029f43f0d030a8d3d143e10114a9e6a33ed382ce975b11c0b06b88ccbb4afeb",
+      "bytes": 8736,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "ca73b749378bc497617b07bd9667f097dd55e215"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/mixed_middle.py",
+      "local_path": "native_inputs/mixed_middle.py",
+      "sha256": "5f70657e4e70f448f9839f6bab1dbc1eeadb4d88f3016800454928c73cc1abcc",
+      "bytes": 5814,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "ac17c175dbf95b88254dd4ee2924ea4d2cf8d446"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/orthogonal_glueball_adjoint_replay.py",
+      "local_path": "native_inputs/orthogonal_glueball_adjoint_replay.py",
+      "sha256": "b36caded4b114003200ba714fd74bdbe9500cb5bd727c2ea5429de45aecc6bb0",
+      "bytes": 9776,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "2b6ef51c87623d934b6aed694509fba911dd2592"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/orthogonal_glueball_cartan_basis.py",
+      "local_path": "native_inputs/orthogonal_glueball_cartan_basis.py",
+      "sha256": "0c511101f3e65f61385ea1e3a5cedc7606e59c13e3c7b784a246d5cf1b65bf33",
+      "bytes": 1836,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "f000e9187c9c2fc6348e2935a9ea8477f6d2e19f"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/orthogonal_glueball_first_pair.py",
+      "local_path": "native_inputs/orthogonal_glueball_first_pair.py",
+      "sha256": "eeb6d6d3acb94df435bbac3424c695abcd82156c569e2c9aa37be5676f553033",
+      "bytes": 9116,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "91a304b05c69b9b2d328a9af12dfae5504d3e4f0"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/orthogonal_glueball_relation_span.py",
+      "local_path": "native_inputs/orthogonal_glueball_relation_span.py",
+      "sha256": "40997f62dd07641b0450fcd445eab774fe6f6c71ca7e034a0c27ace1eaab6e1f",
+      "bytes": 9919,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "2e4033bfbc70fe04da375615e1c8296f99354db8"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/orthogonal_glueball_second_pair.py",
+      "local_path": "native_inputs/orthogonal_glueball_second_pair.py",
+      "sha256": "d863434ae42be1970b3963297ccbf38a6100f12c40bba3cf5457953b31aae92b",
+      "bytes": 8127,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "316f3d3990a310c14511442838a46171c04bd800"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/orthogonal_glueball_second_sources.py",
+      "local_path": "native_inputs/orthogonal_glueball_second_sources.py",
+      "sha256": "1f25619a6697c3d216108489eb1628051274c170fd3a334d48db2de07590d770",
+      "bytes": 12005,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "243cc1ecbb6e019f1f529e3d497ce119b3e97dd0"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/orthogonal_glueball_sources.py",
+      "local_path": "native_inputs/orthogonal_glueball_sources.py",
+      "sha256": "f9c8ab38ee328c4ac9b52eda7ec9024bc5fd63378aa7378e6818dde14adf1996",
+      "bytes": 5077,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "9ec48a2529e997b04beb210ffae96eb485d7b882"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/orthogonal_glueball_third_pair.py",
+      "local_path": "native_inputs/orthogonal_glueball_third_pair.py",
+      "sha256": "5225f60afdc3060d8693cb8ce8fc428aa2acb3b3b014c129d0002aaf30b2028f",
+      "bytes": 3023,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "530e0cd47d8a313eeb9eb7b204a24c0df9129495"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/orthogonal_odd_trace_primitive.py",
+      "local_path": "native_inputs/orthogonal_odd_trace_primitive.py",
+      "sha256": "30884bf396939b5e5ac50fac03c7ccd778755ea4cbc88d530ca819ea48fe6447",
+      "bytes": 2726,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "7a02bc794a79016a4a044d664bf56e5528897b5c"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/orthogonal_relations.py",
+      "local_path": "native_inputs/orthogonal_relations.py",
+      "sha256": "11638bb74cd6a4b2443c3a2e23bbda30beeeebb11bf3ef40862115a0a29570dd",
+      "bytes": 4022,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "ce1ae9f206c5dc2239b1206f35e745a9c8c6db1a"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/rank_four_lowered_replay.py",
+      "local_path": "native_inputs/rank_four_lowered_replay.py",
+      "sha256": "d897f950a969e0ea3ab6d8cf4406df021e9d7ef3d749b8ca67c1dc297d21299a",
+      "bytes": 4648,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "f375c2e27d8f41f9b9ec6a74e8ab036043132651"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/rank_four_s5.py",
+      "local_path": "native_inputs/rank_four_s5.py",
+      "sha256": "4abebda37a3181591302baab7dff948c17a1cb0e7d33bc74152548fac2c53120",
+      "bytes": 8356,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "4943e54a54a0d4b8ef56b41892ab011a2a6bbdb2"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/rank_four_sixth.py",
+      "local_path": "native_inputs/rank_four_sixth.py",
+      "sha256": "075e8e527cd9f6748ec77fe775b3b0d698971896617091352c58fb2161dc5b24",
+      "bytes": 6250,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "1c53d585e78b289d54f08c8a596e635cda296f97"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/rank_four_source.py",
+      "local_path": "native_inputs/rank_four_source.py",
+      "sha256": "be04efa3e34ab907b3109e83ecced7d24a6aea2972fbede4cf0549a09d90f176",
+      "bytes": 8007,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "6919aba9ae64eb10126f799bf63ae4d58946bdc7"
+    },
+    {
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "path": "algorithms/dual_singlets_20261118/terminal_commutators.py",
+      "local_path": "native_inputs/terminal_commutators.py",
+      "sha256": "d105aa4e200ef7e5b690f346946865b0fbfd6762cdd06db60cb63432dfd823aa",
+      "bytes": 2817,
+      "scope": "public mathematical implementation; no saved data or answer vector",
+      "git_blob_sha1": "7eff4194426017caaabd3aa8823c74440fecb990"
+    }
+  ],
+  "stages": [
+    {
+      "script": "source_projector_native.py",
+      "sha256": "b2d2f935bea26ffe8004ec0db0e250831553966d897dcdfdc1a0d11fd6276f72",
+      "wall_seconds": 0.37010195500079135,
+      "log": "00-source_projector_native.log",
+      "exit_code": 0
+    },
+    {
+      "script": "first_image_native.py",
+      "sha256": "14c7e021d64fef6d89f2fa494643cb2db0da2474b3212908a23478756e002fe1",
+      "wall_seconds": 23.1731932900002,
+      "log": "01-first_image_native.log",
+      "exit_code": 0
+    },
+    {
+      "script": "third_images_native.py",
+      "sha256": "ad8e0850b35dc92b42853fac3cc39650634c9fedad6ad89716076d72a32a62e4",
+      "wall_seconds": 224.82593469200037,
+      "log": "02-third_images_native.log",
+      "exit_code": 0
+    },
+    {
+      "script": "finite_correction_native.py",
+      "sha256": "3b51a97a7a8405753a0ec0af1231e780b45048748c7eb73d4a7e7344a296e634",
+      "wall_seconds": 423.03228040900103,
+      "log": "03-finite_correction_native.log",
+      "exit_code": 0
+    },
+    {
+      "script": "terminal_native.py",
+      "sha256": "c5d18120c5077e5521fcfd9c7f384ce9fea75c1ce90610a9d1654a756130a8d2",
+      "wall_seconds": 0.908769828000004,
+      "log": "04-terminal_native.log",
+      "exit_code": 0
+    }
+  ],
+  "child_user_seconds": 668.897477,
+  "child_system_seconds": 1.959038,
+  "comparison_scope": "Complete constructive third-differential certificate with every lower-page target ambiguity; this is not a classification of every source class at the ancestor charge.",
+  "physical_scope": "Native relative holomorphic supercharge convention; the physical operator comparison remains the attributed manuscript hypothesis.",
+  "unprojected_chain": {
+    "O0": "The generated polarized-Pfaffian relation followed by the universal odd-trace primitive.",
+    "O1": "h(R-Q1 O0), where the full commuting equality and all R coefficients are solved in finite-correction.json.",
+    "O2": "-h(Q1 O1); its complete first-jet target has odd total length and zero section.",
+    "O3": "-h(Q1 O2); terminal-map.json verifies every target homotopy column.",
+    "identity": "Q(O0+hbar O1+hbar^2 O2+hbar^3 O3)=(8640) hbar^3 S^6.",
+    "higher_kernels": "Every allowed correction has one second jet; a bare Q_k for k>=2 requires3k flavour slots on k+1 inputs, but at most k+2 are available. Terminal correction has no flavour slots."
+  },
+  "chain": {
+    "construction": [
+      {
+        "coefficient_order": 0,
+        "native_charges": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "length": 14,
+        "flavour_degree": 9,
+        "dotted_degree": 6,
+        "input": "Generated unprojected O0",
+        "output": "Apply every flavour factor, then every dotted factor, using the generated spectral inventory."
+      },
+      {
+        "coefficient_order": 1,
+        "native_charges": [
+          4,
+          4,
+          2,
+          2,
+          2
+        ],
+        "length": 13,
+        "flavour_degree": 6,
+        "dotted_degree": 8,
+        "input": "Generated unprojected O1",
+        "output": "Apply every flavour factor, then every dotted factor, using the generated spectral inventory."
+      },
+      {
+        "coefficient_order": 2,
+        "native_charges": [
+          5,
+          5,
+          1,
+          1,
+          1
+        ],
+        "length": 12,
+        "flavour_degree": 3,
+        "dotted_degree": 10,
+        "input": "Generated unprojected O2",
+        "output": "Apply every flavour factor, then every dotted factor, using the generated spectral inventory."
+      },
+      {
+        "coefficient_order": 3,
+        "native_charges": [
+          6,
+          6,
+          0,
+          0,
+          0
+        ],
+        "length": 11,
+        "flavour_degree": 0,
+        "dotted_degree": 12,
+        "input": "Generated unprojected O3",
+        "output": "Apply every flavour factor, then every dotted factor, using the generated spectral inventory."
+      }
+    ],
+    "representation_change": "The concrete output chain is the singlet projection of the generated canonical-word chain. Equality to the unprojected leading cohomology class is not asserted.",
+    "identity": "Apply the explicit finite singlet projector to every coefficient of the generated raw chain. Q of the projected chain is8640 hbar^3 S^6."
+  },
+  "whole_chain_singlet_projection": {
+    "verified": true,
+    "recipe_sha256": "3d8d11e9c2c4a6152e8cc1ba9aac70a6659096d94cc121b95f7e4222076003d1",
+    "code_sha256": "26e434265fc75ef8f981aa99fa4b82ce8ba8d486afa91018930a526cd0ca9869",
+    "target_fixed": true
+  },
+  "direct_full_first_image_verification": {
+    "verified": true,
+    "sha256": "3ace362c6fa9d399075039c70b880e54552e01ca54574ce55c7b8e6967ed0c90",
+    "code_sha256": "390205ecd59beb01afef1b54f8bf6536683000a7fb18df98b1f49b3c7946d0cb",
+    "all_coordinates": 257,
+    "all_inverse_parents": 181596,
+    "comparison_receipt": "algorithms/orthogonal_extremal_first_20261203/independent-full-first-review.json"
+  },
+  "construction_run_provenance": {
+    "raw_receipt": "so11-raw-construction.json",
+    "raw_receipt_sha256": "49d35e219a952773cb1e4dadd00ba860e64d347c3244fb3da677df89a59748e3",
+    "metadata_correction": "The raw construction marked the source as scalar/dotted singlet before justification. That inference from h(R) was not assumed in this final certificate. The concrete output is the explicit whole-chain singlet projection; equality to the unprojected leading class is not asserted.",
+    "supplementary_execution": "The full direct first image and singlet projection were separate executions after the original five construction stages. The final coordinator now requires both; its final bytes are not represented as having produced the earlier raw receipt."
+  },
+  "native_runtime_inputs": [
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/src/evaluate.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "276b9ebc1c9b4b206f15d0e3c0352b88437fd156c309723badc7a799ecf588d8",
+      "git_blob_sha1": "d0de8b0dfc4e8506810e81233ca72f91e79ff5a2"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/src/exact_dims.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "8dd059e835f67ee1886744f06fa5bdf5d3fe74bae525b53731c347853ab8528c",
+      "git_blob_sha1": "a76d29df49a1e3fde82ed6d35b3f6e497992d2b9"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/src/finite_field.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "9a13dd9f5a2588af6f924cec3c051587de9cfe7286c14ec49b0a8f3d361e9336",
+      "git_blob_sha1": "01442a5f548b688f3fe7dd224cd8ff5c5bdb61b2"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/src/invariants.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "1967719acf88b90529c37b6d6e22386decff8564f5ac1828a0f43fa86ef27712",
+      "git_blob_sha1": "13ac131c9b1e23df68ca622fefe749cbf25b0bb6"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/src/pilot.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "34e2acd26833697719a87273fba39001883dbcca8a6927ce1dbfaf67861b28b7",
+      "git_blob_sha1": "7aaf434219f6ffa6f62ddad43a5c26023dba61f8"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/__init__.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "git_blob_sha1": "8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/__init__.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "git_blob_sha1": "8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/modp.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "e4b78c87b0f47360b9c346d12f83ffdda200c921af1b3d9fb0793891a8e3b860",
+      "git_blob_sha1": "95d35f468ffdffe1dcca7497f0ac92fffbbda7d7"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/words.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "f74fba895060d3d5fb88922fff4ff38ff8d03546a8d56e7b25700fa19e93fe3e",
+      "git_blob_sha1": "fe640d3bcb1f9ae154c9a70ceb9a0885db2de24d"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/__init__.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/evalg.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "1498c453a2723f60887897d966f4e0ee0bc429980532d01898e5a3a3904f0036",
+      "git_blob_sha1": "739789b3931c2bab99662dc43b2a1c1fcb872074"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5",
+      "git_blob_sha1": "712d8920100f5e4579e8f0272cec169a3b62499c"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/q1.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "cdcb3b6cef93c8253f65ffe17b3f129a3abba320eae8d881055635c3cae05acb",
+      "git_blob_sha1": "8a862dfa723652375f732d7a67af62fc1d24dd9a"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/wordenum.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "e003ac53a33b1685ca85616d06a1e42a0aeb407d205b0f6a1560c1f398e8bc95",
+      "git_blob_sha1": "dc2e6d927dd672ac04587a289beb71f8bd35ddee"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "779c524c1283715feb6fe03d50fa8b23d596f04d134d791daa8394524d2a5dc8",
+      "git_blob_sha1": "a88d19121fd3f2420adba98560f5fa4a77165e95"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/__init__.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "git_blob_sha1": "8b137891791fe96927ad78e64b0aad7bded08bdc"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/evalg.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "5c8b404f878c25dbf40e7bcc7aa2b88cad444a5923da139bcb8b82b312db6933",
+      "git_blob_sha1": "a7e0d1190d4142e16c8fc8c31e50ce9fb5636a2a"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/wordenum.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "9cd99430e92eca81e88ab1c01c77dfb61d6b9b9b6f4393db6822cf69e89badca",
+      "git_blob_sha1": "45a82ec657dfe15dcf6a492e96b3422dcc5d4911"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/full_hw_so.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "7e21c798ea68e4c37ab1cae2239eb25e4b970f6d14cc38abf55c69a755614ec9",
+      "git_blob_sha1": "bcc2acd74f7d8183a7bf3cf4247a08e2ddcc0609"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/highest.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "c918be52231f5b70ad369662329412427c73f478be80d118bb77fa83663c45a9",
+      "git_blob_sha1": "a629dcefecb583073976f7b182a6d3b9f92ec8ae"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/hw_blocked.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "075b063c3134e23bce5ad33f5394b630e4f8dd6028239ca7bb578c4012f8f0d7",
+      "git_blob_sha1": "a3a8f20590234c7c6a5e982711878f2553221570"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/hw_modular.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "c89f7acbd4e988ddf1ea7ef0ff5033bf644547f459bf541b927c29442715d975",
+      "git_blob_sha1": "6fc312a881578523597f122a6f1989ff3da5bcdf"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/hw_scan.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "661a0f45ea5b72a3032ee3b28981808c02873dc6aaec0836f580e3871f2d2b81",
+      "git_blob_sha1": "8cf402e150acd1f227738df27fccc59ab1dd8955"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/hw_staged.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "fd358f79e140139bc7065b3b41cedf75bfc8d8d45fe32a7a4c5539ec824318a0",
+      "git_blob_sha1": "b520527d6b2a8e2398a3099e4a73e42cdf2c83ca"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/hw_streamed_kernel.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "3a2d570d3140acad0890d3fe4a5a8e6564a6c029c49d94ea4315dc87beef9586",
+      "git_blob_sha1": "e76fa520c213881f9fa533acb73dd81845bb0500"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/protected.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "2b02c4293cf0fdbe32de749edd6a43386bd1b4434b2bb08fea0c6defab875afd",
+      "git_blob_sha1": "4cbaa9a87e194456e39353f3909b5c26d43693bd"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q1d_exact.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "ff16e187f31f63888550ad2e2caabc81bf2b6c96a6046b093430da84c643e739",
+      "git_blob_sha1": "024b61dcd8f4a0399a26a0df7a3ab79f6664511f"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/quantum_j18.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "28b06bfbac95bbcd8d53b82cf9b5905b5f098690980af67c677d2b1da4e4b8e4",
+      "git_blob_sha1": "619af52b1884607aa575c2e4eefdc497b3c6788e"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/full_extremal.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "f6958276ff6614d2e4714532881d22474782a694dad23b4fc7e41bd2b8fd6dca",
+      "git_blob_sha1": "9c370d379488df2bad61d4dc27a89efbdc25eed3"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/g2_full_classical_screen_v1.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "ca58787441cd83495fcce9d237311938aff6a1778f60015273e1106fa4aaa411",
+      "git_blob_sha1": "b8f9b9ecbe0cf5c30560aab8aa8cb5c3045e4bfe"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/hw_extremal.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "9fd7e0e6448b2a6589d24f8ee601d04dd8f28170b7bd726221d2c75b156904ab",
+      "git_blob_sha1": "f025d98d7940132c7515d25838bd3459f54aab3b"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/lie_root_dimension_v1.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "bd789815deb1ee119ac12684077bf522c43c07af78e82d7071b1bc3d61b2d5fd",
+      "git_blob_sha1": "743c8de064b7b923a413fe78b55d86f9df53c89b"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/screen_gaugino_source_dimensions_v1.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "03c9d678a2b6e51955fd657ff348ce12520f1de696ddcc07478ccffcb00537c4",
+      "git_blob_sha1": "ca5aaaef87e031e3a39ae02b815fc21b0b4ca012"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_census.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "a2ff38bdde2da544e6abba227579570b40aa6107bfca16c163c2f63e551c53e1",
+      "git_blob_sha1": "29da63d286245de6c393cf84c180fa4963776177"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_dimensions.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "c5d24a42fe466892dbee9f58b25b9e0f6309d4f440d6888fb520041c08f54fc4",
+      "git_blob_sha1": "205da728d2ca018670b9e91fae384233bf129a48"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_environment.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "89d4fca7f8f82a073b0cf7ea53d8f5c1aed308eaf3bad8a1fdd3570809165c09",
+      "git_blob_sha1": "f872ee3e82475a3352cc6e952fe68274c3ed1701"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_full_dimensions.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "f0ed8ff088ff18b9f12ab17d1206173e6753c66a90d994f723e7ad8c904b48a6",
+      "git_blob_sha1": "cecc8a7b5655e6acd987458d06e7dd88dbadf180"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_full_projected_basis.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "91e70127fc73ea54bc466d352b6394b1c480f33feaaeee4b0209e0849a25adfc",
+      "git_blob_sha1": "37e5f9619b1cac5cef8955df712dfb7f815b685d"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_projected_basis.py",
+      "commit": "a90728a6ca04d74f5475adae4bf37c8d94f34ac0",
+      "sha256": "61b2b5b0c29ce00f907f77109287b5fb69d878eea998fcec856ca08b64964736",
+      "git_blob_sha1": "52c6d72a98958aed3284251282459bec9865a855"
+    }
+  ],
+  "construction_wall_seconds": 672.3883973360007,
+  "supplementary_wall_seconds": {
+    "direct_first_both_SO11_SO14": 1285.4232530259997,
+    "singlet_projection": 0.5992248000002292
+  },
+  "timing_scope": "Actual separate construction and verification runs. No combined cold-time performance or Pro-budget claim."
+}

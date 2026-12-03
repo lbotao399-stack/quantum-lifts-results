@@ -1,0 +1,129 @@
+{
+  "registration_version": 1,
+  "status": "prospective_hypothesis_not_a_result",
+  "registered_before_new_case_computation": true,
+  "baseline_commit": "cde4e5b59cc3a3af8224fe38805447a410c0d26a",
+  "scope": "The extremal orthogonal Pfaffian source already defined publicly; odd scalar-marker determinant order, complete native target quotient. A first-differential rule, not a higher-page or physical untwisted claim.",
+  "existing_notation": "N is defining dimension; p is the pure-glueball grading parameter; r is the existing scalar-marker determinant order. The actual test is d1 on the published source, not d_r.",
+  "known_inputs": [
+    "a90728a6ca04d74f5475adae4bf37c8d94f34ac0:algorithms/dual_singlets_20261118/orthogonal_glueballs/pair_17_9.json",
+    "a90728a6ca04d74f5475adae4bf37c8d94f34ac0:algorithms/dual_singlets_20261118/orthogonal_glueballs/README.md",
+    "d320363f2eb54898e6ff554943b0d6d66705c120:algorithms/dual_singlets_20261118/orthogonal_glueballs/first_family.md",
+    "a90728a6ca04d74f5475adae4bf37c8d94f34ac0:algorithms/dual_singlets_20261118/orthogonal_glueball_first_pair.py",
+    "a90728a6ca04d74f5475adae4bf37c8d94f34ac0:algorithms/dual_singlets_20261118/orthogonal_glueball_pair_replay.py"
+  ],
+  "proposed_coordinate": "Coefficient of S^(p-r+1) times the product over the three flavours of Tr((phi^i)^2)^((r-1)/2), in the published source and defining-trace convention.",
+  "hypothesized_formula": "3 * (r!*(r+2)! / (6*((r-1)/2)!*8^((r-1)/2))) * 2^(p-r-4)/(p-r-3)! * (2*N-3*p-3*r-1)",
+  "mathematical_hypotheses": [
+    "Local three-/five-letter contractions account for the entire selected target coordinate.",
+    "Determinant/Fischer identities give the scalar-factor multiplier in the displayed formula.",
+    "The full first-jet target specialization is injective for N >= p+2*r+1 by the determinant ghost-slot bound; complete native classical predecessor control remains required.",
+    "For p=r+3 and N=p+2*r+2, the entire d1 class may vanish; this is a stronger speculative prediction than the coordinate formula and must be tested independently."
+  ],
+  "acceptance": {
+    "positive": "A nonzero coefficient must be proved nonzero in the complete finite-colour classical target cohomology, and the source must be an actual closed class; raw pairings alone do not pass.",
+    "zero": "A zero coordinate is not a zero differential. All target coordinates or an exact complete class-level argument are required.",
+    "failure_policy": "Preserve every failed or unresolved case and do not replace it in this trial.",
+    "novelty": "No new independent family is claimed from this extension of the existing source construction. Known product/descendant consequences must be flagged and excluded from novelty counts.",
+    "frontier": "No official beyond-frontier credit is asserted: the active frozen benchmark frontier names different groups. This cannot be retroactively reclassified to satisfy a prediction gate."
+  },
+  "cases": [
+    {
+      "colours": 13,
+      "power": 6,
+      "marker_order": 3,
+      "level": 36,
+      "predicted_full_d1": "nonzero",
+      "result": "not_computed"
+    },
+    {
+      "colours": 14,
+      "power": 6,
+      "marker_order": 3,
+      "level": 36,
+      "predicted_full_d1": "zero (strong hypothesis; not established by the selected coordinate)",
+      "result": "not_computed"
+    },
+    {
+      "colours": 14,
+      "power": 7,
+      "marker_order": 3,
+      "level": 42,
+      "predicted_full_d1": "nonzero",
+      "result": "not_computed"
+    },
+    {
+      "colours": 15,
+      "power": 7,
+      "marker_order": 3,
+      "level": 42,
+      "predicted_full_d1": "nonzero",
+      "result": "not_computed"
+    },
+    {
+      "colours": 19,
+      "power": 8,
+      "marker_order": 5,
+      "level": 48,
+      "predicted_full_d1": "nonzero",
+      "result": "not_computed"
+    },
+    {
+      "colours": 20,
+      "power": 8,
+      "marker_order": 5,
+      "level": 48,
+      "predicted_full_d1": "zero (strong hypothesis; not established by the selected coordinate)",
+      "result": "not_computed"
+    },
+    {
+      "colours": 20,
+      "power": 9,
+      "marker_order": 5,
+      "level": 54,
+      "predicted_full_d1": "nonzero",
+      "result": "not_computed"
+    },
+    {
+      "colours": 21,
+      "power": 9,
+      "marker_order": 5,
+      "level": 54,
+      "predicted_full_d1": "nonzero",
+      "result": "not_computed"
+    },
+    {
+      "colours": 21,
+      "power": 10,
+      "marker_order": 5,
+      "level": 60,
+      "predicted_full_d1": "nonzero",
+      "result": "not_computed"
+    },
+    {
+      "colours": 22,
+      "power": 10,
+      "marker_order": 5,
+      "level": 60,
+      "predicted_full_d1": "nonzero",
+      "result": "not_computed"
+    },
+    {
+      "colours": 25,
+      "power": 10,
+      "marker_order": 7,
+      "level": 60,
+      "predicted_full_d1": "nonzero",
+      "result": "not_computed"
+    },
+    {
+      "colours": 26,
+      "power": 10,
+      "marker_order": 7,
+      "level": 60,
+      "predicted_full_d1": "zero (strong hypothesis; not established by the selected coordinate)",
+      "result": "not_computed"
+    }
+  ],
+  "claims_awarded": 0
+}

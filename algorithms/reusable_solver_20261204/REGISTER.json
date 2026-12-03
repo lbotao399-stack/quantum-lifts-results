@@ -1,0 +1,109 @@
+{
+  "principal_gate": "F-B03",
+  "registered_task_source": {
+    "commit": "ae0b6e5dad68d84df171d93af43ca415e302dba2",
+    "path": "research-roadmap/unified/milestones.json",
+    "section": "protocols.focused.performance.tasks"
+  },
+  "registration_note": "These exact panel tasks were published in the merged rubric before autonomous execution. This explicit implementation manifest was assembled with the resulting receipts; it is not a newly prospectively sealed trial.",
+  "input_convention": "Existing native tuple: dotted degrees first, then the three theta degrees. No rescaling.",
+  "tasks": [
+    {
+      "group": "SU3",
+      "charges": [
+        4,
+        4,
+        3,
+        0,
+        0
+      ],
+      "output": "primitive_generator",
+      "all_lengths": [
+        6,
+        7,
+        8
+      ],
+      "dotted_spin": 0,
+      "charge_conjugation": -1,
+      "scope": "Full native classical block and complete proper-product quotient; regenerate all factor sectors and representatives.",
+      "required_complete_checks": [
+        "all finite-colour relations",
+        "all incoming/outgoing maps",
+        "all proper-factor parity channels",
+        "independent complete polynomial closure",
+        "exact full dual and primitive quotient"
+      ]
+    },
+    {
+      "group": "Sp3",
+      "charges": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ],
+      "output": "fortuitous_quotient",
+      "all_lengths": [
+        8,
+        9,
+        10
+      ],
+      "scope": "Complete highest-weight native block, stable-to-finite comparison and fortuitous quotient.",
+      "required_complete_checks": [
+        "all character dimensions",
+        "all finite-colour relations",
+        "all incoming/outgoing maps",
+        "bounded exact CRT closure",
+        "independent native differential and every target coordinate",
+        "full exact detector"
+      ]
+    },
+    {
+      "group": "SO11",
+      "charges": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "output": "third_differential",
+      "source_charges_generated": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_length_generated": 14,
+      "scope": "Construct a source in the first Pfaffian path stratum and the full corrected third-differential certificate; every lower-page target relation and homogeneous freedom.",
+      "required_complete_checks": [
+        "generate 1000-monomial scalar raising kernel",
+        "all 257 first-image coordinates",
+        "all native inverse-contraction parents for third image",
+        "generate finite relations and solve correction",
+        "complete target-descent and homogeneous correction checks",
+        "every terminal homotopy word",
+        "sector-specific higher bare-kernel bound"
+      ]
+    }
+  ],
+  "task_specific_answer_inputs_allowed": false,
+  "mathematical_inputs_allowed": [
+    "version-pinned native Taylor differential formulas",
+    "defining gauge matrix realizations",
+    "Weyl/symmetric-group character formulas",
+    "native invariant and Fierz identities",
+    "native exact homotopy and projection algorithms"
+  ],
+  "not_claimed": [
+    "new primitive family",
+    "positive d2 or d4 lift",
+    "universal arbitrary-sector solver",
+    "fixed-panel speedup",
+    "Pro resource score",
+    "full-level frontier extension"
+  ],
+  "performance_note": "One recorded construction per task plus independent exact verification. Timings are provenance only; three cold repetitions and baseline medians belong to the still-open performance gates."
+}

@@ -27,6 +27,12 @@ measurement, a proof of a tenfold speedup, or a new physical differential.
 The source and every correction are generated without expanded source,
 dual, relation-basis or selected correction coefficients as inputs.
 
+Concurrent public commit
+`2a7be65b0a6a6984c15b8f62ede9a0196fb81e9a` already credited `F-B03` through
+a separate complete panel. This tensor-natural source and marked-cyclic
+method therefore supplies supplemental independent evidence and claims
+**zero additional score points**.
+
 ## Supplemental independent-backend comparison
 
 The `supplemental` directory preserves an earlier complete mathematical

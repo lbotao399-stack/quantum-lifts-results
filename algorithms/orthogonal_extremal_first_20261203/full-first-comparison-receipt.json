@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "source": "Fresh native all-coordinate first action with no symmetry omission or answer input.",
+  "complete_target_coordinates": 257,
+  "ordered_target_words": 1972,
+  "complete_inverse_parents": 181596,
+  "gap_free_blocks": 227,
+  "both_generated_reconstructions_match_all_coordinates": true,
+  "SO11_native_archived_vector_postcontrol_match": true,
+  "SO14_all257_coordinates_zero": true,
+  "colours": {
+    "11": {
+      "nonzero_coordinates": 122,
+      "nonzero_source_parents": 130488
+    },
+    "14": {
+      "nonzero_coordinates": 0,
+      "nonzero_source_parents": 130488
+    }
+  },
+  "full_receipt_sha256": "3ace362c6fa9d399075039c70b880e54552e01ca54574ce55c7b8e6967ed0c90",
+  "source_script_sha256": "390205ecd59beb01afef1b54f8bf6536683000a7fb18df98b1f49b3c7946d0cb",
+  "short_reconstruction_sha256": "e0bcec854536c5292e1b669349f891aaacfd305bd5806cf0f22ce3c532289596",
+  "measurements": {
+    "wall_seconds": 1285.4232530259997,
+    "parent_cpu_seconds": 98.46201321,
+    "child_user_seconds": 2383.222467,
+    "child_system_seconds": 3.812039,
+    "parent_peak_rss_kib": 216372,
+    "largest_worker_peak_rss_kib": 241456
+  },
+  "scope": "Closes the identified completeness gap in the 10-probe reconstruction. It does not prove homotopy covariance as a general theorem or claim a whole-run speedup."
+}

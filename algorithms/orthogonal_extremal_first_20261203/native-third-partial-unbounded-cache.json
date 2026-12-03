@@ -1,0 +1,237 @@
+{
+  "power": 6,
+  "source_marker_order": 3,
+  "source_pfaffian_degree": 15,
+  "source_normalization": "Original determinant differential and defining orthogonal trace.",
+  "colours": {
+    "11": {
+      "dual_support": 251,
+      "complete_adjoint_columns": [
+        39,
+        1362
+      ],
+      "complete_inverse_parents": 17838,
+      "raw_third_coordinate": "-18540",
+      "nonzero_parent_contributions": 659
+    },
+    "14": {
+      "dual_support": 251,
+      "complete_adjoint_columns": [
+        39,
+        1362
+      ],
+      "complete_inverse_parents": 17838,
+      "raw_third_coordinate": "-63900",
+      "nonzero_parent_contributions": 659
+    }
+  },
+  "shared_parent_count": 17838,
+  "processed_parent_count": 880,
+  "source_oracle_queries": 3286,
+  "complete": false,
+  "blocks": [
+    {
+      "range": [
+        0,
+        80
+      ],
+      "values": {
+        "11": "24840",
+        "14": "35640"
+      },
+      "hits": {
+        "11": 55,
+        "14": 55
+      },
+      "sha256": {
+        "11": "8e6aafc8431571b4a81a1e4e9403217baf6dabe2621cdb3a2bd4c0d86be57a75",
+        "14": "be47f4dbf37e7408a958adde0275d74d9347809eab2a10fc271f374c07223ff0"
+      }
+    },
+    {
+      "range": [
+        80,
+        160
+      ],
+      "values": {
+        "11": "-1080",
+        "14": "-14040"
+      },
+      "hits": {
+        "11": 56,
+        "14": 56
+      },
+      "sha256": {
+        "11": "09a5bcddf369ae21ed7c05ce60c7d97635d4d535059d8dd409c8459fbc4870ed",
+        "14": "abf532884d5a7940c00ce2b4c72d91699bb575e60071e844ae1865873a9a45de"
+      }
+    },
+    {
+      "range": [
+        160,
+        240
+      ],
+      "values": {
+        "11": "-38880",
+        "14": "-36720"
+      },
+      "hits": {
+        "11": 47,
+        "14": 47
+      },
+      "sha256": {
+        "11": "06e1276c80ec92c25168d1329809ec9a164307a8bf13a9673b87a0c3084225b9",
+        "14": "4fe36bd38fb840da56c1f60b92c57c3176a45c50d761e22cc4bc0f091857f95a"
+      }
+    },
+    {
+      "range": [
+        240,
+        320
+      ],
+      "values": {
+        "11": "57600",
+        "14": "92160"
+      },
+      "hits": {
+        "11": 71,
+        "14": 71
+      },
+      "sha256": {
+        "11": "6fc9c2d99100b5643854dcd228fc84a4a85edc6f9f2929a02aa25a04fd2222b5",
+        "14": "d8ef002d4f1bda5df9177a359c1338dfdd9d7d799327f24fb4ff4c1887aad973"
+      }
+    },
+    {
+      "range": [
+        320,
+        400
+      ],
+      "values": {
+        "11": "-101520",
+        "14": "-114480"
+      },
+      "hits": {
+        "11": 65,
+        "14": 65
+      },
+      "sha256": {
+        "11": "03c153cbb5ca5d599c30b2a0f97302179087c1ca1e66b7278cb2a5aae6bcf017",
+        "14": "34a152e1fef7e33a624058f6d321a3ccf9b6deb7c5a50bbf7934eefab1134f45"
+      }
+    },
+    {
+      "range": [
+        400,
+        480
+      ],
+      "values": {
+        "11": "-19440",
+        "14": "-41040"
+      },
+      "hits": {
+        "11": 60,
+        "14": 60
+      },
+      "sha256": {
+        "11": "140eff48e7b2d5ec89ef920b32b6d3ee22e92b5c6a539b25b506ad2d3c6d7dac",
+        "14": "7f602d1cee70dea921b84087a33f6a5800ec57008fe3221b4a1eac0a0e70c784"
+      }
+    },
+    {
+      "range": [
+        480,
+        560
+      ],
+      "values": {
+        "11": "69840",
+        "14": "67680"
+      },
+      "hits": {
+        "11": 62,
+        "14": 62
+      },
+      "sha256": {
+        "11": "46291709921b3795c9397280d02304954f1002087c83d40f9f755872c4c8b3f7",
+        "14": "1868cfa7c223dcbcbd5ecdd06d2609cea29531d923f43eb20ebae51c018f554e"
+      }
+    },
+    {
+      "range": [
+        560,
+        640
+      ],
+      "values": {
+        "11": "180",
+        "14": "-4140"
+      },
+      "hits": {
+        "11": 67,
+        "14": 67
+      },
+      "sha256": {
+        "11": "69f8feef1e0450fa8060006c33422718b22eba5da39e1018f6acb3b515299a13",
+        "14": "c6b420c32f2192b18a218d86eb1cf98602db5c1af605dba45de72c48d6dcc977"
+      }
+    },
+    {
+      "range": [
+        640,
+        720
+      ],
+      "values": {
+        "11": "720",
+        "14": "-25200"
+      },
+      "hits": {
+        "11": 66,
+        "14": 66
+      },
+      "sha256": {
+        "11": "a97e98c60f733506e9e120dfc2754ddb2d84a2cdad6751bba1d5aa7998ba08cc",
+        "14": "df57f54c6af0e4f0db016a6f0eba0470810c7f05600b661c71921168b58407e3"
+      }
+    },
+    {
+      "range": [
+        720,
+        800
+      ],
+      "values": {
+        "11": "36720",
+        "14": "45360"
+      },
+      "hits": {
+        "11": 54,
+        "14": 54
+      },
+      "sha256": {
+        "11": "fc027185c2780c498825656e6ca429a975de03d48a0d405dffc3cc906a269544",
+        "14": "d0c1f6578f60a655812922734347291e1eb584fcea7e46b7f9b8fb8e4063029e"
+      }
+    },
+    {
+      "range": [
+        800,
+        880
+      ],
+      "values": {
+        "11": "-47520",
+        "14": "-69120"
+      },
+      "hits": {
+        "11": 56,
+        "14": 56
+      },
+      "sha256": {
+        "11": "fabf66156d0dd34bb30ca633574ff20475d9e136bac97082863a1ee002d3226f",
+        "14": "413e3d23d3218e9b7ea29ab9747847c780b3c6fb419fec2cb4581fd8fa9018ff"
+      }
+    }
+  ],
+  "wall_seconds": 297.1305684069994,
+  "cpu_seconds": 257.561352366,
+  "peak_rss_kib": 734404,
+  "scope": "Raw third pairing before the independently solved finite relation correction.",
+  "input_scope": "Native mathematical kernels and source formulas; no saved dual, source vector, correction or pairing."
+}

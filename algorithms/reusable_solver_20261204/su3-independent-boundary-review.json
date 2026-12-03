@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "scope": "Independent re-enumeration and exact receipt audit of the SU3 proper-factor boundary; uses existing exact tensor-character implementation, does not claim a second native map implementation.",
+  "enumeration": "left plus=0..4, minus=0..plus; right dotted highest weight=(4-minus,4-plus), both conjugation assignments; length2/3 and complementary flavour counts.",
+  "raw_charge_pairs": 65,
+  "parity_assignments": 130,
+  "zero_channels": 104,
+  "surviving_channels": 26,
+  "fresh_native_maps": 114,
+  "native_minor_entries": 192519,
+  "all_map_dimensions_match_independent_characters": true,
+  "all_minor_rows_columns_unique_and_in_range": true,
+  "all_rank_lower_certificates_nonzero": true,
+  "all_112_factor_upper_bounds_saturated_by_closed_Cartan_products": true,
+  "source_only_files_hash_checked": 9,
+  "published_parity_receipt_sha256": "2ac0166f697b6db12e8defa3cfc8ea8d0c9766ce233f6b49449b7895e1bebbf6",
+  "cold_task_receipt_sha256": "e6c75c62526d425a559d1bd8c95692cef82772924b3e658f6634e9df680a636a",
+  "reviewed_files_sha256": {
+    "algorithms/reusable_solver_20261204/proper_factors.py": "362e523e4c3658b26495cf37eeb654b0d2126d2b263abedf8fb1a366eaf7b57b",
+    "algorithms/reusable_solver_20261204/parity_channels.py": "e7a4aadb85707306d24fd268c4f1265c2502591a6244fee42da68dd3582f53e3",
+    "algorithms/reusable_solver_20261204/proper_products.py": "6976b54f95a08718a24f8152bd540ce64ef28dac80434f0c59f7e2ab35875793",
+    "algorithms/reusable_solver_20261204/su3_task.py": "a576a10933e70fd921367873b2f1d98d9853c231bb3a8cb01ae0f7f092d8b1db"
+  },
+  "decisive_scientific_check": "A proper length-seven invariant product has a length-two/three factor; all 130 possible channels are either zero by complete cohomology upper bounds or exhausted by native closed products. Full quotient and independent dual checks are separately recorded by the cold construction."
+}

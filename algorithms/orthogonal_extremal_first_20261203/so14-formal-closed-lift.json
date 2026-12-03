@@ -1,0 +1,183 @@
+{
+  "group": "SO(14)",
+  "source_charges": [
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "source_length": 14,
+  "relation_length": 15,
+  "relation_pfaffian_degree": 15,
+  "stable_relation_nonzero_probe": {
+    "traces": "ABC A+ A- B+ B- C+ C-",
+    "coefficient": "540",
+    "native_canonical_word": [
+      [
+        [
+          0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          0,
+          0,
+          [
+            2
+          ]
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          0,
+          1,
+          []
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          [
+            0
+          ]
+        ],
+        [
+          1,
+          0,
+          []
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          0,
+          1,
+          []
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          0,
+          []
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          [
+            2
+          ]
+        ],
+        [
+          0,
+          1,
+          []
+        ]
+      ],
+      [
+        [
+          0,
+          0,
+          [
+            2
+          ]
+        ],
+        [
+          1,
+          0,
+          []
+        ]
+      ]
+    ],
+    "Q0_h_column_verified": true
+  },
+  "classical_source_nonexactness": "No reflection-even finite trace relation at source length14<=N. A finite primitive would lift to stable traces; injectivity would imply O0=Q0B stably, contradicting nonzero Q0O0=R.",
+  "first_target_charges": [
+    4,
+    4,
+    2,
+    2,
+    2
+  ],
+  "first_target_quotient_dimension": 257,
+  "first_obstruction_all_coordinates_zero": true,
+  "second_target_charges": [
+    5,
+    5,
+    1,
+    1,
+    1
+  ],
+  "second_target_first_jet_length": 13,
+  "second_obstruction": "Every multitrace has an odd trace and the literal native reversal homotopy; complete quotient zero.",
+  "third_target_charges": [
+    6,
+    6,
+    0,
+    0,
+    0
+  ],
+  "third_obstruction": "0",
+  "complete_inverse_parent_count": 17838,
+  "complete_adjoint_columns": [
+    39,
+    1362
+  ],
+  "terminal_homotopy_columns": 127,
+  "terminal_primitive_words": 233,
+  "chain": "O1=-h(Q1O0); O2=-h(Q1O1); O3=-h(Q1O2). Q(O0+hbar O1+hbar^2 O2+hbar^3 O3)=0.",
+  "outgoing_higher_kernel_scope": "All corrections have exactly one second jet. For k>=2 a bare Q_k requires3k flavour slots on k+1 inputs, whereas at mostk+2 are available. The terminal correction has zero flavour degree.",
+  "result": "An explicit formal Q-closed continuation of a nonzero classical class.",
+  "NOT_claimed": [
+    "A nonzero permanent quantum cohomology class",
+    "Absence of incoming differentials or hbar-torsion",
+    "Physical all-order protection",
+    "Proper-product independence or a new primitive family"
+  ],
+  "incoming_unresolved": "Incoming order s=1,2,3 can have weight(3-s,3-s;3+s,3+s,3+s), length13+s and jet excess2. The one-second-jet outgoing theorem does not cover those source spaces.",
+  "physical_scope": "Only the same attributed native-to-physical comparison as the source manuscript; no anomalous-dimension coefficient is inferred.",
+  "inputs": {
+    "native-first-generated-projector.json": "e0bcec854536c5292e1b669349f891aaacfd305bd5806cf0f22ce3c532289596",
+    "native-third-images.json": "bc03ff4cdf99015daaec899b493e89f4c57dbf380a3f50b579b07b2b31804f42",
+    "so14-terminal-map.json": "504cdd87ab0c8b687ff3d9c07ebe32720adedfc3de0fc56b5a7e68b5153c4d6c",
+    "native-source-projector.json": "1f1a23e9c053d9398c6abff9cf67ff7db35a18c3af67e15845f4a72208a36b3a",
+    "full-first-direct.json": "3ace362c6fa9d399075039c70b880e54552e01ca54574ce55c7b8e6967ed0c90"
+  },
+  "complete_outgoing_chain": true,
+  "first_image_direct_complete": true,
+  "full_first_inverse_parent_count": 181596,
+  "full_first_ordered_word_count": 1972
+}
