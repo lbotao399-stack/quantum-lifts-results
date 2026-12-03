@@ -1,0 +1,39 @@
+{
+  "schema": "complete-native-solver-registration-v1",
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "baseline_main": "4f6206a2e6a214ad55ce36ecc694696fdc956117",
+  "baseline_score": 50,
+  "principal_gate": "F-B03",
+  "intended_additional_gates": ["F-B08", "F-B04", "L-C06"],
+  "frozen_rubric": "research-roadmap/unified/source-tests.json at baseline_main",
+  "fixed_panel": [
+    {"task_id": "Sp3-omega-full-quotient", "scope": "sp3_scope.json"},
+    {"task_id": "SU3-j30-primitive-generator", "scope": "su3_scope.json"},
+    {"task_id": "SO11-j36-S6-d3", "scope": "so11-task-proposal.json"}
+  ],
+  "larger_algorithm_tasks": {
+    "group": "Sp(N)",
+    "ranks": [6, 7],
+    "native_weight_plus_minus_theta": [3, 3, 5, 0, 0],
+    "adjacent_lengths": [8, 9, 10],
+    "same_complete_requested_output": true,
+    "no_completed_larger_task_result_supplied": true
+  },
+  "prospective_performance_tasks": {
+    "F-B04": ["Sp3-omega-full-quotient", "SU3-j30-primitive-generator", "SO11-j36-S6-d3"],
+    "L-C06": ["Sp3-omega-full-quotient", "SO11-j36-S6-d3"],
+    "paired_runs": "Five alternating fresh-process pairs on Sp3 and SO11; the first three pairs are the designated F-B04 samples. Three alternating fresh-process pairs on SU3.",
+    "required_followup_registration": "Before any formal benchmark, freeze all baseline variants, exact commands, implementation commits, same-machine hardware and limits, and aggregate-child CPU and peak-memory measurement. Development trials are retained and excluded from formal medians."
+  },
+  "nonnegotiable_inputs": [
+    "Only public native definitions and declared mathematical generating formulas.",
+    "No supplied task-specific source, representative, kernel, finite relation, frame, rank, pivot or detector.",
+    "Every run builds its complete certificate from a fresh empty workspace.",
+    "Every full lower-page and homogeneous-correction freedom is certified.",
+    "All performance preprocessing, certificate generation and verification are counted.",
+    "No result is awarded points before independent scientific review."
+  ],
+  "disclosed_prior_work": "Earlier public baseline replays and generic algebra tests are development evidence only. The SO11 proposal discloses an exploratory symmetry-kernel observation; Sp6 and Sp7 have not been run by the new solver. No formal benchmark has begun.",
+  "points_claimed": 0
+}

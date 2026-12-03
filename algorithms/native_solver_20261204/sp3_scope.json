@@ -1,0 +1,60 @@
+{
+  "schema": "native-solver-sp3-prospective-scope-v1",
+  "scientific_task": "Complete native finite-colour fortuity quotient, a closed representative for every nonzero quotient direction, and a separating detector",
+  "panel_case": {
+    "group": "Sp",
+    "rank": 3,
+    "defining_colours": 6,
+    "weight_order": ["dotted_plus", "dotted_minus", "theta_0", "theta_1", "theta_2"],
+    "weight": [3, 3, 5, 0, 0],
+    "centre_length": 9,
+    "all_adjacent_lengths": [8, 9, 10],
+    "level": 28,
+    "all_derivative_distributions": true,
+    "all_finite_colour_relations": true,
+    "coefficient_field": "Q"
+  },
+  "unbounded_family": {
+    "group": "Sp(N)",
+    "domain": "integer N >= 3 at the same complete weight and adjacent lengths",
+    "prospective_larger_tasks": [6, 7],
+    "faithful_reference_rank": 5,
+    "reference_rank_derivation": "Every GL summand of (Sym^2 V)^tensor L has at most L rows, by the horizontal-strip Pieri rule. The Sp singlet shapes have even column lengths, so no colour summand is lost once 2N >= L. All three complete lengths are at most 10.",
+    "fresh_run_requirement": "Regenerate the full formal complex and all three character-saturated native Sp(5) frames inside each N >= 5 run. Do not load a saved frame, kernel, rank, or answer."
+  },
+  "permitted_inputs": {
+    "runtime_commit": "082be7070d207e2cdecfd0a91b03d5e014fd303d",
+    "runtime_directory": "algorithms/su3_independent_prime_20261118/runtime",
+    "definitions": ["native Taylor letters and graded trace conventions", "classical Q0 action on native trace words", "orthosymplectic trace reversal", "symplectic adjoint character plethysm", "complete native matrix/exterior evaluation"],
+    "new_implementation_definitions": ["complete highest-weight equations", "deterministic small integer symplectic frames", "candidate-free relation, kernel and quotient elimination", "bounded integer CRT certification"]
+  },
+  "excluded_inputs": [
+    "sp3_omega candidate and result files",
+    "saved source vectors or closed representatives",
+    "saved kernel or finite-relation bases",
+    "saved ranks, minor indices, frame points or duals",
+    "archived positive_sector data arrays",
+    "private or HIGHLY_INNOVATIVE research"
+  ],
+  "frame_parameters": {
+    "base_prime": 1000003,
+    "centre_seed": 2026120451,
+    "following_seed": 2026120461,
+    "predecessor_seed": 2026120441,
+    "batch_points": 8,
+    "matrix_entry_absolute_bound": 2,
+    "prime_extension": "successive primes after 1000003, excluding denominators; extend until rational reconstruction and exact bounded-CRT proof succeed",
+    "cold_workspace": true,
+    "workers": 1
+  },
+  "complete_certificate": [
+    "Generated complete formal bases and exact Q0 images at lengths 8 and 9",
+    "Exact Q0 squared equals zero on every generated input",
+    "Independent character dimensions and nonzero complete native frame minors",
+    "All finite source identities with exact rational verification",
+    "Complete finite cohomology and universal-image quotient bounds",
+    "Generated closed representative and exact separating detector for each nonzero fortuitous direction",
+    "Input and output hashes, complete resource measurements, all failures"
+  ],
+  "performance_status": "No formal cold-run timing or performance claim has been made. Parent registration must freeze the full three-task panel, references, hardware and commands before benchmarking."
+}
