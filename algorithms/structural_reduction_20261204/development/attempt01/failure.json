@@ -1,0 +1,29 @@
+{
+  "status": "failed",
+  "power": 6,
+  "source_sha256": {
+    "authenticate.py": "e610ac5bc8f4b1ca6b77e5e87bbf3e80174ce1089f635186509fd93abf1bc903",
+    "bootstrap.py": "a3463cacee1f550cb39c0d8cd67c89101f6dd39a6d38ad43f38f2104fe95dd26",
+    "cartan.py": "fd18758290be43f6824752d487688fec6470e99362c5ca51d0a4581c23cc79dd",
+    "check_cartan_known.py": "bd9bc1ee8655f07767691b1210a20adcefd97cc54d77f258b8ec646df66fe7a1",
+    "check_cyclic_known.py": "0267c0bf103f94b5ece7b966174fa875c7b63a55ab800dd1d2ac2620f3825ee8",
+    "check_dressed_control.py": "f605532dc1435c816844c07b976476940ff02143765cf6bdc82ec0a50dafdde0",
+    "check_raw_backend.py": "f824f94409b3b38523abb9908640f603f29a8488c46fccc3eaf45c98d417af21",
+    "construction.py": "85de2de0505d250a80b25022ffbeaaac24d3a5065221c0a36889fca2dc5fdd9d",
+    "cyclic_relations.py": "3382b643ea79c19da54bacd1b9f1c7c47fe4239d24a6b879b3b3f408f9a5682f",
+    "dressed_relations.py": "10d03e22966cefbd9d0eee9b9f6235c61d3eeb7192395318bd5f9df52ea63cb2",
+    "independent_cartan.py": "1779fddd61f612ab69f854934bf5f049ab00965c1d4909c76b172714ddd471d7",
+    "linear.py": "e456e8e97fd7773069b01aed2ef33241f6c20b52bf9705bf6021cb6e9552a09e",
+    "mathematical-inputs.json": "62452c1bb5b01859f44c13bb0b21076165836c0a9d25b6d1d35e6cd22bd63fcf",
+    "path_inventory.py": "ac9725f6eb8f229dbf5b3c1ccdcd572977b9eb5a40330e293f35378bf087891b",
+    "projectors.py": "207bbdee449ea37c92dff69a318e1b51f9a87add0f42b157b115c1868e3ebcb6",
+    "raw_backend.py": "d1ef883d39de445ece68c9f5750c6b427ece2991347116fbbcf6385f0cc013f8",
+    "raw_pfaffian.cpp": "fe202420d9ac93eaf35c61de8aab3ba7219bcf7a3ea15fbb50a774e596605b81",
+    "run.py": "f1191ab335be2bbfa11e2283c3530838ed78a16363a25ae678e23d8c75c2e4d0",
+    "source.py": "f70207a939da255756fc756933167e4e94227631a32ab85d3ad682f2e2b1b850",
+    "verify.py": "969cac66563c27697ed2f3b87f59c26204ee508bb4e21edd169a8b3722b7ee37"
+  },
+  "wall_seconds": 178.53196066199962,
+  "traceback": "Traceback (most recent call last):\n  File \"/workspace/scratch/2e1684cab70f/quantum-lifts-full/algorithms/structural_reduction_20261204/run.py\", line 49, in main\n    from verify import verify\nImportError: cannot import name 'verify' from 'verify' (/workspace/scratch/2e1684cab70f/quantum-lifts-full/algorithms/orthogonal_extremal_first_20261203/verify.py)\n",
+  "score_claim": 0
+}

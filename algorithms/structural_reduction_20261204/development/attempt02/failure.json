@@ -1,0 +1,24 @@
+{
+  "status": "failed_without_complete_certificate",
+  "exit_code": 1,
+  "failure": "OSError errno28: no space left on device while writing certificate.json; the failure handler then could not write failure.json.",
+  "completed_mathematical_stages": [
+    "complete_source_projector",
+    "both_complete_adjoints",
+    "every_entering_adjoint_column",
+    "all56_complete_SFT_cores",
+    "complete_covariant_source_action",
+    "full_first_continuation",
+    "whole_chain_and_dual_projector",
+    "universal_terminal_certificate"
+  ],
+  "complete_parent_source_queries": 2537,
+  "mathematical_change_for_next_attempt": false,
+  "observed_filesystems": {
+    "tmp": "4.9GiB tmpfs,100% full",
+    "workspace": "20GiB disk,14GiB free"
+  },
+  "next_attempt_change": "Use the workspace filesystem and an explicit compiler TMPDIR.",
+  "source_snapshot_sha256": "438d490e5bad5ec9a7b3757e07cf298adfcd4ee879260b08f807928d7a27d96f",
+  "score_claim": 0
+}
