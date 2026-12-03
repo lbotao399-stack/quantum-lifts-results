@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "schema": "common-exact-complex-v1",
+  "records": [
+    {
+      "group": "SU3",
+      "dimensions": [
+        1169,
+        1896,
+        1588
+      ],
+      "ranks": [
+        825,
+        1037
+      ],
+      "cohomology_dimension": 34,
+      "full_cycles": 34,
+      "full_duals": 34,
+      "all_native_rows_checked": 3065,
+      "finite_colour_relations": 9038,
+      "decisive_frame_entries_checked": 873523,
+      "exact_nilpotence": true,
+      "every_cycle_and_dual_verified": true,
+      "all_required_native_minor_entries_rebuilt": true
+    },
+    {
+      "group": "SO11",
+      "dimensions": [
+        21,
+        17,
+        0
+      ],
+      "ranks": [
+        16,
+        0
+      ],
+      "cohomology_dimension": 1,
+      "full_cycles": 1,
+      "full_duals": 1,
+      "all_native_rows_checked": 38,
+      "finite_colour_relations": 0,
+      "decisive_frame_entries_checked": 730,
+      "exact_nilpotence": true,
+      "every_cycle_and_dual_verified": true,
+      "all_required_native_minor_entries_rebuilt": true
+    },
+    {
+      "group": "G2",
+      "dimensions": [
+        0,
+        10,
+        82
+      ],
+      "ranks": [
+        0,
+        10
+      ],
+      "cohomology_dimension": 0,
+      "full_cycles": 0,
+      "full_duals": 0,
+      "all_native_rows_checked": 10,
+      "finite_colour_relations": 0,
+      "decisive_frame_entries_checked": 6724,
+      "exact_nilpotence": true,
+      "every_cycle_and_dual_verified": true,
+      "all_required_native_minor_entries_rebuilt": true
+    }
+  ],
+  "rejected_corruptions": {
+    "SU3": [
+      "field",
+      "frame",
+      "grading",
+      "row-coverage"
+    ],
+    "SO11": [
+      "field",
+      "frame",
+      "grading",
+      "row-coverage"
+    ],
+    "G2": [
+      "field",
+      "frame",
+      "grading",
+      "row-coverage"
+    ]
+  },
+  "implementation_sha256": "f6de5d0be37a8a822bfb0f05127dc82029d5470e1f2525f93ce09c21b6aab7ed",
+  "seconds": 44.94154152400006
+}
