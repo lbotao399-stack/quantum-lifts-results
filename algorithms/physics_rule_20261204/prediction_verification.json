@@ -1,0 +1,3284 @@
+{
+  "passed": true,
+  "registration_commit": "8a0b10a6f4e47aba3a861109c16fd41e6d887bf3",
+  "registration_sha256": "9049bab17e0efa9ade64e3addbea906356aff29d0654a9b230653167d962b181",
+  "training_successes": 12,
+  "held_out_successes": 12,
+  "beyond_frontier_count": 4,
+  "distinct_gauge_algebra_ranks": [
+    3,
+    4,
+    5
+  ],
+  "target_reads_rule_or_expected_values": false,
+  "independent_algorithm": "Literal integer monomial-orbit basis count, trace removal, and full flavour highest-weight multiplicity",
+  "native_completeness_proof": "native_proof.md",
+  "formal_survival_proof": "native_proof.md#all-perturbative-orders-and-all-correction-freedom",
+  "physical_comparison_limit": "Formal relative holomorphic-jet cohomology; untwisted identification requires the stated physical comparison.",
+  "code_sha256": {
+    "orbit_verifier.cpp": "5e991e5487c76b61d2f6dabb56d1a7011a79b0d58248f68197c8f2eed578c6a9",
+    "verify_predictions.py": "caef03b6d8d85d344b84e4937f7e3ba24ace0dd6e7f012c6f4efe644172260b4",
+    "rule.py": "fdff4ac3dea23c7ac0c168d18a9e8c65e4c7adde71ccd818b84909db2b1c3884"
+  },
+  "records": [
+    {
+      "domain": "training_sectors",
+      "group": "SU(4)",
+      "target_arguments": [
+        4,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_receipt": {
+        "method": "literal monomial-multiset counting and exact trace/raising character subtraction",
+        "colours": 4,
+        "box_limit": 6,
+        "integer_entry_bound": 592704,
+        "integer_additions": 86436,
+        "table_entries": 1715,
+        "sectors": [
+          {
+            "m": 1,
+            "Y": 3,
+            "j": 6,
+            "weyl_terms": [
+              {
+                "weight": [
+                  1,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  5,
+                  2,
+                  2,
+                  1,
+                  2,
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "weight": [
+                  1,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  4,
+                  2,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  2,
+                  0,
+                  1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  4,
+                  2,
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  2,
+                  2,
+                  -1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 0,
+                "trace_removal_terms": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  0,
+                  0
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  3,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  1,
+                  -1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 0,
+                "trace_removal_terms": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 0,
+            "complete_formal_survivor_multiplicity": 0
+          },
+          {
+            "m": 2,
+            "Y": 6,
+            "j": 12,
+            "weyl_terms": [
+              {
+                "weight": [
+                  2,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 12,
+                "trace_removal_terms": [
+                  59,
+                  25,
+                  25,
+                  11,
+                  25,
+                  11,
+                  11,
+                  5
+                ]
+              },
+              {
+                "weight": [
+                  2,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 9,
+                "trace_removal_terms": [
+                  46,
+                  20,
+                  25,
+                  11,
+                  15,
+                  7,
+                  9,
+                  4
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  1,
+                  2
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 9,
+                "trace_removal_terms": [
+                  46,
+                  25,
+                  15,
+                  9,
+                  20,
+                  11,
+                  7,
+                  4
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  3,
+                  0
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 6,
+                "trace_removal_terms": [
+                  27,
+                  15,
+                  15,
+                  9,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 7,
+                "trace_removal_terms": [
+                  33,
+                  20,
+                  11,
+                  7,
+                  11,
+                  7,
+                  5,
+                  3
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 6,
+                "trace_removal_terms": [
+                  25,
+                  15,
+                  11,
+                  7,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 1,
+            "complete_formal_survivor_multiplicity": 1
+          },
+          {
+            "m": 3,
+            "Y": 9,
+            "j": 18,
+            "weyl_terms": [
+              {
+                "weight": [
+                  3,
+                  3,
+                  3
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 43,
+                "trace_removal_terms": [
+                  390,
+                  204,
+                  204,
+                  108,
+                  204,
+                  108,
+                  108,
+                  59
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 39,
+                "trace_removal_terms": [
+                  347,
+                  184,
+                  204,
+                  108,
+                  145,
+                  77,
+                  86,
+                  46
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  2,
+                  3
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 39,
+                "trace_removal_terms": [
+                  347,
+                  204,
+                  145,
+                  86,
+                  184,
+                  108,
+                  77,
+                  46
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  4,
+                  1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 29,
+                "trace_removal_terms": [
+                  246,
+                  145,
+                  145,
+                  86,
+                  74,
+                  44,
+                  44,
+                  27
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 33,
+                "trace_removal_terms": [
+                  282,
+                  184,
+                  118,
+                  77,
+                  118,
+                  77,
+                  50,
+                  33
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 27,
+                "trace_removal_terms": [
+                  224,
+                  145,
+                  118,
+                  77,
+                  66,
+                  44,
+                  36,
+                  25
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 0,
+            "complete_formal_survivor_multiplicity": 0
+          },
+          {
+            "m": 4,
+            "Y": 12,
+            "j": 24,
+            "weyl_terms": [
+              {
+                "weight": [
+                  4,
+                  4,
+                  4
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 151,
+                "trace_removal_terms": [
+                  1975,
+                  1145,
+                  1145,
+                  667,
+                  1145,
+                  667,
+                  667,
+                  390
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  5,
+                  3
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 138,
+                "trace_removal_terms": [
+                  1798,
+                  1044,
+                  1145,
+                  667,
+                  926,
+                  540,
+                  595,
+                  347
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  3,
+                  4
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 138,
+                "trace_removal_terms": [
+                  1798,
+                  1145,
+                  926,
+                  595,
+                  1044,
+                  667,
+                  540,
+                  347
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  5,
+                  2
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 117,
+                "trace_removal_terms": [
+                  1452,
+                  926,
+                  926,
+                  595,
+                  596,
+                  382,
+                  382,
+                  246
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  3,
+                  3
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 123,
+                "trace_removal_terms": [
+                  1548,
+                  1044,
+                  798,
+                  540,
+                  798,
+                  540,
+                  417,
+                  282
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 114,
+                "trace_removal_terms": [
+                  1374,
+                  926,
+                  798,
+                  540,
+                  564,
+                  382,
+                  330,
+                  224
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 1,
+            "complete_formal_survivor_multiplicity": 1
+          }
+        ]
+      },
+      "comparisons": [
+        {
+          "m": 1,
+          "complete_multiplicity": 0,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 2,
+          "complete_multiplicity": 1,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 3,
+          "complete_multiplicity": 0,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 4,
+          "complete_multiplicity": 1,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        }
+      ],
+      "wall_nanoseconds": 3414948,
+      "child_cpu_seconds": 0.0030579999999999496,
+      "stdout_sha256": "c2232a1f01871920f7b0958f2f739621a3b87c15610efcc7fea356caf4892a73",
+      "exit_code": 0
+    },
+    {
+      "domain": "training_sectors",
+      "group": "SU(5)",
+      "target_arguments": [
+        5,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_receipt": {
+        "method": "literal monomial-multiset counting and exact trace/raising character subtraction",
+        "colours": 5,
+        "box_limit": 6,
+        "integer_entry_bound": 9261000,
+        "integer_additions": 108045,
+        "table_entries": 2058,
+        "sectors": [
+          {
+            "m": 1,
+            "Y": 3,
+            "j": 6,
+            "weyl_terms": [
+              {
+                "weight": [
+                  1,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  5,
+                  2,
+                  2,
+                  1,
+                  2,
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "weight": [
+                  1,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  4,
+                  2,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  2,
+                  0,
+                  1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  4,
+                  2,
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  2,
+                  2,
+                  -1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 0,
+                "trace_removal_terms": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  0,
+                  0
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  3,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  1,
+                  -1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 0,
+                "trace_removal_terms": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 0,
+            "complete_formal_survivor_multiplicity": 0
+          },
+          {
+            "m": 2,
+            "Y": 6,
+            "j": 12,
+            "weyl_terms": [
+              {
+                "weight": [
+                  2,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 15,
+                "trace_removal_terms": [
+                  65,
+                  26,
+                  26,
+                  11,
+                  26,
+                  11,
+                  11,
+                  5
+                ]
+              },
+              {
+                "weight": [
+                  2,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 11,
+                "trace_removal_terms": [
+                  51,
+                  21,
+                  26,
+                  11,
+                  16,
+                  7,
+                  9,
+                  4
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  1,
+                  2
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 11,
+                "trace_removal_terms": [
+                  51,
+                  26,
+                  16,
+                  9,
+                  21,
+                  11,
+                  7,
+                  4
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  3,
+                  0
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 7,
+                "trace_removal_terms": [
+                  30,
+                  16,
+                  16,
+                  9,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 8,
+                "trace_removal_terms": [
+                  37,
+                  21,
+                  12,
+                  7,
+                  12,
+                  7,
+                  5,
+                  3
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 7,
+                "trace_removal_terms": [
+                  28,
+                  16,
+                  12,
+                  7,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 1,
+            "complete_formal_survivor_multiplicity": 1
+          },
+          {
+            "m": 3,
+            "Y": 9,
+            "j": 18,
+            "weyl_terms": [
+              {
+                "weight": [
+                  3,
+                  3,
+                  3
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 86,
+                "trace_removal_terms": [
+                  565,
+                  268,
+                  268,
+                  130,
+                  268,
+                  130,
+                  130,
+                  65
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 77,
+                "trace_removal_terms": [
+                  498,
+                  239,
+                  268,
+                  130,
+                  188,
+                  92,
+                  103,
+                  51
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  2,
+                  3
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 77,
+                "trace_removal_terms": [
+                  498,
+                  268,
+                  188,
+                  103,
+                  239,
+                  130,
+                  92,
+                  51
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  4,
+                  1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 55,
+                "trace_removal_terms": [
+                  347,
+                  188,
+                  188,
+                  103,
+                  95,
+                  53,
+                  53,
+                  30
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 63,
+                "trace_removal_terms": [
+                  396,
+                  239,
+                  150,
+                  92,
+                  150,
+                  92,
+                  59,
+                  37
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 50,
+                "trace_removal_terms": [
+                  312,
+                  188,
+                  150,
+                  92,
+                  84,
+                  53,
+                  43,
+                  28
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 0,
+            "complete_formal_survivor_multiplicity": 0
+          },
+          {
+            "m": 4,
+            "Y": 12,
+            "j": 24,
+            "weyl_terms": [
+              {
+                "weight": [
+                  4,
+                  4,
+                  4
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 423,
+                "trace_removal_terms": [
+                  3832,
+                  2009,
+                  2009,
+                  1061,
+                  2009,
+                  1061,
+                  1061,
+                  565
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  5,
+                  3
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 382,
+                "trace_removal_terms": [
+                  3450,
+                  1810,
+                  2009,
+                  1061,
+                  1585,
+                  839,
+                  934,
+                  498
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  3,
+                  4
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 382,
+                "trace_removal_terms": [
+                  3450,
+                  2009,
+                  1585,
+                  934,
+                  1810,
+                  1061,
+                  839,
+                  498
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  5,
+                  2
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 310,
+                "trace_removal_terms": [
+                  2714,
+                  1585,
+                  1585,
+                  934,
+                  983,
+                  581,
+                  581,
+                  347
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  3,
+                  3
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 330,
+                "trace_removal_terms": [
+                  2910,
+                  1810,
+                  1340,
+                  839,
+                  1340,
+                  839,
+                  628,
+                  396
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 297,
+                "trace_removal_terms": [
+                  2545,
+                  1585,
+                  1340,
+                  839,
+                  924,
+                  581,
+                  493,
+                  312
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 2,
+            "complete_formal_survivor_multiplicity": 2
+          }
+        ]
+      },
+      "comparisons": [
+        {
+          "m": 1,
+          "complete_multiplicity": 0,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 2,
+          "complete_multiplicity": 1,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 3,
+          "complete_multiplicity": 0,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 4,
+          "complete_multiplicity": 2,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        }
+      ],
+      "wall_nanoseconds": 2837727,
+      "child_cpu_seconds": 0.0026140000000000607,
+      "stdout_sha256": "454d00579789a23655c9a7cfad3ff3b175bee639a2e29251e3d2a7b3cdb31db8",
+      "exit_code": 0
+    },
+    {
+      "domain": "training_sectors",
+      "group": "SU(6)",
+      "target_arguments": [
+        6,
+        1,
+        2,
+        3,
+        4
+      ],
+      "target_receipt": {
+        "method": "literal monomial-multiset counting and exact trace/raising character subtraction",
+        "colours": 6,
+        "box_limit": 6,
+        "integer_entry_bound": 98611128,
+        "integer_additions": 129654,
+        "table_entries": 2401,
+        "sectors": [
+          {
+            "m": 1,
+            "Y": 3,
+            "j": 6,
+            "weyl_terms": [
+              {
+                "weight": [
+                  1,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  5,
+                  2,
+                  2,
+                  1,
+                  2,
+                  1,
+                  1,
+                  1
+                ]
+              },
+              {
+                "weight": [
+                  1,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  4,
+                  2,
+                  2,
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  2,
+                  0,
+                  1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  4,
+                  2,
+                  0,
+                  0,
+                  2,
+                  1,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  2,
+                  2,
+                  -1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 0,
+                "trace_removal_terms": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  0,
+                  0
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1,
+                "trace_removal_terms": [
+                  3,
+                  2,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  1,
+                  -1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 0,
+                "trace_removal_terms": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 0,
+            "complete_formal_survivor_multiplicity": 0
+          },
+          {
+            "m": 2,
+            "Y": 6,
+            "j": 12,
+            "weyl_terms": [
+              {
+                "weight": [
+                  2,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 16,
+                "trace_removal_terms": [
+                  66,
+                  26,
+                  26,
+                  11,
+                  26,
+                  11,
+                  11,
+                  5
+                ]
+              },
+              {
+                "weight": [
+                  2,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 12,
+                "trace_removal_terms": [
+                  52,
+                  21,
+                  26,
+                  11,
+                  16,
+                  7,
+                  9,
+                  4
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  1,
+                  2
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 12,
+                "trace_removal_terms": [
+                  52,
+                  26,
+                  16,
+                  9,
+                  21,
+                  11,
+                  7,
+                  4
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  3,
+                  0
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 8,
+                "trace_removal_terms": [
+                  31,
+                  16,
+                  16,
+                  9,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  1,
+                  1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 9,
+                "trace_removal_terms": [
+                  38,
+                  21,
+                  12,
+                  7,
+                  12,
+                  7,
+                  5,
+                  3
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  2,
+                  0
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 8,
+                "trace_removal_terms": [
+                  29,
+                  16,
+                  12,
+                  7,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 1,
+            "complete_formal_survivor_multiplicity": 1
+          },
+          {
+            "m": 3,
+            "Y": 9,
+            "j": 18,
+            "weyl_terms": [
+              {
+                "weight": [
+                  3,
+                  3,
+                  3
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 114,
+                "trace_removal_terms": [
+                  651,
+                  293,
+                  293,
+                  136,
+                  293,
+                  136,
+                  136,
+                  66
+                ]
+              },
+              {
+                "weight": [
+                  3,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 101,
+                "trace_removal_terms": [
+                  573,
+                  262,
+                  293,
+                  136,
+                  206,
+                  97,
+                  108,
+                  52
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  2,
+                  3
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 101,
+                "trace_removal_terms": [
+                  573,
+                  293,
+                  206,
+                  108,
+                  262,
+                  136,
+                  97,
+                  52
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  4,
+                  1
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 71,
+                "trace_removal_terms": [
+                  399,
+                  206,
+                  206,
+                  108,
+                  105,
+                  56,
+                  56,
+                  31
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  2,
+                  2
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 81,
+                "trace_removal_terms": [
+                  454,
+                  262,
+                  165,
+                  97,
+                  165,
+                  97,
+                  63,
+                  38
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  3,
+                  1
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 64,
+                "trace_removal_terms": [
+                  358,
+                  206,
+                  165,
+                  97,
+                  93,
+                  56,
+                  46,
+                  29
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 0,
+            "complete_formal_survivor_multiplicity": 0
+          },
+          {
+            "m": 4,
+            "Y": 12,
+            "j": 24,
+            "weyl_terms": [
+              {
+                "weight": [
+                  4,
+                  4,
+                  4
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 737,
+                "trace_removal_terms": [
+                  5345,
+                  2615,
+                  2615,
+                  1296,
+                  2615,
+                  1296,
+                  1296,
+                  651
+                ]
+              },
+              {
+                "weight": [
+                  4,
+                  5,
+                  3
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 659,
+                "trace_removal_terms": [
+                  4781,
+                  2343,
+                  2615,
+                  1296,
+                  2044,
+                  1018,
+                  1139,
+                  573
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  3,
+                  4
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 659,
+                "trace_removal_terms": [
+                  4781,
+                  2615,
+                  2044,
+                  1139,
+                  2343,
+                  1296,
+                  1018,
+                  573
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  5,
+                  2
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 523,
+                "trace_removal_terms": [
+                  3720,
+                  2044,
+                  2044,
+                  1139,
+                  1255,
+                  703,
+                  703,
+                  399
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  3,
+                  3
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 559,
+                "trace_removal_terms": [
+                  3986,
+                  2343,
+                  1710,
+                  1018,
+                  1710,
+                  1018,
+                  754,
+                  454
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  4,
+                  2
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 497,
+                "trace_removal_terms": [
+                  3470,
+                  2044,
+                  1710,
+                  1018,
+                  1173,
+                  703,
+                  591,
+                  358
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 4,
+            "complete_formal_survivor_multiplicity": 4
+          }
+        ]
+      },
+      "comparisons": [
+        {
+          "m": 1,
+          "complete_multiplicity": 0,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 2,
+          "complete_multiplicity": 1,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 3,
+          "complete_multiplicity": 0,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 4,
+          "complete_multiplicity": 4,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        }
+      ],
+      "wall_nanoseconds": 2934757,
+      "child_cpu_seconds": 0.002735999999999905,
+      "stdout_sha256": "2048363eb079bfa7fce18a552d6fd2bb10e5e5a17058f866b4f9804666915d8f",
+      "exit_code": 0
+    },
+    {
+      "domain": "held_out_sectors",
+      "group": "SU(4)",
+      "target_arguments": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "target_receipt": {
+        "method": "literal monomial-multiset counting and exact trace/raising character subtraction",
+        "colours": 4,
+        "box_limit": 10,
+        "integer_entry_bound": 23393656,
+        "integer_additions": 1144660,
+        "table_entries": 6655,
+        "sectors": [
+          {
+            "m": 5,
+            "Y": 15,
+            "j": 30,
+            "weyl_terms": [
+              {
+                "weight": [
+                  5,
+                  5,
+                  5
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 389,
+                "trace_removal_terms": [
+                  7752,
+                  4900,
+                  4900,
+                  3104,
+                  4900,
+                  3104,
+                  3104,
+                  1975
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  6,
+                  4
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 372,
+                "trace_removal_terms": [
+                  7296,
+                  4620,
+                  4900,
+                  3104,
+                  4212,
+                  2670,
+                  2832,
+                  1798
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  4,
+                  5
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 372,
+                "trace_removal_terms": [
+                  7296,
+                  4900,
+                  4212,
+                  2832,
+                  4620,
+                  3104,
+                  2670,
+                  1798
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  6,
+                  3
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 331,
+                "trace_removal_terms": [
+                  6270,
+                  4212,
+                  4212,
+                  2832,
+                  3203,
+                  2154,
+                  2154,
+                  1452
+                ]
+              },
+              {
+                "weight": [
+                  7,
+                  4,
+                  4
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 342,
+                "trace_removal_terms": [
+                  6534,
+                  4620,
+                  3774,
+                  2670,
+                  3774,
+                  2670,
+                  2184,
+                  1548
+                ]
+              },
+              {
+                "weight": [
+                  7,
+                  5,
+                  3
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 318,
+                "trace_removal_terms": [
+                  5964,
+                  4212,
+                  3774,
+                  2670,
+                  3042,
+                  2154,
+                  1932,
+                  1374
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 0,
+            "complete_formal_survivor_multiplicity": 0
+          },
+          {
+            "m": 6,
+            "Y": 18,
+            "j": 36,
+            "weyl_terms": [
+              {
+                "weight": [
+                  6,
+                  6,
+                  6
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 939,
+                "trace_removal_terms": [
+                  25737,
+                  17238,
+                  17238,
+                  11556,
+                  17238,
+                  11556,
+                  11556,
+                  7752
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  7,
+                  5
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 900,
+                "trace_removal_terms": [
+                  24486,
+                  16404,
+                  17238,
+                  11556,
+                  15426,
+                  10344,
+                  10878,
+                  7296
+                ]
+              },
+              {
+                "weight": [
+                  7,
+                  5,
+                  6
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 900,
+                "trace_removal_terms": [
+                  24486,
+                  17238,
+                  15426,
+                  10878,
+                  16404,
+                  11556,
+                  10344,
+                  7296
+                ]
+              },
+              {
+                "weight": [
+                  7,
+                  7,
+                  4
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 828,
+                "trace_removal_terms": [
+                  21906,
+                  15426,
+                  15426,
+                  10878,
+                  12606,
+                  8886,
+                  8886,
+                  6270
+                ]
+              },
+              {
+                "weight": [
+                  8,
+                  5,
+                  5
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 844,
+                "trace_removal_terms": [
+                  22464,
+                  16404,
+                  14154,
+                  10344,
+                  14154,
+                  10344,
+                  8938,
+                  6534
+                ]
+              },
+              {
+                "weight": [
+                  8,
+                  6,
+                  4
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 810,
+                "trace_removal_terms": [
+                  21126,
+                  15426,
+                  14154,
+                  10344,
+                  12156,
+                  8886,
+                  8154,
+                  5964
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 1,
+            "complete_formal_survivor_multiplicity": 1
+          },
+          {
+            "m": 7,
+            "Y": 21,
+            "j": 42,
+            "weyl_terms": [
+              {
+                "weight": [
+                  7,
+                  7,
+                  7
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1952,
+                "trace_removal_terms": [
+                  74009,
+                  52009,
+                  52009,
+                  36569,
+                  52009,
+                  36569,
+                  36569,
+                  25737
+                ]
+              },
+              {
+                "weight": [
+                  7,
+                  8,
+                  6
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1900,
+                "trace_removal_terms": [
+                  71309,
+                  50129,
+                  52009,
+                  36569,
+                  47706,
+                  33546,
+                  34806,
+                  24486
+                ]
+              },
+              {
+                "weight": [
+                  8,
+                  6,
+                  7
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1900,
+                "trace_removal_terms": [
+                  71309,
+                  52009,
+                  47706,
+                  34806,
+                  50129,
+                  36569,
+                  33546,
+                  24486
+                ]
+              },
+              {
+                "weight": [
+                  8,
+                  8,
+                  5
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1781,
+                "trace_removal_terms": [
+                  65406,
+                  47706,
+                  47706,
+                  34806,
+                  41125,
+                  30006,
+                  30006,
+                  21906
+                ]
+              },
+              {
+                "weight": [
+                  9,
+                  6,
+                  6
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1807,
+                "trace_removal_terms": [
+                  66612,
+                  50129,
+                  44568,
+                  33546,
+                  44568,
+                  33546,
+                  29832,
+                  22464
+                ]
+              },
+              {
+                "weight": [
+                  9,
+                  7,
+                  5
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1740,
+                "trace_removal_terms": [
+                  63408,
+                  47706,
+                  44568,
+                  33546,
+                  39858,
+                  30006,
+                  28038,
+                  21126
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 0,
+            "complete_formal_survivor_multiplicity": 0
+          },
+          {
+            "m": 8,
+            "Y": 24,
+            "j": 48,
+            "weyl_terms": [
+              {
+                "weight": [
+                  8,
+                  8,
+                  8
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 3844,
+                "trace_removal_terms": [
+                  191103,
+                  139259,
+                  139259,
+                  101509,
+                  139259,
+                  101509,
+                  101509,
+                  74009
+                ]
+              },
+              {
+                "weight": [
+                  8,
+                  9,
+                  7
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 3750,
+                "trace_removal_terms": [
+                  185262,
+                  135012,
+                  139259,
+                  101509,
+                  130062,
+                  94812,
+                  97809,
+                  71309
+                ]
+              },
+              {
+                "weight": [
+                  9,
+                  7,
+                  8
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 3750,
+                "trace_removal_terms": [
+                  185262,
+                  139259,
+                  130062,
+                  97809,
+                  135012,
+                  101509,
+                  94812,
+                  71309
+                ]
+              },
+              {
+                "weight": [
+                  9,
+                  9,
+                  6
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 3567,
+                "trace_removal_terms": [
+                  173016,
+                  130062,
+                  130062,
+                  97809,
+                  115644,
+                  86958,
+                  86958,
+                  65406
+                ]
+              },
+              {
+                "weight": [
+                  10,
+                  7,
+                  7
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 3600,
+                "trace_removal_terms": [
+                  175212,
+                  135012,
+                  123012,
+                  94812,
+                  123012,
+                  94812,
+                  86412,
+                  66612
+                ]
+              },
+              {
+                "weight": [
+                  10,
+                  8,
+                  6
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 3510,
+                "trace_removal_terms": [
+                  168792,
+                  130062,
+                  123012,
+                  94812,
+                  112818,
+                  86958,
+                  82248,
+                  63408
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 1,
+            "complete_formal_survivor_multiplicity": 1
+          }
+        ]
+      },
+      "comparisons": [
+        {
+          "m": 5,
+          "complete_multiplicity": 0,
+          "agrees": true,
+          "counts_toward_beyond_frontier": true
+        },
+        {
+          "m": 6,
+          "complete_multiplicity": 1,
+          "agrees": true,
+          "counts_toward_beyond_frontier": true
+        },
+        {
+          "m": 7,
+          "complete_multiplicity": 0,
+          "agrees": true,
+          "counts_toward_beyond_frontier": true
+        },
+        {
+          "m": 8,
+          "complete_multiplicity": 1,
+          "agrees": true,
+          "counts_toward_beyond_frontier": true
+        }
+      ],
+      "wall_nanoseconds": 4972751,
+      "child_cpu_seconds": 0.004468000000000083,
+      "stdout_sha256": "b464a192160abba896755be99c29ca6702e1a6a5a759e551a41eb712791e77c2",
+      "exit_code": 0
+    },
+    {
+      "domain": "held_out_sectors",
+      "group": "SU(5)",
+      "target_arguments": [
+        5,
+        11,
+        12,
+        13,
+        14
+      ],
+      "target_receipt": {
+        "method": "literal monomial-multiset counting and exact trace/raising character subtraction",
+        "colours": 5,
+        "box_limit": 16,
+        "integer_entry_bound": 113731651125,
+        "integer_additions": 17883320,
+        "table_entries": 29478,
+        "sectors": [
+          {
+            "m": 11,
+            "Y": 33,
+            "j": 66,
+            "weyl_terms": [
+              {
+                "weight": [
+                  11,
+                  11,
+                  11
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 408089,
+                "trace_removal_terms": [
+                  21896969,
+                  16100355,
+                  16100355,
+                  11840804,
+                  16100355,
+                  11840804,
+                  11840804,
+                  8710227
+                ]
+              },
+              {
+                "weight": [
+                  11,
+                  12,
+                  10
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 400915,
+                "trace_removal_terms": [
+                  21415650,
+                  15746854,
+                  16100355,
+                  11840804,
+                  15340126,
+                  11282086,
+                  11535111,
+                  8485401
+                ]
+              },
+              {
+                "weight": [
+                  12,
+                  10,
+                  11
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 400915,
+                "trace_removal_terms": [
+                  21415650,
+                  16100355,
+                  15340126,
+                  11535111,
+                  15746854,
+                  11840804,
+                  11282086,
+                  8485401
+                ]
+              },
+              {
+                "weight": [
+                  12,
+                  12,
+                  9
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 385565,
+                "trace_removal_terms": [
+                  20403860,
+                  15340126,
+                  15340126,
+                  11535111,
+                  14171550,
+                  10656986,
+                  10656986,
+                  8015576
+                ]
+              },
+              {
+                "weight": [
+                  13,
+                  10,
+                  10
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 387776,
+                "trace_removal_terms": [
+                  20544386,
+                  15746854,
+                  14716482,
+                  11282086,
+                  14716482,
+                  11282086,
+                  10544362,
+                  8085326
+                ]
+              },
+              {
+                "weight": [
+                  13,
+                  11,
+                  9
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 379600,
+                "trace_removal_terms": [
+                  20013642,
+                  15340126,
+                  14716482,
+                  11282086,
+                  13900582,
+                  10656986,
+                  10224122,
+                  7840046
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 0,
+            "complete_formal_survivor_multiplicity": 0
+          },
+          {
+            "m": 12,
+            "Y": 36,
+            "j": 72,
+            "weyl_terms": [
+              {
+                "weight": [
+                  12,
+                  12,
+                  12
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 794838,
+                "trace_removal_terms": [
+                  51581561,
+                  38761024,
+                  38761024,
+                  29131106,
+                  38761024,
+                  29131106,
+                  29131106,
+                  21896969
+                ]
+              },
+              {
+                "weight": [
+                  12,
+                  13,
+                  11
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 782514,
+                "trace_removal_terms": [
+                  50594026,
+                  38019214,
+                  38761024,
+                  29131106,
+                  37182250,
+                  27945190,
+                  28490330,
+                  21415650
+                ]
+              },
+              {
+                "weight": [
+                  13,
+                  11,
+                  12
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 782514,
+                "trace_removal_terms": [
+                  50594026,
+                  38761024,
+                  37182250,
+                  28490330,
+                  38019214,
+                  29131106,
+                  27945190,
+                  21415650
+                ]
+              },
+              {
+                "weight": [
+                  13,
+                  13,
+                  10
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 756838,
+                "trace_removal_terms": [
+                  48532300,
+                  37182250,
+                  37182250,
+                  28490330,
+                  34745900,
+                  26624234,
+                  26624234,
+                  20403860
+                ]
+              },
+              {
+                "weight": [
+                  14,
+                  11,
+                  11
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 760232,
+                "trace_removal_terms": [
+                  48798462,
+                  38019214,
+                  35863326,
+                  27945190,
+                  35863326,
+                  27945190,
+                  26361642,
+                  20544386
+                ]
+              },
+              {
+                "weight": [
+                  14,
+                  12,
+                  10
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 746870,
+                "trace_removal_terms": [
+                  47723628,
+                  37182250,
+                  35863326,
+                  27945190,
+                  34167330,
+                  26624234,
+                  25680366,
+                  20013642
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 10,
+            "complete_formal_survivor_multiplicity": 10
+          },
+          {
+            "m": 13,
+            "Y": 39,
+            "j": 78,
+            "weyl_terms": [
+              {
+                "weight": [
+                  13,
+                  13,
+                  13
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1478122,
+                "trace_removal_terms": [
+                  114792204,
+                  87914306,
+                  87914306,
+                  67336799,
+                  87914306,
+                  67336799,
+                  67336799,
+                  51581561
+                ]
+              },
+              {
+                "weight": [
+                  13,
+                  14,
+                  12
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1458522,
+                "trace_removal_terms": [
+                  112875943,
+                  86447560,
+                  87914306,
+                  67336799,
+                  84791754,
+                  64946022,
+                  66047404,
+                  50594026
+                ]
+              },
+              {
+                "weight": [
+                  14,
+                  12,
+                  13
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1458522,
+                "trace_removal_terms": [
+                  112875943,
+                  87914306,
+                  84791754,
+                  66047404,
+                  86447560,
+                  67336799,
+                  64946022,
+                  50594026
+                ]
+              },
+              {
+                "weight": [
+                  14,
+                  14,
+                  11
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1416966,
+                "trace_removal_terms": [
+                  108865488,
+                  84791754,
+                  84791754,
+                  66047404,
+                  79976874,
+                  62298378,
+                  62298378,
+                  48532300
+                ]
+              },
+              {
+                "weight": [
+                  15,
+                  12,
+                  12
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 1422201,
+                "trace_removal_terms": [
+                  109354129,
+                  86447560,
+                  82147248,
+                  64946022,
+                  82147248,
+                  64946022,
+                  61716546,
+                  48798462
+                ]
+              },
+              {
+                "weight": [
+                  15,
+                  13,
+                  11
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 1400244,
+                "trace_removal_terms": [
+                  107259258,
+                  84791754,
+                  82147248,
+                  64946022,
+                  78797130,
+                  62298378,
+                  60356346,
+                  47723628
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 1,
+            "complete_formal_survivor_multiplicity": 1
+          },
+          {
+            "m": 14,
+            "Y": 42,
+            "j": 84,
+            "weyl_terms": [
+              {
+                "weight": [
+                  14,
+                  14,
+                  14
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 2642197,
+                "trace_removal_terms": [
+                  243082744,
+                  189281311,
+                  189281311,
+                  147398530,
+                  189281311,
+                  147398530,
+                  147398530,
+                  114792204
+                ]
+              },
+              {
+                "weight": [
+                  14,
+                  15,
+                  13
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 2610969,
+                "trace_removal_terms": [
+                  239493607,
+                  186487234,
+                  189281311,
+                  147398530,
+                  183371632,
+                  142797919,
+                  144937033,
+                  112875943
+                ]
+              },
+              {
+                "weight": [
+                  15,
+                  13,
+                  14
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 2610969,
+                "trace_removal_terms": [
+                  239493607,
+                  189281311,
+                  183371632,
+                  144937033,
+                  186487234,
+                  147398530,
+                  142797919,
+                  112875943
+                ]
+              },
+              {
+                "weight": [
+                  15,
+                  15,
+                  12
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 2545902,
+                "trace_removal_terms": [
+                  232014121,
+                  183371632,
+                  183371632,
+                  144937033,
+                  174242208,
+                  137722854,
+                  137722854,
+                  108865488
+                ]
+              },
+              {
+                "weight": [
+                  16,
+                  13,
+                  13
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 2553513,
+                "trace_removal_terms": [
+                  232870082,
+                  186487234,
+                  178301783,
+                  142797919,
+                  178301783,
+                  142797919,
+                  136532522,
+                  109354129
+                ]
+              },
+              {
+                "weight": [
+                  16,
+                  14,
+                  12
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 2519661,
+                "trace_removal_terms": [
+                  228978407,
+                  183371632,
+                  178301783,
+                  142797919,
+                  171963258,
+                  137722854,
+                  133916412,
+                  107259258
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 13,
+            "complete_formal_survivor_multiplicity": 13
+          }
+        ]
+      },
+      "comparisons": [
+        {
+          "m": 11,
+          "complete_multiplicity": 0,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 12,
+          "complete_multiplicity": 10,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 13,
+          "complete_multiplicity": 1,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 14,
+          "complete_multiplicity": 13,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        }
+      ],
+      "wall_nanoseconds": 31746125,
+      "child_cpu_seconds": 0.030354999999999965,
+      "stdout_sha256": "8806ea41c8a09e3a18251ea36ff47050b27abfcf8c8918b08b106a40d474bf9b",
+      "exit_code": 0
+    },
+    {
+      "domain": "held_out_sectors",
+      "group": "SU(6)",
+      "target_arguments": [
+        6,
+        5,
+        6,
+        7,
+        8
+      ],
+      "target_receipt": {
+        "method": "literal monomial-multiset counting and exact trace/raising character subtraction",
+        "colours": 6,
+        "box_limit": 10,
+        "integer_entry_bound": 27081081027,
+        "integer_additions": 1716990,
+        "table_entries": 9317,
+        "sectors": [
+          {
+            "m": 5,
+            "Y": 15,
+            "j": 30,
+            "weyl_terms": [
+              {
+                "weight": [
+                  5,
+                  5,
+                  5
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 3647,
+                "trace_removal_terms": [
+                  34573,
+                  18391,
+                  18391,
+                  9864,
+                  18391,
+                  9864,
+                  9864,
+                  5345
+                ]
+              },
+              {
+                "weight": [
+                  5,
+                  6,
+                  4
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 3409,
+                "trace_removal_terms": [
+                  32003,
+                  17060,
+                  18391,
+                  9864,
+                  15257,
+                  8201,
+                  8830,
+                  4781
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  4,
+                  5
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 3409,
+                "trace_removal_terms": [
+                  32003,
+                  18391,
+                  15257,
+                  8830,
+                  17060,
+                  9864,
+                  8201,
+                  4781
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  6,
+                  3
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 2875,
+                "trace_removal_terms": [
+                  26507,
+                  15257,
+                  15257,
+                  8830,
+                  10948,
+                  6360,
+                  6360,
+                  3720
+                ]
+              },
+              {
+                "weight": [
+                  7,
+                  4,
+                  4
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 3007,
+                "trace_removal_terms": [
+                  27818,
+                  17060,
+                  13288,
+                  8201,
+                  13288,
+                  8201,
+                  6409,
+                  3986
+                ]
+              },
+              {
+                "weight": [
+                  7,
+                  5,
+                  3
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 2711,
+                "trace_removal_terms": [
+                  24883,
+                  15257,
+                  13288,
+                  8201,
+                  10274,
+                  6360,
+                  5556,
+                  3470
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 0,
+            "complete_formal_survivor_multiplicity": 0
+          },
+          {
+            "m": 6,
+            "Y": 18,
+            "j": 36,
+            "weyl_terms": [
+              {
+                "weight": [
+                  6,
+                  6,
+                  6
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 15651,
+                "trace_removal_terms": [
+                  187921,
+                  106421,
+                  106421,
+                  60522,
+                  106421,
+                  60522,
+                  60522,
+                  34573
+                ]
+              },
+              {
+                "weight": [
+                  6,
+                  7,
+                  5
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 14749,
+                "trace_removal_terms": [
+                  176227,
+                  99839,
+                  106421,
+                  60522,
+                  92234,
+                  52518,
+                  55979,
+                  32003
+                ]
+              },
+              {
+                "weight": [
+                  7,
+                  5,
+                  6
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 14749,
+                "trace_removal_terms": [
+                  176227,
+                  106421,
+                  92234,
+                  55979,
+                  99839,
+                  60522,
+                  52518,
+                  32003
+                ]
+              },
+              {
+                "weight": [
+                  7,
+                  7,
+                  4
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 12972,
+                "trace_removal_terms": [
+                  152572,
+                  92234,
+                  92234,
+                  55979,
+                  71474,
+                  43435,
+                  43435,
+                  26507
+                ]
+              },
+              {
+                "weight": [
+                  8,
+                  5,
+                  5
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 13332,
+                "trace_removal_terms": [
+                  157301,
+                  99839,
+                  82404,
+                  52518,
+                  82404,
+                  52518,
+                  43460,
+                  27818
+                ]
+              },
+              {
+                "weight": [
+                  8,
+                  6,
+                  4
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 12446,
+                "trace_removal_terms": [
+                  145238,
+                  92234,
+                  82404,
+                  52518,
+                  68073,
+                  43435,
+                  38849,
+                  24883
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 11,
+            "complete_formal_survivor_multiplicity": 11
+          },
+          {
+            "m": 7,
+            "Y": 21,
+            "j": 42,
+            "weyl_terms": [
+              {
+                "weight": [
+                  7,
+                  7,
+                  7
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 57286,
+                "trace_removal_terms": [
+                  869708,
+                  520402,
+                  520402,
+                  312235,
+                  520402,
+                  312235,
+                  312235,
+                  187921
+                ]
+              },
+              {
+                "weight": [
+                  7,
+                  8,
+                  6
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 54814,
+                "trace_removal_terms": [
+                  826714,
+                  494877,
+                  520402,
+                  312235,
+                  463920,
+                  278509,
+                  292782,
+                  176227
+                ]
+              },
+              {
+                "weight": [
+                  8,
+                  6,
+                  7
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 54814,
+                "trace_removal_terms": [
+                  826714,
+                  520402,
+                  463920,
+                  292782,
+                  494877,
+                  312235,
+                  278509,
+                  176227
+                ]
+              },
+              {
+                "weight": [
+                  8,
+                  8,
+                  5
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 49491,
+                "trace_removal_terms": [
+                  736638,
+                  463920,
+                  463920,
+                  292782,
+                  381361,
+                  240922,
+                  240922,
+                  152572
+                ]
+              },
+              {
+                "weight": [
+                  9,
+                  6,
+                  6
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 50546,
+                "trace_removal_terms": [
+                  753575,
+                  494877,
+                  423099,
+                  278509,
+                  423099,
+                  278509,
+                  238329,
+                  157301
+                ]
+              },
+              {
+                "weight": [
+                  9,
+                  7,
+                  5
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 47692,
+                "trace_removal_terms": [
+                  706366,
+                  463920,
+                  423099,
+                  278509,
+                  365730,
+                  240922,
+                  219882,
+                  145238
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 3,
+            "complete_formal_survivor_multiplicity": 3
+          },
+          {
+            "m": 8,
+            "Y": 24,
+            "j": 48,
+            "weyl_terms": [
+              {
+                "weight": [
+                  8,
+                  8,
+                  8
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 186930,
+                "trace_removal_terms": [
+                  3527399,
+                  2208197,
+                  2208197,
+                  1384610,
+                  2208197,
+                  1384610,
+                  1384610,
+                  869708
+                ]
+              },
+              {
+                "weight": [
+                  8,
+                  9,
+                  7
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 180056,
+                "trace_removal_terms": [
+                  3380977,
+                  2116824,
+                  2208197,
+                  1384610,
+                  2011226,
+                  1261548,
+                  1315882,
+                  826714
+                ]
+              },
+              {
+                "weight": [
+                  9,
+                  7,
+                  8
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 180056,
+                "trace_removal_terms": [
+                  3380977,
+                  2208197,
+                  2011226,
+                  1315882,
+                  2116824,
+                  1384610,
+                  1261548,
+                  826714
+                ]
+              },
+              {
+                "weight": [
+                  9,
+                  9,
+                  6
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 165902,
+                "trace_removal_terms": [
+                  3078462,
+                  2011226,
+                  2011226,
+                  1315882,
+                  1716626,
+                  1123637,
+                  1123637,
+                  736638
+                ]
+              },
+              {
+                "weight": [
+                  10,
+                  7,
+                  7
+                ],
+                "sign": 1,
+                "traceless_weight_multiplicity": 168338,
+                "trace_removal_terms": [
+                  3129450,
+                  2116824,
+                  1862146,
+                  1261548,
+                  1862146,
+                  1261548,
+                  1110483,
+                  753575
+                ]
+              },
+              {
+                "weight": [
+                  10,
+                  8,
+                  6
+                ],
+                "sign": -1,
+                "traceless_weight_multiplicity": 161032,
+                "trace_removal_terms": [
+                  2972879,
+                  2011226,
+                  1862146,
+                  1261548,
+                  1658010,
+                  1123637,
+                  1040716,
+                  706366
+                ]
+              }
+            ],
+            "complete_classical_multiplicity": 26,
+            "complete_formal_survivor_multiplicity": 26
+          }
+        ]
+      },
+      "comparisons": [
+        {
+          "m": 5,
+          "complete_multiplicity": 0,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 6,
+          "complete_multiplicity": 11,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 7,
+          "complete_multiplicity": 3,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        },
+        {
+          "m": 8,
+          "complete_multiplicity": 26,
+          "agrees": true,
+          "counts_toward_beyond_frontier": false
+        }
+      ],
+      "wall_nanoseconds": 5541471,
+      "child_cpu_seconds": 0.005292999999999937,
+      "stdout_sha256": "aa84eb165c057701ba125428a95a74a685e2e8d6dbe7752c58c7691ba43cadf5",
+      "exit_code": 0
+    }
+  ],
+  "total_wall_nanoseconds": 1408502426
+}
