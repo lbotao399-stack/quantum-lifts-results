@@ -1,0 +1,78 @@
+{
+  "candidate_lineage_review_required": false,
+  "control_only": true,
+  "decisive_check_passed": true,
+  "discovery_eligible": false,
+  "driver_wall_ns": 537607989,
+  "family_coverage_sha256": "57198e0810c4367ecc32bf927852825200539b4be23390f0799495041decabe6",
+  "formal_perturbative_scope_only": true,
+  "group": "Sp",
+  "length": 4,
+  "outcome": "complete_negative",
+  "physical_or_instanton_claim": false,
+  "primitive_candidates": 0,
+  "primitive_check": {
+    "all_highest_weight_columns_reconstructed": 2,
+    "all_joint_span_columns_reconstructed": 3,
+    "all_native_detectors_checked": 0,
+    "augmented_exact_QQ_rank": 2,
+    "complete_complexes_authenticated_and_algebraically_rechecked": 4,
+    "complete_positive_generator_predecessors": 1,
+    "family_coverage_is_separately_reviewed_input": true,
+    "group": "Sp",
+    "independent_components": "Product canonicalization, ordered-slot descendant actions, charge-pair/predecessor enumeration, full-weight monomial projection, exact joint-span QQ ranks and all detector pairings.",
+    "joint_span_exact_QQ_rank": 2,
+    "length": 4,
+    "native_complex_frames_replayed_again": false,
+    "native_complex_verification_receipts_authenticated": [
+      {
+        "directory": "complex-0000",
+        "receipt_sha256": "21d08ef02dd2ef3eb1d8d6904fd27670ff6a062ceadbcf7079e3ef822d47558c",
+        "verification_sha256": "a803c884abf5f915dfe05190644aee67ad977015a2dc5325b82a11fac65be064"
+      },
+      {
+        "directory": "complex-0001",
+        "receipt_sha256": "055cb677683a6f1b10a4fbf072871fb4feec9584ff68a2aaafb1acc5da7041b8",
+        "verification_sha256": "266e63f6f9656376fc268db64873ab10b6501a6af8298569ee652db8f1d7c9f4"
+      },
+      {
+        "directory": "complex-0002",
+        "receipt_sha256": "f6b4bda83e84e3bba9c9b7ab285c1f85248f35ef43039f2c5216ba835896d486",
+        "verification_sha256": "283b3a6062fab61cba30c726a66e4615ed3e8a5c73ca7c3f43e604220ccfbce3"
+      },
+      {
+        "directory": "complex-0003",
+        "receipt_sha256": "cf8c16a66abdaa6c58e55c3bf7e5542af1cdb204e66c4f74db3d6e6a1e25fcaf",
+        "verification_sha256": "98fe8bfd5685ee257f047748ec1f26b613d116fff7e1ef4c1b99c9a0bbf67860"
+      }
+    ],
+    "novelty_or_quantum_gate_awarded": false,
+    "passed": true,
+    "primitive_fortuity_dimension_given_reviewed_coverage": 0,
+    "primitive_packet_sha256": "5e990486291063bdab46b73bc476a2d524bc3a92dca8cd511cb55702ad451552",
+    "proper_factor_charge_channels": 1,
+    "rank": 3,
+    "shared_components": "Previously executed complete native-complex verifier and its mathematical inputs; its rank/kernel checks are rerun, but costly full native frame evaluation is authenticated rather than repeated.",
+    "verifier_sha256": "ddc3488116f2d163dec311179b5aa7ab45da08cf7b9d118d569b9d1c10572746",
+    "wall_ns": 16536533,
+    "weight": [
+      0,
+      0,
+      4,
+      0,
+      0
+    ]
+  },
+  "quantum_decisions": [],
+  "quantum_stage_reason": "No class survives the complete primitive quotient",
+  "rank": 3,
+  "scientific_points_awarded": 0,
+  "scientific_status": "complete",
+  "weight_dot_first": [
+    0,
+    0,
+    4,
+    0,
+    0
+  ]
+}

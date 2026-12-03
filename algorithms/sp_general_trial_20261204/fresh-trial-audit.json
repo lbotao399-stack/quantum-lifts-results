@@ -1,0 +1,91 @@
+{
+  "B06_prerequisites": [
+    "F-B03 already met on concurrent main; no duplicate point",
+    "F-C04 must independently pass for the discovered seed"
+  ],
+  "audit_script_sha256": "48ae0d5b0b00710c11621355419ee9be37f55b9dc9943bb3e2f55c6b5f79fec2",
+  "classical_scope": "Complete native full-weight complexes and their highest-weight inclusion, all finite relations, one joint span of formal image/proper products/eleven positive descendants/known family images. The exact quotient is rank[joint,highest]-rank[joint], with explicit primal and native dual certificates.",
+  "family_coverage": {
+    "path": "algorithms/sp_general_trial_20261204/frozen-family-coverage.json",
+    "sha256": "1826bd2bbb777ade211381fd7be208c40fb48dea9bf72d2a4ee3e4606ec2923e"
+  },
+  "fresh_attempt_rule": "The frozen protocol explicitly permits a later fresh B06 attempt. Earlier interrupted, failed, unbounded or over-budget work remains in history. A later run cannot reuse case-specific outputs from an earlier attempt.",
+  "generic_check_files": [
+    {
+      "path": "algorithms/sp_general_trial_20261204/descendants.py",
+      "sha256": "6e6e0584346da86fd48397c715d0b04b8dc70676f1b33204889b61c56d150728"
+    },
+    {
+      "path": "algorithms/sp_general_trial_20261204/verify_descendants.py",
+      "sha256": "4996dcdd884055c0f753c42a7016b158862f7b12a27455cdf570836326daf089"
+    },
+    {
+      "path": "algorithms/sp_general_trial_20261204/DESCENDANTS.md",
+      "sha256": "32d1895da98a59e3281444851d97de1369339fcfe10c919aa09b0a211f2749ef"
+    },
+    {
+      "path": "algorithms/sp_general_trial_20261204/generic-descendants-check.json",
+      "sha256": "6f411bbbdfeb91b4d153cdf963f6e7a1ab1cc56c045e2cf62dc96bfda4ee1e89"
+    },
+    {
+      "path": "algorithms/sp_general_trial_20261204/primitive_verify.py",
+      "sha256": "ddc3488116f2d163dec311179b5aa7ab45da08cf7b9d118d569b9d1c10572746"
+    },
+    {
+      "path": "algorithms/sp_general_trial_20261204/generic-primitive-check.json",
+      "sha256": "aa6ed831c8ca412b825f0c9c170210a7d060890cdf414a09cef4194eebb00392"
+    }
+  ],
+  "growing_family_B08": {
+    "family": "Sp(N), N>=3; dot-first weight(3,3,2N-1,0,0); length2N+3",
+    "family_novelty_separate": "An algorithmic reduction does not imply a new family. An actual common construction identifying N4 with an old Sp2/Sp3 seed defeats C04 even if B08 later passes.",
+    "original_reference_rule": "Inventory and adapt every applicable original complete algorithm, including original formal-image-basis reductions and analytic theorems. The fixed-weight Sp4-zero theorem does not solve this growing-weight family. No artificial dense-output requirement may exclude a valid original quotient solver.",
+    "output_contract": "Exact factored native polynomials/straight-line circuits and exact coefficient oracles are permitted representations when they certify the full same quotient, explicit representative and detector. A scalar answer or unsupported oracle is insufficient. Include construction, coefficient bits, arithmetic and decisive verification in the complexity comparison.",
+    "panel_member": "N3 known omega complete quotient",
+    "potential_harder_members": [
+      4,
+      5
+    ],
+    "remaining_proofs": [
+      "Complete correctly signed SFT identity generators and their dependencies",
+      "Exact formal-image intersection or the complete longer identity complex and its formal-cohomology map",
+      "Every omitted Casimir module component proved unable to affect the required intersection",
+      "Independent full primal/dual verification with polynomial bit-cost",
+      "Exact work count/lower bound for the fixed valid original and new upper bound with ratio tending to zero",
+      "Prospectively registered complete N3,N4,N5 outputs with identical requirements"
+    ],
+    "status": "admissible_proposal_only_no_algorithmic_claim"
+  },
+  "immutable_source_protocol": {
+    "commit": "cde4e5b59cc3a3af8224fe38805447a410c0d26a",
+    "local_historical_copy_sha256": "bd2a5b9f6c63ade2085dd736a5f60fa48116982644a52d9ff22f87c10ee79d28",
+    "path": "research-roadmap/lbt-gpt-benchmark/README.md"
+  },
+  "novelty_audit": {
+    "path": "algorithms/sp_general_trial_20261204/lower-target-inventory.json",
+    "sha256": "355b609409ee872bf6e9572f1efe42151ac97867fba37c0dc3035d27c4f138d3"
+  },
+  "preparation_boundary": "Reusable, charge-generic code and dependencies may be frozen before a fresh attempt, including code tested only on known controls. Record that the proposed Sp4 charges had already been discussed. No target-specific basis, map, relation, rank, candidate, dual or correction is imported; symbolic task specializations and charge lists are regenerated after the fresh disclosure. This audit is planning/provenance, not a timed-result receipt.",
+  "proper_factor_reduction": "At total length2N+3, the first adjoint identity degree2N+2 makes every factor of length<=2N exactly formal in cohomology. All products of such factors are in the target formal image. Only2+(2N+1) remains, over every charge/parity split; the large factor with excess0 is also formal. Excess1/2 large factors must be fully computed or separately proved.",
+  "quantum_scope": "Retain all outgoing correction parameters and every charge-allowed incoming source. A first nonzero induced differential or a formal all-order survival proof is required. Bare kernel absence does not remove induced higher differentials; no quantum odd-Ward shortcut is used.",
+  "required_accounting": [
+    "Freeze engine, dependencies, allowed source-only inputs, complete charge/search window and certificate checker before disclosure.",
+    "Use an empty isolated task workspace with enforced CPU and aggregate-memory limits; record whole-runtime CPU, wall, memory and disk including subprocesses.",
+    "All task-specific generation, source/correction construction, retries, code edits and decisive verification count, including every participating agent's tool work.",
+    "Record model/version as actually exposed, tool timestamps, prompts, human interventions and usage data when available; do not invent unavailable fields.",
+    "No archived target data and no external target computation. Any later CI replay supplements correctness but cannot replace local verified output inside the trial budget.",
+    "Keep every failed attempt. A finite-page survival result without an exhaustive cutoff does not pass."
+  ],
+  "required_limits": {
+    "aggregate_CPU_seconds": 14400,
+    "aggregate_memory_bytes": 17179869184,
+    "available_CPU_cores": 4,
+    "elapsed_seconds": 3600,
+    "external_cluster_GPU_or_remote_math_solver": false,
+    "workspace_generated_data_bytes": 10737418240
+  },
+  "scientific_points_awarded": 0,
+  "source_tests_sha256": "de8e218b594962a11060e4aa543a55b1d908ceb48165859a01c7df93c1afcb38",
+  "status": "conditionally_admissible_fresh_attempt_not_yet_registered_or_executed",
+  "target_computations_performed_by_this_audit": 0
+}

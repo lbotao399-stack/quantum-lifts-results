@@ -1,0 +1,132 @@
+{
+  "all_literal_word_coordinates_compared": 83225292,
+  "all_logical_formal_cochain_coordinates_covered": 65184404,
+  "backend": {
+    "build_manifest_sha256": "968cfd7c6d63cabda8dacf12196520c35509abcde65e4c178a80b9b7390127c3",
+    "kind": "generic runtime colour and modulus",
+    "library_path": "/workspace/scratch/5464ebb5158b/runs/runtime-frame-build-01/runtime_frame.so",
+    "library_sha256": "f196f22965573812ca9c211275b34325afeca231ed15bad4ca45e4403f8107fd",
+    "runtime_abi": 1,
+    "source_sha256": "0cba3375c99279a46483eb29e174670cecb1aa087e504dee4f8333aa59a22d54",
+    "target_specific_inputs": false,
+    "task_time_compilation": false,
+    "wrapper_sha256": "d121fb42bfb80be2ef275a78b47bf097d619466ebd59f390677dac6bde4c9cbd"
+  },
+  "independent_dense_numpy_coordinates": 215584,
+  "input_output_hashes": {
+    "cohomology.json.gz": "4d9de7fad89744f76b0d3fec25089333c4a902a8637cce7bd9706c8de660e43e",
+    "differentials.json.gz": "421076f2d10f7edfa725347edb01c38373872b12e48d9fca3b24172c3015372e",
+    "space_10.json.gz": "aac1aeb5cd205c380b7d4adfb27fbccdf1d62534e7657b791bc2ed845dd9428c",
+    "space_8.json.gz": "01e1a5e79a0b6ab9e5250fa901482ccd155021eac39ebd938870947106b33573",
+    "space_9.json.gz": "7ecdbc521cf0a6c7f28a446c84375633ae1aec02b4d672574160be77116d04b5"
+  },
+  "invalid_inputs_rejected_before_ctypes": 23,
+  "lengths": [
+    8,
+    9,
+    10
+  ],
+  "literal_value_stream_sha256": "ab1a34bb2fbe82fba54422577f43df8110c274d61f08bd2b1ca6019b5b05f359",
+  "native_samples": 736,
+  "no_task_time_subprocess_calls": true,
+  "passed": true,
+  "per_space": [
+    {
+      "formal_dimension": 2624,
+      "length": 8,
+      "native_dimension": 2559,
+      "primes": [
+        {
+          "literal_word_coordinates": 6088632,
+          "prime": 1000003
+        },
+        {
+          "literal_word_coordinates": 6088632,
+          "prime": 1000033
+        },
+        {
+          "literal_word_coordinates": 6088632,
+          "prime": 1000037
+        },
+        {
+          "literal_word_coordinates": 6088632,
+          "prime": 1000039
+        }
+      ]
+    },
+    {
+      "formal_dimension": 2870,
+      "length": 9,
+      "native_dimension": 2689,
+      "primes": [
+        {
+          "literal_word_coordinates": 10535655,
+          "prime": 1000003
+        },
+        {
+          "literal_word_coordinates": 10535655,
+          "prime": 1000033
+        },
+        {
+          "literal_word_coordinates": 10535655,
+          "prime": 1000037
+        },
+        {
+          "literal_word_coordinates": 10535655,
+          "prime": 1000039
+        }
+      ]
+    },
+    {
+      "formal_dimension": 1455,
+      "length": 10,
+      "native_dimension": 1281,
+      "primes": [
+        {
+          "literal_word_coordinates": 4182036,
+          "prime": 1000003
+        },
+        {
+          "literal_word_coordinates": 4182036,
+          "prime": 1000033
+        },
+        {
+          "literal_word_coordinates": 4182036,
+          "prime": 1000037
+        },
+        {
+          "literal_word_coordinates": 4182036,
+          "prime": 1000039
+        }
+      ]
+    }
+  ],
+  "process_cpu_ns": 250287860918,
+  "proof_primes": [
+    1000003,
+    1000033,
+    1000037,
+    1000039
+  ],
+  "rank": 3,
+  "reference_binary_hashes": {
+    "1000003": "dc92559bba4c6bcf45bd74bed2a3886d0ee6c70bd08e7a598b7a1050c3602106",
+    "1000033": "7e7cefa31e02ac10a25647bab6d4ce7d5efaa8e110eec7f8e8c93567879591e4",
+    "1000037": "e787ee346b2db36a78e6bdf9ac0b9ad0b4e0f415377b6c8c6e6b019bab93e446",
+    "1000039": "3e60ccd2c927376c6e523364734583083596067a14688ca1a61fe4d27b78a215"
+  },
+  "reference_source_sha256": "bc336c052883d45233dcb32caba8b1a05218a93884c350cb9e421ee57c9279b9",
+  "scope": "Generic backend verification on every sample of the accepted Sp3 control only; no new physical result or performance claim.",
+  "validator_sha256": "ff192aa05953a3a25fe5f174d43abcfaca8d74fdce680a2b4023919fa52c0bac",
+  "wall_ns": 250394730101,
+  "weight": [
+    3,
+    3,
+    5,
+    0,
+    0
+  ],
+  "wide_accumulator_prime": 2147483647,
+  "wide_accumulator_words": 4,
+  "wide_arbitrary_integer_coordinates": 16
+}
