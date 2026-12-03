@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-04",
+  "archive": {
+    "name": "so_sp_j24_verification_2026-12-03.zip",
+    "bytes": 2166653,
+    "sha256": "17f3d66130d98421fdb4111d023e89558d08f928623ecaf420b87f1a4038732f",
+    "manifest_entries_verified": 141,
+    "historical_manifest_entries": 229,
+    "historical_files_present_and_matching_manifest": 58
+  },
+  "characters": {
+    "primes": [
+      998244353,
+      2013265921
+    ],
+    "grid": 32,
+    "exponent_bounds": {
+      "SO": 17,
+      "Sp": 30
+    },
+    "keys": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ]
+    ],
+    "SO": [
+      929,
+      1863,
+      1837,
+      772,
+      107,
+      7146,
+      7306,
+      3622,
+      4216,
+      4683,
+      2418,
+      386,
+      476,
+      250
+    ],
+    "Sp": [
+      929,
+      1861,
+      1832,
+      770,
+      107,
+      7142,
+      7294,
+      3610,
+      4216,
+      4678,
+      2412,
+      386,
+      476,
+      249
+    ],
+    "word_upper_bounds": [
+      3892224,
+      19848192,
+      52899840,
+      70963200,
+      37847040,
+      51244032,
+      129862656,
+      166440960,
+      13581120,
+      32578560,
+      39674880,
+      359040,
+      810880,
+      931840
+    ]
+  },
+  "integer_operator_checks": [
+    {
+      "name": "reversal_Sp_r0_Y10_seed3",
+      "operators": 20,
+      "terms": 1506,
+      "exact_Q0_HW": true,
+      "cartan_rank_mod_1000003": 20
+    },
+    {
+      "name": "reversal_Sp_r2_Y8_seed2",
+      "operators": 129,
+      "terms": 6576,
+      "exact_Q0_HW": true,
+      "cartan_rank_mod_1000003": 129
+    },
+    {
+      "name": "reversal_SO_odd_r3_Y8_seed3",
+      "operators": 7,
+      "terms": 20,
+      "exact_Q0_HW": true,
+      "cartan_rank_mod_1000003": 6
+    }
+  ],
+  "SO_BMN": {
+    "terms": 3680,
+    "exact_Q0_HW_Cartan_zero": true,
+    "BMN_to_Taylor_signs": [
+      1,
+      1,
+      1,
+      1,
+      -1,
+      1,
+      -1
+    ]
+  },
+  "full_finite_colour_rank_replay": false,
+  "full_quantum_relation_replay": false,
+  "new_primitive_families": 0,
+  "new_positive_lifts": 0,
+  "score_increment": 0
+}
