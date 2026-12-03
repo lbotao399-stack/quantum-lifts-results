@@ -37,8 +37,13 @@
     "published_theorem": {
       "outgoing_rank": 703,
       "middle_kernel_dimension": 3017,
-      "incoming_rank": 3016,
-      "middle_cohomology_dimension": 1
+      "incoming_rank_lower_bound": 3016,
+      "incoming_rank_upper_bound": 3017,
+      "middle_cohomology_dimension_allowed_values": [
+        0,
+        1
+      ],
+      "product_nonexactness": "Not established. The published3016 boundaries plus one closed product span the3017-dimensional kernel, but another predecessor could make the product exact."
     },
     "permitted_literal_bank": {
       "boundary_columns": 49,
@@ -47,7 +52,8 @@
       "total_entries": 150850
     },
     "correction_to_preliminary_note": "The3016 independent boundaries are a published attributed theorem. They are not3016 currently permitted fresh literal tensor recipes. The old3002-column bank uses excluded colour-selection operations.",
-    "existing_complete_native_package": false
+    "existing_complete_native_package": false,
+    "rank_correction_source": "algorithms/f4_complete_source_20261124/D03_PROOF.md, Complete source and matching rank bounds: explicitly does not assume the product is nonzero in classical cohomology, and does not give all10007 predecessors."
   },
   "allowed_inputs": [
     "The full native52 generators in the26-dimensional representation, all brackets, full invariant metric and its inverse, and the full Albert cubic.",
