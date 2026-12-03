@@ -1,0 +1,48 @@
+{
+  "status": "rejected_before_acceptance",
+  "defect": "The inverse natural homotopy omitted the multiplicity of identical unmerged even-parity trace factors.",
+  "independently_observed_counterexample": {
+    "source": "Tr(A B C)^2",
+    "parent": "Tr(A B C) Tr(A psi_BC)",
+    "native_letters": {
+      "A": [
+        0,
+        0,
+        [
+          0
+        ]
+      ],
+      "B": [
+        0,
+        0,
+        [
+          1
+        ]
+      ],
+      "C": [
+        0,
+        0,
+        [
+          2
+        ]
+      ],
+      "psi_BC": [
+        0,
+        0,
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "forward_coefficient": "1/6",
+    "obsolete_inverse_coefficient": "1/12",
+    "missing_factor": 2
+  },
+  "action": "The pending source-action development run was stopped and invalidated before an accepted packet was issued.",
+  "repair": "Multiply each inverse contribution by the multiplicity of the unmerged canonical active trace in the source. Identical odd-parity trace factors still vanish.",
+  "full_repair_control": "The independent complete 3+3 and 3+3+3 banks check all 10080 inverse columns, including all absent/present entries.",
+  "old_executable_snapshot_available": false,
+  "score_credit": 0,
+  "separate_provenance_issue": "A later v2 development packet read executable hashes only at completion. It does not establish a frozen start snapshot. The final complete run hashes all nine production/verifier sources before computation and checks equality after verification."
+}

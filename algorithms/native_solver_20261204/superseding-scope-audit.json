@@ -1,0 +1,124 @@
+{
+  "schema": "native-solver-superseding-scope-audit-v1",
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "independent score_audit agent",
+  "prospective_registration": "56ea74f238757e8cd3126c2ea1393026aebd4ec1",
+  "rubric_changed": false,
+  "source_pins": [
+    {
+      "path": "research-roadmap/unified/source-tests.json",
+      "sha256": "de8e218b594962a11060e4aa543a55b1d908ceb48165859a01c7df93c1afcb38"
+    },
+    {
+      "path": "research-roadmap/unified/milestones.json",
+      "sha256": "f390cdb8bf7f70aa6acda55fcf7814b2f72660eccab4b571b8b3b2a0015dc7b3"
+    },
+    {
+      "path": "research-roadmap/history/retired-2026-12-04/focused/README.md",
+      "sha256": "bd2a5b9f6c63ade2085dd736a5f60fa48116982644a52d9ff22f87c10ee79d28"
+    },
+    {
+      "path": "research-roadmap/history/retired-2026-12-04/legacy/SCOPE.md",
+      "sha256": "d5594ca36062d3ff8737f1ab2f918b390a057b45f13c7018df73b945d6531b98"
+    },
+    {
+      "path": "research-roadmap/history/retired-2026-12-04/legacy/scope.json",
+      "sha256": "dc7050e1dfafaab86c1dd5ed994434e86dc75fcc951303e7b2ac42fa2b02e4a5"
+    },
+    {
+      "path": "algorithms/fortuitous_duals_20261123/rank_persistence/README.md",
+      "sha256": "ba016ff4f794699879b5355c652fe0856483392eefb38fb8dd69c6f26d7c5d83"
+    },
+    {
+      "path": "algorithms/fortuitous_duals_20261123/rank_persistence/sp4_outgoing_rank.py",
+      "sha256": "9241bfcd7e106615324f834c5d884fa7d973798b83c37e5964e082c9ba582180"
+    },
+    {
+      "path": "algorithms/fortuitous_duals_20261123/positive_sector/probe_stable.py",
+      "sha256": "7e7e74ea56da679dacc738a2f309f729c961303eaa5acb4ba873504a27a1e9a5"
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/prepare.py",
+      "sha256": "4c6fe65a59acb397d29bed697469c62c9e06eb0bdabc4291f209d86de66023f3"
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/trace_algebra.py",
+      "sha256": "03ef03a4cf440a47c9d4e47f1945c50f782a25d178e8fe94b681ccde32573494"
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/maps.py",
+      "sha256": "1caf75d1a5aad5f3e2783bdec3bbedd18e6f8a4267dc3482fc0f9928ad823294"
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/products.py",
+      "sha256": "a9fc0ef1618329a3ca89232607a881943fe962a5d07d711c6abfb252df41ec03"
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/relation_test.py",
+      "sha256": "c6cf88c8db26a790352b029f98cd4c68725054e594b0b7a45d685ba137db617b"
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/characters.py",
+      "sha256": "4303d51263ab1feda1af4b9a4377b227c5aa06234afbfadf0f4009b3c250174d"
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/README.md",
+      "sha256": "7379854fe1666276b498cdace68468cf74f73246153cf94a72dd08820cab3f48"
+    }
+  ],
+  "assessments": [
+    {
+      "gate": "F-B08",
+      "candidate": "Sp(N) omega-grading rank saturation through freshly rebuilt complete Sp(5) frames",
+      "verdict": "rejected_for_credit",
+      "points": 0,
+      "supersedes": "Earlier conditional acceptance of comparing a literal rank-N matrix evaluator against fixed-rank evaluation. That preliminary view did not adequately account for the strongest applicable original uniform proof.",
+      "old_complete_algorithm": [
+        "Regenerate all formal predecessor/source cochains and exact Q0 images in the fixed grading.",
+        "Certify formal incoming/outgoing ranks by nonzero minors plus exact nilpotence.",
+        "At Sp(4), certify source dimension equals the complete formal dimension and reconstruct the saturated native outgoing minor.",
+        "For every N>=4, use the explicitly published symplectic direct-sum embedding, preserving the defining trace without a rank-dependent scalar. Source identities vanish; the outgoing minor remains nonzero.",
+        "Conclude complete rational cohomology and fortuitous quotient vanish; verify the integer rank inequality and symbolic embedding. No target-degree injectivity is required."
+      ],
+      "complexity_reason": "The old complete algorithm already has a rank-independent finite reconstruction and certificate cost plus the cost of reading/comparing the binary rank. A new fixed Sp(5) construction does not prove a work ratio tending to zero against this valid original. A lower bound for only the slower literal 2N-by-2N evaluator cannot establish the required reduction after the applicable original is included.",
+      "output_scope_reason": "The frozen task requests the complete fortuitous quotient with representatives/detectors where nonzero. Exact completeness theorems may omit unnecessary dense directions. Adding complete target-frame tables solely to exclude the existing uniform algorithm changes the comparison rather than closing the original gate.",
+      "remaining_value": "Candidate-free generation and full native certificates remain useful engineering evidence for F-B03. No new rank-persistence theorem, new cohomology answer at Sp(6)/Sp(7), or structural performance point is claimed."
+    },
+    {
+      "gates": [
+        "L-G01",
+        "L-G02",
+        "L-G03",
+        "L-G04"
+      ],
+      "candidate": "Pure holomorphic SU(3)/SU(4) half-BPS block with chiral multiplication times its physical radial adjoint as probes",
+      "verdict": "ineligible_as_target",
+      "points": 0,
+      "exact_scope_sources": [
+        "Retired legacy SCOPE.md, BPS-chaos contract: complete charge/symmetry blocks that contain fortuitous survivors.",
+        "Retired legacy scope.json chaos.space: complete physical charge/symmetry blocks containing fortuitous survivors, retaining mixed entries unless an exact preserved decomposition is proved."
+      ],
+      "reason": "Half-BPS holomorphic scalar classes are monotone. An enhanced-protected block without fortuitous survivors cannot replace the fixed target by interpreting it as a subset of one-sixteenth-BPS cohomology.",
+      "permitted_value": "Such a block can be the protected physical calibration benchmark required by G02, once an eligible G01 target and observable are supplied. Calibration must still satisfy false-positive probability at most 1/100 and power at least 9/10 against the predeclared finite models.",
+      "scientific_comment": "This scope rejection makes no adverse claim about the mathematical well-definedness of the proposed intrinsic chiral-ring endomorphism."
+    },
+    {
+      "gate": "F-B08",
+      "candidate": "SU(N) fixed j=30, theta=(3,0,0), dotted=(4,4), lengths 6,7,8: stable trace realization for every N>=8",
+      "verdict": "rejected_for_credit",
+      "points": 0,
+      "old_complete_algorithm": [
+        "The original prepare.py already enumerates the complete stable highest-weight cochains and every exact Q0 image at lengths 6, 7 and 8.",
+        "The original maps.stable_map and relation_test.rank_receipt determine the complete formal complex; products.complete_gravitons generates every graviton recipe and the complete 86-dimensional highest-weight product bank.",
+        "The original relation_test certifies stable outgoing rank 3348 and a 1643-dimensional closed span generated by the full incoming image and products, exhausting all 4991 central cochains.",
+        "The original character formula sums partitions of degree at most 8 and filters only by shape height <=N. For N>=8 every such partition survives, so all three complete native dimensions stabilize. The standard trace invariant realization identifies the formal and native spaces; no rank-N dense matrix evaluation is needed.",
+        "The original stable linear algebra therefore produces the same complete classical quotient and primitive quotient for every N>=8, with a rank-independent finite exact certificate and the cost of reading/checking N."
+      ],
+      "complexity_reason": "The strongest valid original adapter already has constant fixed-grade algebraic cost plus binary-rank input and comparison. A new stable-regime wrapper has no established work ratio tending to zero against that adapter. Comparing only against a literal N-by-N evaluation path omits an applicable original algorithm.",
+      "scope_reason": "A transparent finite fallback for N<8 or a disconnected declared rank domain does not repair the asymptotic comparison. Enlarging mandatory output with unnecessary dense evaluation tables would manufacture the alleged gain.",
+      "status": "No new SU(8) or SU(9) target calculation was run for this rejected structural claim; no new family, theorem or performance points are claimed."
+    }
+  ],
+  "no_score_update": true
+}

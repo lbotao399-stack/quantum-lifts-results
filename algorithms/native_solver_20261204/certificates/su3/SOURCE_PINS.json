@@ -1,0 +1,247 @@
+{
+  "schema": "su3-post-run-code-pins-v1",
+  "capture_phase": "after the successful panel-clean-su3-v2 run",
+  "not_a_start_of_run_snapshot": true,
+  "provenance_statement": "The root agent was the sole writer of the SU3 construction/verification files. Those files were unchanged during this clean run. The run did not capture a start-of-run code hash; these are honest post-run immutable pins, not a retroactive start snapshot. Input archive hashes and each complete output hash were captured by the executed driver.",
+  "registration_commit": "56ea74f238757e8cd3126c2ea1393026aebd4ec1",
+  "source_files": [
+    {
+      "path": "algorithms/native_solver_20261204/solver.py",
+      "bytes": 3720,
+      "sha256": "d18aa32c12aef1e7fa6b21b8a8cf17765a7f7714f79e905dc04a6d24af114df0",
+      "observed_mtime_ns": 1796322533063138019
+    },
+    {
+      "path": "algorithms/native_solver_20261204/TASKS.json",
+      "bytes": 1270,
+      "sha256": "3b42c74647591723e537c89edbb79d1bab07d3c2b13062fe57de39ee78c16e08",
+      "observed_mtime_ns": 1796322533055138411
+    },
+    {
+      "path": "algorithms/native_solver_20261204/public_inputs.py",
+      "bytes": 3509,
+      "sha256": "4b887a0ea8967cb0553a04a943df2671ab39b06446537e1f0966da0461a93ae6",
+      "observed_mtime_ns": 1796321263709523585
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3.py",
+      "bytes": 6901,
+      "sha256": "dcaf1ad09d63731575277d5228f492e7d6d23bf79f23460ff88ecc41615a3d5b",
+      "observed_mtime_ns": 1796323450253943498
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_optimized.py",
+      "bytes": 17530,
+      "sha256": "6124f8efa985b9b4f67d50b2bce82fb94fb83b20825dcc9d3c4dffb2c510b90d",
+      "observed_mtime_ns": 1796322229266027491
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_solve.py",
+      "bytes": 13891,
+      "sha256": "93c89cf8f642f530d4e43092720d6404f933febcc82f5bf6abeb4abb3a0368c1",
+      "observed_mtime_ns": 1796322359855647499
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_factors.py",
+      "bytes": 4885,
+      "sha256": "1ad90a6b315a60713e0c1b307c5582bd7256808e21c994da035f27a378fa937f",
+      "observed_mtime_ns": 1796321263717523187
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_verify.py",
+      "bytes": 10062,
+      "sha256": "4b6d97dc1eaff230824a02f398988f3c66df370e27d80a7587d0269937a40406",
+      "observed_mtime_ns": 1796323450261943101
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_cartan.py",
+      "bytes": 5237,
+      "sha256": "23cf7f062887d78efa535926586af273e29d0a9990a2d69f7a97bd97f8233b43",
+      "observed_mtime_ns": 1796323356422634207
+    },
+    {
+      "path": "algorithms/native_solver_20261204/su3_cartan_verify.py",
+      "bytes": 5768,
+      "sha256": "08edbc78faaf5faa9397fd309d97aa55cd5befc41aef3d8b2551b53620835290",
+      "observed_mtime_ns": 1796323450245943894
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/assemble_artifacts.py",
+      "bytes": 1992,
+      "sha256": "f416fad7312bf5d92c958a21c3914260141672ec72c77829942043994c17f394",
+      "observed_mtime_ns": 1796317213949019205
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/characters.py",
+      "bytes": 3109,
+      "sha256": "4303d51263ab1feda1af4b9a4377b227c5aa06234afbfadf0f4009b3c250174d",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/export.py",
+      "bytes": 7186,
+      "sha256": "9c31132cbb58e2c7fa24bafc303cf4a07a56a5aea48b1efe1b916deeb48dcf2c",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/extract.py",
+      "bytes": 5422,
+      "sha256": "c46ba7dc378c6b8ec66a66f69b60d29d63fd1850dc02b0295385abdc917dbd9f",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/finite_frame.py",
+      "bytes": 7652,
+      "sha256": "215736f86b38a9b54357c9cbe6cdec6b3f30b9d9c9b4214b8fe303cccaf337ca",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/independent_verify.py",
+      "bytes": 12939,
+      "sha256": "cbb95af798730c3772212b9e534a155345e52293cf58a3b2d50cdf40ebab0e27",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/integer_frame.cpp",
+      "bytes": 8332,
+      "sha256": "f6e5c453674ddcfd0cfe69dcf2d2367f7729aaba1be62c74588ecd3806f33157",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/maps.py",
+      "bytes": 3682,
+      "sha256": "1caf75d1a5aad5f3e2783bdec3bbedd18e6f8a4267dc3482fc0f9928ad823294",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/prepare.py",
+      "bytes": 1030,
+      "sha256": "4c6fe65a59acb397d29bed697469c62c9e06eb0bdabc4291f209d86de66023f3",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/products.py",
+      "bytes": 6675,
+      "sha256": "a9fc0ef1618329a3ca89232607a881943fe962a5d07d711c6abfb252df41ec03",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/relation_test.py",
+      "bytes": 4000,
+      "sha256": "c6cf88c8db26a790352b029f98cd4c68725054e594b0b7a45d685ba137db617b",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/reproduce.py",
+      "bytes": 2531,
+      "sha256": "bd9729815191ae0a45a3cd08a8b33514f36e4de17d7dce18307573d27c97873f",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/trace_algebra.py",
+      "bytes": 5783,
+      "sha256": "03ef03a4cf440a47c9d4e47f1945c50f782a25d178e8fe94b681ccde32573494",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/su3_generator_20261124/verify.py",
+      "bytes": 6859,
+      "sha256": "abcd0ead3a698f3a603e79fc210d2864111b91f706a5705339fc62668b6ba2db",
+      "observed_mtime_ns": 1796317213953019008
+    },
+    {
+      "path": "algorithms/common_native_engine_20261204/independent_su3_frames.py",
+      "bytes": 5135,
+      "sha256": "b61087cb0364eb6c3704b117de965adba9e162eb7e4d357a00a9fee8b465d6ff",
+      "observed_mtime_ns": 1796318642622743828
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/__init__.py",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "observed_mtime_ns": 1796317213970773309
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/__init__.py",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "observed_mtime_ns": 1796317213970816539
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/modp.py",
+      "bytes": 4621,
+      "sha256": "e4b78c87b0f47360b9c346d12f83ffdda200c921af1b3d9fb0793891a8e3b860",
+      "observed_mtime_ns": 1796317213970836922
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/words.py",
+      "bytes": 13280,
+      "sha256": "f74fba895060d3d5fb88922fff4ff38ff8d03546a8d56e7b25700fa19e93fe3e",
+      "observed_mtime_ns": 1796317213970836922
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "observed_mtime_ns": 1796317213970836922
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/evalg.py",
+      "bytes": 5559,
+      "sha256": "1498c453a2723f60887897d966f4e0ee0bc429980532d01898e5a3a3904f0036",
+      "observed_mtime_ns": 1796317213971102903
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+      "bytes": 3734,
+      "sha256": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5",
+      "observed_mtime_ns": 1796317213971102903
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/q1.py",
+      "bytes": 10091,
+      "sha256": "cdcb3b6cef93c8253f65ffe17b3f129a3abba320eae8d881055635c3cae05acb",
+      "observed_mtime_ns": 1796317213971102903
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/wordenum.py",
+      "bytes": 3590,
+      "sha256": "e003ac53a33b1685ca85616d06a1e42a0aeb407d205b0f6a1560c1f398e8bc95",
+      "observed_mtime_ns": 1796317213971102903
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py",
+      "bytes": 9829,
+      "sha256": "779c524c1283715feb6fe03d50fa8b23d596f04d134d791daa8394524d2a5dc8",
+      "observed_mtime_ns": 1796317213971102903
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/__init__.py",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "observed_mtime_ns": 1796317213971102903
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/evalg.py",
+      "bytes": 11060,
+      "sha256": "5c8b404f878c25dbf40e7bcc7aa2b88cad444a5923da139bcb8b82b312db6933",
+      "observed_mtime_ns": 1796317213971503681
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/wordenum.py",
+      "bytes": 3933,
+      "sha256": "9cd99430e92eca81e88ab1c01c77dfb61d6b9b9b6f4393db6822cf69e89badca",
+      "observed_mtime_ns": 1796317213971503681
+    }
+  ],
+  "runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "python-flint": "0.9.0",
+    "compiler": "c++ (Debian 14.2.0-19) 14.2.0"
+  },
+  "public_code_input_manifest_sha256": "bbbd88b21686d5c2fd199e0c7ec9cdac5d02ef136f50e1d4f9aadc6dc3901ec5",
+  "common_entry_receipt_sha256": "c15e51abde6e96c77dc566a2d107a9d1f8c9fee24005c4e7c951d6ac945cf511",
+  "complete_run_sha256": "b8637af81420552fe774e77da6d9568107aa3adbface12918e04e21d04bc62f6"
+}

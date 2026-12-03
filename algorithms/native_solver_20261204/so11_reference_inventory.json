@@ -1,0 +1,102 @@
+{
+  "task_id": "SO11-j36-S6-d3",
+  "status": "inventory_before_formal_timing",
+  "scientific_points_claimed": 0,
+  "selection_rule": "Use the fastest valid frozen complete implementation. A convenient partial replay, imported answer or single coefficient kernel is not a valid full-task reference. Prospective task scope remains unchanged.",
+  "references": [
+    {
+      "id": "codex_original_transposed_generators",
+      "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+      "root": "algorithms/dual_singlets_20261118",
+      "status": "candidate_free_adapter_development_run_interrupted_before_complete_source_action",
+      "entry": "so11.py --mode baseline",
+      "source": "Original normalized degree-15 Pfaffian coefficient followed by the original first-canonical-odd-trace reversal primitive.",
+      "original_stage_functions": [
+        "orthogonal_glueball_second_pair.second_dual",
+        "orthogonal_glueball_second_pair.first_factorization",
+        "orthogonal_glueball_second_pair.second_factorization",
+        "orthogonal_glueball_second_sources.specs",
+        "orthogonal_glueball_second_sources.evaluate",
+        "orthogonal_glueball_relation_span.run",
+        "orthogonal_glueball_adjoint_replay.first_action",
+        "orthogonal_glueball_adjoint_replay.run",
+        "orthogonal_glueballs.so11_j36.terminal_primitive.check_terminal"
+      ],
+      "adapter_changes": [
+        "Generate both dual rows and every correction-relation row before invoking the original consumers.",
+        "Generate a character-complete lower-page relation basis without importing selected archived rows.",
+        "Solve the full correction system by rational elimination instead of supplying the three archived correction coefficients.",
+        "Repeat the original complete union-of-inverse-columns adjoint check from so11_j36/verify.py without its archived-data reads.",
+        "Write complete outputs; an original-source-specific independent checker and its measured verification costs remain required before baseline acceptance."
+      ],
+      "prohibited_inputs": [
+        "first.json.gz",
+        "second.json.gz",
+        "forward.json.gz",
+        "adjoint.json.gz",
+        "relations11.json.gz",
+        "relations13.json.gz"
+      ],
+      "development_receipt": "certificates/so11/supplemental/REFERENCE_INTERRUPTED.json",
+      "development_result": {
+        "exit_code": 130,
+        "complete_stages": [
+          "both_adjoint_rows",
+          "all_adjoint_columns",
+          "all_56_correction_relations",
+          "complete_29_lower_relations"
+        ],
+        "interrupted_stage": "181596_parent_original_first_action",
+        "formal_benchmark": false,
+        "complete_baseline_accepted": false,
+        "speedup_or_timeout_credit": 0
+      },
+      "independent_checker_status": "The current complete checker supports the tensor-natural source only. An original-source-specific complete checker is still required before this baseline can be accepted."
+    },
+    {
+      "id": "codex_original_forward_generators",
+      "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+      "root": "algorithms/dual_singlets_20261118",
+      "status": "public_alternative_requires_candidate_free_driver_and_complete_measurement_before_comparison",
+      "code": [
+        "orthogonal_glueball_third_pair.py",
+        "orthogonal_glueballs/so11_j36/replay_forward.py"
+      ],
+      "notes": "The forward ordered-word source pass is a distinct original calculation. Historical saved chunks and the archived second.json.gz cannot replace source/relation generation inside a complete reference run. No unmeasured speed ordering is asserted."
+    },
+    {
+      "id": "dot_gram_source_pipeline",
+      "commit": "e1d184d388c588c0a5a825a19ecbca4e24427242",
+      "archive": "reviews/dot-orthogonal-d3/so11-j36-replay.tar.gz.b64",
+      "decoded_archive_sha256": "d55e71942d7e3f72db765b9f97c31b0e234b0afcd3b70b2e1b8fbf011587bc2b",
+      "status": "public_alternative_must_regenerate_inherited_lower_page_bank_and_solve_source_combination_before_eligibility",
+      "code": [
+        "replay.sh",
+        "bmngram.cpp",
+        "seed_3path.py",
+        "seed_3path_alt.py",
+        "seed_cycle.py",
+        "matching_score.js",
+        "score.js",
+        "so11-j36-inert-bank-streaming.mjs",
+        "fit_zeta.py"
+      ],
+      "scope_gap_in_archived_replay": "replay.sh full regenerates the three Gram endpoint banks, but fit_zeta.py imports the historical pivot rows and 215 saved dependence/score receipts. README.md explicitly says the complete historical Gamma dependence proof is not freshly regenerated in that tranche. The fixed source combination also must be solved dynamically rather than supplied.",
+      "eligibility_rule": "Do not exclude the method merely because its ordinary replay imports answers. A complete candidate-free adapter must be evaluated if its public generators reconstruct the missing lower-page bank; such an adapter could be faster than the Codex reference. No baseline winner is claimed before this inventory is resolved.",
+      "native_normalization": "Preserve the documented conversion between the two rational one-loop kernels; do not compare raw coefficients across different coupling parameters."
+    },
+    {
+      "id": "scalar_relation_21_to_17_replay",
+      "path": "algorithms/fortuitous_duals_20261123/so11/reproduce.py",
+      "status": "ineligible_different_mathematical_task",
+      "reason": "This constructs the scalar finite-relation quotient but not the complete j36 source, corrections and all lower-page target checks."
+    },
+    {
+      "id": "archived_verify_only",
+      "path": "algorithms/dual_singlets_20261118/orthogonal_glueballs/so11_j36/verify.py",
+      "status": "ineligible_without_source_generation",
+      "reason": "The standalone verifier reads task-specific source actions, relation bases, selected rows and dual data. Its useful checks are retained in the generative adapter; archived result data are not admissible solver inputs."
+    }
+  ],
+  "formal_resource_trials": "Not started. Run the required complete fresh-process alternating trials only after correctness, independent verification, exact implementation pins and reference selection are frozen."
+}

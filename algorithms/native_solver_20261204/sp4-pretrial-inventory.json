@@ -1,0 +1,139 @@
+{
+  "status": "eligible_prospective_search_not_a_positive_scientific_gate",
+  "points_awarded": 0,
+  "candidate": {
+    "group": "Sp(4)=USp(8)",
+    "native_spacetime_first_weight": [
+      3,
+      3,
+      7,
+      0,
+      0
+    ],
+    "native_flavour_first_weight": [
+      7,
+      0,
+      0,
+      3,
+      3
+    ],
+    "length": 11,
+    "level": 32
+  },
+  "quantum_or_classical_target_computations_in_this_audit": 0,
+  "frozen_inventory_baseline": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+  "indexed_finite_native_inputs": 552,
+  "recursive_native_weight_occurrences": 49901,
+  "distinct_public_texts": 255,
+  "indexed_target_tuple_matches": [],
+  "literal_target_tuple_matches": [],
+  "semantic_decisions": [
+    {
+      "claim_id": "historical-class-sp2-threshold",
+      "group": "Sp(2)=USp(4)",
+      "decision": "Only rank2, weight(3,2,2;1,1), length7 is claimed. No uniform rank parameter or rank4 member is supplied.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "historical-class-sp3-threshold",
+      "group": "Sp(3)=USp(6)",
+      "decision": "Only rank3, weight(5,2,2;1,1), length9 is claimed. The supplement proves its relationship to the fixed rank3 omega, not a Sp(N) threshold formula.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "historical-class-sp3-omega",
+      "group": "Sp(3)=USp(6)",
+      "decision": "Fixed rank3 omega at(5,0,0;3,3), length9 is a known family. It is not the requested rank4 native block.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "sp-rank-window",
+      "group": "Sp(N), N>=1",
+      "decision": "The complete unbounded-rank theorem fixes weight(5,0,0;3,3), length9, and proves vanishing atN>=4. It neither supplies nor excludes the different weight(7,0,0;3,3), length11.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "algorithms/fortuitous_duals_20261123/rank_persistence/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/rank_persistence/README.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+      "group": [
+        "Sp(3)=USp(6)",
+        "SO(7)"
+      ],
+      "decision": "All-order survival and the four-substitution return72 are established only for fixed Sp3omega. The lowered weight(7,2,2;1,1) does appear elsewhere as a Sp3 incoming source; this is a different gauge group, not evidence for a Sp4 family.",
+      "immutable_references": [
+        {
+          "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+        }
+      ]
+    }
+  ],
+  "linked_report": {
+    "repository": "davidsd/fortuity-ai",
+    "commit": "4256f207986029540060fb44dd494746828f65ce",
+    "path": "summary/fortuity-summary.tex",
+    "git_blob": "7a6f2e1d5c21831db92f089dae2870a200f1852c",
+    "sha256": "df5ffcdb1b1f78b5cda8791e044d32edc4f05f8518b452687481eed38688f97c",
+    "decision": "Inspected sections6.1-6.7 and the global scope. The proved rank-dependent brane-fusion construction is orthogonal. The report has no Sp(N):(2N-1,2,2;1,1) construction and no requested Sp4j32 answer."
+  },
+  "partial_census": {
+    "source": "data/N4_SO_Sp_levels.csv",
+    "sha256": "909692fd00b964ee26765db093198d5b572a63d88eab589e6f8645b386cf9e24",
+    "Sp4_j28": {
+      "group": "Sp4",
+      "j": "28",
+      "E_plus_JL": "14",
+      "sectors_done": "12",
+      "sectors_total": "116",
+      "stable_range_sectors": "0",
+      "h_computed": "442",
+      "f": "0",
+      "hits": ""
+    },
+    "limit": "The lower partner(7,2,2;1,1), length11 lies atj28. The aggregate partial census is not a per-charge manifest and does not prove that lower block uncomputed. Its fortuitous count is0, so it supplies no accepted positive rank4 seed. The actual proposedj32 block is beyond the table."
+  },
+  "family_equivalence_rule": "The two known rank2/rank3 points alone are not a proved uniform construction. A future positive result must still be proved nonzero modulo the complete joint span of products, descendants and all previously accepted families. A proved rank/parameter identification with an old construction would disqualify a new-family point; no domain split can increase the count.",
+  "remaining_scientific_requirements": [
+    "Candidate-free complete registered search and all Pro-budget logs if claiming F-B06.",
+    "Exact finite closure, non-exactness, fortuity and full proper-product/descendant independence.",
+    "First nonzero quantum differential, or exhaustive all-order incoming and outgoing exclusion with all homogeneous corrections.",
+    "Independent decisive review of the complete result; this inventory receipt alone accepts neither F-C04 nor F-B06."
+  ],
+  "novelty_limit": "Relative to the frozen public project inventory and participant provenance. No external-literature priority claim and no assertion about quarantined or other private work.",
+  "input_sha256": {
+    "claims.json": "ac0b371203325cc6a6ef53eb184b0d6c0272b79a05aa039ccfc98d8bc5de29b4",
+    "advertised-native-inputs.json": "3fac5429a4604e8ad99ed7c64236005908315104efcd9fd84b5e3edb21367e46",
+    "inventory/manifest.json": "294242e04a3e298c958e4aca6baff6748e82a9362a76b83174284b60cb1244c3",
+    "inventory/public_sources.json.gz": "0443ebe0967b39dd856c69a591a3fa9df9258673ed604485c9cb2c8754d4eb6d"
+  },
+  "script_sha256": "d04e4d3e5d3997461cd14bb774c984bd4668d664908a78523863791159b3bb63"
+}
