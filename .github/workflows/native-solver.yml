@@ -44,7 +44,6 @@ jobs:
       OMP_NUM_THREADS: '1'
       MKL_NUM_THREADS: '1'
       NATIVE_GROUP: ${{ matrix.group }}
-      NATIVE_RUN_ROOT: ${{ runner.temp }}/native-solver-${{ matrix.group }}
     steps:
       - name: Check out the public solver and its code dependencies
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
@@ -78,8 +77,10 @@ jobs:
           import subprocess
           from pathlib import Path
 
-          directory = Path(os.environ['NATIVE_RUN_ROOT'])
+          directory = Path(os.environ['RUNNER_TEMP']) / ('native-solver-' + os.environ['NATIVE_GROUP'])
           directory.mkdir(parents=True, exist_ok=False)
+          with Path(os.environ['GITHUB_ENV']).open('a', encoding='utf-8') as environment:
+              environment.write('NATIVE_RUN_ROOT=' + str(directory) + '\n')
           manifest = Path('algorithms/native_solver_20261204/TASKS.json')
           tasks = json.loads(manifest.read_text())['tasks']
           selected = [task for task in tasks if task['group'] == os.environ['NATIVE_GROUP']]
@@ -169,9 +170,17 @@ jobs:
       - name: Require the checkout to remain unchanged
         if: always()
         run: |
+          # Also preserve diagnostics if checkout, setup, or initialization
+          # failed before NATIVE_RUN_ROOT could reach the job environment.
+          NATIVE_RUN_ROOT="$RUNNER_TEMP/native-solver-$NATIVE_GROUP"
           mkdir -p "$NATIVE_RUN_ROOT"
-          git status --porcelain --untracked-files=all --ignored > "$NATIVE_RUN_ROOT/checkout-status.txt"
-          test ! -s "$NATIVE_RUN_ROOT/checkout-status.txt"
+          printf 'NATIVE_RUN_ROOT=%s\n' "$NATIVE_RUN_ROOT" >> "$GITHUB_ENV"
+          if git rev-parse --is-inside-work-tree > /dev/null 2>&1; then
+            git status --porcelain --untracked-files=all --ignored > "$NATIVE_RUN_ROOT/checkout-status.txt"
+            test ! -s "$NATIVE_RUN_ROOT/checkout-status.txt"
+          else
+            printf '%s\n' 'Checkout unavailable; see the failed checkout step.' > "$NATIVE_RUN_ROOT/checkout-status.txt"
+          fi
 
       - name: Preserve correctness receipts and logs
         if: always()
@@ -179,10 +188,10 @@ jobs:
         with:
           name: native-solver-${{ matrix.group }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
-            ${{ env.NATIVE_RUN_ROOT }}/**/*.json
-            ${{ env.NATIVE_RUN_ROOT }}/**/*.log
-            ${{ env.NATIVE_RUN_ROOT }}/*.txt
-            !${{ env.NATIVE_RUN_ROOT }}/**/definitions/**
+            ${{ runner.temp }}/native-solver-${{ matrix.group }}/**/*.json
+            ${{ runner.temp }}/native-solver-${{ matrix.group }}/**/*.log
+            ${{ runner.temp }}/native-solver-${{ matrix.group }}/*.txt
+            !${{ runner.temp }}/native-solver-${{ matrix.group }}/**/definitions/**
           if-no-files-found: error
           retention-days: 7
           compression-level: 6
