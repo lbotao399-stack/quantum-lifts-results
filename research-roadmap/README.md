@@ -1,6 +1,8 @@
 # Quantum-lifts research programme: 100-point roadmap
 
-**Current stage: 32/100 points, with 25 of 60 milestones met.**
+**Active focused GPT exploration benchmark: [45/100](lbt-gpt-benchmark/SCORECARD.md), assessed December 3, 2026.** The [new personal benchmark](lbt-gpt-benchmark/README.md) tests lbt's use of GPT's problem-solving ability for exploration, with 30 exact gates, fixed Pro resource limits and predictive-physics/even-order-lift targets. Its [same-evidence comparison](lbt-gpt-benchmark/BASELINE.md) explains the recalibration.
+
+**Broader programme snapshot: 32/100 points, with 25 of 60 milestones met, under the original rubric.** The legacy ledger below is preserved; its score and the focused score are separate instruments.
 
 Assessment date: **2026-11-24, Asia/Shanghai**. The original rubric baseline remains public commit
 [`2f268a0fb47a7b17119cda86a95f2fac574648cf`](https://github.com/lbotao399-stack/quantum-lifts-results/commit/2f268a0fb47a7b17119cda86a95f2fac574648cf)
@@ -72,3 +74,4 @@ The checker rejects invalid totals, duplicate identifiers, missing evidence, cyc
 The immediate attacks are **D04**, the complete F4 seventh-power second differential; **F04**, the complete physical SO7 recombination channel; and **D05**, every remaining page for the three high-order orthogonal targets. C03 and C04 still supply the missing reusable native machinery. B05, D03, F02 and the complete small F03 channel are now met; the larger physical product/current comparison and SU3 instanton primaries remain unfinished.
 
 The roadmap is revisable. Changing a question, scope, weight or completion test requires a versioned reason and an old/new score comparison. A newly discovered obstruction can change the research question; it cannot silently lower an existing completion test.
+

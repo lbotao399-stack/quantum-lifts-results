@@ -2,6 +2,10 @@
 
 The user's latest instructions take precedence. This roadmap is an editable research programme, not a restriction against a better scientific method. Existing nested experiment instructions continue to apply.
 
+## Focused GPT exploration score
+
+The user's December 3 request establishes `lbt-gpt-benchmark/README.md` and its SCORECARD.md as the active personal GPT exploration instrument. Its baseline is 45/100; the broader rubric's historical 32/100 is unchanged. For a focused score update, follow that directory's AGENTS.md and score.py, and keep the legacy ledger separate. The new goals prioritize SO(11), complete Pro-budget discovery/lift decisions, algorithmic reductions, complete frontier extension, predictive physics and genuine d2/d4 certificates in the stated complex. Reweighting is not a scientific achievement.
+
 ## At the start of a research task
 
 1. Read `README.md`, `SCORECARD.md`, `CURRENT_STAGE.md` and the selected gate in `MILESTONES.md`.
@@ -29,3 +33,4 @@ The user requires immature highly innovative work to remain isolated until a rel
 If evidence changes the question, propose a concrete revised gate or scope and explain the scientific reason. Version changes to weights, scope or tests; preserve the old ledger and calculate old/new scores on the same evidence. Never silently relax a test, shrink a denominator, hide a failed sector, or rewrite a withdrawal to increase the score.
 
 A valid negative result can close a decision gate. It cannot become a positive-lift or positive-chaos claim. If a theorem proves the originally sought phenomenon impossible in its complete domain, revise the question explicitly rather than continuing an impossible search.
+

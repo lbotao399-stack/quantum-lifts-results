@@ -1,5 +1,16 @@
 # Roadmap history
 
+## Focused lbt GPT exploration benchmark 1.0 — 2026-12-03 — 45/100
+
+- At lbt's request, added a separate [personal benchmark](lbt-gpt-benchmark/README.md): “lbt 试图测试利用 GPT 的刷题能力进行一些探索。”
+- Frozen scientific baseline: `8f546baf1b60121e15b0806ef87f02aeee190068`, including its linked public evidence. No new physics result is claimed by this release.
+- Thirty all-or-zero gates; sixteen inherited gates met; exact allocation **15/15 + 6/30 + 9/20 + 5/15 + 10/20 = 45/100**.
+- On the same evidence, the broader rubric remains **32/100**. Its JSON ledgers and generated documents are unchanged. The new instrument reweights the stated priorities; the thirteen-point difference is not research progress.
+- New goals specify complete end-to-end 10-fold/100-fold speedups, a 3600-second Pro trial with four CPU cores and sixteen GiB, a fifty-percent complete full-jet frontier increase, independent primitive families, twelve held-out physical predictions, and positive native N4 d2/d4 certificates.
+- Scores of 70, 80 and 90 require respectively budgeted discovery plus a complete lift decision, exact prospective physical predictions, and both even-order certificates together with the complete frontier increase. Bare kernels and energy-loop orders remain distinguished from page order.
+- Added machine-readable gates, immutable baseline, complete acceptance tests, exact score calculation and corruption/ceiling controls. The checker validates scoring metadata and policy, not mathematical proofs.
+- Existing instanton/chaos goals and all older snapshots remain available in the broader programme. This release adds no cluster computation and awards no point for documentation.
+
 ## Evidence update — 2026-11-24 — 32/100, rubric 1.0 unchanged
 
 - Newly met: **A07 (+1), A08 (+1), B05 (+2), D03 (+2), F02 (+1), F03 (+2)**.
@@ -34,3 +45,4 @@
 An evidence-only update under unchanged tests keeps the rubric version and records the assessment date, input commit, newly met or reopened gate, exact evidence and score change.
 
 A change to a weight, completion test, coverage universe or scientific question increments the rubric version. Preserve the previous JSON documents under `history/<version>/`, explain the reason, and show both old and new scoring on the same evidence. A withdrawn certificate reopens its gate unless another complete independent certificate still passes it. Do not edit the historical assessment to imply that a later correction was known earlier.
+
