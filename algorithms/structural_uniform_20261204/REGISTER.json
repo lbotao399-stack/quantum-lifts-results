@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "purpose": "Complete the frozen unbounded output contract of F-B08 without changing scoring conditions.",
+  "implementation_commit": "70d6a04ba13824eaf397d809b575622641195752",
+  "implementation_seal_commit": "15f62741672b2c62d20fa307c99b9749d9c0502e",
+  "family": "SO(p+5), p>=6, original defining-trace S^p third differential",
+  "previously_constructed_values": [
+    6,
+    9,
+    10
+  ],
+  "prospective_exact_identity_grid": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "calculation": "Run unchanged complete construction at every grid point, preserving full vectors, all finite rows, complete adjoints and continuation. Existing p6,p9,p10 full independent replays continue; construction-only grid outputs are labelled pending independent review.",
+  "uniform_proof_obligations": [
+    "The complete ordered grade2 cores have at most six scalars and six ghosts; their basis and raising matrices stabilize for p>=6.",
+    "Each source coefficient has at most nine scalars and eight ghosts; multiplication by (p-6)!/(-2)^(p-6) gives an explicitly derived falling-factorial polynomial of degree at most4.",
+    "Q1 cannot contract a pureS spectator and is affine inN; normalized first-image coordinates have degree at most5.",
+    "Normalized ordered finite-relation coordinates have degree at most3; the cleared proposed continuation residual has degree at most6.",
+    "The rawsecond adjoint is quadratic inN with at mostfour active ghosts. Its normalized finite-relation scores have degree at most4; the normalized rawthird pairing has degree at most6.",
+    "Multiplying the normalized third coordinate by p-5 gives degree at most7. Eight complete exact evaluations determine its identity. Factor it and prove nonvanishing for every integer p>=6.",
+    "Prove all boundary templates are covered by falling-factorial zeros and no new core appears above the grid; independently review each degree bound.",
+    "Establish lower-target descent uniformly on every finite relation and homogeneous correction, not only the chosen source continuation."
+  ],
+  "prospective_continuation_candidates": {
+    "1": "15*p*(p-3)/(2*(p-5))",
+    "9": "-15*p/(p-5)",
+    "18": "-15*p"
+  },
+  "candidate_status": "Candidates only; full polynomial identities and unbounded degree bounds required. No empirical extrapolation is accepted.",
+  "failure_rule": "Any failed identity, continuation or nonvanishing-domain claim keeps the gate open; no task, weight or output-contract change.",
+  "new_points_before_acceptance": 0
+}
