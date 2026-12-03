@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "assessment_date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "repository": "lbotao399-stack/quantum-lifts-results",
+  "scientific_artifacts_commit": "aaed36ef638eff5f178c2eb89d1e5addc4f91359",
+  "tested_code_commit": "d58711d07a468c4971a0939be8ceef60b2c84ca7",
+  "workflow_path": ".github/workflows/native-solver.yml",
+  "workflow_sha256": "aa769cec660ca8daea9c891ed17ba0fa9df1ca049236110b7de6b4957a445afe",
+  "run_id": 47183422882,
+  "url": "https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/47183422882",
+  "status": "completed",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "group": "SU3",
+      "job_id": 144528647935,
+      "conclusion": "success",
+      "full_construction_and_independent_verification": "success",
+      "checkout_unchanged": "success"
+    },
+    {
+      "group": "SO11",
+      "job_id": 144528648534,
+      "conclusion": "success",
+      "full_construction_and_independent_verification": "success",
+      "checkout_unchanged": "success"
+    },
+    {
+      "group": "Sp3",
+      "job_id": 144528648539,
+      "conclusion": "success",
+      "full_construction_and_independent_verification": "success",
+      "checkout_unchanged": "success"
+    }
+  ],
+  "observation_source": "GitHub Actions run and job API responses; no wall-time speedup is inferred.",
+  "retained_failed_attempt": {
+    "run_id": 47182880519,
+    "commit": "fe21bb96c70f1ed034ad6e237d01f5c6898ae743",
+    "failure": "Workflow configuration used runner.temp in a job-level env expression, where that context is unavailable. No scientific job ran. Fixed in d58711d by initializing run paths in a step and exporting GITHUB_ENV."
+  },
+  "points_claimed": 0,
+  "scope": "Correctness CI only. Complete independent scientific review is separately pinned; this run does not establish a performance or Pro-budget result."
+}

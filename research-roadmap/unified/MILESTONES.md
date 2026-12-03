@@ -400,7 +400,7 @@ Maximum: **23 points**.
 
 **Scored prerequisites:** F-A01, F-A02, F-A03.
 
-**Assessment:** One group/complete-charge/output entry point constructs all three frozen panel tasks without supplied answer vectors, ranks, kernels or duals. SU3 includes all proper-factor charge/parity channels; Sp3 includes the complete finite relation and fortuitous quotient; SO11 includes exhaustive first-image coordinates, complete lower-page target quotients, homogeneous freedoms and explicit whole-chain singlet projection. Separate decisive scientific reviews pass. This earns one point, with no speedup, Pro-budget or discovery award.
+**Assessment:** One group/complete-charge/output entry point constructs all three frozen panel tasks without supplied answer vectors, ranks, kernels or duals. SU3 includes all proper-factor charge/parity channels; Sp3 includes the complete finite relation and fortuitous quotient; SO11 includes exhaustive first-image coordinates, complete lower-page target quotients, homogeneous freedoms and explicit whole-chain singlet projection. Separate decisive scientific reviews pass. This earns one point, with no speedup, Pro-budget or discovery award. A second independently sufficient implementation at aaed36ef638eff5f178c2eb89d1e5addc4f91359 and its separately pinned review add complete clean-run and CI evidence, with zero duplicate credit; the score stays 51.
 
 **Next calculation:** Freeze complete reference implementations and comparable end-to-end cold measurements before attempting F-B04/F-B05; a reusable solver is not itself a performance or Pro-discovery result.
 
@@ -423,7 +423,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
 
-**Pinned evidence:** [complete_integration_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/19519fee406112ca3246a97870cba817db5cb463/research-roadmap/unified/reviews/2026-12-04-complete-integration.json); [autonomous_complete_panel_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/da1fa85f5c6856a4f687c330f1ccaf21072888fd/algorithms/reusable_solver_20261204/INDEPENDENT_PANEL_REVIEW.md).
+**Pinned evidence:** [complete_integration_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/19519fee406112ca3246a97870cba817db5cb463/research-roadmap/unified/reviews/2026-12-04-complete-integration.json); [autonomous_complete_panel_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/da1fa85f5c6856a4f687c330f1ccaf21072888fd/algorithms/reusable_solver_20261204/INDEPENDENT_PANEL_REVIEW.md); [native_solver_supplement_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/aaed36ef638eff5f178c2eb89d1e5addc4f91359/algorithms/native_solver_20261204/README.md); [native_solver_independent_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69de3f881e94687c1ad5acab01401f907abd550/research-roadmap/unified/reviews/2026-12-04-native-solver.json).
 
 ### F-B04
 
