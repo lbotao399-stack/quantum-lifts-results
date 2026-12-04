@@ -1,0 +1,240 @@
+{
+  "checker_source_sha256": {
+    "algorithms/discovery_character_20261205/independent_check.py": "5232d79ded1ad1f0ce0ef15c78be01ed400c4f592667221f0870602536a42fa7",
+    "algorithms/discovery_quotient_20261205/independent_review.py": "35ed57ad1e43c5a62c661bc10887d859cfa39cb89ca752b350c3b5a1135775ea",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/symplectic_independent_20261204/characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876"
+  },
+  "complete_bounded_CRT_zero_coordinates": 891576,
+  "complete_detector_pairings": [],
+  "complete_native_frame_coordinates": 1906263,
+  "complete_weight_word_checks": 12140,
+  "executed_source_authentication": {
+    "archive_sha256": "1979c9beb8d67a9eec0fbd2bcf2aa10a9e9b8259b8c0713a554def15137797ee",
+    "archived_source_matches": [
+      {
+        "path": "algorithms/discovery_quotient_20261205/solve.py",
+        "sha256": "59e031d76a9c7c48c9f87d021f90bf2ea12affd02740626068845c3f57ddf2bf"
+      }
+    ],
+    "live_source_matches": 17,
+    "manifest_sha256": "46723e74c7823c870fb4e4d0ce259cbd47bc1ed32be1fdb14cf73548dd64b8f8"
+  },
+  "finite_image_rank_over_Q": 186,
+  "fortuitous_quotient_dimension": 0,
+  "identity_image_exact_rank_components": [
+    {
+      "columns": 928,
+      "exact_rank": 42,
+      "rows": 162
+    }
+  ],
+  "identity_image_rank_over_Q": 42,
+  "independence": "Literal native Q0 and raising; literal rim-strip characters; independent support traversal and full FLINT rational ranks/original integer minors; fresh historical modular native matrix/exterior evaluation",
+  "independent_literal_Q0_rows": 1455,
+  "ordinary_finite_cohomology_claim": null,
+  "packet_sha256": {
+    "detector_proof.json": "b01d8e76576b50cb5676666b0d16bd1d458fe9f42448f88d51abe304b173a9a1",
+    "finite_certificate.json": "6cad031a0a5f0cb4916defc7d8c221700723785daf27e3a40004af5e51e9988e",
+    "formal_complex.json.gz": "be8b0d630fe2655f598f95b5d81c87f94aacc933c8aaa346fc67b4667ab4086b",
+    "identity_proof.json": "0e9c35eacd69cfe82dae6a4431cd7a90e53fdb4437532021a835e8207da11466",
+    "native_frames.json.gz": "26e8e9778252ecf509edd6db92fb6d75a53ec40976a75f106552924825d97461",
+    "quotient.json.gz": "86a891c1cb1bea5e2e925521f74c6383fc7c7383b8f5f19ae2c79abe2d643c91",
+    "receipt.json": "f70c2198f3d84c10406e25c06886708182a41cb7263ac34ff33ab96166ffa016",
+    "representative_proof.json": "3e9d1af71e6cec85f5e494e4ff7d2de81af1a14eecc1463e72b3d22063ca1646",
+    "stable_image_rank.json": "8a732a77fba00475c66cfe4777833199d7460ee1877b018769a9d811079d2cef"
+  },
+  "passed": true,
+  "peak_rss_kib": 237660,
+  "primitive_quotient_claim": null,
+  "quantum_lift_claim": null,
+  "rank": 3,
+  "schema": "independent-relative-image-quotient-review-v1",
+  "score_claim": null,
+  "source_length": 10,
+  "stable_image_exact_rank_components": [
+    {
+      "columns": 6,
+      "exact_rank": 1,
+      "original_minor_determinant": "1",
+      "rows": 7
+    },
+    {
+      "columns": 78,
+      "exact_rank": 18,
+      "original_minor_determinant": "16",
+      "rows": 99
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 6
+    },
+    {
+      "columns": 6,
+      "exact_rank": 2,
+      "original_minor_determinant": "1",
+      "rows": 9
+    },
+    {
+      "columns": 8,
+      "exact_rank": 2,
+      "original_minor_determinant": "3",
+      "rows": 13
+    },
+    {
+      "columns": 10,
+      "exact_rank": 2,
+      "original_minor_determinant": "4",
+      "rows": 14
+    },
+    {
+      "columns": 24,
+      "exact_rank": 6,
+      "original_minor_determinant": "48",
+      "rows": 25
+    },
+    {
+      "columns": 8,
+      "exact_rank": 2,
+      "original_minor_determinant": "2",
+      "rows": 5
+    },
+    {
+      "columns": 4,
+      "exact_rank": 1,
+      "original_minor_determinant": "-1",
+      "rows": 6
+    },
+    {
+      "columns": 6,
+      "exact_rank": 1,
+      "original_minor_determinant": "1",
+      "rows": 7
+    },
+    {
+      "columns": 380,
+      "exact_rank": 90,
+      "original_minor_determinant": "16384",
+      "rows": 490
+    },
+    {
+      "columns": 16,
+      "exact_rank": 2,
+      "original_minor_determinant": "4",
+      "rows": 11
+    },
+    {
+      "columns": 24,
+      "exact_rank": 8,
+      "original_minor_determinant": "-1",
+      "rows": 36
+    },
+    {
+      "columns": 18,
+      "exact_rank": 5,
+      "original_minor_determinant": "243",
+      "rows": 31
+    },
+    {
+      "columns": 50,
+      "exact_rank": 10,
+      "original_minor_determinant": "1024",
+      "rows": 64
+    },
+    {
+      "columns": 128,
+      "exact_rank": 32,
+      "original_minor_determinant": "16",
+      "rows": 138
+    },
+    {
+      "columns": 18,
+      "exact_rank": 5,
+      "original_minor_determinant": "2",
+      "rows": 13
+    },
+    {
+      "columns": 24,
+      "exact_rank": 6,
+      "original_minor_determinant": "-72",
+      "rows": 25
+    },
+    {
+      "columns": 8,
+      "exact_rank": 2,
+      "original_minor_determinant": "2",
+      "rows": 5
+    },
+    {
+      "columns": 8,
+      "exact_rank": 2,
+      "original_minor_determinant": "3",
+      "rows": 4
+    },
+    {
+      "columns": 4,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 2
+    },
+    {
+      "columns": 4,
+      "exact_rank": 1,
+      "original_minor_determinant": "-1",
+      "rows": 6
+    },
+    {
+      "columns": 20,
+      "exact_rank": 4,
+      "original_minor_determinant": "9",
+      "rows": 28
+    },
+    {
+      "columns": 8,
+      "exact_rank": 2,
+      "original_minor_determinant": "9",
+      "rows": 12
+    },
+    {
+      "columns": 36,
+      "exact_rank": 8,
+      "original_minor_determinant": "-32",
+      "rows": 46
+    },
+    {
+      "columns": 18,
+      "exact_rank": 4,
+      "original_minor_determinant": "16",
+      "rows": 22
+    },
+    {
+      "columns": 12,
+      "exact_rank": 4,
+      "original_minor_determinant": "-4",
+      "rows": 23
+    },
+    {
+      "columns": 6,
+      "exact_rank": 2,
+      "original_minor_determinant": "1",
+      "rows": 9
+    },
+    {
+      "columns": 16,
+      "exact_rank": 4,
+      "original_minor_determinant": "-8",
+      "rows": 15
+    }
+  ],
+  "stable_image_rank_over_Q": 228,
+  "wall_ns": 47246958471,
+  "weight": [
+    3,
+    3,
+    5,
+    0,
+    0
+  ]
+}
