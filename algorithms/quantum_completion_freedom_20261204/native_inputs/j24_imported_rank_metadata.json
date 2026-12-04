@@ -1,0 +1,388 @@
+{
+  "status": "Imported source metadata, not new differential-rank certificates",
+  "source_archive_sha256": "17f3d66130d98421fdb4111d023e89558d08f928623ecaf420b87f1a4038732f",
+  "records": [
+    {
+      "source_path": "usp/Sp_r2_Y8_seed1_ml0.json",
+      "source_sha256": "526bc4d49c2c4c4ff91dad2355bbce7b17dfaf80f39472539035aa7f12d2f542",
+      "imported_record": {
+        "N": 3,
+        "group": "Sp",
+        "sec": [
+          2,
+          2,
+          12,
+          6,
+          6
+        ],
+        "Y": 8,
+        "maxlen": null,
+        "m": 4678,
+        "m_d": {
+          "2": 2169,
+          "4": 2342,
+          "6": 167
+        },
+        "words": 98631,
+        "words_up": 81773,
+        "rank_C_d": {
+          "2": 2169,
+          "4": 2342,
+          "6": 167
+        },
+        "check": true,
+        "r_up": 2591,
+        "ncols": 4814,
+        "timing": {
+          "enumerate": 1.6,
+          "hw": 0.1,
+          "qimages": 5.4,
+          "eval": 218.7,
+          "combine": 16.1,
+          "rank": 45.1
+        },
+        "time": 287.4,
+        "lorentz_singlet": true,
+        "mu": [
+          2,
+          2,
+          4,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "source_path": "usp/Sp_r2_Y9_seed1_ml0.json",
+      "source_sha256": "38b762905be8a64c6eb6ec4b5410500cb3c540288b8857b89ac319acb4655094",
+      "imported_record": {
+        "N": 3,
+        "group": "Sp",
+        "sec": [
+          1,
+          1,
+          12,
+          6,
+          6
+        ],
+        "Y": 9,
+        "maxlen": null,
+        "m": 2412,
+        "m_d": {
+          "3": 1741,
+          "5": 671
+        },
+        "words": 60324,
+        "words_up": 98631,
+        "rank_C_d": {
+          "3": 1741,
+          "5": 671
+        },
+        "check": true,
+        "r_up": 1958,
+        "ncols": 2494,
+        "timing": {
+          "enumerate": 0.9,
+          "hw": 12.0,
+          "qimages": 4.1,
+          "eval": 73.7,
+          "combine": 8.3,
+          "rank": 35.6
+        },
+        "time": 134.8,
+        "lorentz_singlet": true,
+        "mu": [
+          2,
+          2,
+          4,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "source_path": "usp/Sp_r3_Y7_seed1_ml0.json",
+      "source_sha256": "a260c57c2749fb46ffed91274023a187a99790402703466a17805146129d10f5",
+      "imported_record": {
+        "N": 3,
+        "group": "Sp",
+        "sec": [
+          2,
+          2,
+          12,
+          6,
+          6
+        ],
+        "Y": 7,
+        "maxlen": null,
+        "m": 476,
+        "m_d": {
+          "4": 476
+        },
+        "words": 4650,
+        "words_up": 4172,
+        "rank_C_d": {
+          "4": 476
+        },
+        "check": true,
+        "r_up": 267,
+        "ncols": 510,
+        "timing": {
+          "enumerate": 0.1,
+          "hw": 0.1,
+          "qimages": 0.2,
+          "eval": 3.5,
+          "combine": 0.1,
+          "rank": 0.3
+        },
+        "time": 4.3,
+        "lorentz_singlet": true,
+        "mu": [
+          3,
+          3,
+          3,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "source_path": "usp/Sp_r3_Y8_seed1_ml0.json",
+      "source_sha256": "1e45e28ac3a4e669578e041bd98584d22d8dfb8cf68221f13cbf7b7e90606d60",
+      "imported_record": {
+        "N": 3,
+        "group": "Sp",
+        "sec": [
+          1,
+          1,
+          12,
+          6,
+          6
+        ],
+        "Y": 8,
+        "maxlen": null,
+        "m": 249,
+        "m_d": {
+          "5": 249
+        },
+        "words": 2642,
+        "words_up": 4650,
+        "rank_C_d": {
+          "5": 249
+        },
+        "check": true,
+        "r_up": 209,
+        "ncols": 294,
+        "timing": {
+          "enumerate": 0.1,
+          "hw": 0.3,
+          "qimages": 0.2,
+          "eval": 1.8,
+          "combine": 0.0,
+          "rank": 0.1
+        },
+        "time": 2.6,
+        "lorentz_singlet": true,
+        "mu": [
+          3,
+          3,
+          3,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "source_path": "usp/Sp_exact_haar_1Y9_1Y10_2Y8_2Y9_3Y7_3Y8.json",
+      "source_sha256": "66a078ca0b1cab70b6c32539f01241535dadb9ed6a5fd95e83ade7832b3f12a5",
+      "imported_record": [
+        {
+          "group": "Sp",
+          "rank": 3,
+          "rung": 1,
+          "Y": 9,
+          "sec": [
+            2,
+            2,
+            12,
+            6,
+            6
+          ],
+          "mu": [
+            1,
+            1,
+            5,
+            2,
+            2
+          ],
+          "m": 7294,
+          "m_d": {
+            "4": 2218,
+            "2": 4434,
+            "0": 642
+          },
+          "formal_trace_word_bound": 207973,
+          "prime": 2013265921,
+          "grid_size": 32,
+          "maximum_exponent_bound": 26,
+          "profiles": 27,
+          "arithmetic": "integer modular Weyl torus sum; unique reconstruction below formal trace bound"
+        },
+        {
+          "group": "Sp",
+          "rank": 3,
+          "rung": 1,
+          "Y": 10,
+          "sec": [
+            1,
+            1,
+            12,
+            6,
+            6
+          ],
+          "mu": [
+            1,
+            1,
+            5,
+            2,
+            2
+          ],
+          "m": 3610,
+          "m_d": {
+            "3": 2221,
+            "1": 1389
+          },
+          "formal_trace_word_bound": 137791,
+          "prime": 2013265921,
+          "grid_size": 32,
+          "maximum_exponent_bound": 26,
+          "profiles": 12,
+          "arithmetic": "integer modular Weyl torus sum; unique reconstruction below formal trace bound"
+        },
+        {
+          "group": "Sp",
+          "rank": 3,
+          "rung": 2,
+          "Y": 8,
+          "sec": [
+            2,
+            2,
+            12,
+            6,
+            6
+          ],
+          "mu": [
+            2,
+            2,
+            4,
+            1,
+            1
+          ],
+          "m": 4678,
+          "m_d": {
+            "6": 167,
+            "4": 2342,
+            "2": 2169
+          },
+          "formal_trace_word_bound": 98631,
+          "prime": 2013265921,
+          "grid_size": 32,
+          "maximum_exponent_bound": 26,
+          "profiles": 22,
+          "arithmetic": "integer modular Weyl torus sum; unique reconstruction below formal trace bound"
+        },
+        {
+          "group": "Sp",
+          "rank": 3,
+          "rung": 2,
+          "Y": 9,
+          "sec": [
+            1,
+            1,
+            12,
+            6,
+            6
+          ],
+          "mu": [
+            2,
+            2,
+            4,
+            1,
+            1
+          ],
+          "m": 2412,
+          "m_d": {
+            "5": 671,
+            "3": 1741
+          },
+          "formal_trace_word_bound": 60324,
+          "prime": 2013265921,
+          "grid_size": 32,
+          "maximum_exponent_bound": 26,
+          "profiles": 10,
+          "arithmetic": "integer modular Weyl torus sum; unique reconstruction below formal trace bound"
+        },
+        {
+          "group": "Sp",
+          "rank": 3,
+          "rung": 3,
+          "Y": 7,
+          "sec": [
+            2,
+            2,
+            12,
+            6,
+            6
+          ],
+          "mu": [
+            3,
+            3,
+            3,
+            0,
+            0
+          ],
+          "m": 476,
+          "m_d": {
+            "4": 476
+          },
+          "formal_trace_word_bound": 4650,
+          "prime": 2013265921,
+          "grid_size": 32,
+          "maximum_exponent_bound": 26,
+          "profiles": 9,
+          "arithmetic": "integer modular Weyl torus sum; unique reconstruction below formal trace bound"
+        },
+        {
+          "group": "Sp",
+          "rank": 3,
+          "rung": 3,
+          "Y": 8,
+          "sec": [
+            1,
+            1,
+            12,
+            6,
+            6
+          ],
+          "mu": [
+            3,
+            3,
+            3,
+            0,
+            0
+          ],
+          "m": 249,
+          "m_d": {
+            "5": 249
+          },
+          "formal_trace_word_bound": 2642,
+          "prime": 2013265921,
+          "grid_size": 32,
+          "maximum_exponent_bound": 26,
+          "profiles": 4,
+          "arithmetic": "integer modular Weyl torus sum; unique reconstruction below formal trace bound"
+        }
+      ]
+    }
+  ]
+}

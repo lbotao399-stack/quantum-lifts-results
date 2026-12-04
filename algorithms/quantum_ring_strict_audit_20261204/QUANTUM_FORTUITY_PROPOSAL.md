@@ -4,6 +4,8 @@ Date: 2026-12-04, Asia/Shanghai.
 
 **Status:** a proposed quantum extension of the classical product-based classification. Equivalence to fortuity defined by a quantum rank covering is not proved. This document supplies mathematical definitions and conditional implications; it supplies neither a new SO/Sp census nor a new research-score claim. The relevant open programme gates are L-F05 and L-F06.
 
+**Completion follow-up:** [the complete freedom and fixing study](../quantum_completion_freedom_20261204/README.md) distinguishes a specified quantum class from its classical label. It proves that the j24 lower class has exactly 129 independent completion parameters in the declared native homogeneous highest-weight sector, and that all 129 directions are actual protected products. Its generic quantum-monotone verdict is therefore independent of that entire completion fibre. This does not assert completion-independent classification for arbitrary classical classes or unrestricted physical finite renormalizations.
+
 ## 1. Conventions and fixed input
 
 Use the manuscript's differential $Q_0$, loop terms $Q_r$, full differential $\mathbf Q$, formal parameter $\hbar$, and marked product $\star$, with their existing normalizations. Brackets mean cohomology for the differential shown. A regular expression has nonnegative powers of $\hbar$; a Laurent expression allows finitely many negative powers. An $\hbar$-torsion cohomology class is annihilated by some positive power of $\hbar$.
