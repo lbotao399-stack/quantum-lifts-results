@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Intrinsic physical diagnostic — 2026-12-04 — 56/100
+
+- Accepted unchanged **L-G01 (+1)**. The sole score is **55+1=56**, with **28/67** gates and11 post-merger scientific points. Weights, dependencies, all90 source tests and the immutable policy are unchanged.
+- [Scientific packet and independent review](https://github.com/lbotao399-stack/quantum-lifts-results/commit/1da5e01ef388ce83d764e129f1f2ace0d72a8568) define the observable directly by separated protected scalar insertions on complete exact physical Q-cohomology. Ward descent precedes the radial metric; all mixing and native normalization are retained.
+- The independent physical Wick and radial/tensor controls agree on `G=[[46080,1920],[1920,6800]]` and `G_product=[[5160960,215040],[215040,277760]]`, with exact eigenvalues40,112. All720 pairings and36 flavour entries are checked. No target spectrum or statistical result is inferred.
+- Supporting reconstruction independently proves the universal Sp4 incoming source is acyclic: `9521-3767-5754=0`. Its finite-colour identity obligation remains open at this checkpoint. The F4 recovery preserves all312 colour coefficients, passes368 independent coordinate checks and16 source/action comparisons, reproduces after interruption, and rejects a corrupt checkpoint. These supporting calculations earn zero new points.
+
 ## New primitive Sp4 seed — 2026-12-04 — 55/100
 
 - Accepted **F-C04 (+1)** under all unchanged conditions. The sole score is **54 + 1 = 55**, with **27/67** gates met and **10** post-merger scientific points. Exact track arithmetic: **13 + 11 + 10 + 9 + 10 + 2 + 0 = 55**. The requested target is reached.

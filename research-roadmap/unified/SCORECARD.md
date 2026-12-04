@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**55/100**; raw earned points **55/100**; **27/67** gates met.
+**56/100**; raw earned points **56/100**; **28/67** gates met.
 
 Rubric 1.0 · 2026-12-04 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **10**. Net official change from the fixed baseline: **+10**.
+New scientific gate points after the merger: **11**. Net official change from the fixed baseline: **+11**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -20,8 +20,8 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | D · Physical understanding and prediction / 物理 | 9 | 13 |
 | E · Perturbative lifts / 微扰提升 | 10 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
-| G · Physical chaos programme / 混沌 | 0 | 6 |
-| **Total** | **55** | **100** |
+| G · Physical chaos programme / 混沌 | 1 | 6 |
+| **Total** | **56** | **100** |
 
 ## High-score thresholds
 
@@ -96,7 +96,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-E06](MILESTONES.md#l-e06) | A second method independently checks the instanton decision | 0 / 1 | open |
 | [L-E07](MILESTONES.md#l-e07) | The complete charge-one matrix is known in the instanton window | 0 / 1 | open |
 | [L-E08](MILESTONES.md#l-e08) | Higher instanton orders are controlled by a theorem | 0 / 1 | open |
-| [L-G01](MILESTONES.md#l-g01) | A permitted physical chaos diagnostic is defined | 0 / 1 | open |
+| [L-G01](MILESTONES.md#l-g01) | A permitted physical chaos diagnostic is defined | 1 / 1 | met |
 | [L-G02](MILESTONES.md#l-g02) | The chaos-analysis pipeline passes matched controls | 0 / 1 | open |
 | [L-G03](MILESTONES.md#l-g03) | Two physical probes are fully computed on usable survivor blocks | 0 / 1 | open |
 | [L-G04](MILESTONES.md#l-g04) | A finite-block chaos test has reproducible statistical conclusions | 0 / 1 | open |
@@ -118,6 +118,5 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | L-D04 | None | Generate the exact second-source inventory before testing further special ansatzes. |
 | L-C04 | None | Rebuild the 3720-cochain basis and test frame injectivity before solving the residual quotient. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
-| L-G01 | None | Derive an admissible correlator-based diagnostic; if its assumptions fail, expose the obstruction and revise the question explicitly. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).

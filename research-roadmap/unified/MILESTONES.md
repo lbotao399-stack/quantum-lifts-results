@@ -2278,13 +2278,13 @@ Maximum: **6 points**.
 
 ### L-G01
 
-**A permitted physical chaos diagnostic is defined — 1 points — open**
+**A permitted physical chaos diagnostic is defined — 1 points — met**
 
 **Scored prerequisites:** F-D01, F-D02.
 
-**Assessment:** No public observable specification was found. The degenerate BPS Hamiltonian and an arbitrary coefficient matrix do not supply it.
+**Assessment:** The intrinsic physical product-amplitude endomorphism satisfies all unchanged definition conditions: exact separated Ward descent, full physical mixing, charge preservation, Hermiticity, fixed normalization, physical simplicity and prospectively registered hypotheses. Independent Wick and radial/tensor controls agree exactly. No exact target dimension or target spectrum is inferred from the69-state leading block.
 
-**Next calculation:** Derive an admissible correlator-based diagnostic; if its assumptions fail, expose the obstruction and revise the question explicitly.
+**Next calculation:** Calibrate the frozen statistical and numerical controls under L-G02, then construct the complete exact physical target blocks before any spectrum claim.
 
 #### Source test L-G01
 
@@ -2304,7 +2304,7 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md).
+**Pinned evidence:** [physical_diagnostic_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/README.md); [physical_diagnostic_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md).
 
 ### L-G02
 
