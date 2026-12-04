@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "gate": "L-G01",
+  "decision": "accept_definition_only",
+  "exit_code": 0,
+  "independent_review": "INDEPENDENT_REVIEW.md",
+  "checks": {
+    "wick_and_independent_radial_agree": true,
+    "exact_eigenvalues": [
+      40,
+      112
+    ],
+    "independent_pairings": 720,
+    "flavour_tensor_entries": 36,
+    "full_mixing_and_metric_controls": true
+  },
+  "target_spectrum_computed": false,
+  "limitations": [
+    "The exact USp4 block dimension and spectrum are uncomputed.",
+    "No statistical or subsequent chaos gate is accepted."
+  ]
+}
