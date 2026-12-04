@@ -1,0 +1,18 @@
+{
+  "schema": "sp4-parent-incoming-channel-v1",
+  "date": "2026-12-04",
+  "status": "registered_before_native_map_construction",
+  "purpose": "Decide the unique possible incoming page for the published Sp4 parent; no promised outcome or new-discovery claim.",
+  "parent": {"dotted_first_weight": [1, 1, 7, 2, 2], "length": 11},
+  "incoming_source": {"dotted_first_weight": [0, 0, 8, 3, 3], "length": 11},
+  "adjacent_lengths": [10, 11, 12],
+  "character_dimensions_observed_before_registration": {"10": {"0": 110, "2": 2244, "4": 2669}, "11": {"1": 2176, "3": 7213}, "12": {"0": 739, "2": 8416}},
+  "method": "Regenerate complete highest-weight trace cochains and literal Q0. A combined evaluation matrix retains every fermion-degree component of each image. Nonzero modular minors prove rational rank lower bounds. Exact nilpotence and the independent character dimension prove acyclicity only if both rank bounds sum to 9389; otherwise report the unresolved quotient.",
+  "forbidden_shortcuts": ["Do not add ranks of separately projected fermion-degree matrices", "Do not assume finite field kernels are rational identities", "Do not infer parent quantum closure from classical odd transport"],
+  "prime": 1000003,
+  "seed": 202612041901,
+  "max_process_cpu_seconds_per_stage": 900,
+  "max_address_space_bytes": 8589934592,
+  "checkpoints": "Atomic source-length and evaluation-chunk checkpoints, with source/input hashes checked on restart. Capped attempts remain recorded.",
+  "score_points_claimed": 0
+}
