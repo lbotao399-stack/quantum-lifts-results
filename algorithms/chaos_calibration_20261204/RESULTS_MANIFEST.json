@@ -1,0 +1,82 @@
+{
+  "schema": "matched-calibration-execution-manifest-v1",
+  "registration_commit": "d3ebe5f92d9f894bef66c04be552cb4787c9cba7",
+  "registered_run_py_sha256": "4b22403048aba4129f05a19a644962756ce5be0a19133927d027d8c2d1b3d0bc",
+  "exit_code": 0,
+  "calibration_passed": true,
+  "target_spectrum_computed": false,
+  "independent_review": "Accepted by independent f4_completion agent after full input/eigensystem regeneration and separate exact statistics replay; see INDEPENDENT_REVIEW.md.",
+  "raw_outputs": [
+    {
+      "original_path": "RESULTS.json",
+      "original_bytes": 4763483,
+      "original_sha256": "65ebaf5ec977853c5e1dace3cb2669bda2e11f562eb0a650857d5eb7347aef6d",
+      "archive_path": "results/RESULTS.json.gz",
+      "archive_bytes": 1057166,
+      "archive_sha256": "2874af5d97a27463402aeac019f3e4723f5d38781141cbc86ef55b4c2ab9ca73"
+    },
+    {
+      "original_path": "current_attempt.json",
+      "original_bytes": 12595,
+      "original_sha256": "996bbfacbfc3b942de004ff41db202d1fc7ecfa526597de1a6f9969265e4b868",
+      "archive_path": "results/current_attempt.json.gz",
+      "archive_bytes": 2743,
+      "archive_sha256": "4a90a423d1152f67876dee5b47cfe58b946187cfe1b9d33bb14ce48eadc0cfa3"
+    },
+    {
+      "original_path": "independent-numerical-review-initial.json",
+      "original_bytes": 3854,
+      "original_sha256": "baf2bd794bc93b88cd3828a3359897b242648d2a5b3d8ffb4c30e9e70d778282",
+      "archive_path": "results/independent-numerical-review-initial.json.gz",
+      "archive_bytes": 1069,
+      "archive_sha256": "f725b23a1e5e6b5b9a17992a7cf8a2aad4d4b4bfd1ab726b624b7469d2e23a13"
+    },
+    {
+      "original_path": "independent-numerical-review.json",
+      "original_bytes": 3939,
+      "original_sha256": "971bd56a6d589bf86c15f5400fed5316f1f7fed776773c94d8e913c2e740e043",
+      "archive_path": "results/independent-numerical-review.json.gz",
+      "archive_bytes": 1117,
+      "archive_sha256": "ee52bcd65b1a2583b5e33a3a376b8da31916267173fbddf24ff6a56b45a879a7"
+    },
+    {
+      "original_path": "independent-statistics-review.json",
+      "original_bytes": 436,
+      "original_sha256": "4fb9b348a26384a7e9bb4d601ded924bd7804540e8bc4d6d1ed62f76ff861ed2",
+      "archive_path": "results/independent-statistics-review.json.gz",
+      "archive_bytes": 274,
+      "archive_sha256": "da70cb66fb6b5a0bb66d3317db5ffad3de12b7ec3f372da548933fa458fe45f2"
+    },
+    {
+      "original_path": "independent.json",
+      "original_bytes": 436,
+      "original_sha256": "4fb9b348a26384a7e9bb4d601ded924bd7804540e8bc4d6d1ed62f76ff861ed2",
+      "archive_path": "results/independent.json.gz",
+      "archive_bytes": 274,
+      "archive_sha256": "da70cb66fb6b5a0bb66d3317db5ffad3de12b7ec3f372da548933fa458fe45f2"
+    },
+    {
+      "original_path": "progress.json",
+      "original_bytes": 456,
+      "original_sha256": "24c5b5d1cecb578a357d18600ce992fa48f5490b697b6192d42ae512294e593d",
+      "archive_path": "results/progress.json.gz",
+      "archive_bytes": 303,
+      "archive_sha256": "11ab6924947b7ae75fd447ff3c1f5a241965614ae4608064ee7489cd044df556"
+    },
+    {
+      "original_path": "records.jsonl",
+      "original_bytes": 2593776,
+      "original_sha256": "4ce9daae1cd7e6257ce4ee68de3f0b470ff93a7e16baa47e3e26d4a7ea7f5707",
+      "archive_path": "results/records.jsonl.gz",
+      "archive_bytes": 999269,
+      "archive_sha256": "bdc0b394cb4176242f628f351fe3296192cefb6223b93b0db81aac574915593e"
+    }
+  ],
+  "original_artifact_bytes": 7378975,
+  "compressed_artifact_bytes": 2062215,
+  "independent_verifier": {
+    "path": "independent_numeric_review.py",
+    "sha256": "df72dcb42ba8a757c440b1c518aa2cd769f8de14ab17f90c00f018720d4b41ad"
+  },
+  "restore": "python -B algorithms/chaos_calibration_20261204/restore_outputs.py --out EMPTY_DIRECTORY"
+}
