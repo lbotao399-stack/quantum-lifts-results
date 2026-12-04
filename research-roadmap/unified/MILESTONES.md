@@ -997,13 +997,13 @@ Maximum: **17 points**.
 
 ### F-C04
 
-**One new primitive fortuitous seed — 1 points — open**
+**One new primitive fortuitous seed — 1 points — met**
 
 **Scored prerequisites:** F-A02, F-C02.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** Accepted exactly one new classical primitive Sp4 seed at (7,2,2;1,1), Y=11, j=28. Complete native closure, non-exactness and fortuity, exact parent return 72, the full joint product/descendant/old-family quotient, singleton-domain construction, frozen public novelty and independent decisive verification all pass. The complete predecessor saturations are 8+1=9 and 10+3=13. No test or normalization changed.
 
-**Next calculation:** Search a declared new full-jet sector with the complete known-family and proper-product quotient retained.
+**Next calculation:** Retain the full native and primitive certificates. Any extension of the rank domain or quantum-lift decision requires its own complete calculation and separate gate.
 
 #### Source test F-C04
 
@@ -1023,6 +1023,8 @@ Maximum: **17 points**.
 **Original protocols:** novelty, certificates.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [sp4_primitive_seed_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/PRIMITIVE_CERTIFICATE.json); [sp4_primitive_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md).
 
 ### F-C05
 
