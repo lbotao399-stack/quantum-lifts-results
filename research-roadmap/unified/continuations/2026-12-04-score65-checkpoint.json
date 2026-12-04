@@ -56,6 +56,17 @@
         "producer_peak_rss_bytes": 175562752,
         "independent_review": "algorithms/f4_native_checkpoint_20261204/hessian/INDEPENDENT_REVIEW.md",
         "frozen_reporting_erratum": "312*311/2=48516 distinct off-diagonal pairs plus312 diagonals; the producer checked all97344 ordered skew entries."
+      },
+      "split_trace_result": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/hessian/split_trace",
+        "proof": "Exact exterior outer product of the two partial native gradients, including all even spectator factors.",
+        "complete_entry_comparisons": 389376,
+        "literal_scalar_controls": 256,
+        "fresh_reviewer_controls": 24,
+        "scientific_sha256": "026030cd3395cd7fb7decb3627bcd851ea1287eacd5ee3b78fb41b9a29c0614d",
+        "producer_cpu_seconds": "68.492448787",
+        "producer_peak_rss_bytes": 46444544,
+        "score_points": 0
       }
     }
   ],
@@ -81,6 +92,10 @@
     {
       "commit": "4720a05cf8c3667c46370c978bfb5eb3dac8524c",
       "result": "Complete F4 third-jet recipe source/action oracle, independent replay and review; no score change."
+    },
+    {
+      "commit": "6d28d540af23c7993c0b3379194adf7496de044b",
+      "result": "Complete native F4 exterior matrices, literal controls, independent review and explicit reporting erratum; no score change."
     }
   ]
 }

@@ -1,5 +1,11 @@
 # Roadmap history
 
+## Exact separated odd-trace contraction — 2026-12-04 — no score change
+
+- The [native exterior outer-product algorithm](../algorithms/f4_native_checkpoint_20261204/hessian/split_trace/README.md) evaluates two odd jets in distinct trace factors, with any number of even spectators. Its termwise integer proof preserves every Taylor division, sign and native colour coefficient.
+- Four complete matrices supply **389376** exact entry comparisons: two against frozen full matrices and two against freshly reconstructed complete row implementations. All **256** original literal scalar checks and **24** fresh independent review checks pass. The deliberate restart completes at **68.492448787 CPU seconds**, **46444544 bytes peak RSS**.
+- Measured contraction phases are retained as implementation controls only. No complete production speed ratio, invariant-basis completeness or score gate is claimed. The score remains **57/100**.
+
 ## Complete native F4 exterior-matrix checkpoint — 2026-12-04 — no score change
 
 - The [two-second-jet recipe oracle](../algorithms/f4_native_checkpoint_20261204/hessian/README.md) retains all six Taylor pairs and all 52 native colour coordinates in each odd input. Four complete `312*312` matrices contain **389376** coefficients; all agree with the separate row implementation. The complete native actions contain **1248** coefficients.
