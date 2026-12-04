@@ -92,8 +92,18 @@
         "native_basis_complete": false,
         "producer_CPU_cap_seconds": 1800,
         "independent_replay_CPU_cap_seconds": 1200,
-        "status": "bounded_execution_in_progress",
-        "scope": "Finite candidate lower bound until a character-sized native minor is independently certified; trace spanning is not assumed."
+        "status": "primary_stopped_at_registered_cap_separate_native_verification_pending",
+        "scope": "Finite candidate lower bound until a character-sized native minor is independently certified; trace spanning is not assumed.",
+        "attempted_candidates": 4605,
+        "unattempted_candidates": 385,
+        "sampled_frame_rank": 543,
+        "retained_gradient_coordinates": 4789200,
+        "primary_CPU_seconds": "1775.4898193769998",
+        "primary_peak_RSS_bytes": 440987648,
+        "primary_scientific_sha256": "ceec18ffafe10008f8f695ee0f4139736a03506a0f94e569da91091cdec0bd6a",
+        "primary_archive_files": 513,
+        "primary_archive_sha256": "0f1623d2fe801420de6faad0bdd622363da873e43940a0fc7ff65f1ca7d5df85",
+        "complete_independent_native543_replay": false
       },
       "full_adjoint_input": {
         "directory": "algorithms/f4_native_checkpoint_20261204/adjoint_native",
@@ -105,6 +115,13 @@
         "invariant_form_checks": 140608,
         "scientific_sha256": "6f4239cfd07749013640aa0281d5f2fee55060cc06df8dae31dbef8aac07b544",
         "candidate_bank_evaluated": false,
+        "score_points": 0
+      },
+      "literal_cubic_handoff": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/albert_bank",
+        "recipes": 4096,
+        "finite_colour_evaluations": 0,
+        "production_registered": false,
         "score_points": 0
       }
     }
@@ -159,6 +176,10 @@
     {
       "commit": "f1370abd7261494712a4f592463cc36b13bfb70f",
       "result": "Full native52 adjoint F4 representation in unchangedbasis; allnative26andadjointbracketentries independentlychecked; no scorechange."
+    },
+    {
+      "commit": "55340f45e29ff6af5198796337e19b5f2efb19a6",
+      "result": "CompleteSp4incomingvanishing,311rationalbasis andformalallordersurvival withindependentfinalreview; scoreunchanged."
     }
   ],
   "observed_parallel_commits": [

@@ -1,5 +1,12 @@
 # Roadmap history
 
+## F4 terminal primary rank543 checkpoint — 2026-12-04 — no score change
+
+- The bounded primary trial retains4605 of4990 candidates and all4789200 native derivative coordinates. The exact sampled matrix has rank543, with589698 independently checked inverse-product entries and every sampled row reconstructed from the selected basis. The385 unattempted candidates and incomplete704 target remain explicit.
+- Complete source, data, controls and restart history are preserved as513 logical files/33508205 raw bytes in14 authenticated archive parts. The producer uses1775.4898193769998 CPU seconds and440987648 bytes peak RSS. Exact binary64 accounting-order correction and the original failed checker are preserved; its missing CPU is conservatively charged by its full600-second hard limit in later verification.
+- Separate native-coordinate verification is published independently from this sampled-matrix checkpoint. No full independent543-native-basis claim or unchanged L-C04 completion is inferred here.
+- The permitted full-cubic handoff defines4096 fresh literal graph recipes with zero finite-colour evaluations. Full invariance checks cover913952 cubic and35152 metric coordinates; four complete free-word differential identities pass. No historical colour projector or rescaling is used. This is future candidate input, with zero new points.
+
 ## Complete Sp4 incoming vanishing and formal survival — 2026-12-04 — no score change
 
 - The full195-row independent replay passes:4614471 native source coordinates and3941062 native image coordinates are reconstructed modulo1000003; all78000 functional values match. The order195 determinant is919103. The independently verified boundary minor has order116 and determinant877617.
