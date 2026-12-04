@@ -1,0 +1,31 @@
+{
+  "schema": "sp4-native-replay-worker-process-receipt-v1",
+  "partition": 1,
+  "stage": 1,
+  "argv": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "/workspace/scratch/2fea0a6406f5/quantum-lifts-results/algorithms/sp4_quantum_checkpoint_20261204/partition_replay/worker.py",
+    "--partition",
+    "1",
+    "--soft-cpu",
+    "500"
+  ],
+  "exit_code": 0,
+  "worker_sha256": "dc58afbef2ba0885677387396240d156cf3dbe7f714f5ffa7731f897bebd2b5d",
+  "launcher_sha256": "77ee2d05e0d931d0d6f793f661c305c2e5e3309271ee95c4ea8b9fffbce5dd34",
+  "partition_plan_sha256": "aa45d47967e2d05b383eb73f31d8e0f7de090c66e0f21765769342506622602a",
+  "checkpoint_before_sha256": null,
+  "checkpoint_after_sha256": "1a895220fde1858be01801b3d034b0b47bf51d1984137f45da6cb0a74374da09",
+  "combined_stdout_stderr": "partition-1-stage-01.txt",
+  "transcript_sha256": "0bfac0f8696f20c98c2a0584938479909b76fff923ccac1d9bf5b06c551c028a",
+  "wall_ns": 724573731715,
+  "child_user_seconds": 533.995148,
+  "child_system_seconds": 2.410378,
+  "child_peak_RSS_KiB": 413904,
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "scientific_result_location": "part-1.json",
+  "resource_scope": "One fresh launcher has exactly one child worker. The worker checkpoint reports its native-replay stage CPU time separately; this process receipt includes imports and process startup."
+}

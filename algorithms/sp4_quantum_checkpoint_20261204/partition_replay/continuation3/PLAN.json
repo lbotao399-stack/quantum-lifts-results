@@ -1,0 +1,95 @@
+{
+  "schema": "sp4-three-worker-uncomputed-tail-continuation-plan-v1",
+  "date": "2026-12-04",
+  "source_sha256": "ab8de404a3630dd73018ce59cc57d170f1fa78cd34b5f5e11325bd1699b68938",
+  "normalized_verifier_sha256": "a6b61581ec0049e427c97a3009a33abe8ae93ffa7e9d54fa73a783b891e88622",
+  "normalized_plan_sha256": "c1dbcb0a67612fd02cf253f96e7e43211522659ffc48b3ddfaf50dd508b22390",
+  "original_partition_plan_sha256": "aa45d47967e2d05b383eb73f31d8e0f7de090c66e0f21765769342506622602a",
+  "worker_sha256": "94acd6872db39cb6665d3bd5e8c58db7ab522bb66a6534f1288d0094d3420334",
+  "joiner_sha256": "b296c857593130838d11151d4e55ee92766c602bc45fe3ba78875994c46309dc",
+  "resource_launcher_sha256": "36ab7cef20f41e04decc51f427b6feaecee070abbae5301859b98d47900e843c",
+  "adopted_prefix": {
+    "file": "prefix.json",
+    "sha256": "8daaacfe4b95b0fd5c85b300012168a237f5e294d6e7b8764b0fa6f064076d92",
+    "start": 0,
+    "stop": 49
+  },
+  "retained_original_job": {
+    "id": 0,
+    "start": 49,
+    "stop": 122,
+    "file": "part-0.json",
+    "preferred_cpu": 6
+  },
+  "adopted_original_partition_1_prefix": {
+    "file": "checkpoint-part1-stage01.json",
+    "sha256": "1a895220fde1858be01801b3d034b0b47bf51d1984137f45da6cb0a74374da09",
+    "start": 122,
+    "stop": 145,
+    "original_plan_declared_range": [
+      122,
+      195
+    ],
+    "original_completion": false,
+    "adoption": "Explicit byte-identical adoption of the clean 23-row first stage. Those rows remain attributed to the original worker and plan; no new worker replays them."
+  },
+  "jobs": [
+    {
+      "id": 0,
+      "start": 145,
+      "stop": 170,
+      "preferred_cpu": 7,
+      "output": "part-0.json"
+    },
+    {
+      "id": 1,
+      "start": 170,
+      "stop": 195,
+      "preferred_cpu": 8,
+      "output": "part-1.json"
+    }
+  ],
+  "execution": {
+    "maximum_concurrent_native_replay_workers": 3,
+    "new_workers": 2,
+    "retained_original_workers": 1,
+    "CPUs_per_worker": 1,
+    "soft_CPU_seconds_per_stage": 500,
+    "hard_CPU_seconds": 600,
+    "address_space_bytes_per_worker": 3221225472
+  },
+  "acceptance": {
+    "rank_lower_bound": 195,
+    "original_construction_goal": 196,
+    "original_goal_achieved": false,
+    "requires_all_native_rows": 195,
+    "requires_all_values_per_row": 400,
+    "requires_exact_gap_free_coverage": [
+      [
+        0,
+        49
+      ],
+      [
+        49,
+        122
+      ],
+      [
+        122,
+        145
+      ],
+      [
+        145,
+        170
+      ],
+      [
+        170,
+        195
+      ]
+    ],
+    "requires_independent_stdlib_determinant": 919103
+  },
+  "scientific_change": "None. The original source, 195 selected recipes, every native coefficient and all 400 functionals are unchanged. The new worker differs from the frozen original worker only in packet-directory depth; the completed original partition-1 prefix is adopted explicitly, and only its uncomputed 50-row tail is split.",
+  "final_output": "../../independent-extended-partitioned.json",
+  "phase_file_paths_relative_to": "partition_replay",
+  "resource_accounting": "Completed native stages are counted exactly once; overlapping wall times are not summed. Report individual-process peak RSS, not an inferred aggregate peak."
+}

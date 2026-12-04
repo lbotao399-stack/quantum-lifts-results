@@ -1,0 +1,53 @@
+{
+  "schema": "sp4-disjoint-independent-replay-plan-v1",
+  "date": "2026-12-04",
+  "source_file": "../extended-rank.json",
+  "source_sha256": "ab8de404a3630dd73018ce59cc57d170f1fa78cd34b5f5e11325bd1699b68938",
+  "normalized_verifier_sha256": "a6b61581ec0049e427c97a3009a33abe8ae93ffa7e9d54fa73a783b891e88622",
+  "normalized_plan_sha256": "c1dbcb0a67612fd02cf253f96e7e43211522659ffc48b3ddfaf50dd508b22390",
+  "worker_sha256": "dc58afbef2ba0885677387396240d156cf3dbe7f714f5ffa7731f897bebd2b5d",
+  "joiner_sha256": "3cdd6de030ac590c6223c63099bb41cfdb054d396e85e785e3986401f508ad7c",
+  "adopted_prefix": {
+    "file": "prefix.json",
+    "sha256": "8daaacfe4b95b0fd5c85b300012168a237f5e294d6e7b8764b0fa6f064076d92",
+    "start": 0,
+    "stop": 49,
+    "original_file": "../independent-extended-normalized.json",
+    "adoption": "Explicit reuse of the byte-identical completed 49-row normalized-verifier stage. No row is relabelled as having been reconstructed by the new worker."
+  },
+  "jobs": [
+    {
+      "id": 0,
+      "start": 49,
+      "stop": 122,
+      "preferred_cpu": 6,
+      "output": "part-0.json"
+    },
+    {
+      "id": 1,
+      "start": 122,
+      "stop": 195,
+      "preferred_cpu": 7,
+      "output": "part-1.json"
+    }
+  ],
+  "execution": {
+    "maximum_concurrent_workers": 2,
+    "CPUs_per_worker": 1,
+    "soft_CPU_seconds_per_stage": 500,
+    "hard_CPU_seconds_per_stage": 600,
+    "address_space_bytes_per_worker": 3221225472
+  },
+  "acceptance": {
+    "rank_lower_bound": 195,
+    "original_construction_goal": 196,
+    "original_goal_achieved": false,
+    "requires_all_native_rows": 195,
+    "requires_all_values_per_row": 400,
+    "requires_exact_gap_free_coverage": true,
+    "requires_independent_stdlib_determinant": 919103
+  },
+  "scientific_change": "None. Only the remaining row indices are scheduled in two disjoint workers. Complete native arithmetic, exact Cartan normalization, all 400 functionals and the selected 195-row minor are unchanged.",
+  "resource_accounting": "Sum per-process CPU; keep phase wall times separate because they overlap. Report maximum per-process RSS, not an inferred aggregate peak.",
+  "resource_launcher_sha256": "77ee2d05e0d931d0d6f793f661c305c2e5e3309271ee95c4ea8b9fffbce5dd34"
+}

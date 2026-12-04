@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Complete Sp4 incoming vanishing and formal survival — 2026-12-04 — no score change
+
+- The full195-row independent replay passes:4614471 native source coordinates and3941062 native image coordinates are reconstructed modulo1000003; all78000 functional values match. The order195 determinant is919103. The independently verified boundary minor has order116 and determinant877617.
+- The exact dimension311 yields116+195=311. The two families form an exported complete rational identity basis, the combined rank is exactly195, and the original196 search target is mathematically impossible for this class of functionals. The complete finite source has incoming3751, outgoing5638 and9389-3751-5638=0 cohomology. No exact nativeQ0 rank is inferred from the184 compressed-image rank.
+- The prior complete outgoing targets,13035-10491-2544=0 and1451-1198-227=26 with complete Cartan injectivity, give a closed completion through ordertwo with every homogeneous freedom retained. Native charges exclude all later outgoing and all higher incoming pages. Under the pinned manuscript hypotheses, the parent survives formally and after Laurent extension. Exact highest projection and restoration of the raw parent are addressed explicitly.
+- The adopted independent replay consumes2967.240926717 CPU seconds with429864KiB maximum individual-process RSS. All six bounded worker processes exit0; the separate49-row prefix and all earlier attempts retain their original receipts. No aggregate-memory, speedup, new Pro-budget discovery, quantum-product independence or physical protection claim is made. The unchanged score remains57/100.
+
 ## Complete native F4 adjoint input — 2026-12-04 — no score change
 
 - All52 adjoint matrices are derived over the rationals in the unchanged original52-generator order and normalization. There are1196 nonzero integral entries, common denominator1, and maximum absolute entry4. The native coordinate minor has determinant1.
