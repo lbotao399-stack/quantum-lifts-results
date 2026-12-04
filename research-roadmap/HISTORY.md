@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Explicit physical-product matching direction — 2026-12-05 — no score change
+
+- The [new exact calculation](../algorithms/quantum_product_20261205/PROOF.md) constructs `S^(p-2) det(Tr(gamma^I gamma^J))` at the same physical charges as the four existing SO7/8/9 pure-glueball targets. All819 Cartan monomials are retained; selected coefficients are-64,384,384,-3072. Native literal closure is separate from the adopted pagewise Cartan-image hypothesis for formal non-torsion.
+- All288 scalar Wick graphs and signed fermion pairings give raw canonical free norms160876800,55635600384,264278246400,34884728524800. Independent full-colour occupation expansion and bitmask exterior multiplication reproduce all norms and every Cartan term without producer imports.
+- A transported higher-order composite-coordinate change preserves nilpotence and Ward identities while leaving leading physical calibrations unchanged. Thus those calibrations alone do not fix the SO7 `S^2 star S^2` conversion coefficient along the displayed direction. The fixed physical MS prescription is not changed or computed.
+- The [scope amendment](../algorithms/quantum_product_20261205/SCOPE_AMENDMENT.md) explicitly narrows an aspirational protected-physical label: this packet proves a formal-native class and its raw free norm, not an interacting physical harmonic state or the full product bridge. L-F05 and the unchanged57/100 score remain open.
+
 ## Literal full-cubic F4 terminal extension — 2026-12-05 — no score change
 
 - The [first48 literal Albert cochains](../algorithms/f4_terminal_20261205/README.md) all add independent rows to the previous543-dimensional terminal frame: rank591, determinant6 modulo1009. The complete49920 derivatives and74880 left-second-jet source coefficients are preserved. The source maps to its terminal graph with coefficientone.
