@@ -1,0 +1,45 @@
+{
+  "status": "prospective_native_suspension_correction_before_parent_construction",
+  "registered_at_utc": "2026-12-04T00:00:01Z",
+  "registered_at_client_timezone": "2026-12-04T08:00:01+08:00",
+  "prior_transport_registration_commit": "48571ed47fe260869bb64fd2e13e8098553f4ed7",
+  "prior_registration_sha256": "01ef2de1ecf780464e60a2cb21195f0c77faf1f9f395f6c293c121c6cf88e8f0",
+  "principal_gate": "F-C04",
+  "parent_sector_unchanged": [
+    1,
+    1,
+    7,
+    2,
+    2
+  ],
+  "length_unchanged": 11,
+  "operator_order_unchanged": true,
+  "reason": "The first registered literal formulas omitted the native parity suspension. A candidate-free one-letter Q0 control rejected them before any parent representative or target return calculation. The corrected sign is forced by the native Q0 convention, not by a target answer.",
+  "honest_prior_failure": {
+    "input": [
+      0,
+      1,
+      [
+        2
+      ]
+    ],
+    "operator": "theta_2 partial_z_minus",
+    "graded_commutator_residual": "2 phi_2 phi_3 - 2 phi_3 phi_2",
+    "receipt": "algorithms/sp4_discovery_20261204/native-odd-operator-controls.json",
+    "receipt_sha256": "f899a96b91886f43216ebce2ef50147af538e9a2b431b94b46daa6594f8374c6"
+  },
+  "corrected_literal_rule": "Multiply every nonzero odd letter action in PARENT_TRANSPORT_REGISTER.json, in both forward and reverse directions, by (-1)^len(theta) of the input letter. Keep the same divided-Taylor coefficients, insertion/removal order, graded word signs, canonicalization, and unchanged trace normalization.",
+  "definition_code": "algorithms/sp4_discovery_20261204/super_transport.py",
+  "definition_code_sha256": "6f76d52abfec2205f47491ff0a75fab2a0aad4a537d2becf0844481fc817700a",
+  "completed_before_this_correction": {
+    "candidate_free_native_graded_commutation_controls": 1016,
+    "all_eight_operators": true,
+    "complete_checked_letter_domain": "0<=a,b<=3, all theta subsets of {0,1,2}, excluding the zero letter",
+    "parent_representative_constructed": false,
+    "parent_return_composition_calculated": false,
+    "parent_sector_dimension_calculated": false
+  },
+  "remaining_prospective_conditions": "Every exact parent-transport, return, complete proper-product, complete descendant and novelty requirement in the prior registration remains mandatory. No omitted condition is relaxed.",
+  "failure_semantics": "Any native-convention failure, zero return, incomplete native or primitive quotient, or old-family equivalence leaves F-C04 open; all failures are retained.",
+  "points_awarded": 0
+}
