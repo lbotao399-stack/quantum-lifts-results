@@ -16,7 +16,9 @@ import math
 from pathlib import Path
 import platform
 import resource
+import signal
 import subprocess
+import sys
 import time
 
 import numpy as np
@@ -24,6 +26,8 @@ import scipy
 import scipy.linalg
 
 from numeric_certificate import certify, ratio_interval, add_up, mul_up, up, common_commutant_certificate
+
+RUN_STARTED = False
 
 
 class Stream:
@@ -159,6 +163,7 @@ def exact_binomial(errors,n):
 
 
 def main():
+    global RUN_STARTED
     parser=argparse.ArgumentParser()
     parser.add_argument("--registration-sha",required=True)
     parser.add_argument("--out",type=Path,required=True)
@@ -167,8 +172,12 @@ def main():
     root=here.parents[1]
     assert not args.out.exists() or not list(args.out.iterdir()), "Output directory must be empty"
     args.out.mkdir(parents=True,exist_ok=True)
+    RUN_STARTED = True
     start_wall=time.monotonic_ns(); start_cpu=0
     resource.setrlimit(resource.RLIMIT_CPU,(120,121))
+    def cpu_limit(signum, frame):
+        raise RuntimeError("Registered CPU cap reached; completed records are preserved")
+    signal.signal(signal.SIGXCPU,cpu_limit)
     plan,hashes=registered_files(root,here,args.registration_sha)
     assert plan["matrix_dimension"]==128 and plan["independent_trials_per_reference"]==128
     physical_input=root/plan["protected_physical_benchmark"]["input"]
@@ -185,8 +194,18 @@ def main():
     for kind in ["wigner","poisson"]:
         for index,seed in enumerate(seeds[kind]):
             assert time.process_time_ns()-start_cpu < 115_000_000_000,"Prospective CPU budget exhausted"
+            attempt={"reference":kind,"index":index,
+                     "seed_sha256":hashlib.sha256(bytes.fromhex(seed)).hexdigest(),
+                     "stage":"input generation"}
+            progress["attempt"]=attempt.copy()
+            (args.out/"progress.json").write_text(json.dumps(progress,indent=2)+"\n")
+            (args.out/"current_attempt.json").write_text(json.dumps(attempt,indent=2)+"\n")
             matrix,digest,extra=generate(kind,seed,n)
+            attempt.update({"input_sha256":digest,"input_metadata":extra,"stage":"eigensystem"})
+            (args.out/"current_attempt.json").write_text(json.dumps(attempt,indent=2)+"\n")
             values,vectors=np.linalg.eigh(matrix)
+            attempt.update({"eigenvalues_hex":[float(v).hex() for v in values],"stage":"certification"})
+            (args.out/"current_attempt.json").write_text(json.dumps(attempt,indent=2)+"\n")
             proof=certify(matrix,values,vectors)
             assert proof["lower"][0] > 0,"Reference positivity was not certified"
             ratios=ratio_interval(proof)
@@ -211,7 +230,12 @@ def main():
                     "certificate":proof,"statistic":ratios,"input_metadata":extra,
                     "independent_solver_and_basis":secondary}
             records.append(record)
+            with (args.out/"records.jsonl").open("a") as checkpoint:
+                checkpoint.write(json.dumps(record,separators=(",",":"))+"\n")
+                checkpoint.flush()
+                os.fsync(checkpoint.fileno())
             progress["completed"]+=1
+            progress["attempt"]["stage"]="complete and flushed"
             progress["cpu_seconds"]=(time.process_time_ns()-start_cpu)/1_000_000_000
             (args.out/"progress.json").write_text(json.dumps(progress,indent=2)+"\n")
     tails={"false_positives":exact_binomial(errors["poisson"],128),
@@ -239,7 +263,7 @@ def main():
     result["independent_statistics_receipt"]=independent
     assert result["cpu_seconds"]<120
     payload=json.dumps(result,indent=2)+"\n"
-    assert len(payload.encode())<plan["resource_limits"]["artifact_bytes"]
+    assert sum(p.stat().st_size for p in args.out.iterdir() if p.is_file())+len(payload.encode())<plan["resource_limits"]["artifact_bytes"]
     (args.out/"RESULTS.json").write_text(payload)
     progress.update({"status":"complete","calibration_passed":result["calibration_passed"],
                      "cpu_seconds":result["cpu_seconds"],"results_sha256":hashlib.sha256(payload.encode()).hexdigest()})
@@ -249,4 +273,17 @@ def main():
 
 
 if __name__=="__main__":
-    main()
+    try:
+        main()
+    except BaseException as error:
+        if RUN_STARTED and "--out" in sys.argv:
+            output=Path(sys.argv[sys.argv.index("--out")+1])
+            if output.exists():
+                failure={"status":"failed","exception":type(error).__name__,"message":str(error),
+                         "completed_records":"records.jsonl","attempt_context":"current_attempt.json"}
+                (output/"failure.json").write_text(json.dumps(failure,indent=2)+"\n")
+                path=output/"progress.json"
+                if path.exists():
+                    state=json.loads(path.read_text());state.update(failure)
+                    path.write_text(json.dumps(state,indent=2)+"\n")
+        raise

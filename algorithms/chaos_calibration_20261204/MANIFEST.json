@@ -30,8 +30,8 @@
     },
     {
       "path": "run.py",
-      "bytes": 12763,
-      "sha256": "2a19a97124b4ea30e5ccdeef1b44e2bec280209ef56be13cebae3bf65d2e575b"
+      "bytes": 14892,
+      "sha256": "4b22403048aba4129f05a19a644962756ce5be0a19133927d027d8c2d1b3d0bc"
     },
     {
       "path": "independent_statistics.py",
@@ -41,5 +41,10 @@
   ],
   "physical_benchmark_sha256": "5f23d5c55eb12aec932ba65537e524e1824fa2d7d8e3949bef4fef882e15a6c8",
   "target_spectra_computed": false,
-  "registration_commit": "To be supplied by the immutable public commit containing these bytes"
+  "registration_commit": "To be supplied by the immutable public commit containing these bytes",
+  "preservation_amendment": {
+    "prior_unexecuted_registration": "046ff0d6b69f1c622bd273fbada631c8f64185ec",
+    "matrix_and_spectrum_count_before_amendment": 0,
+    "changes": "Append and fsync every complete record, save current attempted input/spectrum before certification, and mark caught failures or CPU cap. No seed, mathematical test, threshold, sampling count, numerical method or cap changed."
+  }
 }
