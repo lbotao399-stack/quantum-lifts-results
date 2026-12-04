@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Registered spectral calibration — 2026-12-04 — 57/100
+
+- Sole new award: **L-G02 (+1)** under the unchanged rubric. Current score **45 + 12 = 57**, **29/67** gates met. All weights, source tests, dependencies and ceilings are unchanged. Requested target65 remains open.
+- Science and independent review were published at [d33c2a6](https://github.com/lbotao399-stack/quantum-lifts-results/commit/d33c2a61c216dff0e78dd19babb09f831da67356) before this ledger update. Registration remains `d3ebe5f92d9f894bef66c04be552cb4787c9cba7`; no seed, threshold or window changed.
+- All **256** spectra, **32768** intervals and **32256** ratios are included. The original **1/128** false positive and **0/128** misses pass both exact binomial tests. Independent integer arithmetic checks **262144** residual/orthogonality entries and **254** coupling edges; the complete physical benchmark is `det(C-xG)=309657600(x-40)(x-112)`.
+- No physical-chaos, new primitive, positive d2/d4 or performance claim is added. The same science commit prospectively registers the complete Sp4 incoming identity-image calculation; it earns zero until its own scientific obligations are decided, and no separate score gate is pre-awarded.
+
 ## Intrinsic physical diagnostic — 2026-12-04 — 56/100
 
 - Accepted unchanged **L-G01 (+1)**. The sole score is **55+1=56**, with **28/67** gates and11 post-merger scientific points. Weights, dependencies, all90 source tests and the immutable policy are unchanged.

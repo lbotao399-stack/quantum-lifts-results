@@ -2308,13 +2308,13 @@ Maximum: **6 points**.
 
 ### L-G02
 
-**The chaos-analysis pipeline passes matched controls — 1 points — open**
+**The chaos-analysis pipeline passes matched controls — 1 points — met**
 
 **Scored prerequisites:** L-G01.
 
-**Assessment:** Classical charge infrastructure exists, but no physical chaos calibration pipeline is public.
+**Assessment:** Unchanged registered128-by128 controls pass with1/128 false positives and0/128 misses. All256 spectra, full numerical intervals, antiunitary/unitary control, null and exact basis-change checks, physical two-state mixing and separate exact arithmetic review are complete. This is pipeline calibration, not a physical chaos result.
 
-**Next calculation:** Freeze reference ensembles, test windows and numerical error bounds before analyzing the target dataset.
+**Next calculation:** Construct the complete physical survivor blocks and both registered probes required by L-G03; retain its full renormalization and mixing requirements.
 
 #### Source test L-G02
 
@@ -2334,7 +2334,7 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md).
+**Pinned evidence:** [chaos_calibration_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/algorithms/chaos_calibration_20261204/RESULTS.md); [chaos_calibration_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md).
 
 ### L-G03
 

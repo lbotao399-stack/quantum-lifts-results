@@ -1823,12 +1823,12 @@
     {
       "title": "The chaos-analysis pipeline passes matched controls",
       "scope": "Exactly specified structured and random reference models, plus a protected physical benchmark.",
-      "status": "open",
+      "status": "met",
       "evidence": [
-        "chaos_paper",
-        "conventions"
+        "chaos_calibration_20261204",
+        "chaos_calibration_review_20261204"
       ],
-      "next_action": "Freeze reference ensembles, test windows and numerical error bounds before analyzing the target dataset.",
+      "next_action": "Construct the complete physical survivor blocks and both registered probes required by L-G03; retain its full renormalization and mixing requirements.",
       "id": "L-G02",
       "track": "G",
       "points": 1,
@@ -1838,8 +1838,24 @@
       "dependencies": [
         "L-G01"
       ],
-      "receipts": [],
-      "assessment": "Classical charge infrastructure exists, but no physical chaos calibration pipeline is public."
+      "receipts": [
+        {
+          "command": "python -B algorithms/chaos_calibration_20261204/run.py --registration-sha d3ebe5f92d9f894bef66c04be552cb4787c9cba7 --out NEW_CALIBRATION",
+          "path": "algorithms/chaos_calibration_20261204/results-complete.tar.gz",
+          "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+        },
+        {
+          "command": "python -B algorithms/chaos_calibration_20261204/exact_residual_audit.py NEW_CALIBRATION/RESULTS.json --out NEW_EXACT_AUDIT.json",
+          "path": "algorithms/chaos_calibration_20261204/exact-residual-audit.json",
+          "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+        }
+      ],
+      "assessment": "Unchanged registered128-by128 controls pass with1/128 false positives and0/128 misses. All256 spectra, full numerical intervals, antiunitary/unitary control, null and exact basis-change checks, physical two-state mixing and separate exact arithmetic review are complete. This is pipeline calibration, not a physical chaos result.",
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "Two physical probes are fully computed on usable survivor blocks",

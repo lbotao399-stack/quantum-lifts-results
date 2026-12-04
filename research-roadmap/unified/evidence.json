@@ -539,5 +539,24 @@
     "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md",
     "assessment_basis": "New physical definition, exact independently checked control and decisive separate review, published before this ledger update.",
     "accepted_date": "2026-12-04"
+  },
+  "chaos_calibration_20261204": {
+    "title": "Registered matched-size spectral calibration with exact numerical controls",
+    "path": "algorithms/chaos_calibration_20261204/RESULTS.md",
+    "finding": "All 256 complete 128-level reference spectra and 32256 adjacent-gap ratios retained. One of128 structured false positives and zero of128 missed random references pass the unchanged exact tests. Full physical mixing benchmark has spectrum40,112.",
+    "review": "Prospective registration, symmetry resolution, complete numerical bounds, independent rational statistics and independent integer residual/coupling controls satisfy every unchanged L-G02 clause. No physical target spectrum is inferred.",
+    "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/algorithms/chaos_calibration_20261204/RESULTS.md",
+    "assessment_basis": "Complete original dataset and fresh replay, exact controls and independent scientific review were published before this ledger update.",
+    "accepted_date": "2026-12-04"
+  },
+  "chaos_calibration_review_20261204": {
+    "title": "Independent clause-by-clause calibration acceptance",
+    "path": "research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md",
+    "finding": "Audits the frozen files and exact arithmetic; independently replays32768 eigenvalue intervals,32256 ratios,262144 residual/orthogonality entries and254 symmetry-coupling edges.",
+    "review": "Accept L-G02 only; all later physical chaos gates remain open.",
+    "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md",
+    "accepted_date": "2026-12-04"
   }
 }
