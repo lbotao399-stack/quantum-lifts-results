@@ -1,5 +1,7 @@
 # SO(7)/USp(6), j=24: independent verification and integration
 
+> **Subsequent strict replay, 2026-12-04:** [the full quantum-ring audit](../quantum_ring_strict_audit_20261204/README.md) now reruns the finite-colour primitive, the −112 relation, the upper/lower cohomology ranks and the empty incoming source. It also evaluates the direct marked product and supplies a 9,638-term boundary after explicit highest-weight projection. The raw ordered correction is not literally highest-weight; the follow-up records and repairs this omitted comparison step. The older worker limitations below are retained as historical provenance.
+
 2026-12-04. This is an additive audit of the user-supplied packet
 `so_sp_j24_verification_2026-12-03.zip` (2,166,653 bytes, SHA-256
 `17f3d66130d98421fdb4111d023e89558d08f928623ecaf420b87f1a4038732f`).

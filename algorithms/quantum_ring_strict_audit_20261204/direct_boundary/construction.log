@@ -1,0 +1,59 @@
+Native highest-weight projection: 15122 -> 17471 raw raising counts [4960, 7309, 0]
+Reconstructing archived correction independently of cached formal row
+Full corrections and difference: 17471 6711 17342
+Enumerating formal length-eight and length-nine bases
+Boundary block 1 / 21 target terms 84 primitive terms 24 rank 1
+Boundary block 2 / 21 target terms 92 primitive terms 46 rank 5
+Boundary block 3 / 21 target terms 340 primitive terms 220 rank 18
+Boundary block 4 / 21 target terms 1236 primitive terms 444 rank 40
+Boundary block 5 / 21 target terms 114 primitive terms 126 rank 20
+Boundary block 6 / 21 target terms 520 primitive terms 414 rank 70
+Boundary block 7 / 21 target terms 246 primitive terms 72 rank 32
+Boundary block 8 / 21 target terms 166 primitive terms 78 rank 21
+Boundary block 9 / 21 target terms 892 primitive terms 628 rank 101
+Boundary block 10 / 21 target terms 228 primitive terms 344 rank 85
+Boundary block 11 / 21 target terms 7280 primitive terms 2832 rank 474
+Boundary block 12 / 21 target terms 98 primitive terms 46 rank 16
+Boundary block 13 / 21 target terms 162 primitive terms 288 rank 59
+Boundary block 14 / 21 target terms 228 primitive terms 648 rank 252
+Boundary block 15 / 21 target terms 324 primitive terms 212 rank 37
+Boundary block 16 / 21 target terms 1176 primitive terms 428 rank 132
+Boundary block 17 / 21 target terms 114 primitive terms 128 rank 25
+Boundary block 18 / 21 target terms 552 primitive terms 380 rank 100
+Boundary block 19 / 21 target terms 1956 primitive terms 1208 rank 252
+Boundary block 20 / 21 target terms 324 primitive terms 360 rank 206
+Boundary block 21 / 21 target terms 1210 primitive terms 712 rank 200
+{
+  "field": "Q",
+  "identity": "Q0(boundary_primitive) = highest_weight(P1_marked) - P1_archived",
+  "source_commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+  "normalization": "unchanged native Q0 and native direct marked product",
+  "highest_weight_projection": true,
+  "raw_direct_marked_terms": 15122,
+  "raw_direct_raising_terms": [
+    4960,
+    7309,
+    0
+  ],
+  "direct_marked_terms": 17471,
+  "fresh_formal_terms": 6711,
+  "archived_formal_terms": 6711,
+  "fresh_equals_archived": true,
+  "difference_terms": 17342,
+  "difference_denominator": 102060,
+  "boundary_blocks": 21,
+  "primitive_terms": 9638,
+  "primitive_denominator": 408240,
+  "image_terms": 17342,
+  "full_trace_coefficient_comparison": true,
+  "residual_terms": 0,
+  "closed_difference_residual_terms": 0,
+  "direct_pickle_sha256": "6ade3338014a3a999d546a47ccbd3b3428c13848e716fb79c8b608cf157f0e85",
+  "fresh_formal_pickle_sha256": "c15f23372ccb3657512dc437b124115b101483c304e1194d58afe54ba29ae56c",
+  "archived_formal_gzip_sha256": "930cc3db6fbbd0e4b548759d6096b57ce578886e5ccfad863971340cc5529e4e",
+  "direct_trace_row_sha256": "74faaa3af6339b2c67ab4edb65f5ad1bfe9978a1a4c97991da5ae465deafa0d0",
+  "archived_trace_row_sha256": "a4e10098acf10c3d87246fcb10124b8d2085d9b51822e4865ec50e996c41adde",
+  "primitive_trace_row_sha256": "15f614995f94d390ea060580410c07b87c3f3e8209a951646d4006ad6b155478",
+  "certificate_sha256": "7c03569c2c5bdb78650db9aa9c3096fa45b8b5ea55dcdd194c963dc764c43b11",
+  "elapsed_seconds": 136.2560510940002
+}

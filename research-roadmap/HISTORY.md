@@ -1,5 +1,13 @@
 # Roadmap history
 
+## j24 strict quantum-product audit — 2026-12-04 — no score change
+
+- [Strict audit and proposal](../algorithms/quantum_ring_strict_audit_20261204/README.md): independently evaluated 1,101 graviton monomials and all 109 protected factors. The 15,122-term direct first correction satisfies the full 6,056-coefficient Ward identity.
+- Repaired the highest-weight step in the old comparison: the raw ordered correction is not literal highest-weight. Exact projection and a 9,638-term rational primitive prove the complete 17,342-coefficient difference from the archived correction is a boundary. The free-generator recipe is highest-weight, so the equivariant full quantum-ring theorem preserves its class under this projection.
+- Fresh native replays certify Q0K=P0 on 1,832 integer coordinates, the coefficient −112 on 2,689 coordinates, lower and upper cohomology dimensions one, and the zero incoming first-obstruction source. Modular minors are used as rational rank lower bounds, with exact upper bounds and faithful integer evaluations recorded separately.
+- No audited quantum-ring theorem is refuted. The false additional interpretation is that every classical polynomial relation must persist in the full quantum product. The proposed quantum classification uses the saturated actual protected-product image and does not assert a complete SO/Sp operator dictionary.
+- Documentation, baseline replay and this verification bridge earn no new gate or score. L-F05 and L-F06 remain open; no instanton or new primitive-family claim is made.
+
 ## Uniform orthogonal algorithm and SO7 physical recombination — 2026-12-04 — 54/100
 
 - Accepted **F-B08 (+2)** and **L-F04 (+1)** under their unchanged conditions. The score is **51 + 2 + 1 = 54**, with **26/67** gates met; the post-merger research gain is **9**. Track arithmetic is **13 + 11 + 9 + 9 + 10 + 2 + 0 = 54**. The requested target of 55 is not yet reached.

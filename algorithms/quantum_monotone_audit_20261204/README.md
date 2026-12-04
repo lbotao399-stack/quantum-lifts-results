@@ -1,5 +1,7 @@
 # Quantum monotone/fortuitous classification: SO/Sp coverage audit
 
+> **Strict follow-up, 2026-12-04:** [direct product and theorem audit](../quantum_ring_strict_audit_20261204/README.md), with a [refined proposal](../quantum_ring_strict_audit_20261204/QUANTUM_FORTUITY_PROPOSAL.md). The follow-up computes the actual marked first correction and an explicit highest-weight boundary, reruns the essential rational native certificates, and separates unique membership from a choice of complement. Its proof uses an explicit highest-weight step; raw ordered corrections are not automatically highest-weight. The coverage limits and zero score credit below remain in force.
+
 Date: 2026-12-04 (Asia/Shanghai).
 
 Audited public main snapshot:
