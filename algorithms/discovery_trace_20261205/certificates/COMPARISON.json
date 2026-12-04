@@ -1,0 +1,57 @@
+{
+  "schema": "complete-sp3-integer-trace-comparison-v1",
+  "passed": true,
+  "complete_matching_mathematical_files": 8,
+  "outputs": {
+    "detector_proof.json": {
+      "fresh_reference": "a39351c8e316bd8cfe8e227284dc69a5f6951d10e49c7d6c4b1989d5cb87675a",
+      "fresh_integer": "a39351c8e316bd8cfe8e227284dc69a5f6951d10e49c7d6c4b1989d5cb87675a",
+      "archived": "a39351c8e316bd8cfe8e227284dc69a5f6951d10e49c7d6c4b1989d5cb87675a"
+    },
+    "finite_certificate.json": {
+      "fresh_reference": "c10408efe2405f508a4755bc56dc34f6974540bc4935ca985c4d92944c1fed90",
+      "fresh_integer": "c10408efe2405f508a4755bc56dc34f6974540bc4935ca985c4d92944c1fed90",
+      "archived": "c10408efe2405f508a4755bc56dc34f6974540bc4935ca985c4d92944c1fed90"
+    },
+    "formal_complex.json.gz": {
+      "fresh_reference": "b89c7ba18e1dd9d3b73e8b6e7196607bad5f71311fc443664d16fc926725b606",
+      "fresh_integer": "b89c7ba18e1dd9d3b73e8b6e7196607bad5f71311fc443664d16fc926725b606",
+      "archived": "b89c7ba18e1dd9d3b73e8b6e7196607bad5f71311fc443664d16fc926725b606"
+    },
+    "identity_proof.json": {
+      "fresh_reference": "ad5045b8ed5bb00050e7d6ab057eac0ebb716a943fdd02c4a169155250bc93bc",
+      "fresh_integer": "ad5045b8ed5bb00050e7d6ab057eac0ebb716a943fdd02c4a169155250bc93bc",
+      "archived": "ad5045b8ed5bb00050e7d6ab057eac0ebb716a943fdd02c4a169155250bc93bc"
+    },
+    "native_frames.json.gz": {
+      "fresh_reference": "6e04afa95e686c81e0a405aed8365bdbb94c8e27bd4c5149880a92ec9e5910ca",
+      "fresh_integer": "6e04afa95e686c81e0a405aed8365bdbb94c8e27bd4c5149880a92ec9e5910ca",
+      "archived": "6e04afa95e686c81e0a405aed8365bdbb94c8e27bd4c5149880a92ec9e5910ca"
+    },
+    "quotient.json.gz": {
+      "fresh_reference": "2d32403ff88e53a619e93f3d498df7b01901f4dc409a7d3994d9d1a5070e3cf5",
+      "fresh_integer": "2d32403ff88e53a619e93f3d498df7b01901f4dc409a7d3994d9d1a5070e3cf5",
+      "archived": "2d32403ff88e53a619e93f3d498df7b01901f4dc409a7d3994d9d1a5070e3cf5"
+    },
+    "representative_proof.json": {
+      "fresh_reference": "c4ae0c7a6e5c5f48b0352ed21f054eee25f4e92672e1e01cafa9c9e5f4679802",
+      "fresh_integer": "c4ae0c7a6e5c5f48b0352ed21f054eee25f4e92672e1e01cafa9c9e5f4679802",
+      "archived": "c4ae0c7a6e5c5f48b0352ed21f054eee25f4e92672e1e01cafa9c9e5f4679802"
+    },
+    "stable_certificate.json": {
+      "fresh_reference": "4e23752cc9696db211e69749a788f3419affbe190c7f238f8d73ae05bddd11d9",
+      "fresh_integer": "4e23752cc9696db211e69749a788f3419affbe190c7f238f8d73ae05bddd11d9",
+      "archived": "4e23752cc9696db211e69749a788f3419affbe190c7f238f8d73ae05bddd11d9"
+    }
+  },
+  "archived_packet": "algorithms/native_solver_20261204/certificates/sp3/complete_certificate.tar.gz",
+  "archived_packet_sha256": "a8237b0f8757e9d57dd155e28af322a31540b1aa411900b45fec998665420c3d",
+  "reference_total_cpu_ns": 325610736705,
+  "integer_total_cpu_ns": 304106574780,
+  "reference_parent_peak_rss_kib": 1319952,
+  "integer_parent_peak_rss_kib": 1540072,
+  "performance_gate_passed": false,
+  "score_points": 0,
+  "performance_scope": "One fresh complete pair, not repeated medians; child CPU includes native compilation. Parent RSS is reported separately from child peak, not mislabelled as simultaneous process-tree RSS. Other independent research processes were active on the shared machine.",
+  "uncompleted_registered_validation": "Complete Sp4 frame-by-frame integer-versus-modular replay is not claimed in this Sp3 checkpoint."
+}
