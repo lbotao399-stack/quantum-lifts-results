@@ -43,6 +43,9 @@ def main():
     registration_sha = sha256((HERE / "registration.json").read_bytes()).hexdigest()
     if args.output.is_file():
         result = json.loads(args.output.read_text())
+        checksum = result.pop("checkpoint_sha256", None)
+        if checksum != digest(result):
+            raise ValueError("checkpoint payload failed its integrity checksum")
         if result["registration_sha256"] != registration_sha:
             raise ValueError("cannot resume a differently registered run")
         if result["status"] == "complete":
@@ -75,6 +78,8 @@ def main():
         result["stages"][stage_index].update({"last_completed_unit": len(result["completed_units"]),
             "cpu_seconds": process_time() - started_cpu,
             "wall_seconds": perf_counter() - started_wall, "status": result["status"]})
+        result.pop("checkpoint_sha256", None)
+        result["checkpoint_sha256"] = digest(result)
         temporary = args.output.with_suffix(args.output.suffix + ".tmp")
         temporary.write_text(json.dumps(result, sort_keys=True, indent=2) + "\n")
         temporary.replace(args.output)
