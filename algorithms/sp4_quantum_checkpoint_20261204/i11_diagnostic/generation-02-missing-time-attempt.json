@@ -1,0 +1,6 @@
+{
+  "schema": "unavailable-resource-wrapper-attempt-v1",
+  "exit_code": 127,
+  "reason": "/usr/bin/time is not installed; the scientific process did not start.",
+  "replacement": "record_run.py uses Python subprocess and resource.getrusage for the bounded child."
+}

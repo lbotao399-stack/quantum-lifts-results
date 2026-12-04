@@ -22,11 +22,11 @@
     {
       "task": "Sp4 parent complete incoming-channel decision",
       "directory": "algorithms/sp4_quantum_checkpoint_20261204",
-      "status": "sixteen_point_rank195_frozen_independent_replay_and_identity_diagnostic_pending",
-      "required_result": "An independently reconstructed nonzero order-196 combined Q0/Cartan minor on the length-12 identity space, together with the existing order-115 boundary minor.",
-      "conditional_conclusion": "Complete finite incoming source cohomology 9389-3750-5639=0; combine separately with the accepted outgoing obstruction certificate.",
+      "status": "boundary_rank116_and_identity_dimension311_verified_complete_augmented195_replay_pending",
+      "required_result": "Complete independent reconstruction of the frozen195-row augmented certificate; combine with the independently verified116-boundary witness on the exact311-dimensional identity space.",
+      "conditional_conclusion": "Complete finite incoming source cohomology9389-3751-5638=0; combine separately with the accepted outgoing obstruction certificate.",
       "score_claim": "None. This is a continuation of a known class, not a retrospectively registered new Pro-budget discovery.",
-      "current_method": "The195-row independent replay preserves all native polynomials and400 entries, with a separately proved Cartan-only graded-commutative coefficient aggregation. The old seven-row slow attempt remains pinned. A complete I11 basis diagnostic separately tests boundary rank116.",
+      "current_method": "All195 full native sources, Q0 images and400 values per row are independently reconstructed in bounded disjoint partitions. The original196 goal remains unmet. The superseded completeI11search stopped at123/132 and is retained transparently.",
       "retained_lower_bound_candidate": {
         "combined_rank": 195,
         "minor_determinant": 919103,
@@ -34,7 +34,7 @@
         "original_goal": 196,
         "goal_achieved": false,
         "independent_replay_complete": false,
-        "prospective_bound_after_replay": "0 <= dim H11(C/I) <=311-195-115=1; zero and complete survival are not established."
+        "prospective_bound_after_replay": "0 <= dim H11(C/I) <=311-195-116=0, once all195 native rows pass."
       },
       "accepted_I10_result": {
         "source_identity_dimension": 16,
@@ -45,6 +45,31 @@
         "independent_Gram_entries": 256,
         "resulting_I11_rank_upper_bound": 116,
         "independent_review": "algorithms/sp4_quantum_checkpoint_20261204/I10_INDEPENDENT_REVIEW.md"
+      },
+      "accepted_I11_result": {
+        "exact_rational_image_rank": 116,
+        "lower_bound_minor": 877617,
+        "prime": 1000003,
+        "fresh_exact_source_terms": 9159,
+        "fresh_exact_image_terms": 28582,
+        "source_basis_complete_claim": false,
+        "external_commit": "f117083b149e5e24d629a4ec91c788bb70f0fdf6",
+        "fresh_review": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/BOUNDARY116_REVIEW.md"
+      },
+      "accepted_I12_dimension": {
+        "universal": 9466,
+        "finite": 9155,
+        "identity": 311,
+        "independent_character_receipt": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/dimension-receipt.json"
+      },
+      "stopped_I11_source_search": {
+        "directory": "algorithms/sp4_quantum_checkpoint_20261204/i11_diagnostic",
+        "retained_recipes": 123,
+        "required_dimension": 132,
+        "complete": false,
+        "reason": "Independently verified boundary lower116 supplies the required premise without fullsource saturation.",
+        "missing_resource_data": "Stage2 final outer session unavailable; cause unknown.",
+        "image_rank_evaluated": false
       }
     },
     {
@@ -163,6 +188,10 @@
     {
       "commit": "0d2d6f200b3770e6fdf99155acb521e09a3cda25",
       "result": "Independent completeSp4I10rank16, preserved188/195 attempts and exact Cartan aggregation method; complete195replay remains pending."
+    },
+    {
+      "commit": "caf1aa5f81dfdff0cfd5f4c3d1d51089470ea3c6",
+      "result": "Compiled full native F4 opening with41600 complete coordinate comparisons and578656 independent commutator entries; no score change."
     }
   ],
   "observed_parallel_commits": [
@@ -173,6 +202,18 @@
     {
       "commit": "2f013c93bfc2599870dba8efbe30c0d549f3c035",
       "scope": "PublicF4middle-basis trial and batched-native registration; preserved without claiming its completion."
+    },
+    {
+      "commit": "d3c1c39eceb8038341d160661d42740128a7714e",
+      "scope": "Public F4 middle-source trial sources preserved without completion claim."
+    },
+    {
+      "commit": "f117083b149e5e24d629a4ec91c788bb70f0fdf6",
+      "scope": "Public Sp4 boundaryrank116 witness preserved unchanged and freshly independently audited."
+    },
+    {
+      "commit": "05719df3e17c57afab9ee03e8e39bfcfdf3c0726",
+      "scope": "Superseded Sp4 recovery attempt and parallel continuation preserved."
     }
   ]
 }

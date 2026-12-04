@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Exact Sp4 identity-image rank116 and next-space dimension311 — 2026-12-04 — no score change
+
+- The concurrent public boundary extension at `f117083b149e5e24d629a4ec91c788bb70f0fdf6` is preserved unchanged. A fresh independent audit authenticates all20 files, reconstructs the new9159-term native source and28582-term full image, checks exact highest equations and nilpotence, matches all384 image functionals, and recomputes the order116 determinant877617 modulo1000003. The inherited115-column replay remains explicitly reused.
+- The separately certified complete rank16 preceding identity map gives the matching upper bound132-16=116. A fresh literal character calculation gives stable768+8698=9466, finite739+8416=9155, and exact identity dimension29+282=311. It uses2207443311 CPU ns and40398848 bytes peak RSS.
+- The independent195-row augmented replay is still running. If complete,116+195=311 will force finite incoming3751, outgoing5638 and cohomology9389-3751-5638=0. These final conclusions are not accepted in this checkpoint.
+- The now unnecessary full132-source search stopped at123 retained recipes. Its three attempts, failed timing command and missing second-stage outer receipt are preserved with their actual scope; no out-of-memory cause is inferred. No new gate or score point is claimed.
+
 ## Compiled exact native F4 opening — 2026-12-04 — no score change
 
 - The [new integer C++ kernel](../algorithms/f4_native_checkpoint_20261204/middle_native/README.md) preserves every14-slot epsilon sign and all52 native colour coordinates. All **41600** complete coordinate comparisons pass across144 cases: middle sources, terminal derivatives, classical actions, forced cache eviction and partial Taylor masks.

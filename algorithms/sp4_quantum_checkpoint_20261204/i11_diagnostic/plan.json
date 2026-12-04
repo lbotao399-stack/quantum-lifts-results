@@ -1,0 +1,36 @@
+{
+  "schema": "complete-sp4-I11-rank-diagnostic-plan-v1",
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "weight": [
+    0,
+    0,
+    8,
+    3,
+    3
+  ],
+  "length": 11,
+  "required_complete_identity_dimension": 132,
+  "prime": 1000003,
+  "goal": "Construct a complete literal Pfaffian identity basis before deciding whether its full Q0 image reaches116. This is distinct from further random image sampling.",
+  "inputs": {
+    "algorithms/sp4_incoming_20261204/relations.py": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a",
+    "algorithms/sp4_incoming_20261204/PLAN.json": "f40c68a39c240e86b8375f344a177bb1f79a0d04062e0a7f8d2dc62f25daeae6",
+    "algorithms/sp4_quantum_checkpoint_20261204/i10-differential.json": "102b7c598f62d18dc631906f8e6fbf8fd97e9cc3ceb9f19b37db23d01e238706",
+    "algorithms/sp4_quantum_checkpoint_20261204/extended-rank.json": "ab8de404a3630dd73018ce59cc57d170f1fa78cd34b5f5e11325bd1699b68938"
+  },
+  "generation_command": "python3 -B algorithms/sp4_incoming_20261204/relations.py --work algorithms/sp4_quantum_checkpoint_20261204/i11_diagnostic/work --length 11 --action generate --soft-cpu 500",
+  "resource_limits": {
+    "workers": 1,
+    "cpu_soft_seconds_per_stage": 500,
+    "cpu_hard_seconds": 610,
+    "address_space_bytes": 3221225472
+  },
+  "candidate_conclusions": {
+    "if_image_rank116_verified": "Combined with independently verified rank195 on I12, kernel equals identity boundary image; finite source cohomology9389-3751-5638=0.",
+    "if_only115_observed": "No exact upper115 follows from modular zeros alone. Preserve complete action lower bound and the finite cohomology upper bound1."
+  },
+  "known_reader_bug": "The frozen differential CLI reverses the exported [coefficient,word] pair. A new explicitly pinned reader will use the existing serialization without changing frozen sources.",
+  "new_score_points": 0,
+  "new_discovery_or_performance_claim": false
+}
