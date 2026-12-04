@@ -1,0 +1,63 @@
+{
+  "status": "prospective_native_product_verification_registration",
+  "registered_at_utc": "2026-12-04T04:08:51Z",
+  "registered_at_client_timezone": "2026-12-04T12:08:51+08:00",
+  "baseline_commit": "a96757769302dc5eb09327d843393248a01b8175",
+  "principal_gate": "L-F05",
+  "points_awarded": 0,
+  "task": "Construct and independently verify the complete pure-gaugino product subalgebra inside the full native complex for SO(7), SO(8), and SO(9), with a separately stated physical product and leading-current comparison.",
+  "scope": {
+    "theory": "Undeformed four-dimensional N=4 SYM",
+    "groups": ["SO(7)", "SO(8)", "SO(9)"],
+    "generator": "S=Tr_N(lambda_plus lambda_minus), with the original ordered defining trace",
+    "native_generator_weight_dotted_first": [1, 1, 0, 0, 0],
+    "native_generator_length": 2,
+    "physical_generator_charges": {"E": 3, "R": [1, 1, 1], "J_L": 0, "J_R": 0},
+    "power_ranges_including_first_classical_zero": {"SO(7)": [0, 5], "SO(8)": [0, 6], "SO(9)": [0, 7]},
+    "all_ordered_binary_products": "Every positive a,b with a+b<=N-2; larger products follow from the exact nilpotence relation.",
+    "ordered_binary_product_count": 46,
+    "all_ordered_associativity_comparisons": "Every positive a,b,c with a+b+c<=N-2.",
+    "ordered_associativity_comparison_count": 65,
+    "ambient_complex": "The full relative holomorphic jet complex. A selected product subalgebra is studied; no source, derivative distribution, homogeneous correction, or physical mixing channel is removed from an incoming exclusion."
+  },
+  "known_before_registration": {
+    "historical_first_family_commit": "b8bbba6a76c54f71fa0b7a8e169b1d5bb277e9cd",
+    "historical_first_family_path": "algorithms/dual_singlets_20261118/orthogonal_glueballs/first_family.md",
+    "historical_coefficients": "The first-family formula and the individual target pairings below were already public. They are training inputs, not previously unknown held-out answers.",
+    "product_graph_selection": "The published marked-product graph grading excludes every positive-order product correction on zero component-degree inputs; the double-marked homotopy has negative component degree as well.",
+    "native_target_computations_in_this_attempt": 0,
+    "independent_product_checks_in_this_attempt": 0,
+    "physical_current_reconstructions_in_this_attempt": 0
+  },
+  "prospective_product_checks": [
+    {"group": "SO(7)", "defining_dimension": 7, "factors": [2, 2], "power": 4, "native_target_weight": [4, 4, 0, 0, 0], "native_target_length": 8, "level": 24, "predicted_first_incoming_order": 1, "predicted_historical_source_coefficient": "-3"},
+    {"group": "SO(8)", "defining_dimension": 8, "factors": [2, 3], "power": 5, "native_target_weight": [5, 5, 0, 0, 0], "native_target_length": 10, "level": 30, "predicted_first_incoming_order": 1, "predicted_historical_source_coefficient": "-9"},
+    {"group": "SO(9)", "defining_dimension": 9, "factors": [3, 3], "power": 6, "native_target_weight": [6, 6, 0, 0, 0], "native_target_length": 12, "level": 36, "predicted_first_incoming_order": 1, "predicted_historical_source_coefficient": "-12"}
+  ],
+  "additional_required_target": {"group": "SO(9)", "power": 5, "first_incoming_order": 1, "historical_source_coefficient": "-3", "reason": "This lower product must be decided to make the SO9 power window complete."},
+  "required_native_verification": [
+    "Regenerate the registered source from its original Pfaffian definition; do not supply the expected coefficient to the constructor.",
+    "Check finite-rank source closure, calculate the full first image, and retain an exact classical primitive for its difference from the predicted pure product.",
+    "Check the complete pure-target reduction, every primitive column used, all finite-colour identities, and the exact original normalization.",
+    "Independently recompute decisive native contraction and marker coefficients with separately written code; an evaluation of the stored closed formula is not an independent prediction check.",
+    "Verify positive-order cross-factor product graphs and the full double-marked associativity homotopy vanish by the exact component-degree count; retain direct low-order controls.",
+    "Use the full induced-page Cartan-image theorem and a nonzero Cartan restriction for the surviving powers. Do not replace this with the false assertion that a bare Q1 image always has zero Cartan restriction.",
+    "Authenticate the complete classical pure-gaugino ring theorem, including SO8 epsilon invariants; higher classical powers have a zero-component-degree tree primitive, on which all positive Q_n vanish.",
+    "Reject a changed source coefficient, a corrupted native sign, and a missing product-table row."
+  ],
+  "required_physical_comparison": [
+    "Define S and its products by the unchanged physical barred-gaugino operator and separated anti-chiral OPE, using a cohomological Ward identity rather than harmonic projection.",
+    "Retain every native slot at the target's physical charges: scalar weights(t,t,t), dotted degrees(p-t,p-t), length2p+t, for0<=t<=p; their existence is not removed by studying the selected product subalgebra.",
+    "Extend the complete compact-colour and point-split current calibration to N=7,8,9, including the ordered-trace conversion, local contact exclusion, and all admissible pair actions on the actual first-family sources.",
+    "State exactly which orders of the physical composite dictionary and mixing are matched. A regular anti-chiral OPE alone does not prove all-order identification with the native product.",
+    "Distinguish the exact formal torsion ring over Q[[hbar]], its Laurent-field localization, and any independently established statement about physical generic-coupling cohomology."
+  ],
+  "acceptance": "L-F05 remains open unless independent scientific review accepts every unchanged condition, including the physically matched product table and three independent native product checks. The known first-family numbers are not new lift discoveries or an F-D04 held-out trial. Any incomplete physical product comparison earns zero points.",
+  "public_source_pins": [
+    {"path": "algorithms/orthogonal_extremal_first_20261203/native_inputs/orthogonal_glueball_first_pair.py", "sha256": "eeb6d6d3acb94df435bbac3424c695abcd82156c569e2c9aa37be5676f553033"},
+    {"path": "algorithms/orthogonal_extremal_first_20261203/terminal_native.py", "sha256": "c5d18120c5077e5521fcfd9c7f384ce9fea75c1ce90610a9d1654a756130a8d2"},
+    {"path": "algorithms/so7_recombination_20261204/README.md", "sha256": "9acb95b49a8448319f8255bfaaa44fb10d43ccfd7bebabd506dfb5bce04fa0e0"},
+    {"path": "algorithms/so7_recombination_20261204/calibration.py", "sha256": "f4ffb3dd61a0489f29a7971cd9c7157a2ca3eb1601fbfc5b810d1ce79c07ef64"}
+  ],
+  "exclusions": ["No new SU2/Sp1/SO3 scan", "No private or HIGHLY_INNOVATIVE input", "No scoring-policy or normalization change", "No positive d2/d4 claim", "No all-order physical result inferred solely from a formal native certificate"]
+}
