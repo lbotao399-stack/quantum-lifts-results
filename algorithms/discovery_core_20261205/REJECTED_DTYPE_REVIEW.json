@@ -1,0 +1,41 @@
+{
+  "status": "rejected_generic_dtype_path",
+  "prime": 101,
+  "input_dtype": "int8",
+  "explicit_original_matrix": [
+    [
+      200,
+      1
+    ],
+    [
+      2,
+      3
+    ]
+  ],
+  "returned_minor": {
+    "rank": 2,
+    "rows": [
+      0,
+      1
+    ],
+    "columns": [
+      0,
+      1
+    ],
+    "determinant": 32,
+    "sparse_pivots": 2,
+    "core_rows": 0,
+    "core_columns": 0,
+    "core_rank": 0,
+    "dense_entries_initialized": 0,
+    "peak_sparse_entries": 4,
+    "residual_sparse_entries": 0,
+    "schur_updates": 1
+  },
+  "independent_original_minor_determinant": 93,
+  "scientific_scope": "Generic direct wrapper only; native formal_rank production path already uses int64.",
+  "source_sha256": {
+    "sparse_rank.py": "2063726e2b1d7e785acdb28743d3fe3f3e8c8bbef21536d4274e78a06be98fa7",
+    "sparse_schur.cpp": "f73d961667e96d6ff59a942a4308aff171590cc674e298a272ceaab940a037c7"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "complete_rank_and_original_minor_checks": 241,
+  "duplicate_sparse_dtype_inputs": 24,
+  "independent_oracle": "Python arbitrary-precision first-column Gaussian rank and determinant",
+  "invalid_input_rejections": 6,
+  "passed": true,
+  "schema": "independent-sparse-schur-review-v1",
+  "scope": "Exact finite-field ranks and nonzero original-coordinate minors; rational rank lower bounds only",
+  "score_points_claimed": 0,
+  "source_sha256": {
+    "independent_review.py": "e7ec73c0fe240bc17c414b57265fb5b64b42df84eb037faf12c4a4329508c97f",
+    "sparse_rank.py": "fcca0e5eb5be39161638decbf2a9226260739542be5d4395ebbc1f80c4eb9b36",
+    "sparse_schur.cpp": "f73d961667e96d6ff59a942a4308aff171590cc674e298a272ceaab940a037c7"
+  }
+}
