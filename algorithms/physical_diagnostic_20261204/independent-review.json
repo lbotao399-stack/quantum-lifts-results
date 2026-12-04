@@ -1,22 +1,121 @@
 {
-  "passed": true,
+  "schema": "physical-intrinsic-diagnostic-independent-review-v1",
   "gate": "L-G01",
-  "decision": "accept_definition_only",
-  "exit_code": 0,
-  "independent_review": "INDEPENDENT_REVIEW.md",
-  "checks": {
-    "wick_and_independent_radial_agree": true,
+  "decision": "accepted_intrinsic_endomorphism_route",
+  "framework": "Ordinary exact unitary N=4 SCFT and its stated radial OPE/Ward assumptions; no extra formal-to-physical product assumption",
+  "reviewed_sha256": {
+    "README.md": "82be0083cf2a09bd7425003d6dd00fcb8a25cd9b8e0a6f7776fcabec0a919d3d",
+    "REGISTER.json": "77a902a394da34d9b4987a04257cc236cf7f79b9b386fff973060a42190ca1be",
+    "CONTROL_PROOF.md": "2b16d59cf47f62b2f115ec65e733dfca9b997c3b5774068a5d29d5f5c1df2ab8",
+    "check_half_bps.py": "eba5f5046b4d0441fcd6d628a5ab6536ca9ba51dd7b86d396c3861dd2dce89a3",
+    "check_radial_algebra.py": "0893713bd82eb0a41f6932234f1c359fba1638fe13a44d0bb2dab43f9166396c",
+    "check_flavour.py": "0f293685f13b72bae31f0b3d4feeef00e9b44b8ffa995ef3968b7c70d42cbc14",
+    "half-bps-control.json": "5f23d5c55eb12aec932ba65537e524e1824fa2d7d8e3949bef4fef882e15a6c8",
+    "radial-algebra-control.json": "f61ee9b22db0c24c18f2ba147769e8445ac583db3dc5be4df1d31cc444114b84",
+    "flavour-control.json": "43afbd156341ad4503034dc3592ad2256c31f78a899cc1afde1dcf54004f8aa9"
+  },
+  "independent_radial_replay": {
+    "independent_method": "SU(3) colour completeness, Cayley-Hamilton, invariant radial differentiation and exhaustive contraction types",
+    "wick_code_imported": false,
+    "colour_matrices_imported": false,
+    "polynomial_pairing_types": [
+      36,
+      324,
+      324,
+      36
+    ],
+    "pairings_accounted": 720,
+    "source_dimension": 2,
+    "target_dimension": 2,
+    "gram": [
+      [
+        "46080",
+        "1920"
+      ],
+      [
+        "1920",
+        "6800"
+      ]
+    ],
+    "product_gram": [
+      [
+        "5160960",
+        "215040"
+      ],
+      [
+        "215040",
+        "277760"
+      ]
+    ],
+    "characteristic_polynomial": [
+      1,
+      -152,
+      4480
+    ],
     "exact_eigenvalues": [
       40,
       112
     ],
-    "independent_pairings": 720,
-    "flavour_tensor_entries": 36,
-    "full_mixing_and_metric_controls": true
+    "all_final_wick_outputs_agree": true,
+    "code_sha256": "0893713bd82eb0a41f6932234f1c359fba1638fe13a44d0bb2dab43f9166396c",
+    "wick_receipt_sha256": "5f23d5c55eb12aec932ba65537e524e1824fa2d7d8e3949bef4fef882e15a6c8"
+  },
+  "independent_flavour_replay": {
+    "SU3_representation": "Sym^2 fundamental",
+    "ordered_probe_weights": [
+      1,
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "flavour_identity_entries_checked": 36,
+    "wrong_off_diagonal_weight_rejected": true,
+    "source_m_L": 1,
+    "other_left_magnetic_components_assumed_BPS": false,
+    "target_R_charges": [
+      [
+        5,
+        2,
+        2
+      ],
+      [
+        3,
+        4,
+        2
+      ],
+      [
+        3,
+        2,
+        4
+      ],
+      [
+        4,
+        3,
+        2
+      ],
+      [
+        4,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        3
+      ]
+    ],
+    "flavour_product_dimensions": [
+      18,
+      10,
+      8
+    ],
+    "target_dimension_inferred_from_one_loop": false,
+    "code_sha256": "0f293685f13b72bae31f0b3d4feeef00e9b44b8ffa995ef3968b7c70d42cbc14"
   },
   "target_spectrum_computed": false,
-  "limitations": [
-    "The exact USp4 block dimension and spectrum are uncomputed.",
-    "No statistical or subsequent chaos gate is accepted."
-  ]
+  "exact_69_state_inference_accepted": false,
+  "later_chaos_gates_accepted": false,
+  "score_ledger_edited": false
 }
