@@ -2278,13 +2278,13 @@ Maximum: **6 points**.
 
 ### L-G01
 
-**A permitted physical chaos diagnostic is defined — 1 points — open**
+**A permitted physical chaos diagnostic is defined — 1 points — met**
 
 **Scored prerequisites:** F-D01, F-D02.
 
-**Assessment:** No public observable specification was found. The degenerate BPS Hamiltonian and an arbitrary coefficient matrix do not supply it.
+**Assessment:** The intrinsic physical product-amplitude endomorphism satisfies all unchanged definition conditions: exact separated Ward descent, full physical mixing, charge preservation, Hermiticity, fixed normalization, physical simplicity and prospectively registered hypotheses. Independent Wick and radial/tensor controls agree exactly. No exact target dimension or target spectrum is inferred from the69-state leading block.
 
-**Next calculation:** Derive an admissible correlator-based diagnostic; if its assumptions fail, expose the obstruction and revise the question explicitly.
+**Next calculation:** Calibrate the frozen statistical and numerical controls under L-G02, then construct the complete exact physical target blocks before any spectrum claim.
 
 #### Source test L-G01
 
@@ -2304,17 +2304,17 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md).
+**Pinned evidence:** [physical_diagnostic_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/README.md); [physical_diagnostic_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md).
 
 ### L-G02
 
-**The chaos-analysis pipeline passes matched controls — 1 points — open**
+**The chaos-analysis pipeline passes matched controls — 1 points — met**
 
 **Scored prerequisites:** L-G01.
 
-**Assessment:** Classical charge infrastructure exists, but no physical chaos calibration pipeline is public.
+**Assessment:** The prospectively frozen finite reference ensembles pass every unchanged calibration condition. All 256 complete 128-level spectra, exact input hashes, numerical enclosures, symmetry certificates and basis/physical/null controls were independently replayed. The structured ensemble has 1 false positive in 128 trials and the random ensemble has 0 misses in 128 trials; both fixed exact binomial tests pass. Confidence statements apply only to the declared independent uniform-seed reference model. No physical target spectrum or chaos conclusion is inferred.
 
-**Next calculation:** Freeze reference ensembles, test windows and numerical error bounds before analyzing the target dataset.
+**Next calculation:** Construct the complete exact physical target blocks and both physical probes required by L-G03; preserve the frozen reference pipeline and report any target inadequacy or inconclusive outcome.
 
 #### Source test L-G02
 
@@ -2334,7 +2334,7 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md).
+**Pinned evidence:** [chaos_calibration_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/60714d6ce932198d0f3dd07ab95a7e27804abdf2/algorithms/chaos_calibration_20261204/RESULT.md); [chaos_calibration_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/60714d6ce932198d0f3dd07ab95a7e27804abdf2/algorithms/chaos_calibration_20261204/INDEPENDENT_REVIEW.md).
 
 ### L-G03
 

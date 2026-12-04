@@ -1,0 +1,47 @@
+{
+  "I10_current_generator_resume": {
+    "complete_identity_dimension": 16,
+    "passed": true,
+    "resumed_full_bank_sha256": "7143bc5281bfc6b7d1aa91eed87a9e30b67584c1e1ed1fd7077ef0aa4cd8d4a2",
+    "source_relations_sha256": "af6d0975bb475145adc14e25c9e87ff978c2d381ed7d7ed8e4d46f222a3e1264"
+  },
+  "byte_identical_pickle_restoration_claim": false,
+  "checks": [
+    {
+      "length": 10,
+      "packet_sha256": "1c04c0bc9ad2fc3e02c1ee5ada03193fc248ffeaa64b21916379c8c5fa36a1d0",
+      "receipt": "identity_checkpoint/receipts/replayed-identities-Y10.json",
+      "receipt_sha256": "10f24c5794c57ed6ad97f77355c2d0fac2fb549aadee821759c58acb8f7ff8f9",
+      "verified_recipe_rows": 16,
+      "whole_bank_restored": true
+    },
+    {
+      "length": 11,
+      "packet_sha256": "f84b5ee58466e371b2f22e275d25e64363d1f504cd7fccfd9bdfcd9e9cf7b782",
+      "receipt": "identity_checkpoint/receipts/replayed-identities-Y11.json",
+      "receipt_sha256": "0078d7bd57105aa27afd18626199b1d2e650dfb3b12e3ad339b5afa8c3b323ce",
+      "verified_recipe_rows": 1,
+      "whole_bank_restored": false
+    },
+    {
+      "length": 12,
+      "packet_sha256": "a25ab375f1627063d83946801278e0146a9c58c773b73ed918460c1bf641b6b3",
+      "receipt": "identity_checkpoint/receipts/replayed-identities-Y12.json",
+      "receipt_sha256": "fc07bc931746f7071067e850d604d07753be3356e51d12ef48b0f03b9828e0a4",
+      "verified_recipe_rows": 1,
+      "whole_bank_restored": false
+    }
+  ],
+  "maintenance_corruption_check_receipt": "source_snapshots/maintenance-repair.json",
+  "passed": true,
+  "performance_claim": false,
+  "replay_source_sha256": {
+    "compact_identities.py": "8b3b47e18a2089e4be866de17efd28e7a50e1a1c1fcee81c507f45d50adb8e4b",
+    "identity_features.py": "25526298be25561dd1e884507244f42fdd00c855045c514c6be6d5c1e439c1f6",
+    "integer_projector.py": "411461a089cc9747f54a31545d14a1a719db4a432dbb2c0096701561a154532d",
+    "relations.py": "af6d0975bb475145adc14e25c9e87ff978c2d381ed7d7ed8e4d46f222a3e1264"
+  },
+  "scientific_coefficients_checked": true,
+  "scope": "Full16-row I10 recipe restoration and current-version generator resume; first-row recipe controls for I11 and I12. All three banks separately had every saved cochain and full literal Q0 image hashed during packing.",
+  "score_claim": false
+}

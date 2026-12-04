@@ -1,0 +1,34 @@
+{
+  "cpu_ns": 14928430,
+  "minor_replay": [
+    {
+      "available_identities": 124,
+      "file": "identity-features-Y11.json",
+      "full_identity_dimension": 132,
+      "full_images_independently_recomputed": false,
+      "prime": 1000003,
+      "rational_rank_lower_bound": 114,
+      "recomputed_determinant": 191133,
+      "sha256": "a0e95e04049f45ccb3056d249a8d4f0d9ebce7cb3fd4d9a94cc2451755259733"
+    },
+    {
+      "available_identities": 69,
+      "file": "identity-features-Y12.json",
+      "full_identity_dimension": 311,
+      "full_images_independently_recomputed": false,
+      "prime": 1000003,
+      "rational_rank_lower_bound": 68,
+      "recomputed_determinant": 127759,
+      "sha256": "cbf2c9b0eed5123b2540441e5216be9f555c6f21070161c011348700e25347b5"
+    }
+  ],
+  "passed_for_scoped_checks": true,
+  "scope": "Independent bounded source review and saved integer feature-minor replay; no full-polynomial or recipe regeneration",
+  "source_sha256": {
+    "algorithms/sp4_incoming_20261204/extend_image_rank.py": "4727a80a59aed4c0d50bd2c7bde1e5df8f4b0625c82206674a877814486ced36",
+    "algorithms/sp4_incoming_20261204/identity_features.py": "25526298be25561dd1e884507244f42fdd00c855045c514c6be6d5c1e439c1f6",
+    "algorithms/sp4_incoming_20261204/integer_projector.py": "411461a089cc9747f54a31545d14a1a719db4a432dbb2c0096701561a154532d",
+    "algorithms/sp4_incoming_20261204/relations.py": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a",
+    "algorithms/sp4_incoming_20261204/relations_integer.py": "8f4574edc1e0c02f675bd70c461a6965ecaa2d4a46642d1e0a0a6cc75fa9b0b3"
+  }
+}

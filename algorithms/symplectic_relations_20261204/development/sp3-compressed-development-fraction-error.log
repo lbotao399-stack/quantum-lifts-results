@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/c0d48564d12b/quantum-lifts-results/algorithms/symplectic_relations_20261204/compressed_quotient.py", line 174, in <module>
+    run(a.work,a.middle,a.target,a.output,a.centre,a.rank,a.projection)
+  File "/workspace/scratch/c0d48564d12b/quantum-lifts-results/algorithms/symplectic_relations_20261204/compressed_quotient.py", line 109, in run
+    exact_image_rank=int(fmpq_mat([[row.get(i,0) for i in range(width)] for row in source_coordinates]).rank())
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "flint/types/fmpq_mat.pyx", line 75, in flint.types.fmpq_mat.fmpq_mat.__init__
+  File "flint/types/fmpq.pyx", line 90, in flint.types.fmpq.fmpq.__init__
+TypeError: cannot create fmpq from object of type <class 'fractions.Fraction'>

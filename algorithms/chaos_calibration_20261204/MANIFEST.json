@@ -1,0 +1,50 @@
+{
+  "schema": "prospective-calibration-seal-v1",
+  "state": "Not executed; no matrix or spectrum generated",
+  "public_science_base_commit": "8caab41b345cc6a2aa96fd3138fe374125ec90d1",
+  "files": [
+    {
+      "path": "PLAN.json",
+      "bytes": 7443,
+      "sha256": "de746d8824221a71d36a903db7fa42beaffd4eff02a84b890677435dd8d1d486"
+    },
+    {
+      "path": "SEEDS.json",
+      "bytes": 18563,
+      "sha256": "f952fe3d226ea687db0075bd15b4ede33b5431c7d6b5264b7b43e2fa40bd05cc"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8468,
+      "sha256": "279b53fe77d2e7c695effa6af6f54f37d823670fdeffcc97c4c4d39cf6dd3895"
+    },
+    {
+      "path": "NUMERICAL_PROOF.md",
+      "bytes": 8904,
+      "sha256": "6973ed413650e10189062bf3c4d21b2a8d778e5721083d316e74cfd338f564d2"
+    },
+    {
+      "path": "numeric_certificate.py",
+      "bytes": 6460,
+      "sha256": "d81fa829cc50a384d0a5485a4f4693741f1c2409169286fd17f7fbe77cd7863a"
+    },
+    {
+      "path": "run.py",
+      "bytes": 14892,
+      "sha256": "4b22403048aba4129f05a19a644962756ce5be0a19133927d027d8c2d1b3d0bc"
+    },
+    {
+      "path": "independent_statistics.py",
+      "bytes": 3747,
+      "sha256": "720625e23d969219ede72d1654b2d8f58214d8eaaba3feddba18cbcf5d4cb740"
+    }
+  ],
+  "physical_benchmark_sha256": "5f23d5c55eb12aec932ba65537e524e1824fa2d7d8e3949bef4fef882e15a6c8",
+  "target_spectra_computed": false,
+  "registration_commit": "To be supplied by the immutable public commit containing these bytes",
+  "preservation_amendment": {
+    "prior_unexecuted_registration": "046ff0d6b69f1c622bd273fbada631c8f64185ec",
+    "matrix_and_spectrum_count_before_amendment": 0,
+    "changes": "Append and fsync every complete record, save current attempted input/spectrum before certification, and mark caught failures or CPU cap. No seed, mathematical test, threshold, sampling count, numerical method or cap changed."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "archived": [
+    {
+      "archived_path": "algorithms/sp4_incoming_20261204/source_snapshots/relations_v1.py",
+      "executed_path": "algorithms/sp4_incoming_20261204/relations.py",
+      "sha256": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a"
+    },
+    {
+      "archived_path": "algorithms/sp4_incoming_20261204/source_snapshots/extend_image_rank_v1.py",
+      "executed_path": "algorithms/sp4_incoming_20261204/extend_image_rank.py",
+      "sha256": "4727a80a59aed4c0d50bd2c7bde1e5df8f4b0625c82206674a877814486ced36"
+    },
+    {
+      "archived_path": "algorithms/sp4_incoming_20261204/source_snapshots/compact_identities_screen_v1.py",
+      "executed_path": "algorithms/sp4_incoming_20261204/compact_identities.py",
+      "sha256": "351ba7f32b3c461d1a676e352d3aa234390cf68344c75ecbd43f14c63191a550"
+    }
+  ],
+  "scope": "Exact executed source versions before decoder/provenance repair; no mathematical rerun or performance claim.",
+  "support_screen_additional_dependencies": {
+    "algorithms/sp4_incoming_20261204/compact_identities.py": "351ba7f32b3c461d1a676e352d3aa234390cf68344c75ecbd43f14c63191a550",
+    "algorithms/sp4_incoming_20261204/identity_features.py": "25526298be25561dd1e884507244f42fdd00c855045c514c6be6d5c1e439c1f6"
+  },
+  "support_screen_note": "The frozen registration omitted these two transitive helper hashes. They are preserved after the completed run and before modification; no prospective-performance claim is made."
+}

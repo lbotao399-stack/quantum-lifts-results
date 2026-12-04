@@ -1,0 +1,185 @@
+{
+  "acceptance_performance_claim": false,
+  "runs": [
+    {
+      "file": "pfaffian-sp3-y8.json.gz",
+      "sha256": "10682a8ac402791b54b238b32e2442b709930663169799c9e796e937baadccfe",
+      "summary": {
+        "attempts": 2546,
+        "dependent_attempts": 1471,
+        "formal_dimension": 2624,
+        "generated_relation_dimension": 65,
+        "generation": {
+          "formal_trace_words": 12805,
+          "highest_weight_columns": 2624,
+          "raising_columns": 12805,
+          "raising_rows": 10181,
+          "trace_shapes": 1450
+        },
+        "length": 8,
+        "native_dimension": 2559,
+        "passed": true,
+        "proof": "Every generated row is the dotted spin-zero component of a full symplectic Pfaffian rank identity. The nonzero minor and independent formal/native characters prove equality with the entire finite relation space.",
+        "rank": 3,
+        "required_relation_dimension": 65,
+        "schema": "complete-symplectic-pfaffian-relations-v1",
+        "source_sha256": {
+          "generate.py": "b1cd3b52d36f9b627ecc3b4e8377fdc53ea232e2f636b148d6943f9a57cedc1a",
+          "pfaffian.py": "99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb"
+        },
+        "wall_ns": 24285926192,
+        "weight": [
+          3,
+          3,
+          5,
+          0,
+          0
+        ],
+        "zero_attempts": 1010
+      }
+    },
+    {
+      "file": "pfaffian-sp3-y9.json.gz",
+      "sha256": "07d55522d97ecedc9a06dd54ff9ff58174ce6a49fd946609665aab2a486be391",
+      "summary": {
+        "attempts": 2995,
+        "dependent_attempts": 1386,
+        "formal_dimension": 2870,
+        "generated_relation_dimension": 181,
+        "generation": {
+          "formal_trace_words": 12626,
+          "highest_weight_columns": 2870,
+          "raising_columns": 12626,
+          "raising_rows": 9756,
+          "trace_shapes": 1260
+        },
+        "length": 9,
+        "native_dimension": 2689,
+        "passed": true,
+        "proof": "Every generated row is the dotted spin-zero component of a full symplectic Pfaffian rank identity. The nonzero minor and independent formal/native characters prove equality with the entire finite relation space.",
+        "rank": 3,
+        "required_relation_dimension": 181,
+        "schema": "complete-symplectic-pfaffian-relations-v1",
+        "source_sha256": {
+          "generate.py": "b1cd3b52d36f9b627ecc3b4e8377fdc53ea232e2f636b148d6943f9a57cedc1a",
+          "pfaffian.py": "99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb"
+        },
+        "wall_ns": 32812777768,
+        "weight": [
+          3,
+          3,
+          5,
+          0,
+          0
+        ],
+        "zero_attempts": 1428
+      }
+    },
+    {
+      "file": "pfaffian-sp3-y10.json.gz",
+      "sha256": "a3ef69eab88772a09895273151b35429292179b0e5a8bdfaad410a9b283625f4",
+      "summary": {
+        "attempts": 3033,
+        "dependent_attempts": 1131,
+        "formal_dimension": 1455,
+        "generated_relation_dimension": 174,
+        "generation": {
+          "formal_trace_words": 6195,
+          "highest_weight_columns": 1455,
+          "raising_columns": 6195,
+          "raising_rows": 4740,
+          "trace_shapes": 667
+        },
+        "length": 10,
+        "native_dimension": 1281,
+        "passed": true,
+        "proof": "Every generated row is the dotted spin-zero component of a full symplectic Pfaffian rank identity. The nonzero minor and independent formal/native characters prove equality with the entire finite relation space.",
+        "rank": 3,
+        "required_relation_dimension": 174,
+        "schema": "complete-symplectic-pfaffian-relations-v1",
+        "source_sha256": {
+          "generate.py": "b1cd3b52d36f9b627ecc3b4e8377fdc53ea232e2f636b148d6943f9a57cedc1a",
+          "pfaffian.py": "99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb"
+        },
+        "wall_ns": 30064208159,
+        "weight": [
+          3,
+          3,
+          5,
+          0,
+          0
+        ],
+        "zero_attempts": 1728
+      }
+    },
+    {
+      "file": "pfaffian-blocks-sp3-y9.json.gz",
+      "sha256": "64b544587d1536f30cb1849b96341400acd7aaf123aa4ecdc09e36bb5cb28f11",
+      "summary": {
+        "attempts": 1979,
+        "cpu_ns": 26793618955,
+        "formal_dimension": 2870,
+        "generated_relation_dimension": 181,
+        "length": 9,
+        "native_dimension": 2689,
+        "passed": true,
+        "proof": "Every row is a dotted spin-zero component of the full symplectic Pfaffian rank identity. Separate nonzero minors saturate all formal-minus-native character dimensions; all multigrades are retained.",
+        "rank": 3,
+        "required_relation_dimension": 181,
+        "schema": "complete-symplectic-pfaffian-relations-v1",
+        "source_sha256": {
+          "generate.py": "b1cd3b52d36f9b627ecc3b4e8377fdc53ea232e2f636b148d6943f9a57cedc1a",
+          "generate_blocks.py": "d0ce66ca10197d54c6aa94d4bb370552e3adbf2550b65f9a7e87fca54f2d8634",
+          "pfaffian.py": "99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb"
+        },
+        "wall_ns": 26898115779,
+        "weight": [
+          3,
+          3,
+          5,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "file": "pfaffian-hashed-sp3-y9.json.gz",
+      "sha256": "793ad4b1e93900eb5253ecb2f9029b392ee8c64f1ff3c87a80c56c4299aa5190",
+      "summary": {
+        "attempts": 1979,
+        "cpu_ns": 28825927806,
+        "formal_dimension": 2870,
+        "generated_relation_dimension": 181,
+        "length": 9,
+        "native_dimension": 2689,
+        "passed": true,
+        "proof": "Every row is a dotted spin-zero component of the full symplectic Pfaffian rank identity. Separate nonzero minors saturate all formal-minus-native character dimensions; all multigrades are retained.",
+        "rank": 3,
+        "required_relation_dimension": 181,
+        "schema": "complete-symplectic-pfaffian-relations-v1",
+        "selection": {
+          "feature_dimension": 256,
+          "feature_injectivity_assumed": false,
+          "final_minor_in_full_native_trace_coordinates": true,
+          "method": "Three deterministic integer feature contributions per full trace word; feature rank is used only as a certified independence lower bound.",
+          "omitted_mathematical_directions": false,
+          "overflow_bound": "3 * number_of_terms * (1000003-1)^2 < 2^63, checked for every candidate"
+        },
+        "source_sha256": {
+          "generate.py": "b1cd3b52d36f9b627ecc3b4e8377fdc53ea232e2f636b148d6943f9a57cedc1a",
+          "generate_blocks.py": "d0ce66ca10197d54c6aa94d4bb370552e3adbf2550b65f9a7e87fca54f2d8634",
+          "generate_hashed.py": "035a3d5ce53c1d45744489a49614cb4a401ddeb869bf808a7817f4b61f0c13e8",
+          "pfaffian.py": "99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb"
+        },
+        "wall_ns": 28826568832,
+        "weight": [
+          3,
+          3,
+          5,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}
