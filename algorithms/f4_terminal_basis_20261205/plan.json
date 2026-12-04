@@ -1,0 +1,22 @@
+{
+  "schema": "f4-native-terminal-basis-plan-v1",
+  "date": "2026-12-05",
+  "principal_gate": "L-C04",
+  "score_points": 0,
+  "native_dimension": 704,
+  "ordinary_Taylor_highest_weight": [4,4,4,2],
+  "native_Taylor_type": [4,4,3,3],
+  "jet_content": "Fourteen independent even first jets; literal full26 traces and all labelled epsilon slots.",
+  "prime": 1009,
+  "recipe_seed": 202612052,
+  "recipe_count": 4096,
+  "point_seeds": [202612081,202612082,202612083,202612084,202612085,202612086,202612087,202612088],
+  "frame_coordinates_per_point": 208,
+  "recipe_distribution": "All34 positive trace partitions. One recipe per positive case, then integer quotas weighted by universal Schur multiplicities with largest remainders; deterministic quota-deficit interleaving. Every candidate uses all14 labelled slots. At most256 attempts at a fresh formal trace monomial, after which a flagged repeated or zero cochain is retained without any independence assertion.",
+  "resource_limits": {"workers":1,"process_cpu_seconds":2400,"address_space_bytes":3221225472,"maximum_cache_entries":12000},
+  "checkpoint": "Every completed8-by208 derivative vector and8 scalar values retained. Every32-row block saves exact pivots, original recipe indices and reduced basis. Resume authenticates code, plan, native inputs, complete recipe bank, completed block hashes, and rank checkpoint.",
+  "mathematical_acceptance": "A nonzero704-by704 original-recipe minor proves rational polynomial independence against the exact native character upper bound704. Every scalar cochain has Q0=0 because Q0 annihilates all first jets. This does not give the incoming3720-to704 map, the predecessor10007space, or L-C04 by itself.",
+  "frame_limit": "At a generic point the208 derivatives obey64 independent gauge/flavour relations, so there are at most144 independent functionals perpoint. Eight points provide at most1152 independent functionals; actual704rank remains mandatory.",
+  "development_disclosure": "Before the full-bank registration, the original first-only public pilot recipes0and1 were compared at seeds202612042and202612081 at primes1009and1013. All1664 complete coordinate derivatives and8 scalar values matched the unchanged integer Python oracle. No new bank vector was evaluated.",
+  "independent_acceptance": "Every entry of the final selected original-recipe minor must be regenerated with the unchanged Python integer terminal-opening oracle, followed by an independent finite-field determinant. No sampled zero is promoted to a rational relation or polynomial identity."
+}

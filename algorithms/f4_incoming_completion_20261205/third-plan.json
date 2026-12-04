@@ -1,0 +1,63 @@
+{
+  "schema": "F4-complete-third-jet-bank-plan-v1",
+  "date": "2026-12-05",
+  "principal_gate": "L-C04",
+  "score_points": 0,
+  "scope": "The entire 904-dimensional one-independent-third-jet predecessor summand. The separate 9103 two-second-jet summand remains mandatory for the complete 10007 predecessor space.",
+  "native_dimension": 904,
+  "native_dotted_first_weight": [
+    4,
+    4,
+    2,
+    2,
+    2
+  ],
+  "native_Taylor_type": [
+    4,
+    4,
+    3,
+    3
+  ],
+  "ordinary_highest_weight": [
+    4,
+    4,
+    4,
+    2
+  ],
+  "native_content": "One independent third jet and eleven first jets; no third jet is replaced by its Jacobi image.",
+  "prime": 1009,
+  "recipe_seed": 202612052,
+  "recipe_count": 8192,
+  "point_seeds": [
+    202612071,
+    202612072,
+    202612073,
+    202612074,
+    202612075,
+    202612076,
+    202612077,
+    202612078
+  ],
+  "source_coordinates_per_point": 208,
+  "action_coordinates_per_point": 312,
+  "source_frame_columns": 1664,
+  "trace_partition_cases": 42,
+  "universal_trace_bound_sum": 2346,
+  "connected_trace_bound": [
+    594,
+    226
+  ],
+  "recipe_distribution": "All 42 marked trace partitions are listed. Every positive character-bound case receives a deterministic quota proportional to that bound, with largest remainders and interleaved quota deficits. Proven zero cases contribute no recipe. These universal bounds are not an F4 trace-spanning assertion.",
+  "allowed_inputs": "Pinned public full26 generators, existing complete native character inventory, literal Taylor/sign definitions and generic exact word/rank kernels. No known predecessor basis, colour-selection map or quarantined material is read.",
+  "resource_limits": {
+    "workers": 1,
+    "cumulative_process_cpu_seconds": 1800,
+    "address_space_bytes": 3221225472,
+    "maximum_cache_entries": 20000,
+    "block_recipes": 64
+  },
+  "checkpoint": "Flush every full 208-source and 312-action vector at every point before recording the next recipe. Persist all recipes, the exact six-term differential for each recipe, completed frame/action hashes, actual rank, original selected recipes and selected coordinates. Resume only identical input/code/build pins.",
+  "acceptance": "A nonzero order-904 minor of original native recipes, independently reconstructed, proves this complete summand against its exact character dimension. Any lower rank remains only a lower bound. All 10007 incoming and 704 outgoing cochains, the combined incoming rank 3016 versus 3017 and all homogeneous freedoms remain separate L-C04 obligations.",
+  "development_disclosure": "Before this plan, three deterministic trace-product control recipes were compared at two of these points at primes 1009 and 1013: all 6240 source/action coefficients, twelve literal derivative scalar comparisons and twelve Q0-squared checks passed in 13.589077502 whole-process CPU seconds. This is public correctness development, not a held-out discovery or performance trial.",
+  "launch_status_at_registration": "Not launched; await parent checkpoint and a free heavy-worker slot."
+}

@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "reviewer": "f4_completion independent child",
+  "public_pilot_recipe_index": 2,
+  "public_pilot_seed": 202612041,
+  "point_seed": 202612081,
+  "prime": 1009,
+  "complete_coordinate_comparisons": 208,
+  "scalar_comparisons": 1,
+  "coordinate_sha256": "481416295a7931388b15a56a57790cd120da9d3bc00b189d52e92814b46eaf6c",
+  "scalar_value": 488,
+  "cpu_seconds": 1.470467533,
+  "peak_rss_bytes": 87371776,
+  "source_sha256": {
+    "batched_terminal.py": "2b8949760f4e5480b3d4c3808d161e00410ee2d767423b005ccdddd6c3a651f6",
+    "bank.py": "9a5e2deae72de31748171ee5602e190ac530e209b89c1be8c666434d2e535991",
+    "run.py": "358fc719f9225a663d899902867b3ab80031d154135d5428ff02a84150ce1505",
+    "plan.json": "55eda4beb4a55556f77d30d500907fc58ae3ed5df24d7f6c73e9e2e621835334"
+  },
+  "scope": "Fresh existing-public-pilot cochain only; no new registered full-bank vector evaluated.",
+  "runner_review": {
+    "previous_observed_source_sha256": "54133de87b115a76891c0aa9b69c262ad8503a8303bf1c31a6286665142cdf9e",
+    "reviewed_final_source_sha256": "358fc719f9225a663d899902867b3ab80031d154135d5428ff02a84150ce1505",
+    "execution_scope": "Evaluator and unchanged integer reference were executed; runner revisions were independently code-reviewed only. Coefficient/control data are unchanged.",
+    "accepted_changes": [
+      "Durable row hashes ignore uncommitted tails.",
+      "Versioned rank files retain the last committed checkpoint."
+    ]
+  }
+}
