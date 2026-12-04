@@ -1,5 +1,13 @@
 # Roadmap history
 
+## Complete Sp4 length-ten identity map — 2026-12-04 — no score change
+
+- The [new exact I10 result](../algorithms/sp4_quantum_checkpoint_20261204/README.md) proves `rank(Q0:I10->I11)=16` with native-word determinant372995 modulo1000003. Independent native and literal differentials agree on all **274429** full image coefficients, all16 nilpotence identities and all256 arithmetic coordinate-Gram entries. Complete source dimension16 supplies the matching characteristic-zero upper bound.
+- Exact nilpotence gives `rank(Q0:I11->I12)<=132-16=116`; the inherited independent lower bound is115. This leaves a genuine one-rank question.
+- The original four-point attempt remains at188. The separately registered sixteen-point construction reaches195, determinant919103 modulo1000003, after253 inherited and339 fresh recipes; its196 goal is unmet and complete independent replay remains pending. All72944 overlapping coordinates match the original frame.
+- The interrupted literal verification retains seven atomic rows and its actual observed resource sample. A separately proved Cartan-only coefficient aggregation passes83104 word-value and592 coefficient-sum controls and supports the ongoing full replay. The original reader's serialization failure and its schema-correct replacement are both documented.
+- Full incoming vanishing, all-order nonzero survival and quantum-product independence are not established. The unchanged score remains **57/100**.
+
 ## Complete native F4 terminal-gradient checkpoint — 2026-12-04 — no score change
 
 - The [terminal first-jet oracle](../algorithms/f4_native_checkpoint_20261204/terminal/README.md) opens every one of the14 even occurrences, retaining all `4*52=208` native derivatives per supplied trace recipe. All **832** literal coordinate comparisons, four scalar-source comparisons, four Euler identities,52 flavour identities and208 gauge contractions pass.

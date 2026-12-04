@@ -1,0 +1,20 @@
+{
+  "schema": "sp4-independent-literal-Cartan-slow-attempt-v1",
+  "date": "2026-12-04",
+  "exit_code": 130,
+  "termination": "Deliberately interrupted after the observed costly large-row reconstruction; all completed atomic rows retained unchanged.",
+  "completed_rows": 7,
+  "checkpoint_file": "independent-extended-lower-bound-slow.json",
+  "checkpoint_sha256": "6deb0e89f92532f9bfa16e018b99d9c477918399ea6898fd1a2e8da5d507f339",
+  "source_sha256": "ab8de404a3630dd73018ce59cc57d170f1fa78cd34b5f5e11325bd1699b68938",
+  "verifier_sha256": "8189acb9fcf88a771db37927250b28c7c0430ce37d3197c711751c48ecfbcfc8",
+  "last_reported_resource_sample": {
+    "verified_rows": 5,
+    "cpu_ns": 263148276019,
+    "peak_rss_kib": 400300
+  },
+  "final_process_resource_usage_available": false,
+  "resource_scope": "The last reported sample is an observed lower bound on total CPU and peak memory, not a final process receipt.",
+  "mathematical_status": "Partial independent verification only; no195-rank or complete incoming claim accepted from this attempt.",
+  "replacement_plan": "Separately reviewed exact graded-commutative normalization for Cartan evaluation only, with full native Q0 and all400 coordinates retained."
+}
