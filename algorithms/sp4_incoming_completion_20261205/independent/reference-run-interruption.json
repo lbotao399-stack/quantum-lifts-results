@@ -1,0 +1,43 @@
+{
+  "schema": "Sp4-independent-reference-prefix-interruption-v1",
+  "deliberately_interrupted": true,
+  "observed_exit_code": 130,
+  "reason": "Preserve the verified prefix and use separately reviewed independent cached native arithmetic for the remaining rows.",
+  "retained_complete_rows": 35,
+  "reference_receipt_sha256": "a5e2cb0ac5593449fac90cb7f9ba065500c10fb1301ece749386e14bbcc1ba3f",
+  "byte_identical_prefix_copy_sha256": "a5e2cb0ac5593449fac90cb7f9ba065500c10fb1301ece749386e14bbcc1ba3f",
+  "reference_source_pins": {
+    "code_sha256": "e36d21c90c5844b5cfaaa8e4999b0f214f80e2cc23a5a9de42f37852b1b447e7",
+    "dependencies": {
+      "PACKED_RANK_PROOF.md": "3e8945c0486577c7b540ba979d9a97538417d9e6bc25e878a7050545ac63e117",
+      "packed_rank.py": "37a3229c1d99f91faf870a0713930646171e5b486a93b6164b403df4b679e594",
+      "relations.py": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a",
+      "verify_augmented_rank.py": "63ed2ca546c00c671cf8f7bde123f7a9e0ae88ef519673a6f8dbf183d90b5609",
+      "verify_packed_ranks.py": "8c4000b1c4c58fde3ccaf403dbcc2f9035efc9814ed06085e212cde7e6bd091b"
+    },
+    "native_inputs": {
+      "algorithms/native_solver_20261204/sp3_blocks.py": "faa1a54949b4f3af4c3940561378be9858d8f50c75b16f04e09cbcbf758fd13e",
+      "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+      "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+      "algorithms/primitive_search_continuation_20261204/general_highest_projector.py": "ca4f301f9b585d5768ae6e618c5256c467cb098fac91be0431d223ac21bfa0f0",
+      "algorithms/primitive_search_continuation_20261204/project_parent_highest_weight.py": "8ec2b308f8ab5a0bc02514a2f97edc358d8f723869f2602edadadf05d5f8a8ac",
+      "algorithms/sp4_incoming_20261204/PLAN.json": "f40c68a39c240e86b8375f344a177bb1f79a0d04062e0a7f8d2dc62f25daeae6",
+      "algorithms/sp4_incoming_20261204/relations.py": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a",
+      "algorithms/symplectic_relations_20261204/generate.py": "b1cd3b52d36f9b627ecc3b4e8377fdc53ea232e2f636b148d6943f9a57cedc1a",
+      "algorithms/symplectic_relations_20261204/pfaffian.py": "99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb"
+    },
+    "partial_verification_plan_sha256": "c1dbcb0a67612fd02cf253f96e7e43211522659ffc48b3ddfaf50dd508b22390",
+    "plan_sha256": "6f5772421cd042e19b59950591d46a4a40298a0b1c03148990b9129fa9523f46",
+    "source_sha256": "ab8de404a3630dd73018ce59cc57d170f1fa78cd34b5f5e11325bd1699b68938",
+    "verifier_sha256": "a6b61581ec0049e427c97a3009a33abe8ae93ffa7e9d54fa73a783b891e88622"
+  },
+  "last_observed_progress": {
+    "stage": "independent_extended_Cartan",
+    "verified_rows": 35,
+    "cpu_seconds": 340.546985944,
+    "peak_rss_kib": 425764
+  },
+  "final_process_cpu_and_peak_unavailable": true,
+  "log_sha256": "297e12675bf720f5a6870f33b23ed559a94bc7e3002fbb5e81758f68c2c20d76",
+  "no_complete_rank195_claim_from_this_run": true
+}
