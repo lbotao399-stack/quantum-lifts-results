@@ -1,0 +1,168 @@
+{
+  "cpu_ns": 29942397,
+  "extended_receipt_checks": [
+    {
+      "file": "identity-union-Y11.json",
+      "prime": 1000003,
+      "rank_lower_bound": 130,
+      "recomputed_determinant": 869391,
+      "sha256": "980bca34fe06d2814baed585139fb4d10b973c253140b59e75d0cf6c8743eded"
+    },
+    {
+      "file": "image-extension-Y12.json",
+      "prime": 1000003,
+      "rank_lower_bound": 106,
+      "recomputed_determinant": 293530,
+      "sha256": "8c22989575365643adf9b9690c815f33552aebc05a343a577478a56701709e0b"
+    }
+  ],
+  "maintenance_repair": {
+    "archived_sources_verified": [
+      {
+        "archived_path": "algorithms/sp4_incoming_20261204/source_snapshots/relations_v1.py",
+        "executed_path": "algorithms/sp4_incoming_20261204/relations.py",
+        "sha256": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a"
+      },
+      {
+        "archived_path": "algorithms/sp4_incoming_20261204/source_snapshots/extend_image_rank_v1.py",
+        "executed_path": "algorithms/sp4_incoming_20261204/extend_image_rank.py",
+        "sha256": "4727a80a59aed4c0d50bd2c7bde1e5df8f4b0625c82206674a877814486ced36"
+      },
+      {
+        "archived_path": "algorithms/sp4_incoming_20261204/source_snapshots/compact_identities_screen_v1.py",
+        "executed_path": "algorithms/sp4_incoming_20261204/compact_identities.py",
+        "sha256": "351ba7f32b3c461d1a676e352d3aa234390cf68344c75ecbd43f14c63191a550"
+      }
+    ],
+    "coefficient_first_export_decode_roundtrip": true,
+    "cpu_ns": 745927299,
+    "current_source_sha256": {
+      "algorithms/sp4_incoming_20261204/compact_identities.py": "8b3b47e18a2089e4be866de17efd28e7a50e1a1c1fcee81c507f45d50adb8e4b",
+      "algorithms/sp4_incoming_20261204/extend_image_rank.py": "73acead97051ad6a88514bfc8c15a325f0a1c593af5c88d31ab295553c7a5b38",
+      "algorithms/sp4_incoming_20261204/relations.py": "af6d0975bb475145adc14e25c9e87ff978c2d381ed7d7ed8e4d46f222a3e1264"
+    },
+    "modified_Q0_dependency_rejected": true,
+    "screen_helpers_unchanged_AST": [
+      "digest",
+      "vector"
+    ],
+    "unchanged_dependencies_accepted": true
+  },
+  "migration_receipt_audit": {
+    "all_source_and_packet_and_subreceipt_hashes_match": true,
+    "control_sha256": "cb9fa136d4fcac1a3ac962522fb7634fc98425b22533d92f0726bce03aa48e55",
+    "controls": [
+      {
+        "complete": true,
+        "length": 10,
+        "packet_rows": 16,
+        "replayed_rows": 16
+      },
+      {
+        "complete": false,
+        "length": 11,
+        "packet_rows": 125,
+        "replayed_rows": 1
+      },
+      {
+        "complete": false,
+        "length": 12,
+        "packet_rows": 107,
+        "replayed_rows": 1
+      }
+    ],
+    "independent_full_packet_replay_performed": false,
+    "recorded_source_and_image_digests_match_packet": true
+  },
+  "sampler_checkpoint_sha256": "6654067ca7ae8d95e885c32996abdbc106f9c42fcba307db62ebd6417ad78cda",
+  "sampler_checks": [
+    {
+      "all_three_fermions_on_long_path": [],
+      "attempts": 184,
+      "block": 0,
+      "content_count": 3,
+      "rng_state_matches": true
+    },
+    {
+      "all_three_fermions_on_long_path": [
+        {
+          "content_index": 4,
+          "zero_based_attempt": 394
+        },
+        {
+          "content_index": 4,
+          "zero_based_attempt": 504
+        },
+        {
+          "content_index": 4,
+          "zero_based_attempt": 604
+        }
+      ],
+      "attempts": 614,
+      "block": 1,
+      "content_count": 10,
+      "rng_state_matches": true
+    }
+  ],
+  "scope": "Independent sampler-only replay and saved feature minors; no Pfaffian or literal-image regeneration",
+  "source_pins": {
+    "algorithms/native_solver_20261204/sp3_blocks.py": "faa1a54949b4f3af4c3940561378be9858d8f50c75b16f04e09cbcbf758fd13e",
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/primitive_search_continuation_20261204/general_highest_projector.py": "ca4f301f9b585d5768ae6e618c5256c467cb098fac91be0431d223ac21bfa0f0",
+    "algorithms/primitive_search_continuation_20261204/project_parent_highest_weight.py": "8ec2b308f8ab5a0bc02514a2f97edc358d8f723869f2602edadadf05d5f8a8ac",
+    "algorithms/sp4_incoming_20261204/PLAN.json": "f40c68a39c240e86b8375f344a177bb1f79a0d04062e0a7f8d2dc62f25daeae6",
+    "algorithms/sp4_incoming_20261204/relations.py": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a",
+    "algorithms/symplectic_relations_20261204/generate.py": "b1cd3b52d36f9b627ecc3b4e8377fdc53ea232e2f636b148d6943f9a57cedc1a",
+    "algorithms/symplectic_relations_20261204/pfaffian.py": "99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb"
+  },
+  "support_screen": {
+    "accepted_full_polynomial_checks": [
+      {
+        "full_image_recomputed": true,
+        "full_source_reconstructed": true,
+        "image_terms": 11447,
+        "recipe_index": 0,
+        "row_sha256": "44e380b279c1ab2fd4b7baa96a17cb32f5b94e989381b41c9f0430b06bcaf17f",
+        "source_terms": 2736
+      }
+    ],
+    "cpu_ns": 1736431997,
+    "independent_recipe_enumeration": "All105 pairings of8 distinct positions, quotient by the resulting unordered scalar letter-pair multiset; all distinct fermion permutations; exact round-robin plan equality",
+    "minors": [
+      {
+        "kind": "source_union",
+        "prime": 1000003,
+        "rank_lower_bound": 131,
+        "recomputed_determinant": 573549
+      },
+      {
+        "kind": "Q0_image",
+        "prime": 1000003,
+        "rank_lower_bound": 115,
+        "recomputed_determinant": 367050
+      }
+    ],
+    "other_full_recipe_replays": 0,
+    "per_content_recipe_counts": [
+      12,
+      9,
+      3,
+      9,
+      6,
+      2,
+      3,
+      6,
+      2,
+      1
+    ],
+    "plan_sha256": "58b12884401f62cec7ed8dbffcd0cf8a027172b0a6535a6dbd8a94c97ed27108",
+    "recipe_count": 53,
+    "result_sha256": "19f3898d69a40559d24996c556db507ca08f6c115630c0d771473fcdcd393f64",
+    "source_code_sha256": {
+      "algorithms/sp4_incoming_20261204/identity_features.py": "25526298be25561dd1e884507244f42fdd00c855045c514c6be6d5c1e439c1f6",
+      "algorithms/sp4_incoming_20261204/integer_projector.py": "411461a089cc9747f54a31545d14a1a719db4a432dbb2c0096701561a154532d",
+      "algorithms/sp4_incoming_20261204/relations.py": "af6d0975bb475145adc14e25c9e87ff978c2d381ed7d7ed8e4d46f222a3e1264"
+    }
+  }
+}

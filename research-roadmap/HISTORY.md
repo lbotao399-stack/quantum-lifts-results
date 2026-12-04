@@ -8,6 +8,12 @@
 - Independent numerical replay regenerates all **32,768** saved eigenvalues, all **254** common-commutant edges and every residual/orthogonality enclosure; independent rational replay verifies all **32,256** adjacent-gap ratios. Exact metric changes, null modes and protected physical levels **40,112** pass. No target spectrum, physical-chaos conclusion, or later chaos gate is claimed.
 - Eight compressed records restore **7,378,975** byte-identical raw bytes with SHA256 authentication. The completed run and every failed classification are retained.
 
+## Finite-colour incoming continuation — 2026-12-04 — no additional points
+
+- At the registered Sp4 incoming weight, literal identity construction now gives a **131-dimensional source span inside the full 132-dimensional space**. The first identity-map rank is between **115 and 116**, and the next has rank at least **106**. Exact characters, nilpotence and the universal acyclicity proof give a finite incoming cohomology dimension at most **311-115-106=90**; they do not prove vanishing.
+- A deterministic support audit showed that 9 of 10 three-fermion contents had not placed all three fermions on the Pfaffian long path during 614 preceding trials. All 53 subsequently fixed recipes completed in **20.207547879 CPU seconds**, producing one new source direction and one new image direction. Independent replay checks the complete **2736-term source**, its **11447-term image**, and both nonzero minors. The bounded next-map phase reaches rank at least106 and retains its full stop record.
+- Compact recipe packets preserve all **16,125,107** accepted source polynomials at lengths10,11,12, every full-image digest, exact feature entries, all recorded attempts, native-source pins and resource receipts. Original executed code versions are retained; successor code repairs an unused decoder and rejects altered source pins on resume. The score remains **57/100**, and the score-60 objective is unfinished.
+
 ## Intrinsic physical diagnostic — 2026-12-04 — 56/100
 
 - Accepted unchanged **L-G01 (+1)**. The sole score is **55+1=56**, with **28/67** gates and11 post-merger scientific points. Weights, dependencies, all90 source tests and the immutable policy are unchanged.
