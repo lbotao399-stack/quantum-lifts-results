@@ -25,12 +25,13 @@
       "status": "in_progress",
       "required_result": "An independently reconstructed nonzero order-196 combined Q0/Cartan minor on the length-12 identity space, together with the existing order-115 boundary minor.",
       "conditional_conclusion": "Complete finite incoming source cohomology 9389-3750-5639=0; combine separately with the accepted outgoing obstruction certificate.",
-      "score_claim": "None. This is a continuation of a known class, not a retrospectively registered new Pro-budget discovery."
+      "score_claim": "None. This is a continuation of a known class, not a retrospectively registered new Pro-budget discovery.",
+      "current_method": "A separate sixteen-point Cartan extension preserves the original four assignments and all384 full-image functionals. The original four-point trial is retained at observed combined rank188; no rank upper bound or score is inferred."
     },
     {
       "task": "F4 native predecessor source/action recovery",
       "directory": "algorithms/f4_native_checkpoint_20261204",
-      "status": "third_jet_oracle_verified_full_basis_open",
+      "status": "third_jet_and_exterior_oracles_verified_full_basis_open",
       "required_result": "Exact native opened jet evaluation with complete coordinate controls; the full 10007 -> 3720 -> 704 obligation remains.",
       "score_claim": "None until the complete unchanged L-C04 test passes.",
       "completed_result": {
@@ -42,6 +43,19 @@
         "producer_peak_rss_bytes": 46059520,
         "independent_peak_rss_bytes": 46534656,
         "independent_review": "algorithms/f4_native_checkpoint_20261204/INDEPENDENT_REVIEW.md"
+      },
+      "exterior_result": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/hessian",
+        "complete_exterior_coefficients": 389376,
+        "complete_action_coefficients": 1248,
+        "batch_vs_row_entry_comparisons": 389376,
+        "literal_scalar_controls": 592,
+        "fresh_reviewer_scalar_checks": 32,
+        "scientific_sha256": "6095c4050ceace7ee5cd7264c632948ffde7493b37da0981852bca245c1048a5",
+        "producer_cpu_ns": 187208277631,
+        "producer_peak_rss_bytes": 175562752,
+        "independent_review": "algorithms/f4_native_checkpoint_20261204/hessian/INDEPENDENT_REVIEW.md",
+        "frozen_reporting_erratum": "312*311/2=48516 distinct off-diagonal pairs plus312 diagonals; the producer checked all97344 ordered skew entries."
       }
     }
   ],
@@ -63,6 +77,10 @@
     {
       "commit": "25f896c8d9a7a45dc9deee19a2bb864465fddff1",
       "result": "Rechecked accepted score57 and persisted continuation state."
+    },
+    {
+      "commit": "4720a05cf8c3667c46370c978bfb5eb3dac8524c",
+      "result": "Complete F4 third-jet recipe source/action oracle, independent replay and review; no score change."
     }
   ]
 }

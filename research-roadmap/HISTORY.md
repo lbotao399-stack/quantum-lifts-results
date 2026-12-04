@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Complete native F4 exterior-matrix checkpoint — 2026-12-04 — no score change
+
+- The [two-second-jet recipe oracle](../algorithms/f4_native_checkpoint_20261204/hessian/README.md) retains all six Taylor pairs and all 52 native colour coordinates in each odd input. Four complete `312*312` matrices contain **389376** coefficients; all agree with the separate row implementation. The complete native actions contain **1248** coefficients.
+- All **256** literal exterior-entry checks, **336** literal action checks, **8** generic contractions and **2** exact nilpotence controls pass. Independent review authenticates every stored block and adds **32** fresh literal scalar comparisons. The checkpoint interrupt/resume and corruption-rejection controls pass. Producer CPU time is **187.208277631 seconds** and peak RSS is **175562752 bytes**.
+- A reporting erratum preserves the frozen executed source: the distinct off-diagonal skew pairs number `312*311/2=48516`, with312 diagonal entries. The producer actually checked all `97344` ordered entries, so its old incorrect count label omits no coefficient or mathematical check. Independent verification reports the correct count.
+- The termwise native proof and four implementation controls certify supplied recipes. They do not establish completeness of the9103 predecessor recipes, the full invariant frame or the `10007 -> 3720 -> 704` obstruction problem. No gate changes and the score remains **57/100**.
+
 ## Bounded F4 source/action checkpoint — 2026-12-04 — no score change
 
 - The [complete third-jet recipe oracle](../algorithms/f4_native_checkpoint_20261204/README.md) returns all `4*52=208` independent source coefficients and all `6*52=312` native classical-action coefficients, preserving the original 26-dimensional defining realization and Taylor signs.
