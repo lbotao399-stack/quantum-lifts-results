@@ -1,0 +1,370 @@
+{
+  "status": "passed",
+  "scope": "Independent core combinatorics and exact native local algebra; not a final task receipt.",
+  "derived_nonsingle_components": [
+    [
+      0,
+      0,
+      2,
+      false,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      1,
+      false,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      false,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      false,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      false,
+      2,
+      2
+    ],
+    [
+      1,
+      1,
+      0,
+      true,
+      2,
+      2
+    ]
+  ],
+  "derived_complete_eight_patterns": [
+    {
+      "pattern": [
+        "closed"
+      ],
+      "single_plus": 3,
+      "single_minus": 3,
+      "ordinary_edges": 2,
+      "capacity_defect": 2,
+      "components": 1
+    },
+    {
+      "pattern": [
+        "ms",
+        "pm"
+      ],
+      "single_plus": 3,
+      "single_minus": 2,
+      "ordinary_edges": 2,
+      "capacity_defect": 2,
+      "components": 9
+    },
+    {
+      "pattern": [
+        "ms",
+        "ps"
+      ],
+      "single_plus": 3,
+      "single_minus": 3,
+      "ordinary_edges": 2,
+      "capacity_defect": 2,
+      "components": 9
+    },
+    {
+      "pattern": [
+        "pm"
+      ],
+      "single_plus": 3,
+      "single_minus": 3,
+      "ordinary_edges": 1,
+      "capacity_defect": 0,
+      "components": 1
+    },
+    {
+      "pattern": [
+        "pm",
+        "pm"
+      ],
+      "single_plus": 2,
+      "single_minus": 2,
+      "ordinary_edges": 2,
+      "capacity_defect": 2,
+      "components": 9
+    },
+    {
+      "pattern": [
+        "pm",
+        "ps"
+      ],
+      "single_plus": 2,
+      "single_minus": 3,
+      "ordinary_edges": 2,
+      "capacity_defect": 2,
+      "components": 9
+    },
+    {
+      "pattern": [
+        "pm",
+        "ss"
+      ],
+      "single_plus": 3,
+      "single_minus": 3,
+      "ordinary_edges": 2,
+      "capacity_defect": 2,
+      "components": 9
+    },
+    {
+      "pattern": [
+        "pms"
+      ],
+      "single_plus": 3,
+      "single_minus": 3,
+      "ordinary_edges": 2,
+      "capacity_defect": 2,
+      "components": 9
+    }
+  ],
+  "auxiliary_component_total": 56,
+  "published_development_control_inventories": [
+    {
+      "power": 6,
+      "rows": 56,
+      "minimal_pfaffian_rows": 55,
+      "next_pfaffian_rows": 1
+    },
+    {
+      "power": 7,
+      "rows": 56,
+      "minimal_pfaffian_rows": 55,
+      "next_pfaffian_rows": 1
+    },
+    {
+      "power": 8,
+      "rows": 56,
+      "minimal_pfaffian_rows": 55,
+      "next_pfaffian_rows": 1
+    }
+  ],
+  "literal_native_second_jet_checks": [
+    {
+      "pair_indices": [
+        0,
+        0
+      ],
+      "second_jet": [
+        2,
+        0,
+        []
+      ],
+      "primitive_factor": "2",
+      "scalar_slots": 0,
+      "ghost_pair_Q1_zero_by_slot_count": true
+    },
+    {
+      "pair_indices": [
+        0,
+        1
+      ],
+      "second_jet": [
+        1,
+        1,
+        []
+      ],
+      "primitive_factor": "1",
+      "scalar_slots": 0,
+      "ghost_pair_Q1_zero_by_slot_count": true
+    },
+    {
+      "pair_indices": [
+        0,
+        2
+      ],
+      "second_jet": [
+        1,
+        0,
+        [
+          0
+        ]
+      ],
+      "primitive_factor": "1",
+      "scalar_slots": 1,
+      "ghost_pair_Q1_zero_by_slot_count": true
+    },
+    {
+      "pair_indices": [
+        0,
+        3
+      ],
+      "second_jet": [
+        1,
+        0,
+        [
+          1
+        ]
+      ],
+      "primitive_factor": "1",
+      "scalar_slots": 1,
+      "ghost_pair_Q1_zero_by_slot_count": true
+    },
+    {
+      "pair_indices": [
+        0,
+        4
+      ],
+      "second_jet": [
+        1,
+        0,
+        [
+          2
+        ]
+      ],
+      "primitive_factor": "1",
+      "scalar_slots": 1,
+      "ghost_pair_Q1_zero_by_slot_count": true
+    },
+    {
+      "pair_indices": [
+        1,
+        1
+      ],
+      "second_jet": [
+        0,
+        2,
+        []
+      ],
+      "primitive_factor": "2",
+      "scalar_slots": 0,
+      "ghost_pair_Q1_zero_by_slot_count": true
+    },
+    {
+      "pair_indices": [
+        1,
+        2
+      ],
+      "second_jet": [
+        0,
+        1,
+        [
+          0
+        ]
+      ],
+      "primitive_factor": "1",
+      "scalar_slots": 1,
+      "ghost_pair_Q1_zero_by_slot_count": true
+    },
+    {
+      "pair_indices": [
+        1,
+        3
+      ],
+      "second_jet": [
+        0,
+        1,
+        [
+          1
+        ]
+      ],
+      "primitive_factor": "1",
+      "scalar_slots": 1,
+      "ghost_pair_Q1_zero_by_slot_count": true
+    },
+    {
+      "pair_indices": [
+        1,
+        4
+      ],
+      "second_jet": [
+        0,
+        1,
+        [
+          2
+        ]
+      ],
+      "primitive_factor": "1",
+      "scalar_slots": 1,
+      "ghost_pair_Q1_zero_by_slot_count": true
+    },
+    {
+      "pair_indices": [
+        2,
+        3
+      ],
+      "second_jet": [
+        0,
+        0,
+        [
+          0,
+          1
+        ]
+      ],
+      "primitive_factor": "1",
+      "scalar_slots": 2,
+      "ghost_pair_Q1_zero_by_slot_count": false
+    },
+    {
+      "pair_indices": [
+        2,
+        4
+      ],
+      "second_jet": [
+        0,
+        0,
+        [
+          0,
+          2
+        ]
+      ],
+      "primitive_factor": "1",
+      "scalar_slots": 2,
+      "ghost_pair_Q1_zero_by_slot_count": false
+    },
+    {
+      "pair_indices": [
+        3,
+        4
+      ],
+      "second_jet": [
+        0,
+        0,
+        [
+          1,
+          2
+        ]
+      ],
+      "primitive_factor": "1",
+      "scalar_slots": 2,
+      "ghost_pair_Q1_zero_by_slot_count": false
+    }
+  ],
+  "complete_second_jet_count": 12,
+  "divided_identical_ghost_factor_count": 2,
+  "whole_weight_deficits": {
+    "grade0": 6,
+    "grade1": 2,
+    "grade2": -2
+  },
+  "reviewed_source_sha256": {
+    "SFT_STRAIGHTENING.md": "36d419c3630e5576b7017048f43d2e8c6a2e49e001c507c4de8fc1ab10511bb6",
+    "path_inventory.py": "ac9725f6eb8f229dbf5b3c1ccdcd572977b9eb5a40330e293f35378bf087891b",
+    "dressed_relations.py": "10d03e22966cefbd9d0eee9b9f6235c61d3eeb7192395318bd5f9df52ea63cb2",
+    "linear.py": "e456e8e97fd7773069b01aed2ef33241f6c20b52bf9705bf6021cb6e9552a09e",
+    "construction.py": "9d65104eabd8109fad665e997f2a6897470b8b5ef0bf6224d39ddbc720cfb5e0",
+    "BIT_COMPLEXITY.md": "974507a74de71c007c4dbf8266e5bf4881c768108e944a353e6d62f26ce50351",
+    "CARTAN_SPECTATORS.md": "1fa6030bb64e924c94951af958d9a137272ee82e5d198e4f6f3b5b04565e0659",
+    "REFERENCE_AUDIT.md": "ab96da6d5f6f7111a36f6f5dd940e46f43d112af96d19383dae6af652b0bf6bb"
+  }
+}

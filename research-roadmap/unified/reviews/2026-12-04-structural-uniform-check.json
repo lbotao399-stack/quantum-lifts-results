@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "checks": 16919,
+  "arithmetic": "Python Fraction polynomials; explicit row elimination; no imported uniform solver or interpolation",
+  "whole_row_coordinate_identities": 14392,
+  "whole_score_span_and_dual_identities": 112,
+  "whole_first_continuation_identities": 257,
+  "grid_records": [
+    {
+      "power": 6,
+      "rank_parameter": 11,
+      "execution_status": "passed",
+      "original_third": "8640",
+      "execution_sha256": "81dddb6c353f5ad3c9d04aace07eb59042152e9f1c700b9f81c8cfb25c0a3d13"
+    },
+    {
+      "power": 7,
+      "rank_parameter": 12,
+      "execution_status": "construction_only_pending_verification",
+      "original_third": "64800",
+      "execution_sha256": "93f4a3e163c2e74a15a5608137b5588b78493fe04d9b5cb6134955de7aeb6f09"
+    },
+    {
+      "power": 8,
+      "rank_parameter": 13,
+      "execution_status": "construction_only_pending_verification",
+      "original_third": "146880",
+      "execution_sha256": "8b2f79e3270508d60c0d12c3f40451c8eb3e21d944c2a99cc4874d561226e9dd"
+    },
+    {
+      "power": 9,
+      "rank_parameter": 14,
+      "execution_status": "passed",
+      "original_third": "181440",
+      "execution_sha256": "974b31aafc9b78daeb2e7bf1287e5d36a58ed1ddd5e2c9abbc859ba782d71ff7"
+    },
+    {
+      "power": 10,
+      "rank_parameter": 15,
+      "execution_status": "passed",
+      "original_third": "149760",
+      "execution_sha256": "80ec1f68c97b561bbc09c96917294b9a09d66b13def1caa65b6c81234fa4d3a5"
+    },
+    {
+      "power": 11,
+      "rank_parameter": 16,
+      "execution_status": "construction_only_pending_verification",
+      "original_third": "91584",
+      "execution_sha256": "ccdc0885a491cdbb8136bab51603a8e161e9276efbda042044c381b8d9d114e7"
+    },
+    {
+      "power": 12,
+      "rank_parameter": 17,
+      "execution_status": "construction_only_pending_verification",
+      "original_third": "44160",
+      "execution_sha256": "df0fba34e709f3db59fcb7ade19f1326347e8afe75d7a897ef6aab1ae33b98a1"
+    },
+    {
+      "power": 13,
+      "rank_parameter": 18,
+      "execution_status": "construction_only_pending_verification",
+      "original_third": "122496/7",
+      "execution_sha256": "9f585e3b03d18260c56b3b80a04629a4d6c8f4ef69e3af5cfbfa920f63501440"
+    }
+  ],
+  "required_panel_and_two_harder_tasks_passed": true,
+  "all_21_targeted_corruptions_rejected": true,
+  "formula": "2^(p-6)/(p-6)! * 720*(p-2)*(p*p-7*p+9)",
+  "source_sha256": {
+    "symbolic-relations.json": "ba6cd3350f04d96bbadbb758d943239d6c2cdb2431d05bbd849d9a9b4dfc1828",
+    "uniform-certificate.json": "4cdb4e47839509ccee1c2293352a6e23bcc8dbb5efa86349789ac47485341363",
+    "normalized_coefficients.py": "04a0da6e9619d9ff8ffc3c536ddcead32a8518359354df63053235b382ee088a",
+    "build_relations.py": "e70a8dbecbceb234ee11845e5e7b7664f3902947a7b5424f03fba23ed59ef7e0",
+    "check_uniform.py": "822736154dc37d314f082dcc544049351dbde52fdb09beb50080403796d76809",
+    "UNIFORM_PROOF.md": "8dd84eb776df2473ef4b13c05aca03fde0c9705234adcf7fe5a2c3c376a63980",
+    "DUAL_PROOF.md": "d5487aa0bfdfa788a8773cb1f7e38d519a386e9ec879d36c19002a68d1f6c8c9"
+  }
+}

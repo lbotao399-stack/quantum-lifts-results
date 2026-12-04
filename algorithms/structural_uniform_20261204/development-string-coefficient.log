@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/31d16443a1eb/quantum-lifts-results/algorithms/structural_uniform_20261204/build_relations.py", line 121, in <module>
+    build(parser.parse_args().out)
+  File "/workspace/scratch/31d16443a1eb/quantum-lifts-results/algorithms/structural_uniform_20261204/build_relations.py", line 63, in build
+    words.append((encoded_word,in_power(row['coefficients_in_N'])))
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/31d16443a1eb/quantum-lifts-results/algorithms/structural_uniform_20261204/build_relations.py", line 23, in in_power
+    result = result * (P+5) + fmpq_poly([c])
+                              ^^^^^^^^^^^^^^
+  File "flint/types/fmpq_poly.pyx", line 97, in flint.types.fmpq_poly.fmpq_poly.__init__
+  File "flint/types/fmpq_poly.pyx", line 57, in flint.types.fmpq_poly.fmpq_poly_set_list
+TypeError: unsupported coefficient in list

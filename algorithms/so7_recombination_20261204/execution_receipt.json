@@ -1,0 +1,144 @@
+{
+  "passed": true,
+  "status": "complete",
+  "mode": "stored-frame replay with complete independent Wick recomputation",
+  "utc": "2026-12-03T23:56:10.900249+00:00",
+  "steps": [
+    {
+      "script": "channel.py",
+      "returncode": 0,
+      "seconds": 3.110376651999104
+    },
+    {
+      "script": "complete_charges.py",
+      "returncode": 0,
+      "seconds": 8.02510983799948
+    },
+    {
+      "script": "primary.py",
+      "returncode": 0,
+      "seconds": 6.534589969000081
+    },
+    {
+      "script": "calibration.py",
+      "returncode": 0,
+      "seconds": 1.0450169240029936
+    },
+    {
+      "script": "independent.py",
+      "returncode": 0,
+      "seconds": 84.31021256700114
+    }
+  ],
+  "seconds": 103.09817532099987,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "9acb95b49a8448319f8255bfaaa44fb10d43ccfd7bebabd506dfb5bce04fa0e0"
+    },
+    {
+      "path": "build.py",
+      "sha256": "4225ec5682cbd2eac4808e49a228988aa9aa7868f30e13d256b5210d83dbe399"
+    },
+    {
+      "path": "calibration.py",
+      "sha256": "f4ffb3dd61a0489f29a7971cd9c7157a2ca3eb1601fbfc5b810d1ce79c07ef64"
+    },
+    {
+      "path": "calibration_receipt.json",
+      "sha256": "2f6eec344293f03f4fc76bbd021186da98f792e92396032a34a5b8ed18e49a88"
+    },
+    {
+      "path": "channel.py",
+      "sha256": "7d78026a0bb81712d080edd1c64f1b7fd5d3be492c37ac924fc4c3e396f3e8ff"
+    },
+    {
+      "path": "channel_receipt.json",
+      "sha256": "73a9caf655f6e46e254ac2d18c6353f3923b74226cd366abc02d52f19299b5d3"
+    },
+    {
+      "path": "complete_charges.py",
+      "sha256": "d0bfe43f46d67252a13ffebd5e058259ae784296a7ec7ecb1c88f41df800fe74"
+    },
+    {
+      "path": "complete_charges_receipt.json",
+      "sha256": "8480b47272d3fa310e4cbdeab2ac126107e10f5c9da8d38514187d97688ae5f3"
+    },
+    {
+      "path": "frames_receipt.json",
+      "sha256": "cca880a4a2966de39afa59eaf7ed551207cfd4af968ef8b879f6e99de8a82ff3"
+    },
+    {
+      "path": "independent.py",
+      "sha256": "3041de79e3330f112490793581893b1565364e56e7900b58a1055f79a373c66e"
+    },
+    {
+      "path": "independent_receipt.json",
+      "sha256": "ba510dee720131565e2a6f7e292309515c640972ac5ec7cf442186c4c1b51a7a"
+    },
+    {
+      "path": "input_manifest.json",
+      "sha256": "2a5cc847ac7f95a70d3550e5bd83d44ca7ee499af802633038550095f8e24735"
+    },
+    {
+      "path": "primary.py",
+      "sha256": "b8d52e6c760c43f20e781787023ac89974a2a9ccbfb91db30465ab812f171d09"
+    },
+    {
+      "path": "primary_receipt.json",
+      "sha256": "dbe98aad5834f0fc9bb8ea6eae3a6f800b2255d0c402da906f78d13bb1211c76"
+    },
+    {
+      "path": "reproduce.py",
+      "sha256": "e01022340eca0e0073b6f830ce7db5cb319393303f335b257896a3f324aa989b"
+    },
+    {
+      "path": "source.json.gz",
+      "sha256": "b4662b268fb8a09a02d57f93fe278486fd959cb2ed20bb3a1eb19052605e81be"
+    },
+    {
+      "path": "source_incoming.json.gz",
+      "sha256": "993dd9a3cf9b124465fc18cf9d39bbc7716de20bd723a1abe02a45c4569c6c17"
+    },
+    {
+      "path": "source_outgoing.json.gz",
+      "sha256": "2d5cb3f9a17ddeff69ba49fba3c14522eb93eeb61f19f4d4d4c16b62d35172d6"
+    },
+    {
+      "path": "target.json.gz",
+      "sha256": "591b185d7d6e545c2abc9b46ebdf36c5ae194bad8a02d83c908aab5eb5a911f4"
+    },
+    {
+      "path": "target_incoming.json.gz",
+      "sha256": "744c56a7c28e18583312e41706b32659fe1b603480e0c2426c9c520b62e01b71"
+    },
+    {
+      "path": "whole_source_5.json.gz",
+      "sha256": "4e17dccc03d10c07233fd0a65f3d5d23a3cb4f993e72098a71aede2a7f937edd"
+    },
+    {
+      "path": "whole_source_6.json.gz",
+      "sha256": "dd9a206e7bc9c8b5b12e6e81861dfbd0914c7a443f876be58d9e61ce45069e9a"
+    },
+    {
+      "path": "whole_target_6.json.gz",
+      "sha256": "ff42f68df04b96414e2f7640248a2d94f8170db3fa76a6b126a44e93f0a2aaad"
+    },
+    {
+      "path": "whole_target_7.json.gz",
+      "sha256": "a4b06ac495bde252bc9481451be4a2a97773d6982647d77af5e64150021aa82f"
+    },
+    {
+      "path": "wick.cpp",
+      "sha256": "31a46b96501e90f5b24aad2d6b59784c4e1b2cfdad3d2f74b874709a12e854a2"
+    },
+    {
+      "path": "wick.py",
+      "sha256": "91c3fbfb604211b9996307a65f404f3ad88004710dfb38a6856822ce3138136b"
+    },
+    {
+      "path": "wick_independent.cpp",
+      "sha256": "a10005612c7b440fd01786146f618bcbc0c13f382814957082b0dc0765e75f79"
+    }
+  ]
+}
