@@ -539,5 +539,25 @@
     "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md",
     "assessment_basis": "New physical definition, exact independently checked control and decisive separate review, published before this ledger update.",
     "accepted_date": "2026-12-04"
+  },
+  "chaos_calibration_20261204": {
+    "title": "Frozen reference calibration with complete raw spectra",
+    "path": "algorithms/chaos_calibration_20261204/RESULT.md",
+    "finding": "Two matched 128-dimensional finite reference ensembles, 128 frozen seeds each, give 1 false positive and 0 misses. Both exact prospective binomial tests pass. Every raw spectrum, attempted record, numerical enclosure, symmetry proof and protected physical control is preserved.",
+    "review": "All unchanged L-G02 conditions accepted. This is reference calibration only; L-G03 and later physical-chaos gates remain open.",
+    "commit": "60714d6ce932198d0f3dd07ab95a7e27804abdf2",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/60714d6ce932198d0f3dd07ab95a7e27804abdf2/algorithms/chaos_calibration_20261204/RESULT.md",
+    "assessment_basis": "Prospective public registration followed by a single complete trial and a separately implemented decisive review, published before this ledger update.",
+    "accepted_date": "2026-12-04"
+  },
+  "chaos_calibration_review_20261204": {
+    "title": "Independent complete numerical and rational statistical replay",
+    "path": "algorithms/chaos_calibration_20261204/INDEPENDENT_REVIEW.md",
+    "finding": "Independent regeneration reproduces all 256 matrices and 32768 eigenvalues, bounds every complete residual and orthogonality defect, checks all 254 common-commutant edges, and replays all 32256 gap ratios with exact rational arithmetic. Portable source and receipts are archived.",
+    "review": "All unchanged L-G02 conditions accepted. This is reference calibration only; L-G03 and later physical-chaos gates remain open.",
+    "commit": "60714d6ce932198d0f3dd07ab95a7e27804abdf2",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/60714d6ce932198d0f3dd07ab95a7e27804abdf2/algorithms/chaos_calibration_20261204/INDEPENDENT_REVIEW.md",
+    "assessment_basis": "Prospective public registration followed by a single complete trial and a separately implemented decisive review, published before this ledger update.",
+    "accepted_date": "2026-12-04"
   }
 }

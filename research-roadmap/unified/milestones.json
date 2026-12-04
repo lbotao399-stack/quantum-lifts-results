@@ -1823,12 +1823,12 @@
     {
       "title": "The chaos-analysis pipeline passes matched controls",
       "scope": "Exactly specified structured and random reference models, plus a protected physical benchmark.",
-      "status": "open",
+      "status": "met",
       "evidence": [
-        "chaos_paper",
-        "conventions"
+        "chaos_calibration_20261204",
+        "chaos_calibration_review_20261204"
       ],
-      "next_action": "Freeze reference ensembles, test windows and numerical error bounds before analyzing the target dataset.",
+      "next_action": "Construct the complete exact physical target blocks and both physical probes required by L-G03; preserve the frozen reference pipeline and report any target inadequacy or inconclusive outcome.",
       "id": "L-G02",
       "track": "G",
       "points": 1,
@@ -1838,8 +1838,31 @@
       "dependencies": [
         "L-G01"
       ],
-      "receipts": [],
-      "assessment": "Classical charge infrastructure exists, but no physical chaos calibration pipeline is public."
+      "receipts": [
+        {
+          "command": "python -B algorithms/chaos_calibration_20261204/run.py --registration-sha d3ebe5f92d9f894bef66c04be552cb4787c9cba7 --out EMPTY_OUTPUT",
+          "path": "algorithms/chaos_calibration_20261204/results/RESULTS.json.gz",
+          "commit": "60714d6ce932198d0f3dd07ab95a7e27804abdf2",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/60714d6ce932198d0f3dd07ab95a7e27804abdf2/algorithms/chaos_calibration_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/chaos_calibration_20261204/restore_outputs.py --out EMPTY_RESTORED; python -B algorithms/chaos_calibration_20261204/independent_statistics.py EMPTY_RESTORED/RESULTS.json --out NEW_STATISTICS.json",
+          "path": "algorithms/chaos_calibration_20261204/results/independent-statistics-review.json.gz",
+          "commit": "60714d6ce932198d0f3dd07ab95a7e27804abdf2",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/60714d6ce932198d0f3dd07ab95a7e27804abdf2/algorithms/chaos_calibration_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B algorithms/chaos_calibration_20261204/independent_numeric_review.py EMPTY_RESTORED/RESULTS.json --out NEW_NUMERICAL_REVIEW.json",
+          "path": "algorithms/chaos_calibration_20261204/results/independent-numerical-review.json.gz",
+          "commit": "60714d6ce932198d0f3dd07ab95a7e27804abdf2",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/60714d6ce932198d0f3dd07ab95a7e27804abdf2/algorithms/chaos_calibration_20261204/INDEPENDENT_REVIEW.md"
+        }
+      ],
+      "assessment": "The prospectively frozen finite reference ensembles pass every unchanged calibration condition. All 256 complete 128-level spectra, exact input hashes, numerical enclosures, symmetry certificates and basis/physical/null controls were independently replayed. The structured ensemble has 1 false positive in 128 trials and the random ensemble has 0 misses in 128 trials; both fixed exact binomial tests pass. Confidence statements apply only to the declared independent uniform-seed reference model. No physical target spectrum or chaos conclusion is inferred.",
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "Two physical probes are fully computed on usable survivor blocks",

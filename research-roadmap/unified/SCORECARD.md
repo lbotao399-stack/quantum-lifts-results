@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**56/100**; raw earned points **56/100**; **28/67** gates met.
+**57/100**; raw earned points **57/100**; **29/67** gates met.
 
 Rubric 1.0 · 2026-12-04 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **11**. Net official change from the fixed baseline: **+11**.
+New scientific gate points after the merger: **12**. Net official change from the fixed baseline: **+12**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -20,8 +20,8 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | D · Physical understanding and prediction / 物理 | 9 | 13 |
 | E · Perturbative lifts / 微扰提升 | 10 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
-| G · Physical chaos programme / 混沌 | 1 | 6 |
-| **Total** | **56** | **100** |
+| G · Physical chaos programme / 混沌 | 2 | 6 |
+| **Total** | **57** | **100** |
 
 ## High-score thresholds
 
@@ -97,7 +97,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-E07](MILESTONES.md#l-e07) | The complete charge-one matrix is known in the instanton window | 0 / 1 | open |
 | [L-E08](MILESTONES.md#l-e08) | Higher instanton orders are controlled by a theorem | 0 / 1 | open |
 | [L-G01](MILESTONES.md#l-g01) | A permitted physical chaos diagnostic is defined | 1 / 1 | met |
-| [L-G02](MILESTONES.md#l-g02) | The chaos-analysis pipeline passes matched controls | 0 / 1 | open |
+| [L-G02](MILESTONES.md#l-g02) | The chaos-analysis pipeline passes matched controls | 1 / 1 | met |
 | [L-G03](MILESTONES.md#l-g03) | Two physical probes are fully computed on usable survivor blocks | 0 / 1 | open |
 | [L-G04](MILESTONES.md#l-g04) | A finite-block chaos test has reproducible statistical conclusions | 0 / 1 | open |
 | [L-G05](MILESTONES.md#l-g05) | Rank, charge and coupling dependence are resolved | 0 / 1 | open |

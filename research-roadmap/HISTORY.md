@@ -1,5 +1,13 @@
 # Roadmap history
 
+## Frozen chaos calibration — 2026-12-04 — 57/100
+
+- Accepted unchanged **L-G02 (+1)**. The sole score is **56+1=57**, with **29/67** gates and **12** post-merger scientific points. All 90 source tests, weights, prerequisites and the immutable policy remain unchanged. The score-60 objective remains unfinished.
+- [Published scientific packet](https://github.com/lbotao399-stack/quantum-lifts-results/commit/60714d6ce932198d0f3dd07ab95a7e27804abdf2) preserves the pre-run registration, all 256 complete 128-level reference spectra, exact input hashes, rigorous numerical bounds and both independent reviews. The only pre-run amendment concerned durable records; the first registration was not executed.
+- Structured-reference false positives are **1/128**; random-reference misses are **0/128**. Both unchanged exact integer binomial tests pass. Their simultaneous confidence interpretation is confined to the explicitly declared independent uniform-seed reference ensembles.
+- Independent numerical replay regenerates all **32,768** saved eigenvalues, all **254** common-commutant edges and every residual/orthogonality enclosure; independent rational replay verifies all **32,256** adjacent-gap ratios. Exact metric changes, null modes and protected physical levels **40,112** pass. No target spectrum, physical-chaos conclusion, or later chaos gate is claimed.
+- Eight compressed records restore **7,378,975** byte-identical raw bytes with SHA256 authentication. The completed run and every failed classification are retained.
+
 ## Intrinsic physical diagnostic — 2026-12-04 — 56/100
 
 - Accepted unchanged **L-G01 (+1)**. The sole score is **55+1=56**, with **28/67** gates and11 post-merger scientific points. Weights, dependencies, all90 source tests and the immutable policy are unchanged.
