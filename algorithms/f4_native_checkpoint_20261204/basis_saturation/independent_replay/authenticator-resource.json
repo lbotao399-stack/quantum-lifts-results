@@ -1,0 +1,17 @@
+{
+  "CPU_seconds": 0.23956099999999997,
+  "charged_to_existing_reserved_30_seconds": true,
+  "command": [
+    "python3",
+    "algorithms/f4_native_checkpoint_20261204/basis_saturation/independent_replay/verify_receipt.py",
+    "--results",
+    "algorithms/f4_native_checkpoint_20261204/basis_saturation/results",
+    "--receipt",
+    "algorithms/f4_native_checkpoint_20261204/basis_saturation/independent_replay/receipt.json",
+    "--out",
+    "algorithms/f4_native_checkpoint_20261204/basis_saturation/independent_replay/verification.json"
+  ],
+  "exit_code": 0,
+  "maximum_process_RSS_bytes": 15699968,
+  "schema": "f4-replay-receipt-authentication-resource-v1"
+}

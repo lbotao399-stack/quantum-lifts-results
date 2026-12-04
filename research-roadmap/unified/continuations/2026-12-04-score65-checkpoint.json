@@ -22,7 +22,7 @@
     {
       "task": "F4 native predecessor source/action recovery",
       "directory": "algorithms/f4_native_checkpoint_20261204",
-      "status": "all_recipe_types_have_verified_trace_oracles_full_native_bases_open",
+      "status": "native_terminal_lower_bound543_verified_complete3720_source_and_full_actions_open",
       "required_result": "Exact native opened jet evaluation with complete coordinate controls; the full 10007 -> 3720 -> 704 obligation remains.",
       "score_claim": "None until the complete unchanged L-C04 test passes.",
       "completed_result": {
@@ -92,7 +92,7 @@
         "native_basis_complete": false,
         "producer_CPU_cap_seconds": 1800,
         "independent_replay_CPU_cap_seconds": 1200,
-        "status": "primary_stopped_at_registered_cap_separate_native_verification_pending",
+        "status": "completed_bounded_primary_and_complete_selected_native_verification",
         "scope": "Finite candidate lower bound until a character-sized native minor is independently certified; trace spanning is not assumed.",
         "attempted_candidates": 4605,
         "unattempted_candidates": 385,
@@ -103,7 +103,24 @@
         "primary_scientific_sha256": "ceec18ffafe10008f8f695ee0f4139736a03506a0f94e569da91091cdec0bd6a",
         "primary_archive_files": 513,
         "primary_archive_sha256": "0f1623d2fe801420de6faad0bdd622363da873e43940a0fc7ff65f1ca7d5df85",
-        "complete_independent_native543_replay": false
+        "complete_independent_native543_replay": true,
+        "independently_certified_native_lower_bound": 543,
+        "remaining_terminal_directions": 161,
+        "independent_coordinate_comparisons": 564720,
+        "independent_scalar_comparisons": 2715,
+        "exact_native_duality_entries": 294849,
+        "selected_basis_second_prime_rank": 543,
+        "selected_basis_second_prime": 1013,
+        "original_1200_trial_complete": false,
+        "original_native_replay_rows": 433,
+        "distinct_supplement_rows": 110,
+        "distinct_supplement_CPU_bound_seconds": 180,
+        "combined_conservative_validation_CPU_bound_seconds": 1380,
+        "additional_evaluator_and_checker_CPU_seconds": "87.05174991",
+        "combined_conservative_validation_CPU_charge_seconds": "1272.078168216",
+        "native_verification_sha256": "ef69f2167d7eeb8fda08ff898fe52313446204fee0295eb94f701a8dc1d12edb",
+        "final_review": "algorithms/f4_native_checkpoint_20261204/basis_saturation/FINAL_RESULT_REVIEW.md",
+        "next_calculation": "Register and execute a separately validated full-cubic native network evaluator; establish actual new directions before any completeness claim. Complete3720-source and fullincoming/outgoing action remain required."
       },
       "full_adjoint_input": {
         "directory": "algorithms/f4_native_checkpoint_20261204/adjoint_native",
@@ -180,6 +197,10 @@
     {
       "commit": "55340f45e29ff6af5198796337e19b5f2efb19a6",
       "result": "CompleteSp4incomingvanishing,311rationalbasis andformalallordersurvival withindependentfinalreview; scoreunchanged."
+    },
+    {
+      "commit": "af7b72ca4e395561fb065a6bbae0ee11c956179b",
+      "result": "FullF4primaryarchive513files/4789200derivatives, sampledrank543, explicitresourcecapand385unattemptedcandidates; permittedfullcubicdefinitionswithzeronativeevaluations."
     }
   ],
   "observed_parallel_commits": [
@@ -210,6 +231,10 @@
     {
       "commit": "f1fae4d2ad703afcdec2810b4fdde99c4b7bc339",
       "scope": "Public F4 third-jet andterminalcandidate registrations preserved withoutcompletionclaim."
+    },
+    {
+      "commit": "2e65286a5c7ac39a0c2a49443b40159c9e527616",
+      "scope": "Separate completeSp4incoming/non-torsion certificate retained unchanged."
     }
   ],
   "completed_calculations": [

@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Independent native F4 terminal lower bound543 — 2026-12-04 — no score change
+
+- The separate native implementation reconstructs every selected coefficient:433 original rows plus110 fixed supplementary rows, for543*1040=564720 derivative coordinates and543*5=2715 scalar values. All294849 entries of the complete right-inverse identity pass. This certifies543 rationally independent native cochains; it supplies no upper bound below the complete704-dimensional space.
+- The selected543 rows also have an independently checked rank543 matrix at prime1013 using the original compiled kernel. This second-prime check is kept distinct from the separate implementation's complete primary-prime reconstruction.
+- The original1200-CPU-second validation trial remains frozen at433 rows. The distinct110-row supplementary verification was registered and independently reviewed before execution, with180 additional CPU seconds for evaluator and checker. It uses87.05174991 seconds; the combined conservative charge is1272.078168216<=1380, including the full600-second charge for an earlier checker's unrecorded duration and the30-second reserve. No original-budget success or performance point is claimed retrospectively.
+- All primary data remain at `af7b72ca4e395561fb065a6bbae0ee11c956179b`. The final supplement preserves both verification phases, all native source pins, exact partial duality, immutable receipts and decisive peer review. The unattempted385 primary candidates, remaining161 terminal directions and missing complete3720-source action remain explicit. L-C04 and the single57/100 score are unchanged.
+
 ## F4 terminal primary rank543 checkpoint — 2026-12-04 — no score change
 
 - The bounded primary trial retains4605 of4990 candidates and all4789200 native derivative coordinates. The exact sampled matrix has rank543, with589698 independently checked inverse-product entries and every sampled row reconstructed from the selected basis. The385 unattempted candidates and incomplete704 target remain explicit.

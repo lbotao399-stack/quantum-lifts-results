@@ -1,0 +1,58 @@
+{
+  "controls": [
+    {
+      "control": "receipt_change",
+      "directory_digest_after": "8757f4be28f4c5fbd120b5167a891e884b50966a82502318e953137912ddc985",
+      "directory_digest_before": "8757f4be28f4c5fbd120b5167a891e884b50966a82502318e953137912ddc985",
+      "exit_code": 1,
+      "expected_rejection": "checkpoint checksum or registration differs",
+      "numerical_build_directory_created": false,
+      "passed": true,
+      "unchanged_files": 5
+    },
+    {
+      "control": "rechecksummed_wrong_schedule",
+      "directory_digest_after": "241eab09bd16f129f7af59b682b2b4cf1f3bea871a79815551734b702490b9ee",
+      "directory_digest_before": "241eab09bd16f129f7af59b682b2b4cf1f3bea871a79815551734b702490b9ee",
+      "exit_code": 1,
+      "expected_rejection": "checkpoint schedule or phase differs",
+      "numerical_build_directory_created": false,
+      "passed": true,
+      "unchanged_files": 5
+    },
+    {
+      "control": "rechecksummed_wrong_prefix",
+      "directory_digest_after": "2144f3142c2d965601a0b7990818550a23136aee334cca005d1d723a39b82f9b",
+      "directory_digest_before": "2144f3142c2d965601a0b7990818550a23136aee334cca005d1d723a39b82f9b",
+      "exit_code": 1,
+      "expected_rejection": "checkpoint is not the exact registered candidate prefix",
+      "numerical_build_directory_created": false,
+      "passed": true,
+      "unchanged_files": 5
+    },
+    {
+      "control": "binary_vector_change",
+      "directory_digest_after": "deae5457840e5c5204156b0bf8d0b4cc13479b0fbbf406e0098840c78ba4729a",
+      "directory_digest_before": "deae5457840e5c5204156b0bf8d0b4cc13479b0fbbf406e0098840c78ba4729a",
+      "exit_code": 1,
+      "expected_rejection": "saved native vector block checksum differs",
+      "numerical_build_directory_created": false,
+      "passed": true,
+      "unchanged_files": 5
+    },
+    {
+      "control": "inverse_certificate_change",
+      "directory_digest_after": "a5f5bca13193a4119e75d1df6817bf8a3bb26cb963f29eb996e163b604cc89f0",
+      "directory_digest_before": "a5f5bca13193a4119e75d1df6817bf8a3bb26cb963f29eb996e163b604cc89f0",
+      "exit_code": 1,
+      "expected_rejection": "saved rank certificate checksum differs",
+      "numerical_build_directory_created": false,
+      "passed": true,
+      "unchanged_files": 5
+    }
+  ],
+  "initial_checkpoint_sha256": "77902160def63cbef45bc012dec0731776437d0c8ecd00b61e25b83102961bae",
+  "passed": true,
+  "schema": "f4-native-bank-checkpoint-corruption-controls-v1",
+  "scope": "All five altered checkpoints rejected before numerical imports or compilation, with every copied file unchanged."
+}
