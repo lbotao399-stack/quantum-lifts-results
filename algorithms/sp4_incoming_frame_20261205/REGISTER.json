@@ -1,0 +1,83 @@
+{
+  "schema": "sp4-incoming-sixteen-point-registration-v1",
+  "date": "2026-12-05",
+  "branch_base_commit": "c77b13c9a11dac62ff7ec8ea9d54711a569a1e82",
+  "group": "Sp4",
+  "weight_dotted_first": [
+    0,
+    0,
+    8,
+    3,
+    3
+  ],
+  "length": 12,
+  "augmented_code_sha256": "438115833ef7c97c2b066592cfdf11eb107c4c6b1c3f6b9738b69344a9bdec5c",
+  "frozen_packed_code_sha256": "37a3229c1d99f91faf870a0713930646171e5b486a93b6164b403df4b679e594",
+  "prior_packed_checkpoint_sha256": "8bbbe2dc832232d91d70b25b8ea4fa23baa274111ffcfa834d913465aab05c79",
+  "prior_literal_checkpoint_sha256": "15c8f130b78ee51f22fa608d23eac029c929581b71cfe93a266de781c3630804",
+  "prior_Y11_rank_certificate_sha256": "b4ff02103ade2e424bb71b79c54ba9c86f992d53fd9ec710c008e59cff7dd3e4",
+  "prime": 1000003,
+  "complete_identity_dimension": 311,
+  "already_observed_incoming_image_rank_lower_bound": 115,
+  "combined_rank_goal": 196,
+  "complete_Q0_image_features": 384,
+  "Cartan_functionals": 16,
+  "Cartan_positive_colours": 6,
+  "Cartan_point_seeds": [
+    202612046600,
+    202612046601,
+    202612046602,
+    202612046603,
+    202612046604,
+    202612046605,
+    202612046606,
+    202612046607,
+    202612046608,
+    202612046609,
+    202612046610,
+    202612046611,
+    202612046612,
+    202612046613,
+    202612046614,
+    202612046615
+  ],
+  "fresh_recipe_seed": 202612046699,
+  "source_scope": "Every Pfaffian source remains an identity of Sp4. Its full universal native Q0 image and universal Cartan restriction are used as linear functionals. Cartan evaluation at rank six is not a physical Sp4 evaluation and is not assumed faithful.",
+  "rationality": "The registered rational highest-weight projector has denominators invertible modulo1000003; nonzero minors certify characteristic-zero lower bounds.",
+  "conditional_proof": [
+    "Universal H11 vanishes by the complete registered ranks3767+5754=9521.",
+    "The complete finite-identity dimension at length12 is311; Q0(I11) has independently certified rank at least115.",
+    "Q0(I11) is killed by both full Q0 and Cartan restriction. Thus combined rank is at most311-115=196.",
+    "A nonzero196 minor forces ker(Q0-features,Cartan)|I12=Q0(I11), and forces exact identity-boundary rank115.",
+    "Every identity cycle that is a universal boundary has zero Q0 and zero Cartan restriction, hence is an identity boundary.",
+    "H12(I) to H12(universal) is injective. The exact sequence and universal H11=0 imply finite H11=0.",
+    "The resulting finite ranks would be3767-(132-115)=3750 and5754-115=5639, summing to9389."
+  ],
+  "prior_trials_preserved": [
+    {
+      "file": "packed-rank-Y11.json",
+      "rank_lower_bound": 115,
+      "original_goal": 116,
+      "goal_achieved": false
+    },
+    {
+      "file": "packed-rank-Y12.json",
+      "rank_lower_bound": 184,
+      "original_goal": 195,
+      "goal_achieved": false
+    }
+  ],
+  "execution": {
+    "hard_CPU_seconds": 600,
+    "soft_CPU_seconds_per_run": 525,
+    "address_space_bytes": 3221225472,
+    "atomic_checkpoints_every_attempts": 10,
+    "resume_policy": "Same plan, source and input hashes; preserve random state and selected full rows; append per-run resources.",
+    "independent_workers": 1
+  },
+  "independent_replay_required": "Reconstruct every complete source and Q0 image with upstream native differential, verify general exterior Cartan evaluation and determinant independently.",
+  "acceptance": "Every reconstructed lower bound is retained, with no finite-field zero promoted to rational equality. The dimension bound uses independent boundary certification. A zero-cohomology decision requires total311 and independent reconstruction.",
+  "score_effect": "No additional gate or points are claimed by this registration or by a partial result.",
+  "client_timezone": "Asia/Shanghai",
+  "provenance": "Reconstruct from the published frozen input archive. The prior continuation mentions rank195 but does not contain its code or result, so that claim is not a numerical input."
+}
