@@ -1,5 +1,11 @@
 # Roadmap history
 
+## Complete F4 adjoint-to-native trace reduction — 2026-12-05 — no score change
+
+- The [ordered-trace theorem](../algorithms/f4_adjoint_span_20261205/PROOF.md) proves that every adjoint52 trace word reduces to full native26 multitraces, preserving noncommuting order, labelled arguments, odd-slot Koszul signs and all native normalizations.
+- The exact Cartan Jacobian determinant is `-504845270917949116228338634457088000000000000000`. Independent review reconstructs the actual sparse native weights and sums all24 Leibniz terms. The producer checks all1407 Cartan polynomial coefficients through degree14, six noncommuting words and64 parity assignments; its CPU charge is1002155660ns.
+- This establishes equality of the complete representation-trace spans, not completeness of a sampled bank or the full invariant space. Literal Albert cubic networks remain necessary candidates. L-C04 and the unchanged score57/100 remain open.
+
 ## Independent native F4 terminal lower bound543 — 2026-12-04 — no score change
 
 - The separate native implementation reconstructs every selected coefficient:433 original rows plus110 fixed supplementary rows, for543*1040=564720 derivative coordinates and543*5=2715 scalar values. All294849 entries of the complete right-inverse identity pass. This certifies543 rationally independent native cochains; it supplies no upper bound below the complete704-dimensional space.

@@ -1,0 +1,83 @@
+{
+  "schema": "f4-adjoint-span-audit-v1",
+  "date": "2026-12-05",
+  "base_commit": "e780f3ec3c6c0e138f02eac5aaf068c4adb1e885",
+  "purpose": "Decide whether literal ordered native52 adjoint trace words add span beyond complete full26 multitraces. No cochain basis or score claim.",
+  "prospective_tests": {
+    "cartan_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "jacobian_point": [
+      1,
+      5,
+      25,
+      125
+    ],
+    "generator_degrees": [
+      2,
+      6,
+      8,
+      12
+    ],
+    "adjoint_power_degrees": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "noncommuting_seed": 202612051947,
+    "noncommuting_word_lengths": [
+      4,
+      4,
+      4,
+      4,
+      5,
+      5
+    ],
+    "graded_four_slot_parity_masks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "odd_symmetric_control_degree": 5
+  },
+  "bounds": {
+    "CPU_seconds": 120,
+    "address_space_bytes": 1073741824,
+    "workers": 1
+  },
+  "inputs": {
+    "../f4_resume_20261204/native26.json.gz": "49ceb60f78e9ac681a1a7c627ebb90b14dfe17e5e773214fc4cc1dd95e6cc8e0",
+    "../f4_native_checkpoint_20261204/adjoint_native/adjoint52.json.gz": "73891f9975628604fa96c5049cb56f9cb77252f8e68bd48e8f60692f89b012e6",
+    "../f4_native_checkpoint_20261204/adjoint_native/PROOF.md": "1e5e62a00259bdd00e4dcb64b44b202de4417c31ebf373f13241ab83fee5394c",
+    "../f4_incoming_completion_20261205/README.md": "ab61167e9e7f28cccd7753681b2cd931574decf934c4ddf6250a5bed26807dad"
+  },
+  "unproved_during_registration": "The Cartan determinant and exact polynomial coefficients have not been evaluated. All outcomes including failure are retained.",
+  "theorem_inputs": [
+    "Chevalley restriction and polynomial invariants for Weyl F4, degrees2,6,8,12",
+    "Universal-enveloping identity AB-BA=[A,B] and characteristic-zero polarization"
+  ],
+  "references": [
+    "https://mathweb.ucsd.edu/~nwallach/chevalley.pdf",
+    "https://math.soimeme.org/~arunram/Resources/LOCGS9TheOrdersOfTheFiniteChevalleyGroups.html"
+  ]
+}
