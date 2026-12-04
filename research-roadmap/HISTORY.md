@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Complete native F4 terminal-gradient checkpoint — 2026-12-04 — no score change
+
+- The [terminal first-jet oracle](../algorithms/f4_native_checkpoint_20261204/terminal/README.md) opens every one of the14 even occurrences, retaining all `4*52=208` native derivatives per supplied trace recipe. All **832** literal coordinate comparisons, four scalar-source comparisons, four Euler identities,52 flavour identities and208 gauge contractions pass.
+- A separate stdlib reconstruction verifies **562432** full native commutator matrix entries; independent review adds **16** fresh literal derivatives. The deliberate restart and both corruption-rejection tests pass. Peak RSS is **59293696 bytes**.
+- At the audited integer assignment the gauge relations have rank52; including homogeneous flavour constraints gives rank64 at both registered primes. Thus each such generic derivative point has at most `208-64=144` independent functionals. Four points give at most576, below704; five points only permit a possible720-dimensional frame and still require an actual complete minor.
+- Literal traces are not assumed to span all F4 invariants. Full metric, bracket and Albert-network candidates remain allowed and may be necessary. Complete source bases and actions remain open; no scientific gate or points are added to **57/100**.
+
 ## Exact separated odd-trace contraction — 2026-12-04 — no score change
 
 - The [native exterior outer-product algorithm](../algorithms/f4_native_checkpoint_20261204/hessian/split_trace/README.md) evaluates two odd jets in distinct trace factors, with any number of even spectators. Its termwise integer proof preserves every Taylor division, sign and native colour coefficient.

@@ -2,7 +2,14 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
-**December 4 bounded continuation:** [the independently verified F4 third-jet source/action oracle](algorithms/f4_native_checkpoint_20261204/README.md) retains all 208 source and 312 action coordinates per recipe. Its resumed and fresh runs agree on all 4160 coefficients. The separately reviewed [two-second-jet exterior oracle](algorithms/f4_native_checkpoint_20261204/hessian/README.md) now retains four complete 312-by-312 matrices: all 389376 coefficients agree with the row implementation, with 592 literal scalar controls and 32 fresh reviewer checks. The new [separated odd-trace contraction](algorithms/f4_native_checkpoint_20261204/hessian/split_trace/README.md) also proves an exact exterior outer-product reduction, validated on four complete matrices. Full F4 basis construction remains open. [Persistent continuation checkpoint](research-roadmap/unified/continuations/2026-12-04-score65-checkpoint.json) records the active Sp4 incoming calculation. The score remains 57/100.
+**December 4 bounded continuation:** independently checked native F4 operations now cover the following complete recipe-level coordinates. The full invariant bases and unchanged L-C04 gate remain open; the score remains **57/100**. The [persistent continuation checkpoint](research-roadmap/unified/continuations/2026-12-04-score65-checkpoint.json) records these results and the active Sp4 incoming calculation.
+
+| Native operation | Complete retained control |
+| --- | --- |
+| [Third-jet source and action](algorithms/f4_native_checkpoint_20261204/README.md) | 208 source +312 action coordinates per recipe; 4160 matched coefficients |
+| [Two-second-jet exterior matrix](algorithms/f4_native_checkpoint_20261204/hessian/README.md) | Four full312-by312 matrices; 389376 matched coefficients |
+| [Separated odd-trace contraction](algorithms/f4_native_checkpoint_20261204/hessian/split_trace/README.md) | Exact exterior outer-product reduction; four complete matrix comparisons |
+| [Terminal first-jet derivatives](algorithms/f4_native_checkpoint_20261204/terminal/README.md) | All208 derivatives per recipe; 832 literal comparisons; native tangent constraints give144 independent functionals at most per audited generic point |
 
 **December 4 quantum-completion research:** [complete freedom classification, fixing proposal and exact j24 ambiguity](algorithms/quantum_completion_freedom_20261204/README.md). The native homogeneous j24 completion fibre is exactly affine 129: fresh correction-space ranks and 129 actual protected-product recipes prove that every such completion remains generic quantum monotone. The fixed protected-product relation selects a unique regular class in this fibre. General completion freedom, physical source choices and unrestricted finite renormalizations are distinguished. No score change.
 
