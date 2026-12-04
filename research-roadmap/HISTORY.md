@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Compiled exact native F4 opening — 2026-12-04 — no score change
+
+- The [new integer C++ kernel](../algorithms/f4_native_checkpoint_20261204/middle_native/README.md) preserves every14-slot epsilon sign and all52 native colour coordinates. All **41600** complete coordinate comparisons pass across144 cases: middle sources, terminal derivatives, classical actions, forced cache eviction and partial Taylor masks.
+- All **288** original literal scalar controls pass. The stdlib verifier separately reconstructs **578656** complete commutator entries and verifies48 middle source contractions,48 classical actions,32 Euler identities,416 flavour identities and1664 gauge identities. Independent review adds six complete compiled vectors and26 fresh scalar checks.
+- The deliberately restarted producer records **56.262025134 CPU seconds**, including compiler children, and **140009472 bytes** peak RSS. Corruption controls reject invalid coefficients, schedules and vectors before numerical reconstruction. This is a correctness result, with no cold production performance ratio claimed.
+- A distinct finite terminal-bank experiment now tests4989 literal trace candidates across34 partitions plus the unchanged Gram-determinant product, at five full-native points. The target704 is a completeness obligation, not a reported rank. Native Albert-network candidates remain available if the trace bank is insufficient. L-C04 and the score remain unchanged at **57/100**.
+
 ## Complete Sp4 length-ten identity map — 2026-12-04 — no score change
 
 - The [new exact I10 result](../algorithms/sp4_quantum_checkpoint_20261204/README.md) proves `rank(Q0:I10->I11)=16` with native-word determinant372995 modulo1000003. Independent native and literal differentials agree on all **274429** full image coefficients, all16 nilpotence identities and all256 arithmetic coordinate-Gram entries. Complete source dimension16 supplies the matching characteristic-zero upper bound.

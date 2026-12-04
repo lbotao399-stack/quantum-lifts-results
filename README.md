@@ -10,6 +10,7 @@ Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://gith
 | [Two-second-jet exterior matrix](algorithms/f4_native_checkpoint_20261204/hessian/README.md) | Four full312-by312 matrices; 389376 matched coefficients |
 | [Separated odd-trace contraction](algorithms/f4_native_checkpoint_20261204/hessian/split_trace/README.md) | Exact exterior outer-product reduction; four complete matrix comparisons |
 | [Terminal first-jet derivatives](algorithms/f4_native_checkpoint_20261204/terminal/README.md) | All208 derivatives per recipe; 832 literal comparisons; native tangent constraints give144 independent functionals at most per audited generic point |
+| [Compiled native opening](algorithms/f4_native_checkpoint_20261204/middle_native/README.md) | Separate C++ recursion; 41600 full coordinate comparisons and578656 independently reconstructed commutator entries |
 
 **December 4 Sp4 incoming refinement:** [the complete length-ten identity map](algorithms/sp4_quantum_checkpoint_20261204/README.md) has exact rational rank16, independently verified on all274429 native image coefficients. Thus the remaining identity-map rank lies between115 and116. The separately frozen combined-map candidate reaches195; its complete independent replay is still pending. Full incoming vanishing and quantum survival remain unresolved; no score change.
 

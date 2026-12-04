@@ -98,6 +98,30 @@
         "native_relation_rank": 64,
         "generic_point_functional_upper_bound": 144,
         "score_points": 0
+      },
+      "compiled_native_result": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/middle_native",
+        "complete_coordinate_comparisons": 41600,
+        "literal_scalar_controls": 288,
+        "independent_commutator_entries": 578656,
+        "fresh_review_vectors": 6,
+        "fresh_review_scalar_checks": 26,
+        "scientific_sha256": "2b1496e34fcf93ad17fa23634201f3f8502471aa23818701ff600f360745431d",
+        "producer_cpu_seconds": "56.262025134",
+        "producer_peak_rss_bytes": 140009472,
+        "score_points": 0
+      },
+      "active_terminal_basis_trial": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/basis_saturation",
+        "candidate_count": 4990,
+        "points": 5,
+        "raw_coordinates_per_candidate": 1040,
+        "target_dimension": 704,
+        "native_basis_complete": false,
+        "producer_CPU_cap_seconds": 1800,
+        "independent_replay_CPU_cap_seconds": 1200,
+        "status": "bounded_execution_in_progress",
+        "scope": "Finite candidate lower bound until a character-sized native minor is independently certified; trace spanning is not assumed."
       }
     }
   ],
@@ -135,6 +159,20 @@
     {
       "commit": "c77b13c9a11dac62ff7ec8ea9d54711a569a1e82",
       "result": "Complete native F4 terminal derivatives and exact generic frame constraints; no score change."
+    },
+    {
+      "commit": "0d2d6f200b3770e6fdf99155acb521e09a3cda25",
+      "result": "Independent completeSp4I10rank16, preserved188/195 attempts and exact Cartan aggregation method; complete195replay remains pending."
+    }
+  ],
+  "observed_parallel_commits": [
+    {
+      "commit": "5e2d84562218f0aed5ab65b06e5d2099dfd0fd7c",
+      "scope": "PublicSp4incoming-frame recovery registration; preserved without claiming its completion."
+    },
+    {
+      "commit": "2f013c93bfc2599870dba8efbe30c0d549f3c035",
+      "scope": "PublicF4middle-basis trial and batched-native registration; preserved without claiming its completion."
     }
   ]
 }
