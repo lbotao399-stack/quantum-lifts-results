@@ -1,0 +1,232 @@
+{
+  "schema": "symplectic-odd-transport-quantum-obstruction-v1",
+  "passed": true,
+  "field": "Q",
+  "records": [
+    {
+      "rank": 3,
+      "fundamental_size": 6,
+      "adjoint_basis_size": 21,
+      "literal_trace_duality_checks": 441,
+      "matrix_colour_trace": "-16",
+      "quantum_image": [
+        [
+          [
+            [
+              [
+                0,
+                1,
+                []
+              ],
+              [
+                1,
+                0,
+                []
+              ]
+            ]
+          ],
+          "-16"
+        ]
+      ],
+      "odd_anticommutator": [
+        [
+          [
+            [
+              [
+                0,
+                0,
+                [
+                  0
+                ]
+              ],
+              [
+                0,
+                1,
+                []
+              ]
+            ]
+          ],
+          "16"
+        ]
+      ],
+      "nonzero_diagonal_Grassmann_evaluation": "32"
+    },
+    {
+      "rank": 4,
+      "fundamental_size": 8,
+      "adjoint_basis_size": 36,
+      "literal_trace_duality_checks": 1296,
+      "matrix_colour_trace": "-20",
+      "quantum_image": [
+        [
+          [
+            [
+              [
+                0,
+                1,
+                []
+              ],
+              [
+                1,
+                0,
+                []
+              ]
+            ]
+          ],
+          "-20"
+        ]
+      ],
+      "odd_anticommutator": [
+        [
+          [
+            [
+              [
+                0,
+                0,
+                [
+                  0
+                ]
+              ],
+              [
+                0,
+                1,
+                []
+              ]
+            ]
+          ],
+          "20"
+        ]
+      ],
+      "nonzero_diagonal_Grassmann_evaluation": "40"
+    },
+    {
+      "rank": 5,
+      "fundamental_size": 10,
+      "adjoint_basis_size": 55,
+      "literal_trace_duality_checks": 3025,
+      "matrix_colour_trace": "-24",
+      "quantum_image": [
+        [
+          [
+            [
+              [
+                0,
+                1,
+                []
+              ],
+              [
+                1,
+                0,
+                []
+              ]
+            ]
+          ],
+          "-24"
+        ]
+      ],
+      "odd_anticommutator": [
+        [
+          [
+            [
+              [
+                0,
+                0,
+                [
+                  0
+                ]
+              ],
+              [
+                0,
+                1,
+                []
+              ]
+            ]
+          ],
+          "24"
+        ]
+      ],
+      "nonzero_diagonal_Grassmann_evaluation": "48"
+    },
+    {
+      "rank": 6,
+      "fundamental_size": 12,
+      "adjoint_basis_size": 78,
+      "literal_trace_duality_checks": 6084,
+      "matrix_colour_trace": "-28",
+      "quantum_image": [
+        [
+          [
+            [
+              [
+                0,
+                1,
+                []
+              ],
+              [
+                1,
+                0,
+                []
+              ]
+            ]
+          ],
+          "-28"
+        ]
+      ],
+      "odd_anticommutator": [
+        [
+          [
+            [
+              [
+                0,
+                0,
+                [
+                  0
+                ]
+              ],
+              [
+                0,
+                1,
+                []
+              ]
+            ]
+          ],
+          "28"
+        ]
+      ],
+      "nonzero_diagonal_Grassmann_evaluation": "56"
+    }
+  ],
+  "input": [
+    [
+      [
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      ],
+      "1"
+    ]
+  ],
+  "source_sha256": {
+    "algorithms/symplectic_family_20261204/verify_transport.py": "383d869b1a2c7f9510d247c78c0b7b461c07a6b6a04d9a38d03ba912d5ffe259",
+    "algorithms/sp4_discovery_20261204/super_transport.py": "6f76d52abfec2205f47491ff0a75fab2a0aad4a537d2becf0844481fc817700a",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/symplectic_family_20261204/native_inputs/q1_sp.py": "05fe5d72df92c6441b881a0237486ade74b40f31052447e37480e143a33fee99",
+    "algorithms/symplectic_family_20261204/native_inputs/q1d_sp_exact.py": "cdbab37a109f30f0507bf2f5a348ca92786ebb81661e707b69eb85936a7ed3c9"
+  },
+  "scope": "Uncorrected classical odd transport is not a literal Q1 chain map. No class lift is asserted or excluded.",
+  "points_claimed": 0
+}

@@ -1,0 +1,697 @@
+{
+  "schema": "complete-symplectic-parent-order-inventory-v1",
+  "passed": true,
+  "notation": "The repository flavour-first lambda, letter count Y and d=(1,1,1;-1,-1).",
+  "uniform_domain": "Every integer N >= 3, whether or not the proposed classical class exists.",
+  "is_discovery_run": false,
+  "points_claimed": 0,
+  "records": [
+    {
+      "group": "Sp(3)",
+      "parent": {
+        "flavour_first_weight": [
+          5,
+          2,
+          2,
+          1,
+          1
+        ],
+        "length": 9,
+        "native_dotted_first_weight": [
+          1,
+          1,
+          5,
+          2,
+          2
+        ]
+      },
+      "physical_charges": {
+        "E": 11,
+        "R": [
+          5,
+          2,
+          2
+        ],
+        "J_L": 1,
+        "J_R": 0,
+        "j": 24
+      },
+      "corrections": [
+        {
+          "order": 0,
+          "flavour_first_weight": [
+            5,
+            2,
+            2,
+            1,
+            1
+          ],
+          "length": 9,
+          "native_dotted_first_weight": [
+            1,
+            1,
+            5,
+            2,
+            2
+          ]
+        },
+        {
+          "order": 1,
+          "flavour_first_weight": [
+            4,
+            1,
+            1,
+            2,
+            2
+          ],
+          "length": 8,
+          "native_dotted_first_weight": [
+            2,
+            2,
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "order": 2,
+          "flavour_first_weight": [
+            3,
+            0,
+            0,
+            3,
+            3
+          ],
+          "length": 7,
+          "native_dotted_first_weight": [
+            3,
+            3,
+            3,
+            0,
+            0
+          ]
+        }
+      ],
+      "complete_outgoing_equations": [
+        {
+          "order": 0,
+          "target": {
+            "flavour_first_weight": [
+              5,
+              2,
+              2,
+              1,
+              1
+            ],
+            "length": 10,
+            "native_dotted_first_weight": [
+              1,
+              1,
+              5,
+              2,
+              2
+            ]
+          },
+          "summands": [
+            {
+              "differential_order": 0,
+              "correction_order": 0
+            }
+          ],
+          "all_homogeneous_previous_corrections_retained": true
+        },
+        {
+          "order": 1,
+          "target": {
+            "flavour_first_weight": [
+              4,
+              1,
+              1,
+              2,
+              2
+            ],
+            "length": 9,
+            "native_dotted_first_weight": [
+              2,
+              2,
+              4,
+              1,
+              1
+            ]
+          },
+          "summands": [
+            {
+              "differential_order": 0,
+              "correction_order": 1
+            },
+            {
+              "differential_order": 1,
+              "correction_order": 0
+            }
+          ],
+          "all_homogeneous_previous_corrections_retained": true
+        },
+        {
+          "order": 2,
+          "target": {
+            "flavour_first_weight": [
+              3,
+              0,
+              0,
+              3,
+              3
+            ],
+            "length": 8,
+            "native_dotted_first_weight": [
+              3,
+              3,
+              3,
+              0,
+              0
+            ]
+          },
+          "summands": [
+            {
+              "differential_order": 0,
+              "correction_order": 2
+            },
+            {
+              "differential_order": 1,
+              "correction_order": 1
+            },
+            {
+              "differential_order": 2,
+              "correction_order": 0
+            }
+          ],
+          "all_homogeneous_previous_corrections_retained": true
+        }
+      ],
+      "complete_positive_incoming_orders": [
+        {
+          "page": 1,
+          "source": {
+            "flavour_first_weight": [
+              6,
+              3,
+              3,
+              0,
+              0
+            ],
+            "length": 9,
+            "native_dotted_first_weight": [
+              0,
+              0,
+              6,
+              3,
+              3
+            ]
+          },
+          "target": {
+            "flavour_first_weight": [
+              5,
+              2,
+              2,
+              1,
+              1
+            ],
+            "length": 9,
+            "native_dotted_first_weight": [
+              1,
+              1,
+              5,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "higher_outgoing_absence": "For r >= 3, theta2 = theta3 = 2-r < 0.",
+      "higher_incoming_absence": "For r >= 2, n_plus = n_minus = 1-r < 0.",
+      "required_decisions": [
+        "d1 outgoing",
+        "d2 outgoing with every first-correction freedom",
+        "full d1 incoming image"
+      ],
+      "decisions_computed_by_this_manifest": false
+    },
+    {
+      "group": "Sp(4)",
+      "parent": {
+        "flavour_first_weight": [
+          7,
+          2,
+          2,
+          1,
+          1
+        ],
+        "length": 11,
+        "native_dotted_first_weight": [
+          1,
+          1,
+          7,
+          2,
+          2
+        ]
+      },
+      "physical_charges": {
+        "E": 13,
+        "R": [
+          7,
+          2,
+          2
+        ],
+        "J_L": 1,
+        "J_R": 0,
+        "j": 28
+      },
+      "corrections": [
+        {
+          "order": 0,
+          "flavour_first_weight": [
+            7,
+            2,
+            2,
+            1,
+            1
+          ],
+          "length": 11,
+          "native_dotted_first_weight": [
+            1,
+            1,
+            7,
+            2,
+            2
+          ]
+        },
+        {
+          "order": 1,
+          "flavour_first_weight": [
+            6,
+            1,
+            1,
+            2,
+            2
+          ],
+          "length": 10,
+          "native_dotted_first_weight": [
+            2,
+            2,
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "order": 2,
+          "flavour_first_weight": [
+            5,
+            0,
+            0,
+            3,
+            3
+          ],
+          "length": 9,
+          "native_dotted_first_weight": [
+            3,
+            3,
+            5,
+            0,
+            0
+          ]
+        }
+      ],
+      "complete_outgoing_equations": [
+        {
+          "order": 0,
+          "target": {
+            "flavour_first_weight": [
+              7,
+              2,
+              2,
+              1,
+              1
+            ],
+            "length": 12,
+            "native_dotted_first_weight": [
+              1,
+              1,
+              7,
+              2,
+              2
+            ]
+          },
+          "summands": [
+            {
+              "differential_order": 0,
+              "correction_order": 0
+            }
+          ],
+          "all_homogeneous_previous_corrections_retained": true
+        },
+        {
+          "order": 1,
+          "target": {
+            "flavour_first_weight": [
+              6,
+              1,
+              1,
+              2,
+              2
+            ],
+            "length": 11,
+            "native_dotted_first_weight": [
+              2,
+              2,
+              6,
+              1,
+              1
+            ]
+          },
+          "summands": [
+            {
+              "differential_order": 0,
+              "correction_order": 1
+            },
+            {
+              "differential_order": 1,
+              "correction_order": 0
+            }
+          ],
+          "all_homogeneous_previous_corrections_retained": true
+        },
+        {
+          "order": 2,
+          "target": {
+            "flavour_first_weight": [
+              5,
+              0,
+              0,
+              3,
+              3
+            ],
+            "length": 10,
+            "native_dotted_first_weight": [
+              3,
+              3,
+              5,
+              0,
+              0
+            ]
+          },
+          "summands": [
+            {
+              "differential_order": 0,
+              "correction_order": 2
+            },
+            {
+              "differential_order": 1,
+              "correction_order": 1
+            },
+            {
+              "differential_order": 2,
+              "correction_order": 0
+            }
+          ],
+          "all_homogeneous_previous_corrections_retained": true
+        }
+      ],
+      "complete_positive_incoming_orders": [
+        {
+          "page": 1,
+          "source": {
+            "flavour_first_weight": [
+              8,
+              3,
+              3,
+              0,
+              0
+            ],
+            "length": 11,
+            "native_dotted_first_weight": [
+              0,
+              0,
+              8,
+              3,
+              3
+            ]
+          },
+          "target": {
+            "flavour_first_weight": [
+              7,
+              2,
+              2,
+              1,
+              1
+            ],
+            "length": 11,
+            "native_dotted_first_weight": [
+              1,
+              1,
+              7,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "higher_outgoing_absence": "For r >= 3, theta2 = theta3 = 2-r < 0.",
+      "higher_incoming_absence": "For r >= 2, n_plus = n_minus = 1-r < 0.",
+      "required_decisions": [
+        "d1 outgoing",
+        "d2 outgoing with every first-correction freedom",
+        "full d1 incoming image"
+      ],
+      "decisions_computed_by_this_manifest": false
+    },
+    {
+      "group": "Sp(5)",
+      "parent": {
+        "flavour_first_weight": [
+          9,
+          2,
+          2,
+          1,
+          1
+        ],
+        "length": 13,
+        "native_dotted_first_weight": [
+          1,
+          1,
+          9,
+          2,
+          2
+        ]
+      },
+      "physical_charges": {
+        "E": 15,
+        "R": [
+          9,
+          2,
+          2
+        ],
+        "J_L": 1,
+        "J_R": 0,
+        "j": 32
+      },
+      "corrections": [
+        {
+          "order": 0,
+          "flavour_first_weight": [
+            9,
+            2,
+            2,
+            1,
+            1
+          ],
+          "length": 13,
+          "native_dotted_first_weight": [
+            1,
+            1,
+            9,
+            2,
+            2
+          ]
+        },
+        {
+          "order": 1,
+          "flavour_first_weight": [
+            8,
+            1,
+            1,
+            2,
+            2
+          ],
+          "length": 12,
+          "native_dotted_first_weight": [
+            2,
+            2,
+            8,
+            1,
+            1
+          ]
+        },
+        {
+          "order": 2,
+          "flavour_first_weight": [
+            7,
+            0,
+            0,
+            3,
+            3
+          ],
+          "length": 11,
+          "native_dotted_first_weight": [
+            3,
+            3,
+            7,
+            0,
+            0
+          ]
+        }
+      ],
+      "complete_outgoing_equations": [
+        {
+          "order": 0,
+          "target": {
+            "flavour_first_weight": [
+              9,
+              2,
+              2,
+              1,
+              1
+            ],
+            "length": 14,
+            "native_dotted_first_weight": [
+              1,
+              1,
+              9,
+              2,
+              2
+            ]
+          },
+          "summands": [
+            {
+              "differential_order": 0,
+              "correction_order": 0
+            }
+          ],
+          "all_homogeneous_previous_corrections_retained": true
+        },
+        {
+          "order": 1,
+          "target": {
+            "flavour_first_weight": [
+              8,
+              1,
+              1,
+              2,
+              2
+            ],
+            "length": 13,
+            "native_dotted_first_weight": [
+              2,
+              2,
+              8,
+              1,
+              1
+            ]
+          },
+          "summands": [
+            {
+              "differential_order": 0,
+              "correction_order": 1
+            },
+            {
+              "differential_order": 1,
+              "correction_order": 0
+            }
+          ],
+          "all_homogeneous_previous_corrections_retained": true
+        },
+        {
+          "order": 2,
+          "target": {
+            "flavour_first_weight": [
+              7,
+              0,
+              0,
+              3,
+              3
+            ],
+            "length": 12,
+            "native_dotted_first_weight": [
+              3,
+              3,
+              7,
+              0,
+              0
+            ]
+          },
+          "summands": [
+            {
+              "differential_order": 0,
+              "correction_order": 2
+            },
+            {
+              "differential_order": 1,
+              "correction_order": 1
+            },
+            {
+              "differential_order": 2,
+              "correction_order": 0
+            }
+          ],
+          "all_homogeneous_previous_corrections_retained": true
+        }
+      ],
+      "complete_positive_incoming_orders": [
+        {
+          "page": 1,
+          "source": {
+            "flavour_first_weight": [
+              10,
+              3,
+              3,
+              0,
+              0
+            ],
+            "length": 13,
+            "native_dotted_first_weight": [
+              0,
+              0,
+              10,
+              3,
+              3
+            ]
+          },
+          "target": {
+            "flavour_first_weight": [
+              9,
+              2,
+              2,
+              1,
+              1
+            ],
+            "length": 13,
+            "native_dotted_first_weight": [
+              1,
+              1,
+              9,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "higher_outgoing_absence": "For r >= 3, theta2 = theta3 = 2-r < 0.",
+      "higher_incoming_absence": "For r >= 2, n_plus = n_minus = 1-r < 0.",
+      "required_decisions": [
+        "d1 outgoing",
+        "d2 outgoing with every first-correction freedom",
+        "full d1 incoming image"
+      ],
+      "decisions_computed_by_this_manifest": false
+    }
+  ]
+}
