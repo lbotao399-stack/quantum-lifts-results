@@ -1,0 +1,47 @@
+{
+  "schema": "research-continuation-v1",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "goal": "Reach 65 under unchanged rubric; publish validated intermediate science promptly.",
+  "accepted_score": 57,
+  "new_score_points": 0,
+  "rubric_changed": false,
+  "new_published_result": {
+    "commit": "f117083b149e5e24d629a4ec91c788bb70f0fdf6",
+    "result": "Sp4 incoming identity-image rank at least 116, independent exact integer replay",
+    "directory": "algorithms/sp4_incoming_completion_20261205",
+    "manifest": "algorithms/sp4_incoming_completion_20261205/BOUNDARY_MANIFEST.json",
+    "new_source_terms": 9159,
+    "new_image_terms": 28582,
+    "prime": 1000003,
+    "determinant": 877617,
+    "remote_readback_files": 21,
+    "remote_blob_hash_and_size_checks": "all_passed"
+  },
+  "concurrent_result_preserved": {
+    "commit": "0d2d6f200b3770e6fdf99155acb521e09a3cda25",
+    "result": "Complete I10 image rank 16, upper I11 image rank 116, recovered rank-195 candidate",
+    "directory": "algorithms/sp4_quantum_checkpoint_20261204"
+  },
+  "next_decisive_operation": {
+    "task": "Finish complete independent rank-195 combined-map replay",
+    "code": "algorithms/sp4_quantum_checkpoint_20261204/verify_lower_bound_normalized.py",
+    "source": "algorithms/sp4_quantum_checkpoint_20261204/extended-rank.json",
+    "required_checks": "195 complete native sources and images, 74880 Q0 functionals, 3120 Cartan functionals, determinant 919103 modulo1000003",
+    "conditional_result": "116+195=311; finite source ranks 3751 and 5638;9389-3751-5638=0. Together with the separate outgoing certificate, formal all-order survival under its stated Cartan-image hypothesis.",
+    "status": "running_not_yet_accepted"
+  },
+  "F4_trial": {
+    "registration_commit": "d3c1c39eceb8038341d160661d42740128a7714e",
+    "directory": "algorithms/f4_complete_source_20261205",
+    "scope": "Full 24-point native middle-source bank; the 3720-dimensional basis plus complete adjacent actions still required",
+    "status": "registered_bounded_run_active",
+    "first_independent_minor_rank": 225,
+    "first_independent_minor_determinant": 449,
+    "prime": 1009,
+    "first_independent_entries": 50625,
+    "score_points": 0
+  },
+  "superseded_reconstruction": "algorithms/sp4_incoming_frame_20261205/RECOVERY_ATTEMPT.json",
+  "publication_policy": "Preserve concurrent branch heads using expected-SHA updates; verify every uploaded blob hash and readback. Complete scientific work before any score change."
+}
