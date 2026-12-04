@@ -1,0 +1,154 @@
+{
+  "passed": true,
+  "kind": "b",
+  "Q_identity_image_rank_lower_bound": 10,
+  "terminal_relation_multiplicity": 13,
+  "stable_complement_dimension": 3,
+  "stable_identity_sources": [
+    {
+      "file": "stable_b/polynomial.json.gz",
+      "row": "polynomial"
+    },
+    {
+      "file": "cubic_b/polynomials.json.gz",
+      "row": 1
+    },
+    {
+      "file": "cubic_b/polynomials.json.gz",
+      "row": 2
+    }
+  ],
+  "separators": [
+    {
+      "kind": "six_trace_coordinate",
+      "word": [
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ]
+        ],
+        [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ]
+        ]
+      ]
+    },
+    {
+      "kind": "literal_Cartan_exterior_coefficient",
+      "rank": 6,
+      "seed": 56311
+    },
+    {
+      "kind": "literal_Cartan_exterior_coefficient",
+      "rank": 6,
+      "seed": 56321
+    }
+  ],
+  "pairing_matrix": [
+    [
+      -6,
+      0,
+      0
+    ],
+    [
+      7747159296,
+      -3593045760,
+      -2500599168
+    ],
+    [
+      65746944,
+      -41001984,
+      -38403072
+    ]
+  ],
+  "determinant": -212726807662952448,
+  "all_stable_boundaries_annihilated_proof": [
+    "A length-eleven source has at most five nonzero traces, and Q0 preserves trace count.",
+    "Every native generating-letter differential is a graded commutator, so all Q0 images vanish on arbitrary supercommuting Cartan matrices."
+  ],
+  "saturation": "10 + 3 = 13; hence the length11 fortuitous multiplicity in the entire beta_b covariant module is zero.",
+  "no_finite_Cartan_restriction_isomorphism_assumed": true
+}

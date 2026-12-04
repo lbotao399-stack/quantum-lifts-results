@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "status": "complete_native_classical_primitive_certificate",
+  "passed": true,
+  "assessment_date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "principal_gate": "F-C04",
+  "score_awarded_by_this_scientific_file": 0,
+  "scoring_requires_separate_independent_decisive_review_and_unchanged_unified_ledger": true,
+  "group": "Sp(4)=USp(8)",
+  "coefficient_field": "Q",
+  "normalization": "Unchanged defining trace, native divided-Taylor letters and Q0; the native odd suspension sign is fixed by the published convention correction.",
+  "declared_seed_domain": {
+    "cardinality": 1,
+    "rank": 4,
+    "native_flavour_first_weight": [
+      7,
+      2,
+      2,
+      1,
+      1
+    ],
+    "native_dotted_first_weight": [
+      1,
+      1,
+      7,
+      2,
+      2
+    ],
+    "length": 11,
+    "level": 28,
+    "E": 13,
+    "J_L": 1,
+    "J_R": 0,
+    "R": [
+      7,
+      2,
+      2
+    ]
+  },
+  "registered_discovery_sector": {
+    "native_flavour_first_weight": [
+      7,
+      0,
+      0,
+      3,
+      3
+    ],
+    "native_dotted_first_weight": [
+      3,
+      3,
+      7,
+      0,
+      0
+    ],
+    "length": 11,
+    "level": 32,
+    "E": 15,
+    "J_L": 1,
+    "J_R": 0,
+    "R": [
+      9,
+      2,
+      2
+    ],
+    "scope": "Complete even-highest native sector; all derivative distributions and finite identities."
+  },
+  "prospective_registration": {
+    "target_commit": "b9590b6a79b47e9daff278690afb510bd0b6a8bb",
+    "parent_transport_commit": "48571ed47fe260869bb64fd2e13e8098553f4ed7",
+    "dimension_only_preparation_disclosed": true,
+    "target_representative_or_answer_supplied": false
+  },
+  "complete_classical_calculation": {
+    "adjacent_lengths": [
+      10,
+      11,
+      12
+    ],
+    "formal_dimensions": [
+      11419,
+      11627,
+      5699
+    ],
+    "finite_dimensions": [
+      11352,
+      11439,
+      5516
+    ],
+    "identity_dimensions": [
+      67,
+      188,
+      183
+    ],
+    "formal_incoming_rank": 6940,
+    "formal_outgoing_rank": 4687,
+    "formal_cohomology_dimension": 0,
+    "source_identity_image_rank": 121,
+    "closed_source_identity_dimension": 67,
+    "finite_incoming_rank": 6873,
+    "finite_outgoing_rank": 4565,
+    "finite_cohomology_dimension": 1,
+    "stable_specialization_image_dimension": 0,
+    "fortuitous_quotient_dimension": 1,
+    "omega_native_terms": 6171,
+    "source_basis_coefficients": 1191,
+    "complete_outgoing_detector_words": 55,
+    "source_detector_pairing": "1"
+  },
+  "parent_transport": {
+    "native_terms": 47330,
+    "all_saved_term_counts": [
+      6171,
+      16788,
+      26501,
+      50494,
+      47330,
+      50494,
+      26501,
+      16788,
+      6171
+    ],
+    "exact_coefficientwise_return_scalar": "72",
+    "actual_class_Casimir": "-37",
+    "covariant_coordinate_diagram": [
+      4,
+      4,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "class_highest_weight_proved": true,
+    "literal_raw_parent_cochain_highest_claim": false,
+    "full_parent_weight_cohomology_census_claim": false,
+    "finite_closure": "Follows from exact uniform odd chain-map identities and preservation of the full finite trace ideal.",
+    "nonexactness_and_fortuity": "A finite boundary or stable closed lift would return one for omega, contradicting the complete omega separator and formal acyclicity."
+  },
+  "complete_parent_separator": {
+    "domain": "Entire native parent weight space, with no literal highest-weight assumption on its cochains.",
+    "operations_in_application_order": [
+      "Four registered reverse B actions in reverse order",
+      "Exact dotted SL2 singlet projector",
+      "Literal Q0",
+      "Complete 55-word outgoing omega detector"
+    ],
+    "projector_matrix_units": "E10 E01 on returned dotted weight (3,3)",
+    "projector_numerator_coefficients_ascending": [
+      144,
+      -108,
+      20,
+      -1
+    ],
+    "projector_denominator": 144,
+    "possible_matrix_unit_product_eigenvalues": [
+      0,
+      2,
+      6,
+      12
+    ],
+    "projector_values": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "parent_pairing": "72",
+    "annihilated_joint_space": [
+      "All finite boundaries and finite representative ambiguities",
+      "All stable specializations",
+      "All admissible proper products",
+      "All positive native residual descendants",
+      "All previously accepted families in the frozen public inventory"
+    ],
+    "completeness_proof": "PRIMITIVE_EXCLUSION.md, sections 1-6. The enveloping-algebra operators preserve covariant modules; the complete projected omega cohomology has only the Casimir -37 module. The explicit product and predecessor saturations annihilate its entire joint old span."
+  },
+  "complete_translation_predecessors": [
+    {
+      "weight": [
+        1,
+        0,
+        7,
+        2,
+        2
+      ],
+      "source_identity_multiplicity": 17,
+      "terminal_identity_multiplicity": 9,
+      "identity_differential_rank": 8,
+      "exact_minor_determinant": "-497664",
+      "stable_complement_dimension": 1,
+      "stable_separator_pairing": "-4339200",
+      "fortuitous_predecessor_dimension": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        6,
+        2,
+        2
+      ],
+      "source_identity_multiplicity": 12,
+      "terminal_identity_multiplicity": 13,
+      "identity_differential_rank": 10,
+      "exact_minor_determinant": "2548039680",
+      "stable_complement_dimension": 3,
+      "stable_separator_matrix": [
+        [
+          -6,
+          0,
+          0
+        ],
+        [
+          7747159296,
+          -3593045760,
+          -2500599168
+        ],
+        [
+          65746944,
+          -41001984,
+          -38403072
+        ]
+      ],
+      "stable_separator_determinant": "-212726807662952448",
+      "fortuitous_predecessor_dimension": 0
+    }
+  ],
+  "all_proper_products": {
+    "minimum_nonconstant_factor_length": 2,
+    "maximum_proper_factor_length": 9,
+    "finite_identity_spaces_through_length_nine": 0,
+    "only_remaining_binary_split": [
+      2,
+      9
+    ],
+    "degree_ten_first_identity_multilinear_dimension": 945,
+    "complete_first_identity_projection": "Injective five-trace projection, zero on every incoming boundary.",
+    "degree_eleven_factor_complete_old_block": {
+      "dimension": 2870,
+      "incoming_rank": 1672,
+      "outgoing_rank": 1198,
+      "cohomology_dimension": 0
+    },
+    "entire_joint_product_fortuitous_component_zero": true
+  },
+  "independent_classical_verification": {
+    "complete_CRT_zero_coordinates": 2740108,
+    "complete_native_frame_coordinates": 93245228,
+    "exact_relation_image_rank": 121,
+    "finite_incoming_rank": 6873,
+    "finite_outgoing_rank": 4565,
+    "finite_source_relations": 188,
+    "fortuitous_quotient_dimension": 1,
+    "highest_weight_word_checks": 217903,
+    "independent_literal_Q0_inputs": 23046,
+    "independent_literal_nilpotence_inputs": 23046,
+    "passed": true,
+    "primitive_quotient_proved": false,
+    "quantum_or_physical_claim": false,
+    "rank": 4,
+    "registered_native_weight": [
+      3,
+      3,
+      7,
+      0,
+      0
+    ],
+    "shared_dependencies": "Independent literal Q0 and dihedral signs from sp3_verify; complete native C++ matrix/exterior evaluations and character arithmetic are shared, with separate NumPy evaluation controls. No construction routine is imported.",
+    "verifier_sha256": "8444fadd79916c24a93cde78c186666e67969ef2d4931b16b171b5458ea2e963",
+    "wall_ns": 438964446529
+  },
+  "novelty": {
+    "frozen_inventory_baseline": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+    "public_scope": "All public tracked documentation at the baseline and its reachable immutable repository-document links, plus issue 1 snapshot; not the entire history of unrelated branches.",
+    "document_occurrences": 764,
+    "reachable_references": 7374,
+    "missing_references": 0,
+    "semantic_claims": 247,
+    "indexed_native_inputs": 552,
+    "quantified_domains": 247,
+    "native_weight_occurrences": 49901,
+    "passed_public_scope_review": true
+  },
+  "limits": {
+    "new_seed_domain_members": 1,
+    "unbounded_rank_family": false,
+    "full_charge_frontier": false,
+    "quantum_lift_decision": false,
+    "all_order_survival": false,
+    "physical_protection": false,
+    "Pro_budget_claim": false,
+    "performance_claim": false,
+    "literature_first_claim": false,
+    "finite_Cartan_scheme_isomorphism_assumed": false
+  },
+  "retained_failed_attempts": [
+    "Initial second-predecessor rank12 expectation; actual exact rank10 and three stable directions.",
+    "Incomplete central-projection parent attempt, observed exit130, unused.",
+    "Killed/interrupted original frame and quotient attempts, retained in construction provenance.",
+    "Initial independent formal-verifier OOM attempts, retained without complete source snapshots or a resource claim."
+  ],
+  "artifact_paths_relative_to_this_directory": true,
+  "artifact_pins": [
+    {
+      "path": "README.md",
+      "bytes": 11208,
+      "sha256": "3c267b7a54e306948d85c3b43a97d2fc98cb745dbcec05bc1392552422899562"
+    },
+    {
+      "path": "REGISTER.json",
+      "bytes": 4759,
+      "sha256": "ade7aa577bf41e484f423c3bfa7dac450546575e04378dcbccaba92a59a94639"
+    },
+    {
+      "path": "PARENT_TRANSPORT_REGISTER.json",
+      "bytes": 5043,
+      "sha256": "01ef2de1ecf780464e60a2cb21195f0c77faf1f9f395f6c293c121c6cf88e8f0"
+    },
+    {
+      "path": "PARENT_TRANSPORT_CONVENTION_CORRECTION.json",
+      "bytes": 2543,
+      "sha256": "25898b7c3c035221260d159f47eba6f9f50c55d261158c575d70192b45d4b8f9"
+    },
+    {
+      "path": "PRIMITIVE_EXCLUSION.md",
+      "bytes": 28267,
+      "sha256": "6ba224dfda75f5013e643efd0acac882f51770be154bbf109a6b84855772269d"
+    },
+    {
+      "path": "CLASSICAL_METHOD.md",
+      "bytes": 6547,
+      "sha256": "aece0adccc085d167274c255b0b59d898951dc297aeadee4d7e4c4e4ec3e7ea1"
+    },
+    {
+      "path": "INTEGER_WORD_PROOF.md",
+      "bytes": 6261,
+      "sha256": "a75170988f94028923f74e9c3efb588a66726be59a730c9e618a6e69fe963a4e"
+    },
+    {
+      "path": "COORDINATE_STORAGE.md",
+      "bytes": 4268,
+      "sha256": "a94685bdb559d17d0b7e387146e725d3a4e0c89c480a6bf402a292506f5d7361"
+    },
+    {
+      "path": "certificates/sp4_classical_20261204/PACKET_MANIFEST.json",
+      "bytes": 2417,
+      "sha256": "e8d72f4f1798e8e4df9adb6cd57be311446fa65e1ec95255062453311969be42"
+    },
+    {
+      "path": "certificates/sp4_classical_20261204/receipt.json",
+      "bytes": 51608,
+      "sha256": "93043659aedfe837e14b0e54c383bd8c921ac6cfcd9f7af5e3e56e652b7c6b23"
+    },
+    {
+      "path": "independent_certificates/MANIFEST.json",
+      "bytes": 768,
+      "sha256": "9d74d36e92464719d3759a870aefe615be8b769bd8f7ad5f573c5f010b0aca41"
+    },
+    {
+      "path": "independent_certificates/verification.json",
+      "bytes": 843,
+      "sha256": "b0d9ce4f6f0bb9a98bba326752dfec79e77dd1d535575a7b1141bbf0dc5dc7b1"
+    },
+    {
+      "path": "parent_certificates/PACKET_MANIFEST.json",
+      "bytes": 3236,
+      "sha256": "ebd6ed21f3559470f60a1af14be93604c76a875e417dd535008893b5fcb9cc61"
+    },
+    {
+      "path": "parent_certificates/parent_transport_receipt.json",
+      "bytes": 4743,
+      "sha256": "9faa84c6bdb6bb9d9dfd14b8ed2df48ceed0ab2596e9ba4bbdd7a20839e33a17"
+    },
+    {
+      "path": "parent_certificates/casimir_representation.json",
+      "bytes": 1001,
+      "sha256": "95ebf2fc6dfd48724b632760099b46bca5917d28faf4705ddc4aed026323603d"
+    },
+    {
+      "path": "parent_independent.json",
+      "bytes": 2342,
+      "sha256": "4e6cc4e305dac4e72d72982d6c390ea06e620a25ec94572826ce213586dee254"
+    },
+    {
+      "path": "descendant_certificates/MANIFEST.json",
+      "bytes": 6571,
+      "sha256": "fdcd2db58d14358679687dea3c39c327da6111b7ca1809d80f5f173ddf8bd28d"
+    },
+    {
+      "path": "descendant_certificates/SOURCE_PINS.json",
+      "bytes": 9313,
+      "sha256": "9b1893c4f9f70e5e26d8cba48d7b729c6ed445c1d5f152382d9ae79a1cc74114"
+    },
+    {
+      "path": "descendant_certificates/representation-inventory.json",
+      "bytes": 2622,
+      "sha256": "6f1858ae8d28f31c491aecb638b3bf0bc12d4bd56243978715bfc90f2b72f07c"
+    },
+    {
+      "path": "descendant_certificates/saturation.json",
+      "bytes": 4974,
+      "sha256": "4c40a184bdae72243368676ad3d2cfd70a2ec81aa7177a8ddb6a519df67f603b"
+    },
+    {
+      "path": "descendant_certificates/independent_stable_witnesses.json",
+      "bytes": 3325,
+      "sha256": "ea320c734b5b5937a604925f358f8e5ac93bf7ed5ab3455334728ac1278a3f6d"
+    },
+    {
+      "path": "descendant_certificates/independent_cubic_stable_witnesses.json",
+      "bytes": 4692,
+      "sha256": "1d70cc58dd191943e75351a9eadf68df01bd2768d4100ecf0c30e803a9af2b14"
+    },
+    {
+      "path": "descendant_a_independent.json",
+      "bytes": 915,
+      "sha256": "a1ecddaa55628311b4c3579cc8eaafb04031c8ede1bfd333fa4d9859ff6c1eb3"
+    },
+    {
+      "path": "descendant_b_independent.json",
+      "bytes": 937,
+      "sha256": "00edbeaf84f90a8faecb7a1840c970d205a2254d7158d63bc96179ba8bc376e7"
+    },
+    {
+      "path": "descendant_b_provenance_independent.json",
+      "bytes": 21296,
+      "sha256": "985472dd057305235ea5b6ebd6bf0949552a815178a82b9f2f69a9e93a9f21c3"
+    },
+    {
+      "path": "descendant_attempts.json",
+      "bytes": 2721,
+      "sha256": "01b20f58c4a835bf0a22b3eef775b17a22d29b0b711a2088a47a37641b67105c"
+    },
+    {
+      "path": "translation_controls.json",
+      "bytes": 768,
+      "sha256": "4c2448cdf18fda69a0cb2e1391c518e9c584f68ce279a8f44c971821dcad2452"
+    },
+    {
+      "path": "terminal_cartan_characters.json",
+      "bytes": 25073,
+      "sha256": "b2dc6bf8d29c0f5de1986e46cb7fe9fc332fb49c9cb90e31587215152eb25955"
+    },
+    {
+      "path": "novelty_review.json",
+      "bytes": 43282,
+      "sha256": "812727b80bf30a6e711d50fb3947a8cd6aa84092ad56b5ed1412227814817109"
+    },
+    {
+      "path": "NOVELTY_INDEPENDENT_REVIEW.md",
+      "bytes": 9924,
+      "sha256": "963ca9c38eaecab398bd5753f023b28e804c7ab04f9790703d70d9dd3f854110"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 74,
+      "sha256": "5ef1ed14fc7e006f19b08361ffdfab418af90b180b55d3f0e1e878c5b68c8ba9"
+    },
+    {
+      "path": "execution_environment.json",
+      "bytes": 450,
+      "sha256": "9e6577fbc2e3acb88b2617426aff20856c26456f9dbf05db70df3f102f2159eb"
+    },
+    {
+      "path": "verify_complete.py",
+      "bytes": 11421,
+      "sha256": "8444fadd79916c24a93cde78c186666e67969ef2d4931b16b171b5458ea2e963"
+    },
+    {
+      "path": "verify_native_stages.py",
+      "bytes": 7096,
+      "sha256": "699f2bc52bc175c4705e4c45091ec431231ab2eaad14eab17ae7964670951ab0"
+    },
+    {
+      "path": "verify_formal_stage.py",
+      "bytes": 7772,
+      "sha256": "a222f7b3233da3ab61ea63010593cea858e48bd9eca4dabcf8efe5eab0930042"
+    },
+    {
+      "path": "verify_parent_matrix_units.py",
+      "bytes": 7010,
+      "sha256": "f48607ce63f07c9d793b4bf2323fb75e77c1f0135c9766942b95656dee713403"
+    },
+    {
+      "path": "verify_cubic_stable_witnesses.py",
+      "bytes": 15029,
+      "sha256": "669d8f2e1a690689620018ad0586fc259c9ae83857890f3291e8999ce9c00615"
+    }
+  ],
+  "artifact_hash_checks_passed_before_composition": true,
+  "independent_decisive_review": "INDEPENDENT_REVIEW.md and INDEPENDENT_REVIEW.json; review pins this certificate without a circular hash."
+}

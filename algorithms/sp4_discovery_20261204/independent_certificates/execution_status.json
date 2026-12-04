@@ -1,0 +1,22 @@
+{
+  "failed_development_runs": [
+    {
+      "log": "sp4-independent-formal.log",
+      "exit_code": 137,
+      "last_observed_stage": "Every literal Q0/nilpotence input checked; failure during redundant dense rank recomputation.",
+      "full_resource_totals_available": false,
+      "source_snapshot_available": false
+    },
+    {
+      "log": "sp4-independent-formal-minors.log",
+      "exit_code": 137,
+      "last_observed_stage": "No completed stage emitted; full raw JSON plus decoded objects was replaced by lossless streaming.",
+      "full_resource_totals_available": false,
+      "source_snapshot_available": false
+    }
+  ],
+  "accepted_verification": "verification.json",
+  "successful_run_uses_full_semantic_hash_matched_independent_checkpoints": true,
+  "fresh_default_replay_recomputes_every_check": true,
+  "resource_or_Pro_budget_claim": false
+}

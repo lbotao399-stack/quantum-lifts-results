@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**54/100**; raw earned points **54/100**; **26/67** gates met.
+**55/100**; raw earned points **55/100**; **27/67** gates met.
 
 Rubric 1.0 · 2026-12-04 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **9**. Net official change from the fixed baseline: **+9**.
+New scientific gate points after the merger: **10**. Net official change from the fixed baseline: **+10**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -16,12 +16,12 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
 | B · Algorithms and Pro discovery / 算法 | 11 | 23 |
-| C · Independent families and frontier / 发现与前沿 | 9 | 17 |
+| C · Independent families and frontier / 发现与前沿 | 10 | 17 |
 | D · Physical understanding and prediction / 物理 | 9 | 13 |
 | E · Perturbative lifts / 微扰提升 | 10 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 0 | 6 |
-| **Total** | **54** | **100** |
+| **Total** | **55** | **100** |
 
 ## High-score thresholds
 
@@ -59,7 +59,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-C01](MILESTONES.md#f-c01) | A complete finite-rank fortuitous quotient | 3 / 3 | met |
 | [F-C02](MILESTONES.md#f-c02) | An explicit primitive generator beyond all proper products | 3 / 3 | met |
 | [F-C03](MILESTONES.md#f-c03) | Exact rank dependence and a complete control column | 3 / 3 | met |
-| [F-C04](MILESTONES.md#f-c04) | One new primitive fortuitous seed | 0 / 1 | open |
+| [F-C04](MILESTONES.md#f-c04) | One new primitive fortuitous seed | 1 / 1 | met |
 | [F-C05](MILESTONES.md#f-c05) | Raise a complete full-jet frontier by fifty percent | 0 / 1 | open |
 | [F-C06](MILESTONES.md#f-c06) | Ten independent new primitive families | 0 / 1 | open |
 | [L-B06](MILESTONES.md#l-b06) | The existing SU3 and SU4 full-jet frontiers are uniformly certified | 0 / 1 | partial |
@@ -107,15 +107,14 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
-| F-C04 | None | Search a declared new full-jet sector with the complete known-family and proper-product quotient retained. |
 | F-B04 | None | Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio. |
-| F-B06 | F-C04 | After the generic engine exists, freeze an unseen SO(11) search window and run one fully logged budgeted discovery trial. |
+| F-B06 | None | After the generic engine exists, freeze an unseen SO(11) search window and run one fully logged budgeted discovery trial. |
 | F-E05 | None | Choose a complete d1-surviving source/target channel and decide its full d2 quotient. |
 | F-E06 | None | Choose a complete source/target channel surviving d1,d2,d3 and decide its full d4 quotient. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
 | F-B05 | F-B04 | Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks. |
 | F-B07 | F-B06 | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
-| F-C06 | F-C04 | Build a family registry with common constructions, three members per family and explicit equivalence exclusions. |
+| F-C06 | None | Build a family registry with common constructions, three members per family and explicit equivalence exclusions. |
 | L-D04 | None | Generate the exact second-source inventory before testing further special ansatzes. |
 | L-C04 | None | Rebuild the 3720-cochain basis and test frame injectivity before solving the residual quotient. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |

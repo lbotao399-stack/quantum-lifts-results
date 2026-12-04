@@ -1,0 +1,350 @@
+{
+  "case_groups": 7,
+  "checks": [
+    {
+      "name": "exact_representative_freedom",
+      "passed": true,
+      "result": {
+        "ambiguity_basis": [],
+        "arithmetic": "fractions.Fraction",
+        "basis_order": "Input operator order; left-to-right pivots; ascending free columns",
+        "boundary_basis": [
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "checks": {
+          "outgoing_times_incoming_zero": true,
+          "reduction_times_incoming_zero": true
+        },
+        "coefficient_field": "Q",
+        "dimension": {
+          "boundaries": 1,
+          "operators": 2,
+          "quantum_class_ambiguity": 0,
+          "zero_reduction_cocycles": 1
+        },
+        "fixed_completion": [
+          "1",
+          "0"
+        ],
+        "fixing_convention": "Solve the full affine system with nonpivot unknowns zero, then use the displayed complement; all ambiguity and boundary coordinates zero selects fixed_completion",
+        "incoming_pivot_columns": [
+          0
+        ],
+        "operator_basis": [
+          "a",
+          "boundary"
+        ],
+        "particular_completion": [
+          "1",
+          "0"
+        ],
+        "schema": "finite-completion-result-v1",
+        "sector_completeness": "Caller-declared external assumption; not certified by these matrix checks",
+        "status": "complete",
+        "unique_quantum_class": true,
+        "zero_reduction_cocycle_basis": [
+          [
+            "0",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "genuine_class_ambiguity",
+      "passed": true,
+      "result": {
+        "ambiguity_basis": [
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        "arithmetic": "fractions.Fraction",
+        "basis_order": "Input operator order; left-to-right pivots; ascending free columns",
+        "boundary_basis": [
+          [
+            "0",
+            "1",
+            "0"
+          ]
+        ],
+        "checks": {
+          "outgoing_times_incoming_zero": true,
+          "reduction_times_incoming_zero": true
+        },
+        "coefficient_field": "Q",
+        "dimension": {
+          "boundaries": 1,
+          "operators": 3,
+          "quantum_class_ambiguity": 1,
+          "zero_reduction_cocycles": 2
+        },
+        "fixed_completion": [
+          "1",
+          "0",
+          "0"
+        ],
+        "fixing_convention": "Solve the full affine system with nonpivot unknowns zero, then use the displayed complement; all ambiguity and boundary coordinates zero selects fixed_completion",
+        "incoming_pivot_columns": [
+          0
+        ],
+        "operator_basis": [
+          "a",
+          "boundary",
+          "h Z"
+        ],
+        "particular_completion": [
+          "1",
+          "0",
+          "0"
+        ],
+        "schema": "finite-completion-result-v1",
+        "sector_completeness": "Caller-declared external assumption; not certified by these matrix checks",
+        "status": "complete",
+        "unique_quantum_class": false,
+        "zero_reduction_cocycle_basis": [
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "assumption": "Weight-one block of Q X=h^2 T with independent closed Z; h has weight 1, T and Z weight 0, X weight 2; no source exists in this block",
+      "name": "torsion_model_before_annihilation",
+      "passed": true,
+      "result": {
+        "ambiguity_basis": [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "arithmetic": "fractions.Fraction",
+        "basis_order": "Input operator order; left-to-right pivots; ascending free columns",
+        "boundary_basis": [],
+        "checks": {
+          "outgoing_times_incoming_zero": true,
+          "reduction_times_incoming_zero": true
+        },
+        "coefficient_field": "Q",
+        "dimension": {
+          "boundaries": 0,
+          "operators": 2,
+          "quantum_class_ambiguity": 2,
+          "zero_reduction_cocycles": 2
+        },
+        "fixed_completion": [
+          "0",
+          "0"
+        ],
+        "fixing_convention": "Solve the full affine system with nonpivot unknowns zero, then use the displayed complement; all ambiguity and boundary coordinates zero selects fixed_completion",
+        "incoming_pivot_columns": [],
+        "operator_basis": [
+          "h T",
+          "h Z"
+        ],
+        "particular_completion": [
+          "0",
+          "0"
+        ],
+        "schema": "finite-completion-result-v1",
+        "sector_completeness": "Caller-declared external assumption; not certified by these matrix checks",
+        "status": "complete",
+        "unique_quantum_class": false,
+        "zero_reduction_cocycle_basis": [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "assumption": "Weight-two block of Q X=h^2 T with independent closed Z",
+      "name": "torsion_model_annihilated_direction",
+      "passed": true,
+      "result": {
+        "ambiguity_basis": [
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "arithmetic": "fractions.Fraction",
+        "basis_order": "Input operator order; left-to-right pivots; ascending free columns",
+        "boundary_basis": [
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "checks": {
+          "outgoing_times_incoming_zero": true,
+          "reduction_times_incoming_zero": true
+        },
+        "coefficient_field": "Q",
+        "dimension": {
+          "boundaries": 1,
+          "operators": 2,
+          "quantum_class_ambiguity": 1,
+          "zero_reduction_cocycles": 2
+        },
+        "fixed_completion": [
+          "0",
+          "0"
+        ],
+        "fixing_convention": "Solve the full affine system with nonpivot unknowns zero, then use the displayed complement; all ambiguity and boundary coordinates zero selects fixed_completion",
+        "incoming_pivot_columns": [
+          0
+        ],
+        "operator_basis": [
+          "h^2 T",
+          "h^2 Z"
+        ],
+        "particular_completion": [
+          "0",
+          "0"
+        ],
+        "schema": "finite-completion-result-v1",
+        "sector_completeness": "Caller-declared external assumption; not certified by these matrix checks",
+        "status": "complete",
+        "unique_quantum_class": false,
+        "zero_reduction_cocycle_basis": [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "identity": "Q(a-h b)=h^2 c-h^2 c=0; setting b coefficient to zero creates a false obstruction",
+      "name": "forced_classical_cohomology_correction",
+      "passed": true,
+      "result": {
+        "ambiguity_basis": [],
+        "arithmetic": "fractions.Fraction",
+        "basis_order": "Input operator order; left-to-right pivots; ascending free columns",
+        "boundary_basis": [],
+        "checks": {
+          "outgoing_times_incoming_zero": true,
+          "reduction_times_incoming_zero": true
+        },
+        "coefficient_field": "Q",
+        "dimension": {
+          "boundaries": 0,
+          "operators": 2,
+          "quantum_class_ambiguity": 0,
+          "zero_reduction_cocycles": 0
+        },
+        "fixed_completion": [
+          "1",
+          "-1"
+        ],
+        "fixing_convention": "Solve the full affine system with nonpivot unknowns zero, then use the displayed complement; all ambiguity and boundary coordinates zero selects fixed_completion",
+        "incoming_pivot_columns": [],
+        "operator_basis": [
+          "a",
+          "h b"
+        ],
+        "particular_completion": [
+          "1",
+          "-1"
+        ],
+        "schema": "finite-completion-result-v1",
+        "sector_completeness": "Caller-declared external assumption; not certified by these matrix checks",
+        "status": "complete",
+        "unique_quantum_class": true,
+        "zero_reduction_cocycle_basis": []
+      }
+    },
+    {
+      "name": "genuine_obstruction_with_exact_left_witness",
+      "passed": true,
+      "result": {
+        "arithmetic": "fractions.Fraction",
+        "basis_order": "Input operator order; left-to-right pivots; ascending free columns",
+        "checks": {
+          "outgoing_times_incoming_zero": true,
+          "reduction_times_incoming_zero": true
+        },
+        "coefficient_field": "Q",
+        "constraint_order": "outgoing rows, then reduction rows",
+        "left_null_witness": [
+          "-1",
+          "1"
+        ],
+        "operator_basis": [
+          "a"
+        ],
+        "schema": "finite-completion-result-v1",
+        "sector_completeness": "Caller-declared external assumption; not certified by these matrix checks",
+        "status": "no_completion",
+        "witness_rhs_pairing": "1"
+      }
+    },
+    {
+      "cases": [
+        {
+          "name": "nilpotence",
+          "reason": "Quantum nilpotence failed: outgoing * incoming column 0 is nonzero",
+          "rejected": true
+        },
+        {
+          "name": "boundary_reduction",
+          "reason": "Invalid classical-class reduction: boundary column 0 has nonzero reduction",
+          "rejected": true
+        },
+        {
+          "name": "float",
+          "reason": "Use an integer or exact fraction string, not 1.0",
+          "rejected": true
+        },
+        {
+          "name": "shape",
+          "reason": "incoming must have 2 rows",
+          "rejected": true
+        },
+        {
+          "name": "missing_completeness",
+          "reason": "Require complete_sector=true; finite-sector completeness must be proved externally",
+          "rejected": true
+        },
+        {
+          "name": "non_object",
+          "reason": "Input must be a JSON object",
+          "rejected": true
+        }
+      ],
+      "name": "invalid_data_rejected",
+      "passed": true
+    }
+  ],
+  "scope": "Exact reference linear-algebra cases; no native gauge-theory census",
+  "status": "passed"
+}

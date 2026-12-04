@@ -858,11 +858,50 @@
     {
       "title": "One new primitive fortuitous seed",
       "scope": "One independent family absent from the frozen novelty inventory.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Search a declared new full-jet sector with the complete known-family and proper-product quotient retained.",
+      "status": "met",
+      "evidence": [
+        "sp4_primitive_seed_20261204",
+        "sp4_primitive_review_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -B algorithms/sp4_discovery_20261204/verify_complete.py --workdir algorithms/sp4_discovery_20261204/certificates/sp4_classical_20261204",
+          "path": "algorithms/sp4_discovery_20261204/independent_certificates/verification.json",
+          "commit": "cf3672d1722a11c2aba671464ed5c0c3a888da2b",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/sp4_discovery_20261204/verify_parent_matrix_units.py --directory algorithms/sp4_discovery_20261204/parent_certificates --quotient algorithms/sp4_discovery_20261204/certificates/sp4_classical_20261204/quotient.json.gz --casimir algorithms/sp4_discovery_20261204/parent_certificates/casimir_representation.json --construction-receipt algorithms/sp4_discovery_20261204/certificates/sp4_classical_20261204/receipt.json --out NEW_PARENT_REPLAY.json",
+          "path": "algorithms/sp4_discovery_20261204/parent_independent.json",
+          "commit": "cf3672d1722a11c2aba671464ed5c0c3a888da2b",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/sp4_discovery_20261204/verify_descendant_minor.py --highest algorithms/sp4_discovery_20261204/descendant_certificates/b/highest.json.gz --out NEW_B_MINOR_REPLAY.json",
+          "path": "algorithms/sp4_discovery_20261204/descendant_b_independent.json",
+          "commit": "cf3672d1722a11c2aba671464ed5c0c3a888da2b",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/sp4_discovery_20261204/verify_pfaffian_provenance.py --source algorithms/sp4_discovery_20261204/descendant_certificates/b/source.json.gz --highest algorithms/sp4_discovery_20261204/descendant_certificates/b/highest.json.gz --out NEW_B_PROVENANCE_REPLAY.json",
+          "path": "algorithms/sp4_discovery_20261204/descendant_b_provenance_independent.json",
+          "commit": "cf3672d1722a11c2aba671464ed5c0c3a888da2b",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/sp4_discovery_20261204/verify_cubic_stable_witnesses.py --cubic algorithms/sp4_discovery_20261204/descendant_certificates/cubic_b --stable-b algorithms/sp4_discovery_20261204/descendant_certificates/stable_b --prior-stable-check algorithms/sp4_discovery_20261204/descendant_certificates/independent_stable_witnesses.json --out NEW_CUBIC_REPLAY.json",
+          "path": "algorithms/sp4_discovery_20261204/descendant_certificates/independent_cubic_stable_witnesses.json",
+          "commit": "cf3672d1722a11c2aba671464ed5c0c3a888da2b",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md"
+        }
+      ],
+      "assessment": "Accepted exactly one new classical primitive Sp4 seed at (7,2,2;1,1), Y=11, j=28. Complete native closure, non-exactness and fortuity, exact parent return 72, the full joint product/descendant/old-family quotient, singleton-domain construction, frozen public novelty and independent decisive verification all pass. The complete predecessor saturations are 8+1=9 and 10+3=13. No test or normalization changed.",
+      "next_action": "Retain the full native and primitive certificates. Any extension of the rank domain or quantum-lift decision requires its own complete calculation and separate gate.",
       "id": "F-C04",
       "track": "C",
       "points": 1,
@@ -872,7 +911,8 @@
       "dependencies": [
         "F-A02",
         "F-C02"
-      ]
+      ],
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "Raise a complete full-jet frontier by fifty percent",

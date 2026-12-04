@@ -1,0 +1,12 @@
+Reconstructing archived correction independently of cached formal row
+Full corrections and difference: 15122 6711 14939
+Enumerating formal length-eight and length-nine bases
+Traceback (most recent call last):
+  File "/workspace/scratch/06f1b0374d59/strict_ring_audit_20261204/direct_boundary/prove_direct_boundary.py", line 216, in <module>
+    main()
+  File "/workspace/scratch/06f1b0374d59/strict_ring_audit_20261204/direct_boundary/prove_direct_boundary.py", line 142, in main
+    solution, reconstruction = formal.solve_image(matrix[indices], values)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/06f1b0374d59/strict_ring_audit_20261204/certificate_audit/repo/algorithms/dual_singlets_20261118/so8_level24_chain.py", line 73, in solve_image
+    raise ValueError("The selected classical rows do not solve the full rational equation.")
+ValueError: The selected classical rows do not solve the full rational equation.
