@@ -1,0 +1,31 @@
+{
+  "schema": "f4-complete-adjoint-input-derivation-plan-v1",
+  "date": "2026-12-04",
+  "basis": "All52 generators in the original native26 basis, original order and normalization",
+  "derivation_field": "Q, exact rational arithmetic",
+  "source_sha256": {
+    "build.py": "52cb729645dc0635fba0115bcd80933037a0289033ad41678867dc14fa3475ee",
+    "verify.py": "16e20e6a31c00de95c1a5543494a7c17835a5a4210fb36a93e49bae80679fb33",
+    "PROOF.md": "1e5e62a00259bdd00e4dcb64b44b202de4417c31ebf373f13241ab83fee5394c",
+    "../../f4_resume_20261204/native26.json.gz": "49ceb60f78e9ac681a1a7c627ebb90b14dfe17e5e773214fc4cc1dd95e6cc8e0"
+  },
+  "controls": {
+    "all_native26_commutator_entries": 1827904,
+    "all_adjoint_commutator_entries": 7311616,
+    "trace_form_entries": 2704,
+    "trace_form_invariance_entries": 140608,
+    "trace_controls": 52,
+    "independent_checker_imports_construction": false
+  },
+  "limits": {
+    "workers": 1,
+    "generator_soft_CPU_seconds": 60,
+    "generator_hard_CPU_seconds": 65,
+    "checker_soft_CPU_seconds": 90,
+    "checker_hard_CPU_seconds": 95,
+    "address_space_bytes": 536870912
+  },
+  "output": "adjoint52.json.gz",
+  "trial_scope": "Exact native input derivation, no candidate-bank evaluation, no scoring claim",
+  "source_registration": "Frozen after code/proof inspection and before the first numerical derivation; no held-out scientific-discovery claim"
+}

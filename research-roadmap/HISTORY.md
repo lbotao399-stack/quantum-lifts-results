@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Complete native F4 adjoint input — 2026-12-04 — no score change
+
+- All52 adjoint matrices are derived over the rationals in the unchanged original52-generator order and normalization. There are1196 nonzero integral entries, common denominator1, and maximum absolute entry4. The native coordinate minor has determinant1.
+- A separate standard-library verifier reconstructs all1827904 entries of the original26-dimensional brackets and all7311616 entries of the full52-dimensional adjoint brackets. All2704 unscaled native trace-form entries,140608 invariance equations and52 trace-zero checks pass. No colour-subspace projector enters the computation.
+- The producer uses814843948 CPU ns and12451840 bytes peak RSS; the independent checker uses6182362510 CPU ns and13631488 bytes peak RSS. This is complete representation input for future literal native candidates; no candidate-bank completeness or score point follows.
+- A separate [unchanged-gate scope review](unified/reviews/2026-12-04-f4-native-oracle-scope.md) states the exact complete-domain and homogeneous-freedom obligations for L-C04. It does not award the gate or replace the missing complete3720-source package.
+
 ## Exact Sp4 identity-image rank116 and next-space dimension311 — 2026-12-04 — no score change
 
 - The concurrent public boundary extension at `f117083b149e5e24d629a4ec91c788bb70f0fdf6` is preserved unchanged. A fresh independent audit authenticates all20 files, reconstructs the new9159-term native source and28582-term full image, checks exact highest equations and nilpotence, matches all384 image functionals, and recomputes the order116 determinant877617 modulo1000003. The inherited115-column replay remains explicitly reused.

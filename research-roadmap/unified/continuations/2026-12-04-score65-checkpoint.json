@@ -147,6 +147,18 @@
         "independent_replay_CPU_cap_seconds": 1200,
         "status": "bounded_execution_in_progress",
         "scope": "Finite candidate lower bound until a character-sized native minor is independently certified; trace spanning is not assumed."
+      },
+      "full_adjoint_input": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/adjoint_native",
+        "matrices": 52,
+        "nonzero_integral_entries": 1196,
+        "common_denominator": 1,
+        "independent_native26_bracket_entries": 1827904,
+        "independent_adjoint_bracket_entries": 7311616,
+        "invariant_form_checks": 140608,
+        "scientific_sha256": "6f4239cfd07749013640aa0281d5f2fee55060cc06df8dae31dbef8aac07b544",
+        "candidate_bank_evaluated": false,
+        "score_points": 0
       }
     }
   ],
@@ -192,6 +204,10 @@
     {
       "commit": "caf1aa5f81dfdff0cfd5f4c3d1d51089470ea3c6",
       "result": "Compiled full native F4 opening with41600 complete coordinate comparisons and578656 independent commutator entries; no score change."
+    },
+    {
+      "commit": "bac412ed3920cc7895ecb3d63d7d110f12f77ab7",
+      "result": "Fresh independentSp4boundaryrank116 andcompleteidentitydimension311; stopped123/132sourceattempts preserved;195replay stillpending."
     }
   ],
   "observed_parallel_commits": [
