@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/ebd19a6a278c/quantum-lifts-results/algorithms/discovery_mixed_20261205/independent_review.py", line 471, in <module>
+    result = review(args.workdir, args.output or args.workdir / "verification.json", args.source_snapshot)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/ebd19a6a278c/quantum-lifts-results/algorithms/discovery_mixed_20261205/independent_review.py", line 258, in review
+    authentication = old.authenticate_sources(receipt["source_only_inputs"], source_snapshot)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/ebd19a6a278c/quantum-lifts-results/algorithms/discovery_quotient_20261205/independent_review.py", line 150, in authenticate_sources
+    archive_name = manifest["archive"]
+                   ~~~~~~~~^^^^^^^^^^^
+KeyError: 'archive'

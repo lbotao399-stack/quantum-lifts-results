@@ -1,0 +1,104 @@
+{
+  "coupled_kernel_example": {
+    "differential": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "finite_differential": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "incorrect_separate_degree_result": 0,
+    "joint_fortuitous_dimension": 1,
+    "mixed_cycle_coefficients": [
+      -1,
+      1
+    ],
+    "nonzero_identity_defect": [
+      0,
+      1
+    ],
+    "source_degrees": [
+      1,
+      3
+    ],
+    "target_degrees": [
+      2,
+      4
+    ]
+  },
+  "empty_kernel_shapes": [
+    {
+      "input": [
+        0,
+        0
+      ],
+      "kernel": [
+        0,
+        0
+      ]
+    },
+    {
+      "input": [
+        3,
+        0
+      ],
+      "kernel": [
+        3,
+        3
+      ]
+    },
+    {
+      "input": [
+        3,
+        3
+      ],
+      "kernel": [
+        0,
+        3
+      ]
+    }
+  ],
+  "frame_sha256": "c454fee866b9de9b13859a84084bc78154066080a93b9a9888d649540660fa20",
+  "native_mixed_frame_coordinates": 36,
+  "passed": true,
+  "rejected_assembly_mutations": [
+    {
+      "implementation": "producer",
+      "mutation": "wrong exterior degree",
+      "rejected": true
+    },
+    {
+      "implementation": "reviewer",
+      "mutation": "wrong exterior degree",
+      "rejected": true
+    },
+    {
+      "implementation": "producer",
+      "mutation": "dropped exterior block",
+      "rejected": true
+    },
+    {
+      "implementation": "reviewer",
+      "mutation": "dropped exterior block",
+      "rejected": true
+    }
+  ],
+  "scope": "Generic exact assembly and failure controls; no physical discovery or score claim",
+  "source_sha256": {
+    "algorithms/discovery_mixed_20261205/independent_review.py": "d73810f1091de2a9ac67a2dd16a3741590eb6750becc24cef5e1cdb34a89980b",
+    "algorithms/discovery_mixed_20261205/mixed_frame.py": "7f8f3c9652e18b28d6c69ea78d9c96623383378e30473e8bd43401a2be2d9dd2",
+    "algorithms/discovery_mixed_20261205/review_controls.py": "6c914751489ee9fe4269ece83d171037385301ffe0675bb4477089e67a4244fc"
+  },
+  "wall_ns": 13135695
+}

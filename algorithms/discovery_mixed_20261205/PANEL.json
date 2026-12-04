@@ -1,0 +1,1249 @@
+{
+  "complete_columns": [
+    {
+      "complete": true,
+      "fortuitous_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rank": 3,
+      "weight": [
+        2,
+        2,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "complete": true,
+      "fortuitous_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rank": 3,
+      "weight": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "complete": true,
+      "fortuitous_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "rank": 3,
+      "weight": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ]
+    }
+  ],
+  "independently_accepted_tasks": 27,
+  "novel_primitive_claim": false,
+  "performance_scope": "Observed separate run receipts only; no campaign median, enclosing panel timer or speedup gate is asserted.",
+  "quantum_lift_claim": null,
+  "registered_tasks": 29,
+  "registration_commit": "e3624bf25419cba5b96a8ada305ac5ca98da3c99",
+  "registration_sha256": "ca2b941f9bc0a6ef2005f66c551bbdbfcf7272819d089e0a96e015d4d7c4bd4b",
+  "retained_attempts": 28,
+  "schema": "complete-mixed-discovery-panel-v1",
+  "score_claim": 0,
+  "source_snapshots": [
+    {
+      "bytes": 4500,
+      "path": "source_snapshots/executed_guarded_sources.json",
+      "sha256": "004f16f7ae3aff17035bdbe2af24a02ad92005e1b57564fb59c76ab17559d5d5"
+    },
+    {
+      "bytes": 52316,
+      "path": "source_snapshots/executed_guarded_sources.tar.gz",
+      "sha256": "0a08decf3736362080da8db29e30edc722a246beddaa0c0254fdcbc241ad5d86"
+    },
+    {
+      "bytes": 4490,
+      "path": "source_snapshots/executed_initial_sources.json",
+      "sha256": "7e210cc19922c27639433c2ffdec2b3aa451bf2d4232d55d7328f8ca525840f0"
+    },
+    {
+      "bytes": 52276,
+      "path": "source_snapshots/executed_initial_sources.tar.gz",
+      "sha256": "1ac6d73ad3b56a489e5832dbb0918c7acd284723593b4b9e3b15a3eb39de7dad"
+    },
+    {
+      "bytes": 30200,
+      "path": "source_snapshots/independent_review_d73810f1091d.py",
+      "sha256": "d73810f1091de2a9ac67a2dd16a3741590eb6750becc24cef5e1cdb34a89980b"
+    }
+  ],
+  "status": "partial_retained_work",
+  "tasks": [
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.515145,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "c41e70df4534b22dfbd7f6b844a70b662b41874192d96e2f64f15313106ca63f",
+          "packet": "certificates/sp3-w2-2-3-1-0-y0/attempt-987f2fa32616318d",
+          "run_receipt_sha256": "987f2fa32616318d6560ef52de9fea37dbfe1178c4f1ab8887128b101dab4168",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 517712127
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 0,
+        "name": "sp3-w2-2-3-1-0-y0",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.41908600000000007,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "f4389c2bda608aa2653d5a7654cba5f365d3161e33aac85240ca610c857511a2",
+          "packet": "certificates/sp3-w2-2-3-1-0-y1/attempt-b2f4a9d9ed0598a7",
+          "run_receipt_sha256": "b2f4a9d9ed0598a727dc8517b180bccdcb61edb743785169e2279e31e073d6d2",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 468258054
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 1,
+        "name": "sp3-w2-2-3-1-0-y1",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.429017,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "89dd32f5c567c45be0762fe36db77ba47796ff72a2c28bd4a181a35f9e15ae6d",
+          "packet": "certificates/sp3-w2-2-3-1-0-y2/attempt-37d2c1fbb525c278",
+          "run_receipt_sha256": "37d2c1fbb525c2788c723c0d77f4354927c85d880603dc2aaf3173fa9ab71be7",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 468241979
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 2,
+        "name": "sp3-w2-2-3-1-0-y2",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.4387079999999999,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "92a516830c637c32650d546a8575489bee7d3d7d94aad61e87a4ab42700f9df5",
+          "packet": "certificates/sp3-w2-2-3-1-0-y3/attempt-696d20d222fcf895",
+          "run_receipt_sha256": "696d20d222fcf8959056479dfbf45bcfe2363e1ae7a44934c854fad1aed65714",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 468845444
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 3,
+        "name": "sp3-w2-2-3-1-0-y3",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.40283,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "2487faa11020a3617beea3bd3d3dcd6b26377cd72352988078b4b78a0647253f",
+          "packet": "certificates/sp3-w2-2-3-1-0-y4/attempt-1cb397c03b09782a",
+          "run_receipt_sha256": "1cb397c03b09782abb2cb354f34282496cc4b525fe76ffe8b9dfe70830ccdfd7",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 421972768
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 4,
+        "name": "sp3-w2-2-3-1-0-y4",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.45256799999999986,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "9c7225fdaf9bf0ea41b59c214b67c470d92e5efaac2a0d46e1eb66b6ce313805",
+          "packet": "certificates/sp3-w2-2-3-1-0-y5/attempt-4af329eba8ece167",
+          "run_receipt_sha256": "4af329eba8ece16773a8b91330a8110de34256c4730480935621d6999617e684",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 467976249
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 5,
+        "name": "sp3-w2-2-3-1-0-y5",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.40248000000000017,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "c533098bd99e0b723d9d21d07c4921b156c1a8f9701ec199f35e3bb4cb62c378",
+          "packet": "certificates/sp3-w2-2-3-1-0-y6/attempt-62b27fbd4749ffea",
+          "run_receipt_sha256": "62b27fbd4749ffea94ca65ec2fec04f37da47f586b47bc8055feb2eeede5f56f",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 417819306
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 6,
+        "name": "sp3-w2-2-3-1-0-y6",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "modular-zero",
+          "child_cpu_seconds": 7.743618,
+          "complete_bounded_CRT_zero_coordinates": 0,
+          "complete_identity_dimension": 0,
+          "complete_native_frame_coordinates": 48427,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "exterior_degree_couplings": [
+            {
+              "nonzero_source_rows": 168,
+              "source_degree": 3,
+              "target_degree": 4
+            },
+            {
+              "nonzero_source_rows": 24,
+              "source_degree": 5,
+              "target_degree": 4
+            }
+          ],
+          "finite_image_rank_lower_bound": 59,
+          "finite_outgoing_dimension": 62,
+          "finite_source_dimension": 211,
+          "formal_outgoing_dimension": 63,
+          "formal_source_dimension": 211,
+          "fortuitous_quotient_dimension": 0,
+          "identity_image_rank_lower_bound": 0,
+          "independent_exact_ranks": {
+            "finite_image_rank_over_Q": 59,
+            "identity_image_rank_over_Q": 0,
+            "stable_image_rank_over_Q": 59
+          },
+          "independent_literal_Q0_rows": 211,
+          "independent_passed": true,
+          "independent_review_sha256": "f917516f42102c196a132b3cba42e384b3305c27043ed153974a078b1a53bac5",
+          "outgoing_degrees": [
+            4
+          ],
+          "packet": "certificates/sp3-w2-2-3-1-0-y7/attempt-e0d6ea121f9ad137",
+          "run_receipt_sha256": "e0d6ea121f9ad137d1ce7482b6890132b48bdeb4cfc25304a7b3ec1b7f4aa560",
+          "source_degrees": [
+            3,
+            5
+          ],
+          "source_files_unchanged": true,
+          "stable_image_rank_over_Q": 59,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 7806274461
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 7,
+        "name": "sp3-w2-2-3-1-0-y7",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.4195639999999998,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "22e370324bf4d76984eb71d5ea8df06ea312c62221e9129f2c3005b590d0e210",
+          "packet": "certificates/sp3-w2-2-3-1-0-y8/attempt-6f74955a3c5a330e",
+          "run_receipt_sha256": "6f74955a3c5a330ed64634d4875547ee2ffc5f3a80ea5873b52d147aab4039c8",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 468099975
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 8,
+        "name": "sp3-w2-2-3-1-0-y8",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          3,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.38700500000000027,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "cef9a33d97b1cf3d9210be063ecd1f29d09a3357b94ae524d520862e239c88eb",
+          "packet": "certificates/sp3-w2-2-2-2-0-y0/attempt-9b1b638061fe1661",
+          "run_receipt_sha256": "9b1b638061fe16618c7b293022a99f69633ecd6150040e6dc4d130af30f97ceb",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 417630180
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 0,
+        "name": "sp3-w2-2-2-2-0-y0",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.40008399999999966,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "54a565f3f15c167f6498b59515dffa012ae266f6fed5143b1cac09105df2039c",
+          "packet": "certificates/sp3-w2-2-2-2-0-y1/attempt-ea109a8c37629741",
+          "run_receipt_sha256": "ea109a8c37629741e2e09380893d8cf4c2bf0fb47f347c7fa6694ca4045ea85e",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 417926202
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 1,
+        "name": "sp3-w2-2-2-2-0-y1",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.39250900000000044,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "c957a80d271f9dceae248cac53e3b8ebcf2df7084d81e2600b6b10c248cb179d",
+          "packet": "certificates/sp3-w2-2-2-2-0-y2/attempt-a760c1e6c980722c",
+          "run_receipt_sha256": "a760c1e6c980722cdcd9ad664e3d7b59d44cbb29ec0b6434ff169c6a0314817e",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 417622220
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 2,
+        "name": "sp3-w2-2-2-2-0-y2",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.4301389999999996,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "635dfbbde84df79533224a7e80e905521043a8c62518d4ca3ace0d157fecb2ac",
+          "packet": "certificates/sp3-w2-2-2-2-0-y3/attempt-4718914822f27a27",
+          "run_receipt_sha256": "4718914822f27a27a9b086eac6942776d3657864cf13cd618c51dd4781fa96db",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 468000261
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 3,
+        "name": "sp3-w2-2-2-2-0-y3",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.4272280000000004,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "3473d3c87f7bcedaf03a8cce0e3f9e945a4d2d8e58537752ffe12681a3f93198",
+          "packet": "certificates/sp3-w2-2-2-2-0-y4/attempt-69c9ceba99111331",
+          "run_receipt_sha256": "69c9ceba9911133171c1fcc4895d62d59c8670f18993b81c73f275560648cd35",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 467987579
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 4,
+        "name": "sp3-w2-2-2-2-0-y4",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.42191699999999965,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "e3c6b5a01ed2e5bc3093c9b45906847a6180735f7a22dbddb985f28caa5c1841",
+          "packet": "certificates/sp3-w2-2-2-2-0-y5/attempt-e863ccb7b852417c",
+          "run_receipt_sha256": "e863ccb7b852417c1e964c3dd57085181fbfa72cb12f27a1a609ccc87c9f2c3b",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 467824184
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 5,
+        "name": "sp3-w2-2-2-2-0-y5",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.4103899999999996,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "a13771020281087b35b58b0579b41b100d74a4cd7791860f75cc0094176534f2",
+          "packet": "certificates/sp3-w2-2-2-2-0-y6/attempt-336d942b28c52415",
+          "run_receipt_sha256": "336d942b28c52415a5acc25e8db3df939575b8eeb60992adfa3d50793700a5d8",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 417750598
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 6,
+        "name": "sp3-w2-2-2-2-0-y6",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "modular-zero",
+          "child_cpu_seconds": 7.726377999999999,
+          "complete_bounded_CRT_zero_coordinates": 0,
+          "complete_identity_dimension": 0,
+          "complete_native_frame_coordinates": 31844,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "exterior_degree_couplings": [
+            {
+              "nonzero_source_rows": 124,
+              "source_degree": 3,
+              "target_degree": 4
+            },
+            {
+              "nonzero_source_rows": 38,
+              "source_degree": 5,
+              "target_degree": 4
+            }
+          ],
+          "finite_image_rank_lower_bound": 61,
+          "finite_outgoing_dimension": 64,
+          "finite_source_dimension": 166,
+          "formal_outgoing_dimension": 67,
+          "formal_source_dimension": 166,
+          "fortuitous_quotient_dimension": 0,
+          "identity_image_rank_lower_bound": 0,
+          "independent_exact_ranks": {
+            "finite_image_rank_over_Q": 61,
+            "identity_image_rank_over_Q": 0,
+            "stable_image_rank_over_Q": 61
+          },
+          "independent_literal_Q0_rows": 166,
+          "independent_passed": true,
+          "independent_review_sha256": "c8e7958b309c966c1b5ec6d9bf53647a5f646456e626414499f633cbd8310da8",
+          "outgoing_degrees": [
+            4
+          ],
+          "packet": "certificates/sp3-w2-2-2-2-0-y7/attempt-ea29d5f0241ef91b",
+          "run_receipt_sha256": "ea29d5f0241ef91bc5d2903a7fec0bbb16c0a765282510eda610fa654d4f2b94",
+          "source_degrees": [
+            3,
+            5
+          ],
+          "source_files_unchanged": true,
+          "stable_image_rank_over_Q": 61,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 7779964950
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 7,
+        "name": "sp3-w2-2-2-2-0-y7",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.44760500000000025,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "bfbd0d7bbdee9372049a6218ed46e8ef69816d9b9538aaa15a8882fc614c06db",
+          "packet": "certificates/sp3-w2-2-2-2-0-y8/attempt-374aa0bbe6ed135f",
+          "run_receipt_sha256": "374aa0bbe6ed135fe4f3a0653695c1a2f93954c95dd956f22d7417e2622980ff",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 475206480
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 8,
+        "name": "sp3-w2-2-2-2-0-y8",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.4507950000000003,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "a161c8f1b7d79eb0e8b170593487571339b5df5e6c31b184793adb4a36a5bcd1",
+          "packet": "certificates/sp3-w2-2-2-1-1-y0/attempt-b6775fc1b805b89a",
+          "run_receipt_sha256": "b6775fc1b805b89a8dd87f9adc23b928717618c45e98829705aaedc2b1f7e7f5",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 471470918
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 0,
+        "name": "sp3-w2-2-2-1-1-y0",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.4141219999999999,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "a2b1f639e22db26e97c9950642493e807ec9123c43f084d9d433bd25b360fa6f",
+          "packet": "certificates/sp3-w2-2-2-1-1-y1/attempt-923c03df6bdb22d6",
+          "run_receipt_sha256": "923c03df6bdb22d639ea112b3c9f7a46f0d77c308570384e99558b65910a4fe6",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 417783296
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 1,
+        "name": "sp3-w2-2-2-1-1-y1",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.4168000000000003,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "12bd0eec2ad146e187faaba0241e62d06b951ada6ecbcb63c39004cf4a1e22ec",
+          "packet": "certificates/sp3-w2-2-2-1-1-y2/attempt-119fbba55783ee22",
+          "run_receipt_sha256": "119fbba55783ee227a6ea4bc9805158378efa31211e7d97eeb6140a09d3c1009",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 468109253
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 2,
+        "name": "sp3-w2-2-2-1-1-y2",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.5266350000000006,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "3c601a133d83610391e13ccea8909aedf9943c7cf4895af77e7137da1af6fd75",
+          "packet": "certificates/sp3-w2-2-2-1-1-y3/attempt-9f53410bcff10d74",
+          "run_receipt_sha256": "9f53410bcff10d7471b7ffa2a864d7d39f09c75cba5547b939623a71ff59288c",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 566013291
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 3,
+        "name": "sp3-w2-2-2-1-1-y3",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.4577759999999991,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "31b26d5ca84e7c313385006dfbc73c0706e3fe13afd4ceeb26755b3f9fd4fd22",
+          "packet": "certificates/sp3-w2-2-2-1-1-y4/attempt-e6d3fc5d24b19725",
+          "run_receipt_sha256": "e6d3fc5d24b1972525d00454a4e23e1625c43667fedcfd22491a530ddbab60eb",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 467971489
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 4,
+        "name": "sp3-w2-2-2-1-1-y4",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.46042699999999925,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "4a396e8490602a2d10704f87093a57a939ca4f7fae66491f2bfcc26b3ba0efcd",
+          "packet": "certificates/sp3-w2-2-2-1-1-y5/attempt-9e925d0da1e60594",
+          "run_receipt_sha256": "9e925d0da1e605940cfa13450d0ee0e490482519e5134c333b138486d78f2955",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 469336718
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 5,
+        "name": "sp3-w2-2-2-1-1-y5",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.43006300000000053,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "c7a1b1636ae3789f5a36a71ed0887c1ce14e75719042609dfe436e0e3793588e",
+          "packet": "certificates/sp3-w2-2-2-1-1-y6/attempt-7293ceb21a54893e",
+          "run_receipt_sha256": "7293ceb21a54893eeb0e577b365f79a05a4d81ab5e01be1ed277d82ac189da52",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 468041225
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 6,
+        "name": "sp3-w2-2-2-1-1-y6",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.7248460000000012,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "c586df8d0701478b182b3fd78787711c6a7998246ffd4f396ac82f151208088d",
+          "packet": "certificates/sp3-w2-2-2-1-1-y7/attempt-48745200dc5d7c8e",
+          "run_receipt_sha256": "48745200dc5d7c8e2a1cdd225f8a102620458b22aaf0e3a0bf6f17337bc81269",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 775623299
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 7,
+        "name": "sp3-w2-2-2-1-1-y7",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "character-zero",
+          "child_cpu_seconds": 0.5266649999999995,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "fortuitous_quotient_dimension": 0,
+          "independent_exact_ranks": {},
+          "independent_passed": true,
+          "independent_review_sha256": "86e09f7ee99851c20d943a997a682e9b99bbdc9143dcd8345f5694f6033bf474",
+          "packet": "certificates/sp3-w2-2-2-1-1-y8/attempt-aeb8a4aa58aa2812",
+          "run_receipt_sha256": "aeb8a4aa58aa281246de649f9a4ce2bf5312acdb148ad0715f2b46633173178f",
+          "source_files_unchanged": true,
+          "status": "independently_accepted",
+          "timed_out": false,
+          "wall_ns": 568506828
+        }
+      ],
+      "fortuitous_quotient_dimension": 0,
+      "status": "independently_accepted",
+      "task": {
+        "length": 8,
+        "name": "sp3-w2-2-2-1-1-y8",
+        "rank": 3,
+        "role": "complete-mixed-flavour-column",
+        "timeout_seconds": 600,
+        "weight": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "attempts": [
+        {
+          "certificate_mode": "full-rational",
+          "child_cpu_seconds": 106.76677600000001,
+          "complete_identity_dimension": 181,
+          "execution_variant": "modular_zero_enabled",
+          "exit_code": 0,
+          "finite_image_rank_over_Q": 1081,
+          "finite_outgoing_dimension": 1281,
+          "finite_source_dimension": 2689,
+          "formal_outgoing_dimension": 1455,
+          "formal_source_dimension": 2870,
+          "fortuitous_quotient_dimension": 1,
+          "identity_image_rank_over_Q": 116,
+          "outgoing_degrees": [
+            5
+          ],
+          "packet": "retained_attempts/sp3-w3-3-5-0-0-y9/attempt-b6480804ccf54ebe",
+          "run_receipt_sha256": "b6480804ccf54ebef157cf835a895a624b01dc912c909a5ee33f2aa2387021fc",
+          "source_degrees": [
+            4
+          ],
+          "source_files_unchanged": true,
+          "stable_image_rank_over_Q": 1198,
+          "status": "constructor_complete_review_pending",
+          "timed_out": false,
+          "wall_ns": 106937965122
+        }
+      ],
+      "fortuitous_quotient_dimension": null,
+      "status": "incomplete",
+      "task": {
+        "length": 9,
+        "name": "sp3-w3-3-5-0-0-y9",
+        "rank": 3,
+        "role": "known-positive-regression",
+        "timeout_seconds": 600,
+        "weight": [
+          3,
+          3,
+          5,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "attempts": [],
+      "fortuitous_quotient_dimension": null,
+      "status": "incomplete",
+      "task": {
+        "length": 10,
+        "name": "sp3-w3-3-4-1-0-y10",
+        "rank": 3,
+        "role": "complete-mixed-flavour-source-identities-stress",
+        "timeout_seconds": 1200,
+        "weight": [
+          3,
+          3,
+          4,
+          1,
+          0
+        ]
+      }
+    }
+  ]
+}
