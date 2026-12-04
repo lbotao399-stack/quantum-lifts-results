@@ -2,6 +2,8 @@
 
 [Download the 13-page PNG handout](quantum-fortuity-images.zip)
 
+[Independent level-20 torsion in USp(4), with exact cochains and image handout](rank-two/README.md)
+
 ## Ordinary rank restriction fails at one loop
 
 In the orthogonal trace complex, let $D$ be the defining dimension. The loop parameter $\hbar$ orders the supercharge $\mathbf Q_D=Q_{0,D}+\hbar Q_{1,D}+\cdots$. On tree cohomology, brackets denote classes and $d_{1,D}[X]=[Q_{1,D}X]$.
