@@ -1,0 +1,142 @@
+{
+  "schema": "classical-family-full-jet-screen-registration-v1",
+  "date": "2026-12-05",
+  "purpose": "Generic exact lossless fortuity screening for SU(N), Sp(N), odd SO(N); no positive discovery or scoring claim.",
+  "groups": [
+    {
+      "family": "SU",
+      "parameter": 3
+    },
+    {
+      "family": "SU",
+      "parameter": 4
+    },
+    {
+      "family": "Sp",
+      "parameter": 3
+    },
+    {
+      "family": "Sp",
+      "parameter": 4
+    },
+    {
+      "family": "SO",
+      "parameter": 5
+    },
+    {
+      "family": "SO",
+      "parameter": 7
+    }
+  ],
+  "parameter_conventions": {
+    "SU": "fundamental dimension N",
+    "Sp": "rank N, defining dimension 2N",
+    "SO": "defining dimension N, odd only"
+  },
+  "dotted_weights": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "flavour_totals": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "flavour_domain": "Every nonnegative dominant triple with the registered total.",
+  "length_domain": "Every Y from0 through sum(weight), including outgoing length Y+1.",
+  "extra_complete_columns": [
+    {
+      "family": "SU",
+      "parameter": 3,
+      "weight": [
+        4,
+        4,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "Sp",
+      "parameter": 3,
+      "weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "Sp",
+      "parameter": 4,
+      "weight": [
+        3,
+        3,
+        7,
+        0,
+        0
+      ]
+    }
+  ],
+  "known_positive_controls": [
+    {
+      "family": "SU",
+      "parameter": 3,
+      "weight": [
+        4,
+        4,
+        3,
+        0,
+        0
+      ],
+      "length": 7
+    },
+    {
+      "family": "Sp",
+      "parameter": 3,
+      "weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ],
+      "length": 9
+    },
+    {
+      "family": "Sp",
+      "parameter": 4,
+      "weight": [
+        3,
+        3,
+        7,
+        0,
+        0
+      ],
+      "length": 11
+    }
+  ],
+  "alphabet": "All existing native divided-Taylor letters, excluding constant ghost; no new derivative truncation.",
+  "construction_input_policy": "Source definitions, exact characters and registered group/charge ranges only; no saved cochains, map ranks, frames, relations, kernels or duals.",
+  "SU_formula": "Expand product over permutation cycles of (p_k(V)p_k(V*)-1); inclusion-exclusion sign counts removed cycles, not removed tensor positions.",
+  "SO_formula": "Odd dimension only: adjoint=Lambda^2 V, p_k maps to(p_k^2-p_2k)/2. Any determinant-type invariant needs odd total defining degree, impossible at 2Y.",
+  "unsupported_domains": [
+    "even SO(N), whose epsilon invariants are not covered",
+    "Sp1/SU2/SO3 scans"
+  ],
+  "verification": "Independent literal Young rim strips, independent cycle-subset expansion, independent source-content enumeration, complete domain comparison.",
+  "claim_boundary": "Only exact exclusions and unresolved intervals for H(C_N)/image H(C_stable); ordinary cohomology, primitive status and quantum lifts remain unresolved."
+}
