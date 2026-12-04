@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Literal full-cubic F4 terminal extension — 2026-12-05 — no score change
+
+- The [first48 literal Albert cochains](../algorithms/f4_terminal_20261205/README.md) all add independent rows to the previous543-dimensional terminal frame: rank591, determinant6 modulo1009. The complete49920 derivatives and74880 left-second-jet source coefficients are preserved. The source maps to its terminal graph with coefficientone.
+- Exact independent algebraic verification checks bothinverseproducts (698562entries), reconstructs all614640retainedframeentries, and checks723320nativecommutatorentries,12480gaugeconstraints,3120flavourconstraints and240sourceQ0values. The separate full-coordinate integer tensor replay is still running at this checkpoint; it is not silently counted as complete.
+- Primary production completed its entire registered48-candidate prefix in325711110913CPU ns with518991872bytes peakRSS. The original4096-candidatebank is unchanged. All203logicalresult/checkpointfiles are retained in a6383981-byte archive; all513oldbaselinefiles remain byte-identical to their existing public archive.
+- Independent tensor controls compare a separately written C++ integer forward-dual oracle with the producer, including exact913952cornercoordinates per control. A second integer implementation computes the complete208+312coordinates and is performing the full48-row replay. No score or fullsource/actioncompletion is claimed.
+
 ## Complete F4 adjoint-to-native trace reduction — 2026-12-05 — no score change
 
 - The [ordered-trace theorem](../algorithms/f4_adjoint_span_20261205/PROOF.md) proves that every adjoint52 trace word reduces to full native26 multitraces, preserving noncommuting order, labelled arguments, odd-slot Koszul signs and all native normalizations.

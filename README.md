@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+**December 5 literal Albert extension:** [the first48 complete full-cubic recipes](algorithms/f4_terminal_20261205/README.md) extend the retained terminal rank from543 to **591**, with exact minor determinant6 modulo1009. All49920 terminal derivatives and74880 source coefficients are retained; both inverse products and native Ward identities pass. A separate integer full-coordinate replay is in progress and is not claimed by this producer checkpoint. The complete704 target and3720-source/action gate remain open; score **57/100**.
+
 **December 5 native invariant-span theorem:** [complete ordered adjoint traces reduce to native26 multitraces](algorithms/f4_adjoint_span_20261205/PROOF.md). An exact nonzero Cartan Jacobian identifies the unchanged degree2/6/8/12 trace generators; polarization and adjacent-swap induction retain noncommuting order and odd-slot signs. All1407 polynomial coefficients, six noncommuting words and64 parity controls pass. This rules out an adjoint-only escape from a genuine full trace-span deficit; it does not claim that a finite sampled trace bank is complete. The score remains **57/100** while full-cubic native construction continues.
 
 **December 5 core-discovery update:** complete sparse rational rank and a charge-driven classical fortuity quotient are now independently verified. The unchanged unified research score remains **57/100**; these known-control algorithm improvements earn no new gate. [Exact continuation record](research-roadmap/unified/continuations/2026-12-05-discovery-core.json).
