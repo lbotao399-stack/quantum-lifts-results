@@ -1,0 +1,25 @@
+{
+  "controls": [
+    {
+      "expected_error": "checkpoint payload failed its integrity checksum",
+      "file_unchanged": true,
+      "kind": "payload_checksum",
+      "payload_sha256_before_and_after": "d3ba106afdf6cd51eeb25b63f1f30c3af3b8adfdc4ffd9c1b10816ca37f246b2",
+      "rejected": true,
+      "return_code": 1
+    },
+    {
+      "expected_error": "checkpoint does not contain the exact frozen prefix",
+      "file_unchanged": true,
+      "kind": "schedule_prefix",
+      "payload_sha256_before_and_after": "114735ad8c8c73d38ab5e40f24ee26a6811f5ceb024bf710709d6d4c00f6b149",
+      "rejected": true,
+      "return_code": 1
+    }
+  ],
+  "original_receipt_sha256": "ea88804d47b8b7e53d4f86d1346d051d0f13f90bf08a88370be3b27442c36ec5",
+  "passed": true,
+  "points_claimed": 0,
+  "schema": "f4-third-jet-checkpoint-rejection-controls-v1",
+  "scientific_sha256": "2354193b3582757833ca2c14b897d63c695ec9c179fa6b27fa708f2875aec2d3"
+}

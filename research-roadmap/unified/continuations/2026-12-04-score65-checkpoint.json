@@ -12,7 +12,10 @@
   "verified_checkpoint": {
     "result": "Independent resumed scientific review retains the two previously accepted physical diagnostic and calibration gates.",
     "review": "research-roadmap/unified/reviews/2026-12-04-score57-resume-independent.md",
-    "gates": ["L-G01", "L-G02"],
+    "gates": [
+      "L-G01",
+      "L-G02"
+    ],
     "scope": "Existing accepted evidence, not a new target spectrum or new research score."
   },
   "active_calculations": [
@@ -27,9 +30,19 @@
     {
       "task": "F4 native predecessor source/action recovery",
       "directory": "algorithms/f4_native_checkpoint_20261204",
-      "status": "in_progress",
+      "status": "third_jet_oracle_verified_full_basis_open",
       "required_result": "Exact native opened jet evaluation with complete coordinate controls; the full 10007 -> 3720 -> 704 obligation remains.",
-      "score_claim": "None until the complete unchanged L-C04 test passes."
+      "score_claim": "None until the complete unchanged L-C04 test passes.",
+      "completed_result": {
+        "source_coordinates_per_recipe": 208,
+        "action_coordinates_per_recipe": 312,
+        "complete_control_coefficients": 4160,
+        "independent_scalar_coordinate_checks": 632,
+        "scientific_sha256": "2354193b3582757833ca2c14b897d63c695ec9c179fa6b27fa708f2875aec2d3",
+        "producer_peak_rss_bytes": 46059520,
+        "independent_peak_rss_bytes": 46534656,
+        "independent_review": "algorithms/f4_native_checkpoint_20261204/INDEPENDENT_REVIEW.md"
+      }
     }
   ],
   "resource_and_recovery_policy": {
@@ -45,5 +58,11 @@
     "Authenticate every inherited checkpoint and continue from its last complete recipe; do not repeat successful mathematical stages.",
     "Independently reconstruct each decisive certificate before upgrading its status or publishing a scientific conclusion.",
     "Commit each accepted result separately, update this checkpoint, and keep all 67 gate tests and prerequisites unchanged."
+  ],
+  "published_checkpoints": [
+    {
+      "commit": "25f896c8d9a7a45dc9deee19a2bb864465fddff1",
+      "result": "Rechecked accepted score57 and persisted continuation state."
+    }
   ]
 }

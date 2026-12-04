@@ -1,5 +1,12 @@
 # Roadmap history
 
+## Bounded F4 source/action checkpoint — 2026-12-04 — no score change
+
+- The [complete third-jet recipe oracle](../algorithms/f4_native_checkpoint_20261204/README.md) returns all `4*52=208` independent source coefficients and all `6*52=312` native classical-action coefficients, preserving the original 26-dimensional defining realization and Taylor signs.
+- A deliberately interrupted/resumed construction and a fresh independent replay agree on all **4160** coefficients. All **632** independent scalar coordinate comparisons, **16** generic comparisons and **8** nilpotence controls pass. Both modified-checkpoint rejection tests pass. Peak RSS is **46059520 bytes** for the producer and **46534656 bytes** for the fresh reviewer.
+- The independent proof/review checks cyclic opening, all six third-jet differential terms and exact polynomial nilpotence. This certifies the operation for supplied recipes, not a complete invariant basis or an injective full source frame. The full `10007 -> 3720 -> 704` F4 construction and unchanged L-C04 remain open.
+- The resumed independent G01/G02 audit preserves the already accepted **57/100**. No new gate, performance claim or Pro-budget discovery is credited. Intermediate commits and the [continuation record](unified/continuations/2026-12-04-score65-checkpoint.json) preserve progress without waiting for the requested65.
+
 ## Registered spectral calibration — 2026-12-04 — 57/100
 
 - Sole new award: **L-G02 (+1)** under the unchanged rubric. Current score **45 + 12 = 57**, **29/67** gates met. All weights, source tests, dependencies and ceilings are unchanged. Requested target65 remains open.

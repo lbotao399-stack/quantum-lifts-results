@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+**December 4 bounded continuation:** [the independently verified F4 third-jet source/action oracle](algorithms/f4_native_checkpoint_20261204/README.md) retains all 208 source and 312 action coordinates per recipe. The resumed and fresh runs agree on all 4160 coefficients; 632 independent scalar checks pass. Full F4 basis construction remains open. [Persistent continuation checkpoint](research-roadmap/unified/continuations/2026-12-04-score65-checkpoint.json) records the active Sp4 incoming calculation. The score remains 57/100.
+
 **December 4 quantum-completion research:** [complete freedom classification, fixing proposal and exact j24 ambiguity](algorithms/quantum_completion_freedom_20261204/README.md). The native homogeneous j24 completion fibre is exactly affine 129: fresh correction-space ranks and 129 actual protected-product recipes prove that every such completion remains generic quantum monotone. The fixed protected-product relation selects a unique regular class in this fibre. General completion freedom, physical source choices and unrestricted finite renormalizations are distinguished. No score change.
 
 **December 4 strict quantum-ring audit:** [direct marked products, exact native certificates, manuscript impact and a quantum-fortuity proposal](algorithms/quantum_ring_strict_audit_20261204/README.md). The j24 coefficient −112 survives a fresh rational replay. The audit explicitly repairs the highest-weight comparison with a 9,638-term primitive; it does not retract the quantum-ring theorem or claim a complete SO/Sp product dictionary. No score change.

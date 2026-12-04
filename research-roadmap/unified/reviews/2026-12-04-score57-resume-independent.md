@@ -134,6 +134,6 @@ product with the renormalized composites in the generalized-Konishi
 identities. An isolated anomaly coefficient or a zero bare Pfaffian is
 insufficient. This review does not supply that proof or award L-F05.
 
-There is no evidence in the reviewed packets for eight further whole gates
-or an honest promotion of the current score to 65. Accepted partial
+The reviewed packets do not establish the eight further points required
+to reach 65. Accepted partial
 mathematical advances should remain recorded without changing the tests.
