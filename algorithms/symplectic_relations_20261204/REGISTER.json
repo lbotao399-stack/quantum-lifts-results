@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "base_commit": "a14ce48060ebf04ea4969b2b8e2d3369777fb152",
+  "purpose": "Construct complete finite symplectic trace identities directly from the symplectic form's Pfaffian rank identity, replacing task-dependent dense evaluation frames where completeness is proved.",
+  "phase": "Algorithm development, not a timed performance acceptance trial",
+  "first_task": {
+    "group": "Sp(3)",
+    "native_dotted_first_weight": [3, 3, 5, 0, 0],
+    "lengths": [8, 9, 10],
+    "output": "Complete finite trace-identity spaces, exact native classical maps and full fortuitous quotient with representative and detector."
+  },
+  "mathematical_inputs": [
+    "The native divided Taylor letters and signed symplectic trace conventions are unchanged.",
+    "For every symplectic adjoint matrix X, J X is symmetric.",
+    "The Pfaffian of any (2N+2)-by-(2N+2) matrix of pairings in a 2N-dimensional symplectic space vanishes.",
+    "All allowed derivative contents and independent character dimensions are regenerated."
+  ],
+  "construction": [
+    "Contract the Pfaffian identity with adjoint tensors and all complementary path patterns.",
+    "Apply the complete dotted highest-weight projector at the native weight; preserve every trace term and its Grassmann sign.",
+    "Prove independence and compare the generated relation dimension with the full formal-minus-native character dimension.",
+    "Use the complete relation subcomplex and full formal maps, with all stable and homogeneous directions retained.",
+    "Independently check the actual tensor contractions and quotient certificate."
+  ],
+  "known_reference_answers": "The Sp3 panel answer is already public. It is used only as an after-computation control, never as a supplied identity, representative, pivot or rank input.",
+  "performance_rule": "No speed gate is claimed from development runs. Complete implementations, all valid references, comparison, resource accounting and verifiers must be frozen before the unchanged paired acceptance trials.",
+  "points_awarded": 0,
+  "quarantine": "No HIGHLY_INNOVATIVE or private material is used."
+}
