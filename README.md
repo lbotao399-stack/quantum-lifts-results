@@ -2,6 +2,17 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+**December 5 core-discovery update:** complete sparse rational rank and a charge-driven classical fortuity quotient are now independently verified. The unchanged unified research score remains **57/100**; these known-control algorithm improvements earn no new gate. [Exact continuation record](research-roadmap/unified/continuations/2026-12-05-discovery-core.json).
+
+| Core algorithm | Verified complete result |
+| --- | --- |
+| [Sparse modular and rational elimination](algorithms/discovery_core_20261205/README.md) | Five full native maps; exact ranks 1672, 1198, 6940, 4687, 937; literal zero rational residuals and independent original-coordinate minors |
+| [Generic relative-image fortuity solver](algorithms/discovery_quotient_20261205/README.md) | Four complete single-flavour Sp blocks: 0, 1, 0, 0; 36,267,899 independently reconstructed frame coordinates; no stable-acyclicity assumption |
+| [Full-jet SU/Sp/odd-SO character screen](algorithms/discovery_character_families_20261205/README.md) | All 1172 registered blocks; 1038 exact exclusions, including 489 nonempty sources; all 134 unresolved blocks retained |
+| [Bounded integer trace experiment](algorithms/discovery_trace_20261205/README.md) | All eight complete Sp3 mathematical outputs match the archived packet byte-for-byte; the measured memory increase is retained and receives no performance award |
+
+The complete overlapping Sp3 complexes give stable length-ten cohomology dimension **29**, finite dimension **14**, and fortuitous quotient **0**. Their [independently verified exact sequence](algorithms/discovery_quotient_20261205/OVERLAPPING_PANEL.md) has dimensions `0 -> 1 -> 16 -> 29 -> 14 -> 0`: 15 stable classes vanish under specialization, while the preceding finite sector gains one fortuitous class. This is a classical rank-specialization statement; no new primitive family or quantum lift is claimed.
+
 **December 4 bounded continuation:** independently checked native F4 operations now cover the following complete recipe-level coordinates. The full invariant bases and unchanged L-C04 gate remain open; the score remains **57/100**. The [persistent continuation checkpoint](research-roadmap/unified/continuations/2026-12-04-score65-checkpoint.json) records these results and the active Sp4 incoming calculation.
 
 | Native operation | Complete retained control |

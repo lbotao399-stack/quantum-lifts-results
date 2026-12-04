@@ -1,0 +1,55 @@
+{
+  "schema": "three-family-full-jet-screen-run-v1",
+  "date": "2026-12-05",
+  "prospective_registration_commit": "24351f8ccfc456abbf631702e9d260a517caed65",
+  "construction_command": "python -B algorithms/discovery_character_families_20261205/screen.py --registered-window --out algorithms/discovery_character_families_20261205/screen.json",
+  "construction_exit_code": 0,
+  "independent_command": "python -B algorithms/discovery_character_families_20261205/independent_check.py --out algorithms/discovery_character_families_20261205/independent_check.json",
+  "independent_exit_code": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "columns": 201,
+  "blocks": 1172,
+  "exact_no_fortuity": 1038,
+  "nonempty_exact_no_fortuity": 489,
+  "unresolved": 134,
+  "by_family": {
+    "SU": {
+      "columns": 67,
+      "blocks": 390,
+      "exact_no_fortuity": 292,
+      "nonempty_exact_no_fortuity": 123,
+      "unresolved": 98
+    },
+    "Sp": {
+      "columns": 68,
+      "blocks": 404,
+      "exact_no_fortuity": 393,
+      "nonempty_exact_no_fortuity": 197,
+      "unresolved": 11
+    },
+    "SO": {
+      "columns": 66,
+      "blocks": 378,
+      "exact_no_fortuity": 353,
+      "nonempty_exact_no_fortuity": 169,
+      "unresolved": 25
+    }
+  },
+  "construction_wall_ns": 9380576889,
+  "construction_processor_ns": 9344555810,
+  "construction_peak_rss_kib": 80560,
+  "independent_wall_ns": 6070493962,
+  "independent_processor_ns": 6053698908,
+  "independent_peak_rss_kib": 69160,
+  "sum_of_stage_wall_ns": 15451070851,
+  "sum_of_stage_processor_ns": 15398254718,
+  "timing_qualification": "Sum of observed screen/replay process stages; not an enclosing orchestration timer or discovery benchmark.",
+  "no_positive_or_scoring_claim": true,
+  "outputs_sha256": {
+    "screen.json": "ac536e6ff50e2b72b6afb3bc01ecc34e9d2b1a6f98035a38a00bc2ef7e9032ac",
+    "independent_check.json": "3cdd1997870cae23e37e1f3fd9daa20ff0e9fb14987928c0039ac0b54f438795",
+    "execution.log": "88da693fc48792d8a98ca94c327c07b631263f376c86eb83451a965459815a03",
+    "independent_execution.log": "942cd18e2f0026e52ee15571627bd275c55a60777e66982a84933253167a8b04"
+  }
+}

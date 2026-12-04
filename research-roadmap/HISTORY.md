@@ -175,3 +175,18 @@ An evidence-only update under unchanged tests keeps the rubric version and recor
 
 A change to a weight, completion test, coverage universe or scientific question increments the rubric version. Preserve the previous JSON documents under `history/<version>/`, explain the reason, and show both old and new scoring on the same evidence. A withdrawn certificate reopens its gate unless another complete independent certificate still passes it. Do not edit the historical assessment to imply that a later correction was known earlier.
 
+
+
+## 2026-12-05 — Core fortuitous-discovery algorithms, score unchanged at 57
+
+Published verified results incrementally under the user's standing GitHub authorization, then integrated them with the concurrent native F4 continuation. The immutable unified rubric, all 90 source tests and the current 57/100 score are unchanged. The requested 65-point target remains unmet.
+
+- Character screening: [the initial complete Sp window](../algorithms/discovery_character_20261205/README.md) and [three-family extension](../algorithms/discovery_character_families_20261205/README.md) prove exact fortuity exclusions before trace enumeration. The latter independently reconstructs all 2746 dimension maps and all 1172 quotient bounds.
+- Sparse rank: [five complete native maps](../algorithms/discovery_core_20261205/README.md) receive exact rational rank certificates from primitive integer elimination, with no stable-acyclicity assumption. Separate 241-case modular and 181-case Fraction reviews pass. All 20 paired timing runs are retained. Sp4 map-stage median total CPU is 134.275767 s versus 29.047567 s, including decoding and independent certificate verification; this is not a tenfold whole-discovery award.
+- Generic quotient: [four preregistered charge-driven Sp tasks](../algorithms/discovery_quotient_20261205/README.md) construct complete fortuitous quotients 0, 1, 0, 0. All 36,267,899 complete native frame coordinates, 9819 literal derivative rows and 2,854,551 bounded-CRT zero coordinates pass independent replay. Complete overlapping complexes have exact-sequence dimensions 0,1,16,29,14,0; ordinary finite cohomology is not confused with fortuity.
+- The initial empty-kernel failure, corrected fresh run, original and guarded source snapshots, distinct-CRT controls, unsupported inputs and process-group timeout test are retained. No archived candidate, rank, relation, frame or dual was a fresh constructor input.
+- The [integer trace experiment](../algorithms/discovery_trace_20261205/README.md) reproduces all eight existing Sp3 mathematical outputs exactly. Its actual memory increase and uncompleted Sp4 integrated validation are explicit; no performance gate is awarded.
+- Publication checkpoints: `f0c5842db443ad7416b45cb1ffdc09b0683961a1`, `229f677a6b4783fef9bdd286e9b98abda1c3813a`, `7ecf892084c40ecaac0c54f9cfc4b15c558903b8`, `386a781fa4a4da66ab5174ca542072b96ff31a29`, `e32aacae12b7dc7ccad0be87a8cf73e962debf21`.
+- Every one of the 213 published artifact files was authenticated by matching the complete remote tree's Git blob ID to the independently computed ID of the reviewed local bytes. The active score calculator and all six corruption controls pass.
+
+See [the persistent continuation record](unified/continuations/2026-12-05-discovery-core.json) for the exact remaining gate obligations.

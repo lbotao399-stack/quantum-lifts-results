@@ -1,0 +1,499 @@
+{
+  "checker_source_sha256": {
+    "algorithms/discovery_character_20261205/independent_check.py": "5232d79ded1ad1f0ce0ef15c78be01ed400c4f592667221f0870602536a42fa7",
+    "algorithms/discovery_quotient_20261205/independent_review.py": "adc46eb662d8426785727425aea4ccbd1802c65f1c7d85d2092da3355c7af403",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/symplectic_independent_20261204/characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876"
+  },
+  "complete_bounded_CRT_zero_coordinates": 499005,
+  "complete_detector_pairings": [],
+  "complete_native_frame_coordinates": 14432246,
+  "complete_weight_word_checks": 40502,
+  "finite_image_rank_over_Q": 1607,
+  "fortuitous_quotient_dimension": 0,
+  "identity_image_exact_rank_components": [
+    {
+      "columns": 12314,
+      "exact_rank": 65,
+      "rows": 65
+    }
+  ],
+  "identity_image_rank_over_Q": 65,
+  "independence": "Literal native Q0 and raising; literal rim-strip characters; independent support traversal and full FLINT rational ranks/original integer minors; fresh historical modular native matrix/exterior evaluation",
+  "independent_literal_Q0_rows": 2624,
+  "ordinary_finite_cohomology_claim": null,
+  "packet_sha256": {
+    "detector_proof.json": "c455942b2af6129a1c2eac1c4454b5973e8b2e1b9b8745b197ea1372e952e077",
+    "finite_certificate.json": "3dbce3ae15301e6b40d9d2a860ed84e9eddaf1dc1367e10b75482902cba05b10",
+    "formal_complex.json.gz": "1fcb36872daaae7ec475298c8347b3b74964de84654db9170fca0e463ff0b2fc",
+    "identity_proof.json": "b282a418762c7dd858735bd18edc1c65916e61c105106e49754edd08b558af81",
+    "native_frames.json.gz": "7d4393a297c1bb3b103b2fadf08cbd5ea1373c1e6bab2467db35b48f38d78479",
+    "quotient.json.gz": "bbc6ba5e0185492c58d56b3bcc56e69e4c41e507647f984c403b49ff564c8eb2",
+    "receipt.json": "f286f240b57cdcfbf705f64e22d8e2bb9a0d5cf7d0729d09ec5a5a93443d4c5b",
+    "representative_proof.json": "3e9d1af71e6cec85f5e494e4ff7d2de81af1a14eecc1463e72b3d22063ca1646",
+    "stable_image_rank.json": "5a53555bd1a5b826d5eb4e8250f947cbf2253fa919d6722e289bd3084f832cba"
+  },
+  "passed": true,
+  "peak_rss_kib": 798544,
+  "primitive_quotient_claim": null,
+  "quantum_lift_claim": null,
+  "rank": 3,
+  "schema": "independent-relative-image-quotient-review-v1",
+  "score_claim": null,
+  "source_length": 8,
+  "stable_image_exact_rank_components": [
+    {
+      "columns": 10,
+      "exact_rank": 1,
+      "original_minor_determinant": "-3",
+      "rows": 1
+    },
+    {
+      "columns": 80,
+      "exact_rank": 9,
+      "original_minor_determinant": "-96",
+      "rows": 11
+    },
+    {
+      "columns": 23,
+      "exact_rank": 3,
+      "original_minor_determinant": "24",
+      "rows": 4
+    },
+    {
+      "columns": 36,
+      "exact_rank": 4,
+      "original_minor_determinant": "192",
+      "rows": 5
+    },
+    {
+      "columns": 9,
+      "exact_rank": 1,
+      "original_minor_determinant": "-8",
+      "rows": 1
+    },
+    {
+      "columns": 10,
+      "exact_rank": 1,
+      "original_minor_determinant": "-3",
+      "rows": 1
+    },
+    {
+      "columns": 902,
+      "exact_rank": 115,
+      "original_minor_determinant": "182395784908505088",
+      "rows": 175
+    },
+    {
+      "columns": 45,
+      "exact_rank": 6,
+      "original_minor_determinant": "144",
+      "rows": 7
+    },
+    {
+      "columns": 110,
+      "exact_rank": 12,
+      "original_minor_determinant": "393216",
+      "rows": 15
+    },
+    {
+      "columns": 54,
+      "exact_rank": 10,
+      "original_minor_determinant": "8192",
+      "rows": 17
+    },
+    {
+      "columns": 138,
+      "exact_rank": 18,
+      "original_minor_determinant": "-10616832",
+      "rows": 30
+    },
+    {
+      "columns": 218,
+      "exact_rank": 29,
+      "original_minor_determinant": "65536",
+      "rows": 42
+    },
+    {
+      "columns": 62,
+      "exact_rank": 8,
+      "original_minor_determinant": "-1024",
+      "rows": 8
+    },
+    {
+      "columns": 192,
+      "exact_rank": 19,
+      "original_minor_determinant": "73728",
+      "rows": 24
+    },
+    {
+      "columns": 9,
+      "exact_rank": 1,
+      "original_minor_determinant": "-8",
+      "rows": 1
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "4",
+      "rows": 2
+    },
+    {
+      "columns": 74,
+      "exact_rank": 9,
+      "original_minor_determinant": "73728",
+      "rows": 12
+    },
+    {
+      "columns": 26,
+      "exact_rank": 3,
+      "original_minor_determinant": "-32",
+      "rows": 4
+    },
+    {
+      "columns": 10,
+      "exact_rank": 1,
+      "original_minor_determinant": "4",
+      "rows": 1
+    },
+    {
+      "columns": 36,
+      "exact_rank": 5,
+      "original_minor_determinant": "2",
+      "rows": 9
+    },
+    {
+      "columns": 24,
+      "exact_rank": 3,
+      "original_minor_determinant": "-16",
+      "rows": 5
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 2
+    },
+    {
+      "columns": 19,
+      "exact_rank": 4,
+      "original_minor_determinant": "4",
+      "rows": 5
+    },
+    {
+      "columns": 16,
+      "exact_rank": 3,
+      "original_minor_determinant": "16",
+      "rows": 4
+    },
+    {
+      "columns": 10,
+      "exact_rank": 1,
+      "original_minor_determinant": "-3",
+      "rows": 1
+    },
+    {
+      "columns": 80,
+      "exact_rank": 9,
+      "original_minor_determinant": "-96",
+      "rows": 11
+    },
+    {
+      "columns": 23,
+      "exact_rank": 3,
+      "original_minor_determinant": "24",
+      "rows": 4
+    },
+    {
+      "columns": 36,
+      "exact_rank": 4,
+      "original_minor_determinant": "192",
+      "rows": 5
+    },
+    {
+      "columns": 9,
+      "exact_rank": 1,
+      "original_minor_determinant": "-8",
+      "rows": 1
+    },
+    {
+      "columns": 10,
+      "exact_rank": 1,
+      "original_minor_determinant": "-3",
+      "rows": 1
+    },
+    {
+      "columns": 4488,
+      "exact_rank": 606,
+      "original_minor_determinant": "-1187440343665164289849685084980538120837525400559603805614768128",
+      "rows": 1003
+    },
+    {
+      "columns": 65,
+      "exact_rank": 9,
+      "original_minor_determinant": "-432",
+      "rows": 10
+    },
+    {
+      "columns": 228,
+      "exact_rank": 24,
+      "original_minor_determinant": "201326592",
+      "rows": 31
+    },
+    {
+      "columns": 93,
+      "exact_rank": 17,
+      "original_minor_determinant": "-8388608",
+      "rows": 29
+    },
+    {
+      "columns": 334,
+      "exact_rank": 46,
+      "original_minor_determinant": "-400771988324352",
+      "rows": 82
+    },
+    {
+      "columns": 805,
+      "exact_rank": 111,
+      "original_minor_determinant": "9223372036854775808",
+      "rows": 176
+    },
+    {
+      "columns": 195,
+      "exact_rank": 27,
+      "original_minor_determinant": "-16777216",
+      "rows": 29
+    },
+    {
+      "columns": 1010,
+      "exact_rank": 114,
+      "original_minor_determinant": "17592186044416",
+      "rows": 161
+    },
+    {
+      "columns": 192,
+      "exact_rank": 19,
+      "original_minor_determinant": "-110592",
+      "rows": 24
+    },
+    {
+      "columns": 36,
+      "exact_rank": 3,
+      "original_minor_determinant": "96",
+      "rows": 4
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "4",
+      "rows": 2
+    },
+    {
+      "columns": 74,
+      "exact_rank": 9,
+      "original_minor_determinant": "73728",
+      "rows": 12
+    },
+    {
+      "columns": 26,
+      "exact_rank": 3,
+      "original_minor_determinant": "-32",
+      "rows": 4
+    },
+    {
+      "columns": 10,
+      "exact_rank": 1,
+      "original_minor_determinant": "4",
+      "rows": 1
+    },
+    {
+      "columns": 385,
+      "exact_rank": 53,
+      "original_minor_determinant": "-1068725302198272",
+      "rows": 76
+    },
+    {
+      "columns": 444,
+      "exact_rank": 59,
+      "original_minor_determinant": "29686813949952",
+      "rows": 101
+    },
+    {
+      "columns": 344,
+      "exact_rank": 61,
+      "original_minor_determinant": "110680464442257309696",
+      "rows": 112
+    },
+    {
+      "columns": 284,
+      "exact_rank": 47,
+      "original_minor_determinant": "1024",
+      "rows": 96
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "4",
+      "rows": 2
+    },
+    {
+      "columns": 36,
+      "exact_rank": 5,
+      "original_minor_determinant": "2",
+      "rows": 9
+    },
+    {
+      "columns": 24,
+      "exact_rank": 3,
+      "original_minor_determinant": "-32",
+      "rows": 5
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "-4",
+      "rows": 2
+    },
+    {
+      "columns": 130,
+      "exact_rank": 16,
+      "original_minor_determinant": "-1358954496",
+      "rows": 21
+    },
+    {
+      "columns": 42,
+      "exact_rank": 5,
+      "original_minor_determinant": "-128",
+      "rows": 6
+    },
+    {
+      "columns": 104,
+      "exact_rank": 16,
+      "original_minor_determinant": "1048576",
+      "rows": 19
+    },
+    {
+      "columns": 30,
+      "exact_rank": 6,
+      "original_minor_determinant": "128",
+      "rows": 7
+    },
+    {
+      "columns": 46,
+      "exact_rank": 5,
+      "original_minor_determinant": "-512",
+      "rows": 6
+    },
+    {
+      "columns": 29,
+      "exact_rank": 5,
+      "original_minor_determinant": "-128",
+      "rows": 6
+    },
+    {
+      "columns": 234,
+      "exact_rank": 29,
+      "original_minor_determinant": "402653184",
+      "rows": 37
+    },
+    {
+      "columns": 114,
+      "exact_rank": 16,
+      "original_minor_determinant": "65536",
+      "rows": 26
+    },
+    {
+      "columns": 22,
+      "exact_rank": 4,
+      "original_minor_determinant": "-16",
+      "rows": 12
+    },
+    {
+      "columns": 38,
+      "exact_rank": 8,
+      "original_minor_determinant": "-768",
+      "rows": 16
+    },
+    {
+      "columns": 86,
+      "exact_rank": 14,
+      "original_minor_determinant": "-512",
+      "rows": 26
+    },
+    {
+      "columns": 28,
+      "exact_rank": 5,
+      "original_minor_determinant": "-4",
+      "rows": 7
+    },
+    {
+      "columns": 88,
+      "exact_rank": 13,
+      "original_minor_determinant": "16",
+      "rows": 20
+    },
+    {
+      "columns": 32,
+      "exact_rank": 3,
+      "original_minor_determinant": "-6",
+      "rows": 3
+    },
+    {
+      "columns": 62,
+      "exact_rank": 8,
+      "original_minor_determinant": "-1024",
+      "rows": 8
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 2
+    },
+    {
+      "columns": 16,
+      "exact_rank": 3,
+      "original_minor_determinant": "-16",
+      "rows": 4
+    },
+    {
+      "columns": 6,
+      "exact_rank": 1,
+      "original_minor_determinant": "1",
+      "rows": 1
+    },
+    {
+      "columns": 24,
+      "exact_rank": 4,
+      "original_minor_determinant": "32",
+      "rows": 6
+    },
+    {
+      "columns": 6,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 2
+    },
+    {
+      "columns": 6,
+      "exact_rank": 2,
+      "original_minor_determinant": "3",
+      "rows": 4
+    },
+    {
+      "columns": 3,
+      "exact_rank": 1,
+      "original_minor_determinant": "1",
+      "rows": 2
+    }
+  ],
+  "stable_image_rank_over_Q": 1672,
+  "wall_ns": 90939654196,
+  "weight": [
+    3,
+    3,
+    5,
+    0,
+    0
+  ]
+}
