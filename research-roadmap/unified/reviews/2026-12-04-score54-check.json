@@ -1,0 +1,79 @@
+{
+  "official_score": 54,
+  "raw_points": 54,
+  "maximum": 100,
+  "met_gates": 26,
+  "gate_count": 67,
+  "new_research_points": 9,
+  "net_official_change_from_baseline": 9,
+  "tracks": {
+    "A": {
+      "earned": 13,
+      "maximum": 13
+    },
+    "B": {
+      "earned": 11,
+      "maximum": 23
+    },
+    "C": {
+      "earned": 9,
+      "maximum": 17
+    },
+    "D": {
+      "earned": 9,
+      "maximum": 13
+    },
+    "E": {
+      "earned": 10,
+      "maximum": 20
+    },
+    "F": {
+      "earned": 2,
+      "maximum": 8
+    },
+    "G": {
+      "earned": 0,
+      "maximum": 6
+    }
+  },
+  "unmet_thresholds": [
+    {
+      "maximum": 69,
+      "requires_all": [
+        "F-B06"
+      ],
+      "reason": "70 requires a new Pro-budget fortuitous discovery with a complete lift decision.",
+      "missing": [
+        "F-B06"
+      ]
+    },
+    {
+      "maximum": 89,
+      "requires_all": [
+        "F-C05",
+        "F-E05",
+        "F-E06"
+      ],
+      "reason": "90 requires the complete frontier increase and both positive undeformed-N4 d2 and d4 certificates.",
+      "missing": [
+        "F-C05",
+        "F-E05",
+        "F-E06"
+      ]
+    }
+  ],
+  "validation": "passed",
+  "rubric_version": "1.0",
+  "assessment_date": "2026-12-04",
+  "self_test": {
+    "rejected_corruptions": [
+      "changed weight",
+      "duplicate gate",
+      "unsubstantiated d4 award",
+      "lost original test",
+      "silent budget relaxation",
+      "prerequisite cycle"
+    ],
+    "score_controls": "0, 69, 79, 89, 100 passed"
+  }
+}

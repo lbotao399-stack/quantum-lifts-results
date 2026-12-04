@@ -2,26 +2,26 @@
 
 # Current unified research score
 
-**51/100**; raw earned points **51/100**; **24/67** gates met.
+**54/100**; raw earned points **54/100**; **26/67** gates met.
 
 Rubric 1.0 · 2026-12-04 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **6**. Net official change from the fixed baseline: **+6**.
+New scientific gate points after the merger: **9**. Net official change from the fixed baseline: **+9**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
 | Area | Earned | Maximum |
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
-| B · Algorithms and Pro discovery / 算法 | 9 | 23 |
+| B · Algorithms and Pro discovery / 算法 | 11 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 9 | 17 |
-| D · Physical understanding and prediction / 物理 | 8 | 13 |
+| D · Physical understanding and prediction / 物理 | 9 | 13 |
 | E · Perturbative lifts / 微扰提升 | 10 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 0 | 6 |
-| **Total** | **51** | **100** |
+| **Total** | **54** | **100** |
 
 ## High-score thresholds
 
@@ -47,7 +47,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-B05](MILESTONES.md#f-b05) | Hundredfold CPU and tenfold memory reduction | 0 / 1 | open |
 | [F-B06](MILESTONES.md#f-b06) | A Pro-budget new discovery and complete lift decision | 0 / 3 | open |
 | [F-B07](MILESTONES.md#f-b07) | Pro-budget discovery transfers beyond one problem | 0 / 1 | open |
-| [F-B08](MILESTONES.md#f-b08) | A structural algorithmic improvement with a proof | 0 / 2 | open |
+| [F-B08](MILESTONES.md#f-b08) | A structural algorithmic improvement with a proof | 2 / 2 | met |
 | [L-C03](MILESTONES.md#l-c03) | One certificate format handles three gauge families | 1 / 1 | met |
 | [L-C04](MILESTONES.md#l-c04) | The complete F4 sixth-power source is usable natively | 0 / 1 | open |
 | [L-C05](MILESTONES.md#l-c05) | A solver avoids storing the full dense maps | 0 / 1 | open |
@@ -72,7 +72,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-D03](MILESTONES.md#f-d03) | Extract one explicit rule from the existing data | 1 / 1 | met |
 | [F-D04](MILESTONES.md#f-d04) | Twelve successful prospective physical predictions | 1 / 1 | met |
 | [F-D05](MILESTONES.md#f-d05) | A mechanism that proves an unbounded family | 1 / 1 | met |
-| [L-F04](MILESTONES.md#l-f04) | One lifted fortuitous class has an explicit recombining multiplet | 0 / 1 | open |
+| [L-F04](MILESTONES.md#l-f04) | One lifted fortuitous class has an explicit recombining multiplet | 1 / 1 | met |
 | [L-F05](MILESTONES.md#l-f05) | Quantum products predict lifts beyond undressed classes | 0 / 1 | open |
 | [L-F06](MILESTONES.md#l-f06) | S-duality makes successful new operator-level predictions | 0 / 1 | open |
 | [L-F07](MILESTONES.md#l-f07) | A giant-graviton description reproduces a fortuitous result | 0 / 1 | open |
@@ -113,13 +113,11 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | F-E05 | None | Choose a complete d1-surviving source/target channel and decide its full d2 quotient. |
 | F-E06 | None | Choose a complete source/target channel surviving d1,d2,d3 and decide its full d4 quotient. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
-| F-B08 | None | Replace the dominant enumeration/elimination with a proved complete reduction and derive explicit work counts. |
 | F-B05 | F-B04 | Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks. |
 | F-B07 | F-B06 | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
 | F-C06 | F-C04 | Build a family registry with common constructions, three members per family and explicit equivalence exclusions. |
 | L-D04 | None | Generate the exact second-source inventory before testing further special ansatzes. |
 | L-C04 | None | Rebuild the 3720-cochain basis and test frame injectivity before solving the residual quotient. |
-| L-F04 | None | Solve primary conditions for one certified chain and calculate its partner matrix elements. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 | L-G01 | None | Derive an admissible correlator-based diagnostic; if its assumptions fail, expose the obstruction and revise the question explicitly. |
 

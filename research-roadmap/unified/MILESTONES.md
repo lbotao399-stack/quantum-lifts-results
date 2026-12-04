@@ -543,13 +543,13 @@ Maximum: **23 points**.
 
 ### F-B08
 
-**A structural algorithmic improvement with a proof — 2 points — open**
+**A structural algorithmic improvement with a proof — 2 points — met**
 
 **Scored prerequisites:** F-B03.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** All unchanged conditions pass: full same-output bit-work comparison on every p>=6, complete uniform nonzero d3 theorem, fixed panel p6 and two prospectively selected harder tasks p9, p10 with independent native verification and 21/21 rejected corruptions. This earns 2 points, without a measured-speedup or new-family award.
 
-**Next calculation:** Replace the dominant enumeration/elimination with a proved complete reduction and derive explicit work counts.
+**Next calculation:** Keep the complete bit-work theorem, source normalization and output contract fixed; measured end-to-end performance gates still require their own registered comparisons.
 
 #### Source test F-B08
 
@@ -569,6 +569,8 @@ Maximum: **23 points**.
 **Original protocols:** performance, certificates.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [structural_uniform_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/algorithms/structural_uniform_20261204/README.md); [structural_uniform_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-structural-uniform-review.md).
 
 ### L-C03
 
@@ -1449,13 +1451,13 @@ Maximum: **13 points**.
 
 ### L-F04
 
-**One lifted fortuitous class has an explicit recombining multiplet — 1 points — open**
+**One lifted fortuitous class has an explicit recombining multiplet — 1 points — met**
 
 **Scored prerequisites:** F-D01, F-D02, F-E02.
 
-**Assessment:** Algebraic differential witnesses are available; a complete physical multiplet reconstruction is not.
+**Assessment:** Complete leading SO7 physical recombination passes: explicit parent and all required short partners, full physical charge/mixing block, exact radial norms, channel-specific physical-current comparison and normalized g_YM^4 energy coefficient. Independent review accepts all unchanged conditions; no all-coupling claim is needed or made.
 
-**Next calculation:** Solve primary conditions for one certified chain and calculate its partner matrix elements.
+**Next calculation:** Retain the explicit leading-order scope; higher-order anomalous dimensions and other multiplets require new physical calculations.
 
 #### Source test L-F04
 
@@ -1475,7 +1477,7 @@ Maximum: **13 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [orthogonal_d3](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e1d184d388c588c0a5a825a19ecbca4e24427242/reviews/dot-orthogonal-d3/README.md); [generator_count](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a90728a6ca04d74f5475adae4bf37c8d94f34ac0/algorithms/su3_j30_classical_ranks/instanton_probe/outgoing_channels.md).
+**Pinned evidence:** [so7_recombination_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/algorithms/so7_recombination_20261204/README.md); [so7_recombination_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-so7-recombination-review.md).
 
 ### L-F05
 

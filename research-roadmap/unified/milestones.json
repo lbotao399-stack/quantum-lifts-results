@@ -490,11 +490,43 @@
     {
       "title": "A structural algorithmic improvement with a proof",
       "scope": "An unbounded rank or level family containing at least one fixed panel task and two newly certified harder tasks.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Replace the dominant enumeration/elimination with a proved complete reduction and derive explicit work counts.",
+      "status": "met",
+      "evidence": [
+        "structural_uniform_20261204",
+        "structural_uniform_review_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/structural_reduction_20261204/run.py --power 6 --work empty_directory --implementation-registration algorithms/structural_reduction_20261204/IMPLEMENTATION_SEAL_20261204.json",
+          "path": "algorithms/structural_reduction_20261204/certificates/p6-execution.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-structural-uniform-review.md"
+        },
+        {
+          "command": "python -B algorithms/structural_reduction_20261204/run.py --power 9 --work empty_directory --implementation-registration algorithms/structural_reduction_20261204/IMPLEMENTATION_SEAL_20261204.json",
+          "path": "algorithms/structural_reduction_20261204/certificates/p9-execution.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-structural-uniform-review.md"
+        },
+        {
+          "command": "python -B algorithms/structural_reduction_20261204/run.py --power 10 --work empty_directory --implementation-registration algorithms/structural_reduction_20261204/IMPLEMENTATION_SEAL_20261204.json",
+          "path": "algorithms/structural_reduction_20261204/certificates/p10-execution.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-structural-uniform-review.md"
+        },
+        {
+          "command": "python -B algorithms/structural_uniform_20261204/check_uniform.py",
+          "path": "algorithms/structural_uniform_20261204/uniform-certificate.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-structural-uniform-review.md"
+        }
+      ],
+      "assessment": "All unchanged conditions pass: full same-output bit-work comparison on every p>=6, complete uniform nonzero d3 theorem, fixed panel p6 and two prospectively selected harder tasks p9, p10 with independent native verification and 21/21 rejected corruptions. This earns 2 points, without a measured-speedup or new-family award.",
+      "next_action": "Keep the complete bit-work theorem, source normalization and output contract fixed; measured end-to-end performance gates still require their own registered comparisons.",
       "id": "F-B08",
       "track": "B",
       "points": 2,
@@ -503,7 +535,8 @@
       ],
       "dependencies": [
         "F-B03"
-      ]
+      ],
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "One certificate format handles three gauge families",
@@ -1140,12 +1173,12 @@
     {
       "title": "One lifted fortuitous class has an explicit recombining multiplet",
       "scope": "One certified positive orthogonal differential; an alternative channel requires an independently certified physical lift first.",
-      "status": "open",
+      "status": "met",
       "evidence": [
-        "orthogonal_d3",
-        "generator_count"
+        "so7_recombination_20261204",
+        "so7_recombination_review_20261204"
       ],
-      "next_action": "Solve primary conditions for one certified chain and calculate its partner matrix elements.",
+      "next_action": "Retain the explicit leading-order scope; higher-order anomalous dimensions and other multiplets require new physical calculations.",
       "id": "L-F04",
       "track": "D",
       "points": 1,
@@ -1157,8 +1190,24 @@
         "F-D02",
         "F-E02"
       ],
-      "receipts": [],
-      "assessment": "Algebraic differential witnesses are available; a complete physical multiplet reconstruction is not."
+      "receipts": [
+        {
+          "command": "python -B algorithms/so7_recombination_20261204/reproduce.py --verify",
+          "path": "algorithms/so7_recombination_20261204/execution_receipt.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-so7-recombination-review.md"
+        },
+        {
+          "command": "python -B research-roadmap/unified/reviews/so7_recombination_independent_check.py",
+          "path": "research-roadmap/unified/reviews/2026-12-04-so7-recombination-check.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-so7-recombination-review.md"
+        }
+      ],
+      "assessment": "Complete leading SO7 physical recombination passes: explicit parent and all required short partners, full physical charge/mixing block, exact radial norms, channel-specific physical-current comparison and normalized g_YM^4 energy coefficient. Independent review accepts all unchanged conditions; no all-coupling claim is needed or made.",
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "Quantum products predict lifts beyond undressed classes",
