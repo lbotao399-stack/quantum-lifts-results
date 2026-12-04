@@ -1,0 +1,29 @@
+{
+  "all_nine_independent_highest_equations_per_column": true,
+  "code_sha256": "696bc8adfb6e0ae580d861e9b4e9f2a6ac007168d5cb1fde5441c55c4a45732a",
+  "complete_literal_Q_images_recomputed": 10,
+  "decisive_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11
+  ],
+  "finite_identity_provenance_required_separately": true,
+  "independent_highest_action": "casimir_omega.unit",
+  "independent_splitter": "sp3_verify.q_literal",
+  "input_sha256": "cfe50e6ff1192dedb8e808221b999033d5f184cec06a58a5c8126609402e9134",
+  "kind": "b",
+  "minor_mod_prime": 32036,
+  "passed": true,
+  "prime": 1000003,
+  "prior_implementation_failure": "Initial full-column replay passed, then the determinant wrapper rejected fractions.Fraction values; explicit numerator/denominator conversion fixes only that python-flint interface.",
+  "rank_lower_bound": 10,
+  "rational_minor_determinant": "2548039680",
+  "seconds": 460.644
+}

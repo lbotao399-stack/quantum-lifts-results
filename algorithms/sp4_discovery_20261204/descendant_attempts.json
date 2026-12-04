@@ -1,0 +1,77 @@
+{
+  "scope": "Complete descendant audit; failed transport paths retained without positive inference",
+  "attempts": [
+    {
+      "directory": "a",
+      "input_highest_control": {
+        "all_nine_raising_operators_checked_exactly": true,
+        "coefficient_kernel_dimension": 21,
+        "input_rows": 50,
+        "nonzero_highest_rows": 9,
+        "selected_equation_rank": 29
+      },
+      "Q_image_rank_lower_bound": 8,
+      "seconds": 18.835375317999933,
+      "status": "constructed_only; combine with independent character and stable witness"
+    },
+    {
+      "directory": "b",
+      "input_highest_control": {
+        "all_nine_raising_operators_checked_exactly": true,
+        "coefficient_kernel_dimension": 0,
+        "input_rows": 19,
+        "nonzero_highest_rows": 0,
+        "selected_equation_rank": 19
+      },
+      "Q_image_rank_lower_bound": 0,
+      "seconds": 27.91621051700008,
+      "status": "constructed_only; combine with independent character and stable witness"
+    },
+    {
+      "directory": "a-124",
+      "input_highest_control": {
+        "all_nine_raising_operators_checked_exactly": true,
+        "coefficient_kernel_dimension": 94,
+        "input_rows": 124,
+        "nonzero_highest_rows": 70,
+        "selected_equation_rank": 30
+      },
+      "Q_image_rank_lower_bound": 8,
+      "seconds": 114.22866721399987,
+      "status": "constructed_only; combine with independent character and stable witness"
+    },
+    {
+      "directory": "b-124",
+      "input_highest_control": {
+        "all_nine_raising_operators_checked_exactly": true,
+        "coefficient_kernel_dimension": 69,
+        "input_rows": 88,
+        "nonzero_highest_rows": 0,
+        "selected_equation_rank": 19
+      },
+      "Q_image_rank_lower_bound": 0,
+      "seconds": 122.59800598599986,
+      "status": "constructed_only; combine with independent character and stable witness"
+    },
+    {
+      "directory": "b-188",
+      "input_identity_rows": 188,
+      "nonzero_transport_rows": 151,
+      "transport_terms": 2025794,
+      "transport_seconds": 143.94355369000004,
+      "status": "highest step killed with exit137; no cohomology conclusion"
+    },
+    {
+      "directory": "b-pfaffian",
+      "substitution_trials": 2274,
+      "independent_source_rows": 1524,
+      "source_terms": 713256,
+      "generation_seconds": 121.60018089000005,
+      "status": "completed; full highest dimension12, actual Q-image rank10; original12+1 expectation disproved; three independent stable separators complete10+3=13",
+      "Q_image_rank_lower_bound": 10,
+      "terminal_relation_multiplicity": 13,
+      "stable_complement_dimension": 3,
+      "seconds_sequential_and_Q": 1025.9522761120002
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "all_input_hashes_checked": true,
+  "code_sha256": "f48607ce63f07c9d793b4bf2323fb75e77c1f0135c9766942b95656dee713403",
+  "complete_detector_coordinates": 55,
+  "complete_return_polynomial_compared": true,
+  "constructor_action": "super_transport.apply, not called here",
+  "full_source_Q0_recomputed_by": "sp3_verify.q_literal",
+  "full_source_Q0_terms": 1652,
+  "independent_action": "casimir_omega.unit; A=E_theta,z; B=-E_z,theta",
+  "literal_return_coefficient": "72",
+  "parent_closure": "Follows from the exact native odd chain-map identities and preservation of finite trace identities; the full parent differential is not expanded.",
+  "parent_highest_scope": "Highest as a cohomology class in the separately certified Casimir -37 module; not a claim of literal cochain highest equations.",
+  "parent_terms": 47330,
+  "passed": true,
+  "quotient_sha256": "c801df22f9ceac18199703817d8fdaa7ea567c17f41eea63b9b8038efaffbca6",
+  "return_detector_pairing": "72",
+  "seconds": 24.614,
+  "source_detector_pairing": "1",
+  "source_omega_terms": 6171,
+  "stages": [
+    {
+      "coefficient": 1,
+      "complete_terms_compared": 16788,
+      "matrix_unit": [
+        3,
+        0
+      ],
+      "step": 1
+    },
+    {
+      "coefficient": 1,
+      "complete_terms_compared": 26501,
+      "matrix_unit": [
+        3,
+        1
+      ],
+      "step": 2
+    },
+    {
+      "coefficient": 1,
+      "complete_terms_compared": 50494,
+      "matrix_unit": [
+        4,
+        0
+      ],
+      "step": 3
+    },
+    {
+      "coefficient": 1,
+      "complete_terms_compared": 47330,
+      "matrix_unit": [
+        4,
+        1
+      ],
+      "step": 4
+    },
+    {
+      "coefficient": -1,
+      "complete_terms_compared": 50494,
+      "matrix_unit": [
+        1,
+        4
+      ],
+      "step": 5
+    },
+    {
+      "coefficient": -1,
+      "complete_terms_compared": 26501,
+      "matrix_unit": [
+        0,
+        4
+      ],
+      "step": 6
+    },
+    {
+      "coefficient": -1,
+      "complete_terms_compared": 16788,
+      "matrix_unit": [
+        1,
+        3
+      ],
+      "step": 7
+    },
+    {
+      "coefficient": -1,
+      "complete_terms_compared": 6171,
+      "matrix_unit": [
+        0,
+        3
+      ],
+      "step": 8
+    }
+  ],
+  "transport_receipt_sha256": "9faa84c6bdb6bb9d9dfd14b8ed2df48ceed0ab2596e9ba4bbdd7a20839e33a17"
+}

@@ -1,0 +1,996 @@
+{
+  "passed_public_scope_review": true,
+  "scientific_or_score_acceptance_by_this_receipt": false,
+  "frozen_inventory_baseline": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+  "public_scope": "All public tracked documentation at the baseline and its reachable immutable repository-document links, plus issue 1 snapshot; not the entire history of unrelated branches.",
+  "document_occurrences": 764,
+  "git_document_occurrences": 749,
+  "distinct_public_texts": 255,
+  "reachable_references": 7374,
+  "missing_references": 0,
+  "semantic_claims": 247,
+  "indexed_native_inputs": 552,
+  "quantified_domains": 247,
+  "native_weight_occurrences": 49901,
+  "target_tuple_matches": {
+    "omega": [],
+    "parent": [
+      "/quantified_charge_domains/197/charges/incoming_physical_grades/1",
+      "/quantified_charge_domains/197/charges/outgoing_physical_grades/1",
+      "/records/440/adjacent_and_correction_slots/6/native_input",
+      "/records/440/adjacent_and_correction_slots/7/native_input",
+      "/records/440/adjacent_and_correction_slots/8/native_input",
+      "/records/440/kinematically_admitted_maps/1/all_correction_cochain_slots/0",
+      "/records/440/kinematically_admitted_maps/1/source",
+      "/records/440/kinematically_admitted_maps/2/all_correction_cochain_slots/1",
+      "/records/441/adjacent_and_correction_slots/6/native_input",
+      "/records/441/adjacent_and_correction_slots/7/native_input",
+      "/records/441/adjacent_and_correction_slots/8/native_input",
+      "/records/441/kinematically_admitted_maps/1/all_correction_cochain_slots/0",
+      "/records/441/kinematically_admitted_maps/1/source",
+      "/records/441/kinematically_admitted_maps/2/all_correction_cochain_slots/1",
+      "/records/442/adjacent_and_correction_slots/6/native_input",
+      "/records/442/adjacent_and_correction_slots/7/native_input",
+      "/records/442/adjacent_and_correction_slots/8/native_input",
+      "/records/442/kinematically_admitted_maps/1/all_correction_cochain_slots/0",
+      "/records/442/kinematically_admitted_maps/1/source",
+      "/records/442/kinematically_admitted_maps/2/all_correction_cochain_slots/1",
+      "/records/476/adjacent_and_correction_slots/3/native_input",
+      "/records/476/adjacent_and_correction_slots/4/native_input",
+      "/records/476/adjacent_and_correction_slots/5/native_input",
+      "/records/476/kinematically_admitted_maps/0/all_correction_cochain_slots/0",
+      "/records/476/kinematically_admitted_maps/0/source",
+      "/records/476/kinematically_admitted_maps/1/all_correction_cochain_slots/1",
+      "/records/477/adjacent_and_correction_slots/3/native_input",
+      "/records/477/adjacent_and_correction_slots/4/native_input",
+      "/records/477/adjacent_and_correction_slots/5/native_input",
+      "/records/477/kinematically_admitted_maps/0/all_correction_cochain_slots/0",
+      "/records/477/kinematically_admitted_maps/0/source",
+      "/records/477/kinematically_admitted_maps/1/all_correction_cochain_slots/1",
+      "/records/511/adjacent_and_correction_slots/0/native_input",
+      "/records/511/adjacent_and_correction_slots/1/native_input",
+      "/records/511/adjacent_and_correction_slots/2/native_input",
+      "/records/511/kinematically_admitted_maps/0/target",
+      "/records/511/kinematically_admitted_maps/1/all_correction_cochain_slots/0",
+      "/records/511/kinematically_admitted_maps/1/source",
+      "/records/511/kinematically_admitted_maps/2/all_correction_cochain_slots/0",
+      "/records/511/kinematically_admitted_maps/2/source",
+      "/records/511/native_input",
+      "/records/511/uses/0/native_input_with_symmetry_labels",
+      "/records/512/adjacent_and_correction_slots/0/native_input",
+      "/records/512/adjacent_and_correction_slots/1/native_input",
+      "/records/512/adjacent_and_correction_slots/2/native_input",
+      "/records/512/kinematically_admitted_maps/0/target",
+      "/records/512/kinematically_admitted_maps/1/all_correction_cochain_slots/0",
+      "/records/512/kinematically_admitted_maps/1/source",
+      "/records/512/kinematically_admitted_maps/2/all_correction_cochain_slots/0",
+      "/records/512/kinematically_admitted_maps/2/source",
+      "/records/512/native_input",
+      "/records/512/uses/0/native_input_with_symmetry_labels",
+      "/records/530/adjacent_and_correction_slots/2/native_input",
+      "/records/530/adjacent_and_correction_slots/3/native_input",
+      "/records/530/adjacent_and_correction_slots/4/native_input",
+      "/records/530/kinematically_admitted_maps/0/target",
+      "/records/530/kinematically_admitted_maps/1/all_correction_cochain_slots/1",
+      "/records/530/kinematically_admitted_maps/2/all_correction_cochain_slots/1",
+      "/records/531/adjacent_and_correction_slots/3/native_input",
+      "/records/531/adjacent_and_correction_slots/4/native_input",
+      "/records/531/adjacent_and_correction_slots/5/native_input",
+      "/records/531/adjacent_and_correction_slots/6/native_input",
+      "/records/531/kinematically_admitted_maps/0/target",
+      "/records/531/kinematically_admitted_maps/1/all_correction_cochain_slots/1",
+      "/records/531/kinematically_admitted_maps/2/all_correction_cochain_slots/1",
+      "/records/532/adjacent_and_correction_slots/3/native_input",
+      "/records/532/adjacent_and_correction_slots/4/native_input",
+      "/records/532/adjacent_and_correction_slots/5/native_input",
+      "/records/532/kinematically_admitted_maps/0/target",
+      "/records/532/kinematically_admitted_maps/1/all_correction_cochain_slots/1",
+      "/records/532/kinematically_admitted_maps/2/all_correction_cochain_slots/1"
+    ]
+  },
+  "all_parent_matching_records_with_scopes": [
+    {
+      "record_index": 440,
+      "id": "advertised-native-5-0-0-3-3-8",
+      "native_input": {
+        "coordinate_order": [
+          "theta1",
+          "theta2",
+          "theta3",
+          "n_plus",
+          "n_minus"
+        ],
+        "letter_length": 8,
+        "native_weight": [
+          5,
+          0,
+          0,
+          3,
+          3
+        ],
+        "physical_level": 28,
+        "twice_J_left": 3,
+        "twice_J_right": 0,
+        "twice_R": [
+          13,
+          3,
+          3
+        ],
+        "twice_energy": 25
+      },
+      "claim_scopes": [
+        {
+          "id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+          "group": [
+            "Sp(3)=USp(6)",
+            "SO(7)"
+          ],
+          "scope": {
+            "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+            "description": "Every full incoming derivative grade and all four physical outgoing grades. Formal survival uses exact product spans and degree exclusions; instanton conclusions additionally require exact primary products and filtered superconformal Ward actions.",
+            "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+          },
+          "references": [
+            {
+              "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+              "kind": "git",
+              "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_index": 441,
+      "id": "advertised-native-5-0-0-3-3-9",
+      "native_input": {
+        "coordinate_order": [
+          "theta1",
+          "theta2",
+          "theta3",
+          "n_plus",
+          "n_minus"
+        ],
+        "letter_length": 9,
+        "native_weight": [
+          5,
+          0,
+          0,
+          3,
+          3
+        ],
+        "physical_level": 28,
+        "twice_J_left": 2,
+        "twice_J_right": 0,
+        "twice_R": [
+          14,
+          4,
+          4
+        ],
+        "twice_energy": 26
+      },
+      "claim_scopes": [
+        {
+          "id": "historical-class-sp3-omega",
+          "group": "Sp(3)=USp(6)",
+          "scope": {
+            "completeness": "stated complete block",
+            "description": "Known omega classical claim",
+            "physical_identification": "not inferred from a formal result"
+          },
+          "references": [
+            {
+              "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+              "kind": "git",
+              "path": "supplement/supplement.tex",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+            }
+          ]
+        },
+        {
+          "id": "sp3-omega-exact-fortuity",
+          "group": "Sp(3)=USp(6)",
+          "scope": {
+            "completeness": "stated complete block",
+            "description": "Complete known-omega finite-colour relation quotient",
+            "physical_identification": "not inferred from a formal result"
+          },
+          "references": [
+            {
+              "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+              "kind": "git",
+              "path": "algorithms/fortuitous_duals_20261123/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/README.md"
+            }
+          ]
+        },
+        {
+          "id": "sp-rank-window",
+          "group": "Sp(N), N>=1",
+          "scope": {
+            "completeness": "stated complete block",
+            "description": "One fixed complete native grading. Source injectivity at rank four and symplectic block embedding prove the unbounded-rank exclusion.",
+            "physical_identification": "not inferred from a formal result"
+          },
+          "references": [
+            {
+              "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+              "kind": "git",
+              "path": "algorithms/fortuitous_duals_20261123/rank_persistence/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/rank_persistence/README.md"
+            }
+          ]
+        },
+        {
+          "id": "public-fortuity-sp3-detector-diagnostics",
+          "group": "Sp(3)=USp(6)",
+          "scope": {
+            "completeness": "Exactly the stated block, input family or finite benchmark; no enlargement beyond its advertised completeness.",
+            "description": "The complete highest-weight block at spacetime-first tuple (3,3,5,0,0), equivalently theta-first (5,0,0;3,3), source length nine. All partition ranks and rational annihilation checks are complete for this block; the modular direct-factorization result retains its distinct field.",
+            "physical_identification": "A formal coefficient certificate or arithmetic benchmark only; no physical Wick bra, Hilbert metric or untwisted matrix element is inferred."
+          },
+          "references": [
+            {
+              "anchor": "L3-L190",
+              "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+              "kind": "git",
+              "path": "algorithms/fortuitous_duals_20261123/enumeration/README.md",
+              "sha256": "681b4aaa41e5b37fbfbaa96c8d434b84ba25fea297d2f00cf1c5441effa7607c",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/enumeration/README.md#L3-L190"
+            },
+            {
+              "anchor": "L1-L26",
+              "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+              "kind": "git",
+              "path": "algorithms/fortuitous_duals_20261123/transpose_detector/README.md",
+              "sha256": "83ea5dbb59e87454d006919824e01cd05cda5e189d3dd8accd328ab1f2446683",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/transpose_detector/README.md#L1-L26"
+            }
+          ]
+        },
+        {
+          "id": "public-algorithms-dual-singlets-20261118-taylor-hooks-bmn-633-readme-md",
+          "group": [
+            "SO(7)",
+            "Sp(3)=USp(6)"
+          ],
+          "scope": {
+            "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+            "description": "Both complete length-ten classical blocks, rational finite-frame primitive, exact first quantum product relation, all eleven lower-sector Cartan-kernel controls, and stated incoming-degree exclusion.",
+            "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+          },
+          "references": [
+            {
+              "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+              "kind": "git",
+              "path": "algorithms/dual_singlets_20261118/taylor_hooks/bmn_633/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/taylor_hooks/bmn_633/README.md"
+            }
+          ]
+        },
+        {
+          "id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+          "group": [
+            "Sp(3)=USp(6)",
+            "SO(7)"
+          ],
+          "scope": {
+            "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+            "description": "Every full incoming derivative grade and all four physical outgoing grades. Formal survival uses exact product spans and degree exclusions; instanton conclusions additionally require exact primary products and filtered superconformal Ward actions.",
+            "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+          },
+          "references": [
+            {
+              "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+              "kind": "git",
+              "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_index": 442,
+      "id": "advertised-native-5-0-0-3-3-10",
+      "native_input": {
+        "coordinate_order": [
+          "theta1",
+          "theta2",
+          "theta3",
+          "n_plus",
+          "n_minus"
+        ],
+        "letter_length": 10,
+        "native_weight": [
+          5,
+          0,
+          0,
+          3,
+          3
+        ],
+        "physical_level": 28,
+        "twice_J_left": 1,
+        "twice_J_right": 0,
+        "twice_R": [
+          15,
+          5,
+          5
+        ],
+        "twice_energy": 27
+      },
+      "claim_scopes": [
+        {
+          "id": "public-fortuity-sp3-detector-diagnostics",
+          "group": "Sp(3)=USp(6)",
+          "scope": {
+            "completeness": "Exactly the stated block, input family or finite benchmark; no enlargement beyond its advertised completeness.",
+            "description": "The complete highest-weight block at spacetime-first tuple (3,3,5,0,0), equivalently theta-first (5,0,0;3,3), source length nine. All partition ranks and rational annihilation checks are complete for this block; the modular direct-factorization result retains its distinct field.",
+            "physical_identification": "A formal coefficient certificate or arithmetic benchmark only; no physical Wick bra, Hilbert metric or untwisted matrix element is inferred."
+          },
+          "references": [
+            {
+              "anchor": "L3-L190",
+              "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+              "kind": "git",
+              "path": "algorithms/fortuitous_duals_20261123/enumeration/README.md",
+              "sha256": "681b4aaa41e5b37fbfbaa96c8d434b84ba25fea297d2f00cf1c5441effa7607c",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/enumeration/README.md#L3-L190"
+            },
+            {
+              "anchor": "L1-L26",
+              "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+              "kind": "git",
+              "path": "algorithms/fortuitous_duals_20261123/transpose_detector/README.md",
+              "sha256": "83ea5dbb59e87454d006919824e01cd05cda5e189d3dd8accd328ab1f2446683",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/transpose_detector/README.md#L1-L26"
+            }
+          ]
+        },
+        {
+          "id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+          "group": [
+            "Sp(3)=USp(6)",
+            "SO(7)"
+          ],
+          "scope": {
+            "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+            "description": "Every full incoming derivative grade and all four physical outgoing grades. Formal survival uses exact product spans and degree exclusions; instanton conclusions additionally require exact primary products and filtered superconformal Ward actions.",
+            "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+          },
+          "references": [
+            {
+              "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+              "kind": "git",
+              "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_index": 476,
+      "id": "advertised-native-6-1-1-2-2-9",
+      "native_input": {
+        "coordinate_order": [
+          "theta1",
+          "theta2",
+          "theta3",
+          "n_plus",
+          "n_minus"
+        ],
+        "letter_length": 9,
+        "native_weight": [
+          6,
+          1,
+          1,
+          2,
+          2
+        ],
+        "physical_level": 28,
+        "twice_J_left": 3,
+        "twice_J_right": 0,
+        "twice_R": [
+          13,
+          3,
+          3
+        ],
+        "twice_energy": 25
+      },
+      "claim_scopes": [
+        {
+          "id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+          "group": [
+            "Sp(3)=USp(6)",
+            "SO(7)"
+          ],
+          "scope": {
+            "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+            "description": "Every full incoming derivative grade and all four physical outgoing grades. Formal survival uses exact product spans and degree exclusions; instanton conclusions additionally require exact primary products and filtered superconformal Ward actions.",
+            "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+          },
+          "references": [
+            {
+              "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+              "kind": "git",
+              "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_index": 477,
+      "id": "advertised-native-6-1-1-2-2-11",
+      "native_input": {
+        "coordinate_order": [
+          "theta1",
+          "theta2",
+          "theta3",
+          "n_plus",
+          "n_minus"
+        ],
+        "letter_length": 11,
+        "native_weight": [
+          6,
+          1,
+          1,
+          2,
+          2
+        ],
+        "physical_level": 28,
+        "twice_J_left": 1,
+        "twice_J_right": 0,
+        "twice_R": [
+          15,
+          5,
+          5
+        ],
+        "twice_energy": 27
+      },
+      "claim_scopes": [
+        {
+          "id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+          "group": [
+            "Sp(3)=USp(6)",
+            "SO(7)"
+          ],
+          "scope": {
+            "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+            "description": "Every full incoming derivative grade and all four physical outgoing grades. Formal survival uses exact product spans and degree exclusions; instanton conclusions additionally require exact primary products and filtered superconformal Ward actions.",
+            "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+          },
+          "references": [
+            {
+              "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+              "kind": "git",
+              "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_index": 511,
+      "id": "advertised-native-7-2-2-1-1-10",
+      "native_input": {
+        "coordinate_order": [
+          "theta1",
+          "theta2",
+          "theta3",
+          "n_plus",
+          "n_minus"
+        ],
+        "letter_length": 10,
+        "native_weight": [
+          7,
+          2,
+          2,
+          1,
+          1
+        ],
+        "physical_level": 28,
+        "twice_J_left": 3,
+        "twice_J_right": 0,
+        "twice_R": [
+          13,
+          3,
+          3
+        ],
+        "twice_energy": 25
+      },
+      "claim_scopes": [
+        {
+          "id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+          "group": [
+            "Sp(3)=USp(6)",
+            "SO(7)"
+          ],
+          "scope": {
+            "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+            "description": "Every full incoming derivative grade and all four physical outgoing grades. Formal survival uses exact product spans and degree exclusions; instanton conclusions additionally require exact primary products and filtered superconformal Ward actions.",
+            "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+          },
+          "references": [
+            {
+              "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+              "kind": "git",
+              "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_index": 512,
+      "id": "advertised-native-7-2-2-1-1-12",
+      "native_input": {
+        "coordinate_order": [
+          "theta1",
+          "theta2",
+          "theta3",
+          "n_plus",
+          "n_minus"
+        ],
+        "letter_length": 12,
+        "native_weight": [
+          7,
+          2,
+          2,
+          1,
+          1
+        ],
+        "physical_level": 28,
+        "twice_J_left": 1,
+        "twice_J_right": 0,
+        "twice_R": [
+          15,
+          5,
+          5
+        ],
+        "twice_energy": 27
+      },
+      "claim_scopes": [
+        {
+          "id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+          "group": [
+            "Sp(3)=USp(6)",
+            "SO(7)"
+          ],
+          "scope": {
+            "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+            "description": "Every full incoming derivative grade and all four physical outgoing grades. Formal survival uses exact product spans and degree exclusions; instanton conclusions additionally require exact primary products and filtered superconformal Ward actions.",
+            "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+          },
+          "references": [
+            {
+              "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+              "kind": "git",
+              "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_index": 530,
+      "id": "advertised-native-8-3-3-0-0-8",
+      "native_input": {
+        "coordinate_order": [
+          "theta1",
+          "theta2",
+          "theta3",
+          "n_plus",
+          "n_minus"
+        ],
+        "letter_length": 8,
+        "native_weight": [
+          8,
+          3,
+          3,
+          0,
+          0
+        ],
+        "physical_level": 28,
+        "twice_J_left": 6,
+        "twice_J_right": 0,
+        "twice_R": [
+          10,
+          0,
+          0
+        ],
+        "twice_energy": 22
+      },
+      "claim_scopes": [
+        {
+          "id": "public-algorithms-dual-singlets-20261118-unitary-readme-md",
+          "group": "SU(N), every integer N>=2",
+          "scope": {
+            "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+            "description": "The entire theta1-saturated family at every unitary rank, plus exact rational trace/transpose character formula and finite controls. This is an invariant-family theorem, not a complete census of neighboring theta1-deficit1 sources.",
+            "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+          },
+          "references": [
+            {
+              "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+              "kind": "git",
+              "path": "algorithms/dual_singlets_20261118/unitary/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/unitary/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_index": 531,
+      "id": "advertised-native-8-3-3-0-0-11",
+      "native_input": {
+        "coordinate_order": [
+          "theta1",
+          "theta2",
+          "theta3",
+          "n_plus",
+          "n_minus"
+        ],
+        "letter_length": 11,
+        "native_weight": [
+          8,
+          3,
+          3,
+          0,
+          0
+        ],
+        "physical_level": 28,
+        "twice_J_left": 3,
+        "twice_J_right": 0,
+        "twice_R": [
+          13,
+          3,
+          3
+        ],
+        "twice_energy": 25
+      },
+      "claim_scopes": [
+        {
+          "id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+          "group": [
+            "Sp(3)=USp(6)",
+            "SO(7)"
+          ],
+          "scope": {
+            "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+            "description": "Every full incoming derivative grade and all four physical outgoing grades. Formal survival uses exact product spans and degree exclusions; instanton conclusions additionally require exact primary products and filtered superconformal Ward actions.",
+            "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+          },
+          "references": [
+            {
+              "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+              "kind": "git",
+              "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "record_index": 532,
+      "id": "advertised-native-8-3-3-0-0-13",
+      "native_input": {
+        "coordinate_order": [
+          "theta1",
+          "theta2",
+          "theta3",
+          "n_plus",
+          "n_minus"
+        ],
+        "letter_length": 13,
+        "native_weight": [
+          8,
+          3,
+          3,
+          0,
+          0
+        ],
+        "physical_level": 28,
+        "twice_J_left": 1,
+        "twice_J_right": 0,
+        "twice_R": [
+          15,
+          5,
+          5
+        ],
+        "twice_energy": 27
+      },
+      "claim_scopes": [
+        {
+          "id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+          "group": [
+            "Sp(3)=USp(6)",
+            "SO(7)"
+          ],
+          "scope": {
+            "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+            "description": "Every full incoming derivative grade and all four physical outgoing grades. Formal survival uses exact product spans and degree exclusions; instanton conclusions additionally require exact primary products and filtered superconformal Ward actions.",
+            "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+          },
+          "references": [
+            {
+              "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+              "kind": "git",
+              "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+              "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "literal_target_matches": {
+    "omega": [],
+    "parent": [
+      {
+        "id": "fa4192141124a4721f80a487f11205856784f525:supplement/supplement.tex",
+        "sha256": "d12994b16194125d79a08dbdcced512ca33bfc9ab3dda97631d290b490ff67c9",
+        "count": 2
+      }
+    ]
+  },
+  "semantic_decisions": [
+    {
+      "claim_id": "historical-class-sp2-threshold",
+      "group": "Sp(2)=USp(4)",
+      "decision": "The accepted class is only Sp2, length7, theta(3,2,2), dotted(1,1). No rank-parameter construction is stated. Relabelling Taylor variables cannot change the gauge algebra or length.",
+      "references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "historical-class-sp3-threshold",
+      "group": "Sp(3)=USp(6)",
+      "decision": "The accepted class is only Sp3, length9, theta(5,2,2), dotted(1,1). Two rank2/rank3 examples do not provide a proved rank4 member; the frozen supplement supplies no uniform Sp(N) threshold construction.",
+      "references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "historical-class-sp3-omega",
+      "group": "Sp(3)=USp(6)",
+      "decision": "The accepted omega is Sp3 at length9 and theta(5,0,0), dotted(3,3). The registered omega is Sp4, length11, theta(7,0,0). The registered primitive audit must still exclude all old-family images; a changed tuple alone is insufficient.",
+      "references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "sp-rank-window",
+      "group": "Sp(N), N>=1",
+      "decision": "This theorem fixes theta(5,0,0), dotted(3,3), length9 at every rank, and proves its complete cohomology is zero for rank>=4. Its mechanically generated quantum correction slots are not new positive Sp4 class claims. It also supplies the full old degree11 block needed in the separate proper-product exclusion.",
+      "references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "algorithms/fortuitous_duals_20261123/rank_persistence/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/rank_persistence/README.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+      "group": [
+        "Sp(3)=USp(6)",
+        "SO(7)"
+      ],
+      "decision": "The parent tuple theta(7,2,2), dotted(1,1) occurs among physical grades in this packet, but the groups are Sp3 and SO7. The packet proves no Sp4 family. Its length11 classes are not silently treated as absent; their group and exact family scope are recorded.",
+      "references": [
+        {
+          "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-rank-four-readme-md",
+      "group": [
+        "SO(8)",
+        "SO(9)",
+        "Sp(4)=USp(8)"
+      ],
+      "decision": "The Sp4 results are the level30 terminal classical grades and injective Cartan restriction, including pure S^5=0. They do not exhibit a positive fortuitous Sp4 class at level28 or the registered length11 module. The SO8/SO9 sources and mixed classes belong to different gauge algebras.",
+      "references": [
+        {
+          "commit": "03fc9a5d8a68a1b70072242a0770335df1d862d3",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/rank_four/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/03fc9a5d8a68a1b70072242a0770335df1d862d3/algorithms/dual_singlets_20261118/rank_four/README.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "np-so9-sp4-frame-bound",
+      "group": [
+        "SO(9)",
+        "Sp(4)=USp(8)"
+      ],
+      "decision": "The historical dual-frame comparison only covers its stated levels j<=19 and gives a zero forced-lift lower bound. It does not compute either registered sector at j28 or j32.",
+      "references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "location": "Section 3, handle B; section 7 methods",
+          "path": "nonperturbative-lift/sources/claude/ledger.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/sources/claude/ledger.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-notes-gram-determinants-commuting-schemes-tex",
+      "group": "Every simple gauge Lie algebra over characteristic zero",
+      "decision": "The all-group theorem is the terminal Schur component and Sp Cartan-injectivity statement. It has total Taylor degree=letter length, whereas both registered sectors have degree13 and length11. It supplies no new positive nonterminal Sp4 fortuitous seed.",
+      "references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "notes/Gram_determinants_commuting_schemes.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/notes/Gram_determinants_commuting_schemes.tex"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-su2-one-second-jet-readme-md",
+      "group": [
+        "SU(2)",
+        "SU(N)",
+        "USp(2N)"
+      ],
+      "decision": "The all-rank SU/Sp statement concerns terminal Cartan injectivity. The additional one-second-jet theorem is SU2-specific. Neither states a positive two-excess-jet Sp4 class. No new SU2 calculation is performed here.",
+      "references": [
+        {
+          "commit": "0b2e1a6724361fb2666089bfbe0c1a36a23d48a1",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/su2_one_second_jet/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0b2e1a6724361fb2666089bfbe0c1a36a23d48a1/algorithms/dual_singlets_20261118/su2_one_second_jet/README.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-cartan-image-all-groups",
+      "group": [
+        "SU(n+1)",
+        "SO(2n+1)",
+        "USp(2n)",
+        "SO(2n)",
+        "G2",
+        "F4"
+      ],
+      "decision": "The image theorem constrains quantum differentials under its stated hypotheses; it does not construct or classify the new classical primitive quotient.",
+      "references": [
+        {
+          "commit": "0b2e1a6724361fb2666089bfbe0c1a36a23d48a1",
+          "kind": "git",
+          "path": "algorithms/perturbative_cartan_targets.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0b2e1a6724361fb2666089bfbe0c1a36a23d48a1/algorithms/perturbative_cartan_targets.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-unitary-readme-md",
+      "group": "SU(N), every integer N>=2",
+      "decision": "Its uniform positive family has gauge group SU(N). Mechanical kinematic overlaps in the native-input index do not turn it into a Sp4 family.",
+      "references": [
+        {
+          "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/unitary/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/unitary/README.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-readme-md",
+      "group": [
+        "SU(N),2<=N<=15",
+        "SO(2N+1),1<=N<=5",
+        "Sp(N),1<=N<=5",
+        "G2"
+      ],
+      "decision": "The Sp4 aggregate census through level28 has no positive fortuitous count. Its level28 row is partial (12 of116 sectors,442 classes) and is not used to assert that the parent sector was uncomputed.",
+      "references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/README.md"
+        },
+        {
+          "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+          "kind": "git",
+          "path": "README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md"
+        }
+      ]
+    },
+    {
+      "claim_id": "public-supplement-supplement-tex",
+      "group": [
+        "SU(2)",
+        "SU(3)",
+        "SU(4)",
+        "SU(N),5<=N<=15",
+        "SO(2N+1)",
+        "Sp(N)",
+        "G2",
+        "all simple Lie algebras for the Gram theorem"
+      ],
+      "decision": "The full frozen undeformed-N4 statements include the isolated Sp2/Sp3 thresholds, the old Sp3/SO7 quantum-grade orbit, and the same partial Sp4 census. No proved rank-parametrized Sp threshold covering the registered Sp4 parent is supplied. General algorithms and nonpositive scans are not positive family constructions.",
+      "references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ]
+    }
+  ],
+  "linked_manuscript": {
+    "repository": "davidsd/fortuity-ai",
+    "commit": "4256f207986029540060fb44dd494746828f65ce",
+    "path": "summary/fortuity-summary.tex",
+    "git_blob": "7a6f2e1d5c21831db92f089dae2870a200f1852c",
+    "sha256": "df5ffcdb1b1f78b5cda8791e044d32edc4f05f8518b452687481eed38688f97c",
+    "decision": "Sections6.1-6.7 and the structural brane-fusion discussion concern orthogonal positive families and their absence in the compared symplectic slots. The report contains no construction of a Sp4 length11 parent at(7,2,2;1,1), nor a proved uniform Sp(N) threshold containing it."
+  },
+  "equivalence_requirement": "Only a separate complete separating-witness proof against the JOINT span of all proper products, all descendants and all accepted families can establish F-C04. Symplectic rank changes are not Taylor symmetries; a proved old uniform rank family would disqualify this seed. The frozen old rank-window theorem vanishes at Sp4 in its fixed degree11 grading. Known terminal/Cartan classes are included through the complete stable-image and product/descendant exclusion, not omitted by name.",
+  "domain": {
+    "group": "Sp(4)=USp(8)",
+    "rank": 4,
+    "native_flavour_first_weight": [
+      7,
+      2,
+      2,
+      1,
+      1
+    ],
+    "native_dotted_first_weight": [
+      1,
+      1,
+      7,
+      2,
+      2
+    ],
+    "letter_length": 11,
+    "physical_level": 28,
+    "cardinality": 1
+  },
+  "limit": "Novel relative to the frozen public project inventory only. No external-literature priority or private-work assertion; no multi-rank or quantum-lift conclusion.",
+  "input_sha256": {
+    "claims.json": "ac0b371203325cc6a6ef53eb184b0d6c0272b79a05aa039ccfc98d8bc5de29b4",
+    "advertised-native-inputs.json": "3fac5429a4604e8ad99ed7c64236005908315104efcd9fd84b5e3edb21367e46",
+    "inventory/manifest.json": "294242e04a3e298c958e4aca6baff6748e82a9362a76b83174284b60cb1244c3",
+    "inventory/public_sources.json.gz": "0443ebe0967b39dd856c69a591a3fa9df9258673ed604485c9cb2c8754d4eb6d"
+  },
+  "script_sha256": "851ff53579fa5f2472980aa98256eeac5f043c6fc76b9345f0de4720b3cdd12e"
+}
