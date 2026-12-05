@@ -1,0 +1,45 @@
+{
+  "actual_resume_preserved_first_two_cases": true,
+  "completed_receipt_file_sha256": "d0e833913e5902b745309d7e257fcc163136b9619cd017855b5b609905bd3189",
+  "controls": [
+    {
+      "control": "changed_coordinate",
+      "exit_code": 1,
+      "expected_rejection": "checkpoint checksum or registration differs",
+      "file_sha256_after": "d25e7f9e889f7288c1c29c61909b8ad675aa0f33916854cf61b36d480740f98e",
+      "file_sha256_before": "d25e7f9e889f7288c1c29c61909b8ad675aa0f33916854cf61b36d480740f98e",
+      "numerical_build_directory_created": false,
+      "passed": true
+    },
+    {
+      "control": "rechecksummed_wrong_schedule",
+      "exit_code": 1,
+      "expected_rejection": "checkpoint does not match the registered case prefix",
+      "file_sha256_after": "00c6eb5e0c21dac9a8b896fcc99a3a3a74df5c263ba775fafe5f2c3472865f8c",
+      "file_sha256_before": "00c6eb5e0c21dac9a8b896fcc99a3a3a74df5c263ba775fafe5f2c3472865f8c",
+      "numerical_build_directory_created": false,
+      "passed": true
+    },
+    {
+      "control": "rechecksummed_wrong_vector",
+      "exit_code": 1,
+      "expected_rejection": "saved native vector checksum differs",
+      "file_sha256_after": "b3482182448e1c29bc084867ced256be51d8d311dc98d29d11f74b323a5e2ee3",
+      "file_sha256_before": "b3482182448e1c29bc084867ced256be51d8d311dc98d29d11f74b323a5e2ee3",
+      "numerical_build_directory_created": false,
+      "passed": true
+    },
+    {
+      "control": "completed_immutable",
+      "exit_code": 1,
+      "expected_rejection": "completed receipt is immutable",
+      "file_sha256_after": "d0e833913e5902b745309d7e257fcc163136b9619cd017855b5b609905bd3189",
+      "file_sha256_before": "d0e833913e5902b745309d7e257fcc163136b9619cd017855b5b609905bd3189",
+      "numerical_build_directory_created": false,
+      "passed": true
+    }
+  ],
+  "initial_checkpoint_file_sha256": "edce99ab6b0ae0623d9539dde90a6d742bb61204e4398fadd0b757f0074ccc48",
+  "passed": true,
+  "schema": "f4-compiled-native-opening-checkpoint-controls-v1"
+}

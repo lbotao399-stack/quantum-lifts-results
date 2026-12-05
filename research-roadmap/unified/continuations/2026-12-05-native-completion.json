@@ -1,0 +1,84 @@
+{
+  "schema": "research-continuation-v1",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "goal": "Reach 65 under unchanged rubric; publish validated intermediate science promptly.",
+  "accepted_score": 57,
+  "new_score_points": 0,
+  "rubric_changed": false,
+  "new_published_result": {
+    "commit": "f117083b149e5e24d629a4ec91c788bb70f0fdf6",
+    "result": "Sp4 incoming identity-image rank at least 116, independent exact integer replay",
+    "directory": "algorithms/sp4_incoming_completion_20261205",
+    "manifest": "algorithms/sp4_incoming_completion_20261205/BOUNDARY_MANIFEST.json",
+    "new_source_terms": 9159,
+    "new_image_terms": 28582,
+    "prime": 1000003,
+    "determinant": 877617,
+    "remote_readback_files": 21,
+    "remote_blob_hash_and_size_checks": "all_passed"
+  },
+  "concurrent_result_preserved": {
+    "commit": "0d2d6f200b3770e6fdf99155acb521e09a3cda25",
+    "result": "Complete I10 image rank 16, upper I11 image rank 116, recovered rank-195 candidate",
+    "directory": "algorithms/sp4_quantum_checkpoint_20261204"
+  },
+  "next_decisive_operation": {
+    "task": "Complete F4 native basis and adjacent action problem",
+    "status": "next_attempt_literal_Albert_networks",
+    "middle_rank_lower_bound": 2989,
+    "middle_dimension": 3720,
+    "missing_middle_directions": 731,
+    "third_jet_rank_lower_bound": 769,
+    "third_jet_dimension": 904,
+    "full_predecessor_dimension": 10007,
+    "terminal_dimension": 704,
+    "complete_C04": false
+  },
+  "F4_trial": {
+    "registration_commit": "d3c1c39eceb8038341d160661d42740128a7714e",
+    "directory": "algorithms/f4_complete_source_20261205",
+    "scope": "Full 24-point native middle-source bank; the 3720-dimensional basis plus complete adjacent actions still required",
+    "status": "trace_trial_adaptively_stopped_with_all_actual_vectors_retained",
+    "first_independent_minor_rank": 225,
+    "first_independent_minor_determinant": 449,
+    "prime": 1009,
+    "first_independent_entries": 50625,
+    "score_points": 0,
+    "middle_minor": {
+      "rank": 2989,
+      "determinant": 644,
+      "prime": 1009,
+      "full_independent_replay": "running"
+    },
+    "third_jet_minor": {
+      "rank": 769,
+      "determinant": 229,
+      "prime": 1009,
+      "independent_replay": "passed"
+    }
+  },
+  "superseded_reconstruction": "algorithms/sp4_incoming_frame_20261205/RECOVERY_ATTEMPT.json",
+  "publication_policy": "Preserve concurrent branch heads using expected-SHA updates; verify every uploaded blob hash and readback. Complete scientific work before any score change.",
+  "completed_independent_replay": {
+    "status": "passed_two_independent_final_checks",
+    "manifest": "algorithms/sp4_incoming_completion_20261205/independent_fast/RESULT_MANIFEST.json",
+    "proof": "algorithms/sp4_incoming_completion_20261205/independent/COMPLETION.md",
+    "source_rows": 195,
+    "source_coefficient_positions": 4614471,
+    "image_coefficient_positions": 3941062,
+    "Q0_functionals": 74880,
+    "Cartan_functionals": 3120,
+    "prime": 1000003,
+    "determinant": 919103,
+    "identity_image_rank": 116,
+    "combined_rank": 195,
+    "finite_incoming_rank": 3751,
+    "finite_outgoing_rank": 5638,
+    "finite_source_dimension": 9389,
+    "finite_source_cohomology": 0,
+    "formal_and_Laurent_survival": "proved under the existing full-kernel, equivariance and Cartan-image hypotheses",
+    "hbar_torsion_for_this_parent": "excluded",
+    "score_points": 0
+  }
+}

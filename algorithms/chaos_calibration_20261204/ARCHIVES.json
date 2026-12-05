@@ -1,0 +1,73 @@
+{
+  "schema": "complete-calibration-datasets-v1",
+  "archives": [
+    {
+      "path": "results-complete.tar.gz",
+      "bytes": 2059668,
+      "sha256": "79b725d4f4fc5414d5bf2c6ae769079ea109c8d44a6d0a48148c75d30a48fa66",
+      "extracts_directory": "results",
+      "files": [
+        {
+          "path": "results/RESULTS.json",
+          "bytes": 4763483,
+          "sha256": "65ebaf5ec977853c5e1dace3cb2669bda2e11f562eb0a650857d5eb7347aef6d"
+        },
+        {
+          "path": "results/current_attempt.json",
+          "bytes": 12595,
+          "sha256": "996bbfacbfc3b942de004ff41db202d1fc7ecfa526597de1a6f9969265e4b868"
+        },
+        {
+          "path": "results/independent.json",
+          "bytes": 436,
+          "sha256": "4fb9b348a26384a7e9bb4d601ded924bd7804540e8bc4d6d1ed62f76ff861ed2"
+        },
+        {
+          "path": "results/progress.json",
+          "bytes": 456,
+          "sha256": "24c5b5d1cecb578a357d18600ce992fa48f5490b697b6192d42ae512294e593d"
+        },
+        {
+          "path": "results/records.jsonl",
+          "bytes": 2593776,
+          "sha256": "4ce9daae1cd7e6257ce4ee68de3f0b470ff93a7e16baa47e3e26d4a7ea7f5707"
+        }
+      ]
+    },
+    {
+      "path": "replay-complete.tar.gz",
+      "bytes": 2059668,
+      "sha256": "884021156fef705be9d06dd5a77090567a543ebb89f601eb2406132e929521d6",
+      "extracts_directory": "replay",
+      "files": [
+        {
+          "path": "replay/RESULTS.json",
+          "bytes": 4763476,
+          "sha256": "85ac9ba27c137d47198211c29faf0600518871c72eaad61bbac68ec87951072c"
+        },
+        {
+          "path": "replay/current_attempt.json",
+          "bytes": 12595,
+          "sha256": "996bbfacbfc3b942de004ff41db202d1fc7ecfa526597de1a6f9969265e4b868"
+        },
+        {
+          "path": "replay/independent.json",
+          "bytes": 436,
+          "sha256": "4fb9b348a26384a7e9bb4d601ded924bd7804540e8bc4d6d1ed62f76ff861ed2"
+        },
+        {
+          "path": "replay/progress.json",
+          "bytes": 450,
+          "sha256": "93d7b7a4338da4e9fb12478e2e70ec172589951cc8deb69e53debf0d77659ca7"
+        },
+        {
+          "path": "replay/records.jsonl",
+          "bytes": 2593776,
+          "sha256": "4ce9daae1cd7e6257ce4ee68de3f0b470ff93a7e16baa47e3e26d4a7ea7f5707"
+        }
+      ]
+    }
+  ],
+  "compression": "Deterministic gzip over full tar members; no scientific data omitted.",
+  "replay": "Extract both archives within algorithms/chaos_calibration_20261204 before replaying receipts. Raw data files match their original byte hashes."
+}

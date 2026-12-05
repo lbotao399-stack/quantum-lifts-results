@@ -1,0 +1,30 @@
+{
+  "schema": "f4-terminal-basis-source-registration-v1",
+  "date": "2026-12-05",
+  "new_bank_evaluated": false,
+  "source_sha256": {
+    "algorithms/f4_terminal_basis_20261205/README.md": "4353a8c0624990b3d77490949ae16ab0da1767722a89cf4eccb9dd6de188ac68",
+    "algorithms/f4_terminal_basis_20261205/arithmetic-controls.json": "bedc1a23d2fc2d1c28b575f81fb7ae7189a5aba23af941fd13c9ff5237a22f8a",
+    "algorithms/f4_terminal_basis_20261205/bank.py": "9a5e2deae72de31748171ee5602e190ac530e209b89c1be8c666434d2e535991",
+    "algorithms/f4_terminal_basis_20261205/batched_terminal.py": "2b8949760f4e5480b3d4c3808d161e00410ee2d767423b005ccdddd6c3a651f6",
+    "algorithms/f4_terminal_basis_20261205/controls.py": "781d5d8f64d5ad990f6b2075fabe2990ffb5ce647fa3257273670b3d606efe34",
+    "algorithms/f4_terminal_basis_20261205/export_minor.py": "4d30169334f710873e75e5737809a82b831deaf5b3443ba8b968fce030124736",
+    "algorithms/f4_terminal_basis_20261205/plan.json": "55eda4beb4a55556f77d30d500907fc58ae3ed5df24d7f6c73e9e2e621835334",
+    "algorithms/f4_terminal_basis_20261205/run.py": "358fc719f9225a663d899902867b3ab80031d154135d5428ff02a84150ce1505",
+    "algorithms/f4_terminal_basis_20261205/trace-partition-bounds.json": "37a4e5540b96743c3d9db793a2ee59abdbd2978dc6ef4097137e587944e185ca",
+    "algorithms/f4_terminal_basis_20261205/verify_minor.py": "90dc3da8a33f2a7568875ea74596adcf49ca2e94366b14f8db73641f58025802",
+    "algorithms/f4_complete_source_20261205/native_batch.py": "e121757e4fec530f3aaafe709cbe613116145eccf4119371b68fcd7c8534d82b",
+    "algorithms/f4_complete_source_20261205/batched_trace.py": "adcbcb5cf3dbab35c09bb5f6898dbffd85df822de53b4fe431140ec08364847a",
+    "algorithms/f4_complete_source_20261205/native_words.cpp": "8065147cb5472bff51c49eceea2cdaaf3b50d0a02ba96f18041c1a26fb81c7b9",
+    "algorithms/f4_complete_source_20261205/incremental_rank.py": "679da76cda14c6d18cdb389b0a658cb30f17e22f1371ac2a5497515d69e6ddad",
+    "algorithms/f4_complete_source_20261205/build.py": "344fbf39678de9fa4116bff63c6fca9ebb41c69e8c6e954222cad19273b7c5c4",
+    "algorithms/f4_native_checkpoint_20261204/terminal/opened_terminal.py": "14be13e33019b6996d955d019e8d53f2d9af97adac77653eae576ebfa23f5a36",
+    "algorithms/f4_resume_20261204/opened_gradient.py": "edd0a9a55760e4a7a7e8c997f6f00e6e6e751e240a8d48f98eae6ee5de0e7074",
+    "algorithms/f4_resume_20261204/native26.json.gz": "49ceb60f78e9ac681a1a7c627ebb90b14dfe17e5e773214fc4cc1dd95e6cc8e0",
+    "algorithms/f4_complete_action_20261204/literal_trace.py": "53924458689493f296f8c6fa4329df7ef562f1b1a3ad604107bf25608639ed09",
+    "algorithms/f4_complete_action_20261204/native_jets.py": "4e0718902f8c1167192e5098c444ece117267bda8057fa695a75f5881fef042f",
+    "algorithms/f4_action_completion_20261204/trace_partition_bounds.py": "33b1af12a22e574b66579ace6ea8c148ece1febc39a68fbf98cce5d640b5aa64",
+    "algorithms/symplectic_independent_20261204/characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876"
+  },
+  "controls": "1664 complete coefficient comparisons and8 scalar comparisons with the original integer reference; all passed."
+}

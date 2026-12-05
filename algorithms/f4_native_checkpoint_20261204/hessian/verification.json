@@ -1,0 +1,57 @@
+{
+  "batch_vs_row_entry_comparisons": 389376,
+  "cases": [
+    {
+      "case": 0,
+      "diagonal_checks": 312,
+      "independent_off_diagonal_skew_checks": 48516,
+      "matrix_entries": 97344,
+      "matrix_residue_sha256": "62314b423602036844a98f378070b8835fef2af6126a63f16314a48a338d32a5",
+      "nonzero_entries": 64806,
+      "prime": 1009,
+      "recipe_index": 0
+    },
+    {
+      "case": 1,
+      "diagonal_checks": 312,
+      "independent_off_diagonal_skew_checks": 48516,
+      "matrix_entries": 97344,
+      "matrix_residue_sha256": "c1595e5e825ecf3ae938d9919b875b31bbb3ef3318f6e328a200a7c3b23f6710",
+      "nonzero_entries": 96942,
+      "prime": 1009,
+      "recipe_index": 9
+    },
+    {
+      "case": 2,
+      "diagonal_checks": 312,
+      "independent_off_diagonal_skew_checks": 48516,
+      "matrix_entries": 97344,
+      "matrix_residue_sha256": "a070d3d31ac10c677bbe9f45b938bd51da42030ec788cf895d5213cc2b1bb644",
+      "nonzero_entries": 64834,
+      "prime": 1013,
+      "recipe_index": 0
+    },
+    {
+      "case": 3,
+      "diagonal_checks": 312,
+      "independent_off_diagonal_skew_checks": 48516,
+      "matrix_entries": 97344,
+      "matrix_residue_sha256": "7009d633d9386683066c89827dfd9ad13ebc3f13fe1ff9ef2faf9f89c30efa8b",
+      "nonzero_entries": 96928,
+      "prime": 1013,
+      "recipe_index": 9
+    }
+  ],
+  "complete_action_coefficients": 1248,
+  "complete_exterior_coefficients": 389376,
+  "direct_scalar_action_comparisons": 336,
+  "direct_scalar_exterior_comparisons": 256,
+  "generic_scalar_comparisons": 8,
+  "literal_nilpotence_checks": 2,
+  "metadata_erratum": "The producer's48672 skew-equation label is incorrect as an independent off-diagonal count. Its code checks all97344 ordered entries. This checker verifies48516 independent off-diagonal pairs and312 diagonal entries per matrix; no mathematical coefficient or check is missing.",
+  "passed": true,
+  "points_claimed": 0,
+  "receipt_sha256": "8bc6e56791d7d655347d5faeb4c91ed4dbdbccab03996afc11dffa24d002ecde",
+  "schema": "f4-native-exterior-independent-receipt-audit-v1",
+  "scientific_sha256": "6095c4050ceace7ee5cd7264c632948ffde7493b37da0981852bca245c1048a5"
+}

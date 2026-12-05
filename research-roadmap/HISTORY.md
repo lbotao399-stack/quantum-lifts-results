@@ -1,5 +1,131 @@
 # Roadmap history
 
+## 2026-12-05 — Independent native Albert replay completes rank591
+
+All48 new rows have been independently reconstructed at every registered point using integer C++ and separately reconstructed rational corners:49920 terminal derivatives,74880 left-source coefficients,240 scalars. The determinant6 minor overF1009 and inherited543-row certificate therefore give a native rank591 lower bound. The frozen producer packet remains unchanged. Full-process performance accounting was not collected for this first replay; its exact recorded timing scope is disclosed. No scoring gate is newly met; official score57/100. [Complete supplement](../algorithms/f4_tensor_independent_20261205/FIRST48_COMPLETION.md).
+
+
+## Complete mixed-flavour fortuitous discovery — 2026-12-05 — no score change
+
+- [The core solver](../algorithms/discovery_mixed_20261205/README.md) now assembles every fermion-degree summand into the same native differential and quotient. The actual degree-image intersections 24 and 34 demonstrate why separate-degree kernel solving loses closed combinations.
+- A complete character-saturated integer source frame provides a rigorous modular lower bound for the full source-identity image. Combined with the exact rational stable-image rank and the finite-image lower bound, a zero upper bound certifies zero fortuity without rational identity reconstruction. Positive upper bounds remain unresolved and enter the complete rational fallback.
+- All 39 prospectively registered tasks pass independent review: 33 character exclusions and six full native differential packets. The new mixed full-map zeros are `59-59-0`, `61-61-0`, `1171-941-230`, `865-865-0` and `272-257-15`; the known positive regression gives `1198-1081-116=1` with exact detector pairing 1.
+- The four complete all-zero columns are Sp(3) weights `(2,2,3,1,0)`, `(2,2,2,2,0)`, `(2,2,2,1,1)` at lengths 0..8 and `(3,2,3,1,0)` at lengths 0..9. The large stress packet retains all 730 source identities; the forced rational mixed packet reconstructs all 20 identities and verifies 69,000 CRT zero coordinates.
+- Decisive independent checks reconstruct 51,854,220 native frame coordinates, verify 12,624 literal source derivatives and 1,532,970 bounded-CRT zero coordinates. Generic controls cover 180 exact compatible chain-specialization problems and nine rejected malformed inputs. The exact mixed overlap gives `1170-865-272=33`, `1150-865-257=28`, `20-0-15=5` and the exact sequence `0 -> 5 -> 33 -> 28 -> 0`.
+- Initial and guarded executed source snapshots, an interrupted review with its actual transient concurrency deviation, and all bounded replay receipts are retained. The successful large constructor takes 227,467,380,198ns enclosing wall time; its source-frame stage alone takes 149,402,791,686ns. These are observed run costs, not a controlled speedup or Pro-budget novelty claim.
+- [Next-step proofs](../algorithms/discovery_mixed_20261205/NEXT_ALGORITHM.md) explain source-identity saturation and source-first evaluation; those further optimizations remain unimplemented and unbenchmarked. No new primitive generator, quantum decision, complete frontier or scientific gate is claimed. The sole score remains 57/100; goal 65 remains open.
+
+## Explicit physical-product matching direction — 2026-12-05 — no score change
+
+- The [new exact calculation](../algorithms/quantum_product_20261205/PROOF.md) constructs `S^(p-2) det(Tr(gamma^I gamma^J))` at the same physical charges as the four existing SO7/8/9 pure-glueball targets. All819 Cartan monomials are retained; selected coefficients are-64,384,384,-3072. Native literal closure is separate from the adopted pagewise Cartan-image hypothesis for formal non-torsion.
+- All288 scalar Wick graphs and signed fermion pairings give raw canonical free norms160876800,55635600384,264278246400,34884728524800. Independent full-colour occupation expansion and bitmask exterior multiplication reproduce all norms and every Cartan term without producer imports.
+- A transported higher-order composite-coordinate change preserves nilpotence and Ward identities while leaving leading physical calibrations unchanged. Thus those calibrations alone do not fix the SO7 `S^2 star S^2` conversion coefficient along the displayed direction. The fixed physical MS prescription is not changed or computed.
+- The [scope amendment](../algorithms/quantum_product_20261205/SCOPE_AMENDMENT.md) explicitly narrows an aspirational protected-physical label: this packet proves a formal-native class and its raw free norm, not an interacting physical harmonic state or the full product bridge. L-F05 and the unchanged57/100 score remain open.
+
+## Literal full-cubic F4 terminal extension — 2026-12-05 — no score change
+
+- The [first48 literal Albert cochains](../algorithms/f4_terminal_20261205/README.md) all add independent rows to the previous543-dimensional terminal frame: rank591, determinant6 modulo1009. The complete49920 derivatives and74880 left-second-jet source coefficients are preserved. The source maps to its terminal graph with coefficientone.
+- Exact independent algebraic verification checks bothinverseproducts (698562entries), reconstructs all614640retainedframeentries, and checks723320nativecommutatorentries,12480gaugeconstraints,3120flavourconstraints and240sourceQ0values. The separate full-coordinate integer tensor replay is still running at this checkpoint; it is not silently counted as complete.
+- Primary production completed its entire registered48-candidate prefix in325711110913CPU ns with518991872bytes peakRSS. The original4096-candidatebank is unchanged. All203logicalresult/checkpointfiles are retained in a6383981-byte archive; all513oldbaselinefiles remain byte-identical to their existing public archive.
+- Independent tensor controls compare a separately written C++ integer forward-dual oracle with the producer, including exact913952cornercoordinates per control. A second integer implementation computes the complete208+312coordinates and is performing the full48-row replay. No score or fullsource/actioncompletion is claimed.
+
+## Complete F4 adjoint-to-native trace reduction — 2026-12-05 — no score change
+
+- The [ordered-trace theorem](../algorithms/f4_adjoint_span_20261205/PROOF.md) proves that every adjoint52 trace word reduces to full native26 multitraces, preserving noncommuting order, labelled arguments, odd-slot Koszul signs and all native normalizations.
+- The exact Cartan Jacobian determinant is `-504845270917949116228338634457088000000000000000`. Independent review reconstructs the actual sparse native weights and sums all24 Leibniz terms. The producer checks all1407 Cartan polynomial coefficients through degree14, six noncommuting words and64 parity assignments; its CPU charge is1002155660ns.
+- This establishes equality of the complete representation-trace spans, not completeness of a sampled bank or the full invariant space. Literal Albert cubic networks remain necessary candidates. L-C04 and the unchanged score57/100 remain open.
+
+## Independent native F4 terminal lower bound543 — 2026-12-04 — no score change
+
+- The separate native implementation reconstructs every selected coefficient:433 original rows plus110 fixed supplementary rows, for543*1040=564720 derivative coordinates and543*5=2715 scalar values. All294849 entries of the complete right-inverse identity pass. This certifies543 rationally independent native cochains; it supplies no upper bound below the complete704-dimensional space.
+- The selected543 rows also have an independently checked rank543 matrix at prime1013 using the original compiled kernel. This second-prime check is kept distinct from the separate implementation's complete primary-prime reconstruction.
+- The original1200-CPU-second validation trial remains frozen at433 rows. The distinct110-row supplementary verification was registered and independently reviewed before execution, with180 additional CPU seconds for evaluator and checker. It uses87.05174991 seconds; the combined conservative charge is1272.078168216<=1380, including the full600-second charge for an earlier checker's unrecorded duration and the30-second reserve. No original-budget success or performance point is claimed retrospectively.
+- All primary data remain at `af7b72ca4e395561fb065a6bbae0ee11c956179b`. The final supplement preserves both verification phases, all native source pins, exact partial duality, immutable receipts and decisive peer review. The unattempted385 primary candidates, remaining161 terminal directions and missing complete3720-source action remain explicit. L-C04 and the single57/100 score are unchanged.
+
+## F4 terminal primary rank543 checkpoint — 2026-12-04 — no score change
+
+- The bounded primary trial retains4605 of4990 candidates and all4789200 native derivative coordinates. The exact sampled matrix has rank543, with589698 independently checked inverse-product entries and every sampled row reconstructed from the selected basis. The385 unattempted candidates and incomplete704 target remain explicit.
+- Complete source, data, controls and restart history are preserved as513 logical files/33508205 raw bytes in14 authenticated archive parts. The producer uses1775.4898193769998 CPU seconds and440987648 bytes peak RSS. Exact binary64 accounting-order correction and the original failed checker are preserved; its missing CPU is conservatively charged by its full600-second hard limit in later verification.
+- Separate native-coordinate verification is published independently from this sampled-matrix checkpoint. No full independent543-native-basis claim or unchanged L-C04 completion is inferred here.
+- The permitted full-cubic handoff defines4096 fresh literal graph recipes with zero finite-colour evaluations. Full invariance checks cover913952 cubic and35152 metric coordinates; four complete free-word differential identities pass. No historical colour projector or rescaling is used. This is future candidate input, with zero new points.
+
+## Complete Sp4 incoming vanishing and formal survival — 2026-12-04 — no score change
+
+- The full195-row independent replay passes:4614471 native source coordinates and3941062 native image coordinates are reconstructed modulo1000003; all78000 functional values match. The order195 determinant is919103. The independently verified boundary minor has order116 and determinant877617.
+- The exact dimension311 yields116+195=311. The two families form an exported complete rational identity basis, the combined rank is exactly195, and the original196 search target is mathematically impossible for this class of functionals. The complete finite source has incoming3751, outgoing5638 and9389-3751-5638=0 cohomology. No exact nativeQ0 rank is inferred from the184 compressed-image rank.
+- The prior complete outgoing targets,13035-10491-2544=0 and1451-1198-227=26 with complete Cartan injectivity, give a closed completion through ordertwo with every homogeneous freedom retained. Native charges exclude all later outgoing and all higher incoming pages. Under the pinned manuscript hypotheses, the parent survives formally and after Laurent extension. Exact highest projection and restoration of the raw parent are addressed explicitly.
+- The adopted independent replay consumes2967.240926717 CPU seconds with429864KiB maximum individual-process RSS. All six bounded worker processes exit0; the separate49-row prefix and all earlier attempts retain their original receipts. No aggregate-memory, speedup, new Pro-budget discovery, quantum-product independence or physical protection claim is made. The unchanged score remains57/100.
+
+## Complete native F4 adjoint input — 2026-12-04 — no score change
+
+- All52 adjoint matrices are derived over the rationals in the unchanged original52-generator order and normalization. There are1196 nonzero integral entries, common denominator1, and maximum absolute entry4. The native coordinate minor has determinant1.
+- A separate standard-library verifier reconstructs all1827904 entries of the original26-dimensional brackets and all7311616 entries of the full52-dimensional adjoint brackets. All2704 unscaled native trace-form entries,140608 invariance equations and52 trace-zero checks pass. No colour-subspace projector enters the computation.
+- The producer uses814843948 CPU ns and12451840 bytes peak RSS; the independent checker uses6182362510 CPU ns and13631488 bytes peak RSS. This is complete representation input for future literal native candidates; no candidate-bank completeness or score point follows.
+- A separate [unchanged-gate scope review](unified/reviews/2026-12-04-f4-native-oracle-scope.md) states the exact complete-domain and homogeneous-freedom obligations for L-C04. It does not award the gate or replace the missing complete3720-source package.
+
+## Exact Sp4 identity-image rank116 and next-space dimension311 — 2026-12-04 — no score change
+
+- The concurrent public boundary extension at `f117083b149e5e24d629a4ec91c788bb70f0fdf6` is preserved unchanged. A fresh independent audit authenticates all20 files, reconstructs the new9159-term native source and28582-term full image, checks exact highest equations and nilpotence, matches all384 image functionals, and recomputes the order116 determinant877617 modulo1000003. The inherited115-column replay remains explicitly reused.
+- The separately certified complete rank16 preceding identity map gives the matching upper bound132-16=116. A fresh literal character calculation gives stable768+8698=9466, finite739+8416=9155, and exact identity dimension29+282=311. It uses2207443311 CPU ns and40398848 bytes peak RSS.
+- The independent195-row augmented replay is still running. If complete,116+195=311 will force finite incoming3751, outgoing5638 and cohomology9389-3751-5638=0. These final conclusions are not accepted in this checkpoint.
+- The now unnecessary full132-source search stopped at123 retained recipes. Its three attempts, failed timing command and missing second-stage outer receipt are preserved with their actual scope; no out-of-memory cause is inferred. No new gate or score point is claimed.
+
+## Compiled exact native F4 opening — 2026-12-04 — no score change
+
+- The [new integer C++ kernel](../algorithms/f4_native_checkpoint_20261204/middle_native/README.md) preserves every14-slot epsilon sign and all52 native colour coordinates. All **41600** complete coordinate comparisons pass across144 cases: middle sources, terminal derivatives, classical actions, forced cache eviction and partial Taylor masks.
+- All **288** original literal scalar controls pass. The stdlib verifier separately reconstructs **578656** complete commutator entries and verifies48 middle source contractions,48 classical actions,32 Euler identities,416 flavour identities and1664 gauge identities. Independent review adds six complete compiled vectors and26 fresh scalar checks.
+- The deliberately restarted producer records **56.262025134 CPU seconds**, including compiler children, and **140009472 bytes** peak RSS. Corruption controls reject invalid coefficients, schedules and vectors before numerical reconstruction. This is a correctness result, with no cold production performance ratio claimed.
+- A distinct finite terminal-bank experiment now tests4989 literal trace candidates across34 partitions plus the unchanged Gram-determinant product, at five full-native points. The target704 is a completeness obligation, not a reported rank. Native Albert-network candidates remain available if the trace bank is insufficient. L-C04 and the score remain unchanged at **57/100**.
+
+## Complete Sp4 length-ten identity map — 2026-12-04 — no score change
+
+- The [new exact I10 result](../algorithms/sp4_quantum_checkpoint_20261204/README.md) proves `rank(Q0:I10->I11)=16` with native-word determinant372995 modulo1000003. Independent native and literal differentials agree on all **274429** full image coefficients, all16 nilpotence identities and all256 arithmetic coordinate-Gram entries. Complete source dimension16 supplies the matching characteristic-zero upper bound.
+- Exact nilpotence gives `rank(Q0:I11->I12)<=132-16=116`; the inherited independent lower bound is115. This leaves a genuine one-rank question.
+- The original four-point attempt remains at188. The separately registered sixteen-point construction reaches195, determinant919103 modulo1000003, after253 inherited and339 fresh recipes; its196 goal is unmet and complete independent replay remains pending. All72944 overlapping coordinates match the original frame.
+- The interrupted literal verification retains seven atomic rows and its actual observed resource sample. A separately proved Cartan-only coefficient aggregation passes83104 word-value and592 coefficient-sum controls and supports the ongoing full replay. The original reader's serialization failure and its schema-correct replacement are both documented.
+- Full incoming vanishing, all-order nonzero survival and quantum-product independence are not established. The unchanged score remains **57/100**.
+
+## Complete native F4 terminal-gradient checkpoint — 2026-12-04 — no score change
+
+- The [terminal first-jet oracle](../algorithms/f4_native_checkpoint_20261204/terminal/README.md) opens every one of the14 even occurrences, retaining all `4*52=208` native derivatives per supplied trace recipe. All **832** literal coordinate comparisons, four scalar-source comparisons, four Euler identities,52 flavour identities and208 gauge contractions pass.
+- A separate stdlib reconstruction verifies **562432** full native commutator matrix entries; independent review adds **16** fresh literal derivatives. The deliberate restart and both corruption-rejection tests pass. Peak RSS is **59293696 bytes**.
+- At the audited integer assignment the gauge relations have rank52; including homogeneous flavour constraints gives rank64 at both registered primes. Thus each such generic derivative point has at most `208-64=144` independent functionals. Four points give at most576, below704; five points only permit a possible720-dimensional frame and still require an actual complete minor.
+- Literal traces are not assumed to span all F4 invariants. Full metric, bracket and Albert-network candidates remain allowed and may be necessary. Complete source bases and actions remain open; no scientific gate or points are added to **57/100**.
+
+## Exact separated odd-trace contraction — 2026-12-04 — no score change
+
+- The [native exterior outer-product algorithm](../algorithms/f4_native_checkpoint_20261204/hessian/split_trace/README.md) evaluates two odd jets in distinct trace factors, with any number of even spectators. Its termwise integer proof preserves every Taylor division, sign and native colour coefficient.
+- Four complete matrices supply **389376** exact entry comparisons: two against frozen full matrices and two against freshly reconstructed complete row implementations. All **256** original literal scalar checks and **24** fresh independent review checks pass. The deliberate restart completes at **68.492448787 CPU seconds**, **46444544 bytes peak RSS**.
+- Measured contraction phases are retained as implementation controls only. No complete production speed ratio, invariant-basis completeness or score gate is claimed. The score remains **57/100**.
+
+## Complete native F4 exterior-matrix checkpoint — 2026-12-04 — no score change
+
+- The [two-second-jet recipe oracle](../algorithms/f4_native_checkpoint_20261204/hessian/README.md) retains all six Taylor pairs and all 52 native colour coordinates in each odd input. Four complete `312*312` matrices contain **389376** coefficients; all agree with the separate row implementation. The complete native actions contain **1248** coefficients.
+- All **256** literal exterior-entry checks, **336** literal action checks, **8** generic contractions and **2** exact nilpotence controls pass. Independent review authenticates every stored block and adds **32** fresh literal scalar comparisons. The checkpoint interrupt/resume and corruption-rejection controls pass. Producer CPU time is **187.208277631 seconds** and peak RSS is **175562752 bytes**.
+- A reporting erratum preserves the frozen executed source: the distinct off-diagonal skew pairs number `312*311/2=48516`, with312 diagonal entries. The producer actually checked all `97344` ordered entries, so its old incorrect count label omits no coefficient or mathematical check. Independent verification reports the correct count.
+- The termwise native proof and four implementation controls certify supplied recipes. They do not establish completeness of the9103 predecessor recipes, the full invariant frame or the `10007 -> 3720 -> 704` obstruction problem. No gate changes and the score remains **57/100**.
+
+## Bounded F4 source/action checkpoint — 2026-12-04 — no score change
+
+- The [complete third-jet recipe oracle](../algorithms/f4_native_checkpoint_20261204/README.md) returns all `4*52=208` independent source coefficients and all `6*52=312` native classical-action coefficients, preserving the original 26-dimensional defining realization and Taylor signs.
+- A deliberately interrupted/resumed construction and a fresh independent replay agree on all **4160** coefficients. All **632** independent scalar coordinate comparisons, **16** generic comparisons and **8** nilpotence controls pass. Both modified-checkpoint rejection tests pass. Peak RSS is **46059520 bytes** for the producer and **46534656 bytes** for the fresh reviewer.
+- The independent proof/review checks cyclic opening, all six third-jet differential terms and exact polynomial nilpotence. This certifies the operation for supplied recipes, not a complete invariant basis or an injective full source frame. The full `10007 -> 3720 -> 704` F4 construction and unchanged L-C04 remain open.
+- The resumed independent G01/G02 audit preserves the already accepted **57/100**. No new gate, performance claim or Pro-budget discovery is credited. Intermediate commits and the [continuation record](unified/continuations/2026-12-04-score65-checkpoint.json) preserve progress without waiting for the requested65.
+
+## Registered spectral calibration — 2026-12-04 — 57/100
+
+- Sole new award: **L-G02 (+1)** under the unchanged rubric. Current score **45 + 12 = 57**, **29/67** gates met. All weights, source tests, dependencies and ceilings are unchanged. Requested target65 remains open.
+- Science and independent review were published at [d33c2a6](https://github.com/lbotao399-stack/quantum-lifts-results/commit/d33c2a61c216dff0e78dd19babb09f831da67356) before this ledger update. Registration remains `d3ebe5f92d9f894bef66c04be552cb4787c9cba7`; no seed, threshold or window changed.
+- All **256** spectra, **32768** intervals and **32256** ratios are included. The original **1/128** false positive and **0/128** misses pass both exact binomial tests. Independent integer arithmetic checks **262144** residual/orthogonality entries and **254** coupling edges; the complete physical benchmark is `det(C-xG)=309657600(x-40)(x-112)`.
+- No physical-chaos, new primitive, positive d2/d4 or performance claim is added. The same science commit prospectively registers the complete Sp4 incoming identity-image calculation; it earns zero until its own scientific obligations are decided, and no separate score gate is pre-awarded.
+
+## Intrinsic physical diagnostic — 2026-12-04 — 56/100
+
+- Accepted unchanged **L-G01 (+1)**. The sole score is **55+1=56**, with **28/67** gates and11 post-merger scientific points. Weights, dependencies, all90 source tests and the immutable policy are unchanged.
+- [Scientific packet and independent review](https://github.com/lbotao399-stack/quantum-lifts-results/commit/1da5e01ef388ce83d764e129f1f2ace0d72a8568) define the observable directly by separated protected scalar insertions on complete exact physical Q-cohomology. Ward descent precedes the radial metric; all mixing and native normalization are retained.
+- The independent physical Wick and radial/tensor controls agree on `G=[[46080,1920],[1920,6800]]` and `G_product=[[5160960,215040],[215040,277760]]`, with exact eigenvalues40,112. All720 pairings and36 flavour entries are checked. No target spectrum or statistical result is inferred.
+- Supporting reconstruction independently proves the universal Sp4 incoming source is acyclic: `9521-3767-5754=0`. Its finite-colour identity obligation remains open at this checkpoint. The F4 recovery preserves all312 colour coefficients, passes368 independent coordinate checks and16 source/action comparisons, reproduces after interruption, and rejects a corrupt checkpoint. These supporting calculations earn zero new points.
+
 ## New primitive Sp4 seed — 2026-12-04 — 55/100
 
 - Accepted **F-C04 (+1)** under all unchanged conditions. The sole score is **54 + 1 = 55**, with **27/67** gates met and **10** post-merger scientific points. Exact track arithmetic: **13 + 11 + 10 + 9 + 10 + 2 + 0 = 55**. The requested target is reached.
@@ -105,3 +231,18 @@ An evidence-only update under unchanged tests keeps the rubric version and recor
 
 A change to a weight, completion test, coverage universe or scientific question increments the rubric version. Preserve the previous JSON documents under `history/<version>/`, explain the reason, and show both old and new scoring on the same evidence. A withdrawn certificate reopens its gate unless another complete independent certificate still passes it. Do not edit the historical assessment to imply that a later correction was known earlier.
 
+
+
+## 2026-12-05 — Core fortuitous-discovery algorithms, score unchanged at 57
+
+Published verified results incrementally under the user's standing GitHub authorization, then integrated them with the concurrent native F4 continuation. The immutable unified rubric, all 90 source tests and the current 57/100 score are unchanged. The requested 65-point target remains unmet.
+
+- Character screening: [the initial complete Sp window](../algorithms/discovery_character_20261205/README.md) and [three-family extension](../algorithms/discovery_character_families_20261205/README.md) prove exact fortuity exclusions before trace enumeration. The latter independently reconstructs all 2746 dimension maps and all 1172 quotient bounds.
+- Sparse rank: [five complete native maps](../algorithms/discovery_core_20261205/README.md) receive exact rational rank certificates from primitive integer elimination, with no stable-acyclicity assumption. Separate 241-case modular and 181-case Fraction reviews pass. All 20 paired timing runs are retained. Sp4 map-stage median total CPU is 134.275767 s versus 29.047567 s, including decoding and independent certificate verification; this is not a tenfold whole-discovery award.
+- Generic quotient: [four preregistered charge-driven Sp tasks](../algorithms/discovery_quotient_20261205/README.md) construct complete fortuitous quotients 0, 1, 0, 0. All 36,267,899 complete native frame coordinates, 9819 literal derivative rows and 2,854,551 bounded-CRT zero coordinates pass independent replay. Complete overlapping complexes have exact-sequence dimensions 0,1,16,29,14,0; ordinary finite cohomology is not confused with fortuity.
+- The initial empty-kernel failure, corrected fresh run, original and guarded source snapshots, distinct-CRT controls, unsupported inputs and process-group timeout test are retained. No archived candidate, rank, relation, frame or dual was a fresh constructor input.
+- The [integer trace experiment](../algorithms/discovery_trace_20261205/README.md) reproduces all eight existing Sp3 mathematical outputs exactly. Its actual memory increase and uncompleted Sp4 integrated validation are explicit; no performance gate is awarded.
+- Publication checkpoints: `f0c5842db443ad7416b45cb1ffdc09b0683961a1`, `229f677a6b4783fef9bdd286e9b98abda1c3813a`, `7ecf892084c40ecaac0c54f9cfc4b15c558903b8`, `386a781fa4a4da66ab5174ca542072b96ff31a29`, `e32aacae12b7dc7ccad0be87a8cf73e962debf21`.
+- Every one of the 213 published artifact files was authenticated by matching the complete remote tree's Git blob ID to the independently computed ID of the reviewed local bytes. The active score calculator and all six corruption controls pass.
+
+See [the persistent continuation record](unified/continuations/2026-12-05-discovery-core.json) for the exact remaining gate obligations.

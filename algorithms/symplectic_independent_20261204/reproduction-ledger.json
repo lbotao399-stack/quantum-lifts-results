@@ -1,0 +1,69 @@
+{
+  "schema": "independent-symplectic-reproduction-ledger-v1",
+  "date": "2026-12-04",
+  "attempts": [
+    {
+      "case": "Sp4 complete compressed quotient, first independent attempt",
+      "verifier_sha256": "d25f7dca4f43065bbe1211ef443549b7a119b75f8fbf866dc7beaf634064d375",
+      "exit_code": 137,
+      "passed": false,
+      "failure_class": "resource/process termination",
+      "reported_kill_reason": null,
+      "last_completed_phase": "complete_stable_ranks",
+      "last_phase_elapsed_seconds": 170.69763817399962,
+      "completed_checks": {
+        "complete_formal_basis_dimensions": [
+          11419,
+          11627,
+          5699
+        ],
+        "complete_finite_character_dimensions": [
+          11352,
+          11439,
+          5516
+        ],
+        "independently_rebuilt_differential_rows": [
+          11419,
+          11627
+        ],
+        "stable_incoming_rank": 6940,
+        "stable_outgoing_rank": 4687
+      },
+      "finite_quotient_conclusion": null,
+      "response": "Intern repeated decoded trace coordinates, release raw JSON and algebra caches, retain verified stored differential rows, release unneeded formal degrees, stream source-image detector checks, and save the independently verified formal stage."
+    },
+    {
+      "case": "Sp4 complete compressed quotient, interned-coordinate attempt",
+      "verifier_sha256": "09173a30919f68ca9ea17a9a48b353455324d4c4451eff142597915b158ded70",
+      "source_snapshot": "source_snapshots/verify_compressed_augmented.py",
+      "exit_code": 137,
+      "passed": false,
+      "failure_class": "resource/process termination",
+      "reported_kill_reason": null,
+      "last_completed_phase": "Exact projection 151 reported; no final intersection or quotient receipt",
+      "last_reported_projection": 151,
+      "last_reported_elapsed_seconds": 156.6662913680002,
+      "complete_formal_checkpoint": "results/sp4-formal-completed-augmented.json",
+      "finite_quotient_conclusion": null,
+      "response": "Use independently verified outgoing pivot-coordinate injectivity and exact residual pivot zeros to prove a direct-sum rank, avoiding the dense augmented matrix.",
+      "termination_phase": "Not reported by the execution service; dense augmented-rank path was the remaining expensive operation."
+    },
+    {
+      "case": "Sp4 complete compressed quotient, pivot-coordinate direct-sum proof",
+      "verifier_sha256": "65623c4f473e0175a99a4d12ccc3ee25fcaebfbae974b66a024eed673613c7d0",
+      "exit_code": 0,
+      "passed": true,
+      "receipt": "results/sp4-complete-quotient.json",
+      "complete_formal_stage_reused": "results/sp4-formal-completed-augmented.json",
+      "complete_intersection_dimension": 122,
+      "complete_identity_image_rank": 121,
+      "complete_finite_cohomology_dimension": 1,
+      "all_kernel_rows": 122,
+      "all_homogeneous_identity_rows": 188,
+      "wall_seconds": 197.044584,
+      "cpu_seconds": 196.754751,
+      "peak_rss_kib": 774900
+    }
+  ],
+  "timing_scope": "The failed attempt is retained. No timing speedup or score is inferred from verifier runs."
+}

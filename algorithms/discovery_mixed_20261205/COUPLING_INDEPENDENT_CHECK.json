@@ -1,0 +1,57 @@
+{
+  "checker_sha256": "0785cedec1aaec07a025f029bf794d6a663642e4eaa8467c7b03bce52f2420bd",
+  "coupling_report_sha256": "7d71b15d1a17f71720b2b71f2e0020ea816178904cf5eb450b95fd0b602db752",
+  "method": "Separate literal Q0 applied to whole source combinations; independent component FLINT rational ranks",
+  "passed": true,
+  "records": [
+    {
+      "formal_complex_sha256": "7c26082129f4ce3a9bb577d81d58d75a124784b2935ed943d62b3ff5c5b75634",
+      "intersection": 24,
+      "joint_rank": 59,
+      "literal_source_witnesses": [
+        [
+          [
+            61,
+            1
+          ],
+          [
+            62,
+            -1
+          ],
+          [
+            187,
+            -1
+          ]
+        ]
+      ],
+      "separate_ranks": [
+        59,
+        24
+      ],
+      "task": "sp3-w2-2-3-1-0-y7"
+    },
+    {
+      "formal_complex_sha256": "352d2ea6a62b3c2a6a3a80686b9445e5be1a7459d5f15d587a53d854f2f06c58",
+      "intersection": 34,
+      "joint_rank": 61,
+      "literal_source_witnesses": [
+        [
+          [
+            14,
+            1
+          ],
+          [
+            129,
+            -3
+          ]
+        ]
+      ],
+      "separate_ranks": [
+        59,
+        36
+      ],
+      "task": "sp3-w2-2-2-2-0-y7"
+    }
+  ],
+  "wall_ns": 304067980
+}

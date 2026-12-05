@@ -1,0 +1,26 @@
+{
+  "schema": "Sp4-recovery-attempt-v1",
+  "status": "superseded_by_concurrently_published_complete_rank195_candidate",
+  "date": "2026-12-05",
+  "base_commit": "c77b13c9a11dac62ff7ec8ea9d54711a569a1e82",
+  "registration_commit": "5e2d84562218f0aed5ab65b06e5d2099dfd0fd7c",
+  "actual_lower_bound": 194,
+  "prime": 1000003,
+  "minor_determinant": 367144,
+  "original_goal": 196,
+  "goal_achieved": false,
+  "independent_full_replay": false,
+  "source_checkpoint_sha256": "bc18826017af248e6c2251ff3ad0e2340c9309cb9a6fcc5869c167b4edbd57c3",
+  "compressed_checkpoint_sha256": "7b7a9ede01ae0a65825c7716ae3b189b31ceeac4ba3efb2e3b7ec446600e49df",
+  "runs": [
+    {
+      "cpu_ns": 502001826908,
+      "peak_rss_kib": 493892,
+      "rank_at_end": 194,
+      "wall_ns": 504010436307
+    }
+  ],
+  "recovery_reason": "The originally uncommitted rank195 data were published during this run at 0d2d6f200b3770e6fdf99155acb521e09a3cda25. Switch to their independent replay; do not silently discard this rank-194 attempt.",
+  "new_constraint": "The independently verified rank-116 boundary rank implies the combined identity rank is at most 311-116=195. The original rank-196 search goal is now mathematically impossible.",
+  "score_points": 0
+}

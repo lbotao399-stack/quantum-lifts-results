@@ -1,0 +1,29 @@
+{
+  "schema": "Sp4-independent-cached-suffix-plan-v1",
+  "date": "2026-12-05",
+  "fixed_source": "algorithms/sp4_quantum_checkpoint_20261204/extended-rank.json",
+  "source_sha256": "ab8de404a3630dd73018ce59cc57d170f1fa78cd34b5f5e11325bd1699b68938",
+  "unchanged_reference_prefix_indices": [
+    0,
+    32
+  ],
+  "cached_suffix_indices": [
+    32,
+    195
+  ],
+  "total_rows": 195,
+  "complete_Q0_functionals_per_row": 384,
+  "literal_Cartan_functionals_per_row": 16,
+  "native_cached_sha256": "327ee0bd2d1770503b858ef59f13e190f8ce89d6a89f587975e1798698530060",
+  "suffix_verifier_sha256": "b4725f1ded45d722c96d709f4660ff965ff116475ce3853e3b419a10b073022c",
+  "arithmetic_control_sha256": "1231a8bd0ba517026056f04ee1846821049691af3f13ed8753066bec23b79f2d",
+  "independent_operations": "Native tuples, unchanged literal single-trace canonicalization, exact graded trace sorting, cached full-word flavour actions, literal native Taylor splitting, independent945 crossing-sign Pfaffian expansion, unchanged12-signed-colour dictionary exterior Cartan evaluation. No packed production arithmetic.",
+  "execution": {
+    "worker_processes": 1,
+    "hard_CPU_seconds": 600,
+    "soft_CPU_seconds_per_stage": 500,
+    "address_space_bytes": 3221225472,
+    "selected_CPU": 7
+  },
+  "scope": "Independent verification acceleration only. No performance benchmark, score gate or changed scientific task."
+}

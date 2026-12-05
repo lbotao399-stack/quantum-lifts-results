@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/2fea0a6406f5/quantum-lifts-results/algorithms/sp4_incoming_20261204/relations.py", line 234, in <module>
+    (generate if args.action == 'generate' else differential)(args.work, args.length, args.soft_cpu)
+  File "/workspace/scratch/2fea0a6406f5/quantum-lifts-results/algorithms/sp4_incoming_20261204/relations.py", line 192, in differential
+    rows = [{native.decoded(word): int(coefficient) for word, coefficient in row}
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/2fea0a6406f5/quantum-lifts-results/algorithms/native_solver_20261204/sp3_native.py", line 47, in decoded
+    return tuple(tuple((a, b, tuple(theta)) for a, b, theta in trace)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/2fea0a6406f5/quantum-lifts-results/algorithms/native_solver_20261204/sp3_native.py", line 47, in <genexpr>
+    return tuple(tuple((a, b, tuple(theta)) for a, b, theta in trace)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/2fea0a6406f5/quantum-lifts-results/algorithms/native_solver_20261204/sp3_native.py", line 47, in <genexpr>
+    return tuple(tuple((a, b, tuple(theta)) for a, b, theta in trace)
+                                                ^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)

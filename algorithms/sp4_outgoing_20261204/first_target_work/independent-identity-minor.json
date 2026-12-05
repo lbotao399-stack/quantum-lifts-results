@@ -1,0 +1,29 @@
+{
+  "all_portable_polynomial_coefficients_authenticated": true,
+  "checker_sha256": "fcb11d9fb63a42abc9e181152ee844ec2af812f418a284c4b326ccea5c10e455",
+  "checkpoint_sha256": "1e45cd047dd52d3128311cb6b40fb7a4628501919b834e5a27626f725f1cb1f0",
+  "coefficient_replay_code_sha256": "8d870194c1c417753bd48fdd603c672f0af237801d889936484301e0e882d009",
+  "coefficient_replay_sha256": "71e2aff6bec859d070a8ffadf1ef2b0c65e6ad2fa9d925eaad8c449082072e97",
+  "complete": true,
+  "cpu_seconds": 39.230856761,
+  "determinant_method": "Separate standard-library modular Gaussian elimination",
+  "finite_cohomology_claim": false,
+  "image_rank_lower_bound": 58,
+  "independently_replayed_image_rows": 58,
+  "independently_replayed_source_rows": 58,
+  "max_rss_kib": 457988,
+  "minor_determinant": 363477,
+  "portable_certificate_sha256": "3bb93b50596611fd23b350981ecbce7e47e4a39be5073193574797b23a8b78a9",
+  "prime": 1000003,
+  "production_pins": {
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/primitive_search_continuation_20261204/project_parent_highest_weight.py": "8ec2b308f8ab5a0bc02514a2f97edc358d8f723869f2602edadadf05d5f8a8ac",
+    "algorithms/sp4_incoming_20261204/integer_projector.py": "411461a089cc9747f54a31545d14a1a719db4a432dbb2c0096701561a154532d",
+    "algorithms/sp4_outgoing_20261204/first_target_identities.py": "db6570e5f3ac96a37802aee9af0ae8deec086f6d595af33934fee0f8254ef3b2",
+    "algorithms/symplectic_relations_20261204/pfaffian.py": "99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb"
+  },
+  "schema": "independent-sp4-first-achieved-identity-image-rank-v1",
+  "terminal_identity_dimension": 63,
+  "terminal_surjectivity_claim": false
+}

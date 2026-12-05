@@ -1,0 +1,15 @@
+{
+  "schema": "mixed-discovery-proof-clarification-v1",
+  "date": "2026-12-05",
+  "registration_commit": "e3624bf25419cba5b96a8ada305ac5ca98da3c99",
+  "registration_sha256": "ca2b941f9bc0a6ef2005f66c551bbdbfcf7272819d089e0a96e015d4d7c4bd4b",
+  "task_window_unchanged": true,
+  "clarification": "The optional zero-only shortcut in the registration is an alternative certificate path. It does not require explicit rational identity reconstruction when its rigorously justified upper bound is zero.",
+  "proof_requirements_clarified": [
+    "Complete finite source identity space justified in characteristic zero through independently counted character dimensions and a saturating native frame. The full rational constructor reconstructs and certifies every identity; the zero-only shortcut may instead certify its modular image-rank lower bound via reduction of the complete integral frame kernel at a prime where the selected maximal minor is a unit.",
+    "Rational stable-image rank has exact upper and lower certificates. Modular ranks are used only as proved lower bounds, including in the zero-only upper-bound test; a nonzero outcome requires the full exact quotient certificate.",
+    "Nonzero results supply generated finite-closed representatives and detector pairings proving the matching complete quotient dimension. Zero results supply a complete proved zero upper bound."
+  ],
+  "before_target_computation": true,
+  "score_claim": 0
+}

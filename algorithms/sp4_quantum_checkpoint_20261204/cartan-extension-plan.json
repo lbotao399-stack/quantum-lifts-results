@@ -1,0 +1,45 @@
+{
+  "schema": "sp4-extended-Cartan-plan-v1",
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "reason": "The unchanged four-point experiment reached combined rank188 with image-feature rank184; this records a separate extension of the lower-bound functionals, without asserting exactness of either partial rank.",
+  "prime": 1000003,
+  "goal": 196,
+  "Cartan_positive_colours": 6,
+  "Cartan_points": 16,
+  "Cartan_point_seeds": [
+    202612046600,
+    202612046601,
+    202612046602,
+    202612046603,
+    202612046604,
+    202612046605,
+    202612046606,
+    202612046607,
+    202612046608,
+    202612046609,
+    202612046610,
+    202612046611,
+    202612046612,
+    202612046613,
+    202612046614,
+    202612046615
+  ],
+  "extra_recipe_seed": 202612046699,
+  "code_sha256": "e36d21c90c5844b5cfaaa8e4999b0f214f80e2cc23a5a9de42f37852b1b447e7",
+  "dependencies": {
+    "packed_rank.py": "37a3229c1d99f91faf870a0713930646171e5b486a93b6164b403df4b679e594",
+    "verify_augmented_rank.py": "63ed2ca546c00c671cf8f7bde123f7a9e0ae88ef519673a6f8dbf183d90b5609",
+    "verify_packed_ranks.py": "8c4000b1c4c58fde3ccaf403dbcc2f9035efc9814ed06085e212cde7e6bd091b",
+    "relations.py": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a",
+    "PACKED_RANK_PROOF.md": "3e8945c0486577c7b540ba979d9a97538417d9e6bc25e878a7050545ac63e117"
+  },
+  "input_checkpoints": {
+    "packed-rank-Y12.json": "8bbbe2dc832232d91d70b25b8ea4fa23baa274111ffcfa834d913465aab05c79",
+    "pfaffian-identities-Y12-checkpoint.pkl.gz": "15c8f130b78ee51f22fa608d23eac029c929581b71cfe93a266de781c3630804"
+  },
+  "proof": "Every added Cartan functional kills all universal Q0 boundaries. Nonzero combined minors are rational lower bounds only; kernel dimension is still bounded by311 minus the certified rank. The inherited independent rank115 boundary certificate supplies the same upper bound.",
+  "score_claim": 0,
+  "original_four_point_trial_retained": true,
+  "new_discovery_or_performance_trial": false
+}

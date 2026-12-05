@@ -1,0 +1,96 @@
+{
+  "checker_sha256": "35ed57ad1e43c5a62c661bc10887d859cfa39cb89ca752b350c3b5a1135775ea",
+  "constructor_sha256": "a4345a3499bed98df33c3f3bc59f833ab6ae00ec489ff1a79c3ee3067b829ace",
+  "exact_zero_checks": [
+    {
+      "finite_dimensions": {
+        "0": {
+          "0": 1
+        },
+        "1": {}
+      },
+      "length": 0,
+      "name": "unit-zero-fortuity",
+      "review_sha256": "5419647e18a56e42c27b81f90b226dedcfaca6523b79a6beb0a10c331e808e7f",
+      "weight": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "finite_dimensions": {
+        "2": {
+          "0": 1
+        },
+        "3": {}
+      },
+      "length": 2,
+      "name": "stable-trace-square",
+      "review_sha256": "d3184fa1a738f721072daf5669bff35aeda0e53a8c3ba2de5a580e8ecfadc7d6",
+      "weight": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    }
+  ],
+  "ordinary_cohomology_claim": null,
+  "passed": true,
+  "schema": "independent-quotient-boundary-review-v1",
+  "score_claim": null,
+  "unsupported_domain_rejections": [
+    {
+      "length": 2,
+      "rank": 2,
+      "reason": "This public discovery domain starts at Sp(3)",
+      "weight": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "length": 2,
+      "rank": 3,
+      "reason": "Mixed-flavour coupled fermion degrees are explicitly unsupported",
+      "weight": [
+        0,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "length": 2,
+      "rank": 3,
+      "reason": "Nonnegative native dominant dotted charges required",
+      "weight": [
+        0,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "length": 3,
+      "rank": 3,
+      "reason": "Length outside the complete native charge window",
+      "weight": [
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    }
+  ]
+}

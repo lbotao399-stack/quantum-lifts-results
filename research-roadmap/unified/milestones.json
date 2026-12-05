@@ -1778,12 +1778,12 @@
     {
       "title": "A permitted physical chaos diagnostic is defined",
       "scope": "A complete genuine non-Abelian one-sixteenth-BPS state block at fixed charges.",
-      "status": "open",
+      "status": "met",
       "evidence": [
-        "chaos_paper",
-        "fortuity"
+        "physical_diagnostic_20261204",
+        "physical_diagnostic_review_20261204"
       ],
-      "next_action": "Derive an admissible correlator-based diagnostic; if its assumptions fail, expose the obstruction and revise the question explicitly.",
+      "next_action": "Calibrate the frozen statistical and numerical controls under L-G02, then construct the complete exact physical target blocks before any spectrum claim.",
       "id": "L-G01",
       "track": "G",
       "points": 1,
@@ -1794,18 +1794,41 @@
         "F-D01",
         "F-D02"
       ],
-      "receipts": [],
-      "assessment": "No public observable specification was found. The degenerate BPS Hamiltonian and an arbitrary coefficient matrix do not supply it."
+      "receipts": [
+        {
+          "command": "python -B algorithms/physical_diagnostic_20261204/check_half_bps.py --out NEW_REPLAY.json",
+          "path": "algorithms/physical_diagnostic_20261204/half-bps-control.json",
+          "commit": "1da5e01ef388ce83d764e129f1f2ace0d72a8568",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/physical_diagnostic_20261204/check_radial_algebra.py --out NEW_REPLAY.json",
+          "path": "algorithms/physical_diagnostic_20261204/radial-algebra-control.json",
+          "commit": "1da5e01ef388ce83d764e129f1f2ace0d72a8568",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/physical_diagnostic_20261204/check_flavour.py --out NEW_REPLAY.json",
+          "path": "algorithms/physical_diagnostic_20261204/flavour-control.json",
+          "commit": "1da5e01ef388ce83d764e129f1f2ace0d72a8568",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md"
+        }
+      ],
+      "assessment": "The intrinsic physical product-amplitude endomorphism satisfies all unchanged definition conditions: exact separated Ward descent, full physical mixing, charge preservation, Hermiticity, fixed normalization, physical simplicity and prospectively registered hypotheses. Independent Wick and radial/tensor controls agree exactly. No exact target dimension or target spectrum is inferred from the69-state leading block.",
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "The chaos-analysis pipeline passes matched controls",
       "scope": "Exactly specified structured and random reference models, plus a protected physical benchmark.",
-      "status": "open",
+      "status": "met",
       "evidence": [
-        "chaos_paper",
-        "conventions"
+        "chaos_calibration_20261204",
+        "chaos_calibration_review_20261204"
       ],
-      "next_action": "Freeze reference ensembles, test windows and numerical error bounds before analyzing the target dataset.",
+      "next_action": "Construct the complete physical survivor blocks and both registered probes required by L-G03; retain its full renormalization and mixing requirements.",
       "id": "L-G02",
       "track": "G",
       "points": 1,
@@ -1815,8 +1838,24 @@
       "dependencies": [
         "L-G01"
       ],
-      "receipts": [],
-      "assessment": "Classical charge infrastructure exists, but no physical chaos calibration pipeline is public."
+      "receipts": [
+        {
+          "command": "python -B algorithms/chaos_calibration_20261204/run.py --registration-sha d3ebe5f92d9f894bef66c04be552cb4787c9cba7 --out NEW_CALIBRATION",
+          "path": "algorithms/chaos_calibration_20261204/results-complete.tar.gz",
+          "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+        },
+        {
+          "command": "python -B algorithms/chaos_calibration_20261204/exact_residual_audit.py NEW_CALIBRATION/RESULTS.json --out NEW_EXACT_AUDIT.json",
+          "path": "algorithms/chaos_calibration_20261204/exact-residual-audit.json",
+          "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+        }
+      ],
+      "assessment": "Unchanged registered128-by128 controls pass with1/128 false positives and0/128 misses. All256 spectra, full numerical intervals, antiunitary/unitary control, null and exact basis-change checks, physical two-state mixing and separate exact arithmetic review are complete. This is pipeline calibration, not a physical chaos result.",
+      "accepted_date": "2026-12-04"
     },
     {
       "title": "Two physical probes are fully computed on usable survivor blocks",

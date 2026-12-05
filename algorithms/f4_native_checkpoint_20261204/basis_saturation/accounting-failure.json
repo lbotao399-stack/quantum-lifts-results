@@ -1,0 +1,22 @@
+{
+  "builtin_sum_CPU_seconds": 1512.938216059,
+  "builtin_sum_binary64_hex": "0x1.7a3c0bbb5e7f3p+10",
+  "conservative_validation_CPU_charge_seconds": 600,
+  "corrected_checker_sha256": "6c3c4ca2340ba92fdf441a5f2b9b6b9ee780d854837bd0dbadad722023fe59bf",
+  "exact_left_associated_CPU_seconds": 1512.9382160589998,
+  "frozen_checkpoint_sha256": "f2a54b08bb8a256ce146e237c602c66f3fff75dbc25e97cce5107bc07a531a0f",
+  "known_hard_CPU_bound_seconds": 600,
+  "left_associated_binary64_hex": "0x1.7a3c0bbb5e7f2p+10",
+  "measured_actual_CPU_seconds": null,
+  "observed_exit_code": 1,
+  "observed_failure": "Exact cumulative CPU equality at original verify.py line171; all preceding mathematical assertions were traversed.",
+  "original_checker_sha256": "3e26b6f55972dece05630652d6d4a035966aad50251479e019312d7878b73ada",
+  "producer_binary64_hex": "0x1.7a3c0bbb5e7f2p+10",
+  "producer_total_CPU_seconds": 1512.9382160589998,
+  "schema": "f4-terminal-checker-accounting-erratum-v1",
+  "scope": "Only floating timestamp aggregation; no native coefficient, rank condition, scientific acceptance test, resource ceiling, or tolerance is changed.",
+  "sum_difference_exact_rational_seconds": [
+    1,
+    4398046511104
+  ]
+}

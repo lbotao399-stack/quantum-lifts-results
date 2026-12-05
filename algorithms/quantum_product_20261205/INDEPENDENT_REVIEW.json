@@ -1,0 +1,166 @@
+{
+  "authenticated_packet_files": {
+    "PROOF.md": "da18f2da3b3f544684bc30e4c476b54e58ce64a8698c2f3b8afa3a2f4d1e8c41",
+    "README.md": "fca4217898228f3b48f8d371c5e60d0bec67be392ed0e097a2bdab39ffe4eaee",
+    "REGISTER.json": "6fab2ffafa377a916d7226d669bead668c108a244cb344dc02a9cb91fec41e95",
+    "RESULT.json": "2cd48bf7d04133fd638675f05e994227020ab263ee2544dfd31a9a7d662ee2b0",
+    "execution.log": "65f4bdd3c958ac157641505bd7e217b7befcbb2eb426ad36d10af2a5dc310fda",
+    "verify_mixing.py": "0b23f95b5ad8b6901e774c869312ad80756c922f50f29d83263d38485794bfc5"
+  },
+  "claim_scope": "Formal native class under the existing adopted hypotheses, with raw canonical free physical Wick norm. No interacting physically protected/harmonic class or fixed-MS product-conversion coefficient is certified.",
+  "method": "Expand every full-colour occupation monomial from the five literal Gram terms, and every fermion exterior-power coefficient by bitmask multiplication; compare all complete Cartan terms independently.",
+  "passed": true,
+  "producer_functions_imported": false,
+  "resources": {
+    "CPU_ns": 2698367565,
+    "peak_RSS_bytes": 45953024,
+    "wall_ns": 2700886753
+  },
+  "rows": [
+    {
+      "N": 7,
+      "charges": {
+        "E": 12,
+        "J_L": 0,
+        "J_R": 0,
+        "R": [
+          4,
+          4,
+          4
+        ],
+        "j": 24
+      },
+      "complete_Cartan_terms_matched": 63,
+      "fermion_coefficients": [
+        2
+      ],
+      "fermion_norm": 840,
+      "fermion_occupation_terms": 210,
+      "fermion_polynomial_sha256": "373c6c9619e9f1a9c0ff8ae3d265a6513d20708ed200e201a07439e1129b29e3",
+      "full_raw_free_norm": 160876800,
+      "original_S_power_Cartan_zero": true,
+      "p": 4,
+      "scalar_norm": 191520,
+      "selected_Cartan_coefficient": -64
+    },
+    {
+      "N": 8,
+      "charges": {
+        "E": 15,
+        "J_L": 0,
+        "J_R": 0,
+        "R": [
+          5,
+          5,
+          5
+        ],
+        "j": 30
+      },
+      "complete_Cartan_terms_matched": 336,
+      "fermion_coefficients": [
+        6
+      ],
+      "fermion_norm": 117936,
+      "fermion_occupation_terms": 3276,
+      "fermion_polynomial_sha256": "00a607b0fc033ae694a37e6f503893b69b2513df45d4efb4175296a362e56d0d",
+      "full_raw_free_norm": 55635600384,
+      "original_S_power_Cartan_zero": true,
+      "p": 5,
+      "scalar_norm": 471744,
+      "selected_Cartan_coefficient": 384
+    },
+    {
+      "N": 9,
+      "charges": {
+        "E": 15,
+        "J_L": 0,
+        "J_R": 0,
+        "R": [
+          5,
+          5,
+          5
+        ],
+        "j": 30
+      },
+      "complete_Cartan_terms_matched": 336,
+      "fermion_coefficients": [
+        6
+      ],
+      "fermion_norm": 257040,
+      "fermion_occupation_terms": 7140,
+      "fermion_polynomial_sha256": "84b03c07c99b28c2bfc0ff30a809c0288081e533dedc7711eb04f6371dbf25b8",
+      "full_raw_free_norm": 264278246400,
+      "original_S_power_Cartan_zero": true,
+      "p": 5,
+      "scalar_norm": 1028160,
+      "selected_Cartan_coefficient": 384
+    },
+    {
+      "N": 9,
+      "charges": {
+        "E": 18,
+        "J_L": 0,
+        "J_R": 0,
+        "R": [
+          6,
+          6,
+          6
+        ],
+        "j": 36
+      },
+      "complete_Cartan_terms_matched": 84,
+      "fermion_coefficients": [
+        24
+      ],
+      "fermion_norm": 33929280,
+      "fermion_occupation_terms": 58905,
+      "fermion_polynomial_sha256": "422bc5a0f854ceb4ff8a71735700afc2bd3e9e9b7ba9cc6e2a8f9959536833d2",
+      "full_raw_free_norm": 34884728524800,
+      "original_S_power_Cartan_zero": true,
+      "p": 6,
+      "scalar_norm": 1028160,
+      "selected_Cartan_coefficient": -3072
+    }
+  ],
+  "scalar_full_colour_polynomials": {
+    "21": {
+      "collected_monomials": 27930,
+      "expanded_colour_triples_per_Gram_term": 9261,
+      "explicit_Gram_terms": 5,
+      "norm": 191520,
+      "occupation_factorial_contributions": {
+        "1": 31920,
+        "2": 95760,
+        "8": 63840
+      },
+      "occupation_polynomial_sha256": "fbb1b604031154934ce00a217d80e7709b33d570ca2497748aa953f414fc8d93"
+    },
+    "28": {
+      "collected_monomials": 68796,
+      "expanded_colour_triples_per_Gram_term": 21952,
+      "explicit_Gram_terms": 5,
+      "norm": 471744,
+      "occupation_factorial_contributions": {
+        "1": 78624,
+        "2": 235872,
+        "8": 157248
+      },
+      "occupation_polynomial_sha256": "1ead5e0d56e33cb4fba6a7d724a5782bedd25d5c4306707259025727676ddc1f"
+    },
+    "36": {
+      "collected_monomials": 149940,
+      "expanded_colour_triples_per_Gram_term": 46656,
+      "explicit_Gram_terms": 5,
+      "norm": 1028160,
+      "occupation_factorial_contributions": {
+        "1": 171360,
+        "2": 514080,
+        "8": 342720
+      },
+      "occupation_polynomial_sha256": "4b7f8833f9c1180b46e3d4730146adf592a552d833b5d8aba3a5619154b2bbe4"
+    }
+  },
+  "schema": "independent-full-colour-physical-product-mixing-review-v1",
+  "score_change": 0,
+  "source_sha256": "2b25947c2d2e3d12a5b06223d324951230afb250b5f09423befef84ebba1af4d"
+}
