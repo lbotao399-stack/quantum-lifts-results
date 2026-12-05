@@ -82,6 +82,7 @@ def minimal(pair_word, cutoff):
 
 
 def reconstruct(rank, recipe, cutoff):
+    assert rank >= 3 and cutoff >= 0
     kind = recipe['kind']
     if kind == 'port-pfaffian':
         letters = tuple(map(independent.letter, recipe['content']))
@@ -121,6 +122,7 @@ def reconstruct(rank, recipe, cutoff):
         assert literal.odd(placeholder) == sum(map(literal.odd, ordered)) % 2
         assert not any(x in placeholders for x in ordered)
         if kind == 'cubic-pfaffian':
+            assert len(ordered) == 3
             reversal = (-1) ** sum(literal.odd(a) * literal.odd(b)
                                   for i, a in enumerate(ordered) for b in ordered[i + 1:])
             replacements = ((ordered, 1), (ordered[::-1], reversal))
@@ -131,7 +133,7 @@ def reconstruct(rank, recipe, cutoff):
 
 
 def read_identities(path, checks):
-    path = Path(path)
+    path = Path(path).resolve()
     receipt, packet_path = load(path / 'receipt.json'), path / 'identity_packet.json.gz'
     assert receipt['complete'] and receipt['projection_only']
     assert sha(packet_path) == receipt['packet_sha256']
@@ -228,6 +230,7 @@ def selected_exact(packet, lifts, selected):
 
 def main(args):
     started, cpu = time.monotonic_ns(), time.process_time_ns()
+    args.quotient = args.quotient.resolve()
     resource.setrlimit(resource.RLIMIT_CPU, (args.cpu_seconds, args.cpu_seconds))
     resource.setrlimit(resource.RLIMIT_AS, (args.memory_bytes, args.memory_bytes))
     checks = Counter()
@@ -312,6 +315,9 @@ def main(args):
     result = {'passed': True, 'scope': 'Exact complete relation quotient only; no primitive or new-family claim',
         'rank': a['rank'], 'weight': a['weight'], 'source_length': a['length'], 'cutoff': cutoff,
         'source_highest_identity_dimension': len(source['modular']), 'target_highest_identity_dimension': len(target['modular']),
+        'complete_even_highest_weight_sector_all_fermion_degrees': True,
+        'source_identity_image_rank': boundary_certificate['rank'],
+        'joint_target_rank': joint_certificate['rank'] + residual_rank,
         'exact_source_identity_image_rank': boundary_certificate['rank'],
         'exact_projected_target_joint_rank': joint_certificate['rank'], 'exact_full_residual_rank': residual_rank,
         'exact_full_target_joint_rank': joint_certificate['rank'] + residual_rank,

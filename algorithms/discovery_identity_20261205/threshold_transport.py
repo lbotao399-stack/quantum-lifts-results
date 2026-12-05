@@ -38,9 +38,25 @@ def decode_rational(rows):
     return {native.decoded(word): Fraction(value) for value, word in rows if Fraction(value)}
 
 
-def transport(rank, primitive, relation, detector, outdir):
+def validate_quotient_binding(rank, relation, detector, packet):
+    receipt = packet['receipt']
+    if (receipt.get('rank'), tuple(receipt.get('weight', [])), receipt.get('source_length'),
+        receipt.get('fortuitous_dimension'), receipt.get('status')) != (
+            rank, (3, 3, 2 * rank - 1, 0, 0), 2 * rank + 3, 1, 'proved-relation-quotient'):
+        raise ValueError('The certified complete quotient does not match this companion sector')
+    representatives = packet.get('fortuitous_relation_representatives', [])
+    detectors = packet.get('identity_boundary_separating_functionals', [])
+    if len(representatives) != 1 or len(detectors) != 1:
+        raise ValueError('A complete one-dimensional relation/dual packet is required')
+    if relation != decode_rational(representatives[0]) or detector != decode_rational(detectors[0]):
+        raise ValueError('The supplied relation and dual must equal their certified packet entries')
+    return True
+
+
+def transport(rank, primitive, relation, detector, outdir, *, quotient_packet):
     if rank < 3:
         raise ValueError('The native discovery domain starts at symplectic rank three')
+    validate_quotient_binding(rank, relation, detector, quotient_packet)
     outdir = Path(outdir)
     outdir.mkdir(parents=True, exist_ok=True)
     started, cpu = time.monotonic_ns(), time.process_time_ns()
@@ -133,4 +149,4 @@ if __name__ == '__main__':
     primitive = decode_rational(read(args.primitive)['primitive'])
     relation = decode_rational(read(args.relation)['polynomial'])
     detector = decode_rational(q['identity_boundary_separating_functionals'][0])
-    transport(args.rank, primitive, relation, detector, args.output)
+    transport(args.rank, primitive, relation, detector, args.output, quotient_packet=q)
