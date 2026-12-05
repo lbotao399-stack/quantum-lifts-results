@@ -49,7 +49,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-B07](MILESTONES.md#f-b07) | Pro-budget discovery transfers beyond one problem | 0 / 1 | open |
 | [F-B08](MILESTONES.md#f-b08) | A structural algorithmic improvement with a proof | 2 / 2 | met |
 | [L-C03](MILESTONES.md#l-c03) | One certificate format handles three gauge families | 1 / 1 | met |
-| [L-C04](MILESTONES.md#l-c04) | The complete F4 sixth-power source is usable natively | 0 / 1 | open |
+| [L-C04](MILESTONES.md#l-c04) | The complete F4 sixth-power source is usable natively | 0 / 1 | partial |
 | [L-C05](MILESTONES.md#l-c05) | A solver avoids storing the full dense maps | 0 / 1 | open |
 | [L-C06](MILESTONES.md#l-c06) | Total processor time improves by a factor of at least ten | 0 / 1 | open |
 | [L-C07](MILESTONES.md#l-c07) | Peak memory improves by a factor of at least ten | 0 / 1 | open |
@@ -116,7 +116,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | F-B07 | F-B06 | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
 | F-C06 | None | Build a family registry with common constructions, three members per family and explicit equivalence exclusions. |
 | L-D04 | None | Generate the exact second-source inventory before testing further special ansatzes. |
-| L-C04 | None | Rebuild the 3720-cochain basis and test frame injectivity before solving the residual quotient. |
+| L-C04 | None | Resolve the last incoming rank over the rationals and give the complete homogeneous solutions in the common native frames. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).

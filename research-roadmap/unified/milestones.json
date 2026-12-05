@@ -605,13 +605,16 @@
     {
       "title": "The complete F4 sixth-power source is usable natively",
       "scope": "All 3720 selected source cochains and the complete classical incoming/outgoing maps for the F4 sixth-power second-source sector.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "f4_bound",
         "f4_withdrawal",
-        "f4_sixth_second_map"
+        "f4_sixth_second_map",
+        "f4_native_middle_20261205",
+        "f4_native_predecessor_20261205",
+        "f4_native_intersection_20261205"
       ],
-      "next_action": "Rebuild the 3720-cochain basis and test frame injectivity before solving the residual quotient.",
+      "next_action": "Resolve the last incoming rank over the rationals and give the complete homogeneous solutions in the common native frames.",
       "id": "L-C04",
       "track": "B",
       "points": 1,
@@ -623,7 +626,7 @@
         "L-C03"
       ],
       "receipts": [],
-      "assessment": "D03 now uses the published complete-source rank theorem (kernel 3017, boundaries 3016, one product class) and fresh direct-factor identities. A complete freshly reconstructed native basis and classical action oracle for all 3720 source cochains remain absent."
+      "assessment": "All 10007 predecessors, 3720 middle cochains and 704 terminal cochains have native rational frames. The outgoing rank is 703. The full incoming rank is bounded by 3016 and 3017. The determinant-flavour and third-jet images intersect in exactly 118 dimensions."
     },
     {
       "title": "A solver avoids storing the full dense maps",

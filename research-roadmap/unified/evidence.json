@@ -558,5 +558,29 @@
     "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
     "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md",
     "accepted_date": "2026-12-04"
+  },
+  "f4_native_middle_20261205": {
+    "title": "Complete native middle frame and outgoing action",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3e2407849480f0f3f31555f338a55dab35b05df6/algorithms/f4_third_jet_injection_20261205/MIDDLE.md",
+    "commit": "3e2407849480f0f3f31555f338a55dab35b05df6",
+    "path": "algorithms/f4_third_jet_injection_20261205/MIDDLE.md",
+    "finding": "A rational basis for all 3720 rows has native minor 102 modulo 1009. The outgoing action has rank 703 and kernel dimension 3017.",
+    "review": "A second ordered evaluation reproduced 8898240 native coefficients. Independent flavour polarization reproduced all 7440 rational sample values modulo 1009."
+  },
+  "f4_native_predecessor_20261205": {
+    "title": "All native level-36 predecessors and their classical action",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3244c4363c67b574e44a3496214007845ac91659/algorithms/f4_exterior_covariants_20261205/SOURCE.md",
+    "commit": "3244c4363c67b574e44a3496214007845ac91659",
+    "path": "algorithms/f4_exterior_covariants_20261205/SOURCE.md",
+    "finding": "The predecessor basis has determinant 558 modulo 1009. All 9103 two-second-jet representatives admit exact evaluation at arbitrary rational inputs.",
+    "review": "Independent native constructions reproduced 18725772 source entries and all 18206 rational sample values modulo 1009."
+  },
+  "f4_native_intersection_20261205": {
+    "title": "Exact intersection of determinant-flavour and third-jet boundaries",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/bda47bfa85c15cfd9920be5f7e30ce65856f1d35/algorithms/f4_exterior_covariants_20261205/OVERLAP.md",
+    "commit": "bda47bfa85c15cfd9920be5f7e30ce65856f1d35",
+    "path": "algorithms/f4_exterior_covariants_20261205/OVERLAP.md",
+    "finding": "The 649-dimensional determinant-flavour source injects and its image intersects the full 904-dimensional third-jet image in 118 dimensions.",
+    "review": "Two native evaluations agree on all 2429856 inputs to the minor computation. Rational lifts of the annihilators and an independent adjoint-character count prove both bounds."
   }
 }
