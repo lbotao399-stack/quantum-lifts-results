@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — All rational first corrections of R-007 extend
+
+The complete level-30 $SU(3)$ correction equations have rational rank $50147$ on $77639$ original variables. Each assignment to the $10308$ free first-correction coordinates has a second-correction fibre of dimension $17184$. In target 31, the direct second-order source has 480 nonzero native evaluations and an exact second correction on 424 pivot rows. L-C05 still requires the full production solver comparison. [Rational ranks](../algorithms/su3_coupled_rank_20261205/README.md) · [Native projected equations](../algorithms/su3_coupled_rank_20261205/PROJECTIONS.md)
+
 ## 2026-12-05 — The rational F4 sixth-power source
 
 The original 87-term product pairs to $243/2$ with a rational functional annihilating all 10,007 predecessors. Its class generates the full middle cohomology. The incoming rank is 3016, the outgoing rank is 703, and the predecessor kernel has dimension 6991. The regular matched-product completion has nonzero reduction modulo $\hbar$. [Native proof and exact data](../algorithms/f4_exterior_covariants_20261205/RATIONAL.md)
