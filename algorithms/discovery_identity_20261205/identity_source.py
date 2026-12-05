@@ -152,11 +152,12 @@ def reconstruct_recipe(rank, recipe):
     raise ValueError('Unknown exact identity recipe')
 
 
-def raw_content_basis(rank, content, prime, seed, extra_recipes=1024, leading=False):
+def raw_content_basis(rank, content, prime, seed, extra_recipes=1024, leading=False, decorated=False):
     dimensions = content_dimensions(content, rank)
     target = dimensions['identity_dimension']
-    if leading and len(content) not in (2 * rank + 2, 2 * rank + 3):
-        raise ValueError('Leading-coordinate mode is limited to the first two identity lengths')
+    allowed = (2 * rank + 2, 2 * rank + 3, 2 * rank + 4) if decorated else (2 * rank + 2, 2 * rank + 3)
+    if leading and target and len(content) not in allowed:
+        raise ValueError('Leading-coordinate mode is outside the implemented identity lengths')
     rows, recipes, pivots, pivot_values, echelon = [], [], [], [], {}
     tried = 0
 
@@ -177,7 +178,12 @@ def raw_content_basis(rank, content, prime, seed, extra_recipes=1024, leading=Fa
                 raise AssertionError('Exact identities exceed the complete character codimension')
 
     if target:
-        for row, recipe in structured_relations(rank, content, leading):
+        if decorated:
+            import decorated_pfaffian
+            stream = decorated_pfaffian.relations(rank, content, leading)
+        else:
+            stream = structured_relations(rank, content, leading)
+        for row, recipe in stream:
             accept(row, recipe)
             if len(rows) == target:
                 break
@@ -187,7 +193,7 @@ def raw_content_basis(rank, content, prime, seed, extra_recipes=1024, leading=Fa
             row = pfaffian.relation(rank, content, recipe['selected_vertices'],
                 recipe['remaining_matching'], native.canonical, native.is_ferm)
             if leading:
-                row = {word: value for word, value in row.items() if len(word) == rank + 1}
+                row = {word: value for word, value in row.items() if len(word) >= rank + 1}
             accept(row, recipe)
             if len(rows) == target:
                 break
@@ -198,7 +204,8 @@ def raw_content_basis(rank, content, prime, seed, extra_recipes=1024, leading=Fa
         'unit_minor_determinant': math.prod(pivot_values) % prime,
         'prime': prime,
         'row_representation': 'maximum-trace-projection' if leading else 'complete-polynomial',
-        'retained_trace_count': rank + 1 if leading else None}
+        'minimum_retained_trace_count': rank + 1 if leading else None,
+        'decorated_generators': decorated}
     return rows, recipes, info
 
 
@@ -295,7 +302,7 @@ def highest_basis(rows, expected, prime, exact=False):
 
 
 def build(rank, weight, length, output, prime=1000003, seed=41611,
-          extra_recipes=1024, exact=False, q_image=True, leading=False):
+          extra_recipes=1024, exact=False, q_image=True, leading=False, decorated=False):
     if rank < 3 or not fmpz(prime).is_prime() or len(weight) != 5 or min(weight) < 0:
         raise ValueError('Require rank at least three, nonnegative native weight and prime modulus')
     output = Path(output)
@@ -309,7 +316,7 @@ def build(rank, weight, length, output, prime=1000003, seed=41611,
     grouped, grouped_recipes, content_records, provenance = defaultdict(list), defaultdict(list), [], []
     for index, content in enumerate(native.contents(tuple(weight), length)):
         rows, recipes, info = raw_content_basis(rank, content, prime,
-            seed + 104729 * index, extra_recipes, leading)
+            seed + 104729 * index, extra_recipes, leading, decorated)
         content_records.append(info)
         if not info['complete']:
             native.save_json(output / 'incomplete.json', {'status': 'unknown', 'content': info})
@@ -335,7 +342,12 @@ def build(rank, weight, length, output, prime=1000003, seed=41611,
             used = {index for recipe in certificate['modular_kernel_recipes'] for index in recipe}
             used.update(index for recipe in certificate['exact_lift_recipes']
                         for index, value in enumerate(recipe) if value)
-            expanded = [reconstruct_recipe(rank, grouped_recipes[key][index]) if index in used else {}
+            if decorated:
+                import decorated_pfaffian
+                reconstruct = decorated_pfaffian.reconstruct
+            else:
+                reconstruct = reconstruct_recipe
+            expanded = [reconstruct(rank, grouped_recipes[key][index]) if index in used else {}
                         for index in range(len(rows))]
             expanded_count += len(used)
             values = [combine_mod(expanded, recipe, prime)
@@ -363,6 +375,7 @@ def build(rank, weight, length, output, prime=1000003, seed=41611,
         'complete_highest_identity_dimension': len(highest),
         'formal_cochain_basis_generated': False, 'finite_source_frame_generated': False,
         'leading_coordinate_mode': leading, 'full_source_identity_rows_expanded': expanded_count,
+        'decorated_generators': decorated,
         'all_native_fermion_degrees_retained': True,
         'exact_highest_lifts': len(exact_highest), 'positive_cohomology_claim': False}
     if q_image:
@@ -406,6 +419,8 @@ if __name__ == '__main__':
     parser.add_argument('--no-q-image', action='store_true')
     parser.add_argument('--leading', action='store_true',
         help='Saturate raw and raising ranks in maximum-trace coordinates before full expansion')
+    parser.add_argument('--decorated', action='store_true',
+        help='Include product, cubic-adjoint and two-commutator identities two letters above minimal degree')
     args = parser.parse_args()
     build(args.rank, tuple(args.weight), args.length, args.output, args.prime,
-          args.seed, args.extra_recipes, args.exact, not args.no_q_image, args.leading)
+          args.seed, args.extra_recipes, args.exact, not args.no_q_image, args.leading, args.decorated)

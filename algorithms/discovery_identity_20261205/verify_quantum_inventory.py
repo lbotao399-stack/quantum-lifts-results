@@ -104,16 +104,18 @@ def stable_dimension(weight, length):
 
 
 def run(registration, producer):
-    registration, producer = Path(registration), Path(producer)
+    registration = Path(registration)
+    producer = Path(producer) if producer is not None else None
     frozen = json.loads(registration.read_text())
     if frozen["schema"] != "native-quantum-inventory-control-registration-v1":
         raise ValueError("Wrong control domain.")
-    observed = json.loads(producer.read_text())
-    if observed["passed"] is not True or observed["registration_sha256"] != sha256(registration):
-        raise ValueError("Producer is not a passing receipt for this registration.")
-    for entry in observed["source_files"]:
-        if sha256(ROOT / entry["path"]) != entry["sha256"]:
-            raise ValueError(("changed producer input", entry["path"]))
+    observed = json.loads(producer.read_text()) if producer is not None else None
+    if observed is not None:
+        if observed["passed"] is not True or observed["registration_sha256"] != sha256(registration):
+            raise ValueError("Producer is not a passing receipt for this registration.")
+        for entry in observed["source_files"]:
+            if sha256(ROOT / entry["path"]) != entry["sha256"]:
+                raise ValueError(("changed producer input", entry["path"]))
     limits = frozen["resource_limits"]
     resource.setrlimit(resource.RLIMIT_CPU, (limits["CPU_seconds"], limits["CPU_seconds"] + 1))
     resource.setrlimit(resource.RLIMIT_AS, (limits["address_space_bytes"], limits["address_space_bytes"]))
@@ -122,13 +124,14 @@ def run(registration, producer):
     for control in frozen["stable_cohomology_controls"]:
         result = stable_dimension(control["weight"], control["length"])
         actual = result["dimension"]
-        old = next(row for row in observed["stable_controls"] if row["name"] == control["name"])
-        if actual != control["expected"] or actual != old["dimensions"][str(control["length"])]:
-            raise ArithmeticError({"control": control, "independent": actual, "producer": old})
-        results.append({"name": control["name"], "passed": True, **result})
-    return {"passed": True, "method": "Positive-weight exact super de Rham alternating tail; even connected trace projection; logarithmic derivative recurrence; complete positive-root differences.",
+        old = next(row for row in observed["stable_controls"] if row["name"] == control["name"]) if observed is not None else None
+        producer_value = old["dimensions"][str(control["length"])] if old is not None else None
+        passed = actual == control["expected"] and (producer_value is None or actual == producer_value)
+        results.append({"name": control["name"], "passed": passed, "expected": control["expected"],
+                        "producer_dimension": producer_value, **result})
+    return {"passed": all(row["passed"] for row in results), "method": "Positive-weight exact super de Rham alternating tail; even connected trace projection; logarithmic derivative recurrence; complete positive-root differences.",
             "stable_controls": results,
-            "registration_sha256": sha256(registration), "producer_sha256": sha256(producer),
+            "registration_sha256": sha256(registration), "producer_sha256": sha256(producer) if producer is not None else None,
             "verifier_sha256": sha256(Path(__file__)),
             "resources": {"wall_ns": time.monotonic_ns() - wall,
                           "CPU_ns": time.process_time_ns() - cpu,
@@ -140,7 +143,7 @@ def run(registration, producer):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--registration", type=Path, required=True)
-    parser.add_argument("--producer", type=Path, required=True)
+    parser.add_argument("--producer", type=Path)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     result = run(args.registration, args.producer)

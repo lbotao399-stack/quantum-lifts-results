@@ -122,14 +122,23 @@ beyond the odd-length theorem:
 
 ```text
 stable H12 at (2,2,6,1,1) = 18;
-stable H10 at (3,3,5,0,0) = 1455-1198-227 = 30;
+stable H10 at (3,3,5,0,0) = 1455-1198-228 = 29;
 stable H8  at (3,2,3,1,0) = 1170-865-272 = 33.
 ```
 
 Those published values are comparison data only. No archived differential,
 kernel, candidate, identity, frame, or detector enters their character
 construction. The finite Sp(4) value `26` for the second displayed sector
-is deliberately not substituted for its stable value `30`.
+is not substituted for its stable value `29`.
+
+The original control registration mistakenly used the finite terminal
+dimension `227` in that stable calculation, declaring the value `30`.
+Its first execution failed with actual value `29`. Both registrations and
+the failure are preserved. A separate complete character diagnostic gives
+finite terminal dimension `227` and stable terminal dimension `228`; the
+independent superform calculation also gives `29`. The amended control
+changes that one expected comparison value after documenting the error;
+the producer source and every scientific target remain unchanged.
 
 ### Separate coefficient verifier
 
