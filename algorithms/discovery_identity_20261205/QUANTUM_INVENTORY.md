@@ -203,3 +203,29 @@ fixed. Its fresh output records the registration hash, all imported source
 hashes, exact comparisons, integer CPU/wall nanoseconds, and peak process
 RSS. Those resource observations are not a 10-times speed claim or a
 complete discovery benchmark. This component alone earns zero points.
+
+## Recorded control outcome
+
+The original registration was public at
+`494c5b92254ab0d159036f154ecd3ff0256ecb82`. Its documented expected-value
+failure is retained in `QUANTUM_CONTROL_FAILED_ATTEMPT.json`, and the
+independent original-domain comparison remains `passed: false` in
+`quantum-independent-original.json`.
+
+The corrected registration was frozen publicly at
+`6185e983adf222a1bc21e2586cd8a55f8827e3b4` before the successful rerun.
+`quantum-controls.json` passes all seven stable character comparisons,
+both terminal Cartan comparisons, and all 5202 symbolic reversal checks.
+The independent character receipt `quantum-independent.json` agrees on
+
+```text
+0,0,0,0,18,29,33.
+```
+
+| Complete control calculation | CPU nanoseconds | Wall nanoseconds | Peak process RSS bytes |
+| --- | ---: | ---: | ---: |
+| Producer, terminal characters, and reversal controls | 1766872188 | 1769114963 | 14811136 |
+| Independent superform/logarithmic recurrence | 712998355 | 713315125 | 12058624 |
+
+The original producer file is unchanged between the failed and passing
+runs; only the separately documented expected-value registration changed.

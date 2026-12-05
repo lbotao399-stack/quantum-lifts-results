@@ -15,6 +15,7 @@ from pathlib import Path
 import argparse
 import json
 import math
+import shutil
 import sys
 import time
 
@@ -406,6 +407,35 @@ def build(rank, weight, length, output, prime=1000003, seed=41611,
     return packet
 
 
+def auto_build(rank, weight, length, output, prime=1000003, seed=41611,
+               extra_recipes=1024, exact=False, q_image=True, decorated=False):
+    """Try the proved projection shortcut; preserve and fall back on failure."""
+    output = Path(output)
+    output.mkdir(parents=True, exist_ok=True)
+    last = 2 * rank + (4 if decorated else 3)
+    attempts = []
+    packet = None
+    if length <= last:
+        try:
+            packet = build(rank, weight, length, output / 'projection-attempt',
+                prime, seed, extra_recipes, exact, q_image, True, decorated)
+            selected = 'projection-attempt'
+            attempts.append({'mode': 'projection', 'status': 'complete'})
+        except Unresolved as error:
+            attempts.append({'mode': 'projection', 'status': 'unknown', 'reason': str(error)})
+            print(json.dumps({'stage': 'automatic_full_coordinate_fallback', 'reason': str(error)}), flush=True)
+    if packet is None:
+        selected = 'full-attempt'
+        packet = build(rank, weight, length, output / selected,
+            prime, seed, extra_recipes, exact, q_image, False, decorated)
+        attempts.append({'mode': 'complete-polynomial', 'status': 'complete'})
+    for filename in ('identity_packet.json.gz', 'receipt.json'):
+        shutil.copyfile(output / selected / filename, output / filename)
+    native.save_json(output / 'ROUTE.json', {'selected_attempt': selected,
+        'attempts': attempts, 'automatic_fallback_does_not_change_task_scope': True})
+    return packet
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--rank', type=int, required=True)
@@ -421,6 +451,12 @@ if __name__ == '__main__':
         help='Saturate raw and raising ranks in maximum-trace coordinates before full expansion')
     parser.add_argument('--decorated', action='store_true',
         help='Include product, cubic-adjoint and two-commutator identities two letters above minimal degree')
+    parser.add_argument('--auto-fallback', action='store_true',
+        help='Automatically retain an unknown projection attempt and retry with full polynomial coordinates')
     args = parser.parse_args()
-    build(args.rank, tuple(args.weight), args.length, args.output, args.prime,
-          args.seed, args.extra_recipes, args.exact, not args.no_q_image, args.leading, args.decorated)
+    if args.auto_fallback:
+        auto_build(args.rank, tuple(args.weight), args.length, args.output, args.prime,
+            args.seed, args.extra_recipes, args.exact, not args.no_q_image, args.decorated)
+    else:
+        build(args.rank, tuple(args.weight), args.length, args.output, args.prime,
+            args.seed, args.extra_recipes, args.exact, not args.no_q_image, args.leading, args.decorated)

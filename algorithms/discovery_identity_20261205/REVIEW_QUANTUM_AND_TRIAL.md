@@ -266,8 +266,9 @@ rank(Q0, finite Cartan) = 253 = 1451 - 1198.
 This establishes Cartan injectivity on all 26 classes. Its cochain
 Cartan rank 31 is not a cohomology dimension.
 
-For the incoming source, the new independently supported boundary rank
-is 116. A separate independently accepted joint rank 195 would imply
+For the incoming source, the independently supported boundary rank is
+116 and the packet-root final review accepts the independently replayed
+joint rank 195. They imply
 
 ```text
 116 + 195 = 311,
@@ -276,9 +277,12 @@ finite outgoing rank = 5754 - 116 = 5638,
 9389 - 3751 - 5638 = 0.
 ```
 
-The frozen README expressly keeps this conclusion conditional on the
-separate decisive joint-rank acceptance. This review does not promote
-that condition to a newly verified result.
+The packet-root `FINAL_RESULTS.md`, `SURVIVAL_PROOF.md` and
+`FINAL_REVIEW.md` supersede the preserved historical README's pending
+status. The known Sp(4) parent consequently has the complete formal
+survival decision under the stated manuscript hypotheses. This review
+inherits that accepted result; it did not rerun the 195-row calculation.
+The result earns no new discovery or Pro-budget point.
 
 ## 6. Required generic routines before a discovery-and-lift trial
 
@@ -366,6 +370,12 @@ Results repository: `lbotao399-stack/quantum-lifts-results`, commit
   `69a7232f2a4438ba4ceba1f39a78f664f683bab0`.
 - `algorithms/sp4_incoming_completion_20261205/README.md`, blob
   `98f55cb59b0ca6b7f777a470e758be2190bcacfc`.
+- `algorithms/sp4_quantum_checkpoint_20261204/FINAL_RESULTS.md`, blob
+  `559c59f7b31ae9a39bd5730e3baa46971874e5a3`.
+- `algorithms/sp4_quantum_checkpoint_20261204/SURVIVAL_PROOF.md`, blob
+  `36d7f5e72cbce3a6076f28987a6b09152e5ec896`.
+- `algorithms/sp4_quantum_checkpoint_20261204/FINAL_REVIEW.md`, blob
+  `0ad8133e127d05503a426ecf87694090b972ee71`.
 - `research-roadmap/unified/reviews/2026-12-04-sp4-incoming-identity-criterion.md`.
 - `research-roadmap/unified/reviews/2026-12-04-sp4-augmented-incoming-review.md`.
 - `algorithms/quantum_ring_strict_audit_20261204/THEOREM_AUDIT.md`, blob
