@@ -40,12 +40,16 @@ class TraceGroup:
             if (len(tail) + 1) % 2:
                 phase *= np.sign(rear.astype(np.int32) - word.astype(np.int32))
             terms.append(trace_product(spectators, labels, phase, np.minimum(word, rear)))
+        tail, spectators = recipes[0]
+        self.set_terms(terms, len(tail), sorted(map(len, spectators)))
+
+    def set_terms(self, terms, open_length, spectator_lengths):
+        """Prepare sparse sums of ordered marked traces in a common partition."""
         keys = np.unique(np.concatenate([k for k, c in terms]))
         rr = np.concatenate([np.full(len(k), i, dtype=np.int32) for i, (k, c) in enumerate(terms)])
         cc = np.concatenate([np.searchsorted(keys, k) for k, c in terms])
         vv = np.concatenate([c for k, c in terms]).astype(np.int64)
-        self.matrix = csr_matrix((vv, (rr, cc)), shape=(len(recipes), len(keys)))
-        tail, spectators = recipes[0]
+        self.matrix = csr_matrix((vv, (rr, cc)), shape=(len(terms), len(keys)))
         self.empty = not len(keys)
         if self.empty:
             return
@@ -55,10 +59,10 @@ class TraceGroup:
             result = flag + (keys & (flag - 1))
             keys = keys >> (2 * length)
             return result
-        factors = [unpack(n) for n in reversed(sorted(map(len, spectators)))]
+        factors = [unpack(n) for n in reversed(spectator_lengths)]
         self.closed = Words(np.concatenate(factors)) if factors else None
         self.factor_ids = [np.searchsorted(self.closed.words, f) for f in factors]
-        opened = unpack(len(tail))
+        opened = unpack(open_length)
         self.opened = Words(opened)
         self.tail_ids = np.searchsorted(self.opened.words, opened)
         if np.any(keys):
@@ -131,25 +135,42 @@ def attach_exchange(tensor, pair, exchange):
     return np.moveaxis((value % P).reshape(moved.shape), (0, 1), pair)
 
 
-def spectator_block(heights, left, right, mode, slots, lower, upper, fields, native):
+def spectator_block(heights, left, right, mode, slots, lower, upper, fields, native, bridge_arm=None):
     from literal_graphs import flags_with_holes
     joins = [(0, 1, 2)] if lower.ndim == 3 else [(0, 1, 2, 3), (0, 2, 1, 3), (0, 2, 3, 1)]
-    count = len(joins) * (lower.ndim if mode == "gram" else 1)
+    count = len(joins) * (lower.ndim if mode in ("gram", "bridge") else 1)
     result = np.zeros((count, 52), dtype=np.int64)
+    left_values, right_values = {}, {}
     for fixed, remaining, sign in flags_with_holes(tuple(heights), tuple(slots)):
-        l = tensor_columns(lower, left, fields.transpose(0, 2, 1), remaining)
-        r = tensor_columns(upper, right, fields, remaining)
-        if mode == "gram":
+        left_key = tuple(remaining[c] for c, axes in left if axes)
+        right_key = tuple(remaining[c] for c, axes in right if axes)
+        if left_key not in left_values:
+            left_values[left_key] = tensor_columns(lower, left, fields.transpose(0, 2, 1), remaining)
+        if right_key not in right_values:
+            right_values[right_key] = tensor_columns(upper, right, fields, remaining)
+        l, r = left_values[left_key], right_values[right_key]
+        if mode == "bridge":
+            v = np.moveaxis(l, bridge_arm, 0)
+            changed = ((fields[fixed[0]].T @ v.reshape(26, -1)) % P).reshape(v.shape)
+            opposed = np.moveaxis(changed, 0, bridge_arm)
+            result += sign * graph_rows(opposed, r, lower.ndim, native)
+        elif mode == "gram":
             i, j = fixed
             factor = int(np.sum(fields[i] * fields[j].T)) % P
             result += sign * factor * graph_rows(l, r, lower.ndim, native)
         else:
-            word = fields[fixed[0]]
-            if len(fixed) == 2:
+            gram = 1
+            if mode == "gram_test":
+                i, j, k = fixed
+                gram = int(np.sum(fields[i] * fields[j].T)) % P
+                word = fields[k]
+            else:
+                word = fields[fixed[0]]
+            if mode == "test2":
                 word = (word @ fields[fixed[1]]) % P
             test = np.asarray(native @ word.T.ravel()).astype(np.int64) % P
             scalar = [int(l.transpose(join).ravel() @ r.ravel()) % P for join in joins]
-            result += sign * np.array(scalar)[:, None] * test
+            result += sign * gram * np.array(scalar)[:, None] * test
     return result % P
 
 
@@ -223,30 +244,43 @@ def build(args):
             columns = list(range(len(heights)))
             rng.shuffle(columns)
             cut = rng.randrange(len(columns) + 1)
-            attached = args.kind in ("test1", "test2", "gram")
+            attached = args.kind in ("test1", "test2", "gram", "gram_test", "bridge")
             slots = []
             reduced = list(heights)
+            bridge_arm = None
             if attached:
-                slots = rng.sample(columns, 1 if args.kind == "test1" else 2)
+                slots = rng.sample(columns, 1 if args.kind in ("test1", "bridge") else 2)
+                if args.kind == "bridge":
+                    cut = rng.randrange(len(columns))
+                    slots = [rng.choice(columns[cut:])]
+                    bridge_arm = rng.randrange(width)
+                if args.kind == "gram_test":
+                    slots = rng.sample(columns, 3)
+                    if k < 3 and args.shape in ("4431", "4332"):
+                        holes = [0, 3, 3] if args.shape == "4431" else [0, 1, 3]
+                        slots = holes[k:] + holes[:k]
+                        columns, cut = [0, 1, 2, 3], 1
                 if k == 0 and heights == (4, 3, 3, 1) and len(slots) == 2:
                     slots, columns, cut = [0, 3], [0, 1, 2, 3], 1
                 for col in slots:
                     reduced[col] -= 1
             left = column_pattern(columns[:cut], reduced, width, rng)
             right = column_pattern(columns[cut:], reduced, width, rng)
-            if attached and k == 0:
+            if attached and (k == 0 or (args.kind == "gram_test" and k < 3)):
                 for _, axes in left + right:
                     axes[:] = [j % width for j in range(len(axes))]
             crossed = rng.choice(list(combinations(range(4), 2))) if args.exchange else None
             names = [{"width": width, "left": left, "right": right, "join": j,
                       **({"arm": a} if a is not None else {}),
+                      **({"bridge_arm": bridge_arm} if bridge_arm is not None else {}),
                       **({"exchange": crossed} if crossed else {}),
                       **({"spectator": args.kind, "slots": slots} if attached else {})}
-                     for j in joins for a in ([None] if args.kind in ("test1", "test2") else range(width))]
+                     for j in joins for a in (range(width) if args.kind not in ("test1", "test2", "gram_test") else [None])]
             block = []
             for x in fields:
                 if attached:
-                    block.append(spectator_block(heights, left, right, args.kind, slots, lower, upper, x, sparse))
+                    block.append(spectator_block(heights, left, right, args.kind, slots, lower, upper, x, sparse,
+                                                 bridge_arm))
                     continue
                 l = tensor_columns(lower, left, x.transpose(0, 2, 1))
                 r = tensor_columns(upper, right, x)
@@ -264,7 +298,7 @@ def build(args):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--shape", choices=SHAPES, required=True)
-    parser.add_argument("--kind", choices=("traces", "3", "4", "test1", "test2", "gram", "merge"), required=True)
+    parser.add_argument("--kind", choices=("traces", "3", "4", "test1", "test2", "gram", "gram_test", "bridge", "merge"), required=True)
     parser.add_argument("--width", choices=(3, 4), type=int, default=4)
     parser.add_argument("--count", type=int, required=True)
     parser.add_argument("--seed", type=int, default=20261207904)

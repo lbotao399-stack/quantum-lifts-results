@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+**December 5, complete native F4 middle basis.** All 3720 level-36 middle cochains now have an injective native evaluation frame and a rational outgoing action. The common minor is 102 modulo 1009. Independent flavour substitutions reproduce all 7440 source and differential values at a common integral assignment. [Middle basis and differential](algorithms/f4_third_jet_injection_20261205/MIDDLE.md)
+
 **December 5, complete native F4 terminal basis.** The level-36 sixth-power source complex has a verified terminal minor of order 704 with determinant 313 modulo 1009. Explicit rational primitives give all 703 classical images and preserve the full 3017-dimensional middle kernel. [Terminal basis](algorithms/f4_terminal_saturation_20261205/README.md) · [Right inverse](algorithms/f4_terminal_saturation_20261205/RIGHT_INVERSE.md)
 
 The degree-eleven Albert scalar of type `(4,3,3,1)` generates one-dimensional classical cohomology. Its degree-thirteen substitution of type `(4,3,3,3)` is exact. The full 999-to-174 differential has rank 174 and the packet supplies all 825 homogeneous directions. The original complex now has all 904 native third-jet representatives and their 904 independent classical images, with a common determinant of 794 modulo 1009. [Degree-eleven differential](algorithms/f4_scalar_product_fate_20261205/SCALAR_COHOMOLOGY.md) · [Degree-thirteen primitive](algorithms/f4_scalar_product_fate_20261205/degree13/SCALAR_COHOMOLOGY.md) · [Complete third-jet basis and action](algorithms/f4_third_jet_injection_20261205/BASIS.md)

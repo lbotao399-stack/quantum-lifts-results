@@ -1,0 +1,108 @@
+{
+  "exact_action_sha256": "f82bc1b27f5d0c9514d6ad7aace28555a0ec139e17530d6bf57c5cf8ecc6afd0",
+  "seed": 202612053720,
+  "sectors": {
+    "4431": {
+      "dimension": 1851,
+      "native_minor": 349,
+      "leading_pair": [
+        2,
+        3
+      ],
+      "leading_coefficient": 4,
+      "nonzero_source_values": 1851,
+      "nonzero_Q0_values": 1849,
+      "reconstruction": {
+        "traces": {
+          "source": {
+            "packet_sha256": "90f7c64da0d14ef433770729a7f70b9ae8261ed48170bb9281dced5246441fdd",
+            "kind": "traces",
+            "determinant": 349,
+            "groups": 56,
+            "entries": 3564080,
+            "rows": 1490
+          },
+          "polarized": {
+            "shape": "4431",
+            "kind": "traces",
+            "rows": 1490,
+            "flavour_substitutions": 39,
+            "source_and_action_entries": 2980,
+            "prime": 1009
+          }
+        },
+        "graphs": {
+          "source": {
+            "packet_sha256": "90f7c64da0d14ef433770729a7f70b9ae8261ed48170bb9281dced5246441fdd",
+            "kind": "graphs",
+            "determinant": 349,
+            "groups": 121,
+            "entries": 863512,
+            "rows": 361
+          },
+          "polarized": {
+            "shape": "4431",
+            "kind": "graphs",
+            "rows": 361,
+            "flavour_substitutions": 39,
+            "source_and_action_entries": 722,
+            "prime": 1009
+          }
+        }
+      }
+    },
+    "4332": {
+      "dimension": 1869,
+      "native_minor": 759,
+      "leading_pair": [
+        1,
+        2
+      ],
+      "leading_coefficient": 1,
+      "nonzero_source_values": 1869,
+      "nonzero_Q0_values": 1855,
+      "reconstruction": {
+        "traces": {
+          "source": {
+            "packet_sha256": "ea8d167a85d0198190f3abae835b2f3d5dc4f69992ee8b6d9f3c3e53fe89ef16",
+            "kind": "traces",
+            "determinant": 759,
+            "groups": 56,
+            "entries": 3604744,
+            "rows": 1507
+          },
+          "polarized": {
+            "shape": "4332",
+            "kind": "traces",
+            "rows": 1507,
+            "flavour_substitutions": 3,
+            "source_and_action_entries": 3014,
+            "prime": 1009
+          }
+        },
+        "graphs": {
+          "source": {
+            "packet_sha256": "ea8d167a85d0198190f3abae835b2f3d5dc4f69992ee8b6d9f3c3e53fe89ef16",
+            "kind": "graphs",
+            "determinant": 759,
+            "groups": 130,
+            "entries": 865904,
+            "rows": 362
+          },
+          "polarized": {
+            "shape": "4332",
+            "kind": "graphs",
+            "rows": 362,
+            "flavour_substitutions": 3,
+            "source_and_action_entries": 724,
+            "prime": 1009
+          }
+        }
+      }
+    }
+  },
+  "middle_dimension": 3720,
+  "common_minor_mod_1009": 102,
+  "reconstructed_native_entries": 8898240,
+  "independent_source_and_Q0_values": 7440
+}

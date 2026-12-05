@@ -50,10 +50,11 @@ def columns(tensor, pattern, fields, remaining):
             axis = axes[len(order)]
             front = np.moveaxis(node, axis, 0)
             for j in left:
-                v = (fields[j] @ front.reshape(26, -1)).reshape(front.shape) % P
+                entry = (fields[j] @ front.reshape(26, -1)).reshape(front.shape)
+                v = entry - P * np.floor(entry / P)
                 append(np.moveaxis(v, 0, axis), order + (j,), tuple(k for k in left if k != j))
         append(value, (), remaining[col])
-        value = out % P
+        value = out - P * np.floor(out / P)
     return value
 
 
@@ -68,9 +69,20 @@ def verify_graph_group(records, first, native, base, heights, exchange):
     xs = [(m.astype(float) % P) for m in first]
     duals = [m.T.copy() for m in xs]
     total = np.zeros((len(records), 52), dtype=np.int64)
+    left_parts, right_parts = {}, {}
     for fixed, rest, phase in flags:
-        l = columns(lower, spec["left"], duals, rest)
-        r = columns(upper, spec["right"], xs, rest)
+        lk = tuple(rest[col] for col, axes in spec["left"] if axes)
+        rk = tuple(rest[col] for col, axes in spec["right"] if axes)
+        if lk not in left_parts:
+            left_parts[lk] = columns(lower, spec["left"], duals, rest)
+        if rk not in right_parts:
+            right_parts[rk] = columns(upper, spec["right"], xs, rest)
+        l, r = left_parts[lk], right_parts[rk]
+        if mode == "bridge":
+            arm = spec["bridge_arm"]
+            moved = np.moveaxis(l, arm, 0)
+            added = duals[fixed[0]] @ moved.reshape(26, -1)
+            l = np.moveaxis((added % P).reshape(moved.shape), 0, arm)
         if "exchange" in spec:
             u, v = spec["exchange"]
             axes = [u, v, *(i for i in range(width) if i not in (u, v))]
@@ -80,15 +92,17 @@ def verify_graph_group(records, first, native, base, heights, exchange):
         if mode == "gram":
             i, j = fixed
             factor = int(np.trace(xs[i] @ xs[j])) % P
-        elif mode in ("test1", "test2"):
-            word = first[fixed[0]]
+        elif mode in ("test1", "test2", "gram_test"):
+            word = first[fixed[-1] if mode == "gram_test" else fixed[0]]
+            if mode == "gram_test":
+                factor = int(np.trace(xs[fixed[0]] @ xs[fixed[1]])) % P
             if mode == "test2":
                 word = word @ first[fixed[1]]
             test = np.asarray(native @ word.T.ravel()) % P
         for i, recipe in enumerate(records):
             a = l.transpose(recipe["join"])
-            if mode in ("test1", "test2"):
-                entry = int(np.sum(a * r)) % P * test
+            if mode in ("test1", "test2", "gram_test"):
+                entry = factor * (int(np.sum(a * r)) % P) * test
             else:
                 arm = recipe["arm"]
                 b = np.moveaxis(r, arm, 0).reshape(26, -1)

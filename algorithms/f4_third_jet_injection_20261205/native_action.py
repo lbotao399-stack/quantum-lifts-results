@@ -98,14 +98,17 @@ def graph(recipe, columns, fields, test, base):
             moved = np.moveaxis(right, pair, (0, 1))
             e = times(exchange_numerator(), moved.reshape(676, 676)).reshape(moved.shape)
             right = np.moveaxis(e, (0, 1), pair)
-        left = left.transpose(recipe["join"])
         fixed = [columns[col][i] for col, i in zip(slots, fixed)]
         mode = recipe.get("spectator")
-        if mode in ("test1", "test2"):
-            word = fields[fixed[0]]
-            if len(fixed) == 2:
+        if mode == "bridge":
+            left = axis_product(left, fields[fixed[0]].T, recipe["bridge_arm"])
+        left = left.transpose(recipe["join"])
+        if mode in ("test1", "test2", "gram_test"):
+            word = fields[fixed[-1] if mode == "gram_test" else fixed[0]]
+            gram = inner(fields[fixed[0]].T, fields[fixed[1]]) if mode == "gram_test" else 1
+            if mode == "test2":
                 word = times(word, fields[fixed[1]])
-            answer += phase * inner(test.T, word) * inner(left, right)
+            answer += phase * gram * inner(test.T, word) * inner(left, right)
         else:
             right = axis_product(right, test, recipe["arm"])
             gram = inner(fields[fixed[0]].T, fields[fixed[1]]) if mode == "gram" else 1
@@ -154,6 +157,19 @@ def value(recipe, coupling, fields, marked, base):
     return total
 
 
+def colour_matrices(coords, native):
+    """Return integral defining matrices and their common positive denominator."""
+    ordered = [[Fraction(str(v)) for v in row] for row in coords]
+    if any(len(row) != 52 for row in ordered):
+        raise ValueError("Each jet requires all 52 native colour coefficients")
+    scale = lcm(*(v.denominator for row in ordered for v in row))
+    numbers = [[int(scale*v) for v in row] for row in ordered]
+    bound = max(sum(abs(v) for v in row) for row in numbers) * magnitude(native)
+    dtype = np.int64 if bound < 2**60 else object
+    mats = np.asarray(numbers, dtype=dtype) @ native.reshape(52, 676)
+    return mats.reshape(len(coords), 26, 26), scale
+
+
 def evaluate(packet, index, coordinates):
     native, base = components()
     shape = tuple(map(int, packet["shape"]))
@@ -163,19 +179,9 @@ def evaluate(packet, index, coordinates):
     first, second, third = (coordinates[k] for k in ("first", "second", "third"))
     if list(map(len, (first, second, third))) != [4, 6, 4]:
         raise ValueError("Native coordinates require four first, six second and four third jets")
-    def colour_matrices(coords):
-        ordered = [[Fraction(str(v)) for v in row] for row in coords]
-        if any(len(row) != 52 for row in ordered):
-            raise ValueError("Each jet requires all 52 native colour coefficients")
-        scale = lcm(*(v.denominator for row in ordered for v in row))
-        numbers = [[int(scale*v) for v in row] for row in ordered]
-        bound = max(sum(abs(v) for v in row) for row in numbers) * magnitude(native)
-        dtype = np.int64 if bound < 2**60 else object
-        mats = np.asarray(numbers, dtype=dtype) @ native.reshape(52, 676)
-        return mats.reshape(len(coords), 26, 26), scale
-    x, sx = colour_matrices(first)
-    ys, sy = colour_matrices(second)
-    zs, sz = colour_matrices(third)
+    x, sx = colour_matrices(first, native)
+    ys, sy = colour_matrices(second, native)
+    zs, sz = colour_matrices(third, native)
     y = dict(zip(combinations(range(4), 2), ys))
     z = dict(zip(combinations(range(4), 3), zs))
     if order == 2:

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Complete 3720-dimensional native middle basis and outgoing action
+
+The two first-jet families have 1851 and 1869 representatives, with original minors 349 and 759 modulo 1009. Their triangular coupled minor is 102. Independent ordered evaluations cover 8898240 colour entries. All 3720 exact source and image pairs at an integral assignment agree modulo 1009 with a separate calculation by flavour substitution. The outgoing rank is 703, with 3017 homogeneous directions. The full incoming action remains open at 57/100. [Native basis, action and checks](../algorithms/f4_third_jet_injection_20261205/MIDDLE.md)
+
 ## 2026-12-05 — Complete 904-dimensional native third-jet action
 
 The two first-jet covariant frames have dimensions 670 and 234 and determinants 870 and 554 modulo 1009. The original highest-weight coupling gives the common source and image determinant 794. At 18 native first-jet assignments, all 904 test coordinates lift to rational second-jet assignments with 188032 exact coordinate checks. Independent polynomial evaluators agree on 912496 source coefficients. The two-second-jet differential and its intersection with this rank-904 image remain open. [Native action and certificates](../algorithms/f4_third_jet_injection_20261205/BASIS.md)
