@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+The original three finite-field $SU(3)$ R-007 corrections reduce from one rational solution in the historical pivot gauge. All 28018 first-order pivot coefficients are nonzero and pairwise distinct. Twelve full target equations now have an explicit joint rational solver of rank 2037. [Three-prime proof](algorithms/su3_coupled_rank_20261205/PRIME_LIFT.md) · [Shared coefficients and native checks](algorithms/su3_coupled_rank_20261205/PROJECTIONS.md#twelve-equations-with-shared-correction-coefficients)
+
 For the level-30 $SU(3)$ representative R-007, every rational partial correction extends through the last allowed order, four. Before quotienting by exact changes, the four successive fibres have dimensions $10308,17184,5856,344$, giving $33692$ free parameters among $97727$ correction coordinates. [Proof and native ranks](algorithms/su3_coupled_rank_20261205/README.md) · [Explicit projected solutions](algorithms/su3_coupled_rank_20261205/PROJECTIONS.md)
 
 The complete level-36 $F_4$ sixth-power source has rational incoming and outgoing ranks 3016 and 703. The original 87-term product generates its one-dimensional middle cohomology. The two projected boundary ranks are 1845 and 1865. A rational solver returns the predecessor for any assignment of the 6991 free coefficients and decomposes every middle cycle into the product and a boundary. [Rational rank proof](algorithms/f4_exterior_covariants_20261205/RATIONAL.md) · [Primitive solver and independent substitutions](algorithms/f4_exterior_covariants_20261205/FIBRES.md)

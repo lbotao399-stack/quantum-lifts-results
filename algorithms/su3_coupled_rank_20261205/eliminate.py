@@ -77,41 +77,50 @@ def chunks(block):
 
 
 def select(blocks, dimension):
+    def inputs():
+        for block in blocks:
+            for offset, rows, values in chunks(block):
+                yield range(offset, offset + len(rows)), rows, values
+    return select_batches(inputs(), dimension)
+
+
+def select_batches(batches, dimension, stop_when_full=False):
     selected, denominators, numerators, columns = [], [], [], []
     reduced = None
     determinant = 1
-    for block in blocks:
-        for offset, rows, values in chunks(block):
-            if len(selected) == dimension:
-                continue
-            batch = nmod_mat(values.tolist(), PRIME)
-            if columns:
-                batch -= nmod_mat(values[:,columns].tolist(), PRIME)*reduced
-            es, rank = batch.transpose().rref()
-            if not rank:
-                continue
-            take = directions(es, rank)
-            independent = nmod_mat([[batch[i,j] for j in range(batch.ncols())] for i in take], PRIME)
-            es, _ = independent.rref()
-            extra = directions(es, rank)
-            if set(extra) & set(columns):
-                raise ArithmeticError("A pivot column was reused")
-            small = nmod_mat([[independent[i,j] for j in extra] for i in range(rank)], PRIME)
-            basis = small.inv()*independent
-            determinant = determinant*int(small.det()) % PRIME
-            if columns:
-                old = reduced - nmod_mat([[reduced[i,j] for j in extra] for i in range(len(columns))], PRIME)*basis
-                reduced = nmod_mat(old.tolist()+basis.tolist(), PRIME)
-            else:
-                reduced = basis
-            columns.extend(extra)
-            for i in take:
-                d, a = rows[i]
-                selected.append(offset+i)
-                denominators.append(d)
-                numerators.append(a)
-            if len(selected) > dimension:
-                raise ArithmeticError("Rank exceeds the complete native target dimension")
+    for ids, rows, values in batches:
+        if len(selected) == dimension:
+            if stop_when_full:
+                break
+            continue
+        batch = nmod_mat(values.tolist(), PRIME)
+        if columns:
+            batch -= nmod_mat(values[:,columns].tolist(), PRIME)*reduced
+        es, rank = batch.transpose().rref()
+        if not rank:
+            continue
+        take = directions(es, rank)
+        independent = nmod_mat([[batch[i,j] for j in range(batch.ncols())] for i in take], PRIME)
+        es, _ = independent.rref()
+        extra = directions(es, rank)
+        if set(extra) & set(columns):
+            raise ArithmeticError("A pivot column was reused")
+        small = nmod_mat([[independent[i,j] for j in extra] for i in range(rank)], PRIME)
+        basis = small.inv()*independent
+        determinant = determinant*int(small.det()) % PRIME
+        if columns:
+            old = reduced - nmod_mat([[reduced[i,j] for j in extra] for i in range(len(columns))], PRIME)*basis
+            reduced = nmod_mat(old.tolist()+basis.tolist(), PRIME)
+        else:
+            reduced = basis
+        columns.extend(extra)
+        for i in take:
+            d, a = rows[i]
+            selected.append(ids[i])
+            denominators.append(d)
+            numerators.append(a)
+        if len(selected) > dimension:
+            raise ArithmeticError("Rank exceeds the complete native target dimension")
     return selected, columns, numerators, denominators, determinant
 
 

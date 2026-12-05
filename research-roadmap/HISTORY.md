@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — The original SU3 rational correction at three primes
+
+The same rational particular reduces to all three archived prime vectors. Its first correction has exactly 28018 nonzero, pairwise distinct coefficients. A joint solve with twelve native targets has rational rank 2037. Independent original-coordinate tests cover 49 matrices, 2501 rational residuals, three primes and three digits at prime 1000033. The full L-C05 production elimination remains open at 58/100. [Prime-local proof](../algorithms/su3_coupled_rank_20261205/PRIME_LIFT.md) · [Native joint solve](../algorithms/su3_coupled_rank_20261205/PROJECTIONS.md)
+
 ## 2026-12-05 — Both native projections of the F4 boundary image
 
 The projected ranks are $1845$ and $1865$. Their two pure-component subspaces inside the joint image have dimensions $1151$ and $1171$, leaving a quotient of dimension $694$. Every assignment to the $6991$ free predecessors now gives an explicit rational vector. An independent substitution tests all $10007$ coefficients at once. [Native tables, proof and solver](../algorithms/f4_exterior_covariants_20261205/FIBRES.md)
