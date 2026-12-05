@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — The rational F4 sixth-power source
+
+The original 87-term product pairs to $243/2$ with a rational functional annihilating all 10,007 predecessors. Its class generates the full middle cohomology. The incoming rank is 3016, the outgoing rank is 703, and the predecessor kernel has dimension 6991. The regular matched-product completion has nonzero reduction modulo $\hbar$. [Native proof and exact data](../algorithms/f4_exterior_covariants_20261205/RATIONAL.md)
+
 ## 2026-12-05 — Complete native F4 incoming matrix at the prime 1009
 
 All 37,226,040 entries are available. Two eliminations give rank 3016 and determinant 207 on the selected minor. The original 87-term product enlarges the rank to 3017, with determinant 327. Its separating functional annihilates all 10,007 images and pairs to 645 with the product. The rational rank decision remains open at 57/100. [Native matrix and rational oracle](../algorithms/f4_exterior_covariants_20261205/INCOMING.md)

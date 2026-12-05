@@ -65,8 +65,7 @@ def scalar_values(fields, wanted, integral):
     return values
 
 
-def at_seed(seed, rules, integral):
-    x = fields_at(seed)
+def at_fields(x, rules, integral):
     native, _ = native_data()
     grams = x.reshape(4, 676) @ x.transpose(0, 2, 1).reshape(4, 676).T
     opened = x.transpose(0, 2, 1).reshape(4, 676) @ native.reshape(52, 676).T
@@ -84,7 +83,7 @@ def at_seed(seed, rules, integral):
 
 def vector(integral):
     rules = coefficients()
-    raw = np.array([at_seed(s, rules, integral) for s in SEEDS], dtype=object if integral else np.int64)
+    raw = np.array([at_fields(fields_at(s), rules, integral) for s in SEEDS], dtype=object if integral else np.int64)
     tests = []
     for k, shape in enumerate(("4431", "4332")):
         data = json.loads(gzip.decompress((MIDDLE / f"middle-{shape}.json.gz").read_bytes()))
