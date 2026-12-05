@@ -103,10 +103,12 @@ def column_pattern(columns, heights, width, rng):
     return [[col, [rng.randrange(width) for _ in range(heights[col])]] for col in order]
 
 
-def tensor_columns(tensor, pattern, fields):
+def tensor_columns(tensor, pattern, fields, letters=None):
     value = tensor
     for col, axes in pattern:
-        value = alt_column(value, fields[:len(axes)], axes, P)
+        if axes:
+            inputs = fields[:len(axes)] if letters is None else fields[list(letters[col])]
+            value = alt_column(value, inputs, axes, P)
     return value
 
 
@@ -127,6 +129,28 @@ def attach_exchange(tensor, pair, exchange):
     moved = np.moveaxis(tensor, pair, (0, 1))
     value = exchange @ moved.reshape(676, 676)
     return np.moveaxis((value % P).reshape(moved.shape), (0, 1), pair)
+
+
+def spectator_block(heights, left, right, mode, slots, lower, upper, fields, native):
+    from literal_graphs import flags_with_holes
+    joins = [(0, 1, 2)] if lower.ndim == 3 else [(0, 1, 2, 3), (0, 2, 1, 3), (0, 2, 3, 1)]
+    count = len(joins) * (lower.ndim if mode == "gram" else 1)
+    result = np.zeros((count, 52), dtype=np.int64)
+    for fixed, remaining, sign in flags_with_holes(tuple(heights), tuple(slots)):
+        l = tensor_columns(lower, left, fields.transpose(0, 2, 1), remaining)
+        r = tensor_columns(upper, right, fields, remaining)
+        if mode == "gram":
+            i, j = fixed
+            factor = int(np.sum(fields[i] * fields[j].T)) % P
+            result += sign * factor * graph_rows(l, r, lower.ndim, native)
+        else:
+            word = fields[fixed[0]]
+            if len(fixed) == 2:
+                word = (word @ fields[fixed[1]]) % P
+            test = np.asarray(native @ word.T.ravel()).astype(np.int64) % P
+            scalar = [int(l.transpose(join).ravel() @ r.ravel()) % P for join in joins]
+            result += sign * np.array(scalar)[:, None] * test
+    return result % P
 
 
 def build(args):
@@ -169,6 +193,19 @@ def build(args):
             add(np.array(old["rows"][i:i + 64]), old["recipes"][i:i + 64])
         if len(rows) != len(old["rows"]):
             raise ArithmeticError("The input bank lost rank")
+    for path in args.merge:
+        extra = json.loads(gzip.decompress(path.read_bytes()))
+        if (extra["shape"] != args.shape or extra["seeds"] != seeds or extra["prime"] != P
+                or extra["heights"] != list(heights)):
+            raise ValueError("Additional covariants use different native coordinates")
+        seen = {json.dumps(r, sort_keys=True) for r in recipes}
+        additional = [i for i, r in enumerate(extra["recipes"]) if json.dumps(r, sort_keys=True) not in seen]
+        for j in range(0, len(additional), 64):
+            ids = additional[j:j+64]
+            add(np.array([extra["rows"][i] for i in ids]), [extra["recipes"][i] for i in ids])
+    if args.kind == "merge" or len(rows) == dimension:
+        save()
+        return
     if args.kind == "traces":
         for group in trace_groups(args.count, args.connected_only, rng, sum(heights)):
             plan = TraceGroup(group, heights)
@@ -177,7 +214,7 @@ def build(args):
             if len(rows) == dimension:
                 break
     else:
-        width = int(args.kind)
+        width = int(args.kind) if args.kind.isdigit() else args.width
         if args.exchange and width != 4:
             raise ValueError("The internal pair exchange has four external arms")
         lower, upper, exchange = corners(width, P)
@@ -186,14 +223,31 @@ def build(args):
             columns = list(range(len(heights)))
             rng.shuffle(columns)
             cut = rng.randrange(len(columns) + 1)
-            left = column_pattern(columns[:cut], heights, width, rng)
-            right = column_pattern(columns[cut:], heights, width, rng)
+            attached = args.kind in ("test1", "test2", "gram")
+            slots = []
+            reduced = list(heights)
+            if attached:
+                slots = rng.sample(columns, 1 if args.kind == "test1" else 2)
+                if k == 0 and heights == (4, 3, 3, 1) and len(slots) == 2:
+                    slots, columns, cut = [0, 3], [0, 1, 2, 3], 1
+                for col in slots:
+                    reduced[col] -= 1
+            left = column_pattern(columns[:cut], reduced, width, rng)
+            right = column_pattern(columns[cut:], reduced, width, rng)
+            if attached and k == 0:
+                for _, axes in left + right:
+                    axes[:] = [j % width for j in range(len(axes))]
             crossed = rng.choice(list(combinations(range(4), 2))) if args.exchange else None
-            names = [{"width": width, "left": left, "right": right, "join": j, "arm": a,
-                      **({"exchange": crossed} if crossed else {})}
-                     for j in joins for a in range(width)]
+            names = [{"width": width, "left": left, "right": right, "join": j,
+                      **({"arm": a} if a is not None else {}),
+                      **({"exchange": crossed} if crossed else {}),
+                      **({"spectator": args.kind, "slots": slots} if attached else {})}
+                     for j in joins for a in ([None] if args.kind in ("test1", "test2") else range(width))]
             block = []
             for x in fields:
+                if attached:
+                    block.append(spectator_block(heights, left, right, args.kind, slots, lower, upper, x, sparse))
+                    continue
                 l = tensor_columns(lower, left, x.transpose(0, 2, 1))
                 r = tensor_columns(upper, right, x)
                 if crossed:
@@ -210,12 +264,17 @@ def build(args):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--shape", choices=SHAPES, required=True)
-    parser.add_argument("--kind", choices=("traces", "3", "4"), required=True)
+    parser.add_argument("--kind", choices=("traces", "3", "4", "test1", "test2", "gram", "merge"), required=True)
+    parser.add_argument("--width", choices=(3, 4), type=int, default=4)
     parser.add_argument("--count", type=int, required=True)
     parser.add_argument("--seed", type=int, default=20261207904)
     parser.add_argument("--connected-only", action="store_true")
     parser.add_argument("--exchange", action="store_true")
     parser.add_argument("--library", type=Path, required=True)
     parser.add_argument("--initial", type=Path)
+    parser.add_argument("--merge", type=Path, action="append", default=[])
     parser.add_argument("--out", type=Path, required=True)
-    build(parser.parse_args())
+    args = parser.parse_args()
+    if args.exchange and args.kind != "4":
+        parser.error("The internal exchange requires an undressed four-arm network")
+    build(args)

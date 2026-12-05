@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Complete 904-dimensional native third-jet action
+
+The two first-jet covariant frames have dimensions 670 and 234 and determinants 870 and 554 modulo 1009. The original highest-weight coupling gives the common source and image determinant 794. At 18 native first-jet assignments, all 904 test coordinates lift to rational second-jet assignments with 188032 exact coordinate checks. Independent polynomial evaluators agree on 912496 source coefficients. The two-second-jet differential and its intersection with this rank-904 image remain open. [Native action and certificates](../algorithms/f4_third_jet_injection_20261205/BASIS.md)
+
 ## 2026-12-05 — Degree-thirteen scalar decision and native third-jet injectivity
 
 The first marked-product substitution has a rational primitive in ordinary type $(4,3,3,3)$. Its complete 999-to-174 classical differential has rank 174, native minor 724 modulo 1009 and kernel dimension 825. Independent implementations match 998001 source-minor entries and 179820 action entries. In the original predecessor space the full third-jet substitution has a 208-row integer minor with residue 11 and is injective on all 904 invariant directions. The 9103-dimensional exterior summand and its overlap with the third-jet image still enter L-C04. The score is 57/100. [Scalar proof](../algorithms/f4_scalar_product_fate_20261205/degree13/SCALAR_COHOMOLOGY.md) · [Third-jet proof](../algorithms/f4_third_jet_injection_20261205/PROOF.md)

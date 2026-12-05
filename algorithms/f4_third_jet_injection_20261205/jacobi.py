@@ -18,9 +18,9 @@ PAIRS=tuple(combinations(range(4),2))
 TRIPLES=tuple(combinations(range(4),3))
 
 
-def calculate():
+def calculate(seed=SEED):
     native=generators()
-    first=assignment(SEED,native)
+    first=assignment(seed,native)
     full=native.reshape(52,676)
     pivots=independent(full.T,P)
     inverse=fmpq_mat(full[:,pivots].tolist()).inv()
@@ -49,7 +49,7 @@ def calculate():
         raise ArithmeticError("Nonintegral native marked substitution")
     if np.any(matrix@np.array(coeff.tolist(),dtype=np.int64).ravel()):
         raise ArithmeticError("The native Jacobi identity failed on a colour component")
-    return {"prime":P,"seed":SEED,"source_rows":rows,"target_columns":cols,"rank":len(rows),
+    return {"prime":P,"seed":seed,"source_rows":rows,"target_columns":cols,"rank":len(rows),
             "determinant":determinant,"jacobi_coordinates":208,"native_matrix":matrix.tolist()}
 
 
