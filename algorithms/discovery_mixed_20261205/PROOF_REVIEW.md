@@ -49,6 +49,27 @@ identity image. A zero upper bound also saturates both lower ranks: neither
 actual rational rank can increase without making the nonnegative fortuitous
 dimension negative.
 
+### Source-only saturation corollary
+
+Every derivative of a complete finite source identity is an outgoing finite
+identity. If a modular lower bound on the identity-image rank reaches the
+entire outgoing identity dimension from the exact characters, those two
+spaces are equal. The relative-image quotient is then zero. This remains
+true without constructing the outgoing basis or its finite evaluation frame,
+and without a completed rank of the entire stable differential.
+
+Only a complete source basis, its character-saturated integer frame, the
+literal source differential, the full modular source identity kernel and
+the exact outgoing identity character dimension are required for that
+particular saturation certificate. Projection onto any valid stable literal
+word coordinates can only decrease the image rank. Thus a projected modular
+rank equal to the complete outgoing identity dimension already suffices.
+The stable trace-coordinate theorem remains a required mathematical input.
+
+This is a proved optimization opportunity. The registered constructor in
+this package still constructs the outgoing basis/frame and complete stable
+rank; its timing is not presented as a measurement of the source-only route.
+
 `MODULAR_ZERO_REVIEW.json` compares the helper with independently implemented
 Fraction Gaussian elimination and rational source kernels on 180 compatible
 small exact chain-specialization problems. Of these, 137 give proved zeros

@@ -98,10 +98,18 @@ def authenticate_attempt(directory, receipt, task):
     return certificate, review, "independently_accepted"
 
 
-def assemble(workroots, *, require_complete=False):
-    registration = read(HERE / "REGISTER.json")
-    tasks = {task["name"]: task for task in registration["prospective_validation_tasks"]}
+def assemble(workroots, *, require_complete=False, registration_paths=None):
+    registration_paths = [HERE / "REGISTER.json"] if registration_paths is None else registration_paths
+    registrations = [read(path) for path in registration_paths]
+    tasks = {}
+    for registration in registrations:
+        for task in registration["prospective_validation_tasks"]:
+            if task["name"] in tasks:
+                raise ValueError("Duplicate task across registrations: " + task["name"])
+            tasks[task["name"]] = task
     observations = {name: [] for name in tasks}
+    previous_panel = read(HERE / "PANEL.json") if (HERE / "PANEL.json").exists() else {}
+    promotions = list(previous_panel.get("promoted_pending_packets", []))
     attempt_count = 0
     for root in workroots:
         for run_path in sorted(root.glob("*-run.json")):
@@ -123,6 +131,24 @@ def assemble(workroots, *, require_complete=False):
                 path = root / (name + suffix)
                 if path.exists():
                     copy_retained(path, destination / target)
+            # A review-pending packet may have appeared in an earlier immutable
+            # checkpoint. Promote its identical bytes; keep all actual failure
+            # and interruption records in the accepted packet.
+            if status == "independently_accepted":
+                old_relative = Path("retained_attempts") / name / ("attempt-" + digest[:16])
+                old_directory = HERE / old_relative
+                if old_directory.exists():
+                    for old_path in old_directory.rglob("*"):
+                        if old_path.is_file():
+                            new_path = destination / old_path.relative_to(old_directory)
+                            if not new_path.exists() or sha(old_path) != sha(new_path):
+                                raise ValueError("Promoting a packet would discard distinct retained bytes")
+                    shutil.rmtree(old_directory)
+                    promotion = {"old_packet": str(old_relative), "accepted_packet": str(relative),
+                                 "run_receipt_sha256": digest,
+                                 "reason": "Identical constructor packet received independent acceptance; original checkpoint remains immutable history."}
+                    if promotion not in promotions:
+                        promotions.append(promotion)
             record = {"status": status, "packet": str(relative),
                       "run_receipt_sha256": digest,
                       "execution_variant": receipt.get("execution_variant"),
@@ -169,21 +195,59 @@ def assemble(workroots, *, require_complete=False):
     if require_complete and not complete:
         raise ValueError("Registered task panel is not completely independently accepted")
     columns = []
-    for weight in registration["complete_column_window"]["weights"]:
-        rows = [row for row in task_results if row["task"]["role"] == "complete-mixed-flavour-column"
-                and row["task"]["weight"] == weight]
-        column_complete = len(rows) == 9 and all(row["status"] == "independently_accepted" for row in rows)
-        columns.append({"rank": 3, "weight": weight, "lengths": list(range(9)),
+    column_specs = []
+    for registration in registrations:
+        if "complete_column_window" in registration:
+            window = registration["complete_column_window"]
+            column_specs.extend((window["rank"], weight, window["lengths"]) for weight in window["weights"])
+        elif "complete_length_window" in registration:
+            column_specs.append((registration["prospective_validation_tasks"][0]["rank"],
+                                 registration["weight"], registration["complete_length_window"]))
+    for rank, weight, lengths in column_specs:
+        rows = [row for row in task_results if row["task"]["rank"] == rank
+                and row["task"]["weight"] == weight and row["task"]["length"] in lengths]
+        column_complete = len(rows) == len(lengths) and all(row["status"] == "independently_accepted" for row in rows)
+        columns.append({"rank": rank, "weight": weight, "lengths": lengths,
                         "complete": column_complete,
                         "fortuitous_dimensions": [row["fortuitous_quotient_dimension"]
                                                    for row in sorted(rows, key=lambda row: row["task"]["length"])]})
+    accepted_native_attempts = [attempt for row in task_results for attempt in row["attempts"]
+                               if attempt["status"] == "independently_accepted"
+                               and "independent_literal_Q0_rows" in attempt]
+    verification_totals = {"complete_native_map_replays": len(accepted_native_attempts),
+        "complete_native_frame_coordinates": sum(row.get("complete_native_frame_coordinates", 0)
+                                                 for row in accepted_native_attempts),
+        "independent_literal_Q0_rows": sum(row["independent_literal_Q0_rows"]
+                                          for row in accepted_native_attempts),
+        "complete_bounded_CRT_zero_coordinates": sum(row.get("complete_bounded_CRT_zero_coordinates", 0)
+                                                     for row in accepted_native_attempts)}
+    supplementary_checks = []
+    for filename in ("REVIEW_CONTROLS.json", "MODULAR_ZERO_REVIEW.json",
+                     "COUPLING_INDEPENDENT_CHECK.json", "MIXED_OVERLAP.json",
+                     "DIFFERENTIAL_RAISING_INITIAL.json", "DIFFERENTIAL_RAISING_STRESS.json",
+                     "DIFFERENTIAL_RAISING_FINAL.json"):
+        path = HERE / filename
+        if path.exists():
+            check = read(path)
+            if not check.get("passed"):
+                raise ValueError("Supplementary decisive check did not pass: " + filename)
+            supplementary_checks.append({"path": filename, "sha256": sha(path), "passed": True})
+    verification_totals["complete_differential_raising_equations"] = sum(
+        read(HERE / row["path"]).get("total_raising_equations", 0)
+        for row in supplementary_checks)
     panel = {"schema": "complete-mixed-discovery-panel-v1",
              "status": "complete_independently_accepted" if complete else "partial_retained_work",
              "registered_tasks": len(tasks), "retained_attempts": attempt_count,
+             "attempt_count_scope": "Constructor runner receipts only; initial failed/interrupted independent review logs and receipts remain inside their retained packets.",
+             "independent_verification_totals": verification_totals,
+             "supplementary_decisive_checks": supplementary_checks,
              "independently_accepted_tasks": sum(row["status"] == "independently_accepted" for row in task_results),
              "registration_sha256": sha(HERE / "REGISTER.json"),
+             "registrations": [{"path": str(path.relative_to(HERE)), "sha256": sha(path)}
+                               for path in registration_paths],
              "registration_commit": "e3624bf25419cba5b96a8ada305ac5ca98da3c99",
              "complete_columns": columns, "tasks": task_results,
+             "promoted_pending_packets": promotions,
              "source_snapshots": [{"path": str(path.relative_to(HERE)), "sha256": sha(path),
                                     "bytes": path.stat().st_size}
                                    for path in sorted((HERE / "source_snapshots").glob("*")) if path.is_file()],
@@ -212,8 +276,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workroots", nargs="+", type=Path, required=True)
     parser.add_argument("--require-complete", action="store_true")
+    parser.add_argument("--registrations", nargs="+", type=Path, default=[HERE / "REGISTER.json"])
     args = parser.parse_args()
-    panel = assemble([path.resolve() for path in args.workroots], require_complete=args.require_complete)
+    panel = assemble([path.resolve() for path in args.workroots], require_complete=args.require_complete,
+                     registration_paths=[path.resolve() for path in args.registrations])
     result = manifest()
     print(json.dumps({"status": panel["status"],
                       "accepted_tasks": panel["independently_accepted_tasks"],

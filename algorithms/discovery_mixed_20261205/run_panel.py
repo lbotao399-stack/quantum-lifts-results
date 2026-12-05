@@ -32,7 +32,7 @@ def dump(path, value):
     Path(path).write_text(json.dumps(value, sort_keys=True, indent=2) + "\n")
 
 
-def source_pins():
+def source_pins(registration_path=None):
     """Pin the explicit producer closure, not mutable review/doc inventories."""
     sys.path.insert(0, str(HERE))
     spec = importlib.util.spec_from_file_location("mixed_panel_producer", HERE / "solve.py")
@@ -41,6 +41,8 @@ def source_pins():
     records = module.source_inputs()
     files = {ROOT / row["path"] for row in records}
     files.update((HERE / "run_panel.py", HERE / "REGISTER.json"))
+    if registration_path is not None:
+        files.add(Path(registration_path).resolve())
     if (HERE / "REGISTER_ADDENDUM.json").exists():
         files.add(HERE / "REGISTER_ADDENDUM.json")
     pins = {}
@@ -51,8 +53,11 @@ def source_pins():
     return pins
 
 
-def task_names():
-    registration = json.loads((HERE / "REGISTER.json").read_text())
+def task_names(registration_path=None):
+    path = HERE / "REGISTER.json" if registration_path is None else Path(registration_path).resolve()
+    if path.parent != HERE:
+        raise ValueError("Select a public registration file in the algorithm package")
+    registration = json.loads(path.read_text())
     tasks = registration["prospective_validation_tasks"]
     names = {task["name"]: task for task in tasks}
     if len(names) != len(tasks):
@@ -129,8 +134,9 @@ def execute_bounded(command, environment, log_path, timeout_seconds):
 
 
 def run_one(name, task, workroot, *, resume=False, python=sys.executable,
-            timeout_seconds=None, disable_modular_zero=False):
-    sources = source_pins()
+            timeout_seconds=None, disable_modular_zero=False, registration_path=None):
+    sources = source_pins(registration_path)
+    disable_modular_zero = bool(disable_modular_zero or task.get("disable_modular_zero", False))
     execution_variant = "full_rational" if disable_modular_zero else "modular_zero_enabled"
     destination = workroot / name
     receipt_path = workroot / (name + "-run.json")
@@ -207,6 +213,8 @@ def run_one(name, task, workroot, *, resume=False, python=sys.executable,
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--registration", type=Path, default=HERE / "REGISTER.json",
+                        help="Public prospective registration in this package")
     parser.add_argument("--tasks", nargs="+", required=True,
                         help="Exact registered names, or the single word all")
     parser.add_argument("--workroot", type=Path, required=True)
@@ -219,7 +227,7 @@ def main():
     parser.add_argument("--timeout-seconds", type=float, default=None,
                         help="Optional lower timeout; cannot exceed the task registration")
     args = parser.parse_args()
-    registered = task_names()
+    registered = task_names(args.registration)
     selected = list(registered) if args.tasks == ["all"] else args.tasks
     if len(selected) != len(set(selected)) or any(name not in registered for name in selected):
         raise ValueError("Select distinct exact registered task names")
@@ -229,7 +237,8 @@ def main():
     for name in selected:
         result = run_one(name, registered[name], workroot, resume=args.resume,
                          python=args.python, timeout_seconds=args.timeout_seconds,
-                         disable_modular_zero=args.disable_modular_zero)
+                         disable_modular_zero=args.disable_modular_zero,
+                         registration_path=args.registration)
         results.append(result)
         dump(workroot / "panel-progress.json", {
             "schema": "mixed-discovery-panel-progress-v1", "requested_names": selected,
