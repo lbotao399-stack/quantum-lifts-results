@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Exact intersection of two native incoming families
+
+The alternating-colour determinant family injects with rank 649. Evaluations annihilating every third-jet image give a quotient minor of order 531. The native colour bracket and the signed Jacobi identity exhibit 118 independent common images, proving equality in both bounds. Two evaluations reproduce all 2,429,856 image entries. The other seven exterior families still enter L-C04. [Rational proof and reproducible computations](../algorithms/f4_exterior_covariants_20261205/OVERLAP.md)
+
 ## 2026-12-05 — Complete 3720-dimensional native middle basis and outgoing action
 
 The two first-jet families have 1851 and 1869 representatives, with original minors 349 and 759 modulo 1009. Their triangular coupled minor is 102. Independent ordered evaluations cover 8898240 colour entries. All 3720 exact source and image pairs at an integral assignment agree modulo 1009 with a separate calculation by flavour substitution. The outgoing rank is 703, with 3017 homogeneous directions. The full incoming action remains open at 57/100. [Native basis, action and checks](../algorithms/f4_third_jet_injection_20261205/MIDDLE.md)
