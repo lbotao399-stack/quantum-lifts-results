@@ -1,0 +1,42 @@
+{
+  "controls": [
+    {
+      "Q0_identity_image_rank": 15,
+      "complete_highest_identity_dimension": 20,
+      "exact_highest_lifts": 20,
+      "fortuitous_dimension": 0,
+      "name": "small-full",
+      "outgoing_identity_dimension": 15,
+      "producer_wall_ns": 666320491,
+      "raw_identity_dimension": 42,
+      "receipt_sha256": "fd9a274e77c468c541df9485af053f469010179ec43def5242da4737034958d2",
+      "status": "passed"
+    },
+    {
+      "Q0_identity_image_rank": 15,
+      "complete_highest_identity_dimension": 20,
+      "exact_highest_lifts": 20,
+      "fortuitous_dimension": 0,
+      "name": "small-leading",
+      "outgoing_identity_dimension": 15,
+      "producer_wall_ns": 696548108,
+      "raw_identity_dimension": 42,
+      "receipt_sha256": "80d5198c8ec26b43ff59fdf7c3490f771d311640b06628130727a2b1b66f99c5",
+      "status": "passed"
+    },
+    {
+      "exit_code": 1,
+      "failure_packet_sha256": "57302165194186f38e922d9bfc1905e669d14a41e49a7d55f93772e0aaa66aa3",
+      "name": "large-full",
+      "reason": "Port recipe budget exhausted before raw identity character saturation",
+      "required_raw_rows": 389,
+      "selected_raw_rows": 264,
+      "status": "unknown",
+      "tested_recipes": 1020
+    }
+  ],
+  "frozen_producer_sha256": "5ee569bcac8dd73c051d8c1327a11fa847ed2e3e53858ac29d89912c526aa47d",
+  "registration_commit": "494c5b92254ab0d159036f154ecd3ff0256ecb82",
+  "registration_sha256": "4ccbb96c4144848f123ebfbb6da8559bf0cc4d2121cab8f1db77b13c1e8e8375",
+  "score_claim": 0
+}

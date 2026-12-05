@@ -1,0 +1,1038 @@
+{
+  "literal_reversal": {
+    "alphabet_size": 17,
+    "equations": [
+      "reversal squared equals identity",
+      "Q0 commutes with reversal",
+      "native Sp quotient is reversal invariant"
+    ],
+    "nonzero_cyclic_inputs": 5194,
+    "ordered_inputs": 5202,
+    "passed": true
+  },
+  "passed": true,
+  "quantum_channels": [
+    {
+      "corrections": [
+        {
+          "length": 9,
+          "order": 0,
+          "weight": [
+            1,
+            1,
+            5,
+            2,
+            2
+          ]
+        },
+        {
+          "length": 8,
+          "order": 1,
+          "weight": [
+            2,
+            2,
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "length": 7,
+          "order": 2,
+          "weight": [
+            3,
+            3,
+            3,
+            0,
+            0
+          ]
+        }
+      ],
+      "exhaustiveness": {
+        "incoming_orders_at_least_two": "n_plus=n_minus=1-r<0",
+        "outgoing_orders_at_least_three": "theta_2=theta_3=2-r<0"
+      },
+      "incoming_sources": [
+        {
+          "length": 9,
+          "order": 1,
+          "weight": [
+            0,
+            0,
+            6,
+            3,
+            3
+          ]
+        }
+      ],
+      "native_weight_order": [
+        "n_plus",
+        "n_minus",
+        "theta_1",
+        "theta_2",
+        "theta_3"
+      ],
+      "outgoing_residuals": [
+        {
+          "length": 9,
+          "order": 1,
+          "weight": [
+            2,
+            2,
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "length": 8,
+          "order": 2,
+          "weight": [
+            3,
+            3,
+            3,
+            0,
+            0
+          ]
+        }
+      ],
+      "parent": {
+        "length": 9,
+        "weight": [
+          1,
+          1,
+          5,
+          2,
+          2
+        ]
+      },
+      "rank": 3,
+      "scope": "Complete allowed charges only; no basis, class existence, quantum action, or survival assertion."
+    },
+    {
+      "corrections": [
+        {
+          "length": 11,
+          "order": 0,
+          "weight": [
+            1,
+            1,
+            7,
+            2,
+            2
+          ]
+        },
+        {
+          "length": 10,
+          "order": 1,
+          "weight": [
+            2,
+            2,
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "length": 9,
+          "order": 2,
+          "weight": [
+            3,
+            3,
+            5,
+            0,
+            0
+          ]
+        }
+      ],
+      "exhaustiveness": {
+        "incoming_orders_at_least_two": "n_plus=n_minus=1-r<0",
+        "outgoing_orders_at_least_three": "theta_2=theta_3=2-r<0"
+      },
+      "incoming_sources": [
+        {
+          "length": 11,
+          "order": 1,
+          "weight": [
+            0,
+            0,
+            8,
+            3,
+            3
+          ]
+        }
+      ],
+      "native_weight_order": [
+        "n_plus",
+        "n_minus",
+        "theta_1",
+        "theta_2",
+        "theta_3"
+      ],
+      "outgoing_residuals": [
+        {
+          "length": 11,
+          "order": 1,
+          "weight": [
+            2,
+            2,
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "length": 10,
+          "order": 2,
+          "weight": [
+            3,
+            3,
+            5,
+            0,
+            0
+          ]
+        }
+      ],
+      "parent": {
+        "length": 11,
+        "weight": [
+          1,
+          1,
+          7,
+          2,
+          2
+        ]
+      },
+      "rank": 4,
+      "scope": "Complete allowed charges only; no basis, class existence, quantum action, or survival assertion."
+    }
+  ],
+  "registration_sha256": "1d230cf249ca11fd59e378389d73bccc001f91497d89526f29cfa7b306cb7b68",
+  "resources": {
+    "CPU_ns": 1766872188,
+    "peak_RSS_bytes": 14811136,
+    "wall_ns": 1769114963
+  },
+  "scope": "Only the frozen published controls were computed. No new target, finite-rank cohomology, quantum survival, or performance threshold claim.",
+  "score_claim": 0,
+  "source_files": [
+    {
+      "path": "algorithms/discovery_identity_20261205/QUANTUM_CORRECTED_CONTROL_REGISTER.json",
+      "sha256": "1d230cf249ca11fd59e378389d73bccc001f91497d89526f29cfa7b306cb7b68"
+    },
+    {
+      "path": "algorithms/discovery_identity_20261205/quantum_inventory.py",
+      "sha256": "8d4966bcf69e5a97bbf120860f9457bba98075bb47f4eca9359469b0bf5fdfa4"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+      "sha256": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py",
+      "sha256": "779c524c1283715feb6fe03d50fa8b23d596f04d134d791daa8394524d2a5dc8"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_environment.py",
+      "sha256": "89d4fca7f8f82a073b0cf7ea53d8f5c1aed308eaf3bad8a1fdd3570809165c09"
+    }
+  ],
+  "stable_controls": [
+    {
+      "Weyl_difference_terms": {
+        "9": [
+          {
+            "sign": 1,
+            "weight": [
+              3,
+              3,
+              5,
+              0,
+              0
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": -1,
+            "weight": [
+              4,
+              2,
+              5,
+              0,
+              0
+            ],
+            "weight_multiplicity": 0
+          }
+        ]
+      },
+      "dimensions": {
+        "9": 0
+      },
+      "generator_multidegrees": 0,
+      "method": "CY 4.6; native graded-reversal even-Y projection; exact supercommutative binomial product; full even Weyl differences.",
+      "name": "published-Sp3-omega",
+      "passed": true,
+      "scope": "Universal Sp trace complex before rank-dependent identities. Not finite Sp cohomology or a Cartan-injectivity assertion.",
+      "weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "Weyl_difference_terms": {
+        "11": [
+          {
+            "sign": 1,
+            "weight": [
+              3,
+              3,
+              7,
+              0,
+              0
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": -1,
+            "weight": [
+              4,
+              2,
+              7,
+              0,
+              0
+            ],
+            "weight_multiplicity": 0
+          }
+        ]
+      },
+      "dimensions": {
+        "11": 0
+      },
+      "generator_multidegrees": 0,
+      "method": "CY 4.6; native graded-reversal even-Y projection; exact supercommutative binomial product; full even Weyl differences.",
+      "name": "published-Sp4-omega",
+      "passed": true,
+      "scope": "Universal Sp trace complex before rank-dependent identities. Not finite Sp cohomology or a Cartan-injectivity assertion.",
+      "weight": [
+        3,
+        3,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "Weyl_difference_terms": {
+        "11": [
+          {
+            "sign": 1,
+            "weight": [
+              2,
+              2,
+              6,
+              1,
+              1
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": -1,
+            "weight": [
+              2,
+              2,
+              6,
+              2,
+              0
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": -1,
+            "weight": [
+              2,
+              2,
+              7,
+              0,
+              1
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": 1,
+            "weight": [
+              2,
+              2,
+              8,
+              0,
+              0
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": -1,
+            "weight": [
+              3,
+              1,
+              6,
+              1,
+              1
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": 1,
+            "weight": [
+              3,
+              1,
+              6,
+              2,
+              0
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": 1,
+            "weight": [
+              3,
+              1,
+              7,
+              0,
+              1
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": -1,
+            "weight": [
+              3,
+              1,
+              8,
+              0,
+              0
+            ],
+            "weight_multiplicity": 0
+          }
+        ]
+      },
+      "dimensions": {
+        "11": 0
+      },
+      "generator_multidegrees": 0,
+      "method": "CY 4.6; native graded-reversal even-Y projection; exact supercommutative binomial product; full even Weyl differences.",
+      "name": "published-Sp4-first-residual",
+      "passed": true,
+      "scope": "Universal Sp trace complex before rank-dependent identities. Not finite Sp cohomology or a Cartan-injectivity assertion.",
+      "weight": [
+        2,
+        2,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "Weyl_difference_terms": {
+        "11": [
+          {
+            "sign": 1,
+            "weight": [
+              0,
+              0,
+              8,
+              3,
+              3
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": -1,
+            "weight": [
+              0,
+              0,
+              8,
+              4,
+              2
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": -1,
+            "weight": [
+              0,
+              0,
+              9,
+              2,
+              3
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": 1,
+            "weight": [
+              0,
+              0,
+              9,
+              4,
+              1
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": 1,
+            "weight": [
+              0,
+              0,
+              10,
+              2,
+              2
+            ],
+            "weight_multiplicity": 0
+          },
+          {
+            "sign": -1,
+            "weight": [
+              0,
+              0,
+              10,
+              3,
+              1
+            ],
+            "weight_multiplicity": 0
+          }
+        ]
+      },
+      "dimensions": {
+        "11": 0
+      },
+      "generator_multidegrees": 0,
+      "method": "CY 4.6; native graded-reversal even-Y projection; exact supercommutative binomial product; full even Weyl differences.",
+      "name": "published-Sp4-incoming",
+      "passed": true,
+      "scope": "Universal Sp trace complex before rank-dependent identities. Not finite Sp cohomology or a Cartan-injectivity assertion.",
+      "weight": [
+        0,
+        0,
+        8,
+        3,
+        3
+      ]
+    },
+    {
+      "Weyl_difference_terms": {
+        "12": [
+          {
+            "sign": 1,
+            "weight": [
+              2,
+              2,
+              6,
+              1,
+              1
+            ],
+            "weight_multiplicity": 341
+          },
+          {
+            "sign": -1,
+            "weight": [
+              2,
+              2,
+              6,
+              2,
+              0
+            ],
+            "weight_multiplicity": 216
+          },
+          {
+            "sign": -1,
+            "weight": [
+              2,
+              2,
+              7,
+              0,
+              1
+            ],
+            "weight_multiplicity": 116
+          },
+          {
+            "sign": 1,
+            "weight": [
+              2,
+              2,
+              8,
+              0,
+              0
+            ],
+            "weight_multiplicity": 43
+          },
+          {
+            "sign": -1,
+            "weight": [
+              3,
+              1,
+              6,
+              1,
+              1
+            ],
+            "weight_multiplicity": 127
+          },
+          {
+            "sign": 1,
+            "weight": [
+              3,
+              1,
+              6,
+              2,
+              0
+            ],
+            "weight_multiplicity": 65
+          },
+          {
+            "sign": 1,
+            "weight": [
+              3,
+              1,
+              7,
+              0,
+              1
+            ],
+            "weight_multiplicity": 36
+          },
+          {
+            "sign": -1,
+            "weight": [
+              3,
+              1,
+              8,
+              0,
+              0
+            ],
+            "weight_multiplicity": 8
+          }
+        ]
+      },
+      "dimensions": {
+        "12": 18
+      },
+      "generator_multidegrees": 1119,
+      "method": "CY 4.6; native graded-reversal even-Y projection; exact supercommutative binomial product; full even Weyl differences.",
+      "name": "published-Sp4-first-terminal",
+      "passed": true,
+      "scope": "Universal Sp trace complex before rank-dependent identities. Not finite Sp cohomology or a Cartan-injectivity assertion.",
+      "weight": [
+        2,
+        2,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "Weyl_difference_terms": {
+        "10": [
+          {
+            "sign": 1,
+            "weight": [
+              3,
+              3,
+              5,
+              0,
+              0
+            ],
+            "weight_multiplicity": 60
+          },
+          {
+            "sign": -1,
+            "weight": [
+              4,
+              2,
+              5,
+              0,
+              0
+            ],
+            "weight_multiplicity": 31
+          }
+        ]
+      },
+      "dimensions": {
+        "10": 29
+      },
+      "generator_multidegrees": 133,
+      "method": "CY 4.6; native graded-reversal even-Y projection; exact supercommutative binomial product; full even Weyl differences.",
+      "name": "published-Sp4-last-residual-stable",
+      "passed": true,
+      "scope": "Universal Sp trace complex before rank-dependent identities. Not finite Sp cohomology or a Cartan-injectivity assertion.",
+      "weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "Weyl_difference_terms": {
+        "8": [
+          {
+            "sign": 1,
+            "weight": [
+              3,
+              2,
+              3,
+              1,
+              0
+            ],
+            "weight_multiplicity": 72
+          },
+          {
+            "sign": -1,
+            "weight": [
+              3,
+              2,
+              4,
+              0,
+              0
+            ],
+            "weight_multiplicity": 28
+          },
+          {
+            "sign": -1,
+            "weight": [
+              4,
+              1,
+              3,
+              1,
+              0
+            ],
+            "weight_multiplicity": 16
+          },
+          {
+            "sign": 1,
+            "weight": [
+              4,
+              1,
+              4,
+              0,
+              0
+            ],
+            "weight_multiplicity": 5
+          }
+        ]
+      },
+      "dimensions": {
+        "8": 33
+      },
+      "generator_multidegrees": 200,
+      "method": "CY 4.6; native graded-reversal even-Y projection; exact supercommutative binomial product; full even Weyl differences.",
+      "name": "published-Sp3-mixed-overlap",
+      "passed": true,
+      "scope": "Universal Sp trace complex before rank-dependent identities. Not finite Sp cohomology or a Cartan-injectivity assertion.",
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ]
+    }
+  ],
+  "terminal_Cartan_controls": [
+    {
+      "Cartan_specialization_kernel": 1,
+      "Specht_dimension": 2079,
+      "character_norm": "1",
+      "complete_even_block_types": [
+        {
+          "block_count": 1,
+          "multiplicity": 0,
+          "orbit_dimension": 1,
+          "trace_lengths": [
+            12
+          ]
+        },
+        {
+          "block_count": 2,
+          "multiplicity": 0,
+          "orbit_dimension": 66,
+          "trace_lengths": [
+            10,
+            2
+          ]
+        },
+        {
+          "block_count": 2,
+          "multiplicity": 0,
+          "orbit_dimension": 495,
+          "trace_lengths": [
+            8,
+            4
+          ]
+        },
+        {
+          "block_count": 3,
+          "multiplicity": 0,
+          "orbit_dimension": 1485,
+          "trace_lengths": [
+            8,
+            2,
+            2
+          ]
+        },
+        {
+          "block_count": 2,
+          "multiplicity": 0,
+          "orbit_dimension": 462,
+          "trace_lengths": [
+            6,
+            6
+          ]
+        },
+        {
+          "block_count": 3,
+          "multiplicity": 0,
+          "orbit_dimension": 13860,
+          "trace_lengths": [
+            6,
+            4,
+            2
+          ]
+        },
+        {
+          "block_count": 4,
+          "multiplicity": 1,
+          "orbit_dimension": 13860,
+          "trace_lengths": [
+            6,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "block_count": 3,
+          "multiplicity": 0,
+          "orbit_dimension": 5775,
+          "trace_lengths": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "block_count": 4,
+          "multiplicity": 1,
+          "orbit_dimension": 51975,
+          "trace_lengths": [
+            4,
+            4,
+            2,
+            2
+          ]
+        },
+        {
+          "block_count": 5,
+          "multiplicity": 1,
+          "orbit_dimension": 51975,
+          "trace_lengths": [
+            4,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "block_count": 6,
+          "multiplicity": 0,
+          "orbit_dimension": 10395,
+          "trace_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      ],
+      "coordinate_degree": 12,
+      "coordinate_diagram": [
+        4,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "finite_Cartan_multiplicity": 2,
+      "ordinary_polarized_diagram": [
+        7,
+        2,
+        2,
+        1
+      ],
+      "passed": true,
+      "rank": 4,
+      "scope": "All-linear-letter signed-permutation Cartan invariants. Relating this ring to finite matrix cohomology requires a separate proved theorem or exact full map certificate.",
+      "source": {
+        "path": "algorithms/sp4_discovery_20261204/terminal_cartan_characters.py",
+        "sha256": "d63fcd7d5cf9a0545fdb61c61cbafba403af40ca5487ae8f6ccf3278d6e6e302"
+      },
+      "stable_Cartan_multiplicity": 3
+    },
+    {
+      "Cartan_specialization_kernel": 3,
+      "Specht_dimension": 1925,
+      "character_norm": "1",
+      "complete_even_block_types": [
+        {
+          "block_count": 1,
+          "multiplicity": 0,
+          "orbit_dimension": 1,
+          "trace_lengths": [
+            12
+          ]
+        },
+        {
+          "block_count": 2,
+          "multiplicity": 0,
+          "orbit_dimension": 66,
+          "trace_lengths": [
+            10,
+            2
+          ]
+        },
+        {
+          "block_count": 2,
+          "multiplicity": 0,
+          "orbit_dimension": 495,
+          "trace_lengths": [
+            8,
+            4
+          ]
+        },
+        {
+          "block_count": 3,
+          "multiplicity": 0,
+          "orbit_dimension": 1485,
+          "trace_lengths": [
+            8,
+            2,
+            2
+          ]
+        },
+        {
+          "block_count": 2,
+          "multiplicity": 0,
+          "orbit_dimension": 462,
+          "trace_lengths": [
+            6,
+            6
+          ]
+        },
+        {
+          "block_count": 3,
+          "multiplicity": 0,
+          "orbit_dimension": 13860,
+          "trace_lengths": [
+            6,
+            4,
+            2
+          ]
+        },
+        {
+          "block_count": 4,
+          "multiplicity": 1,
+          "orbit_dimension": 13860,
+          "trace_lengths": [
+            6,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "block_count": 3,
+          "multiplicity": 0,
+          "orbit_dimension": 5775,
+          "trace_lengths": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "block_count": 4,
+          "multiplicity": 1,
+          "orbit_dimension": 51975,
+          "trace_lengths": [
+            4,
+            4,
+            2,
+            2
+          ]
+        },
+        {
+          "block_count": 5,
+          "multiplicity": 2,
+          "orbit_dimension": 51975,
+          "trace_lengths": [
+            4,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "block_count": 6,
+          "multiplicity": 1,
+          "orbit_dimension": 10395,
+          "trace_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        }
+      ],
+      "coordinate_degree": 12,
+      "coordinate_diagram": [
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "finite_Cartan_multiplicity": 2,
+      "ordinary_polarized_diagram": [
+        6,
+        2,
+        2,
+        2
+      ],
+      "passed": true,
+      "rank": 4,
+      "scope": "All-linear-letter signed-permutation Cartan invariants. Relating this ring to finite matrix cohomology requires a separate proved theorem or exact full map certificate.",
+      "source": {
+        "path": "algorithms/sp4_discovery_20261204/terminal_cartan_characters.py",
+        "sha256": "d63fcd7d5cf9a0545fdb61c61cbafba403af40ca5487ae8f6ccf3278d6e6e302"
+      },
+      "stable_Cartan_multiplicity": 5
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "scope": "Two registered existing Sp3 controls only; no new discovery or speed point",
+  "independent_checks": [
+    {
+      "path": "algorithms/discovery_identity_20261205/controls/small-full",
+      "passed": true,
+      "checks": {
+        "raw_coefficients": 2980,
+        "raw_minors": 8,
+        "raising_minor_coordinates": 250,
+        "raw_rows": 42,
+        "exact_highest_rows": 20,
+        "modular_highest_rows": 20,
+        "exact_Q0_coefficients": 4016,
+        "Q0_minor_coordinates": 225
+      },
+      "raw_dimension": 42,
+      "highest_identity_dimension": 20,
+      "Q0_rank": 15,
+      "outgoing_identity_dimension": 15,
+      "fortuitous_dimension": 0,
+      "determinant": 1024,
+      "packet_sha256": "d7abbfc50306a5ee5f844d9faeafa305eb5e3d1825cf5783e4aa499176761a48",
+      "executed_producer_sha256": "5ee569bcac8dd73c051d8c1327a11fa847ed2e3e53858ac29d89912c526aa47d"
+    },
+    {
+      "path": "algorithms/discovery_identity_20261205/controls/small-leading",
+      "passed": true,
+      "checks": {
+        "raw_coefficients": 2980,
+        "raw_minors": 8,
+        "raising_minor_coordinates": 250,
+        "raw_rows": 42,
+        "exact_highest_rows": 20,
+        "modular_highest_rows": 20,
+        "exact_Q0_coefficients": 4016,
+        "Q0_minor_coordinates": 225
+      },
+      "raw_dimension": 42,
+      "highest_identity_dimension": 20,
+      "Q0_rank": 15,
+      "outgoing_identity_dimension": 15,
+      "fortuitous_dimension": 0,
+      "determinant": 1024,
+      "packet_sha256": "dcbb83ea5bb22bf929a7d231eeb399427387008a4474f8e1cbb57f1ab41417d7",
+      "executed_producer_sha256": "5ee569bcac8dd73c051d8c1327a11fa847ed2e3e53858ac29d89912c526aa47d"
+    }
+  ],
+  "source_sha256": {
+    "algorithms/discovery_identity_20261205/REVIEW_identity_controls.py": "bd1c7f284e0396c65af18984aebfe0ca4ba2f52e1a55a7773cb0d106476e796e",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/discovery_character_20261205/independent_check.py": "5232d79ded1ad1f0ce0ef15c78be01ed400c4f592667221f0870602536a42fa7",
+    "algorithms/symplectic_independent_20261204/characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876",
+    "algorithms/discovery_identity_20261205/IDENTITY_CONTROL_REGISTER.json": "4ccbb96c4144848f123ebfbb6da8559bf0cc4d2121cab8f1db77b13c1e8e8375"
+  },
+  "wall_ns": 907719541,
+  "cpu_ns": 906099070,
+  "maximum_self_rss_KiB": 82064
+}

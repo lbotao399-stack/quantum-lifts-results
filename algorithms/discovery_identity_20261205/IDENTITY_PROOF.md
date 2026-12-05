@@ -141,6 +141,56 @@ equations for every expanded residue; with `--exact`, it also checks all full
 integer raising equations. `Q0` is applied only after this complete expansion.
 Failure of either rank saturation remains unknown, just as in full mode.
 
+`--decorated` extends this option to length `2*N+4`, retaining trace counts
+at least `N+1`. It adds three exact constructions: multiplying a Pfaffian by
+a two-letter trace; replacing a slot by a cubic word plus its graded reverse;
+and replacing two distinct slots by their graded commutators. The adjoint
+anti-involution sends a cubic word to minus its graded reverse, so that cubic
+sum is adjoint with the exact parity of its three inputs. All coefficients,
+including coincident-letter factors, are retained. No division by two or
+symmetrization factorial is introduced.
+
+For a trace-product generator, both the leading Pfaffian trace count and its
+next trace count can contribute to the retained projection. The code expands
+all generic diagrams meeting that cutoff before multiplying. For the two
+adjoint substitutions, only the original leading pair-trace term contributes
+to that projection. Thirty exact integer/exterior controls compare each
+projected generator to the literal projection of its full expansion, for
+both ranks three and four and five parity patterns per construction. The
+complete character saturation remains mandatory and no spanning theorem for
+these three construction types is assumed.
+
+## Positive quotient through universal Cartan
+
+Under the independently reviewed stable Cartan injection, a formal cycle is
+a formal boundary exactly when its universal symbolic Cartan restriction
+vanishes. Thus on the complete outgoing identity space, take the joint
+kernel of the full literal `Q0` and exact universal Cartan maps. Divide that
+kernel by the full literal image of the complete source identity space.
+`identity_quotient.py` implements this complete quotient and tags the two
+coordinate spaces separately.
+
+First, unit modular minors give lower bounds for the source-image rank and
+outgoing joint-map rank. Subtracting both from the complete outgoing identity
+dimension gives a rigorous quotient upper bound. Zero is a complete negative
+answer. A positive upper bound is still unknown.
+
+For a positive answer, lift complete source and target highest identity bases
+over the rationals. Select independent integer equations using modular
+minors, compute their exact nullspaces and check every full original equation
+on every nullspace vector. This proves the exact joint kernel dimension and
+the exact source-image rank. Independent representatives are retained only
+when their modular rank reaches the now-known exact quotient dimension.
+Finally construct exact rational native-coordinate functionals, check that
+they annihilate every complete source identity boundary, and check that they
+pair as the identity matrix with the chosen representatives.
+
+The resulting objects are exact fortuitous *relation* classes. A full
+explicit native finite cochain representative still requires constructing a
+literal formal primitive. The quotient receipt clearly records whether
+that additional step has occurred; the identity solver does not conflate a
+relation polynomial with its primitive.
+
 ## Reproducibility scope
 
 The packet records every selected raw identity's exact generating recipe,
