@@ -6,7 +6,7 @@ $$
 \det M_{704}=313\pmod {1009}.
 $$
 
-The published character gives dimension 704. The full native matrices and cubic tensors have denominators invertible at 1009. The minor therefore proves that these cochains form a basis over the rationals. Its columns select actual derivatives with respect to the 52 native colour coordinates of four first jets at five fixed integral assignments. [Character inventory](../f4_complete_source_20261124/second_source_inventory.json) · [Minor and original coordinates](data/minor.json)
+The published character gives dimension 704. The full native matrices and cubic tensors have denominators invertible at 1009. The minor therefore proves that these cochains form a basis over the rationals. Its columns select actual derivatives with respect to the 52 native colour coordinates of four first jets at five fixed integral assignments. Explicit native primitives now split the **entire 703-dimensional classical image**. [Character inventory](../f4_complete_source_20261124/second_source_inventory.json) · [Minor and original coordinates](data/minor.json) · [Rational right inverse](RIGHT_INVERSE.md)
 
 | Independent rows | Count | Cumulative rank |
 |---|---:|---:|
@@ -39,5 +39,7 @@ From the repository root, with NumPy and python-flint installed, run
 python3 algorithms/f4_terminal_saturation_20261205/verify.py
 python3 algorithms/f4_terminal_saturation_20261205/cartan.py
 ```
+
+With SciPy also installed, run `primitives.py` and `verify_primitives.py` in the same directory using Python. The two programs respectively reconstruct the rational right inverse and verify every trace coefficient and every marked graph type independently.
 
 Both commands authenticate and reassemble the two existing native archives in temporary directories. To reproduce the new coefficient calculations, compile `../f4_tensor_independent_20261205/integer_reverse_right.cpp` and `half_oracle.cpp` as separate C++17 shared libraries with `-O3 -shared -fPIC`. With SciPy installed, `evaluate.py` builds the four- or six-cubic row files. `replay_rows.py` regenerates all selected coefficients by the other contraction path. The numerical prime certifies rational independence. The exact Cartan calculation uses integers throughout. The full middle basis and action on the full predecessor space remain open.

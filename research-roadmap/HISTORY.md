@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Complete native F4 terminal basis and outgoing image
+
+The full 704-dimensional terminal basis has determinant 313 modulo 1009 in original evaluation coordinates. Explicit rational primitives split all 703 outgoing image directions. The trace construction uses 1419 marked terms and the independent verifier checks every one of the 7,311,616 ordered native quartics. The full middle kernel has dimension 3017. The incoming rank is still 3016 or 3017, depending on the last closed product. L-C04 remains open at 57/100. [Native basis](../algorithms/f4_terminal_saturation_20261205/README.md) · [Rational right inverse](../algorithms/f4_terminal_saturation_20261205/RIGHT_INVERSE.md)
+
 ## 2026-12-05 — Independent native Albert replay completes rank591
 
 All48 new rows have been independently reconstructed at every registered point using integer C++ and separately reconstructed rational corners:49920 terminal derivatives,74880 left-source coefficients,240 scalars. The determinant6 minor overF1009 and inherited543-row certificate therefore give a native rank591 lower bound. The frozen producer packet remains unchanged. Full-process performance accounting was not collected for this first replay; its exact recorded timing scope is disclosed. No scoring gate is newly met; official score57/100. [Complete supplement](../algorithms/f4_tensor_independent_20261205/FIRST48_COMPLETION.md).
