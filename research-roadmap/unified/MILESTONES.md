@@ -608,9 +608,9 @@ Maximum: **23 points**.
 
 **Scored prerequisites:** F-A02, L-C03.
 
-**Assessment:** All 10007 predecessors, 3720 middle cochains and 704 terminal cochains have native rational frames. The outgoing rank is 703. The full incoming rank is bounded by 3016 and 3017. The determinant-flavour and third-jet images intersect in exactly 118 dimensions.
+**Assessment:** All native frames are complete. The outgoing rank is 703. The complete incoming matrix has rank 3016 modulo 1009 and the closed product spans the one-dimensional modular middle cohomology. The rational incoming rank is 3016 or 3017.
 
-**Next calculation:** Resolve the last incoming rank over the rationals and give the complete homogeneous solutions in the common native frames.
+**Next calculation:** Test the last native middle coefficient on every rational incoming image and use the resulting rank to construct all homogeneous solutions.
 
 #### Source test L-C04
 
@@ -630,7 +630,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [f4_sixth_second_map](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b362a657a92a929d13fba7ef102dc29753edcbc9/algorithms/f4_complete_source_20261124/README.md); [f4_native_middle_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3e2407849480f0f3f31555f338a55dab35b05df6/algorithms/f4_third_jet_injection_20261205/MIDDLE.md); [f4_native_predecessor_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3244c4363c67b574e44a3496214007845ac91659/algorithms/f4_exterior_covariants_20261205/SOURCE.md); [f4_native_intersection_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/bda47bfa85c15cfd9920be5f7e30ce65856f1d35/algorithms/f4_exterior_covariants_20261205/OVERLAP.md).
+**Pinned evidence:** [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [f4_sixth_second_map](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b362a657a92a929d13fba7ef102dc29753edcbc9/algorithms/f4_complete_source_20261124/README.md); [f4_native_middle_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3e2407849480f0f3f31555f338a55dab35b05df6/algorithms/f4_third_jet_injection_20261205/MIDDLE.md); [f4_native_predecessor_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3244c4363c67b574e44a3496214007845ac91659/algorithms/f4_exterior_covariants_20261205/SOURCE.md); [f4_native_intersection_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/bda47bfa85c15cfd9920be5f7e30ce65856f1d35/algorithms/f4_exterior_covariants_20261205/OVERLAP.md); [f4_full_native_incoming_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/841e82f7579aca3820081a3f5fb37c6c0f9857b5/algorithms/f4_exterior_covariants_20261205/INCOMING.md).
 
 ### L-C05
 

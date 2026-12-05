@@ -612,9 +612,10 @@
         "f4_sixth_second_map",
         "f4_native_middle_20261205",
         "f4_native_predecessor_20261205",
-        "f4_native_intersection_20261205"
+        "f4_native_intersection_20261205",
+        "f4_full_native_incoming_20261205"
       ],
-      "next_action": "Resolve the last incoming rank over the rationals and give the complete homogeneous solutions in the common native frames.",
+      "next_action": "Test the last native middle coefficient on every rational incoming image and use the resulting rank to construct all homogeneous solutions.",
       "id": "L-C04",
       "track": "B",
       "points": 1,
@@ -626,7 +627,7 @@
         "L-C03"
       ],
       "receipts": [],
-      "assessment": "All 10007 predecessors, 3720 middle cochains and 704 terminal cochains have native rational frames. The outgoing rank is 703. The full incoming rank is bounded by 3016 and 3017. The determinant-flavour and third-jet images intersect in exactly 118 dimensions."
+      "assessment": "All native frames are complete. The outgoing rank is 703. The complete incoming matrix has rank 3016 modulo 1009 and the closed product spans the one-dimensional modular middle cohomology. The rational incoming rank is 3016 or 3017."
     },
     {
       "title": "A solver avoids storing the full dense maps",
