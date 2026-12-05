@@ -153,9 +153,15 @@ def reconstruct_recipe(rank, recipe):
     raise ValueError('Unknown exact identity recipe')
 
 
-def raw_content_basis(rank, content, prime, seed, extra_recipes=1024, leading=False, decorated=False):
+def raw_content_basis(rank, content, prime, seed, extra_recipes=1024, leading=False, decorated=False,
+                      minimum_traces=None):
     dimensions = content_dimensions(content, rank)
     target = dimensions['identity_dimension']
+    cutoff = (rank + 1 if leading else 0) if minimum_traces is None else minimum_traces
+    if cutoff < 0 or (cutoff and not leading):
+        raise ValueError('A nonnegative trace cutoff requires projected-coordinate mode')
+    if leading and cutoff != rank + 1 and not decorated:
+        raise ValueError('General trace cutoffs require the decorated projection generator')
     allowed = (2 * rank + 2, 2 * rank + 3, 2 * rank + 4) if decorated else (2 * rank + 2, 2 * rank + 3)
     if leading and target and len(content) not in allowed:
         raise ValueError('Leading-coordinate mode is outside the implemented identity lengths')
@@ -181,7 +187,7 @@ def raw_content_basis(rank, content, prime, seed, extra_recipes=1024, leading=Fa
     if target:
         if decorated:
             import decorated_pfaffian
-            stream = decorated_pfaffian.relations(rank, content, leading)
+            stream = decorated_pfaffian.relations(rank, content, leading, cutoff)
         else:
             stream = structured_relations(rank, content, leading)
         for row, recipe in stream:
@@ -194,7 +200,7 @@ def raw_content_basis(rank, content, prime, seed, extra_recipes=1024, leading=Fa
             row = pfaffian.relation(rank, content, recipe['selected_vertices'],
                 recipe['remaining_matching'], native.canonical, native.is_ferm)
             if leading:
-                row = {word: value for word, value in row.items() if len(word) >= rank + 1}
+                row = {word: value for word, value in row.items() if len(word) >= cutoff}
             accept(row, recipe)
             if len(rows) == target:
                 break
@@ -205,7 +211,7 @@ def raw_content_basis(rank, content, prime, seed, extra_recipes=1024, leading=Fa
         'unit_minor_determinant': math.prod(pivot_values) % prime,
         'prime': prime,
         'row_representation': 'maximum-trace-projection' if leading else 'complete-polynomial',
-        'minimum_retained_trace_count': rank + 1 if leading else None,
+        'minimum_retained_trace_count': cutoff,
         'decorated_generators': decorated}
     return rows, recipes, info
 
@@ -303,12 +309,16 @@ def highest_basis(rows, expected, prime, exact=False):
 
 
 def build(rank, weight, length, output, prime=1000003, seed=41611,
-          extra_recipes=1024, exact=False, q_image=True, leading=False, decorated=False):
+          extra_recipes=1024, exact=False, q_image=True, leading=False, decorated=False,
+          minimum_traces=None, projection_only=False):
     if rank < 3 or not fmpz(prime).is_prime() or len(weight) != 5 or min(weight) < 0:
         raise ValueError('Require rank at least three, nonnegative native weight and prime modulus')
     output = Path(output)
     output.mkdir(parents=True, exist_ok=True)
     started = time.monotonic_ns()
+    cutoff = (rank + 1 if leading else 0) if minimum_traces is None else minimum_traces
+    if projection_only and not leading:
+        raise ValueError('Projection-only packets require a declared fixed trace-count projection')
     stable_rank = max(length, rank)
     stable = sp3_blocks.dimensions(tuple(weight), length, stable_rank, native)
     finite = sp3_blocks.dimensions(tuple(weight), length, rank, native)
@@ -317,7 +327,7 @@ def build(rank, weight, length, output, prime=1000003, seed=41611,
     grouped, grouped_recipes, content_records, provenance = defaultdict(list), defaultdict(list), [], []
     for index, content in enumerate(native.contents(tuple(weight), length)):
         rows, recipes, info = raw_content_basis(rank, content, prime,
-            seed + 104729 * index, extra_recipes, leading, decorated)
+            seed + 104729 * index, extra_recipes, leading, decorated, cutoff)
         content_records.append(info)
         if not info['complete']:
             native.save_json(output / 'incomplete.json', {'status': 'unknown', 'content': info})
@@ -339,7 +349,7 @@ def build(rank, weight, length, output, prime=1000003, seed=41611,
         if not rows and not expected:
             continue
         values, certificate, exact_values = highest_basis(rows, expected, prime, exact)
-        if leading:
+        if leading and not projection_only:
             used = {index for recipe in certificate['modular_kernel_recipes'] for index in recipe}
             used.update(index for recipe in certificate['exact_lift_recipes']
                         for index, value in enumerate(recipe) if value)
@@ -360,9 +370,17 @@ def build(rank, weight, length, output, prime=1000003, seed=41611,
             certificate['modular_highest_rows'] = [encode(row) for row in values]
             certificate['expanded_raw_indices'] = sorted(used)
             certificate['raising_minor_coordinates'] = 'maximum-trace-projection'
-        else:
+        elif not projection_only:
             expanded_count += len(rows)
             certificate['raising_minor_coordinates'] = 'complete-polynomial'
+        else:
+            certificate['modular_projected_highest_rows'] = [encode(row) for row in values]
+            certificate['raising_minor_coordinates'] = 'fixed-trace-count-projection'
+            certificate['exact_rows_are_projection_coordinates'] = True
+            certificate['all_literal_raising_equations_checked'] = False
+            certificate['highest_weight_lift_proved_by_complete_rank_saturation'] = True
+            if cutoff <= 1:
+                expanded_count += len(rows)
         blocks.append({'skeleton': key, 'raw_rows': [encode(row) for row in rows],
                        'modular_highest_offset': len(highest), **certificate})
         highest.extend(values)
@@ -376,9 +394,12 @@ def build(rank, weight, length, output, prime=1000003, seed=41611,
         'complete_highest_identity_dimension': len(highest),
         'formal_cochain_basis_generated': False, 'finite_source_frame_generated': False,
         'leading_coordinate_mode': leading, 'full_source_identity_rows_expanded': expanded_count,
+        'projection_only': projection_only, 'minimum_retained_trace_count': cutoff,
         'decorated_generators': decorated,
         'all_native_fermion_degrees_retained': True,
-        'exact_highest_lifts': len(exact_highest), 'positive_cohomology_claim': False}
+        'exact_highest_lifts': 0 if projection_only else len(exact_highest),
+        'exact_highest_projection_rows': len(exact_highest) if projection_only else 0,
+        'positive_cohomology_claim': False}
     if q_image:
         images = [{word: value % prime for word, value in native.q(row).items() if value % prime}
                   for row in highest]
@@ -453,10 +474,17 @@ if __name__ == '__main__':
         help='Include product, cubic-adjoint and two-commutator identities two letters above minimal degree')
     parser.add_argument('--auto-fallback', action='store_true',
         help='Automatically retain an unknown projection attempt and retry with full polynomial coordinates')
+    parser.add_argument('--minimum-traces', type=int,
+        help='Retain every trace-count coordinate at or above this fixed cutoff')
+    parser.add_argument('--projection-only', action='store_true',
+        help='Return explicitly projected highest rows without expanding full identity polynomials')
     args = parser.parse_args()
     if args.auto_fallback:
+        if args.projection_only or args.minimum_traces is not None:
+            parser.error('Use filtered_quotient.py for adaptive projection-only execution')
         auto_build(args.rank, tuple(args.weight), args.length, args.output, args.prime,
             args.seed, args.extra_recipes, args.exact, not args.no_q_image, args.decorated)
     else:
         build(args.rank, tuple(args.weight), args.length, args.output, args.prime,
-            args.seed, args.extra_recipes, args.exact, not args.no_q_image, args.leading, args.decorated)
+            args.seed, args.extra_recipes, args.exact, not args.no_q_image, args.leading, args.decorated,
+            args.minimum_traces, args.projection_only)

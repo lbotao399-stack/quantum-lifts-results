@@ -66,6 +66,16 @@ def _fresh(content, parity, index=0):
 
 def reconstruct(rank, recipe, minimum_traces=0):
     kind = recipe['kind']
+    if kind in ('minimal-pfaffian', 'commutator-pfaffian'):
+        pair_word = native.decoded(recipe['pair_word'])
+        if len(pair_word) != rank + 1 or any(len(trace) != 2 for trace in pair_word):
+            raise ValueError('Recipe has incorrect Pfaffian order')
+        row = dict(pfaffian_projection(pair_word, minimum_traces))
+        if kind == 'commutator-pfaffian':
+            placeholder = _decode_letter(recipe['placeholder'])
+            left, right = _decode_letter(recipe['left']), _decode_letter(recipe['right'])
+            row = source.substitute(row, placeholder, _commutator(left, right))
+        return row
     if kind not in ('trace-product-pfaffian', 'cubic-pfaffian', 'double-commutator-pfaffian'):
         row = source.reconstruct_recipe(rank, recipe)
         return {word: value for word, value in row.items() if len(word) >= minimum_traces}
@@ -91,13 +101,17 @@ def reconstruct(rank, recipe, minimum_traces=0):
     return row
 
 
-def relations(rank, content, leading=False):
+def relations(rank, content, leading=False, minimum_traces=None):
+    cutoff = (rank + 1 if leading else 0) if minimum_traces is None else minimum_traces
     if len(content) <= 2 * rank + 3:
-        yield from source.structured_relations(rank, content, leading)
+        if cutoff:
+            for _, recipe in source.structured_relations(rank, content, leading=True):
+                yield reconstruct(rank, recipe, cutoff), recipe
+        else:
+            yield from source.structured_relations(rank, content, False)
         return
     if len(content) != 2 * rank + 4:
         return
-    cutoff = rank + 1 if leading else 0
     pairs = sorted(set(combinations(content, 2)))
     for pair in pairs:
         sign, canonical_pair = native.canonical((pair,))
