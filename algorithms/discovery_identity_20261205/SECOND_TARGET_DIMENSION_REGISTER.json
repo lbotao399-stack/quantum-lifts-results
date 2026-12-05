@@ -1,0 +1,14 @@
+{
+  "schema":"first-identity-second-target-dimension-control-v1",
+  "date":"2026-12-05",
+  "purpose":"Check the generic first-identity/odd-terminal dimension formula on the already completed Sp4 quantum target.",
+  "target":{"rank":4,"weight":[3,3,5,0,0],"length":10},
+  "expected":{"stable_middle":1455,"finite_middle":1451,"stable_terminal":228,"finite_terminal":227,"stable_H":29,"finite_H":26},
+  "formula":"29+(228-227)-(1455-1451)=26",
+  "implementation":"quantum_target_dimension.py",
+  "mathematical_inputs":["Complete symplectic SFT first-identity leading-pair projection for the full graded native jet alphabet.","Universal Cartan has coefficient2 per native pair trace and preserves trace count.","At odd all-linear terminal length, Q0 and universal Cartan are both identically zero.","Complete stable cohomology character and exact finite/stable native characters."],
+  "baseline":"Sp4 LAST_TARGET_PROOF.md plus the independently corrected stable terminal dimension228; existing control only.",
+  "resource_policy":{"CPU_seconds":600,"address_space_bytes":3221225472,"workers":1},
+  "scope":"No new rank or discovery task; no Sp5 computation; no finite Cartan injectivity inferred without its actual finite minor.",
+  "score_claim":0
+}
