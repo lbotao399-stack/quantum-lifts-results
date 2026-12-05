@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Both native projections of the F4 boundary image
+
+The projected ranks are $1845$ and $1865$. Their two pure-component subspaces inside the joint image have dimensions $1151$ and $1171$, leaving a quotient of dimension $694$. Every assignment to the $6991$ free predecessors now gives an explicit rational vector. An independent substitution tests all $10007$ coefficients at once. [Native tables, proof and solver](../algorithms/f4_exterior_covariants_20261205/FIBRES.md)
+
 ## 2026-12-05 — Full rational correction space of R-007
 
 The level-30 $SU(3)$ correction equations through the charge cutoff at order four have rank $64035$ on $97727$ variables. Every rational partial solution extends. The fourth correction has $344$ homogeneous directions, all exact. [Proof, native terminal replay and dimensions](../algorithms/su3_coupled_rank_20261205/README.md#extension-through-the-last-allowed-order)

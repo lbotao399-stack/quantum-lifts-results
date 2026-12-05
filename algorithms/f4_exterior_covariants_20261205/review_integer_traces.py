@@ -39,6 +39,29 @@ def original_rules(bank, third, residual=(2, 3)):
     return {k:v for k,v in result.items() if v}
 
 
+def replace_flavour(rules, old, new):
+    """Differentiate each alternating first-jet column and the inserted colour bracket."""
+    result = Counter()
+    for columns, weight in rules.items():
+        for i, column in enumerate(columns):
+            if old not in column or new in column:
+                continue
+            changed = tuple(new if v == old else v for v in column)
+            ordered = columns[:i] + (tuple(sorted(changed)),) + columns[i+1:]
+            result[ordered] += sign(changed) * weight
+    return result
+
+
+def component_rules(bank, third, component):
+    first = original_rules(bank, third)
+    if component == 0:
+        return first
+    second = Counter({k: 4*v for k, v in original_rules(bank, third, (1, 2)).items()})
+    second.subtract(replace_flavour(first, 1, 3))
+    second.subtract(replace_flavour(replace_flavour(first, 1, 2), 2, 3))
+    return {k: v for k, v in second.items() if v}
+
+
 def flags(rule):
     assignments, weights = [], []
     for term, c in rule.items():
@@ -158,10 +181,10 @@ def ordered_values(plan, fields, native):
     return coeff @ (opened[open_ids] * factor[:,None])
 
 
-def run(name, archive, detector, checkpoint):
+def run(name, archive, detector, checkpoint, component=0):
     bank = json.loads(gzip.decompress(source(name,HERE/"data").read_bytes()))
     third, heights = name.startswith("third-"),tuple(bank["heights"])
-    rule = original_rules(bank, third)
+    rule = component_rules(bank, third, component)
     labels, signs = flags(rule)
     d = json.loads(gzip.decompress(detector.read_bytes()))
     cols = np.array(d["point_colour_columns"])
@@ -202,5 +225,6 @@ if __name__ == "__main__":
     ap.add_argument("--archive",type=Path,required=True)
     ap.add_argument("--detector",type=Path,required=True)
     ap.add_argument("--checkpoint",type=Path,required=True)
+    ap.add_argument("--component",type=int,choices=(0,1),default=0)
     args=ap.parse_args()
-    run(args.family,args.archive,args.detector,args.checkpoint)
+    run(args.family,args.archive,args.detector,args.checkpoint,args.component)

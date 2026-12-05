@@ -33,7 +33,7 @@ def graph_values(records, heights, fields):
         for j, rec in enumerate(records):
             join = rec["join"]
             aligned = right.transpose(np.argsort(join))
-            if mode == "gram_test":
+            if mode in ("test1", "gram_test"):
                 gram = native.reshape(52, 676) @ first[-1].T.ravel()
                 values[j] += factor * dot(left, aligned) * gram.astype(object)
             elif mode in ("", "gram"):
@@ -43,8 +43,9 @@ def graph_values(records, heights, fields):
     return (4 * 81 // denominator) * values
 
 
-def run(kind, frame, detector, checkpoint):
-    bank = json.loads(gzip.decompress((MIDDLE / "middle-4431.json.gz").read_bytes()))
+def run(kind, frame, detector, checkpoint, component=0):
+    shape = ("4431", "4332")[component]
+    bank = json.loads(gzip.decompress((MIDDLE / f"middle-{shape}.json.gz").read_bytes()))
     certificate = json.loads(gzip.decompress(detector.read_bytes()))
     columns = np.array(certificate["point_colour_columns"])
     raw = gzip.decompress(frame.read_bytes())
@@ -98,5 +99,6 @@ if __name__ == "__main__":
     ap.add_argument("--frame", type=Path, required=True)
     ap.add_argument("--detector", type=Path, required=True)
     ap.add_argument("--checkpoint", type=Path, required=True)
+    ap.add_argument("--component", type=int, choices=(0, 1), default=0)
     args = ap.parse_args()
-    run(args.kind, args.frame, args.detector, args.checkpoint)
+    run(args.kind, args.frame, args.detector, args.checkpoint, args.component)

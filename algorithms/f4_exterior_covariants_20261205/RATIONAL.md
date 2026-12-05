@@ -9,6 +9,8 @@ $$
 
 The [original closed product](../f4_complete_source_20261124/closed_product_rational.json) generates the one-dimensional middle cohomology.
 
+The [rational primitive solver](FIBRES.md) evaluates all 6991 free predecessor coordinates, decomposes a native middle cochain, and gives exact ranks for both projections of the boundary image.
+
 ## A rational functional on every boundary
 
 Extract the coefficient of the oriented second jet $Y_{23}$. It vanishes identically on all 1869 middle cochains of first-jet shape $(4,3,3,2)$. On the 1851 cochains of shape $(4,4,3,1)$ it equals four times the original highest covariant. Take the 1851 specified evaluations on the original colour generators at 43 integral quadruples of first jets. Multiplication by 81 clears the native metric denominators. The determinant of this integer middle table is 756 modulo 1009. [Middle basis proof](../f4_third_jet_injection_20261205/MIDDLE.md) · [Registered test](INTEGER_TEST.md) · [Integer table](data/rational/middle.i64.gz)

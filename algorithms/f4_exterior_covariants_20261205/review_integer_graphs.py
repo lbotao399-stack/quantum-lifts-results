@@ -16,7 +16,7 @@ from incoming_matrix import FAMILIES, HERE, source
 from albert_scalar import historical_corners
 from cubic_boundaries import CUBIC
 from literal_graphs import flags_with_holes
-from review_integer_traces import original_rules
+from review_integer_traces import component_rules
 from trace_boundaries import NATIVE
 from verify import ADJOINT
 from verify_native import sign
@@ -181,9 +181,9 @@ def forward_graphs(recs, heights, x, ops, coords, rules, third, parity):
     return (81//den)*ans
 
 
-def run(name,archive,detector,checkpoint):
+def run(name,archive,detector,checkpoint,component=0):
     b=json.loads(gzip.decompress(source(name,HERE/"data").read_bytes()))
-    third=name.startswith("third-"); rule=original_rules(b,third)
+    third=name.startswith("third-"); rule=component_rules(b,third,component)
     cols=np.array(json.loads(gzip.decompress(detector.read_bytes()))["point_colour_columns"])
     raw=gzip.decompress(archive.read_bytes());ref=np.frombuffer(raw,dtype="<i8").reshape(-1,len(cols))
     digest=sha256(raw).hexdigest();del raw
@@ -214,5 +214,6 @@ if __name__=="__main__":
     ap.add_argument("--archive",type=Path,required=True)
     ap.add_argument("--detector",type=Path,required=True)
     ap.add_argument("--checkpoint",type=Path,required=True)
+    ap.add_argument("--component",type=int,choices=(0,1),default=0)
     args=ap.parse_args()
-    run(args.family,args.archive,args.detector,args.checkpoint)
+    run(args.family,args.archive,args.detector,args.checkpoint,args.component)
