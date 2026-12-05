@@ -34,6 +34,10 @@ def read(path):
     return json.loads(gzip.decompress(path.read_bytes()) if path.suffix == '.gz' else path.read_text())
 
 
+def decode_rational(rows):
+    return {native.decoded(word): Fraction(value) for value, word in rows if Fraction(value)}
+
+
 def transport(rank, primitive, relation, detector, outdir):
     if rank < 3:
         raise ValueError('The native discovery domain starts at symplectic rank three')
@@ -126,7 +130,7 @@ if __name__ == '__main__':
     q = read(args.quotient)
     if q['receipt']['fortuitous_dimension'] != 1:
         raise ValueError('This transport route requires the complete one-dimensional companion quotient')
-    primitive = source.decode(read(args.primitive)['primitive'])
-    relation = source.decode(read(args.relation)['polynomial'])
-    detector = source.decode(q['identity_boundary_separating_functionals'][0])
+    primitive = decode_rational(read(args.primitive)['primitive'])
+    relation = decode_rational(read(args.relation)['polynomial'])
+    detector = decode_rational(q['identity_boundary_separating_functionals'][0])
     transport(args.rank, primitive, relation, detector, args.output)
