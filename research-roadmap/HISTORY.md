@@ -1,5 +1,41 @@
 # Roadmap history
 
+## 2026-12-05 — All rational first corrections of R-007 extend
+
+The complete level-30 $SU(3)$ correction equations have rational rank $50147$ on $77639$ original variables. Each assignment to the $10308$ free first-correction coordinates has a second-correction fibre of dimension $17184$. In target 31, the direct second-order source has 480 nonzero native evaluations and an exact second correction on 424 pivot rows. L-C05 still requires the full production solver comparison. [Rational ranks](../algorithms/su3_coupled_rank_20261205/README.md) · [Native projected equations](../algorithms/su3_coupled_rank_20261205/PROJECTIONS.md)
+
+## 2026-12-05 — The rational F4 sixth-power source
+
+The original 87-term product pairs to $243/2$ with a rational functional annihilating all 10,007 predecessors. Its class generates the full middle cohomology. The incoming rank is 3016, the outgoing rank is 703, and the predecessor kernel has dimension 6991. The regular matched-product completion has nonzero reduction modulo $\hbar$. [Native proof and exact data](../algorithms/f4_exterior_covariants_20261205/RATIONAL.md)
+
+## 2026-12-05 — Complete native F4 incoming matrix at the prime 1009
+
+All 37,226,040 entries are available. Two eliminations give rank 3016 and determinant 207 on the selected minor. The original 87-term product enlarges the rank to 3017, with determinant 327. Its separating functional annihilates all 10,007 images and pairs to 645 with the product. The rational rank decision remains open at 57/100. [Native matrix and rational oracle](../algorithms/f4_exterior_covariants_20261205/INCOMING.md)
+
+## 2026-12-05 — All native level-36 predecessor representatives
+
+The eight two-second-jet frames saturate their character dimensions. Independent multiplication of the original tensors reproduces 18,725,772 entries. The full 10,007-dimensional predecessor has determinant 558 modulo 1009. All 9103 exterior representatives have a rational differential, with 18,206 exact source and image values checked independently at one integral assignment. The complete incoming rank remains between 3016 and 3017. [Proof, data and replay](../algorithms/f4_exterior_covariants_20261205/SOURCE.md)
+
+## 2026-12-05 — Exact intersection of two native incoming families
+
+The alternating-colour determinant family injects with rank 649. Evaluations annihilating every third-jet image give a quotient minor of order 531. The native colour bracket and the signed Jacobi identity exhibit 118 independent common images, proving equality in both bounds. Two evaluations reproduce all 2,429,856 image entries. The other seven exterior families still enter L-C04. [Rational proof and reproducible computations](../algorithms/f4_exterior_covariants_20261205/OVERLAP.md)
+
+## 2026-12-05 — Complete 3720-dimensional native middle basis and outgoing action
+
+The two first-jet families have 1851 and 1869 representatives, with original minors 349 and 759 modulo 1009. Their triangular coupled minor is 102. Independent ordered evaluations cover 8898240 colour entries. All 3720 exact source and image pairs at an integral assignment agree modulo 1009 with a separate calculation by flavour substitution. The outgoing rank is 703, with 3017 homogeneous directions. The full incoming action remains open at 57/100. [Native basis, action and checks](../algorithms/f4_third_jet_injection_20261205/MIDDLE.md)
+
+## 2026-12-05 — Complete 904-dimensional native third-jet action
+
+The two first-jet covariant frames have dimensions 670 and 234 and determinants 870 and 554 modulo 1009. The original highest-weight coupling gives the common source and image determinant 794. At 18 native first-jet assignments, all 904 test coordinates lift to rational second-jet assignments with 188032 exact coordinate checks. Independent polynomial evaluators agree on 912496 source coefficients. The two-second-jet differential and its intersection with this rank-904 image remain open. [Native action and certificates](../algorithms/f4_third_jet_injection_20261205/BASIS.md)
+
+## 2026-12-05 — Degree-thirteen scalar decision and native third-jet injectivity
+
+The first marked-product substitution has a rational primitive in ordinary type $(4,3,3,3)$. Its complete 999-to-174 classical differential has rank 174, native minor 724 modulo 1009 and kernel dimension 825. Independent implementations match 998001 source-minor entries and 179820 action entries. In the original predecessor space the full third-jet substitution has a 208-row integer minor with residue 11 and is injective on all 904 invariant directions. The 9103-dimensional exterior summand and its overlap with the third-jet image still enter L-C04. The score is 57/100. [Scalar proof](../algorithms/f4_scalar_product_fate_20261205/degree13/SCALAR_COHOMOLOGY.md) · [Third-jet proof](../algorithms/f4_third_jet_injection_20261205/PROOF.md)
+
+## 2026-12-05 — Complete native F4 terminal basis and outgoing image
+
+The full 704-dimensional terminal basis has determinant 313 modulo 1009 in original evaluation coordinates. Explicit rational primitives split all 703 outgoing image directions. The trace construction uses 1419 marked terms and the independent verifier checks every one of the 7,311,616 ordered native quartics. The full middle kernel has dimension 3017. The incoming rank is still 3016 or 3017, depending on the last closed product. L-C04 remains open at 57/100. [Native basis](../algorithms/f4_terminal_saturation_20261205/README.md) · [Rational right inverse](../algorithms/f4_terminal_saturation_20261205/RIGHT_INVERSE.md)
+
 ## 2026-12-05 — Independent native Albert replay completes rank591
 
 All48 new rows have been independently reconstructed at every registered point using integer C++ and separately reconstructed rational corners:49920 terminal derivatives,74880 left-source coefficients,240 scalars. The determinant6 minor overF1009 and inherited543-row certificate therefore give a native rank591 lower bound. The frozen producer packet remains unchanged. Full-process performance accounting was not collected for this first replay; its exact recorded timing scope is disclosed. No scoring gate is newly met; official score57/100. [Complete supplement](../algorithms/f4_tensor_independent_20261205/FIRST48_COMPLETION.md).

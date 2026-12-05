@@ -19,11 +19,13 @@ can provide the same mathematical coverage without that particular stored list.
 
 ## What an image-saturation reduction proves
 
-Suppose 3016 independent literal incoming boundaries are retained together with
-their actual native preimages. The unchanged complete-source theorem supplies
-the exact incoming-image upper bound 3016. These two facts certify the entire
-incoming image. They do not, by themselves, implement the map on every
-predecessor or retain its homogeneous freedom.
+The December 5 readback of the [complete-source theorem](../../../algorithms/f4_complete_source_20261124/D03_PROOF.md)
+gives 3016 independent incoming boundaries and a further closed product.
+The upper bound on the incoming rank is 3017. An additional boundary
+independent of the 3016 would prove rank 3017. A rational functional
+annihilating the full incoming image and detecting the product would prove
+rank 3016. Either result still requires a full-domain action and homogeneous
+solution procedure for L-C04.
 
 A sufficient completion is to present the *entire* native predecessor tensor
 space with all 52 colour indices, all allowed Taylor slots, and its gauge,
@@ -33,7 +35,7 @@ separate spanning theorem; it is not a complete domain merely because the
 available trace candidates have stopped increasing in rank.
 
 For any allowed predecessor tensor, evaluate its complete classical image in
-the injective 3720-source frame. Express that image in the certified 3016-image
+the injective 3720-source frame. Express that image in a certified complete image
 basis, using exact coefficients in the declared field. Subtract the same
 linear combination of the retained preimages from the original tensor. The
 residual is in the incoming kernel. This operation fixes every tensor already
@@ -41,10 +43,10 @@ in that kernel and therefore retains *every* homogeneous incoming solution.
 The predecessor kernel has dimension
 
 \[
-904+9103-3016=6991.
+904+9103-3016=6991\quad\text{or}\quad904+9103-3017=6990,
 \]
 
-This is the classical predecessor kernel; it is not a replacement for the
+according to the exact incoming rank. This is the classical predecessor kernel; it is not a replacement for the
 separately required earlier quantum-correction freedoms. All relations in the
 full native presentation must descend through the action and this decomposition.
 The universal nilpotence identity proves that boundaries are cycles, but does

@@ -1,0 +1,19 @@
+{
+  "gate": "L-C04",
+  "base_commit": "9d99e69ac7b189689b56ec4f16267862738c54a4",
+  "field_for_rank_witness": 1009,
+  "character_dimension": 704,
+  "input_bank_sha256": "669b1155d6c4beca33d6a11ecebccfd391f11cf675bdfda8edb6fbf9c0dd5c2f",
+  "native26_sha256": "49ceb60f78e9ac681a1a7c627ebb90b14dfe17e5e773214fc4cc1dd95e6cc8e0",
+  "cubic_sha256": "03ad3705cc69c129c53b4c6b2e43891e910b2c619a7f6a9bf24070b821937221",
+  "primary_archive_sha256": "0f1623d2fe801420de6faad0bdd622363da873e43940a0fc7ff65f1ca7d5df85",
+  "first48_archive_sha256": "7253dfa00a421afa4d9c883ff3977a241b42cd852dc22cba42690a9e4ff122dd",
+  "initial_rank": 591,
+  "initial_minor_determinant": 6,
+  "point_seeds": [202612047100, 202612047101, 202612047102, 202612047103, 202612047104],
+  "previously_known": "The public continuation reports an additional producer lower bound of 701. Its 121-row receipt and vectors are absent from this Git tree. The original 591-row packets are available. Candidate 0 at the first point was replayed before this registration as a build control.",
+  "four_cubic": "Use the existing literal integer right-opening oracle. Starting after the 48 published rows, evaluate bank IDs 48 through 191 in ascending order. A prefix suffices at total rank 701; extra completed rows remain available. Retain the terminal derivatives, both primitive evaluations and scalar values.",
+  "six_cubic": "Take the same bank in ascending order from ID 0 through 127. Insert one unnormalized crossed pair of full native cubics between the two halves on aligned left legs (i,j); cycle through (0,1),(0,2),(0,3),(1,2),(1,3),(2,3) by ID modulo 6. The join is applied before this insertion. The two cubic slots on the internal edge are contracted with the full inverse metric, and both outgoing slots are raised with that metric. Keep the raw coefficient one. Stop at 704 independent terminal rows or at exhaustion. Independently reconstruct each decisive added six-cubic row and the determinant.",
+  "acceptance": "All 1040 derivative entries per added row are native first-jet coordinates. A nonzero square minor supplies a rational lower bound. Equality to 704 and the separate character count certify the full terminal basis. A whole L-C04 award also needs the complete source and adjacent actions.",
+  "scope": "Single finite exceptional sector. No timing comparison, novel-class trial or score increase from terminal saturation alone."
+}

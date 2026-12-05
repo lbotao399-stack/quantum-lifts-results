@@ -2,26 +2,26 @@
 
 # Current unified research score
 
-**57/100**; raw earned points **57/100**; **29/67** gates met.
+**58/100**; raw earned points **58/100**; **30/67** gates met.
 
-Rubric 1.0 · 2026-12-04 · Asia/Shanghai
+Rubric 1.0 · 2026-12-06 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **12**. Net official change from the fixed baseline: **+12**.
+New scientific gate points after the merger: **13**. Net official change from the fixed baseline: **+13**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
 | Area | Earned | Maximum |
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
-| B · Algorithms and Pro discovery / 算法 | 11 | 23 |
+| B · Algorithms and Pro discovery / 算法 | 12 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 10 | 17 |
 | D · Physical understanding and prediction / 物理 | 9 | 13 |
 | E · Perturbative lifts / 微扰提升 | 10 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **57** | **100** |
+| **Total** | **58** | **100** |
 
 ## High-score thresholds
 
@@ -49,7 +49,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-B07](MILESTONES.md#f-b07) | Pro-budget discovery transfers beyond one problem | 0 / 1 | open |
 | [F-B08](MILESTONES.md#f-b08) | A structural algorithmic improvement with a proof | 2 / 2 | met |
 | [L-C03](MILESTONES.md#l-c03) | One certificate format handles three gauge families | 1 / 1 | met |
-| [L-C04](MILESTONES.md#l-c04) | The complete F4 sixth-power source is usable natively | 0 / 1 | open |
+| [L-C04](MILESTONES.md#l-c04) | The complete F4 sixth-power source is usable natively | 1 / 1 | met |
 | [L-C05](MILESTONES.md#l-c05) | A solver avoids storing the full dense maps | 0 / 1 | open |
 | [L-C06](MILESTONES.md#l-c06) | Total processor time improves by a factor of at least ten | 0 / 1 | open |
 | [L-C07](MILESTONES.md#l-c07) | Peak memory improves by a factor of at least ten | 0 / 1 | open |
@@ -116,7 +116,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | F-B07 | F-B06 | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
 | F-C06 | None | Build a family registry with common constructions, three members per family and explicit equivalence exclusions. |
 | L-D04 | None | Generate the exact second-source inventory before testing further special ansatzes. |
-| L-C04 | None | Rebuild the 3720-cochain basis and test frame injectivity before solving the residual quotient. |
+| L-C05 | None | Prototype one complete matrix-action solve on a frozen production task with exact output comparison. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).
