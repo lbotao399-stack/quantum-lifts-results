@@ -65,7 +65,8 @@ def mark_columns(mark):
 
 def patterns(shape, width, size, seed, mark):
     rng = random.Random(seed)
-    other = [4, 3, 3, 1] if shape == "4331" else [4, 4, 3]
+    rows = tuple(map(int, shape))
+    other = [sum(n >= column for n in rows) for column in range(1, rows[0] + 1)]
     height, mixed = mark_columns(mark)
     other.remove(height)
     if mixed:
@@ -116,11 +117,12 @@ def alt_column(value, matrices, axes, p):
     return previous[(1 << size) - 1]
 
 
-def evaluate_group(group, base, first, width, p, cross, mark):
+def evaluate_group(group, base, first, width, p, cross, mark, marked_values=None):
     lower, upper, exchange = base
     left_matrices = first.transpose(0, 2, 1)
-    brackets = {(i, j): reduce(first[i] @ first[j] - first[j] @ first[i], p).T
-                for i, j in combinations(range(4), 2)}
+    brackets = ({(i, j): reduce(first[i] @ first[j] - first[j] @ first[i], p).T
+                 for i, j in combinations(range(4), 2)} if marked_values is None
+                else {pair: value.T for pair, value in marked_values.items()})
     @cache
     def end(pattern):
         height, mixed = mark_columns(mark)

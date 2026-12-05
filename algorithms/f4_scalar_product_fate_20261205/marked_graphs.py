@@ -50,40 +50,40 @@ def lower_openings(width, lower, matrices, exchange=None):
     return vstack(openings,format="csr"),names
 
 
-def programs(width, count, seed):
+def programs(width, count, seed, heights=HEIGHTS):
     rng = random.Random(seed)
-    pairs = [ij for ij in combinations_with_replacement(range(len(HEIGHTS)),2)
-             if ij[0] != ij[1] or HEIGHTS[ij[0]]>=2]
+    pairs = [ij for ij in combinations_with_replacement(range(len(heights)),2)
+             if ij[0] != ij[1] or heights[ij[0]]>=2]
     for j in range(count):
         marked = pairs[j%len(pairs)]
         # Whole epsilon columns come first, maximizing shared work between mark labels.
-        untouched = [i for i in range(4) if i not in marked]
+        untouched = [i for i in range(len(heights)) if i not in marked]
         touched = sorted(set(marked))
         rng.shuffle(untouched)
         rng.shuffle(touched)
         order = untouched+touched
-        axes = [[rng.randrange(width) for _ in range(HEIGHTS[i]-marked.count(i))] for i in order]
+        axes = [[rng.randrange(width) for _ in range(heights[i]-marked.count(i))] for i in order]
         yield {"marked_columns":list(marked),"order":order,"axes":axes}
 
 
-def orientations(marked):
+def orientations(marked, heights=HEIGHTS):
     first,second = marked
-    for i in range(HEIGHTS[first]):
-        for j in range(HEIGHTS[second]):
+    for i in range(heights[first]):
+        for j in range(heights[second]):
             if i==j or (first==second and i>j):
                 continue
-            selected = [[] for _ in HEIGHTS]
+            selected = [[] for _ in heights]
             selected[first].append(i)
             selected[second].append(j)
             labels = [tuple(a for a in range(n) if a not in fixed)
-                      for n,fixed in zip(HEIGHTS,selected)]
+                      for n,fixed in zip(heights,selected)]
             sign = 1 if i<j else -1
             for fixed,remaining in zip(selected,labels):
                 sign *= parity(tuple(fixed)+remaining)
             yield PAIRS.index(tuple(sorted((i,j)))), sign, labels
 
 
-def program_rows(prog, first, upper, lower, num_open):
+def program_rows(prog, first, upper, lower, num_open, heights=HEIGHTS):
     order, axes, marked = prog["order"], prog["axes"], prog["marked_columns"]
     prefix = upper
     for col,arms in zip(order,axes):
@@ -91,7 +91,7 @@ def program_rows(prog, first, upper, lower, num_open):
             break
         prefix = alt_column(prefix,first,arms,P)
     table = np.zeros((num_open,6,52),dtype=np.int64)
-    for pair,sign,labels in orientations(marked):
+    for pair,sign,labels in orientations(marked, heights):
         right = prefix
         for col,arms in zip(order,axes):
             if col in marked and arms:

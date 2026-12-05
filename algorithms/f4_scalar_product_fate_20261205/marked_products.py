@@ -13,28 +13,28 @@ from marked_trace import HEIGHTS, PAIRS, SEEDS, P
 from trace_boundaries import assignment, generators, independent, parity
 
 
-def programs(width,count,seed):
+def programs(width,count,seed,heights=HEIGHTS):
     rng = random.Random(seed)
-    choices = [(i,j,k) for i,j in combinations_with_replacement(range(4),2)
-               for k in range(4) if all((i,j,k).count(h)<=HEIGHTS[h] for h in range(4))]
+    choices = [(i,j,k) for i,j in combinations_with_replacement(range(len(heights)),2)
+               for k in range(len(heights)) if all((i,j,k).count(h)<=heights[h] for h in range(len(heights)))]
     rng.shuffle(choices)
     for n in range(count):
         slots = choices[n%len(choices)]
-        untouched = [i for i in range(4) if i not in slots]
+        untouched = [i for i in range(len(heights)) if i not in slots]
         marked = sorted(set(slots))
         rng.shuffle(untouched)
         rng.shuffle(marked)
         order = untouched+marked
         yield {"bilinear_columns":slots,"order":order,
-               "axes":[[rng.randrange(width) for _ in range(HEIGHTS[i]-slots.count(i))] for i in order]}
+               "axes":[[rng.randrange(width) for _ in range(heights[i]-slots.count(i))] for i in order]}
 
 
-def assignments(slots):
-    order = [tuple(j for j,col in enumerate(slots) if col==i) for i in range(4)]
-    for filled in product(*(permutations(range(n),len(positions)) for n,positions in zip(HEIGHTS,order))):
+def assignments(slots,heights=HEIGHTS):
+    order = [tuple(j for j,col in enumerate(slots) if col==i) for i in range(len(heights))]
+    for filled in product(*(permutations(range(n),len(positions)) for n,positions in zip(heights,order))):
         labels = [None]*3
         remaining,sign = [],1
-        for n,values,positions in zip(HEIGHTS,filled,order):
+        for n,values,positions in zip(heights,filled,order):
             for pos,v in zip(positions,values):
                 labels[pos] = v
             rest = tuple(i for i in range(n) if i not in values)
@@ -43,7 +43,7 @@ def assignments(slots):
         yield labels,remaining,sign
 
 
-def values(prog, first, scalar_products, upper, lower):
+def values(prog, first, scalar_products, upper, lower, heights=HEIGHTS):
     slots,order,axes = prog["bilinear_columns"],prog["order"],prog["axes"]
     prefix = upper
     for i,arms in zip(order,axes):
@@ -51,7 +51,7 @@ def values(prog, first, scalar_products, upper, lower):
             break
         prefix = alt_column(prefix,first,arms,P)
     table = np.zeros((2,len(lower),6,52),dtype=np.int64)
-    for (i,j,k),labels,sign in assignments(slots):
+    for (i,j,k),labels,sign in assignments(slots,heights):
         value = prefix
         for col,arms in zip(order,axes):
             if col in slots and arms:

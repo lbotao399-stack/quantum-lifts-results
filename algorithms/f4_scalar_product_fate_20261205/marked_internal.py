@@ -14,7 +14,7 @@ from marked_trace import HEIGHTS, P, SEEDS
 from trace_boundaries import assignment, generators, independent
 
 
-def one_program(prog, precol, left_axes, first, native, corners_pair, joins):
+def one_program(prog, precol, left_axes, first, native, corners_pair, joins, heights=HEIGHTS):
     low,up=corners_pair
     marks,order,axes=prog["marked_columns"],prog["order"],prog["axes"]
     low_matrices=first.transpose(0,2,1)
@@ -26,7 +26,7 @@ def one_program(prog, precol, left_axes, first, native, corners_pair, joins):
         if col not in marks and col!=precol:
             prefix=alt_column(prefix,first,cols,P)
     table=np.zeros((len(lflat),6,52),dtype=np.int64)
-    for pair,sign,labels in orientations(marks):
+    for pair,sign,labels in orientations(marks, heights):
         right=prefix
         for col,cols in zip(order,axes):
             if col in marks and cols:
