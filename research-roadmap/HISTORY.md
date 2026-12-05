@@ -1,5 +1,15 @@
 # Roadmap history
 
+## Complete mixed-flavour fortuitous discovery — 2026-12-05 — no score change
+
+- [The core solver](../algorithms/discovery_mixed_20261205/README.md) now assembles every fermion-degree summand into the same native differential and quotient. The actual degree-image intersections 24 and 34 demonstrate why separate-degree kernel solving loses closed combinations.
+- A complete character-saturated integer source frame provides a rigorous modular lower bound for the full source-identity image. Combined with the exact rational stable-image rank and the finite-image lower bound, a zero upper bound certifies zero fortuity without rational identity reconstruction. Positive upper bounds remain unresolved and enter the complete rational fallback.
+- All 39 prospectively registered tasks pass independent review: 33 character exclusions and six full native differential packets. The new mixed full-map zeros are `59-59-0`, `61-61-0`, `1171-941-230`, `865-865-0` and `272-257-15`; the known positive regression gives `1198-1081-116=1` with exact detector pairing 1.
+- The four complete all-zero columns are Sp(3) weights `(2,2,3,1,0)`, `(2,2,2,2,0)`, `(2,2,2,1,1)` at lengths 0..8 and `(3,2,3,1,0)` at lengths 0..9. The large stress packet retains all 730 source identities; the forced rational mixed packet reconstructs all 20 identities and verifies 69,000 CRT zero coordinates.
+- Decisive independent checks reconstruct 51,854,220 native frame coordinates, verify 12,624 literal source derivatives and 1,532,970 bounded-CRT zero coordinates. Generic controls cover 180 exact compatible chain-specialization problems and nine rejected malformed inputs. The exact mixed overlap gives `1170-865-272=33`, `1150-865-257=28`, `20-0-15=5` and the exact sequence `0 -> 5 -> 33 -> 28 -> 0`.
+- Initial and guarded executed source snapshots, an interrupted review with its actual transient concurrency deviation, and all bounded replay receipts are retained. The successful large constructor takes 227,467,380,198ns enclosing wall time; its source-frame stage alone takes 149,402,791,686ns. These are observed run costs, not a controlled speedup or Pro-budget novelty claim.
+- [Next-step proofs](../algorithms/discovery_mixed_20261205/NEXT_ALGORITHM.md) explain source-identity saturation and source-first evaluation; those further optimizations remain unimplemented and unbenchmarked. No new primitive generator, quantum decision, complete frontier or scientific gate is claimed. The sole score remains 57/100; goal 65 remains open.
+
 ## Explicit physical-product matching direction — 2026-12-05 — no score change
 
 - The [new exact calculation](../algorithms/quantum_product_20261205/PROOF.md) constructs `S^(p-2) det(Tr(gamma^I gamma^J))` at the same physical charges as the four existing SO7/8/9 pure-glueball targets. All819 Cartan monomials are retained; selected coefficients are-64,384,384,-3072. Native literal closure is separate from the adopted pagewise Cartan-image hypothesis for formal non-torsion.

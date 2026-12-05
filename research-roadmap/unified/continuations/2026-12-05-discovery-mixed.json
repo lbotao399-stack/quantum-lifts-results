@@ -1,0 +1,379 @@
+{
+  "schema": "mixed-discovery-continuation-v1",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "user_goal": "Improve the core fortuitous discovery algorithm, publish meaningful checkpoints promptly, and pursue 65 under the unchanged unified rubric.",
+  "status": "complete_registered_batch",
+  "score_before": 57,
+  "score_after": 57,
+  "score_target": 65,
+  "new_gate_points": 0,
+  "target_reached": false,
+  "branch": "research/score65-20261204",
+  "contribution_branch": "research/discovery-mixed-20261205",
+  "scientific_head": "6f554f6b5f30c8e4420dac331032bf3964c9b857",
+  "preserved_concurrent_head": "dab25d2b48e21569ae004e812bc9d16d4a7da3b7",
+  "published_registration": "e3624bf25419cba5b96a8ada305ac5ca98da3c99",
+  "published_modular_proof_addendum": "20e58c657a84072c7e8c8682467f6a30908abd41",
+  "published_first_scientific_checkpoint": "1ce54e77954e122d6936f02c8c70d88747ddd4aa",
+  "published_supplemental_registration": "d044e69e1034f54f2d4e0370195332882b4b476b",
+  "published_progress_checkpoint": "66522066ccb024da898a822bf3cf8c449eea6a66",
+  "package": {
+    "path": "algorithms/discovery_mixed_20261205",
+    "tree": "2167f83e838c291d080f0c757c46471539b68753",
+    "files": 409,
+    "bytes": 3270352,
+    "manifest_sha256": "6261923555e44ab9dede9360bbcd48ea285f5dab84c255cab0cc8b94f61fe381"
+  },
+  "remote_file_authentication": {
+    "files": 409,
+    "all_match": true,
+    "tree": "2167f83e838c291d080f0c757c46471539b68753",
+    "commit": "6f554f6b5f30c8e4420dac331032bf3964c9b857"
+  },
+  "source_dependency_trees": [
+    {
+      "path": "algorithms/discovery_character_20261205",
+      "local": "2b65fe5f07c645e7dcc57d4e8892238194f5b2e1",
+      "remote": "2b65fe5f07c645e7dcc57d4e8892238194f5b2e1",
+      "match": true
+    },
+    {
+      "path": "algorithms/discovery_character_families_20261205",
+      "local": "74fe991f5e350d0a3123a7b36a4c204aa785ed0d",
+      "remote": "74fe991f5e350d0a3123a7b36a4c204aa785ed0d",
+      "match": true
+    },
+    {
+      "path": "algorithms/discovery_core_20261205",
+      "local": "00f9515386a16da2f6292c08b5ecf2b3890549a7",
+      "remote": "00f9515386a16da2f6292c08b5ecf2b3890549a7",
+      "match": true
+    },
+    {
+      "path": "algorithms/discovery_quotient_20261205",
+      "local": "060c8cb5f099792820ffc5b44ef200bec10aa4ad",
+      "remote": "060c8cb5f099792820ffc5b44ef200bec10aa4ad",
+      "match": true
+    },
+    {
+      "path": "algorithms/native_solver_20261204",
+      "local": "547a114c2edae72f55d847e79983015933eee03e",
+      "remote": "547a114c2edae72f55d847e79983015933eee03e",
+      "match": true
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118",
+      "local": "8383157d5b86eec6e61c0b9a1af92ed411b476b2",
+      "remote": "8383157d5b86eec6e61c0b9a1af92ed411b476b2",
+      "match": true
+    }
+  ],
+  "registered_tasks": 39,
+  "independently_accepted_tasks": 39,
+  "zero_quotients": 38,
+  "known_positive_regressions": 1,
+  "complete_zero_columns": [
+    {
+      "rank": 3,
+      "weight": [
+        2,
+        2,
+        3,
+        1,
+        0
+      ],
+      "lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fortuitous_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rank": 3,
+      "weight": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fortuitous_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rank": 3,
+      "weight": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "fortuitous_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "lengths": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "fortuitous_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "native_map_results": [
+    {
+      "rank": 3,
+      "weight": [
+        2,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 7,
+      "ranks": [
+        59,
+        59,
+        0
+      ],
+      "fortuitous_dimension": 0
+    },
+    {
+      "rank": 3,
+      "weight": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ],
+      "length": 7,
+      "ranks": [
+        61,
+        61,
+        0
+      ],
+      "fortuitous_dimension": 0
+    },
+    {
+      "rank": 3,
+      "weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ],
+      "length": 9,
+      "ranks": [
+        1198,
+        1081,
+        116
+      ],
+      "fortuitous_dimension": 1,
+      "novel": false
+    },
+    {
+      "rank": 3,
+      "weight": [
+        3,
+        3,
+        4,
+        1,
+        0
+      ],
+      "length": 10,
+      "ranks": [
+        1171,
+        941,
+        230
+      ],
+      "source_identities": 730,
+      "fortuitous_dimension": 0
+    },
+    {
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 7,
+      "ranks": [
+        865,
+        865,
+        0
+      ],
+      "fortuitous_dimension": 0
+    },
+    {
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 8,
+      "ranks": [
+        272,
+        257,
+        15
+      ],
+      "source_identities": 20,
+      "forced_rational_reconstruction": true,
+      "fortuitous_dimension": 0
+    }
+  ],
+  "independent_verification": {
+    "native_frame_coordinates": 51854220,
+    "literal_source_derivatives": 12624,
+    "bounded_CRT_zero_coordinates": 1532970,
+    "differential_raising_equations": 37872,
+    "generic_fraction_controls": 180,
+    "rejected_invalid_inputs": 9
+  },
+  "coupled_image_intersections": [
+    24,
+    34
+  ],
+  "nonacyclic_mixed_overlap": {
+    "weight": [
+      3,
+      2,
+      3,
+      1,
+      0
+    ],
+    "length": 8,
+    "stable_cohomology": 33,
+    "finite_cohomology": 28,
+    "identity_cohomology": 5,
+    "specialization_kernel": 5,
+    "specialization_rank": 28,
+    "fortuitous_dimension": 0,
+    "terminal_derivatives_checked": 272,
+    "exact_sequence_dimensions": [
+      0,
+      5,
+      33,
+      28,
+      0
+    ]
+  },
+  "observed_resources": {
+    "scope": "Observed construction and independent replay costs, not controlled performance ratios or a Pro-budget discovery trial.",
+    "large_constructor_enclosing_wall_ns": 227467380198,
+    "large_source_frame_stage_wall_ns": 149402791686,
+    "large_independent_enclosing_wall_ns": 289274317396,
+    "large_independent_peak_rss_kib": 2293048
+  },
+  "retained_development": [
+    "Initial and guarded exact producer source archives.",
+    "Generic helper interface failure before native tasks and later integer-dtype guard.",
+    "Initial independent snapshot-schema failure and corrected authenticated replay.",
+    "One interrupted known-positive review briefly overlapped the stress constructor; exit 130, no accepted result; subsequent decisive replays were serial."
+  ],
+  "next_required_work": [
+    "Investigate uniform finite-rank identity generation to replace the observed costly complete source-frame stage while preserving exact character codimension and every native component.",
+    "Implement and prospectively measure the proved source-identity saturation test and arbitrary outgoing-evaluation lower bounds; these further source-first optimizations are not implemented in the published constructor.",
+    "Freeze the generic engine and prospectively register a genuinely unseen complete search window before task-dependent discovery computation.",
+    "Any new primitive claim still needs the complete proper-product and descendant quotient; a scored Pro-budget discovery additionally requires its complete quantum differential or exhaustive all-order survival and all original resource obligations."
+  ],
+  "nonclaims": [
+    "No new primitive fortuitous generator.",
+    "No new quantum-lift or all-order survival decision.",
+    "No tenfold complete-task speedup.",
+    "No new scientific gate or altered scoring rule."
+  ],
+  "resume": "Read the package README, PANEL, proofs and immutable independent receipts first. Authenticate completed packets rather than rerunning them. Preserve every failed or interrupted attempt and exact source snapshot. Fetch the latest active branch before publication to preserve concurrent F4 and physical-product work.",
+  "no_background_process_left_running": true
+}
