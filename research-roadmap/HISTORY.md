@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Full rational correction space of R-007
+
+The level-30 $SU(3)$ correction equations through the charge cutoff at order four have rank $64035$ on $97727$ variables. Every rational partial solution extends. The fourth correction has $344$ homogeneous directions, all exact. [Proof, native terminal replay and dimensions](../algorithms/su3_coupled_rank_20261205/README.md#extension-through-the-last-allowed-order)
+
 ## 2026-12-05 — All rational first corrections of R-007 extend
 
 The complete level-30 $SU(3)$ correction equations have rational rank $50147$ on $77639$ original variables. Each assignment to the $10308$ free first-correction coordinates has a second-correction fibre of dimension $17184$. In target 31, the direct second-order source has 480 nonzero native evaluations and an exact second correction on 424 pivot rows. L-C05 still requires the full production solver comparison. [Rational ranks](../algorithms/su3_coupled_rank_20261205/README.md) · [Native projected equations](../algorithms/su3_coupled_rank_20261205/PROJECTIONS.md)

@@ -50,6 +50,28 @@ Independent replay rebuilt the twelve smaller classical minors and the four reve
 
 The [rational action and projected solution tables](PROJECTIONS.md) give explicit coefficients in the original correction variables. The full coupled numerical replay remains open under L-C05.
 
+## Extension through the last allowed order
+
+Write $O_k$ for the correction of order $k$ to R-007, with $O_1=y$ and $O_2=z$. At order $k$ its flavour degrees are $(7-k,4-k,4-k)$, its dotted degrees are $(k,k)$ and its length is $10-k$. Nonnegative flavour degrees give $k\leq4$. The remaining equations are
+
+$$
+Q_0 O_3=-Q_3O_0-Q_2O_1-Q_1O_2,\qquad
+Q_0 O_4=-Q_4O_0-Q_3O_1-Q_2O_2-Q_1O_3.
+$$
+
+Once all earlier equations hold, applying $Q^2=0$ to the partial lift gives a $Q_0$-closed right-hand side. At third order the two adjacent ranks exhaust the target, $13063+13337=26400$. Thus every pair $(O_1,O_2)$ extends and the third correction has $18919-13063=5856$ free parameters.
+
+At fourth order the odd target has $1896-825-1037=34$ classical classes. In the full target including both charge parities, the incoming map has a minor of order $1698$ and the outgoing map stacked with Cartan restriction has a minor of order $2060$. Their composition is zero and $1698+2060=3758$, the full target dimension. Cartan restriction is therefore injective on its classical cohomology. Every positive-order incoming differential restricts to zero. Inducting on the page, each surviving target still embeds in its classical cohomology, and every incoming image there is zero. In particular the fourth-order obstruction for any chosen triple $(O_1,O_2,O_3)$ is a classical boundary. The $1169-825=344$ homogeneous choices at the final order are all exact, since the preceding map has rank $344$. [Native minors and Cartan tests](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_j30_classical_ranks/instanton_probe/outgoing_channels.md) · [Cartan restriction on higher pages](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+All fibres of successive truncation are nonempty affine translates of the displayed kernels. Before identifying exact changes, the space of completions of the fixed representative consequently has
+
+$$
+\dim_{\mathbb Q}=10308+17184+5856+344=33692,\qquad
+\operatorname{rank}_{\mathbb Q}=97727-33692=64035
+$$
+
+where the rank is that of the four coupled correction equations. The terminal replay recomputed the order-four native matrices and the two Cartan tests, and authenticated the archived larger minors at orders one and three. Run `python3 -B all_orders.py` to reproduce the dimensions. [Rank calculation](all_orders.py) · [Exact dimensions](data/all-orders.json) · [Native terminal replay](data/terminal-replay.json)
+
 ~~~sh
 git fetch origin review/n4-lift-methods-20261118
 python3 algorithms/su3_coupled_rank_20261205/verify.py --export-indices /tmp/su3-free-coordinates.json
