@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — All native level-36 predecessor representatives
+
+The eight two-second-jet frames saturate their character dimensions. Independent multiplication of the original tensors reproduces 18,725,772 entries. The full 10,007-dimensional predecessor has determinant 558 modulo 1009. All 9103 exterior representatives have a rational differential, with 18,206 exact source and image values checked independently at one integral assignment. The complete incoming rank remains between 3016 and 3017. [Proof, data and replay](../algorithms/f4_exterior_covariants_20261205/SOURCE.md)
+
 ## 2026-12-05 — Exact intersection of two native incoming families
 
 The alternating-colour determinant family injects with rank 649. Evaluations annihilating every third-jet image give a quotient minor of order 531. The native colour bracket and the signed Jacobi identity exhibit 118 independent common images, proving equality in both bounds. Two evaluations reproduce all 2,429,856 image entries. The other seven exterior families still enter L-C04. [Rational proof and reproducible computations](../algorithms/f4_exterior_covariants_20261205/OVERLAP.md)

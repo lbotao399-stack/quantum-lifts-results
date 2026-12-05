@@ -94,11 +94,12 @@ class OrderedTraces:
         return self.linear @ (factor[:,None]*both[self.back] % P) % P
 
 
-def move_axis(tensor, matrix, axis):
+def move_axis(tensor, matrix, axis, fast=False):
     perm = [axis, *(j for j in range(tensor.ndim) if j != axis)]
     front = tensor.transpose(perm)
     action = matrix @ front.reshape(26, -1)
-    return (action % P).reshape(front.shape).transpose(np.argsort(perm))
+    reduced = action-P*np.floor(action/P) if fast else action%P
+    return reduced.reshape(front.shape).transpose(np.argsort(perm))
 
 
 def graph_halves(rec, x, base, literal=True):
@@ -114,7 +115,7 @@ def graph_halves(rec, x, base, literal=True):
     return sided
 
 
-def graph_values(recipes, heights, fields, fixed, native, base, parity, flavour=None, halves=None):
+def graph_values(recipes, heights, fields, fixed, native, base, parity, flavour=None, halves=None, fast=False):
     rec = recipes[0]
     x = fields.astype(float) % P
     t = fixed.astype(float) % P
@@ -149,13 +150,13 @@ def graph_values(recipes, heights, fields, fixed, native, base, parity, flavour=
         def before(join, ops):
             v = left.transpose(join)
             for arm,key in ops:
-                v = move_axis(v,operator(key).T,arm)
+                v = move_axis(v,operator(key).T,arm,fast)
             return v
         @lru_cache(maxsize=12)
         def after(ops):
             v = right
             for arm,key in reversed(ops):
-                v = move_axis(v,operator(key),arm)
+                v = move_axis(v,operator(key),arm,fast)
             return v
         def open_word(join, ops):
             where = next(i for i,(_,k) in enumerate(ops) if k=="open")
@@ -163,7 +164,9 @@ def graph_values(recipes, heights, fields, fixed, native, base, parity, flavour=
             l = np.moveaxis(before(join,ops[:where]),axis,0).reshape(26,-1)
             u = np.moveaxis(after(ops[where+1:]),axis,0).reshape(26,-1)
             # Sum over every other original colour before evaluating the open 26-by-26 matrix.
-            dual = (np.einsum("jm,im->ij", u,l).astype(np.int64) % P).ravel()
+            # The longest scalar product here has 26^3 terms below 1009^2.
+            contracted = l @ u.T if fast else np.einsum("jm,im->ij",u,l)
+            dual = (contracted.astype(np.int64) % P).ravel()
             return np.asarray(native @ dual) % P
         for j,row in enumerate(recipes):
             join = tuple(row["join"])
@@ -171,7 +174,7 @@ def graph_values(recipes, heights, fields, fixed, native, base, parity, flavour=
                 bare = open_word(join, ((row["arm"],"open"),))
                 scalar = int(np.trace(t @ s[0])) % P
                 trace_vec = np.asarray(native @ s[0].T.ravel()).astype(np.int64) % P
-                r = move_axis(right,t,row["arm"])
+                r = move_axis(right,t,row["arm"],fast)
                 graph = int(left.transpose(join).ravel() @ r.ravel()) % P
                 entry = trace_vec*graph + parity*bare*scalar
             else:

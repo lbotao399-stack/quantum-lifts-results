@@ -31,7 +31,7 @@ def matrix(a):
     return nmod_mat(m,n,memoryview(a.ravel()),P)
 
 
-def points(native, seeds=SEEDS):
+def native_assignments(native, seeds):
     raw = ADJOINT.read_bytes()
     if sha256(raw).hexdigest() != "73891f9975628604fa96c5049cb56f9cb77252f8e68bd48e8f60692f89b012e6":
         raise ValueError("Wrong native adjoint")
@@ -41,12 +41,17 @@ def points(native, seeds=SEEDS):
             if den != 1:
                 raise ArithmeticError("Wrong adjoint denominator")
             adj[i,out,inp] = num
-    table = []
     for seed in seeds:
         rng = random.Random(seed)
         coords = np.array([[rng.randrange(-3,4) for _ in range(52)] for _ in range(4)])
         fields = (coords @ native.reshape(52,-1)).reshape(4,26,26)
         operators = (coords @ adj.reshape(52,-1)).reshape(4,52,52)
+        yield fields, operators, coords
+
+
+def points(native, seeds=SEEDS):
+    table = []
+    for fields, operators, coords in native_assignments(native,seeds):
         coeffs = np.stack([operators[i] @ coords[j] for i,j in PAIRS])
         actual = np.stack([fields[i] @ fields[j] - fields[j] @ fields[i] for i,j in PAIRS])
         if not np.array_equal((coeffs @ native.reshape(52,-1)).reshape(6,26,26),actual):

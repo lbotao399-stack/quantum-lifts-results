@@ -78,9 +78,9 @@ class WordMatrices:
 
 
 class TraceGroup:
-    def __init__(self, recipes, heights, exchange):
+    def __init__(self, recipes, heights, exchange, label_data=None):
         self.exchange = exchange
-        labels, phase = flags(heights)
+        labels, phase = flags(heights) if label_data is None else label_data
         data = []
         for recipe in recipes:
             left, right = recipe["arms"]

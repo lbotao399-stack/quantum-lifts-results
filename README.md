@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+All 10,007 level-36 $F_4$ predecessors now have a native rational basis. The eight two-second-jet families account for 9103 directions, with a common determinant of 875 modulo 1009. The joint determinant including the 904 third jets is 558. [Complete source basis and classical action](algorithms/f4_exterior_covariants_20261205/SOURCE.md)
+
 In the level-36 $F_4$ complex, the 649 determinant-flavour predecessors have independent classical images. Exactly 118 of these lie in the full third-jet image, giving joint rank $649+904-118=1435$ over the rationals. [Proof and native certificates](algorithms/f4_exterior_covariants_20261205/OVERLAP.md)
 
 **December 5, complete native F4 middle basis.** All 3720 level-36 middle cochains now have an injective native evaluation frame and a rational outgoing action. The common minor is 102 modulo 1009. Independent flavour substitutions reproduce all 7440 source and differential values at a common integral assignment. [Middle basis and differential](algorithms/f4_third_jet_injection_20261205/MIDDLE.md)
