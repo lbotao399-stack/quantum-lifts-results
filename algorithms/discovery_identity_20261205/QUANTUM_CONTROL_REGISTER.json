@@ -1,0 +1,37 @@
+{
+  "schema": "native-quantum-inventory-control-registration-v1",
+  "registered_at_utc": "2026-12-05T02:39:04Z",
+  "task": "Validate generic quantum charge inventory, stable Sp trace character, and terminal Cartan character formulas on previously published controls only.",
+  "scientific_baseline_commit": "b53ba0259fe795481ed40c8c46ebc3ec53b5b7df",
+  "implementation": "algorithms/discovery_identity_20261205/quantum_inventory.py",
+  "construction_inputs": [
+    "Native divided Taylor letters, parities, Q0, graded cyclicity and Sp reversal definitions.",
+    "Chang-Yin arXiv:1305.6314, Section 4, equations (4.5)-(4.7), for complete stable single-trace cohomology.",
+    "Exact supercommutative Kunneth and exact projection onto graded trace-reversal invariants in characteristic zero.",
+    "Existing signed-permutation terminal Cartan orbit character and Murnaghan-Nakayama formulas."
+  ],
+  "conventions": "All five machine weights are dotted-first. Letter count Y and parity (Y+sum(theta)) mod 2 are unchanged. No finite-rank Cartan injectivity is assumed by the stable-character computation.",
+  "charge_controls": [3, 4],
+  "stable_cohomology_controls": [
+    {"name": "published-Sp3-omega", "weight": [3,3,5,0,0], "length": 9, "expected": 0},
+    {"name": "published-Sp4-omega", "weight": [3,3,7,0,0], "length": 11, "expected": 0},
+    {"name": "published-Sp4-first-residual", "weight": [2,2,6,1,1], "length": 11, "expected": 0},
+    {"name": "published-Sp4-incoming", "weight": [0,0,8,3,3], "length": 11, "expected": 0},
+    {"name": "published-Sp4-first-terminal", "weight": [2,2,6,1,1], "length": 12, "expected": 18},
+    {"name": "published-Sp4-last-residual-stable", "weight": [3,3,5,0,0], "length": 10, "expected": 30},
+    {"name": "published-Sp3-mixed-overlap", "weight": [3,2,3,1,0], "length": 8, "expected": 33}
+  ],
+  "terminal_Cartan_controls": [
+    {"rank": 4, "coordinate_diagram": [4,3,1,1,1,1,1], "expected_stable": 3, "expected_finite": 2, "expected_kernel": 1},
+    {"rank": 4, "coordinate_diagram": [4,4,1,1,1,1], "expected_stable": 5, "expected_finite": 2, "expected_kernel": 3}
+  ],
+  "literal_reversal_control": {
+    "alphabet": "Every native letter of total coordinate degree one or two.",
+    "single_trace_lengths": [2,3],
+    "checks": "Verify the graded trace-reversal involution commutes with the full native Q0 coefficientwise over the integers on every ordered input word. No finite-rank matrix evaluation is used."
+  },
+  "comparison_policy": "Construct character outputs from formulas before comparing to these published expected values. Mismatches are failures; expected values and scope cannot be silently changed.",
+  "resource_limits": {"CPU_seconds": 600, "address_space_bytes": 3221225472, "workers": 1},
+  "score_claim": 0,
+  "exclusions": ["No Sp5 task-dependent computation", "No new discovery trial", "No performance threshold claim", "No SU2, Sp1 or SO3 scan", "No private or HIGHLY_INNOVATIVE input", "No finite-rank cohomology claim from a character alone"]
+}
