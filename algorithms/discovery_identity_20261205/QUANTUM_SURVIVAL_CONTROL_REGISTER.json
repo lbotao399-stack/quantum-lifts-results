@@ -1,0 +1,36 @@
+{
+  "baseline": "Accepted final Sp4 closure/peer records, independently recomputed complete second target characters and literal finite Cartan minor. Historical checkpoint README is superseded by final records.",
+  "command": "python -B algorithms/discovery_identity_20261205/quantum_survival_controls.py --registration algorithms/discovery_identity_20261205/QUANTUM_SURVIVAL_CONTROL_REGISTER.json --outdir algorithms/discovery_identity_20261205",
+  "date": "2026-12-05",
+  "existing_control_rank": 4,
+  "expected_finite_second_target": 26,
+  "fail_closed_cases": [
+    "missing_complete_incoming_review",
+    "historical_rank_mismatch",
+    "missing_full_kernel_hypothesis",
+    "wrong_complete_second_target_weight",
+    "unsaturated_actual_finite_Cartan_minor",
+    "unbound_independent_Cartan_review"
+  ],
+  "manifest": {
+    "path": "algorithms/discovery_identity_20261205/QUANTUM_SURVIVAL_CONTROL_INPUT.json",
+    "sha256": "91e94f2c3ae89ef4c4d8c4f27d1dd0167b01da566a7fdc826cafa8534dc3d5f7"
+  },
+  "resource_policy": {
+    "CPU_seconds": 600,
+    "address_space_bytes": 3221225472,
+    "workers": 1
+  },
+  "schema": "quantum-survival-assembly-control-v1",
+  "scope": "Prospective generic assembly control only. No Sp5 or unseen target calculation; no new discovery or score credit.",
+  "score_claim": 0,
+  "source_sha256": {
+    "algorithms/discovery_character_20261205/independent_check.py": "5232d79ded1ad1f0ce0ef15c78be01ed400c4f592667221f0870602536a42fa7",
+    "algorithms/discovery_identity_20261205/quantum_inventory.py": "8d4966bcf69e5a97bbf120860f9457bba98075bb47f4eca9359469b0bf5fdfa4",
+    "algorithms/discovery_identity_20261205/quantum_survival.py": "a4ad51edcd49e36cdfe0b1b008166ac58a605022c3532d431b6e531c6b26bad1",
+    "algorithms/discovery_identity_20261205/quantum_survival_controls.py": "1ad806c1ab3eb4191b311a2471e1f8ae57d51a3da163f4dbcf977e2b0d749dad",
+    "algorithms/discovery_identity_20261205/verify_quantum_inventory.py": "e8da6675109d4270657afcde435e585953b15663523e9bee25c5f493b04bc16c",
+    "algorithms/discovery_identity_20261205/verify_quantum_survival.py": "20c5f25cfe2127de59a2042c322f5c529efa4e6aa13d1357b56097f26333aecd",
+    "algorithms/symplectic_independent_20261204/characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876"
+  }
+}
