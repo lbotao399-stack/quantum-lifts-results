@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Degree-thirteen scalar decision and native third-jet injectivity
+
+The first marked-product substitution has a rational primitive in ordinary type $(4,3,3,3)$. Its complete 999-to-174 classical differential has rank 174, native minor 724 modulo 1009 and kernel dimension 825. Independent implementations match 998001 source-minor entries and 179820 action entries. In the original predecessor space the full third-jet substitution has a 208-row integer minor with residue 11 and is injective on all 904 invariant directions. The 9103-dimensional exterior summand and its overlap with the third-jet image still enter L-C04. The score is 57/100. [Scalar proof](../algorithms/f4_scalar_product_fate_20261205/degree13/SCALAR_COHOMOLOGY.md) · [Third-jet proof](../algorithms/f4_third_jet_injection_20261205/PROOF.md)
+
 ## 2026-12-05 — Complete native F4 terminal basis and outgoing image
 
 The full 704-dimensional terminal basis has determinant 313 modulo 1009 in original evaluation coordinates. Explicit rational primitives split all 703 outgoing image directions. The trace construction uses 1419 marked terms and the independent verifier checks every one of the 7,311,616 ordered native quartics. The full middle kernel has dimension 3017. The incoming rank is still 3016 or 3017, depending on the last closed product. L-C04 remains open at 57/100. [Native basis](../algorithms/f4_terminal_saturation_20261205/README.md) · [Rational right inverse](../algorithms/f4_terminal_saturation_20261205/RIGHT_INVERSE.md)

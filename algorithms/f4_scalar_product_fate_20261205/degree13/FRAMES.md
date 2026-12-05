@@ -32,4 +32,4 @@ At 180 integral assignments the scalar trace boundaries have rank 139. Two-, fou
 
 The 34 terms of this actual scalar are exactly twice the symmetric nine-scalar Albert tensor contracted with the two original trace bilinears. One bilinear contracts two omitted labels. The other contracts the remaining omitted label and has free label 0. Direct integer expansion also reproduces the native evaluations of the two other scalar types. [Integer evaluation and coefficient identity](actual_integer.py)
 
-Run `python -B verify_frames.py` here with NumPy and python-flint to replay the three determinants. The complete source basis and these target minors by themselves leave the boundary decision open.
+Run `python -B verify_frames.py` here with NumPy and python-flint to replay the three determinants. The [complete rational differential](SCALAR_COHOMOLOGY.md) reaches rank 174 and gives a primitive of the actual substitution.

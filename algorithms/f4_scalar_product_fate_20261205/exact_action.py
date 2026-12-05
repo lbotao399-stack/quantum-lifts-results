@@ -122,7 +122,7 @@ def column(value, matrices, norms, axes, labels):
     return prev[tuple(labels)]
 
 
-def graph_columns(x, bases, records):
+def graph_columns(x, bases, records, heights=HEIGHTS):
     matrices = [csr_matrix(t) for t in x]
     norms = [int(np.max(np.abs(t).sum(axis=1))) for t in x]
     brackets = [(x[i]@x[j]-x[j]@x[i]).T for i,j in PAIRS]
@@ -142,9 +142,9 @@ def graph_columns(x, bases, records):
         for col,arms in zip(order,axes):
             if col in marks:
                 break
-            prefix = column(prefix,matrices,norms,arms,range(HEIGHTS[col]))
+            prefix = column(prefix,matrices,norms,arms,range(heights[col]))
         vals = [0]*len(recipes)
-        for pair,sign,labels in orientations(marks):
+        for pair,sign,labels in orientations(marks, heights):
             value = prefix
             for col,arms in zip(order,axes):
                 if col in marks:
