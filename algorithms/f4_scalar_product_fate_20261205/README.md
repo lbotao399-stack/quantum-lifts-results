@@ -1,6 +1,6 @@
 # The degree-eleven scalar in the last level-36 middle cycle
 
-Only the ordinary flavour type `(4,3,3,1)` contributes to the published 87-term middle polynomial. Its complete scalar space has the following rational basis: 66 explicit classical boundaries and the actual scalar factor. The corresponding integral native evaluation minor has determinant **953 modulo 1009**. The dimension of scalar cohomology is **zero or one**. Deciding it requires the action on the remaining line.
+Only the ordinary flavour type `(4,3,3,1)` contributes to the published 87-term middle polynomial. Its complete scalar space has a rational basis of 66 explicit classical boundaries and the actual scalar factor. The corresponding native evaluation minor has determinant **953 modulo 1009**. The complete 315-source rational action has rank **66**, so the actual scalar generates one-dimensional classical cohomology. [Full differential and separating covector](SCALAR_COHOMOLOGY.md)
 
 ## Which scalar occurs
 
