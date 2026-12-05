@@ -1,0 +1,5 @@
+# Native representatives of the 904 third-jet directions
+
+Remove the three antisymmetric flavour slots of the independent third jet from ordinary weight $(4,4,4,2)$. The vertical-strip rule leaves $(4,3,3,1)$ and $(3,3,3,2)$, each once. Count invariant polynomials in eleven first jets and one independent adjoint test variable, linear in that variable, separately in these two flavour types. Their signed colour-character multiplicities are 670 and 234.
+
+Build the two native spaces from ordered full traces and literal contractions of the native metric and Albert cubic. Evaluate all 52 test-variable coefficients at each integral quadruple. Select original recipes and original columns only. Verify independence by reconstructing each selected minor. The simultaneous raising equations couple each highest vector to an actual third-jet polynomial. Verify those equations, a triangular inverse on the two highest coefficients, and the original Jacobi differential. An incomplete minor supplies its attained lower bound. This computation is independent of the historical trace trial and carries no speed or discovery score.
