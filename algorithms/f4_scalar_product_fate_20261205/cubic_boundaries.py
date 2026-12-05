@@ -59,11 +59,20 @@ def corners(width, p):
     return lower, upper, exchange
 
 
-def patterns(shape, width, size, seed):
+def mark_columns(mark):
+    return (4 if mark.startswith("four") else 3, mark.endswith("-one"))
+
+
+def patterns(shape, width, size, seed, mark):
     rng = random.Random(seed)
-    other = (3, 3, 1) if shape == "4331" else (4, 3)
+    other = [4, 3, 3, 1] if shape == "4331" else [4, 4, 3]
+    height, mixed = mark_columns(mark)
+    other.remove(height)
+    if mixed:
+        other.remove(1)
+    other = tuple(other)
     result = []
-    for left_count in range(1 if shape == "4331" else 0, len(other)):
+    for left_count in range(1 if len(other) >= 3 else 0, len(other)):
         # Vary which columns follow the commutator on the left.
         for left_ids in sorted(set(tuple(sorted(v)) for v in combinations(other, left_count))):
             right_ids = list(other)
@@ -75,8 +84,9 @@ def patterns(shape, width, size, seed):
                 return [[draw() for _ in range(n)] for n in heights]
             left = []
             right = []
-            while len(left) < min(size, width**(2+sum(left_ids))):
-                candidate = [[0, draw(), draw()], *axes(left_ids)]
+            remaining = height - (1 if mixed else 2)
+            while len(left) < min(size, width**(remaining+sum(left_ids))):
+                candidate = [[0, *(draw() for _ in range(remaining))], *axes(left_ids)]
                 if candidate not in left:
                     left.append(candidate)
             while len(right) < size:
@@ -106,21 +116,27 @@ def alt_column(value, matrices, axes, p):
     return previous[(1 << size) - 1]
 
 
-def evaluate_group(group, base, first, width, p, cross):
+def evaluate_group(group, base, first, width, p, cross, mark):
     lower, upper, exchange = base
     left_matrices = first.transpose(0, 2, 1)
     brackets = {(i, j): reduce(first[i] @ first[j] - first[j] @ first[i], p).T
                 for i, j in combinations(range(4), 2)}
     @cache
     def end(pattern):
-        axis, second, third = pattern
+        height, mixed = mark_columns(mark)
+        axis, *rest = pattern
         value = np.zeros_like(lower)
-        for (i, j), bracket in brackets.items():
+        entries = ([(i, 0, -brackets[0, i]) for i in range(1, height)] if mixed else
+                   [(i, j, brackets[i, j]) for i, j in combinations(range(height), 2)])
+        for i, j, bracket in entries:
             first_node = apply_axis(lower, bracket, axis, p)
-            k, l = (s for s in range(4) if s not in (i, j))
-            for a, b in ((k, l), (l, k)):
-                next_node = apply_axis(first_node, left_matrices[a], second, p)
-                value += parity((i, j, a, b))*apply_axis(next_node, left_matrices[b], third, p)
+            leading = (i,) if mixed else (i, j)
+            pending = [s for s in range(height) if s not in leading]
+            for order in permutations(pending):
+                term = first_node
+                for label, arm in zip(order, rest, strict=True):
+                    term = apply_axis(term, left_matrices[label], arm, p)
+                value += parity(leading+order)*term
         return reduce(value, p)
 
     def half(pattern, left):
@@ -149,22 +165,23 @@ def evaluate_group(group, base, first, width, p, cross):
     return output
 
 
-def recipe_bank(groups, width, cross):
-    return [{"left": l, "right": r, "join": list(j), **({"cross": pair} if cross else {})}
+def recipe_bank(groups, width, cross, mark):
+    return [{"left": l, "right": r, "join": list(j), **({"cross": pair} if cross else {}),
+             **({"mark": mark} if mark != "four" else {})}
             for g in groups for j in permutations(range(width))
             for pair in (list(combinations(range(width), 2)) if cross else [()])
             for l in g["left"] for r in g["right"]]
 
 
-def run(trace, extensions, width, size, seed, cross, out, checkpoint):
+def run(trace, extensions, width, size, seed, cross, mark, out, checkpoint):
     shape = "".join(map(str, trace["ordinary_shape"]))
     p = trace["prime"]
     if 26**width * (p-1)**2 >= 2**53:
         raise ArithmeticError("Exact integer dot product bound exceeded")
-    groups = patterns(shape, width, size, seed)
+    groups = patterns(shape, width, size, seed, mark)
     if cross and width != 4:
         raise ValueError("The crossed join requires a four-arm corner")
-    recipes = recipe_bank(groups, width, cross)
+    recipes = recipe_bank(groups, width, cross, mark)
     base, matrices = corners(width, p), generators()
     frame = trace["point_seeds"]
     config = {"trace_frame": frame, "prime": p, "width": width, "size": size, "seed": seed,
@@ -178,7 +195,7 @@ def run(trace, extensions, width, size, seed, cross, out, checkpoint):
         columns = []
     for point in frame[len(columns):]:
         first = (assignment(point, matrices) % p).astype(np.float64)
-        values = [int(v) for g in groups for v in evaluate_group(g, base, first, width, p, cross)]
+        values = [int(v) for g in groups for v in evaluate_group(g, base, first, width, p, cross, mark)]
         if len(values) != len(recipes):
             raise ArithmeticError("Recipe and evaluation order disagree")
         columns.append(values)
@@ -219,9 +236,10 @@ if __name__ == "__main__":
     parser.add_argument("--size", type=int, default=5)
     parser.add_argument("--seed", type=int, default=2026120568)
     parser.add_argument("--cross", action="store_true")
+    parser.add_argument("--mark", choices=("four", "three", "four-one", "three-one"), default="four")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--checkpoint", type=Path, required=True)
     args = parser.parse_args()
     run(json.loads(args.trace.read_bytes()), [json.loads(path.read_bytes()) for path in args.append],
-        args.width, args.size, args.seed, args.cross,
+        args.width, args.size, args.seed, args.cross, args.mark,
         args.out, args.checkpoint)

@@ -28,9 +28,10 @@ def symmetric_product(first, second, target):
 
 def horizontal_strip(base, shape):
     """Pieri interlacing for multiplication by a one-row diagram."""
-    return (len(shape) <= len(base) + 1
-            and all(shape[i] >= n >= (shape[i+1] if i+1 < len(shape) else 0)
-                    for i, n in enumerate(base)) if len(shape) >= len(base) else False)
+    if not len(base) <= len(shape) <= len(base) + 1:
+        return False
+    following = (*shape[1:], 0)
+    return all(outer >= n >= inner for outer, n, inner in zip(shape, base, following))
 
 
 def ordinary_counts(shape):
@@ -74,7 +75,7 @@ def calculate():
                            "all_scalar": scalar})
     if sum(row["multiplicity_with_closed_mark"] for row in shapes) != 1:
         raise ArithmeticError("The historical product has a single coupling")
-    return {"scalar_and_metric": list(nine), "metric": [2],
+    return {"nine_scalar": list(nine), "metric": [2],
             "closed_mark": [2, 1], "final_ordinary_highest_weight": list(final),
             "sectors": shapes}
 
