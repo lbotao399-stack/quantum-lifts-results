@@ -1,0 +1,5 @@
+# Native incoming images and their intersection with the third-jet image
+
+Start with the alternating-colour determinant flavour of first-jet type $(3,3,3,1)$ and dimension 649. Its flavour coefficients use the same three alternating first-jet columns in every term. The two marked pairs are complementary. Keep the sign of their four-label permutation and replace the first mark by its ordered commutator. At each native quadruple retain all 312 possible coefficients of the residual second jet.
+
+Use the first twelve consecutive integral first-jet seeds beginning at 202612059103, with the pinned uniform integer assignment. Test the original image rows over the prime 1009. At the same quadruples compute the full native third-jet Jacobi matrix. Restrict the exterior images to its right kernel. These tests annihilate every third-jet image, so any surviving minor also bounds the exterior contribution modulo the entire 904-dimensional third-jet image. Give a characteristic-zero upper bound whenever a claimed rank requires one. Record rank losses or limits of these evaluations. Subsequent image calculations may use additional points and the complete common middle frame.
