@@ -1,5 +1,10 @@
 # Roadmap history
 
+## 2026-12-05 — Independent native Albert replay completes rank591
+
+All48 new rows have been independently reconstructed at every registered point using integer C++ and separately reconstructed rational corners:49920 terminal derivatives,74880 left-source coefficients,240 scalars. The determinant6 minor overF1009 and inherited543-row certificate therefore give a native rank591 lower bound. The frozen producer packet remains unchanged. Full-process performance accounting was not collected for this first replay; its exact recorded timing scope is disclosed. No scoring gate is newly met; official score57/100. [Complete supplement](../algorithms/f4_tensor_independent_20261205/FIRST48_COMPLETION.md).
+
+
 ## Complete mixed-flavour fortuitous discovery — 2026-12-05 — no score change
 
 - [The core solver](../algorithms/discovery_mixed_20261205/README.md) now assembles every fermion-degree summand into the same native differential and quotient. The actual degree-image intersections 24 and 34 demonstrate why separate-degree kernel solving loses closed combinations.
