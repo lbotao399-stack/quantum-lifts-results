@@ -1,0 +1,58 @@
+{
+  "schema": "independent-trial-resource-controls-v1",
+  "scope": "Synthetic generic resource and input-policy controls only; no mathematical target is computed.",
+  "producer": "trial_runtime.py",
+  "independent_probe": "REVIEW_resource_probe.py",
+  "independent_checker": "REVIEW_resource_controls.py",
+  "default_synthetic_limits": {
+    "wall_seconds": 60,
+    "cpu_seconds": 60,
+    "memory_mib": 1024,
+    "controller_memory_mib": 256,
+    "disk_mib": 32,
+    "cores_at_most": 4
+  },
+  "controls": [
+    {
+      "name": "noop_and_persistent_clock",
+      "expected": "Two successful stages; unchanged permanent start clock; increasing cumulative CPU; restart refuses to reset an existing trial."
+    },
+    {
+      "name": "allocation_limit",
+      "expected": "A virtual mmap larger than inherited RLIMIT_AS fails without committing large physical memory; the caught expected allocation failure is an accepted stage."
+    },
+    {
+      "name": "cpu_limit",
+      "worker_cpu_seconds": 1,
+      "timeout_seconds": 5,
+      "expected": "A busy loop is terminated; the attempt is preserved and cannot be accepted."
+    },
+    {
+      "name": "wall_limit",
+      "timeout_seconds": 1,
+      "expected": "A ten-second wait is terminated by the stage wall limit; the attempt is preserved and cannot be accepted."
+    },
+    {
+      "name": "python_subprocess_denial",
+      "expected": "Python subprocess creation is denied and recorded as blocked input even when the probe catches the exception."
+    },
+    {
+      "name": "native_fork_denial",
+      "expected": "A libc fork call returns EPERM under the worker seccomp policy; no child process is created."
+    },
+    {
+      "name": "archived_answer_read_denial",
+      "expected": "Reading a synthetic answer file outside registered source and artifact roots is denied; the caught exception still makes the stage blocked input."
+    },
+    {
+      "name": "changed_source_refusal",
+      "expected": "A source-copy edit after trial start is detected before execution; no accepted stage or output marker is produced; the original copy is restored."
+    },
+    {
+      "name": "aggregate_disk_limit",
+      "disk_mib": 8,
+      "expected": "A synthetic write beyond the smaller disk cap is refused or terminated and the stage cannot be accepted; any overshoot is recorded as a failed attempt."
+    }
+  ],
+  "acceptance": "Every declared case must match its expected accept/reject outcome, retain exact receipts and source hashes, and preserve the permanent clock. No score or discovery claim follows."
+}

@@ -12,6 +12,7 @@ from functools import lru_cache
 from pathlib import Path
 import argparse
 import json
+import os
 import resource
 import time
 
@@ -231,8 +232,14 @@ def selected_exact(packet, lifts, selected):
 def main(args):
     started, cpu = time.monotonic_ns(), time.process_time_ns()
     args.quotient = args.quotient.resolve()
-    resource.setrlimit(resource.RLIMIT_CPU, (args.cpu_seconds, args.cpu_seconds))
-    resource.setrlimit(resource.RLIMIT_AS, (args.memory_bytes, args.memory_bytes))
+    if os.environ.get('QUANTUM_TRIAL_ENVELOPE') == '1':
+        cpu_limit, memory_limit = resource.getrlimit(resource.RLIMIT_CPU), resource.getrlimit(resource.RLIMIT_AS)
+        assert 0 < cpu_limit[0] <= cpu_limit[1] <= 14400
+        assert 0 < memory_limit[0] <= memory_limit[1] <= 16 * 1024**3
+        assert 0 < len(os.sched_getaffinity(0)) <= 4
+    else:
+        resource.setrlimit(resource.RLIMIT_CPU, (args.cpu_seconds, args.cpu_seconds))
+        resource.setrlimit(resource.RLIMIT_AS, (args.memory_bytes, args.memory_bytes))
     checks = Counter()
     source, target = read_identities(args.source, checks), read_identities(args.target, checks)
     a, b = source['receipt'], target['receipt']
@@ -324,7 +331,11 @@ def main(args):
         'fortuitous_relation_quotient_dimension': bound, 'checks': dict(checks),
         'full_source_highest_expansions': 0, 'full_target_highest_basis_expansions': 0,
         'source_sha256': {str(p.relative_to(ROOT)): sha(p) for p in files},
-        'packet_sha256': {str(p.relative_to(ROOT)): sha(p) for p in (source['path'], target['path'], path)},
+        'packet_sha256': {str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p): sha(p)
+                          for p in (source['path'], target['path'], path)},
+        'inherited_trial_envelope': os.environ.get('QUANTUM_TRIAL_ENVELOPE') == '1',
+        'actual_RLIMIT_CPU': list(resource.getrlimit(resource.RLIMIT_CPU)),
+        'actual_RLIMIT_AS': list(resource.getrlimit(resource.RLIMIT_AS)),
         'wall_ns': time.monotonic_ns() - started, 'cpu_ns': time.process_time_ns() - cpu,
         'maximum_self_rss_KiB': resource.getrusage(resource.RUSAGE_SELF).ru_maxrss}
     args.output.write_text(json.dumps(result, indent=2) + '\n')
