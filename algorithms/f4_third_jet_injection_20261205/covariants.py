@@ -135,13 +135,17 @@ def attach_exchange(tensor, pair, exchange):
     return np.moveaxis((value % P).reshape(moved.shape), (0, 1), pair)
 
 
-def spectator_block(heights, left, right, mode, slots, lower, upper, fields, native, bridge_arm=None):
+def spectator_block(heights, left, right, mode, slots, lower, upper, fields, native, bridge_arm=None,
+                    flavour=None):
     from literal_graphs import flags_with_holes
     joins = [(0, 1, 2)] if lower.ndim == 3 else [(0, 1, 2, 3), (0, 2, 1, 3), (0, 2, 3, 1)]
     count = len(joins) * (lower.ndim if mode in ("gram", "bridge") else 1)
     result = np.zeros((count, 52), dtype=np.int64)
     left_values, right_values = {}, {}
     for fixed, remaining, sign in flags_with_holes(tuple(heights), tuple(slots)):
+        if flavour is not None:
+            fixed = [flavour[col][j] for col,j in zip(slots,fixed)]
+            remaining = [tuple(col[j] for j in subset) for col,subset in zip(flavour,remaining)]
         left_key = tuple(remaining[c] for c, axes in left if axes)
         right_key = tuple(remaining[c] for c, axes in right if axes)
         if left_key not in left_values:

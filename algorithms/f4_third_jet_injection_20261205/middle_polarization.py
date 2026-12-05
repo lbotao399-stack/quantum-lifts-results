@@ -110,11 +110,7 @@ def native_tests(shape, direct):
             for t, weights in by_field.items() if np.any(weights % P)]
 
 
-def check(packet, exact, kind):
-    data = json.loads(gzip.decompress(packet.read_bytes()))
-    expected = json.loads(gzip.decompress(exact.read_bytes()))[data["shape"]]
-    native, _ = components()
-    directions = native_tests(data["shape"], native)
+def evaluate_groups(data, kind, native, directions):
     sparse = csr_matrix(native.reshape(52, 676))
     heights = tuple(data["heights"])
     groups = defaultdict(list)
@@ -125,7 +121,6 @@ def check(packet, exact, kind):
         elif kind == "graphs" and "traces" not in rec:
             groups[json.dumps({k: v for k, v in rec.items() if k not in ("join", "arm")}, sort_keys=True)].append(i)
     bases = {width: corners(width, P)[:2] for width in (3, 4)} if kind == "graphs" else {}
-    count = 0
     for group in groups.values():
         recipes = [data["recipes"][i] for i in group]
         spec = recipes[0]
@@ -150,6 +145,16 @@ def check(packet, exact, kind):
                 r = tensor_columns(upper, spec["right"], fields)
                 colours = graph_rows(l, r, width, sparse)[ids]
             combined += colours @ tests
+        yield group,combined%P
+
+
+def check(packet, exact, kind):
+    data = json.loads(gzip.decompress(packet.read_bytes()))
+    expected = json.loads(gzip.decompress(exact.read_bytes()))[data["shape"]]
+    native, _ = components()
+    directions = native_tests(data["shape"], native)
+    count = 0
+    for group,combined in evaluate_groups(data,kind,native,directions):
         ref = [[Fraction(x) for x in expected[i]] for i in group]
         reduced = [[v.numerator * pow(v.denominator, -1, P) % P for v in row] for row in ref]
         if not np.array_equal(combined % P, reduced):

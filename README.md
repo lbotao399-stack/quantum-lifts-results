@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+The complete level-36 $F_4$ incoming matrix has rank 3016 modulo 1009. The original closed product generates the one-dimensional middle cohomology at this prime. Its characteristic-zero boundary status remains open. [Full matrix, rational entry evaluator and product test](algorithms/f4_exterior_covariants_20261205/INCOMING.md)
+
 All 10,007 level-36 $F_4$ predecessors now have a native rational basis. The eight two-second-jet families account for 9103 directions, with a common determinant of 875 modulo 1009. The joint determinant including the 904 third jets is 558. [Complete source basis and classical action](algorithms/f4_exterior_covariants_20261205/SOURCE.md)
 
 In the level-36 $F_4$ complex, the 649 determinant-flavour predecessors have independent classical images. Exactly 118 of these lie in the full third-jet image, giving joint rank $649+904-118=1435$ over the rationals. [Proof and native certificates](algorithms/f4_exterior_covariants_20261205/OVERLAP.md)

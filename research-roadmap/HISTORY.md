@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Complete native F4 incoming matrix at the prime 1009
+
+All 37,226,040 entries are available. Two eliminations give rank 3016 and determinant 207 on the selected minor. The original 87-term product enlarges the rank to 3017, with determinant 327. Its separating functional annihilates all 10,007 images and pairs to 645 with the product. The rational rank decision remains open at 57/100. [Native matrix and rational oracle](../algorithms/f4_exterior_covariants_20261205/INCOMING.md)
+
 ## 2026-12-05 — All native level-36 predecessor representatives
 
 The eight two-second-jet frames saturate their character dimensions. Independent multiplication of the original tensors reproduces 18,725,772 entries. The full 10,007-dimensional predecessor has determinant 558 modulo 1009. All 9103 exterior representatives have a rational differential, with 18,206 exact source and image values checked independently at one integral assignment. The complete incoming rank remains between 3016 and 3017. [Proof, data and replay](../algorithms/f4_exterior_covariants_20261205/SOURCE.md)
