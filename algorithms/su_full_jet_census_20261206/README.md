@@ -214,3 +214,39 @@ do
   python -B filtered_levels.py --repository "$production" --classical "data/su$n-level17.zip" --colours "$n" --level 17 --implementation trace --verify "data/su$n-quantum-level17.zip"
 done
 ~~~
+
+## Classical cohomology through total Taylor degree eight
+
+The total Taylor degree counts both dotted orders and all three theta multiplicities, with weight one for each. At fixed degree, polarize the Taylor slots by giving each slot a distinct label. The classical differential splits the labels between the two factors of the native superfield product. Relabelling therefore commutes with the differential. It also commutes with trace identities, projection to finite colour, charge conjugation and multiplication.
+
+To recover an ordinary charge, symmetrize the labels of each dotted coordinate and antisymmetrize the labels of each theta coordinate. In characteristic zero the signed average over each such permutation group is an idempotent. Applying it to an exact sequence preserves exactness. Thus cohomology, the image from stable rank, and the span of proper products are all recovered by the same projection. For products one first distributes the distinct labels between the factors in every possible way. This spans the multilinear part of every product.
+
+In the ordinary weight character of a partition, each dotted coordinate adds a horizontal strip and each theta coordinate adds a vertical strip. With two dotted and three theta coordinates the surviving partitions have third row of length at most three. The numbers of partitions at degrees zero through eight are
+
+$$
+1,1,2,3,5,7,11,15,22.
+$$
+
+At each degree, the native charges selected in the certificate give a square character matrix of determinant $+1$ or $-1$. Solving this matrix separately at every trace length and conjugation parity fixes all the multiplicities. The independent calculation evaluates the signed trace of each permutation cycle and decomposes it with ordinary symmetric-group characters. It also checks all 150 ordinary weights of physical level 17 against the native trace complex. [Strip coefficients](schur_characters.py) · [Character reconstruction](schur_census.py) · [Signed-cycle check](review_schur_census.py)
+
+| Group | Ordinary weights | Registered blocks | Cohomology | Image from stable rank | Proper products | Positive dimension modulo products |
+|---|---:|---:|---:|---:|---:|---:|
+| $SU(3)$ | 1287 | 19734 | 74438 | 74438 | 72539 | 1898 |
+| $SU(4)$ | 1287 | 19734 | 118735 | 118735 | 115451 | 3283 |
+
+The last column removes the single unit. Holomorphic translations are included in that column wherever they survive the product quotient. The degree bound reaches some charges at physical level 24. [Three-colour multiplicities](data/su3-schur8.json) · [Four-colour multiplicities](data/su4-schur8.json) · [Three-colour review](data/su3-schur8-review.json) · [Four-colour review](data/su4-schur8-review.json)
+
+At each rank seven additional charges, together with all their proper factors and translation predecessors, supply the native input. Each new column is verified on traceless colour matrices. [Three-colour input](data/su3-schur8-native.zip) · [Four-colour input](data/su4-schur8-native.zip)
+
+~~~sh
+for n in 3 4
+do
+  python -B weight_columns.py --repository "$production" --colours "$n" --base "data/su$n-through16.zip" \
+    --weight 6 2 0 0 0 --weight 5 3 0 0 0 --weight 4 4 0 0 0 --weight 3 0 4 1 0 \
+    --weight 5 0 2 1 0 --weight 2 0 3 3 0 --weight 4 3 1 0 0 \
+    --scratch "$scratch/su$n-columns" --out "$scratch/su$n-native.zip"
+  cmp "$scratch/su$n-native.zip" "data/su$n-schur8-native.zip"
+  python -B schur_census.py --colours "$n" --maximum 8 --extra "data/su$n-schur8-native.zip" --verify "data/su$n-schur8.json"
+  python -B review_schur_census.py --repository "$production" --certificate "data/su$n-schur8.json" --control "data/su$n-level17.zip" --verify "data/su$n-schur8-review.json"
+done
+~~~

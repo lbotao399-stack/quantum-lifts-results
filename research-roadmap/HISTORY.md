@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — All unitary classical multiplicities through Taylor degree eight
+
+At each rank, the character matrices for 67 partitions across nine degrees resolve 19734 native blocks. The stable image has dimension $74438$ for three colours and $118735$ for four. Proper products span $72539$ and $115451$ dimensions. [Exact multiplicities and signed-cycle verification](../algorithms/su_full_jet_census_20261206/README.md#classical-cohomology-through-total-taylor-degree-eight)
+
 ## 2026-12-06 — Full classical and perturbative unitary census at level 17
 
 Level 17 adds $9558+17064=26622$ permanent classes across 5016 registered blocks. Both raw second-order rank sums are 48. All induced differentials vanish after the allowed corrections. At both ranks, proper products and translations span every level-17 class. [Native certificates and independent trace calculation](../algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17)
