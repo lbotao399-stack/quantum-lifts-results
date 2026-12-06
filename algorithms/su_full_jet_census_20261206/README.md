@@ -293,3 +293,20 @@ do
     --minors "data/su$n-level18-cartan.json.gz" --verify "data/su$n-level18-review.json"
 done
 ~~~
+
+## Perturbative survival through Taylor degree eight
+
+Polarize the $q$ Taylor slots at fixed length and conjugation parity. Restriction to traceless diagonal fields commutes with slot permutations. Its kernel on classical cohomology is therefore a representation of the permutation group on $q$ letters. In characteristic zero it is a direct sum of irreducible representations. Projecting to ordinary Taylor charge takes each summand to a space of nonnegative dimension. A single injective charge with positive projection coefficient rules out that summand of the kernel. [Strip coefficients](schur_characters.py)
+
+For $0\le q\le8$, all $1+1+2+3+5+7+11+15+22=67$ diagrams visible in two dotted and three theta coordinates have such a charge. The one-direction and level-18 minors supply all but seven supplemental weight tests. Their 16 additional minors per rank detect 44 classes at three colours and 66 at four colours. Signed permutation characters reproduce each positive projection coefficient. Thus restriction is injective in every ordinary Taylor weight of these degrees. [Three-colour witnesses](data/su3-schur8-cartan.json) · [Four-colour witnesses](data/su4-schur8-cartan.json) · [Coefficient and minor replay](cartan_taylor.py)
+
+An order-$r$ image has Taylor degree $q-r$. At every Cartan-injective target, the pagewise restriction theorem makes its incoming image vanish. The next target page is a subspace of the previous one and still injects. For $q\le8$ every outgoing map also ends in this region. All $74438$ three-colour and $118735$ four-colour classes are permanent. Among these, $37559$ and $55767$ lie above physical level 18. [Pagewise restriction theorem and hypotheses](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+At physical level $j=2q+a+b$, where $a,b$ are the dotted degrees, $q\le\lfloor j/2\rfloor$. Hence every perturbative differential through physical level 19 has target degree at most eight. The same bound gives $d_2=0$ through level 21 and $d_3=0$ through level 23 at both ranks. The charge-by-charge counts in the certificates include every allowed source.
+
+~~~sh
+for n in 3 4
+do
+  python -B cartan_taylor.py --repository "$production" --colours "$n" --verify "data/su$n-schur8-cartan.json"
+done
+~~~

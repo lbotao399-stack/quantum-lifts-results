@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Cartan injectivity in all Taylor degrees through eight
+
+Cartan-injective native charges detect all 67 allowed diagrams. This proves perturbative survival of all 193173 classes in that domain, including 93326 above physical level 18. Every allowed arrow through level 19 lands inside the injective region. [Exact weight tests and page bounds](../algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-through-taylor-degree-eight)
+
 ## 2026-12-06 — Full unitary level 18
 
 At $SU(3)$ and $SU(4)$ the classical dimensions and Cartan ranks at level 18 are $16329$ and $30603$. Under the pagewise Cartan theorem every induced map vanishes, including the third differential. Each rank contributes 3510 complete charge, length and parity blocks. [Representatives, minors and proof](../algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction)
