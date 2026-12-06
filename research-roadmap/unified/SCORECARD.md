@@ -116,7 +116,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | F-B07 | F-B06 | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
 | F-C06 | None | Build a family registry with common constructions, three members per family and explicit equivalence exclusions. |
 | L-D04 | None | Generate the exact second-source inventory before testing further special ansatzes. |
-| L-C05 | None | Recover the fifty numerical production stages with the original free variables, independently verify the full particular and homogeneous chart, and account for construction, elimination and certificate costs. |
+| L-C05 | None | Complete the remaining original SU3 stage reductions and confirm the full particular, homogeneous chart and end-to-end construction and certificate costs for both workloads. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).

@@ -630,5 +630,21 @@
     "path": "algorithms/su3_coupled_rank_20261205/WARD.md",
     "finding": "The sixteen-target rational rank is 4447. Exactly twelve independent conditions on the earlier coefficient assignments govern extension to two further 594-dimensional targets.",
     "review": "Independent evaluation gives minor 826334 modulo 1000033 and 5195 zero rational residuals on 71 original matrices. Twelve rational covectors vanish on all 1558 newly incident target-28 inputs, with independent original-frame minors 674590 and 27729."
+  },
+  "su3_original_native_stages_20261205": {
+    "title": "Streamed reconstruction of the original SU3 correction stages",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/06d71ae5b41493024b02ad2eb66a6cf58e97f64f/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md",
+    "commit": "06d71ae5b41493024b02ad2eb66a6cf58e97f64f",
+    "path": "algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md",
+    "finding": "Two independent reductions recover the complete first correction and 20 second targets. The two projected ranks at prime 1000033 are 18003 and 25811.",
+    "review": "All 66 archived numerical payloads match. A separate source-row multiplication authenticates 195 complete matrices and obtains 179812 zero residuals on four vectors."
+  },
+  "su3_joint_quantum_cokernel_20261205": {
+    "title": "The 27 simultaneous rational conditions for three SU3 second targets",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/38fc15f973baa1b313f10a38ba6f382970590106/algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md",
+    "commit": "38fc15f973baa1b313f10a38ba6f382970590106",
+    "path": "algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md",
+    "finding": "The joint classical and coupled ranks are 1575 and 1602. Two conditions couple targets 28 and 29 in addition to 25 single-profile conditions.",
+    "review": "Both rational ranks have original evaluation minors. The 27-dimensional native quantum minor is 47304 modulo 1000033. Direct reconstruction checks all rational incident coefficients and cancellation on every one of the 10308 first homogeneous variables."
   }
 }
