@@ -1,6 +1,6 @@
 {
   "schema": "f4-permitted-public-packet-v1",
-  "date": "2026-11-24",
+  "date": "2026-12-06",
   "manifest_self_digest_excluded": true,
   "files": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "path": "D04_STATUS.md",
-      "bytes": 2331,
-      "sha256": "196e9ab29865da753d4c6df6aa9960d83b262005c56d2727b15bbdb421ee2c17"
+      "bytes": 9485,
+      "sha256": "ca8066f2fa781ce18d0d1fc45e8186608040a9ae56a8581895490199fe4fc7f0"
     },
     {
       "path": "METHOD_AUDIT.md",
@@ -74,6 +74,41 @@
       "sha256": "19a2de18af1491505cdba1ae0a64ca23fe59fd7c61f86348f1ffc28c94a04615"
     },
     {
+      "path": "data/seventh-mixed/harmonic-three-review.json",
+      "bytes": 1265,
+      "sha256": "8f85402dcfb038f6cfcd88ec1dc1e41ab5298baac3378fe03f698fc2cb2fb1e4"
+    },
+    {
+      "path": "data/seventh-mixed/harmonic-three.json.gz",
+      "bytes": 1045764,
+      "sha256": "e410d986da462cc2abd48908c97b207b5552815652b4a222a5523e09b6a0328c"
+    },
+    {
+      "path": "data/seventh-mixed/square-review.json",
+      "bytes": 1189,
+      "sha256": "2a1f474900da785aa131a3faef2f6e4902c57e6c67cc3f8f7fd0ec056475f8d7"
+    },
+    {
+      "path": "data/seventh-mixed/square.json.gz",
+      "bytes": 39075,
+      "sha256": "2b912d8a11caca20170baa8625e9512bb3692e566e87869bcbf2bda222ac31a5"
+    },
+    {
+      "path": "data/seventh-spectators/bracket-blocks.json",
+      "bytes": 17654,
+      "sha256": "319a69064fb92a6daac3afde64987e5ac61f0ad5b63d79e24c4e172610566479"
+    },
+    {
+      "path": "data/seventh-spectators/character.json",
+      "bytes": 5732,
+      "sha256": "b5a97ce412bb53a05ac26fb8e525cdbe1953a8f0e70f471e39e46291021349b4"
+    },
+    {
+      "path": "data/seventh-spectators/young-ranks.json",
+      "bytes": 6036,
+      "sha256": "34fca81566df69ecc1cb79dbb1c3fe7f340be840f593d41c0edabc05221af0ab"
+    },
+    {
       "path": "dependency_replay.py",
       "bytes": 4772,
       "sha256": "7bb3c083c6fd9da817de27aaa2f2851c5ead737c2e2b253240ffc1d1355a4b4b"
@@ -115,8 +150,8 @@
     },
     {
       "path": "publication.py",
-      "bytes": 3797,
-      "sha256": "b9633a00e5e4e9801542817792c8811c1d8b98ec9905570d2a3831c527fc1b2f"
+      "bytes": 4294,
+      "sha256": "b95d2022e5f8004952e2eb5264cf10de5a61dfe9ced50c29724a05bc56620eed"
     },
     {
       "path": "rebuild_albert_extension.py",
@@ -144,9 +179,34 @@
       "sha256": "b2fe85e23d6dbdafd94aa2f857434fc08d5ef7ae98330b742262066780bb3669"
     },
     {
+      "path": "seventh_mixed_dual.py",
+      "bytes": 8391,
+      "sha256": "4ed75488726dc3603dcfac48fc27694acebd325d83b5ffd69de661b76474ffad"
+    },
+    {
+      "path": "seventh_mixed_square.py",
+      "bytes": 7279,
+      "sha256": "9563bca9305d1a1463645c0c9744587d785763bb61ea9a761d41d57a566fd79d"
+    },
+    {
       "path": "seventh_scalar_ward_replay.json",
       "bytes": 6793,
       "sha256": "fd21579ef801ea4166956c26a81d148002155e82eb5a24b81423ec0960d8c9da"
+    },
+    {
+      "path": "seventh_spectator_character.py",
+      "bytes": 6515,
+      "sha256": "ab3acf87a8c33dd0121cce697ac0659a4c257abb0b5a4a1c28483795b88955ec"
+    },
+    {
+      "path": "seventh_spectator_review.py",
+      "bytes": 1969,
+      "sha256": "6ea6681b3d1be6329c5c890d66f9c7f22cae00c3ebf7c6ec0627adfa15f4c89e"
+    },
+    {
+      "path": "seventh_spectators.py",
+      "bytes": 3722,
+      "sha256": "3bb8a10231749097a5b0cd2d6be56179100d10bb9d9d7cd9a183973a80104c65"
     },
     {
       "path": "seventh_ward_complete_inventory.json",
@@ -157,6 +217,11 @@
       "path": "seventh_ward_inventory.py",
       "bytes": 4190,
       "sha256": "77d435db8fc435e9577ae8658d4d043ae2c1b531664b81776ba0e2885814c1da"
+    },
+    {
+      "path": "seventh_young_rows.cpp",
+      "bytes": 6900,
+      "sha256": "c1934a099d402f504d2007013d8dcd4af4636bf90238bf4c858bfe14f639799c"
     },
     {
       "path": "stopped_route_provenance.json",

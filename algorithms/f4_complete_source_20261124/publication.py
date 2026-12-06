@@ -13,12 +13,18 @@ ALLOWED = (
     "albert_integer_controls_1009.json", "albert_tensor_runner.cpp", "albert_tensor_runner.py",
     "character_backend/b2_schur_complex.py", "character_backend/f4_singlet_characters.py",
     "character_inputs.json", "character_inventory.py", "closed_bilinears_rational.json",
-    "closed_product_rational.json", "dependency_replay.py", "first_correction_inventory.json",
+    "closed_product_rational.json",
+    "data/seventh-mixed/harmonic-three-review.json", "data/seventh-mixed/harmonic-three.json.gz",
+    "data/seventh-mixed/square-review.json", "data/seventh-mixed/square.json.gz",
+    "data/seventh-spectators/bracket-blocks.json", "data/seventh-spectators/character.json",
+    "data/seventh-spectators/young-ranks.json", "dependency_replay.py", "first_correction_inventory.json",
     "literal_albert_extension_1009.json", "literal_albert_extension_1009.u16.gz",
     "outgoing_rank_replay.json", "packet_verification.json", "product_ward_replay.json",
     "proof_dependencies.json", "publication.py", "rebuild_albert_extension.py", "requirements.txt",
     "second_source_inventory.json", "seventh_first_page_replay.json", "seventh_intermediate_replay.json",
-    "seventh_scalar_ward_replay.json", "seventh_ward_complete_inventory.json", "seventh_ward_inventory.py",
+    "seventh_mixed_dual.py", "seventh_mixed_square.py", "seventh_scalar_ward_replay.json",
+    "seventh_spectator_character.py", "seventh_spectator_review.py", "seventh_spectators.py",
+    "seventh_ward_complete_inventory.json", "seventh_ward_inventory.py", "seventh_young_rows.cpp",
     "stopped_route_provenance.json", "survival_input_manifest.json", "survival_inputs.py",
     "verify_closed_bilinears.py", "verify_closed_product.py", "verify_packet.py",
 )
@@ -38,7 +44,7 @@ def current():
     inputs = [{key: item[key] for key in ("commit", "path", "bytes", "sha256")}
               for item in sorted(inputs, key=lambda item:(item["commit"], item["path"]))]
     return {
-        "schema": "f4-permitted-public-packet-v1", "date": "2026-11-24",
+        "schema": "f4-permitted-public-packet-v1", "date": "2026-12-06",
         "manifest_self_digest_excluded": True,
         "files": files, "public_inputs": inputs,
         "public_input_repository": "lbotao399-stack/quantum-lifts-results",
