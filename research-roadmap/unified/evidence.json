@@ -958,5 +958,13 @@
     "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
     "finding": "The (8,4,3) column has multiplicities 13,123,46,1 at odd spin labels 1 through 7. Its 123 spin-three products have Cartan rank 121. The 52 fifth-spin (7,5,3) products span their cohomology.",
     "review": "Separate literal trace expansions reproduce the three new minors of orders 21674, 23217 and 24194. The independent Cartan expansion checks 12540 columns and both relations."
+  },
+  "su3_su4_full_jet_through_16": {
+    "title": "Complete SU3 and SU4 classical cohomology through level 16",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b3e83687f6b7a20f507331133ee1adec224c182/algorithms/su_full_jet_census_20261206/README.md",
+    "commit": "6b3e83687f6b7a20f507331133ee1adec224c182",
+    "path": "algorithms/su_full_jet_census_20261206/README.md",
+    "finding": "Each group has 8484 registered blocks. The exact cohomology dimensions are 13064 and 20796. The stable-cycle image is surjective in every block. Modulo the unit, all proper products and both translations, the quotient dimensions are 104 and 232.",
+    "review": "Independent integer traceless-colour frames, native letter differentials, cycle and dual pairings, stable-image ranks, exhaustive products and translations reproduce both archives. The polynomial-entry and antisymmetrizer solvers give identical certificates for every charge through level 14."
   }
 }

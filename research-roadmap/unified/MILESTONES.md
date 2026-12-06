@@ -1093,9 +1093,9 @@ Maximum: **17 points**.
 
 **Scored prerequisites:** F-A02, F-A05.
 
-**Assessment:** The complete SU3 and SU4 domains contain 172270 and 121682 blocks. Every stable and finite cochain dimension and finite-colour identity dimension is verified at fixed conjugation parity. The scalar-axis product and translation quotients are exact. Full differential, proper-product and descendant certificates on the remaining nonempty spaces are outstanding.
+**Assessment:** Stable and finite cochain characters are verified on all 293952 registered blocks. Every charge through level 16 has exact classical cohomology, stable image, products and both translation images at both ranks. The one-flavour results extend along the scalar axes to the full endpoints. The outstanding levels begin at 17.
 
-**Next calculation:** Compute the finite and stable classical differentials in complete level order, retaining trace representatives, exact non-boundary witnesses, all proper products and translation descendants.
+**Next calculation:** Extend the complete level certificates beyond 16 with every finite-colour relation, cycle and nonexactness dual. Check the proper-product and translation images in their common cohomology coordinates.
 
 #### Source test L-B06
 
@@ -1115,7 +1115,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [su3_su4_full_jet_scalar_axes](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1c5bd2fed38e2d56ea9bc6c70957d41a9b7b9b4e/algorithms/su_full_jet_census_20261206/README.md); [su3_su4_full_jet_colour_identity_characters](https://github.com/lbotao399-stack/quantum-lifts-results/blob/50e76407e4dff9d66bc69067bd0489923289bf11/algorithms/su_full_jet_census_20261206/README.md).
+**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [su3_su4_full_jet_scalar_axes](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1c5bd2fed38e2d56ea9bc6c70957d41a9b7b9b4e/algorithms/su_full_jet_census_20261206/README.md); [su3_su4_full_jet_colour_identity_characters](https://github.com/lbotao399-stack/quantum-lifts-results/blob/50e76407e4dff9d66bc69067bd0489923289bf11/algorithms/su_full_jet_census_20261206/README.md); [su3_su4_full_jet_through_16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b3e83687f6b7a20f507331133ee1adec224c182/algorithms/su_full_jet_census_20261206/README.md).
 
 ### L-B07
 
