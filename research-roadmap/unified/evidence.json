@@ -886,5 +886,13 @@
     "path": "algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
     "finding": "All 27 dominant ordinary weights give 2444 independent Cartan product rows and 929 integral relations. Their flavour character has dimension 9371 and its restriction to the exceptional plane has kernel dimension 6943. The native cohomology multiplicities at (8,5,2), spin three, and (5,5,5), spin five, are 140 and 7, each spanned by proper products.",
     "review": "Direct six-entry integer diagonal expansion checks the full relations and coefficient minors. The independent boundary and product audit gives 35514-17833-17541=140 and 9089-6225-2857=7, with product determinants 465035 and 328922 modulo 1000003."
+  },
+  "sp3_level30_complete_cartan_product_index": {
+    "title": "Full Cartan product index at symplectic level 30",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f67c7e22d0b7811a0ec4aec9f27e204798c38108/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "commit": "f67c7e22d0b7811a0ec4aec9f27e204798c38108",
+    "path": "algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "finding": "The four nonzero symplectic Cartan product images have dimensions 73589, 86039, 9371 and 80. Their total dimension 169079 leaves index difference 170, supported at five flavour highest weights. The (8,5,2) column is complete with nonzero multiplicities 24, 140 and 28. All four newly resolved native blocks are spanned by proper products.",
+    "review": "A second integer elimination and a coefficient determinant at every dominant ordinary weight reproduce the spin-three character. Weyl alternation and interlacing agree on all 136 weights. The resulting index agrees with the independently archived length index in all 27 columns for both groups. Independent native boundary and product checks give 0, 28, 24 and 3 in the four new blocks."
   }
 }
