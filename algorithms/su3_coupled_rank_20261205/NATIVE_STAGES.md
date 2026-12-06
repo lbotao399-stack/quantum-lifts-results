@@ -25,6 +25,41 @@ At stage 13 one such covector pairs with the separate first sources on targets 9
 
 The two source constructions start from the same 6139-term rational trace operator. The integer native kernel and the trace-splitting implementation separately reproduce all 213104 first-order and 23055 second-order terms, including signs and denominators. [Reconstruction](quantum_source_replay.py) · [Native coefficients](data/source-transfer/native-source.json) · [Trace coefficients](data/source-transfer/trace-source.json)
 
+## Evaluating the original trace polynomials
+
+A second implementation constructs the classical or quantum variation of each input trace, selects its target profile and applies the pinned highest-weight projector. The classical differential commutes with that projector. Both operations preserve the decomposition by profile after selecting the indicated classical letter replacement.
+
+Rotate each trace and permute whole traces with their Grassmann signs. For a fixed list of trace lengths, group the resulting polynomial by its first letter. Continue recursively on the remaining letters. Two equal suffix polynomials up to a nonzero field coefficient share one evaluation. At the last letter of a trace, multiply the letter by the scalar already evaluated to its right. At the first letter take the trace of the matrix product. Thus every intermediate operation follows the original order of the colour matrices. Eight original evaluation points are processed together, with their original exterior basis. [Evaluator](trace_circuit.cpp) · [Source construction](circuit_rows.py)
+
+For the native prime $p=1000033$, the absolute value of a balanced residue is at most $500016$. An exterior matrix multiplication uses at most $9\cdot8$ signed products per component. A linear combination branches on at most 255 distinct encoded letters. Both integer accumulations have magnitude at most $255\cdot500016^2<2^{46}$. Binary64 represents every such integer exactly. For these bounds the error in multiplying by the rounded reciprocal of $p$ is less than $2^{-24}$, while the distance of an integer divided by odd $p$ from a half-integer is at least $1/(2p)>2^{-24}$. Nearest-integer reduction therefore gives the exact balanced residue.
+
+The two controls and the complete quantum matrices from source 11 to target 7 and source 14 to target 19 give
+
+$$
+30\cdot108+140\cdot108+4754\cdot4332+2965\cdot4290=33332538.
+$$
+
+Reassembling each original matrix as one ordinary NPY file reproduces all four production SHA-256 digests. The two large calculations used 126468096 and 139624448 bytes of peak process RSS, respectively. Their measured user plus system times were 230.85 and 320.94 seconds. These measurements cover the two individual source blocks. [Independent reassembly and counts](data/native-stages/circuit-four.json) · [Checker](check_circuit.py)
+
+From this directory, with the native calculation checkout in <code>production</code> and an existing work directory in <code>scratch</code>, reproduce the four matrices as follows.
+
+~~~sh
+c++ -std=c++17 -O3 -ffp-contract=fast -shared -fPIC trace_circuit.cpp -o "$scratch/trace_circuit.so"
+while read -r target kind source
+do
+  python -B circuit_rows.py --repository "$production" --folder "$scratch/circuits" \
+    --library "$scratch/trace_circuit.so" --target "$target" --matrix "$kind" "$source"
+done <<'MATRICES'
+18 second_Q0 8
+18 second_Q1 1
+7 second_Q1 11
+19 second_Q1 14
+MATRICES
+python -B check_circuit.py --repository "$production" --folder "$scratch/circuits" --scratch "$scratch" \
+  --matrix 18 second_Q0 8 --matrix 18 second_Q1 1 --matrix 7 second_Q1 11 --matrix 19 second_Q1 14 \
+  --out "$scratch/circuit-four.json"
+~~~
+
 ## Reproduction
 
 Use the [pinned calculation checkout](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164) as `production`, an absolute path. Install its independent-prime requirements and ensure `scratch` is an absolute writable directory. From the directory containing this file, run

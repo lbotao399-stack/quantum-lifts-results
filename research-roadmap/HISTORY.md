@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Native trace evaluation on the remaining SU(3) matrices
+
+The factored trace evaluation reproduces all 20,594,328 entries from first-correction source 11 to second target 7 and all 12,719,850 from source 14 to target 19. Independent reassembly also recovers the original digests of both controls. L-C05 remains partial. [Evaluation, arithmetic bounds and original-coordinate receipts](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md#evaluating-the-original-trace-polynomials)
+
 ## 2026-12-05 — Literal fifth-order corrections and the complete orthogonal relation fibre
 
 The six-colour singlet now has explicit corrections of sizes 13887, 90110, 140822, 20109 and 86. The independent Fierz implementation reproduces 198103 exact cancellations. At $SO(11)$ the 29 independent relations span three commuting correction directions. All 26 remaining freedoms annihilate the terminal pairing, and a single determinant relation gives $-17280+180\cdot144=8640$. [Native polynomials, positive controls and rational charts](../algorithms/pure_jet_orders_20261205/ORDERS.md)
