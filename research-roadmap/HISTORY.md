@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Unitary full-jet census and one-flavour cohomology
+
+The frozen $SU(3)$ and $SU(4)$ domains contain $172270$ and $121682$ charge, length and parity blocks, including empty spaces. The one-flavour calculations resolve $2224$ and $1948$ blocks. Their cohomologies have dimensions $469$ and $883$. Proper products and holomorphic translations intersect in dimensions $108$ and $180$. [Block lists and exact calculation](../algorithms/su_full_jet_census_20261206/README.md)
+
 ## 2026-12-06 — Polarized scalar products and the complete symplectic (6,6,3) column
 
 The quadratic and quartic trace images at spin five have dimensions $4320,720$ and zero intersection. Commuting two quadratic traces accounts for the entire $720$-dimensional kernel. At spin three the 28-dimensional $(9,3,3)$ Cartan-kernel representation lies in the scalar product image. The complete $(6,6,3)$ column brings the census to 328 of 341 blocks. [Polarized multiplication](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#all-scalar-factors-at-symplectic-spin-five) · [Native column](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-column-at-663)

@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+On the three scalar flavour axes with at most one dotted jet, the complete $SU(3)$ and $SU(4)$ full-jet cohomologies through levels 30 and 28 have dimensions $469$ and $883$, including one unit each. All classes survive formally. The positive-degree quotients by proper products and holomorphic translations have dimensions $18$ and $27$. [Finite-colour identities, native differential and determinants](algorithms/su_full_jet_census_20261206/README.md#one-flavour-and-at-most-one-dotted-jet)
+
 Five paired production trials on the complete two-flavour windows at levels 18, 22, 26 and 30 meet the tenfold CPU test in both gauge families. [Two-flavour calculation and timings](algorithms/bmn_level_census_20261205/TWO_IMPURITY.md) · [Current score](research-roadmap/unified/SCORECARD.md)
 
 Restricting $Sp(3)$ Cartan tensors to the trace-zero plane gives every $G_2$ Weyl-invariant Cartan tensor in every degree. At level 30 the specialization has rank $28115$, with rank $21543$ on universal proper products. The two exceptional missing spin-one highest vectors have explicit symplectic Cartan lifts. [Proof, ranks and integral witnesses](algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#specialization-to-the-exceptional-cartan-plane)
