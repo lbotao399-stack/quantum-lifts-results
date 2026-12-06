@@ -34,6 +34,20 @@ Adding first targets 0, 5, 8 and second targets 2, 4, 13, 17, 18, 30, 31, 35, 36
 
 The stored primitive integer covectors use local coefficients in the native pivot-row bases. Each has a distinguished nonzero coordinate on which the other 132 vanish. Every covector is supported on targets 1 and 3. Their summed pairings vanish exactly on all $1852\cdot133=246316$ incident source-coordinate tests. A separate calculation evaluates each side against the unreduced native matrices modulo 1000033. [Covectors](data/compatibility/covectors.json.gz) · [Independent arithmetic](check_compatibility.py) · [Receipt](data/compatibility/dual-review.json)
 
+## Extending an assigned correction to second targets 28 and 29
+
+Each new target has dimension and rational rank 594. In the same correction variables the sixteen equations have rational rank 4447. The original evaluation minor has determinant 826334 modulo 1000033. Consequently the new targets can take arbitrary values at fixed values of the first fourteen **equations**. The 133 Ward conditions above still exhaust the dependencies between the sixteen local images. [Joint ranks](data/compatibility/sixteen-result.json) · [Original-coordinate substitution on 71 matrices and 5195 evaluations](data/compatibility/sixteen-native-review.json)
+
+Now fix all 17457 **coefficients** incident on the fourteen equations. Of the 5061 newly incident variables, 1558 enter target 28. Their rank there is 582. A minor of order 582 has determinant 674590 modulo 1000033 in the original evaluation frame. The twelve stored primitive covectors each have their own distinguished local pivot coordinate. Their pairings with all 1558 rows vanish over the rationals. These covectors give exactly twelve affine conditions on the old coefficients. The direct source of target 28 is zero, so each condition sets the corresponding pairing with the old contribution to zero. [Exact covectors and native minors](data/compatibility/extension-covectors.json.gz)
+
+After solving target 28, the other 3503 newly incident variables act only on target 29. Their rank is 594, with original evaluation minor 27729 modulo 1000033. Thus the two targets together have rank $582+594=1176$ on the newly incident variables. Allowing the old coefficients to vary inside the fourteen-equation solution space gives rank $4447-3259=1188$. The difference $1188-1176=12$ proves that the twelve conditions are independent even on that affine space. Its extendible old assignments and their fibres have dimensions
+
+$$
+(17457-3259)-12=14186,\qquad 5061-1176=3885,\qquad 14186+3885=22518-4447=18071 .
+$$
+
+The other $77639-22518=55121$ coefficients are unrestricted by these sixteen equations. [Dimension receipt](data/compatibility/extension.json) · [Rational calculation and unreduced native check](extension.py)
+
 ## Reproduction
 
 Build the local actions and solutions as in [the original projection calculation](PROJECTIONS.md#reproduction). Use first targets 0, 1, 3, 5, 8 followed by the nine second targets in the order above. With those solution directories supplied in that order as `charts`, run
@@ -48,4 +62,11 @@ python -B check_compatibility.py --charts "${charts[@]}" --package "$package" \
     --reference "$reference" --actions "$actions" --native-review "$scratch/native-review.json" \
     --payload "$scratch/covectors.json.gz"
 python -B pair_ward.py --repository "$baseline" --write "$scratch/ward.json"
+~~~
+
+For the extension, build the complete local charts for second targets 28 and 29 by the same commands. Append those directories, in that order, to the fourteen-chart list, rerun the joint build and its native substitution, and run
+
+~~~sh
+python -B extension.py --repository "$baseline" --actions "$actions" --prior "$joint14" \
+    --extended "$joint16" --target28 "$chart28" --target29 "$chart29" --out "$scratch/extension"
 ~~~
