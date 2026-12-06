@@ -1,0 +1,48 @@
+{
+  "gate": "L-C08",
+  "status": "prospective task specification for the existing discovery test",
+  "basis_convention": "Original oriented SU cyclic multitraces of admissible Taylor letters, with the native relative constant ghost removed.",
+  "charge_order": [
+    "n_plus",
+    "n_minus",
+    "theta_1",
+    "theta_2",
+    "theta_3"
+  ],
+  "tasks": [
+    {
+      "group": "SU(3)",
+      "charges": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "block": "full-jet"
+    },
+    {
+      "group": "SU(4)",
+      "charges": [
+        0,
+        0,
+        2,
+        1,
+        1
+      ],
+      "block": "derivative-free"
+    }
+  ],
+  "scope": "For each requested multidegree include all lengths, both charge conjugations, full weight multiplicities and every allowed incoming and outgoing quantum grade. Use the original Q0, Q1 and Q2 at the corresponding rank. Record unknown for any required unavailable order.",
+  "inputs": "One group, five nonnegative native degrees and a writable checkpoint directory. No candidate, trace representative, precomputed map, expected rank, quotient vector or free coefficient is supplied.",
+  "outputs": [
+    "Trace spanning lists and all finite-colour relations",
+    "Complete classical cycles and boundaries",
+    "Native coupled maps and complete homogeneous freedoms through the charge cutoff",
+    "Exact page representatives or vanishing certificates and their independently checked dimensions",
+    "Reproducible output after interruption and a corruption check"
+  ],
+  "review": "Compare the complete finite-colour cochain dimensions by a separate construction at each multidegree and length. Check the differential and boundary or survivor certificates independently.",
+  "kernel_source": "c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+  "credit": "The prerequisite L-C05 is partial at registration. No result, discovery-budget trial or score change is claimed here."
+}
