@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Permanent dressed classes at physical levels 19 and 20
+
+At three colours the two levels have at least $27612$ and $46236$ permanent classes. At four colours the bounds are $54420$ and $96243$. Their Cartan minors and the independent exterior-polynomial replay cover all $960$ rank and charge pairs. [224511 independent classes](../algorithms/su_full_jet_census_20261206/README.md#permanent-products-and-translations-at-levels-19-and-20)
+
 ## 2026-12-06 — Complete symplectic spin-five cohomology at level 30
 
 The last highest-weight multiplicity is $34128-23714-10380=34$ at $(6,5,4)$. The full spin-five row has $9371$ proper-product classes and restriction cokernel dimension $43669$. [Native boundaries and the full restriction character](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#complete-symplectic-cohomology-at-spin-label-five)

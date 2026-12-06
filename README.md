@@ -6,6 +6,8 @@ Every full-jet block through level 18 is resolved for $SU(3)$ and $SU(4)$. The c
 
 Through total Taylor degree eight all $74438$ three-colour and $118735$ four-colour classes survive perturbation theory. Cartan restriction detects every Taylor diagram in this range. All differentials through physical level 19 vanish, and the second differential vanishes through level 21. [Exact characters and proper products](algorithms/su_full_jet_census_20261206/README.md#classical-cohomology-through-total-taylor-degree-eight) · [Cartan minors, page bounds and proof](algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-through-taylor-degree-eight)
 
+At physical levels 19 and 20, the three- and four-colour full-jet complexes contain at least $224511$ independent permanent classes from products and holomorphic translations. [Per-level counts and certificates](algorithms/su_full_jet_census_20261206/README.md#permanent-products-and-translations-at-levels-19-and-20)
+
 The fourth perturbative differential vanishes through physical level 27 at both unitary ranks. The last allowed targets have classical dimensions $53,10$ at three colours and $61,11$ at four colours, each detected in full on the Cartan. [Boundary determinants and selection of all targets](algorithms/su_full_jet_census_20261206/README.md#fourth-order-targets-through-level-27)
 
 With one dotted direction and one scalar flavour, the relative current-algebra calculation gives $6739$ permanent classes through level 30 at three colours and $8353$ through level 28 at four colours. [All derivative orders, trace bases and native checks](algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order)

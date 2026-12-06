@@ -337,3 +337,38 @@ do
     --verify "data/su$n-cartan-target-support.json"
 done
 ~~~
+
+## Permanent products and translations at levels 19 and 20
+
+| Group | Physical level | Ordinary charges | Independent permanent classes | Charges with complete classical cohomology at this revision |
+|---|---:|---:|---:|---:|
+| $SU(3)$ | 19 | 210 | 27612 | 174 |
+| $SU(4)$ | 19 | 210 | 54420 | 174 |
+| $SU(3)$ | 20 | 270 | 46236 | 132 |
+| $SU(4)$ | 20 | 270 | 96243 | 132 |
+
+The lower-level certificates give closed quantum representatives for every factor and every translation predecessor used here. At level $19$ these come from levels through $16$, and at level $20$ from levels through $17$. The marked product of two closed representatives is closed and has their ordinary product as its leading term. Holomorphic translations commute with the supercharge and give the two native Taylor derivatives. Thus each of the tested classical dressings has a closed completion. [Parent calculations](data/su4-through17-review.json) · [Quantum-product chain identity](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels/blob/dcab65c7d758aef018b61e0b71ce398dca20c4d4/main.tex#L3495)
+
+At each charge and trace length, restrict the leading terms to traceless diagonal fields. The selected coefficient determinant is nonzero modulo $1000003$. A rational dependence on any later page would put a linear combination with nonzero Cartan image in an incoming differential, contradicting the pagewise Cartan theorem. The independent replay expands the lower representatives in exterior monomials and recomputes each determinant. It tests all $26$ dominant charges at level $19$ and all $46$ at level $20$ at both ranks. [Minor construction](cartan_level_span.py) · [Independent replay](review_cartan_level_span.py) · [Pagewise theorem](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+The four sets are disjoint by rank and physical level. They give $27612+54420+46236+96243=224511$ independent permanent classes. In each conjugation parity the selected classes attain its signed Euler characteristic with the Cartan length sign. At a charge with injective classical Cartan restriction this also proves completeness, including the proper-product and translation subspaces and their intersection. At the remaining charges, additional classical classes in opposite length parities can cancel in the Euler characteristic. [Counts and input hashes](data/dressed-survivors.json) · [Three-colour level 19](data/su3-level19-span.zip) · [Four-colour level 19](data/su4-level19-span.zip) · [Three-colour level 20](data/su3-level20-span.zip) · [Four-colour level 20](data/su4-level20-span.zip)
+
+~~~sh
+for n in 3 4
+do
+  python -B level_extension.py --base "data/su$n-through16.zip" --extension "data/su$n-level17.zip" \
+    --colours "$n" --level 17 --out "$scratch/su$n-through17.zip"
+  for j in 19 20
+  do
+    base="data/su$n-through16.zip"
+    if [ "$j" = 20 ]; then base="$scratch/su$n-through17.zip"; fi
+    python -B cartan_level_span.py --repository "$production" --base "$base" --colours "$n" --level "$j" \
+      --scratch "$scratch/su$n-$j-spans" --out "$scratch/su$n-level$j-span.zip"
+    cmp "$scratch/su$n-level$j-span.zip" "data/su$n-level$j-span.zip"
+    python -B review_cartan_level_span.py --repository "$production" --base "$base" --colours "$n" --level "$j" \
+      --archive "data/su$n-level$j-span.zip" --out "$scratch/su$n-level$j-span-review.json"
+    cmp "$scratch/su$n-level$j-span-review.json" "data/su$n-level$j-span-review.json"
+  done
+done
+python -B dressed_survivors.py --repository "$production" --verify data/dressed-survivors.json
+~~~
