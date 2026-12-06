@@ -53,7 +53,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-C05](MILESTONES.md#l-c05) | A solver avoids storing the full dense maps | 0 / 1 | partial |
 | [L-C06](MILESTONES.md#l-c06) | Total processor time improves by a factor of at least ten | 0 / 1 | open |
 | [L-C07](MILESTONES.md#l-c07) | Peak memory improves by a factor of at least ten | 0 / 1 | open |
-| [L-C08](MILESTONES.md#l-c08) | Group and charges alone drive a complete discovery run | 0 / 1 | open |
+| [L-C08](MILESTONES.md#l-c08) | Group and charges alone drive a complete discovery run | 0 / 1 | partial |
 | [L-C09](MILESTONES.md#l-c09) | The same engine runs across three gauge families | 1 / 1 | met |
 | [L-C10](MILESTONES.md#l-c10) | The improved framework moves the completed frontier | 0 / 1 | open |
 | [F-C01](MILESTONES.md#f-c01) | A complete finite-rank fortuitous quotient | 3 / 3 | met |

@@ -724,13 +724,13 @@ Maximum: **23 points**.
 
 ### L-C08
 
-**Group and charges alone drive a complete discovery run — 1 points — open**
+**Group and charges alone drive a complete discovery run — 1 points — partial**
 
 **Scored prerequisites:** F-A05, L-C03, L-C05.
 
-**Assessment:** Existing engines perform substantial stages; a generic candidate-free pipeline with complete certificates is not demonstrated.
+**Assessment:** The registered candidate-free full-jet and derivative-free blocks are completely solved, with independent native/substitution checks and interrupted restarts. The scored prerequisite L-C05 is partial.
 
-**Next calculation:** Connect the independent input, relation-image and coupled-solver stages on one complete block.
+**Next calculation:** Complete the full SU3/F4 production solve and cost evidence required by L-C05, then verify the two pinned charge-block receipts against the gate.
 
 #### Source test L-C08
 
@@ -750,7 +750,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md).
+**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [candidate_free_charge_fibres_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3bc2749e95ae9d510ce84c7fd802a363a40bb99c/algorithms/charge_fibre_discovery_20261205/README.md).
 
 ### L-C09
 

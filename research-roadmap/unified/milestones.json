@@ -731,12 +731,13 @@
     {
       "title": "Group and charges alone drive a complete discovery run",
       "scope": "At least one full-jet block and one derivative-free block, with no hand-supplied state.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "fortuity",
-        "coupled_solver"
+        "coupled_solver",
+        "candidate_free_charge_fibres_20261205"
       ],
-      "next_action": "Connect the independent input, relation-image and coupled-solver stages on one complete block.",
+      "next_action": "Complete the full SU3/F4 production solve and cost evidence required by L-C05, then verify the two pinned charge-block receipts against the gate.",
       "id": "L-C08",
       "track": "B",
       "points": 1,
@@ -748,8 +749,16 @@
         "L-C03",
         "L-C05"
       ],
-      "receipts": [],
-      "assessment": "Existing engines perform substantial stages; a generic candidate-free pipeline with complete certificates is not demonstrated."
+      "receipts": [
+        {
+          "commit": "3bc2749e95ae9d510ce84c7fd802a363a40bb99c",
+          "path": "algorithms/charge_fibre_discovery_20261205/README.md",
+          "command": "From algorithms/charge_fibre_discovery_20261205 run python -B replay.py --repository \"$production\" --scratch \"$scratch/registered\" after building the pinned native kernels.",
+          "exit_code": 0,
+          "independent_review": "data/su3-review.json and data/su4-review.json. Independent character counts and trace operations reproduce both complete calculations. Four corruptions are rejected per group."
+        }
+      ],
+      "assessment": "The registered candidate-free full-jet and derivative-free blocks are completely solved, with independent native/substitution checks and interrupted restarts. The scored prerequisite L-C05 is partial."
     },
     {
       "title": "The same engine runs across three gauge families",
