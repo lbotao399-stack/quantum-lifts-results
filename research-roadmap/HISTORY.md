@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — All fourth-order unitary maps through physical level 27
+
+The joint outgoing differential and Cartan minors prove injectivity in the complete level-26 and level-27 targets. All five allowed sources at those two levels have zero induced fourth differential. [Proof and determinant replay](../algorithms/su_full_jet_census_20261206/README.md#fourth-order-targets-through-level-27)
+
 ## 2026-12-06 — Symplectic level-30 spin-two cohomology at (7,5,3)
 
 The two adjacent boundary ranks exhaust the $43491$ cochains in this flavour block. The symplectic census now resolves 165 of 171 nonempty blocks. [Exact minors and independent reconstruction](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-spin-two-block-at-753)

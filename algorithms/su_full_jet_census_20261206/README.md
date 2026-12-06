@@ -310,3 +310,30 @@ do
   python -B cartan_taylor.py --repository "$production" --colours "$n" --verify "data/su$n-schur8-cartan.json"
 done
 ~~~
+
+## Fourth-order targets through level 27
+
+At fixed length $Y$ and charge-conjugation parity $C$, append the Cartan coefficients of a cochain $F$ to its outgoing classical differential. The joint map sends $F$ to $(Q_0F,\rho_C F)$. Classical boundaries belong to its kernel. Consequently the dimension of the kernel of Cartan restriction on $H(Q_0)$ equals the cochain dimension minus the incoming classical rank minus the joint rank. A nonzero minor in each map gives an upper bound over the rationals. Equality of the sum of their orders with the cochain dimension proves injectivity. [Earlier level-30 joint-map calculation](../su3_coupled_rank_20261205/README.md#the-two-classical-maps) · [Native construction](cartan_target_ranks.py)
+
+On traceless diagonal fields, charge conjugation multiplies every letter by $-1$. For a parity-$C$ cochain,
+
+$$
+\bigl(C-(-1)^Y\bigr)\rho_C F=0.
+$$
+
+When the two minors prove injectivity at all lengths, cohomology is supported on $C=(-1)^Y$. At each parity its unsigned dimension then equals $C$ times its Euler characteristic. The modular classical upper bounds at the permitted lengths sum to this exact integer, since the adjacent modular ranks cancel in the alternating sum. Each length therefore attains its upper bound over the rationals. The replay uses the same finite-colour trace bases, independently differentiates the trace words, expands their Cartan polynomials in sorted exterior monomials, and recomputes both determinants. [Determinant and parity replay](review_cartan_target_ranks.py)
+
+| Target native charge up to permutation | Level | $SU(3)$ classical dimension and Cartan rank | $SU(4)$ classical dimension and Cartan rank |
+|---|---:|---:|---:|
+| $(4,4,1,0,0)$ | 26 | 53 | 61 |
+| $(5,4,0,0,0)$ | 27 | 10 | 11 |
+
+An order-four source requires at least four copies of each theta coordinate. At level 24 the unique source has target $(4,4,0,0,0)$, of Taylor degree eight. Level 25 admits no source. At level 26 the three flavour permutations of $(0,0,5,4,4)$ end in the first row. At level 27 the two dotted permutations of $(1,0,4,4,4)$ end in the second. Under the repository's pagewise Cartan theorem an incoming differential has zero restriction. Inductively no earlier page can quotient any of these targets by a nonzero incoming image. Therefore $d_4=0$ through physical level 27 at both ranks. At level 28 the charge selection permits six source weights. [Native three-colour determinants](data/su3-cartan-targets.zip) · [Native four-colour determinants](data/su4-cartan-targets.zip) · [Charge-shift and Taylor-character audit](cartan_target_support.py) · [Pagewise theorem and hypotheses](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+~~~sh
+for n in 3 4
+do
+  python -B cartan_target_support.py --repository "$production" --colours "$n" --replay \
+    --verify "data/su$n-cartan-target-support.json"
+done
+~~~
