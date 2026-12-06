@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — SU3 source conditions on the full first image
+
+On second targets 12, 28 and 29, exactly 17976 of the 18003 independent rational first-source directions extend at zero second source. The complementary 27 directions are explicit and have determinant 47304. Independent native reductions also agree through 40 of 50 original stages. The full production gate remains partial. [Exact source calculation](../algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md#which-first-order-sources-extend) · [Original stage checks](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
+
 ## 2026-12-05 — Sharp support of a mismatched SU3 source
 
 With the direct second source rescaled relative to the full first equation and its own target enforced, exactly two second-target failures are unavoidable. A rational primitive realizes the bound. The same primitive proves a three-colour identity on 37395 cyclic multitraces whose four-colour value is $3012705532/15$ at an integral point. [Proof and original evaluations](../algorithms/su3_coupled_rank_20261205/SOURCES.md#two-unavoidable-second-target-residuals)

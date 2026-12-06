@@ -1,5 +1,6 @@
 """Recover successive production charts from native actions in the requested pivot gauge."""
 import argparse
+import fcntl
 from hashlib import file_digest
 from io import BytesIO
 import json
@@ -294,5 +295,8 @@ if __name__ == "__main__":
     p.add_argument("--solution",type=Path)
     p.add_argument("--discover",action="store_true",help="Find every pivot and rank from the action before comparison")
     a = p.parse_args()
-    result = run(a.repository.resolve(),a.inputs,a.exact,a.out,a.count,a.batch,a.free_values,a.solution,a.discover)
+    a.out.mkdir(parents=True,exist_ok=True)
+    with (a.out/".stages.lock").open("a") as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX)
+        result = run(a.repository.resolve(),a.inputs,a.exact,a.out,a.count,a.batch,a.free_values,a.solution,a.discover)
     print(json.dumps({k:v for k,v in result.items() if k != "stages"},indent=2))

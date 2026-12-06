@@ -35,3 +35,37 @@ $$
 After the eleventh first target the covectors vanish on the entire affine solution of that prefix. The direct check on the complete first equation covers $10308\cdot27=278316$ homogeneous pairings and 27 particular pairings. Over the rationals, every solution of the complete first equation extends by the [full correction theorem](README.md#every-first-correction-extends). [Independent native computation](check_joint_quantum.py) · [Residual ranks](data/joint-quotient/native-review.json)
 
 To reproduce, use the [original rational action commands](PROJECTIONS.md) on second targets 12, 28 and 29. Run `eliminate.py` both with and without `--classical-only` on each target. Join the three classical charts using `shared_targets.py --charts … --folder … build --classical-only` and the three coupled charts using `build`. Run `joint_quantum.py` with the three local charts in the displayed order, the joined classical chart, the original action directory and the pinned production checkout. Run `check_joint_quantum.py` on these results and the [thirteen first-equation stages](NATIVE_STAGES.md).
+
+## Which first-order sources extend
+
+Prescribe $Q_0y$ on all thirteen first targets. On second targets 12, 28 and 29 prescribe $Q_1y+Q_0z$. Two choices of $y$ for the same first source differ by an element of $\ker Q_0$. Its $Q_1$ image is a classical boundary by the rational extension theorem. Thus the class of the three components of $Q_1y$ modulo the joint image of $Q_0z$ depends only on the first source. The prescribed second source must have precisely this class. [Extension theorem](README.md#every-first-correction-extends)
+
+On the 18003 independent columns of the first image, 1879 have nonzero pairing with at least one of the 27 conditions. The packet identifies 27 of these columns whose rational pairing matrix has determinant $47304$. Multiplication by its rational inverse gives 27 explicit first sources with the individual unit obstructions. At zero prescribed second source, the extendible first sources therefore have dimension
+
+$$
+18003-27=17976.
+$$
+
+For each first source the admissible second sources form a translate of the 1575-dimensional classical image. The joint rank, homogeneous dimension and cokernel dimension in the actual cochain spaces are respectively
+
+$$
+18003+1575=19578,\qquad
+77639-19578=58061,\qquad
+34430+1602-19578=16454.
+$$
+
+The independent rational calculation checks all $18003\cdot27=486081$ basis pairings and all $27^2=729$ entries of the section identity. In the original evaluation frames modulo 1000033, applying the transferred covectors directly to 53 first and 24 second action blocks checks 764397 and 2096253 pairings. Their first-variable values coincide and all second-variable values vanish on the classical image. [Rational section](data/source-transfer/rational.json.gz) · [Native covectors](data/source-transfer/evaluations.npz) · [Independent verification](data/source-transfer/independent.json)
+
+Starting with the 13 reconstructed first stages and the native actions on second targets 12, 28 and 29, the following commands regenerate both forms of the certificate.
+
+~~~sh
+python -B source_response.py --repository "$production" --native "$scratch/native" \
+  --exact "$scratch/exact" --charts "$scratch/recovered" --cache "$scratch/inverses" \
+  --out "$scratch/first-response" --count 13
+python -B source_transfer.py --repository "$production" --native "$scratch/native" \
+  --exact "$scratch/exact" --charts "$scratch/recovered" --cache "$scratch/inverses" \
+  --quotient data/joint-quotient --out "$scratch/transfer"
+python -B check_source_transfer.py --repository "$production" --native "$scratch/native" \
+  --exact "$scratch/exact" --quotient data/joint-quotient --folder "$scratch/transfer" \
+  --out "$scratch/transfer-check.json"
+~~~
