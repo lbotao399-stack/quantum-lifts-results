@@ -99,6 +99,21 @@ At $(8,6,1)$ the spin-three calculation gives $10109-4763-5298=48$. At symplecti
 
 The two lowest remaining symplectic spins at $(8,6,1)$ give $8406-5298-3108=0$ and $3783-3108-647=28$. The outgoing spin-two minor has determinant $203$ modulo $251$. The 28 integral spin-one products have coefficient determinant $732942$ modulo $1000003$. At exceptional $(8,4,3)$ the spin-five cohomology has dimension $5532-1319-4200=13$, attained by a proper-product minor of determinant $960842$ modulo $1000003$. [Complete symplectic column](data/highest-Sp3-8-6-1.zip) · [Exceptional spin-five certificate](data/highest-G2-8-4-3.zip)
 
+## Exceptional spin-one highest weights
+
+At $2J=1$ the outgoing rank at each flavour highest weight equals its full scalar cochain dimension, by [scalar vanishing](BALANCED.md#explicit-scalar-primitives). The following incoming minors use $2J=2$ sources. The last column gives the determinant modulo 251.
+
+| Flavour highest weight | Spin-one cochains | Outgoing rank | Incoming rank | Determinant |
+|---|---:|---:|---:|---:|
+| $(7,4,4)$ | 1615 | 166 | 1449 | 139 |
+| $(8,4,3)$ | 2390 | 320 | 2070 | 156 |
+
+$$
+1615-166-1449=0,\qquad 2390-320-2070=0 .
+$$
+
+To construct the sources, fill each flavour column with its highest alternating tensor and pair the remaining scalar and fermion slots by the identity. Permute the slots among the traces, vary the resulting integral cochains with the native differential $Q_0$, and select independent rows. The verifier applies both flavour raising operators and $Q_0^2$ to every chosen source over the integers. It expands $Q_0$ before matrix substitution and recovers every entry in the two image rectangles. A nonzero determinant gives a rational rank lower bound. Each bound exhausts the kernel at spin one. [Construction](paired_sources.py) · [Literal variation and determinant](first_spin.py) · [$(7,4,4)$](data/first-spin-G2-7-4-4.zip) · [$(8,4,3)$](data/first-spin-G2-8-4-3.zip)
+
 ## Reproduction
 
 The direct highest-weight driver rebuilds each native source minor, independently expands its differential and reconstructs the integral product witnesses. Use the same production checkout and prime-251 libraries as for the ordinary columns.
@@ -106,6 +121,8 @@ The direct highest-weight driver rebuilds each native source minor, independentl
 ~~~sh
 python -B highest_column.py --repository "$production" --libraries "$scratch/lib" \
     --archive data/highest-Sp3-7-7-1.zip
+python -B first_spin.py --repository "$production" --libraries "$scratch/lib" \
+    replay data/first-spin-G2-7-4-4.zip
 ~~~
 
 The exceptional $(9,3,3)$ column requires evaluation of proper products modulo the full incoming differential on noncommuting fields. Its spin-three Cartan restriction has a one-dimensional kernel. [Complete charge column and integral kernel](CARTAN_KERNEL.md)

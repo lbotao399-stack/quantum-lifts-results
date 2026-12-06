@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Exceptional spin-one boundaries
+
+At level 30 the spin-one cohomology vanishes at flavour highest weights $(7,4,4)$ and $(8,4,3)$. The incoming native minors have orders 1449 and 2070 and determinants 139 and 156 modulo 251. [Cochain dimensions and certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#exceptional-spin-one-highest-weights)
+
 ## 2026-12-06 — The four exceptional spin-five singlets
 
 The level-22 multiplication by $w_2$ has image dimension three in the level-30 singlet. Its restriction to the source Cartan kernel has rank two. The fifth flavour trace of $v_2$ completes the four-dimensional target. The symplectic $(8,6,1)$ column has proper-product dimensions $28,48,1$ at spins one, three and five. [Exact singlet calculation](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#the-four-spin-five-flavour-singlets) · [Complete symplectic column](../algorithms/bmn_level_census_20261205/data/highest-Sp3-8-6-1.zip)

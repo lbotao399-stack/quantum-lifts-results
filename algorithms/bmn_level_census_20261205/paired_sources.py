@@ -1,0 +1,137 @@
+"""Native image minors from explicit permutations of integral flavour tensors."""
+from collections import Counter
+from functools import cache, lru_cache
+from hashlib import sha256
+from itertools import combinations, islice, permutations, product
+
+import numpy as np
+
+from compressed_images import probes
+from panel_minor import panel_minor
+from shared_trace_evaluation import evaluate
+from singlet_contractions import layouts
+
+
+@cache
+def tensor_terms(positive, negative, pairs):
+    factors = []
+    for shape, dual in ((positive, False), (negative, True)):
+        for column in range(shape[0]):
+            height = sum(length > column for length in shape)
+            indices = range(3-height, 3) if dual else range(height)
+            terms = []
+            for order in permutations(indices):
+                sign = (-1)**sum(i > j for i, j in combinations(order, 2))
+                terms.append(((), order, sign) if dual else (order, (), sign))
+            factors.append(terms)
+    factors.extend([((i,), (i,), 1) for i in range(3)] for _ in range(pairs))
+    words, signs = [], []
+    for terms in product(*factors):
+        upper = tuple(i for left, _, _ in terms for i in left)
+        lower = tuple(i for _, right, _ in terms for i in right)
+        words.append(upper + lower)
+        signs.append((-1)**sum(sign < 0 for _, _, sign in terms))
+    return np.array(words, dtype=np.uint8), np.array(signs, dtype=np.int8)
+
+
+def tensor(weight, scalars, fermions, strengths):
+    shifted = tuple(n - strengths - fermions for n in weight)
+    positive = tuple(max(n, 0) for n in shifted)
+    negative = tuple(max(-n, 0) for n in reversed(shifted))
+    pairs = scalars - sum(positive)
+    if pairs >= 0 and pairs == fermions - sum(negative):
+        return tensor_terms(positive, negative, pairs)
+    return None
+
+
+@lru_cache(maxsize=200000)
+def canonical_word(lengths, letters):
+    from invariants import canon
+
+    start, words = 0, []
+    for length in lengths:
+        words.append(tuple(letters[start:start+length]))
+        start += length
+    sign, key = canon((), words)
+    return sign, key[1] if sign else None
+
+
+def expression(weight, layout, assignment):
+    slots = sum(layout, ())
+    scalars, fermions, strengths = (slots.count(i) for i in range(3))
+    if (not layout or any(len(trace) < 2 for trace in layout)
+            or set(slots) - {0, 1, 2} or len(assignment) != len(slots)):
+        raise ValueError("Invalid trace layout")
+    for species, expected in ((0, range(scalars)), (1, range(scalars, scalars+fermions)),
+                              (2, [-1]*strengths)):
+        if sorted(j for i, j in zip(slots, assignment) if i == species) != list(expected):
+            raise ValueError("Slot labels are not a permutation of the flavour tensor")
+    terms = tensor(weight, scalars, fermions, strengths)
+    if terms is None:
+        raise ValueError("The specified highest weight is absent from this tensor construction")
+    basis, signs = terms
+    labels = np.empty((len(signs), len(slots)), dtype=np.uint8)
+    for i, (kind, index) in enumerate(zip(slots, assignment)):
+        labels[:, i] = 6 if kind == 2 else basis[:, index] + (3 if kind == 1 else 0)
+    lengths = tuple(map(len, layout))
+    result = Counter()
+    for word, coefficient in zip(map(bytes, labels), signs.tolist()):
+        sign, key = canonical_word(lengths, word)
+        if sign:
+            result[key] += sign*coefficient
+    return {key: value for key, value in result.items() if value}
+
+
+def candidates(weight, spin, seed):
+    generator = np.random.Generator(np.random.PCG64(seed))
+    pool = []
+    for fermions in range(spin % 2, spin+1, 2):
+        strengths = (spin-fermions)//2
+        scalars = 15-spin-fermions-strengths
+        if scalars >= 0 and tensor(weight, scalars, fermions, strengths) is not None:
+            pool.extend((fermions, layout) for layout in layouts(scalars, fermions, strengths))
+    while pool:
+        kept = 0
+        for i in generator.permutation(len(pool)):
+            fermions, layout = pool[i]
+            slots = sum(layout, ())
+            scalars = slots.count(0)
+            orders = (iter(generator.permutation(scalars).tolist()),
+                      iter((scalars+generator.permutation(fermions)).tolist()))
+            assignment = tuple(next(orders[k]) if k < 2 else -1 for k in slots)
+            source = expression(weight, layout, assignment)
+            if source:
+                yield (layout, assignment), fermions, source
+                kept += 1
+        if not kept:
+            raise ArithmeticError("Empty tensor sample")
+
+
+def discover(group, column, spin, target, limit, batch, classes, libraries):
+    weight = tuple(column["weight"])
+    if target < 0 or min(limit, batch) < 1:
+        raise ValueError("Expected a nonnegative rank bound and positive sample and batch sizes")
+    width = target + 48
+    dimensions = [{int(k): v for k, v in b["by_fermions"].items()} for b in column["blocks"]]
+    frame = probes(dimensions[spin-1], dimensions[spin], width, 2180731)
+    stream = islice(candidates(weight, spin, 39117), limit)
+    matrix = np.empty((0, width), dtype=np.uint16)
+    witnesses, columns, det, examined = [], [], 1, 0
+    while len(witnesses) < target:
+        items = list(islice(stream, batch))
+        if not items:
+            break
+        rows = [(i, degree, expr) for i, (_, degree, expr) in enumerate(items)]
+        values, _, _ = evaluate(group, 251, width, rows, frame, classes, libraries)
+        examined += len(items)
+        combined = np.vstack((matrix, values))
+        recipes = witnesses + [recipe for recipe, _, _ in items]
+        keep, columns, det = panel_minor(combined, 251)
+        if len(keep) > target:
+            raise ArithmeticError("The native rank exceeds the cohomological upper bound")
+        matrix = combined[keep]
+        witnesses = [recipes[i] for i in keep]
+    return dict(group=group, highest_weight=list(weight), spin=spin, prime=251, width=width,
+                probes=frame, witnesses=witnesses, evaluation_columns=columns, determinant=det,
+                rank_lower=len(witnesses), examined=examined,
+                evaluation_sha256=sha256(matrix.astype("<u2", copy=False).tobytes()).hexdigest())

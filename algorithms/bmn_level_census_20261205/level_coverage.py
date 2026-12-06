@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from zipfile import ZipFile
 
+from first_spin import checked as checked_first_spin
 from highest_column import checked as checked_column
 from spin_seven import verify_balanced
 from spin_six import checked_rows
@@ -41,6 +42,14 @@ def coverage(repository, folder, group):
         raise ValueError("Incomplete spin-seven flavour character")
     with ZipFile(folder/"spin-six.zip") as archive:
         six=checked_rows(archive,group,chars,seven)
+    first_spin = {}
+    for path in sorted(folder.glob(f"first-spin-{group}-*.zip")):
+        with ZipFile(path) as archive:
+            weight, bounds = checked_first_spin(archive, group, chars)
+        if path.stem != "first-spin-"+group+"-"+"-".join(map(str, weight)) or weight in first_spin:
+            raise ValueError("Duplicate or mislabelled first-spin certificate")
+        if bounds["lower"] == bounds["upper"]:
+            first_spin[weight] = bounds["lower"]
     direct = {}
     for path in sorted(folder.glob(f"highest-{group}-*.zip")):
         with ZipFile(path) as archive:
@@ -70,6 +79,8 @@ def coverage(repository, folder, group):
                 known["complete_flavour_column"]=highest[w][s]
             if s==0:
                 known["scalar_boundary_proof"]=0
+            if s==1 and w in first_spin:
+                known["scalar_rank_spin_two_boundaries_and_products"]=first_spin[w]
             if s in empty_spins:
                 known["balanced_top_spin"]=0
             if s==7:
