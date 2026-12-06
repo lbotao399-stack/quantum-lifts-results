@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Permanent Taylor descendants above degree ten
+
+All-order forward Taylor shears give closed representatives for 1944180 three-colour and 4693143 four-colour classes above Taylor degree ten. Bounding every incoming order in its dotted-spin and flavour representation proves that at least 1352117 and 3563848 survive. [Derivation and ordinary multiplicities](../algorithms/su_full_jet_census_20261206/README.md#closed-taylor-descendants-above-degree-ten)
+
 ## 2026-12-06 — Complete derivative-free perturbative source counts at both unitary endpoints
 
 The 172 three-colour and 145 four-colour Fortuity highest-weight columns reproduce every positive-level native derivative-free cochain dimension. Quantum products and the existing R-007 completion account for all 123629 and 408181 classes including the unit. At level 28 all six fourth-order source charges consist of graviton products at both ranks. [Reconstruction, native checks and inputs](../algorithms/su_full_jet_census_20261206/README.md#derivative-free-sources-and-the-fourth-differential-at-level-28)

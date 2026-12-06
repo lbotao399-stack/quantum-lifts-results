@@ -448,3 +448,32 @@ do
     --colours "$n" --verify "data/su$n-bmn-sources.json"
 done
 ~~~
+
+## Closed Taylor descendants above degree ten
+
+The forward Taylor shear replaces one theta derivative by a specified dotted derivative, using the divided-jet coefficient and exterior sign of the native action. Every coefficient of the supercharge anticommutes with it. In the fan kernel all input fields have the same odd coordinate. Translating their dotted positions by this common odd-coordinate-dependent displacement translates each output position by the same displacement, since its affine coefficients sum to one. The derivative in the odd shear parameter gives the anticommutator. Applying any sequence of forward shears to a closed completion therefore gives a closed completion of its classical Taylor descendant. [Native shear, kernel identity and divided-jet action](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_j30_classical_ranks/bmn_return/README.md)
+
+At fixed total Taylor degree and letter number, polarization decomposes the classical complex into Schur diagrams. Specializing to three odd directions detects precisely the diagrams of width at most three. Their transposes are the three-row flavour diagrams in the derivative-free census. Every Taylor vector in each such summand is generated from its derivative-free part by forward shears and ordinary dotted and flavour rotations. Indeed, the reverse shears kill the derivative-free part. Commuting one reverse shear through a product of forward shears gives even rotations, whose commutators with forward shears are forward shears. The generated subspace is therefore invariant under the full *classical* linear Taylor algebra. In each irreducible covariant tensor representation it contains the entire representation. The polarization multiplicity space is carried along identically. [Classical polarization and finite-colour trace identities](#the-four-colour-level-19-census-and-taylor-summands)
+
+To count a charge, transpose the source diagram and remove one vertical strip for each dotted direction, of sizes equal to the two dotted orders. Evaluate the flavour character of every remaining diagram at the three theta degrees. This calculation agrees with adding the five Taylor strips in the native order at every registered charge. For every letter number, apply these multiplicities both to the derivative-free cochains and to their cohomology. The second count gives the dimension with closed completions. Subtracting the first from the full colour character bounds the number of remaining possible sources. [Computation](bmn_taylor_descendants.py)
+
+For a target of native charge $(a,b,i,j,k)$ and letter number $Y$, an incoming differential of order $r$ must start at $(a-r,b-r,i+r,j+r,k+r)$ with $Y+r-1$ letters. The dotted and flavour rotations commute with the supercharge. Take the dotted-spin and flavour highest-weight multiplicities by the two Weyl alternations. In each irreducible representation, a closed source contributes zero incoming rank. The remaining source cochain multiplicity bounds the rank that can be lost at that order. Subtracting the sum of these bounds from the closed target multiplicity, with lower bound zero, gives the permanent multiplicities below. Restricting the two characters back to ordinary weights reconstructs every input. At $(1,1,3,3,3)$ the only possible incoming source is derivative-free. All $2030$ three-colour and $8131$ four-colour Taylor descendants at this charge survive.
+
+| Taylor degree | $SU(3)$ closed | $SU(3)$ permanent lower bound | $SU(4)$ closed | $SU(4)$ permanent lower bound |
+|---:|---:|---:|---:|---:|
+| 11 | 221914 | 126654 | 835812 | 474650 |
+| 12 | 417707 | 228517 | 1808072 | 1039939 |
+| 13 | 703356 | 395743 | 1846951 | 1846951 |
+| 14 | 553397 | 553397 | 202308 | 202308 |
+| 15 | 47806 | 47806 | outside the registered window | outside the registered window |
+| Total | 1944180 | 1352117 | 4693143 | 3563848 |
+
+These rows include the derivative-free subspace once. Combining the disjoint degrees with the preceding Taylor-degree-ten calculation gives at least $221387+1352117=1573504$ and $596540+3563848=4160388$ permanent classes. [Three-colour ordinary charges](data/su3-bmn-taylor.json) · [Four-colour ordinary charges](data/su4-bmn-taylor.json)
+
+~~~sh
+for n in 3 4
+do
+  python -B bmn_taylor_descendants.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --colours "$n" --verify "data/su$n-bmn-taylor.json"
+done
+~~~
