@@ -47,9 +47,20 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repository",type=Path,required=True)
     parser.add_argument("--folder",type=Path,required=True)
-    parser.add_argument("--matrix",action="append",nargs=3,required=True,metavar=("TARGET","KIND","SOURCE"))
+    parser.add_argument("--matrix",action="append",nargs=3,default=[],metavar=("TARGET","KIND","SOURCE"))
+    parser.add_argument("--target",type=int,nargs="+",default=[],help="Check every original incident matrix for each target")
     parser.add_argument("--scratch",type=Path,required=True)
     parser.add_argument("--out",type=Path,required=True)
     a=parser.parse_args()
-    record=check(a.repository,a.folder,[(int(t),kind,int(i)) for t,kind,i in a.matrix],a.scratch)
+    cases=[(int(t),kind,int(i)) for t,kind,i in a.matrix]
+    if a.target:
+        original=json.loads((a.repository/"data/N4_SU3_j30_independent_residuals_20261118.json").read_bytes())
+        second={r["target"]:r for r in original["targets"] if r["equation"]==2}
+        if any(t not in second for t in a.target):
+            parser.error("Unknown second-correction target")
+        for t in a.target:
+            cases.extend((t,kind,i) for kind,i,_,_,_,_ in second[t]["matrices"])
+    if not cases or len(set(cases)) != len(cases):
+        parser.error("Supply one or more distinct targets or matrices")
+    record=check(a.repository,a.folder,cases,a.scratch)
     a.out.write_text(json.dumps(record,indent=2)+"\n")

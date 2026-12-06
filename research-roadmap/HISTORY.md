@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Level-30 SU(3) correction through stage 47
+
+Two eliminations yield $77639-44572=33067$ free coefficients. Substitution in all 338 original matrices gives 305252 zero residuals. Independent circuit evaluation also reconstructs all 471264315 entries on second targets 5 and 22. [Normalized charts, matrix digests and residuals](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
+
 ## 2026-12-05 — Complete three-colour jet equations through order five
 
 The two-letter targets at dotted degrees $(3,3),(4,4),(5,5)$ each survive every allowed incoming order. At order five the bare map has rank one on the 46 leading cochains. Its unique classical cycle is a boundary. An independent ordered-path calculation recovers 2024838 nonzero coefficients and checks 30 rational kernel vectors on 100524 equations. In the parent degree 26 boundaries leave four permanent classes. [Exact calculations and replay](../algorithms/pure_jet_orders_20261205/TERMINAL_JETS.md)

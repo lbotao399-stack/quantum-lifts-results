@@ -39,6 +39,8 @@ def run(repository, folder, library, target, tasks, link_to):
     if len(matches)!=1:
         raise ValueError("Unknown or ambiguous second-correction target")
     controls = {(k,i):(n,width,digest) for k,i,t,n,width,digest in matches[0]["matrices"] if t==target}
+    if not tasks:
+        tasks = list(controls)
     if any(pair not in controls for pair in tasks) or len(set(tasks))!=len(tasks):
         raise ValueError("Supply distinct incident source matrices")
     pins = {}
@@ -147,7 +149,8 @@ if __name__=="__main__":
     parser.add_argument("--folder",required=True,type=Path)
     parser.add_argument("--library",required=True,type=Path)
     parser.add_argument("--target",required=True,type=int)
-    parser.add_argument("--matrix",action="append",nargs=2,required=True,metavar=("KIND","INDEX"))
+    parser.add_argument("--matrix",action="append",nargs=2,default=[],metavar=("KIND","INDEX"),
+                        help="Reconstruct a selected matrix. The default covers the complete target.")
     parser.add_argument("--link-to",type=Path,help="Make verified chunks available to the original stage solver")
     a=parser.parse_args()
     run(a.repository.resolve(),a.folder.resolve(),a.library.resolve(),a.target,

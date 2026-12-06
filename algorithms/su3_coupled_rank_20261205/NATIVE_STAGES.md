@@ -1,6 +1,6 @@
 # Original SU(3) correction coefficients at level 30
 
-For the R-007 representative $O_0$, the corrections $y,z$ obey $Q_0y=-Q_1O_0$ and $Q_1y+Q_0z=-Q_2O_0$. The following computations use the original trace basis and evaluation coordinates over the field with 1000033 elements. Both reductions reproduce every archived row and column digest through the first 45 production stages. [Original source, frame and elimination inputs](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_independent_prime_20261118)
+For the R-007 representative $O_0$, the corrections $y,z$ obey $Q_0y=-Q_1O_0$ and $Q_1y+Q_0z=-Q_2O_0$. The following computations use the original trace basis and evaluation coordinates over the field with 1000033 elements. Both reductions reproduce every archived row and column digest through the first 47 production stages. [Original source, frame and elimination inputs](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_independent_prime_20261118)
 
 | Equations solved jointly | Variables | Rank | Free coefficients | Original evaluations | Native minor modulo 1000033 |
 |---|---:|---:|---:|---:|---:|
@@ -9,6 +9,9 @@ For the R-007 representative $O_0$, the corrections $y,z$ obey $Q_0y=-Q_1O_0$ an
 | All first targets and the first 27 second targets | 77639 | 33412 | 44227 | 54626 | 167148 |
 | All first targets and the first 31 second targets | 77639 | 39060 | 38579 | 63359 | 172396 |
 | All first targets and the first 32 second targets | 77639 | 40549 | 37090 | 67649 | 471941 |
+| All first targets and the first 34 second targets | 77639 | 44572 | 33067 | 76313 | 690739 |
+
+The successive ranks on second targets 6 and 7 are $135$ and $3888$, giving $40549+135+3888=44572$. Substituting the particular solution, two homogeneous vectors and the archived solution into all 338 original matrices checks 977569907 entries and gives $4\cdot76313=305252$ zero residuals. [Original equations](data/native-stages/direct-47.json) · [Archived pivot choice](data/native-stages/recovered-47.json.gz) · [Independent pivot discovery](data/native-stages/discovered-47.json.gz)
 
 Second target 19 adds 1489 independent equations. Direct substitution checks 311 original matrices with 796046111 entries and gives $4\cdot67649=270596$ zero residuals. Each of the 45 normalized charts agrees entrywise in both reductions. [Original rows](data/native-stages/direct-45.json) · [Requested pivots](data/native-stages/recovered-45.json.gz) · [Pivots discovered from the matrices](data/native-stages/discovered-45.json.gz)
 
@@ -44,6 +47,20 @@ $$
 
 Reassembling each original matrix as one ordinary NPY file reproduces all four production SHA-256 digests. The two large calculations used 126468096 and 139624448 bytes of peak process RSS, respectively. Their measured user plus system times were 230.85 and 320.94 seconds. These measurements cover the two individual source blocks. [Independent reassembly and counts](data/native-stages/circuit-four.json) · [Checker](check_circuit.py)
 
+The circuit also reconstructs every classical and quantum input on second targets 5 and 22. Reassembling the eleven matrices on target 5 gives 190324890 entries, of which 186389849 are nonzero. On target 22, thirteen matrices give 280939425 entries, of which 280763097 are nonzero. All 24 full-matrix digests agree with the original release. Evaluating the two targets took $2722.25+39.92=2762.17$ and $3887.70+43.09=3930.79$ CPU seconds. Their peak process RSS values were 201736192 and 208814080 bytes. The independent reassembly of both targets took $0.93+1.03=1.96$ CPU seconds. [Every incidence and digest](data/native-stages/circuit-two-targets.json)
+
+With the library built below and a fresh circuit directory, the two full targets reproduce with these commands.
+
+~~~sh
+for target in 5 22
+do
+  python -B circuit_rows.py --repository "$production" --folder "$scratch/all-circuits" \
+    --library "$scratch/trace_circuit.so" --target "$target"
+done
+python -B check_circuit.py --repository "$production" --folder "$scratch/all-circuits" \
+  --target 5 22 --scratch "$scratch" --out "$scratch/two-targets.json"
+~~~
+
 From this directory, with the native calculation checkout in <code>production</code> and an existing work directory in <code>scratch</code>, reproduce the four matrices as follows.
 
 ~~~sh
@@ -73,14 +90,14 @@ python "$production/algorithms/su3_independent_prime_20261118/build_native.py"
 python -B first_native.py --repository "$production" --folder "$scratch/native" \
   --targets 0 1 2 3 4 5 6 7 8 9 10 11 12
 python -B first_native.py --repository "$production" --folder "$scratch/native" --order 2 \
-  --targets 13 18 36 30 17 4 2 35 12 31 28 29 8 9 15 16 3 11 21 25 0 1 26 32 20 33 34 24 10 14 27
+  --targets 13 18 36 30 17 4 2 35 12 31 28 29 8 9 15 16 3 11 21 25 0 1 26 32 20 33 34 24 10 14 27 19 6 7
 python -B native_stages.py --repository "$production" --inputs "$scratch/native" \
-  --exact "$scratch/exact" --out "$scratch/recovered" --count 44
+  --exact "$scratch/exact" --out "$scratch/recovered" --count 47
 python -B native_stages.py --repository "$production" --inputs "$scratch/native" \
-  --exact "$scratch/exact" --out "$scratch/discovered" --count 44 --discover
+  --exact "$scratch/exact" --out "$scratch/discovered" --count 47 --discover
 python -B check_native_stages.py --repository "$production" --native "$scratch/native" \
   --exact "$scratch/exact" --recovered "$scratch/recovered" --discovered "$scratch/discovered" \
-  --count 44 --out "$scratch/direct-44.json"
+  --count 47 --out "$scratch/direct-47.json"
 ```
 
 The complete system has 50 original stages. Its full production replay and end-to-end resource measurement remain open.
