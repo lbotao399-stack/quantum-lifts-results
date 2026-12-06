@@ -656,13 +656,17 @@
     {
       "title": "A solver avoids storing the full dense maps",
       "scope": "The SU3 second-correction task and the F4 source task, with all original variables retained.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "distributed_maps",
         "coupled_solver",
-        "f4_bound"
+        "f4_bound",
+        "f4_native_predecessor_solver_20261205",
+        "su3_native_coefficients_20261205",
+        "su3_native_shared_solve_20261205",
+        "su3_sixteen_native_extensions_20261205"
       ],
-      "next_action": "Prototype one complete matrix-action solve on a frozen production task with exact output comparison.",
+      "next_action": "Recover the fifty numerical production stages with the original free variables, independently verify the full particular and homogeneous chart, and account for construction, elimination and certificate costs.",
       "id": "L-C05",
       "track": "B",
       "points": 1,
@@ -675,7 +679,7 @@
         "L-C04"
       ],
       "receipts": [],
-      "assessment": "Large dense payloads and repeated small-file reads are documented bottlenecks. Packing is an input improvement, not this solver."
+      "assessment": "The full rational F4 predecessor is solved. The SU3 coupled rank is 50147 with 27492 free coefficients. Sixteen of fifty target equations have been solved jointly over the rationals. Exactly twelve conditions on earlier coefficient choices govern the last two in that solve. Full production elimination and its complete construction and certificate costs remain open."
     },
     {
       "title": "Total processor time improves by a factor of at least ten",

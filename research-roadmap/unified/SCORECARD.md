@@ -50,7 +50,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-B08](MILESTONES.md#f-b08) | A structural algorithmic improvement with a proof | 2 / 2 | met |
 | [L-C03](MILESTONES.md#l-c03) | One certificate format handles three gauge families | 1 / 1 | met |
 | [L-C04](MILESTONES.md#l-c04) | The complete F4 sixth-power source is usable natively | 1 / 1 | met |
-| [L-C05](MILESTONES.md#l-c05) | A solver avoids storing the full dense maps | 0 / 1 | open |
+| [L-C05](MILESTONES.md#l-c05) | A solver avoids storing the full dense maps | 0 / 1 | partial |
 | [L-C06](MILESTONES.md#l-c06) | Total processor time improves by a factor of at least ten | 0 / 1 | open |
 | [L-C07](MILESTONES.md#l-c07) | Peak memory improves by a factor of at least ten | 0 / 1 | open |
 | [L-C08](MILESTONES.md#l-c08) | Group and charges alone drive a complete discovery run | 0 / 1 | open |
@@ -116,7 +116,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | F-B07 | F-B06 | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
 | F-C06 | None | Build a family registry with common constructions, three members per family and explicit equivalence exclusions. |
 | L-D04 | None | Generate the exact second-source inventory before testing further special ansatzes. |
-| L-C05 | None | Prototype one complete matrix-action solve on a frozen production task with exact output comparison. |
+| L-C05 | None | Recover the fifty numerical production stages with the original free variables, independently verify the full particular and homogeneous chart, and account for construction, elimination and certificate costs. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).

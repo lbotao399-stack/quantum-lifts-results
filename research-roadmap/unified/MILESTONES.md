@@ -634,13 +634,13 @@ Maximum: **23 points**.
 
 ### L-C05
 
-**A solver avoids storing the full dense maps — 1 points — open**
+**A solver avoids storing the full dense maps — 1 points — partial**
 
 **Scored prerequisites:** F-A03, L-C03, L-C04.
 
-**Assessment:** Large dense payloads and repeated small-file reads are documented bottlenecks. Packing is an input improvement, not this solver.
+**Assessment:** The full rational F4 predecessor is solved. The SU3 coupled rank is 50147 with 27492 free coefficients. Sixteen of fifty target equations have been solved jointly over the rationals. Exactly twelve conditions on earlier coefficient choices govern the last two in that solve. Full production elimination and its complete construction and certificate costs remain open.
 
-**Next calculation:** Prototype one complete matrix-action solve on a frozen production task with exact output comparison.
+**Next calculation:** Recover the fifty numerical production stages with the original free variables, independently verify the full particular and homogeneous chart, and account for construction, elimination and certificate costs.
 
 #### Source test L-C05
 
@@ -660,7 +660,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md).
+**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md); [f4_native_predecessor_solver_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1200f9621687b892b21b452d04d010966515fa8a/algorithms/f4_exterior_covariants_20261205/FIBRES.md); [su3_native_coefficients_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PRIME_LIFT.md); [su3_native_shared_solve_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PROJECTIONS.md); [su3_sixteen_native_extensions_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4b62d039a7ed16e30ef90d505684dbb5f6db8449/algorithms/su3_coupled_rank_20261205/WARD.md).
 
 ### L-C06
 
