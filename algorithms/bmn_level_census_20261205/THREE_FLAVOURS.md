@@ -181,6 +181,20 @@ $$
 
 The incoming calculation expands $30058$ highest-weight sources, checks $60116$ flavour-root equations and reconstructs all $30058\cdot30106=904926148$ entries in the evaluation matrix. [Outgoing differential](data/first-spin-Sp3-7-5-3.zip) · [Incoming differential](data/middle-Sp3-7-5-3.zip)
 
+### Complete symplectic cohomology at spin label five
+
+At level $30$ and highest weight $(6,5,4)$, the outgoing classical boundary minor has order $23714$ and determinant $66$ modulo $251$. The incoming minor has order $10380$ and determinant $53$ at the same prime. On traceless Cartan fields, $34$ closed proper products have coefficient determinant $986954$ modulo $1000003$. Every classical boundary restricts to zero. Hence the upper and lower bounds over the rationals coincide,
+
+$$
+34128-23714-10380=34.
+$$
+
+This supplies the last spin-five highest weight. Across all $27$ highest weights, the nonzero cohomology multiplicities agree individually with the independently computed Cartan character of the proper products. Expanding the flavour representations over all $136$ ordinary weights gives dimension $9371$. Restriction to the $53040$-dimensional Cartan space has rank $9371$, kernel dimension $0$ and cokernel dimension $53040-9371=43669$. [Boundary minor and product representatives](data/highest-Sp3-6-5-4.zip) · [Integral proper-product character](data/product-character-Sp3-5.json) · [Restriction in each flavour representation](data/restriction-Sp3-5.json)
+
+~~~sh
+python -B restriction_spectrum.py --repository "$production" --group Sp3 --spin 5 --verify data/restriction-Sp3-5.json
+~~~
+
 ## Calculation
 
 For ordinary weight $(x,y,z)$, an irreducible polynomial flavour representation of highest weight $(a,b,c)$ contributes once for each integer $p$ satisfying

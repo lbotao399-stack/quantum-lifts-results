@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete symplectic spin-five cohomology at level 30
+
+The last highest-weight multiplicity is $34128-23714-10380=34$ at $(6,5,4)$. The full spin-five row has $9371$ proper-product classes and restriction cokernel dimension $43669$. [Native boundaries and the full restriction character](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#complete-symplectic-cohomology-at-spin-label-five)
+
 ## 2026-12-06 — All fourth-order unitary maps through physical level 27
 
 The joint outgoing differential and Cartan minors prove injectivity in the complete level-26 and level-27 targets. All five allowed sources at those two levels have zero induced fourth differential. [Proof and determinant replay](../algorithms/su_full_jet_census_20261206/README.md#fourth-order-targets-through-level-27)
