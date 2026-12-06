@@ -4,6 +4,8 @@ Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://gith
 
 Five paired production trials on the complete two-flavour windows at levels 18, 22, 26 and 30 meet the tenfold CPU test in both gauge families. [Two-flavour calculation and timings](algorithms/bmn_level_census_20261205/TWO_IMPURITY.md) · [Current score](research-roadmap/unified/SCORECARD.md)
 
+At level 30 the full derivative-free classical cohomology at $2J=6$ vanishes for both $Sp(3)$ and $G_2$. The final symplectic multiplicity is $12865-2485-10380=0$. At $2J=5$, four exceptional flavour representations contain 224 independent proper-product classes with zero Cartan restriction, in addition to the four such singlets. [Spin-six proof](algorithms/bmn_level_census_20261205/SPIN_SIX.md) · [Spin-five products and integral relations](algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#spin-five-restriction-on-four-flavour-representations)
+
 At level 30 the full $G_2$ cohomology at $2J=1$ consists of 8431 proper-product classes. Cartan restriction is injective. Its 182-dimensional cokernel consists of two flavour representations of highest weight $(13,1,1)$. [Six native boundary minors and two explicit cokernel representatives](algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#exceptional-spin-one-highest-weights)
 
 At exceptional level 30, multiplication by $w_2$ from level 22 spans three of the four spin-five flavour singlets. The flavour trace of $v_2^5$ spans the remaining quotient. [Native basis and multiplication ranks](algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#the-four-spin-five-flavour-singlets)

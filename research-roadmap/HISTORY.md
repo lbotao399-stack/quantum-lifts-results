@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete symplectic spin-six vanishing and exceptional spin-five products
+
+The last $Sp(3)$ spin-six multiplicity is $12865-2485-10380=0$. All 27 highest weights at this spin now vanish for each group. At exceptional weight $(6,6,3)$ the spin-two and spin-five multiplicities are zero and nine. Four exceptional spin-five representations contain 224 independent proper-product classes in the Cartan kernel. At symplectic weight $(9,3,3)$ the spin-one multiplicity is twelve. [Spin six](../algorithms/bmn_level_census_20261205/SPIN_SIX.md) · [Adjacent minors](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#adjacent-highest-weight-minors) · [Cartan kernels](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#spin-five-restriction-on-four-flavour-representations)
+
 ## 2026-12-06 — The complete exceptional spin-one cohomology at level 30
 
 All 27 highest weights are resolved. The 8431 cohomology classes restrict injectively to a Cartan space of dimension 8613. Two explicit highest-weight Weyl sums extend the seven lifted copies at $(13,1,1)$ to nine. Their joint determinant is 316432 modulo 1000003. [Flavour decomposition and integral coefficients](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-cartan-restriction-image)

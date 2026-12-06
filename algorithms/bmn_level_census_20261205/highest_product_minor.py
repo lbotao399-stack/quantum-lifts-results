@@ -63,7 +63,7 @@ def rational_lift(value):
     return Fraction(b, t)
 
 
-def candidates(group, weight, spin, points):
+def highest_kernel(group, weight, spin):
     from hw_products import Raising
     from sp_sparse_formal_kernel_v1 import split_kernel_sparse
 
@@ -72,10 +72,10 @@ def candidates(group, weight, spin, points):
     images = [{(root, word): c for root in (1, 2)
                for word, c in raising.product(recipe, root).items()} for recipe in recipes]
     kernel, _ = split_kernel_sparse(images, PRIME)
-    ordinary = modular_products(group, family, recipes, points)
-    if int(max(np.diff(kernel.indptr), default=0))*(PRIME-1)**2 >= 2**63:
-        raise OverflowError("Exact modular multiplication requires a wider accumulator")
-    selected, _, _ = minor(np.asarray(kernel @ ordinary) % PRIME, PRIME)
+    return family, recipes, kernel
+
+
+def integral_rows(kernel, recipes, selected):
     witnesses = []
     for i in selected:
         row = kernel.getrow(i)
@@ -83,7 +83,16 @@ def candidates(group, weight, spin, points):
         scale = lcm(*(c.denominator for c in coefficients))
         terms = [(int(c*scale), recipes[j]) for c, j in zip(coefficients, row.indices)]
         witnesses.append(terms)
-    return family, witnesses
+    return witnesses
+
+
+def candidates(group, weight, spin, points):
+    family, recipes, kernel = highest_kernel(group, weight, spin)
+    ordinary = modular_products(group, family, recipes, points)
+    if int(max(np.diff(kernel.indptr), default=0))*(PRIME-1)**2 >= 2**63:
+        raise OverflowError("Exact modular multiplication requires a wider accumulator")
+    selected, _, _ = minor(np.asarray(kernel @ ordinary) % PRIME, PRIME)
+    return family, integral_rows(kernel, recipes, selected)
 
 
 def certify(group, family, witnesses, weight, spin):

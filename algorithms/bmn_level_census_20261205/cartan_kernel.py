@@ -92,6 +92,10 @@ def calculate(repository, packet, review):
     if len(set(recipes)) != len(recipes) or len(recipes) != review["product_rank_lower"]:
         raise ValueError("Incomplete native quotient minor")
     rows = list(coefficient_rows(group, family, recipes))
+    return restriction(group, weight, spin, rows, review["prime"], review["determinant"])
+
+
+def restriction(group, weight, spin, rows, native_prime, native_determinant):
     monomials = sorted(set().union(*rows))
     matrix = [[row.get(k, 0) for k in monomials] for row in rows]
     prime = 1000003
@@ -113,18 +117,18 @@ def calculate(repository, packet, review):
         coeffs = [c // divisor for c in raw]
         if not (full * fmpz_mat(len(coeffs), 1, coeffs)).is_zero():
             raise ArithmeticError("The proposed relation fails on an integer polynomial coefficient")
-        p = review["prime"]
+        p = native_prime
         pivot = next(i for i, c in enumerate(coeffs) if c % p)
         relations.append(dict(terms=[[i, c] for i, c in enumerate(coeffs) if c],
                               replaced_product_row=pivot,
-                              noncommuting_determinant=review["determinant"] * coeffs[pivot] % p))
+                              noncommuting_determinant=native_determinant * coeffs[pivot] % p))
     if len(columns) + len(relations) != len(rows):
         raise ArithmeticError("The characteristic-zero ranks do not add up")
     return dict(group=group, weight=weight, spin=spin, recipes=len(rows),
                 integral_coefficient_columns=len(monomials), cartan_rank=len(columns),
                 coefficient_minor=dict(prime=prime, determinant=det, rows=basis,
                                        monomials=[monomials[j] for j in columns]),
-                native_prime=review["prime"], relations=relations)
+                native_prime=native_prime, relations=relations)
 
 
 if __name__ == "__main__":

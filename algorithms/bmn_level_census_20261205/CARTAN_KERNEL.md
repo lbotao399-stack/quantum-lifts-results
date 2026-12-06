@@ -119,6 +119,26 @@ $$
 
 The reconstruction also checks every integral Cartan coefficient of the selected products and all four flavour-root equations. [Multiplication and independent flavour projection](singlet_multiplication.py)
 
+## Spin-five restriction on four flavour representations
+
+At level 30, the following proper products are independent modulo the full incoming differential at $2J=5$. The penultimate column gives the rank of Cartan restriction on the displayed products. The last column is the determinant of their Cartan coefficient minor modulo $1000003$.
+
+| Highest weight | Flavour dimension | Incoming rank | Independent products | Joint determinant modulo 251 | Cartan rank | Coefficient determinant |
+|---|---:|---:|---:|---:|---:|---:|
+| $(6,6,3)$ | 10 | 2017 | 9 | 144 | 7 | 577199 |
+| $(7,4,4)$ | 10 | 2299 | 10 | 245 | 3 | 972870 |
+| $(7,5,3)$ | 27 | 3177 | 17 | 76 | 15 | 342045 |
+| $(6,5,4)$ | 8 | 3929 | 14 | 53 | 4 | 542735 |
+
+The outgoing spin-six minor in each weight spans the incoming boundary at spin five. Extend it on the same noncommuting fields by integral highest-weight products. Every product passes the two raising equations and the native closure equation. Multiplying individual evaluated factors gives the same coordinates as expanding the complete graded multitrace. The exact Cartan coefficient matrices give $2,7,2,10$ independent integral kernel vectors. Including flavour multiplicities, the four certified product spaces and their restriction kernels have dimensions
+
+$$
+10\cdot9+10\cdot10+27\cdot17+8\cdot14=761,\qquad
+10\cdot2+10\cdot7+27\cdot2+8\cdot10=224 .
+$$
+
+The four spin-five singlets above are independent of these four flavour representations. Together they give at least $224+4=228$ spin-five classes with zero Cartan restriction. [Native and factorwise calculation](native_highest_products.py) · [$(6,6,3)$](data/native-products-G2-6-6-3.json) · [$(7,4,4)$](data/native-products-G2-7-4-4.json) · [$(7,5,3)$](data/native-products-G2-7-5-3.json) · [$(6,5,4)$](data/native-products-G2-6-5-4.json)
+
 ## Reproduction
 
 Use the production checkout and prime-251 library from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). The first command reconstructs the charge column, all native minors and the product certificates. The second computes the integral relation from the regenerated products.
@@ -139,4 +159,7 @@ cmp "$scratch/cartan-multiplication.json" data/cartan-multiplication.json
 python -B singlet_multiplication.py --repository "$production" --libraries "$scratch/lib" \
     --out "$scratch/singlet-multiplication.json"
 cmp "$scratch/singlet-multiplication.json" data/singlet-multiplication.json
+python -B native_highest_products.py --repository "$production" --libraries "$scratch/lib" \
+    --group G2 --weight 6 6 3 --verify data/native-products-G2-6-6-3.json
+python -B review_product_restriction.py --repository "$production" data/native-products-G2-*.json
 ~~~

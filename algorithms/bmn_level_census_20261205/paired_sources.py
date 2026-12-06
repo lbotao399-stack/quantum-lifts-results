@@ -135,3 +135,112 @@ def discover(group, column, spin, target, limit, batch, classes, libraries):
                 probes=frame, witnesses=witnesses, evaluation_columns=columns, determinant=det,
                 rank_lower=len(witnesses), examined=examined,
                 evaluation_sha256=sha256(matrix.astype("<u2", copy=False).tobytes()).hexdigest())
+
+
+def discover_bordered(group, column, spin, target, limit, batch, classes, libraries, prior=None):
+    from bordered_minor import BorderedMinor
+
+    weight = tuple(column["weight"])
+    if target < 0 or min(limit, batch) < 1:
+        raise ValueError("Expected a nonnegative rank bound and positive sample and batch sizes")
+    dimensions = [{int(k): v for k, v in b["by_fermions"].items()} for b in column["blocks"]]
+    width = target+48
+    frame = probes(dimensions[spin-1], dimensions[spin], width, 2180731)
+    minor = BorderedMinor(width, 251)
+    witnesses = []
+    result_hash = sha256()
+    seed = 39117
+    examined = 0
+
+    def extend(items):
+        rows = [(i, q, expr) for i, (_, q, expr) in enumerate(items)]
+        values, _, _ = evaluate(group, 251, width, rows, frame, classes, libraries)
+        selected = minor.extend(values)
+        witnesses.extend(items[i][0] for i in selected)
+        result_hash.update(values[selected].astype("<u2", copy=False).tobytes())
+        return values
+
+    if prior is not None:
+        if (prior["group"] != group or tuple(prior["highest_weight"]) != weight or prior["spin"] != spin
+                or prior["prime"] != 251 or prior["width"] != width or prior["probes"] != frame
+                or prior["rank_lower"] != len(prior["witnesses"]) or prior["rank_lower"] > target):
+            raise ValueError("The previous native packet belongs to a different search or frame")
+        old_hash = sha256()
+        for start in range(0, len(prior["witnesses"]), batch):
+            items = []
+            for raw, assign in prior["witnesses"][start:start+batch]:
+                layout = tuple(map(tuple, raw))
+                q = sum(trace.count(1) for trace in layout)
+                items.append(((layout, assign), q, expression(weight, layout, assign)))
+            values = extend(items)
+            old_hash.update(values.astype("<u2", copy=False).tobytes())
+        if old_hash.hexdigest() != prior["evaluation_sha256"] or len(witnesses) != prior["rank_lower"]:
+            raise ArithmeticError("The earlier literal source rows do not reconstruct the saved independent frame")
+        seed += int(old_hash.hexdigest()[:8], 16)
+        examined = prior["examined"]
+    stream = islice(candidates(weight, spin, seed), limit)
+    while len(witnesses) < target:
+        items = list(islice(stream, batch))
+        if not items:
+            break
+        extend(items)
+        examined += len(items)
+        if len(witnesses) > target:
+            raise ArithmeticError("The native rank exceeds the cohomological upper bound")
+        print(group, weight, spin, len(witnesses), target, flush=True)
+    record = dict(group=group, level=30, highest_weight=list(weight), spin=spin, prime=251, width=width,
+                  probes=frame, construction="paired_flavour_slots", witnesses=witnesses,
+                  evaluation_columns=minor.pivots, determinant=minor.determinant,
+                  rank_lower=len(witnesses), examined=examined, evaluation_sha256=result_hash.hexdigest())
+    record["bordered_search"] = dict(seed=seed, limit=limit, batch=batch,
+                                     prior_sha256=prior["evaluation_sha256"] if prior else None)
+    return record
+
+
+def reviewed_frame(repository, libraries, packet):
+    from compressed_images import setup
+    from modular_minors import determinant
+    from singlet_contractions import check_invariance
+
+    classes = setup(repository)
+    from fortuity.bmn.words import Q_expr, charges_of_content, content
+    from protected import graph_expr
+
+    group, weight, spin = packet["group"], tuple(packet["highest_weight"]), packet["spin"]
+    if ((packet["level"], packet["prime"], packet["construction"]) != (30, 251, "paired_flavour_slots")
+            or group not in ("Sp3","G2") or not 1 <= spin <= 9 or len(weight) != 3 or sum(weight) != 15
+            or min(weight) < 0 or tuple(sorted(weight, reverse=True)) != weight):
+        raise ValueError("Unexpected source, spin or prime")
+    rows = []
+    for i, (raw, assignment) in enumerate(packet["witnesses"]):
+        layout = tuple(map(tuple, raw))
+        source = expression(weight, layout, assignment)
+        if not source or any(charges_of_content(content(w)) != (spin, *weight) for w in source):
+            raise ArithmeticError("The reconstructed integral source has the wrong charge")
+        check_invariance(source, singlet=weight == (5, 5, 5))
+        variation = Q_expr(source)
+        if Q_expr(variation):
+            raise ArithmeticError("The second integral variation must vanish")
+        image = {w: c for (_, w), c in graph_expr(variation).items()}
+        rows.append((i, sum(trace.count(1) for trace in layout), image))
+    joint, total, controls = evaluate(group, 251, packet["width"], rows, packet["probes"],
+                                      classes, libraries, symbolic=True)
+    if sha256(joint.astype("<u2", copy=False).tobytes()).hexdigest() != packet["evaluation_sha256"]:
+        raise ArithmeticError("Literal and native image coordinates differ")
+    columns = packet["evaluation_columns"]
+    if (len(rows) != len(columns) or len(set(columns)) != len(columns)
+            or any(i < 0 or i >= packet["width"] for i in columns)):
+        raise ArithmeticError("Invalid column labels in the native minor")
+    det = determinant(joint[:, columns], 251)
+    if not det or det != packet["determinant"] or len(rows) != packet["rank_lower"]:
+        raise ArithmeticError("The image minor differs")
+    receipt = dict(group=group, highest_weight=list(weight), spin=spin, prime=251, determinant=det,
+                   outgoing_lower=len(rows), nilpotence_checks=len(rows),
+                   root_equations=(4 if weight == (5, 5, 5) else 2)*len(rows),
+                   joint_coordinates=joint.size, literal_trace_values=total, numpy_controls=controls)
+    return receipt, joint
+
+
+def review(repository, libraries, packet):
+    receipt, _ = reviewed_frame(repository, libraries, packet)
+    return receipt

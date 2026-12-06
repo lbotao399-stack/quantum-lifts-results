@@ -1,6 +1,5 @@
 """Bound spin-one cohomology from the scalar row and a literal spin-two image minor."""
 import argparse
-from hashlib import sha256
 import json
 from pathlib import Path
 from zipfile import ZipFile
@@ -14,42 +13,11 @@ def highest_column(characters, group, weight):
 
 
 def review_paired(repository, libraries, packet):
-    from compressed_images import setup
-    from modular_minors import determinant
-    from paired_sources import expression
-    from shared_trace_evaluation import evaluate
-    from singlet_contractions import check_invariance
+    from paired_sources import review
 
-    classes = setup(repository)
-    from fortuity.bmn.words import Q_expr, charges_of_content, content
-    from protected import graph_expr
-
-    group, weight = packet["group"], tuple(packet["highest_weight"])
-    if (packet["level"], packet["spin"], packet["prime"], packet["construction"]) != (30, 2, 251, "paired_flavour_slots"):
-        raise ValueError("Unexpected source, spin or prime")
-    rows = []
-    for i, (raw, assignment) in enumerate(packet["witnesses"]):
-        layout = tuple(map(tuple, raw))
-        source = expression(weight, layout, assignment)
-        if not source or any(charges_of_content(content(w)) != (2, *weight) for w in source):
-            raise ArithmeticError("The reconstructed integral source has the wrong charge")
-        check_invariance(source, singlet=weight == (5, 5, 5))
-        variation = Q_expr(source)
-        if Q_expr(variation):
-            raise ArithmeticError("The second integral variation must vanish")
-        image = {w: c for (_, w), c in graph_expr(variation).items()}
-        rows.append((i, sum(trace.count(1) for trace in layout), image))
-    joint, total, controls = evaluate(group, 251, packet["width"], rows, packet["probes"],
-                                      classes, libraries, symbolic=True)
-    if sha256(joint.astype("<u2", copy=False).tobytes()).hexdigest() != packet["evaluation_sha256"]:
-        raise ArithmeticError("Literal and native image coordinates differ")
-    det = determinant(joint[:, packet["evaluation_columns"]], 251)
-    if not det or det != packet["determinant"] or len(rows) != packet["rank_lower"]:
-        raise ArithmeticError("The image minor differs")
-    return dict(group=group, highest_weight=list(weight), spin=2, prime=251, determinant=det,
-                outgoing_lower=len(rows), nilpotence_checks=len(rows),
-                root_equations=(4 if weight == (5, 5, 5) else 2)*len(rows),
-                joint_coordinates=joint.size, literal_trace_values=total, numpy_controls=controls)
+    if packet["spin"] != 2:
+        raise ValueError("Spin-one cohomology requires a spin-two boundary")
+    return review(repository, libraries, packet)
 
 
 def read_archive(archive):
@@ -103,7 +71,8 @@ def replay(repository, libraries, data, path):
         recovered = review_paired(repository, libraries, packet)
     else:
         from singlet_images import review
-        recovered = review(repository, libraries, data, packet, rank_only=True)
+        recovered = review(repository, libraries, data, packet, rank_only=True,
+                           shared_traces=receipt.get("shared_trace_review",False))
     if recovered != receipt:
         raise ArithmeticError("The reconstructed boundary receipt differs")
     family, allowed = recipes_at(group, weight, 1)
@@ -127,6 +96,8 @@ if __name__ == "__main__":
     build.add_argument("--weight", type=int, nargs=3, required=True)
     build.add_argument("--limit", type=int, default=12000)
     build.add_argument("--batch", type=int, default=384)
+    build.add_argument("--bordered", action="store_true", help="Append independent evaluations by a Schur complement")
+    build.add_argument("--resume", type=Path, help="Reconstruct a previous boundary packet before extending it")
     build.add_argument("--out", type=Path, required=True)
     check = modes.add_parser("replay")
     check.add_argument("archive", type=Path)
@@ -137,15 +108,20 @@ if __name__ == "__main__":
     else:
         from compressed_images import setup
         from highest_product_minor import run as product_minor
-        from paired_sources import discover
+        from paired_sources import discover, discover_bordered
 
         weight = tuple(a.weight)
         with ZipFile(a.data/f"{a.group}.zip") as archive:
             column = highest_column(json.loads(archive.read("characters.json")), a.group, weight)
         products = product_minor(repository, a.group, weight, 1, 16)
         scalar, first = (b["dimension"] for b in column["blocks"][:2])
-        packet = discover(a.group, column, 2, first-scalar-products["rank"], a.limit, a.batch,
-                          setup(repository), libraries)
+        search = (a.group, column, 2, first-scalar-products["rank"], a.limit, a.batch,
+                  setup(repository), libraries)
+        if a.bordered or a.resume:
+            prior = json.loads(a.resume.read_bytes()) if a.resume else None
+            packet = discover_bordered(*search, prior=prior)
+        else:
+            packet = discover(*search)
         packet.update(level=30, construction="paired_flavour_slots")
         a.out.write_text(json.dumps(packet, separators=(",", ":"))+"\n")
         print("spin-one bounds", products["rank"], first-scalar-packet["rank_lower"])

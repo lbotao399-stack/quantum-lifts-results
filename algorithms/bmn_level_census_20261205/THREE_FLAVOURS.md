@@ -99,6 +99,18 @@ At $(8,6,1)$ the spin-three calculation gives $10109-4763-5298=48$. At symplecti
 
 The two lowest remaining symplectic spins at $(8,6,1)$ give $8406-5298-3108=0$ and $3783-3108-647=28$. The outgoing spin-two minor has determinant $203$ modulo $251$. The 28 integral spin-one products have coefficient determinant $732942$ modulo $1000003$. At exceptional $(8,4,3)$ the spin-five cohomology has dimension $5532-1319-4200=13$, attained by a proper-product minor of determinant $960842$ modulo $1000003$. [Complete symplectic column](data/highest-Sp3-8-6-1.zip) · [Exceptional spin-five certificate](data/highest-G2-8-4-3.zip)
 
+## Adjacent highest-weight minors
+
+For $G_2$ at $(6,6,3)$ the outgoing ranks at $2J=2,3$ are $1203,3467$. Their determinants are $51,72$ modulo $251$. Literal expansion of the $3467$ spin-three sources reproduces all $12186505$ joint coordinates. At $2J=5$ the incoming and outgoing minors have orders $2017,4179$. Hence
+
+$$
+4670-1203-3467=0,\qquad 6205-2017-4179=9 .
+$$
+
+Nine proper products extend the full spin-five boundary to a minor of determinant $144$ modulo $251$. Cartan restriction has rank seven on their span. [Spin-two and spin-three boundaries](data/middle-G2-6-6-3.zip) · [Spin-five calculation](data/highest-G2-6-6-3.zip) · [Nine integral product representatives](data/native-products-G2-6-6-3.json)
+
+For $Sp(3)$ at $(9,3,3)$ the scalar cochain dimension is $941$. An incoming spin-two minor of order $3739$ has determinant $24$ modulo $251$. The spin-one cohomology has dimension $4692-941-3739=12$. Twelve integral proper products attain this dimension with coefficient determinant $819177$ modulo $1000003$. [Spin-one certificate](data/first-spin-Sp3-9-3-3.zip)
+
 ## Exceptional spin-one highest weights
 
 At $2J=1$ the outgoing rank at each flavour highest weight equals its full scalar cochain dimension, by [scalar vanishing](BALANCED.md#explicit-scalar-primitives). The following incoming minors use $2J=2$ sources. The last column gives the determinant modulo 251.
@@ -155,6 +167,8 @@ The direct highest-weight driver rebuilds each native source minor, independentl
 ~~~sh
 python -B highest_column.py --repository "$production" --libraries "$scratch/lib" \
     --archive data/highest-Sp3-7-7-1.zip
+python -B middle_spins.py --repository "$production" --libraries "$scratch/lib" \
+    data/middle-G2-6-6-3.zip
 python -B first_spin.py --repository "$production" --libraries "$scratch/lib" \
     replay data/first-spin-G2-7-4-4.zip
 python -B first_spin_restriction.py --repository "$production" --out "$scratch/first-spin-restriction.json"

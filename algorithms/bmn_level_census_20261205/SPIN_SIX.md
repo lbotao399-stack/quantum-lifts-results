@@ -23,7 +23,15 @@ $$
 
 Among the 27 dominant flavour triples at level 30, twelve have no spin-six cochains. Each of the fifteen nonempty highest-weight blocks now has zero cohomology. Complete reducibility gives vanishing for the entire exceptional spin-six flavour representation. [Block inventory](data/level-coverage.json)
 
-For the symplectic highest weights $(6,6,3)$, $(7,4,4)$ and $(7,5,3)$, the independent minors have determinants $91$, $178$ and $231$ modulo $251$. They give $6446-1164-5282=0$, $7220-1236-5984=0$ and $9753-1421-8332=0$. The last calculation checks $16664$ raising equations and $3692283231$ literal trace values. The remaining symplectic spin-six position is $(6,5,4)$.
+For the symplectic highest weights $(6,6,3)$, $(7,4,4)$ and $(7,5,3)$, the independent minors have determinants $91$, $178$ and $231$ modulo $251$. They give $6446-1164-5282=0$, $7220-1236-5984=0$ and $9753-1421-8332=0$. The last calculation checks $16664$ raising equations and $3692283231$ literal trace values.
+
+At the final symplectic weight $(6,5,4)$ the incoming rank is $2485$. The outgoing native minor has order $10380$ and determinant $53$ modulo $251$. Literal expansion verifies all $20760$ raising equations, $10380$ nilpotence equations and $135199500$ joint evaluation coordinates. Thus
+
+$$
+12865-2485-10380=0 .
+$$
+
+Each group has fifteen nonempty highest weights and twelve zero cochain spaces at $2J=6$. All fifteen cohomology multiplicities vanish in each group. [Complete two-group inventory](data/level-coverage.json) · [Integral sources and literal checks](data/spin-six.zip)
 
 Use the prime-251 libraries from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). To regenerate a certificate, give its group and highest weight. For example,
 

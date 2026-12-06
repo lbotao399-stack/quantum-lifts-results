@@ -7,7 +7,31 @@ from zipfile import ZipFile
 from spin_six import checked_rows
 
 
-def checked(archive, group, characters, six):
+def check_native_product(native, group, weight, spin, incoming, determinant):
+    count = len(native["witnesses"])
+    if (native["group"] != group or tuple(native["weight"]) != weight or native["spin"] != spin
+            or native["prime"] != 251 or native["incoming_rank"] != incoming
+            or native["boundary_determinant"] != determinant or not 0 < native["determinant"] < 251
+            or count != native["product_rank"] or len(set(native["extra_columns"])) != count
+            or len(native["extra_columns"]) != count or len(native["literal_trace_words"]) != count
+            or not all(native["literal_trace_words"])):
+        raise ArithmeticError(("Inconsistent native proper-product quotient", group, weight, spin))
+    return count
+
+
+def native_product_bounds(data, group, six):
+    packets = {}
+    for path in sorted(data.glob(f"native-products-{group}-*.json")):
+        native = json.loads(path.read_bytes())
+        w = tuple(native["weight"])
+        if w not in six or w in packets or path.stem != "native-products-"+group+"-"+"-".join(map(str,w)):
+            raise ArithmeticError(("Inconsistent native product weight", group, w))
+        check_native_product(native, group, w, 5, six[w]["outgoing_lower"], six[w]["determinant"])
+        packets[w] = native
+    return packets
+
+
+def checked(archive, group, characters, six, native=None):
     names = archive.namelist()
     scope = json.loads(archive.read("scope.json"))
     w, lowest = tuple(scope["weight"]), scope["lowest_spin"]
@@ -53,6 +77,8 @@ def checked(archive, group, characters, six):
                     or len({tuple(m) for m in product["monomials"]}) != lower
                     or len(product["literal_trace_words"]) != lower or not all(product["literal_trace_words"])):
                 raise ArithmeticError(("Inconsistent proper-product minor", group, w, spin))
+        if spin == 5 and native and w in native:
+            lower = max(lower, native[w]["product_rank"])
         if lower > upper:
             raise ArithmeticError(("Cohomology bounds cross", group, w, spin))
         result[spin] = dict(incoming=incoming, outgoing=outgoing, lower=lower, upper=upper)
@@ -76,7 +102,8 @@ def replay(repository, libraries, data, archive_path):
         seven = {tuple(c["weight"]):c["highest"] for c in irrep["columns"]}
         with ZipFile(data/"spin-six.zip") as upper:
             six = checked_rows(upper, group, chars, seven)
-        _, bounds = checked(archive, group, chars, six)
+        native = native_product_bounds(data, group, six)
+        _, bounds = checked(archive, group, chars, six, native)
         previous = six[w]
         for spin in sorted(bounds, reverse=True):
             if spin >= 2:
@@ -86,14 +113,19 @@ def replay(repository, libraries, data, archive_path):
                             construction,packet.get("source_factor"),packet.get("shared_traces",False))
                 if json.loads(json.dumps(fresh)) != packet:
                     raise ArithmeticError(("Reconstructed boundary differs", group, w, spin))
-                previous = review(repository,libraries,data,packet,previous)
-                if previous != json.loads(archive.read(f"{spin}/review.json")):
+                receipt = json.loads(archive.read(f"{spin}/review.json"))
+                previous = review(repository,libraries,data,packet,previous,
+                                  shared_traces=receipt.get("shared_trace_review",False))
+                if previous != receipt:
                     raise ArithmeticError(("Reconstructed variation differs", group, w, spin))
             name = f"{spin}/products.json"
             if name in archive.namelist():
                 actual = products(repository,group,w,spin,scope["product_points"])
                 if json.loads(json.dumps(actual)) != json.loads(archive.read(name)):
                     raise ArithmeticError(("Reconstructed integral products differ", group, w, spin))
+            if spin == 5 and w in native:
+                from native_highest_products import calculate
+                calculate(repository, libraries, data, group, w, native[w])
         return bounds
 
 

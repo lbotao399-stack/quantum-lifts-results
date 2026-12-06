@@ -61,7 +61,8 @@ def replay(repository,libraries,data,group,weight,folder):
         if packet.get("shared_traces"):
             opts.append("--shared-traces")
         subprocess.run([*common,"run",*paths,*opts,"--out",str(folder/"boundary.json")],check=True)
-        subprocess.run([*common,"review",*paths,"--packet",str(folder/"boundary.json"),
+        review_flags = ["--shared-traces"] if json.loads(archive.read(path+"review.json")).get("shared_trace_review") else []
+        subprocess.run([*common,"review",*paths,*review_flags,"--packet",str(folder/"boundary.json"),
                         "--out",str(folder/"review.json")],check=True)
         for n in ("boundary.json","review.json"):
             if (folder/n).read_bytes()!=archive.read(path+n):

@@ -159,7 +159,7 @@ def run(repository, libraries, data, group, spin, width, seed, weight=None, fact
     return record
 
 
-def review(repository,libraries,data,packet,previous=None):
+def review(repository,libraries,data,packet,previous=None,*,rank_only=False,shared_traces=False):
     classes=setup(repository)
     group,spin,prime=packet["group"],packet["spin"],packet["prime"]
     highest=packet["highest_weight"]
@@ -174,7 +174,7 @@ def review(repository,libraries,data,packet,previous=None):
         raise ValueError("Repeated singlet source")
     rows=expand_sources(recipes,spin,highest if construction=="highest_tensor_product" else None)
     evaluator = evaluate
-    if packet.get("shared_traces"):
+    if shared_traces or packet.get("shared_traces"):
         from shared_trace_evaluation import evaluate as evaluator
     joint,total,controls=evaluator(group,prime,packet["width"],rows,packet["probes"],classes,libraries,True)
     if sha256(joint.astype("<u2",copy=False).tobytes()).hexdigest()!=packet["evaluation_sha256"]:
@@ -185,6 +185,12 @@ def review(repository,libraries,data,packet,previous=None):
     det=determinant(joint[:,cols],prime)
     if not det or det!=packet["determinant"] or packet["rank_lower"]!=len(rows):
         raise ArithmeticError("The singlet minor is not certified")
+    review_options = {"shared_trace_review":True} if shared_traces and not packet.get("shared_traces") else {}
+    if rank_only:
+        return dict(group=group,highest_weight=highest,spin=spin,prime=prime,determinant=det,
+                    outgoing_lower=len(rows),nilpotence_checks=len(rows),
+                    root_equations=(4 if highest==[5,5,5] else 2)*len(rows),
+                    joint_coordinates=joint.size,literal_trace_values=total,numpy_controls=controls,**review_options)
     with ZipFile(data/f"{group}.zip") as archive:
         characters=json.loads(archive.read("characters.json"))
     column,=[c for c in characters["columns"] if c["weight"]==highest]
@@ -214,7 +220,7 @@ def review(repository,libraries,data,packet,previous=None):
     record=dict(group=group,highest_weight=highest,spin=spin,dimension=dim,incoming=incoming,
                 outgoing_lower=len(rows),cohomology_upper=upper,determinant=det,prime=prime,
                 nilpotence_checks=len(rows),root_equations=(4 if highest==[5,5,5] else 2)*len(rows),joint_coordinates=joint.size,
-                literal_trace_values=total,numpy_controls=controls)
+                literal_trace_values=total,numpy_controls=controls,**review_options)
     if spin<6:
         record["incoming_lower"]=record.pop("incoming")
     return record
@@ -235,6 +241,7 @@ if __name__=="__main__":
     parser.add_argument("--seed",type=int,default=12061206)
     parser.add_argument("--packet",type=Path)
     parser.add_argument("--incoming-review",type=Path)
+    parser.add_argument("--rank-only",action="store_true",help="Verify the outgoing minor independently of adjacent ranks")
     a=parser.parse_args()
     if a.mode=="run":
         if a.group is None or a.spin is None or not a.width or a.width<1:
@@ -248,6 +255,7 @@ if __name__=="__main__":
         if a.packet is None:
             parser.error("review requires a packet")
         previous=json.loads(a.incoming_review.read_bytes()) if a.incoming_review else None
-        result=review(a.repository.resolve(),a.libraries.resolve(),a.data,json.loads(a.packet.read_bytes()),previous)
+        result=review(a.repository.resolve(),a.libraries.resolve(),a.data,json.loads(a.packet.read_bytes()),previous,
+                      rank_only=a.rank_only,shared_traces=a.shared_traces)
     a.out.write_text(json.dumps(result,separators=(",",":"))+"\n")
     print(result["group"],result["spin"],result.get("outgoing_lower",result.get("rank_lower")),result["determinant"])

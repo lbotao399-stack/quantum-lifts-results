@@ -6,7 +6,8 @@ from pathlib import Path
 from zipfile import ZipFile
 
 from first_spin import checked as checked_first_spin
-from highest_column import checked as checked_column
+from highest_column import checked as checked_column, native_product_bounds
+from middle_spins import checked as checked_middle
 from spin_seven import verify_balanced
 from spin_six import checked_rows
 from three_flavour_inventory import inventory
@@ -43,20 +44,35 @@ def coverage(repository, folder, group):
     with ZipFile(folder/"spin-six.zip") as archive:
         six=checked_rows(archive,group,chars,seven)
     first_spin = {}
+    adjacent = {}
     for path in sorted(folder.glob(f"first-spin-{group}-*.zip")):
         with ZipFile(path) as archive:
             weight, bounds = checked_first_spin(archive, group, chars)
         if path.stem != "first-spin-"+group+"-"+"-".join(map(str, weight)) or weight in first_spin:
             raise ValueError("Duplicate or mislabelled first-spin certificate")
+        adjacent[weight] = {2: bounds["incoming_lower"]}
         if bounds["lower"] == bounds["upper"]:
             first_spin[weight] = bounds["lower"]
+    native_products = native_product_bounds(folder, group, six)
     direct = {}
     for path in sorted(folder.glob(f"highest-{group}-*.zip")):
         with ZipFile(path) as archive:
-            weight, bounds = checked_column(archive,group,chars,six)
+            weight, bounds = checked_column(archive,group,chars,six,native_products)
         if path.stem != "highest-"+group+"-"+"-".join(map(str,weight)) or weight in direct:
             raise ValueError("Duplicate or mislabelled highest-weight column")
         direct[weight] = {s:r["lower"] for s,r in bounds.items() if r["lower"] == r["upper"]}
+        ranks = adjacent.setdefault(weight, {})
+        for spin, record in bounds.items():
+            ranks[spin] = max(ranks.get(spin, 0), record["outgoing"])
+    middle = {}
+    for path in sorted(folder.glob(f"middle-{group}-*.zip")):
+        with ZipFile(path) as archive:
+            scope = json.loads(archive.read("scope.json"))
+            w = tuple(scope["weight"])
+            weight, bounds = checked_middle(archive, group, chars, adjacent.get(w, {}))
+        if path.stem != "middle-"+group+"-"+"-".join(map(str, weight)) or weight in middle:
+            raise ValueError("Duplicate or mislabelled middle-spin certificate")
+        middle[weight] = {s:r["lower"] for s,r in bounds.items() if r["lower"] == r["upper"]}
     old = {}
     if group=="G2":
         path=repository/"data/N4_G2_BMN_j30_555_classical_20261118.csv"
@@ -89,6 +105,8 @@ def coverage(repository, folder, group):
                 known["spin_six_native_highest_weight"]=six[w]["cohomology_upper"]
             if s in direct.get(w,{}):
                 known["native_highest_weight_and_integral_products"]=direct[w][s]
+            if s in middle.get(w,{}):
+                known["paired_highest_weight_boundaries"]=middle[w][s]
             if w==(5,5,5) and s in old:
                 if old[s][0]!=d:
                     raise ArithmeticError("The archived singlet cochain dimension differs")
