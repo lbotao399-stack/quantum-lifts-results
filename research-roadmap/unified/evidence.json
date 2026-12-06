@@ -1014,5 +1014,13 @@
     "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3a2c938b02864be07ba2f75f181c5f7dbeb44748/algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction",
     "finding": "At level 18 the rational Cartan ranks equal the full cohomology dimensions 16329 and 30603. Proper products and translations span at both ranks. By the pinned pagewise Cartan theorem every induced differential vanishes, including order three.",
     "review": "Native finite trace and dressing bases, independently expanded diagonal coefficient determinants, all 196 ordinary charges and 3510 blocks per rank. The maximal-order chain has third-order source and target dimensions 28 to 2, 46 to 2 and 130 to 1."
+  },
+  "unitary_cartan_taylor_degree_eight": {
+    "title": "Cartan injectivity at both finite ranks through Taylor degree eight",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0e84a30dd328ea8a0ffc57f0b4d1892036bca5ac/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-through-taylor-degree-eight",
+    "commit": "0e84a30dd328ea8a0ffc57f0b4d1892036bca5ac",
+    "path": "algorithms/su_full_jet_census_20261206/README.md",
+    "finding": "All 67 visible diagrams have an injective ordinary-weight test. All 74438 and 118735 classes in the Taylor-degree interval survive formally. Every possible differential through physical level 19 and every second differential through level 21 has target degree at most eight.",
+    "review": "The 32 supplemental native Cartan minors are reconstructed as coefficients of commuting and exterior monomials. Signed-cycle multiplicities and strip branching independently verify each of the 67 detections at both ranks. The ordinary-charge totals match the independently verified character."
   }
 }

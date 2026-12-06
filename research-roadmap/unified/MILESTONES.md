@@ -1820,7 +1820,7 @@ Maximum: **20 points**.
 
 **Scored prerequisites:** F-A01, F-A02, F-A03, F-A04.
 
-**Assessment:** The induced second differential vanishes through level 18 at SU3 and SU4. At level 17 the raw second-order cochain rank sum is 48 at each rank. At level 18 all possible target cohomologies inject into Cartan polynomials. A positive second-page certificate is outstanding.
+**Assessment:** Cartan injection into every Taylor target through degree eight excludes all induced second differentials through physical level 21 at SU3 and SU4. A positive second-page certificate is outstanding.
 
 **Next calculation:** Choose a complete d1-surviving source/target channel and decide its full d2 quotient.
 
@@ -1846,7 +1846,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
 
-**Pinned evidence:** [unitary_full_jet_quantum_through16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/adf40a011700032c8851d17f0ca5ae403c66898c/algorithms/su_full_jet_census_20261206/README.md); [unitary_full_jet_level17](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c9bc6d12755020747a9efd854de618b45ad636ca/algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17); [unitary_complete_level18_cartan](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3a2c938b02864be07ba2f75f181c5f7dbeb44748/algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction).
+**Pinned evidence:** [unitary_full_jet_quantum_through16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/adf40a011700032c8851d17f0ca5ae403c66898c/algorithms/su_full_jet_census_20261206/README.md); [unitary_full_jet_level17](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c9bc6d12755020747a9efd854de618b45ad636ca/algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17); [unitary_complete_level18_cartan](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3a2c938b02864be07ba2f75f181c5f7dbeb44748/algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction); [unitary_cartan_taylor_degree_eight](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0e84a30dd328ea8a0ffc57f0b4d1892036bca5ac/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-through-taylor-degree-eight).
 
 ### F-E06
 
@@ -2006,7 +2006,7 @@ Maximum: **20 points**.
 
 **Scored prerequisites:** F-E04, L-B10, L-D04, L-D05, L-D06.
 
-**Assessment:** The 38951 and 68463 full-jet classes through physical level 18 at SU3 and SU4 are permanent under the formal supercharge. The complete level-18 charge chains have maximal orders zero through three. The remaining core blocks and named frontier targets are open.
+**Assessment:** The complete unitary Taylor-degree-eight region contributes 74438 and 118735 permanent classes at SU3 and SU4, including 37559 and 55767 above physical level 18. All perturbative maps through physical level 19 vanish. The frozen higher core and named frontier targets remain open.
 
 **Next calculation:** Determine the fate of classes beyond the complete level-18 interval and include the open core and named targets in the frozen coverage denominator.
 
@@ -2028,7 +2028,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [unitary_full_jet_quantum_through16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/adf40a011700032c8851d17f0ca5ae403c66898c/algorithms/su_full_jet_census_20261206/README.md); [unitary_one_direction_current_algebra](https://github.com/lbotao399-stack/quantum-lifts-results/blob/672981a178e9869aeb830d2971b65c976635d1c3/algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order); [unitary_full_jet_level17](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c9bc6d12755020747a9efd854de618b45ad636ca/algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17); [unitary_complete_level18_cartan](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3a2c938b02864be07ba2f75f181c5f7dbeb44748/algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction).
+**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [unitary_full_jet_quantum_through16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/adf40a011700032c8851d17f0ca5ae403c66898c/algorithms/su_full_jet_census_20261206/README.md); [unitary_one_direction_current_algebra](https://github.com/lbotao399-stack/quantum-lifts-results/blob/672981a178e9869aeb830d2971b65c976635d1c3/algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order); [unitary_full_jet_level17](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c9bc6d12755020747a9efd854de618b45ad636ca/algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17); [unitary_complete_level18_cartan](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3a2c938b02864be07ba2f75f181c5f7dbeb44748/algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction); [unitary_cartan_taylor_degree_eight](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0e84a30dd328ea8a0ffc57f0b4d1892036bca5ac/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-through-taylor-degree-eight).
 
 ## F · Physical instanton programme / 非微扰
 
