@@ -2,7 +2,7 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
-Every full-jet block through level 16 is resolved for $SU(3)$ and $SU(4)$. The classical cohomology dimensions are $13064$ and $20796$. All classes lift to stable rank and survive every allowed perturbative order. [Quantum corrections and total ranks](algorithms/su_full_jet_census_20261206/README.md#perturbative-fate-through-level-16) The positive-degree quotients by proper products and translations have dimensions $104$ and $232$. [Cycle representatives, duals and level counts](algorithms/su_full_jet_census_20261206/README.md#complete-classical-cohomology-through-level-16)
+Every full-jet block through level 17 is resolved for $SU(3)$ and $SU(4)$. The classical cohomology dimensions are $22622$ and $37860$. All classes lift to stable rank and survive every allowed perturbative order. The positive-degree quotients by proper products and translations have dimensions $104$ and $232$. [Level 17 representatives, quantum corrections and independent checks](algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17) · [Lower-level product and translation ranks](algorithms/su_full_jet_census_20261206/README.md#complete-classical-cohomology-through-level-16)
 
 With one dotted direction and one scalar flavour, the relative current-algebra calculation gives $6739$ permanent classes through level 30 at three colours and $8353$ through level 28 at four colours. [All derivative orders, trace bases and native checks](algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order)
 

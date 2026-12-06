@@ -221,14 +221,17 @@ def charge_column(archive, n, charges, implementation):
     return record
 
 
-def run(repository, classical_archive, n, through, method, destination, verify):
+def run(repository, classical_archive, n, through, method, destination, verify, single_level=False):
     from frontier import blocks
     digest = frame(repository)
     import su_quantum_integer_v1 as quantum
     quantum.species_rules = lru_cache(maxsize=8192)(quantum.species_rules)
     if not 0 <= through <= 17:
         raise ValueError('A higher level can require kernels beyond order two')
-    chains = sorted({(r[1],tuple(grade_chain(r[2:7])[0])) for r in blocks(n,through)})
+    chains = sorted({(r[1],tuple(grade_chain(r[2:7])[0])) for r in blocks(n,through)
+                     if not single_level or r[1] == through})
+    if not chains:
+        raise ValueError('No registered charge chains at this level')
     totals = Counter()
     names = []
     prior = ZipFile(verify) if verify else None
@@ -263,6 +266,8 @@ def run(repository, classical_archive, n, through, method, destination, verify):
                 levels.append(dict(level=j,**{k:v for (l,k),v in totals.items() if l==j}))
             scope = dict(colours=n,through=through,kernel_manifest=digest,
                          classical_sha256=sha256(classical_archive.read_bytes()).hexdigest(),levels=levels)
+            if single_level:
+                scope['first_level'] = through
             check_record('levels.json',scope)
             if prior and sorted(prior.namelist()) != sorted(names):
                 raise ValueError('Incomplete charge-chain inventory')
@@ -282,10 +287,14 @@ if __name__ == '__main__':
     p.add_argument('--repository',type=Path,required=True)
     p.add_argument('--classical',type=Path,required=True)
     p.add_argument('--colours',type=int,choices=(3,4),required=True)
-    p.add_argument('--through',type=int,required=True)
+    levels=p.add_mutually_exclusive_group(required=True)
+    levels.add_argument('--through',type=int)
+    levels.add_argument('--level',type=int)
     p.add_argument('--implementation',choices=('native','trace'),required=True)
     out=p.add_mutually_exclusive_group(required=True)
     out.add_argument('--out',type=Path)
     out.add_argument('--verify',type=Path)
     args=p.parse_args()
-    run(args.repository.resolve(),args.classical,args.colours,args.through,args.implementation,args.out,args.verify)
+    level = args.through if args.level is None else args.level
+    run(args.repository.resolve(),args.classical,args.colours,level,args.implementation,args.out,args.verify,
+        single_level=args.level is not None)

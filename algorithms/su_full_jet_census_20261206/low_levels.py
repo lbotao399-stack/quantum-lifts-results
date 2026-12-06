@@ -13,7 +13,7 @@ from flint import fmpq_mat
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "charge_fibre_discovery_20261205"))
 from cochains import pivots
-from filtered import columns, dual, join, kernel, packed, sub
+from filtered import columns, join, kernel, packed, sub
 
 
 def native(repository):
@@ -86,14 +86,16 @@ class Cochains:
         self.where = {w: i for i, w in enumerate(self.words)}
         if (len(self.where), len(self.words), len(self.pivots)) != (formal, formal, finite):
             raise ArithmeticError(("Native polynomial and character dimensions differ", n, charge, length))
-        self.reverse = fmpq_mat(formal, formal)
-        for j, word in enumerate(self.words):
-            sign, image = su.conjugate_word(word)
-            self.reverse[self.where[image], j] = sign
+        self.reverse = [(sign, self.where[image]) for sign, image in map(su.conjugate_word, self.words)]
         self.parities = {}
         for parity, expected in zip((-1, 1), dimensions, strict=True):
-            projector = identity(formal) + parity*self.reverse
-            split = columns(projector, pivots(projector))
+            # The first column in each two-word orbit is the original pivot of 1 + parity*C.
+            orbits = [(i, j, sign) for i, (sign, j) in enumerate(self.reverse)
+                      if i < j or (i == j and sign == parity)]
+            split = fmpq_mat(formal, len(orbits))
+            for k, (i, j, sign) in enumerate(orbits):
+                split[i,k] = 1
+                split[j,k] += parity*sign
             if (split.ncols(), (self.project*split).rank()) != expected:
                 raise ArithmeticError("Stable or finite native parity differs from the registered character")
             self.parities[parity] = split
@@ -111,11 +113,20 @@ class Cochains:
 
 def differential(su, space, target):
     matrix = fmpq_mat(len(target.words), len(space.words))
+    entries = []
     for j, w in enumerate(space.words):
         for word, coefficient in su.differential({w: 1}).items():
-            matrix[target.where[word], j] = coefficient
-    finite = columns(target.project*matrix, space.pivots)
-    if finite*space.project != target.project*matrix or matrix*space.reverse != target.reverse*matrix:
+            i = target.where[word]
+            matrix[i,j] = coefficient
+            entries.append((i,j,coefficient))
+    for i,j,value in entries:
+        left,r = target.reverse[i]
+        right,s = space.reverse[j]
+        if matrix[r,s] != left*right*value:
+            raise ArithmeticError('The differential does not commute with charge conjugation')
+    projected = target.project*matrix
+    finite = columns(projected, space.pivots)
+    if finite*space.project != projected:
         raise ArithmeticError("The differential fails finite-colour descent or native conjugation")
     return matrix, finite
 
@@ -123,24 +134,42 @@ def differential(su, space, target):
 def quotient(space, target, outgoing, previous, incoming, parity):
     formal, finite = outgoing
     split = space.parities[parity]
-    stable_cycles = split*kernel(formal*split)
-    frame = columns(split, pivots(space.project*split))
-    closed = frame*kernel(target.project*formal*frame)
+    projected = space.project*split
+    selected = pivots(projected)
+    frame = columns(split, selected)
+    frame_image = columns(projected, selected)
+    outgoing_image = finite*frame_image
+    cycles = kernel(outgoing_image)
+    closed = frame*cycles
     incoming_images = incoming[1]*previous.project*previous.parities[parity]
     boundaries = columns(incoming_images, pivots(incoming_images))
     count = boundaries.ncols()
-    chosen = [i-count for i in pivots(join(boundaries, space.project*closed)) if i >= count]
+    chosen = [i-count for i in pivots(join(boundaries, frame_image*cycles)) if i >= count]
     representatives = columns(closed, chosen)
     if count+len(chosen) != closed.ncols() or not is_zero(finite*space.project*representatives):
         raise ArithmeticError("The finite cycles do not split into boundaries and representatives")
-    combined = join(boundaries, space.project*representatives)
-    left = sub(dual(combined), range(count, combined.ncols()), range(combined.nrows()))
-    finite_reversal = columns(space.project*space.reverse, space.pivots)
-    left = left*(identity(len(space.pivots))+parity*finite_reversal)/2
+    left = fmpq_mat(len(chosen), len(space.pivots))
+    if chosen:
+        combined = join(boundaries, space.project*representatives)
+        coords = pivots(combined.transpose())
+        if len(coords) != combined.ncols():
+            raise ArithmeticError('The native cohomology chart is singular')
+        selectors = fmpq_mat(len(coords), len(chosen))
+        for k in range(len(chosen)):
+            selectors[count+k,k] = 1
+        coefficients = sub(combined,coords,range(len(coords))).transpose().solve(selectors)
+        for i, row in enumerate(coords):
+            for k in range(len(chosen)):
+                left[k,row] = coefficients[i,k]
+        lifted = left*space.project
+        for j,b in enumerate(space.pivots):
+            sign, image = space.reverse[b]
+            for k in range(len(chosen)):
+                left[k,j] = (left[k,j]+parity*sign*lifted[k,image])/2
     if not is_zero(left*incoming[1]) or left*space.project*representatives != identity(len(chosen)):
         raise ArithmeticError("A nonexactness covector fails the complete incoming space")
-    stable_rank = (left*space.project*stable_cycles).rank()
-    data = dict(parity=parity, incoming_rank=count, outgoing_rank=(finite*space.project*frame).rank(),
+    stable_rank = ((left*projected)*kernel(formal*split)).rank() if chosen else 0
+    data = dict(parity=parity, incoming_rank=count, outgoing_rank=outgoing_image.rank(),
                 cohomology=len(chosen), fortuitous_quotient=len(chosen)-stable_rank,
                 class_representatives=packed(representatives), nonexactness_covectors=packed(left))
     return data, space.expressions(representatives), left
@@ -170,12 +199,18 @@ def multiply(su, first, second):
 
 
 def dressings(su, weight, length, parity, known, space, outgoing, left):
-    images = {"products": [], "translations": []}
-    def add(label, identifiers, expression):
+    def coordinates(expression):
         vector = space.project*space.vector(expression)
         if not is_zero(outgoing*vector):
             raise ArithmeticError("A product or total derivative fails native closure")
-        coords = left*vector
+        return left*vector
+    return dressing_images(su, weight, length, parity, known, left.nrows(), coordinates)
+
+
+def dressing_images(su, weight, length, parity, known, dimension, coordinates):
+    images = {"products": [], "translations": []}
+    def add(label, identifiers, expression):
+        coords = coordinates(expression)
         if not is_zero(coords):
             images[label].append([identifiers, [str(coords[i,0]) for i in range(coords.nrows())]])
     for lower in product(*(range(d+1) for d in weight)):
@@ -198,12 +233,12 @@ def dressings(su, weight, length, parity, known, space, outgoing, left):
     matrices = []
     for label in ("products", "translations"):
         rows = [r for _, r in images[label]]
-        matrix = fmpq_mat(rows) if rows else fmpq_mat(0, left.nrows())
+        matrix = fmpq_mat(rows) if rows else fmpq_mat(0, dimension)
         images[label+"_basis"] = pivots(matrix.transpose())
         matrices.append(matrix.transpose())
     joint = join(*matrices).rank()
     images["intersection"] = sum(m.rank() for m in matrices)-joint
-    images["positive_quotient"] = left.nrows()-joint-int(not any(weight) and not length and parity == 1)
+    images["positive_quotient"] = dimension-joint-int(not any(weight) and not length and parity == 1)
     return images
 
 

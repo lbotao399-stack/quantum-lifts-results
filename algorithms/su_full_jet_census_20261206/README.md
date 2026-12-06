@@ -182,3 +182,35 @@ do
   python -B filtered_levels.py --repository "$production" --classical "data/su$n-through16.zip" --colours "$n" --through 16 --implementation trace --verify "data/su$n-quantum-through16.zip"
 done
 ~~~
+
+## Complete classical and perturbative cohomology at level 17
+
+At each rank, level 17 adds 150 ordinary charges and 2508 length and conjugation-parity blocks. Every finite-colour class is the image of a stable trace cycle. The two holomorphic translations and all proper products span the cohomology. Counting their intersection once gives
+
+$$
+SU(3):\quad 9426+3390-3258=9558,\qquad
+SU(4):\quad 16776+5268-4980=17064.
+$$
+
+The 606 nonzero three-colour blocks and 636 nonzero four-colour blocks carry explicit representatives and covectors annihilating the full incoming boundary. The complete archives through level 17 can be recovered from the preceding level and these increments. [Three-colour increment](data/su3-level17.zip) · [Four-colour increment](data/su4-level17.zip) · [Three-colour independent review](data/su3-through17-review.json) · [Four-colour independent review](data/su4-through17-review.json)
+
+Of the 108 perturbative charge chains per group, 72 admit only the classical differential, 30 admit order one and six admit order two. The grade bound above gives $6r\le17$ for any allowed order $r$. Each raw rank below is summed over the complete finite-colour maps. The correction counts give the number of basis representatives with a nonzero chosen correction at that order.
+
+| Group | Raw first-order rank | Raw second-order rank | First corrections | Second corrections | Permanent classes |
+|---|---:|---:|---:|---:|---:|
+| $SU(3)$ | 13548 | 48 | 4422 | 869 | 9558 |
+| $SU(4)$ | 21072 | 48 | 7588 | 1359 | 17064 |
+
+For every representative, the corrections solve the coupled equations in its conjugation sector. Independently expanding the trace contractions gives the same finite maps. In every total degree the rational rank of the full differential equals the sum of its classical diagonal ranks. Both induced ranks vanish. The cumulative permanent dimensions are $13064+9558=22622$ and $20796+17064=37860$. [Three-colour lifts](data/su3-quantum-level17.zip) · [Four-colour lifts](data/su4-quantum-level17.zip) · [Rank totals and archive hashes](data/quantum-level17-review.json)
+
+~~~sh
+for n in 3 4
+do
+  python -B level_extension.py --base "data/su$n-through16.zip" --extension "data/su$n-level17.zip" --colours "$n" --level 17 --out "$scratch/su$n-through17.zip"
+  python -B review_low_levels.py --repository "$production" --archive "$scratch/su$n-through17.zip" --colours "$n" --through 17 --out "$scratch/su$n-through17-review.json"
+  cmp "$scratch/su$n-through17-review.json" "data/su$n-through17-review.json"
+  python -B filtered_levels.py --repository "$production" --classical "data/su$n-level17.zip" --colours "$n" --level 17 --implementation native --out "$scratch/su$n-quantum17.zip"
+  cmp "$scratch/su$n-quantum17.zip" "data/su$n-quantum-level17.zip"
+  python -B filtered_levels.py --repository "$production" --classical "data/su$n-level17.zip" --colours "$n" --level 17 --implementation trace --verify "data/su$n-quantum-level17.zip"
+done
+~~~

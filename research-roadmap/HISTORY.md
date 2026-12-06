@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Full classical and perturbative unitary census at level 17
+
+Level 17 adds $9558+17064=26622$ permanent classes across 5016 registered blocks. Both raw second-order rank sums are 48. All induced differentials vanish after the allowed corrections. At both ranks, proper products and translations span every level-17 class. [Native certificates and independent trace calculation](../algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17)
+
 ## 2026-12-06 — One-direction cohomology at every derivative order
 
 Theorem B of Fishel, Grojnowski and Teleman identifies the full native one-dotted, one-flavour cohomology. Its trace generators and translation images give $8692+7124=15816$ exact charge, length and conjugation blocks through the two registered endpoints. All $6739+8353=15092$ classes survive every allowed perturbative order. [Native trace generators and independent minors](../algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order)
