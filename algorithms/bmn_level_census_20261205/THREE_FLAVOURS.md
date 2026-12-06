@@ -15,7 +15,7 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(9,3,3)$ | $(12,79,20,0)$ | $(0,6,6,0)$ |
 | $(8,6,1)$ | $(28,48,1,0)$ | $(2,4,0,0)$ |
 | $(8,5,2)$ | $(24,140,28,0)$ | $(0,13,7,0)$ |
-| $(8,4,3)$ | open | $(0,5,13,1)$ |
+| $(8,4,3)$ | $(13,123,46,1)$ | $(0,5,13,1)$ |
 | $(7,7,1)$ | $(10,17,0,0)$ | $(1,2,0,0)$ |
 | $(7,6,2)$ | $(13,82,18,0)$ | $(0,7,5,0)$ |
 | $(7,5,3)$ | open | $(0,3,17,1)$ |
@@ -149,6 +149,17 @@ $$
 $$
 
 Forty highest-weight proper products have Cartan coefficient determinant $485923$ modulo $1000003$. The multiplicities in the complete column are $3,40,24$ at $2J=1,3,5$. All other spin labels give zero. [Spin-three and spin-four boundaries and products](data/middle-Sp3-6-6-3.zip) · [Fifth boundary](data/highest-Sp3-6-6-3.zip)
+
+### The complete symplectic column at (8,4,3)
+
+| Highest weight | Spin label | Cochain dimension minus adjacent ranks | Boundary determinants modulo 251 |
+|---|---:|---|---|
+| $(8,4,3)$ | 2 | $32063-10389-21674=0$ | $102,218$ |
+| $(8,4,3)$ | 3 | $45014-21674-23217=123$ | $218,177$ |
+| $(8,4,3)$ | 4 | $36006-23217-12789=0$ | $177,210$ |
+| $(7,5,3)$ | 5 | $32578-24194-8332=52$ | $155,231$ |
+
+At $(8,4,3)$ the joint minor of the incoming boundary and the 123 proper products has determinant $101$ modulo $251$. The full Cartan coefficient matrix of these products has rational rank $121$. Replacing the indicated product rows by the two integral Cartan relations gives noncommuting determinants $31,64$ modulo $251$. Each copy of the $(8,4,3)$ flavour representation has dimension $5\cdot2\cdot7/2=35$, so the spin-three kernel on restriction has dimension $2\cdot35=70$ in this column. At $(7,5,3)$ the 52 spin-five products have Cartan coefficient determinant $682416$ modulo $1000003$. [Complete middle boundaries and the two relations](data/middle-Sp3-8-4-3.zip) · [Spin-five minor and products](data/highest-Sp3-7-5-3.zip)
 
 ## Calculation
 

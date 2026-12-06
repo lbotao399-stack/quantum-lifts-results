@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete symplectic (8,4,3) column
+
+The classical multiplicities are $13,123,46,1$ at spin labels $1,3,5,7$ and zero at every other spin. The spin-three Cartan kernel has dimension $70$ after flavour multiplicity. At $(7,5,3)$ the fifth-spin multiplicity is $52$. The census resolves $170+162=332$ of 341 nonempty blocks. [Boundary and product certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-column-at-843)
+
 ## 2026-12-06 — Complete unitary finite-colour cochain characters
 
 At all 293952 registered native charge, length and parity blocks, a second calculation reproduces the finite-colour character, stable character and identity dimension. The empty cochain counts are $77010$ for three colours and $54781$ for four. In nonempty spaces, the outgoing identity test excludes fortuity in $17806$ and $18518$ blocks respectively. [Exact tables and independent checks](../algorithms/su_full_jet_census_20261206/README.md#exact-cochain-and-finite-colour-identity-dimensions)
