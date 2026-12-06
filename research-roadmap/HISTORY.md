@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Fourth- and fifth-order native trace actions
+
+At three colours all 456 and 1047 coordinates of the respective $Q^2$ identities vanish on the tested words. Omitting the highest-order action leaves 217 and 367 nonzero coordinates. Independent matrix-unit contractions also verify the actions on the polarized fourth trace identity at three and four colours. The induced positive fourth differential remains open. [Native calculation and receipts](../algorithms/pure_jet_orders_20261205/FANS.md)
+
 ## 2026-12-05 — Native trace evaluation on the remaining SU(3) matrices
 
 The factored trace evaluation reproduces all 20,594,328 entries from first-correction source 11 to second target 7 and all 12,719,850 from source 14 to target 19. Independent reassembly also recovers the original digests of both controls. L-C05 remains partial. [Evaluation, arithmetic bounds and original-coordinate receipts](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md#evaluating-the-original-trace-polynomials)
