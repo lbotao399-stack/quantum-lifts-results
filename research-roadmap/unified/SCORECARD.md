@@ -85,7 +85,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-E06](MILESTONES.md#f-e06) | First positive undeformed-N4 d4 certificate in the stated complex | 0 / 3 | open |
 | [L-D04](MILESTONES.md#l-d04) | The F4 seventh-power second differential is decided | 0 / 1 | open |
 | [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 0 / 1 | open |
-| [L-D06](MILESTONES.md#l-d06) | The higher-page engine has no hard-coded order ceiling | 0 / 1 | open |
+| [L-D06](MILESTONES.md#l-d06) | The higher-page engine has no hard-coded order ceiling | 0 / 1 | partial |
 | [L-D09](MILESTONES.md#l-d09) | The first incoming order is predicted uniformly for orthogonal powers | 0 / 1 | open |
 | [L-D10](MILESTONES.md#l-d10) | Almost all perturbative lifts in the frozen region are decided | 0 / 1 | open |
 | [L-E01](MILESTONES.md#l-e01) | Known protected sectors are rigorously removed from the instanton search | 1 / 1 | met |

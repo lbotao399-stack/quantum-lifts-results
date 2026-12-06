@@ -666,7 +666,8 @@
         "su3_native_shared_solve_20261205",
         "su3_sixteen_native_extensions_20261205",
         "su3_original_native_stages_20261205",
-        "su3_joint_quantum_cokernel_20261205"
+        "su3_joint_quantum_cokernel_20261205",
+        "su3_native_fortyfour_20261205"
       ],
       "next_action": "Complete the remaining original SU3 stage reductions and confirm the full particular, homogeneous chart and end-to-end construction and certificate costs for both workloads.",
       "id": "L-C05",
@@ -681,7 +682,7 @@
         "L-C04"
       ],
       "receipts": [],
-      "assessment": "The full rational F4 predecessor is solved. The SU3 coupled rational rank is 50147 with 27492 free coefficients. Sixteen targets have a simultaneous rational chart. Two independent reductions reproduce 33 original stages at prime 1000033, including the entire first correction. Three second targets have a common rational cokernel of dimension 27."
+      "assessment": "The full rational F4 predecessor is solved. The complete SU3 coupled rational rank is 50147 with 27492 free coefficients. Two independent reductions and original-coordinate checks now reproduce 44 of 50 production stages at prime 1000033, of rank 39060."
     },
     {
       "title": "Total processor time improves by a factor of at least ten",
@@ -1576,13 +1577,14 @@
     {
       "title": "The higher-page engine has no hard-coded order ceiling",
       "scope": "Every order permitted by the finite charge/length bounds of a supplied target.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "coupled_solver",
         "orthogonal_d3",
-        "discussion"
+        "discussion",
+        "su6_fifth_native_20261205"
       ],
-      "next_action": "Implement source-order bounds and an order-independent equation assembler before adding a special fifth-order source.",
+      "next_action": "Finish the L-C05 production prerequisite. Extend automatic native-kernel construction beyond next-to-maximal SU cochains where a higher bare fan can act.",
       "id": "L-D06",
       "track": "E",
       "points": 1,
@@ -1595,7 +1597,7 @@
         "L-C05"
       ],
       "receipts": [],
-      "assessment": "Local higher-order constructions and a second-correction solver exist; the general complete engine is absent."
+      "assessment": "An order-independent affine assembler retains all homogeneous columns for supplied finite native actions. A native trace recursion and independent Fierz calculation decide a six-colour order-five case. Both known positive controls replay. The prerequisite streamed-solver gate L-C05 remains partial."
     },
     {
       "title": "The first incoming order is predicted uniformly for orthogonal powers",

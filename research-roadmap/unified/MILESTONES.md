@@ -638,7 +638,7 @@ Maximum: **23 points**.
 
 **Scored prerequisites:** F-A03, L-C03, L-C04.
 
-**Assessment:** The full rational F4 predecessor is solved. The SU3 coupled rational rank is 50147 with 27492 free coefficients. Sixteen targets have a simultaneous rational chart. Two independent reductions reproduce 33 original stages at prime 1000033, including the entire first correction. Three second targets have a common rational cokernel of dimension 27.
+**Assessment:** The full rational F4 predecessor is solved. The complete SU3 coupled rational rank is 50147 with 27492 free coefficients. Two independent reductions and original-coordinate checks now reproduce 44 of 50 production stages at prime 1000033, of rank 39060.
 
 **Next calculation:** Complete the remaining original SU3 stage reductions and confirm the full particular, homogeneous chart and end-to-end construction and certificate costs for both workloads.
 
@@ -660,7 +660,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md); [f4_native_predecessor_solver_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1200f9621687b892b21b452d04d010966515fa8a/algorithms/f4_exterior_covariants_20261205/FIBRES.md); [su3_native_coefficients_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PRIME_LIFT.md); [su3_native_shared_solve_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PROJECTIONS.md); [su3_sixteen_native_extensions_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4b62d039a7ed16e30ef90d505684dbb5f6db8449/algorithms/su3_coupled_rank_20261205/WARD.md); [su3_original_native_stages_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/06d71ae5b41493024b02ad2eb66a6cf58e97f64f/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [su3_joint_quantum_cokernel_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/38fc15f973baa1b313f10a38ba6f382970590106/algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md).
+**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md); [f4_native_predecessor_solver_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1200f9621687b892b21b452d04d010966515fa8a/algorithms/f4_exterior_covariants_20261205/FIBRES.md); [su3_native_coefficients_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PRIME_LIFT.md); [su3_native_shared_solve_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PROJECTIONS.md); [su3_sixteen_native_extensions_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4b62d039a7ed16e30ef90d505684dbb5f6db8449/algorithms/su3_coupled_rank_20261205/WARD.md); [su3_original_native_stages_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/06d71ae5b41493024b02ad2eb66a6cf58e97f64f/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [su3_joint_quantum_cokernel_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/38fc15f973baa1b313f10a38ba6f382970590106/algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md); [su3_native_fortyfour_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e0c871ae47cb531ce93c91d1448b3077a0568786/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md).
 
 ### L-C06
 
@@ -1940,13 +1940,13 @@ Maximum: **20 points**.
 
 ### L-D06
 
-**The higher-page engine has no hard-coded order ceiling — 1 points — open**
+**The higher-page engine has no hard-coded order ceiling — 1 points — partial**
 
 **Scored prerequisites:** F-A03, L-C03, L-C05.
 
-**Assessment:** Local higher-order constructions and a second-correction solver exist; the general complete engine is absent.
+**Assessment:** An order-independent affine assembler retains all homogeneous columns for supplied finite native actions. A native trace recursion and independent Fierz calculation decide a six-colour order-five case. Both known positive controls replay. The prerequisite streamed-solver gate L-C05 remains partial.
 
-**Next calculation:** Implement source-order bounds and an order-independent equation assembler before adding a special fifth-order source.
+**Next calculation:** Finish the L-C05 production prerequisite. Extend automatic native-kernel construction beyond next-to-maximal SU cochains where a higher bare fan can act.
 
 #### Source test L-D06
 
@@ -1966,7 +1966,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [orthogonal_d3](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e1d184d388c588c0a5a825a19ecbca4e24427242/reviews/dot-orthogonal-d3/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [orthogonal_d3](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e1d184d388c588c0a5a825a19ecbca4e24427242/reviews/dot-orthogonal-d3/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [su6_fifth_native_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/70d3bcf9f60e05b2aeba2776a5f4a2133cc50b45/algorithms/pure_jet_orders_20261205/ORDERS.md).
 
 ### L-D09
 
