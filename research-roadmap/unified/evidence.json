@@ -982,5 +982,13 @@
     "path": "algorithms/su_full_jet_census_20261206/README.md",
     "finding": "All 13064 three-colour classes and 20796 four-colour classes survive every allowed perturbative order. The 507 chains at each rank have maxima zero, one and two in 389, 106 and 12 cases. The aggregate raw second-order rank is 29 at both ranks. The induced second differential vanishes on every charge.",
     "review": "Independent integer native and Python trace implementations reproduce the finite maps, conjugation commutation, nilpotence and parity-preserving lifts. At every total degree the full rational rank equals the diagonal classical rank sum."
+  },
+  "unitary_one_direction_current_algebra": {
+    "title": "Full native one-direction current algebra and all formal lifts on its charge faces",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/672981a178e9869aeb830d2971b65c976635d1c3/algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order",
+    "commit": "672981a178e9869aeb830d2971b65c976635d1c3",
+    "path": "algorithms/su_full_jet_census_20261206/README.md",
+    "finding": "The relative current-algebra theorem resolves all derivative orders for each dotted direction and scalar flavour at SU(3) and SU(4). The registered endpoints give 6739 and 8353 permanent classes, with zero fortuitous quotient. At both ranks the charge-chain cutoff is zero on these faces.",
+    "review": "Every generator passes native closure, reversal and translation. The 365 Cartan minors cover every nonempty cohomology sector up to relabelling, and all 785 native low-level classes pair invertibly."
   }
 }
