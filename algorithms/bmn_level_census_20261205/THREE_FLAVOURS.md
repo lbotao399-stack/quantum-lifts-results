@@ -85,6 +85,17 @@ $$
 
 The corresponding Cartan coefficient determinants are $465035$ and $328922$ modulo $1000003$. Both upper bounds are attained by proper products. For the seven singlets, the joint noncommuting minor of the incoming boundary and products has determinant $112$ modulo $251$. [$(8,5,2)$](data/middle-Sp3-8-5-2.zip) · [$(5,5,5)$](data/highest-Sp3-5-5-5.zip) · [Singlet product representatives](data/native-products-Sp3-5-5-5.json)
 
+### The completed symplectic column at $(8,5,2)$
+
+| Flavour highest weight | $2J$ | Cochain dimension minus adjacent ranks | Proper-product determinant modulo $1000003$ |
+|---|---:|---|---:|
+| $(8,5,2)$ | 4 | $26522-17541-8981=0$ | |
+| $(8,5,2)$ | 5 | $11283-8981-2274=28$ | $430502$ |
+| $(6,6,3)$ | 5 | $18614-13308-5282=24$ | $939522$ |
+| $(6,5,4)$ | 1 | $10665-1457-9205=3$ | $555113$ |
+
+The spin-five boundary minors at $(8,5,2)$ and $(6,6,3)$ have determinants $37$ and $133$ modulo $251$. The spin-two boundary at $(6,5,4)$ has determinant $140$ in the same field. The proper products attain all three positive bounds. The complete $(8,5,2)$ column has multiplicities $24,140,28$ at $2J=1,3,5$, with zero at every other spin. [$(8,5,2)$ fifth boundary](data/highest-Sp3-8-5-2.zip) · [$(8,5,2)$ middle boundaries](data/middle-Sp3-8-5-2.zip) · [$(6,6,3)$](data/highest-Sp3-6-6-3.zip) · [$(6,5,4)$](data/first-spin-Sp3-6-5-4.zip)
+
 ## Calculation
 
 For ordinary weight $(x,y,z)$, an irreducible polynomial flavour representation of highest weight $(a,b,c)$ contributes once for each integer $p$ satisfying

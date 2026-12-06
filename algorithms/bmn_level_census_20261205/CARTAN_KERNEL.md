@@ -293,6 +293,28 @@ $$
 
 On the exceptional Cartan plane the universal factors specialize to their exceptional counterparts. The restriction on the product images is surjective, with kernel dimension $9371-2428=6943$. On the quotients of the Cartan spaces by their product images the kernel dimension is $43669-(5706-2428)=40391$. These two dimensions add to the full plane kernel $47334$. [Independent coefficient check](review_symplectic_product_character.py) · [Specialization](data/cartan-plane.json)
 
+## Symplectic proper products and the native index
+
+At level 30 and spin label $2J=3$, there are $47063$ proper products across the 27 dominant ordinary flavour weights. Integer row elimination on signed-permutation orbits gives $20179$ independent rows and $26884$ dependent rows. A second elimination expands the traces on all six diagonal entries and chooses a different representative of each colour orbit. It reproduces every selected determinant and expresses every remaining row in the rational span. At ordinary weight $(5,5,5)$ the rank is $8785-5462=3323$. Restoring the multiplicities of the 136 ordinary weights gives dimension $86039$. [Product ranks and coefficient minors](data/product-character-Sp3-3.json) · [Independent integer elimination](review_symplectic_product_character.py)
+
+The product images on the symplectic and exceptional Cartans at $2J=3$ have dimensions $86039$ and $10604$. The trace-zero plane map is surjective on products because it specializes each generating trace. Its kernel on products has dimension $86039-10604=75435$. On the quotients of the full Cartan spaces by products the kernel has dimension $(133788-86039)-(12640-10604)=45713$. Their sum is the full plane kernel $121148$. [Specialization by spin](data/cartan-plane.json)
+
+The native index counts odd-spin multiplicity minus even-spin multiplicity, where spin means the integer $2J$. Subtract the dimensions of the restrictions of universal proper products at spins $1,3,5,7$. At level 30 all other Cartan product images vanish. Across all flavour weights the difference is
+
+$$
+169249-(73589+86039+9371+80)=170.
+$$
+
+| Flavour highest weight | Index minus Cartan product multiplicity | Flavour dimension |
+|---|---:|---:|
+| $(9,3,3)$ | 1 | 28 |
+| $(8,4,3)$ | 2 | 35 |
+| $(7,5,3)$ | 2 | 27 |
+| $(7,4,4)$ | 1 | 10 |
+| $(6,5,4)$ | 1 | 8 |
+
+Every other highest weight gives zero. Choosing independent native product lifts of each Cartan product basis leaves $170$ more odd-spin than even-spin classes in the quotient, since $28+2\cdot35+2\cdot27+10+8=170$. At $(9,3,3)$ the extra highest vector is already identified as a proper product with zero Cartan restriction. The index alone leaves the native representatives and cancelling pairs at open weights undetermined. For the completed exceptional census the same difference is $21926-21543=383=155+228$, and the independent native calculation identifies the two kernel dimensions at spins three and five. [All 27 highest weights in both groups](data/product-index.json) · [Index and character checks](product_index.py)
+
 ## Reproduction
 
 Use the production checkout and prime-251 library from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). The first command reconstructs the charge column, all native minors and the product certificates. The second computes the integral relation from the regenerated products.
@@ -304,6 +326,10 @@ python -B symplectic_first_spin.py --repository "$production" --verify data/firs
 python -B symplectic_product_character.py --repository "$production" --spin 5 --out "$scratch/Sp3-products-5.json"
 cmp "$scratch/Sp3-products-5.json" data/product-character-Sp3-5.json
 python -B review_symplectic_product_character.py --repository "$production" data/product-character-Sp3-5.json
+python -B symplectic_product_character.py --repository "$production" --spin 3 --out "$scratch/Sp3-products-3.json"
+cmp "$scratch/Sp3-products-3.json" data/product-character-Sp3-3.json
+python -B review_symplectic_product_character.py --repository "$production" data/product-character-Sp3-3.json
+python -B product_index.py --repository "$production" --verify data/product-index.json
 python -B cartan_plane.py --repository "$production" --verify data/cartan-plane.json
 python -B flavour_spectrum.py --repository "$production" --group G2 --verify data/flavour-spectrum-G2.json
 python -B restriction_spectrum.py --repository "$production" --group G2 --all-spins --verify data/restriction-G2.json

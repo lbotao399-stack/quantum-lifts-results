@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete level-30 Cartan product index
+
+At $Sp(3)$ spin label three the universal proper products have Cartan rank $86039$. Across all spins their rank is $169079$, leaving index difference $170$ at five highest weights. Four new native cohomology multiplicities complete the $(8,5,2)$ column and bring the symplectic census to 146 of 171 nonempty blocks. [Index and weight decomposition](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#symplectic-proper-products-and-the-native-index) · [Native ranks and products](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-completed-symplectic-column-at-852)
+
 ## 2026-12-06 — Symplectic spin-five product character
 
 At level 30, the universal proper products span a $9371$-dimensional subspace on the symplectic Cartan at $2J=5$. Restriction to the exceptional plane has kernel dimension $9371-2428=6943$ on this subspace. Native differential and product minors also give cohomology multiplicities $140$ at $(8,5,2)$, $2J=3$, and $7$ at $(5,5,5)$, $2J=5$. The symplectic census covers 142 of 171 nonempty blocks. [Product character](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#symplectic-proper-products-at-spin-five) · [Native cohomology](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md)
