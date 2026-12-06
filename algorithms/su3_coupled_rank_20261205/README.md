@@ -6,7 +6,7 @@ $$
 Q_0y=-Q_1O_0,\qquad Q_0z=-Q_2O_0-Q_1y.
 $$
 
-Every rational solution of the first equation extends to the second. The affine dimension of the joint solution space over $\mathbb Q$ is $27492$. The first correction has $10308$ free coordinates, and each fixed first correction has $17184$ free second coordinates. [Source and normalization](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_j30_classical_ranks/compare_dot_input.py)
+Every rational solution of the first equation extends to the second. The affine dimension of the joint solution space over $\mathbb Q$ is $27492$. The first correction has $10308$ free coordinates, and each fixed first correction has $17184$ free second coordinates. Of the three independent native source components, only their original relative coefficients admit a solution up to an overall scalar. [Source and normalization](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_j30_classical_ranks/compare_dot_input.py) · [Three-source rank calculation](SOURCES.md)
 
 ## The two classical maps
 

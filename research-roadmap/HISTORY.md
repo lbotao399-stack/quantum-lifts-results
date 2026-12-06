@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Compatibility of all three direct SU3 source components
+
+The three profile-supported source columns increase the rational rank of the complete R-007 system from 50147 to 50149. Their original sum spans the whole intersection of their span with the image. The direct second-order term fails classical closure on a specified integral colour assignment for every choice of first-correction gauge. All 100307 original right-hand-side coordinates have bounded integer reconstruction, and all 50 original digests agree. The full numerical elimination required by L-C05 remains open at 58/100. [Exact calculation](../algorithms/su3_coupled_rank_20261205/SOURCES.md)
+
 ## 2026-12-05 — The original SU3 rational correction at three primes
 
 The same rational particular reduces to all three archived prime vectors. Its first correction has exactly 28018 nonzero, pairwise distinct coefficients. A joint solve with twelve native targets has rational rank 2037. Independent original-coordinate tests cover 49 matrices, 2501 rational residuals, three primes and three digits at prime 1000033. The full L-C05 production elimination remains open at 58/100. [Prime-local proof](../algorithms/su3_coupled_rank_20261205/PRIME_LIFT.md) · [Native joint solve](../algorithms/su3_coupled_rank_20261205/PROJECTIONS.md)
