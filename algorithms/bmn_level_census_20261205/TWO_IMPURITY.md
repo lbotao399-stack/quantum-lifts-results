@@ -47,3 +47,25 @@ python -B two_impurity.py --group G2 --out "$scratch/python-G2"
 cmp "$scratch/reference-G2/answer.json" "$scratch/native-G2/answer.json"
 cmp "$scratch/python-G2/certificate.json" "$scratch/native-G2/certificate.json"
 ~~~
+
+## Five paired trials
+
+The frozen solver revision is `ae346eb4a24fba9eb35ad193c67580d78b3f87b7`. Each charge calculation ran in a fresh process. The CPU columns give medians of five user-plus-system times in microseconds. The memory columns give the smallest reference peak and the largest native peak in bytes.
+
+| Group | Comparison | Reference CPU | Native CPU | Reference memory | Native memory |
+|---|---|---:|---:|---:|---:|
+| $G_2$ | Native trace reference | 251755 | 3993 | 63520768 | 2359296 |
+| $Sp(3)$ | Native trace reference | 274232 | 6074 | 70664192 | 2703360 |
+| $G_2$ | Python/FLINT control | 74716 | 4079 | 30457856 | 2310144 |
+| $Sp(3)$ | Python/FLINT control | 103512 | 6010 | 30523392 | 2686976 |
+
+Each native run constructs its colour basis and its characters, evaluates the boundary and product matrices, selects full minors, reevaluates the selected coefficients by literal multiplication and writes both output files. Stage totals include the residual process time for startup, assembly and exit. The independent replay recomputes the published cycle characters and multitrace variations, the rational colour basis and integer Cartan coefficients, and compares both complete certificate encodings with the archive. All 24 charge columns and all 40 timed outputs passed. [Raw paired receipts](data/two-impurity-trials.json) · [All answers and minors](data/two-impurity-certificates.zip) · [Independent replay](review_two_impurity.py)
+
+~~~sh
+python -B two_impurity_trials.py --repository "$production" --libraries "$scratch/lib" \
+    --binary "$scratch/two_impurity_native" --out "$scratch/pairs" \
+    --source-pin ae346eb4a24fba9eb35ad193c67580d78b3f87b7
+python -B review_two_impurity.py --repository "$production" --libraries "$scratch/lib" \
+    --out "$scratch/review.json"
+cmp "$scratch/review.json" data/two-impurity-review.json
+~~~
