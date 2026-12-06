@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete unitary finite-colour cochain characters
+
+At all 293952 registered native charge, length and parity blocks, a second calculation reproduces the finite-colour character, stable character and identity dimension. The empty cochain counts are $77010$ for three colours and $54781$ for four. In nonempty spaces, the outgoing identity test excludes fortuity in $17806$ and $18518$ blocks respectively. [Exact tables and independent checks](../algorithms/su_full_jet_census_20261206/README.md#exact-cochain-and-finite-colour-identity-dimensions)
+
 ## 2026-12-06 — Unitary full-jet census and one-flavour cohomology
 
 The frozen $SU(3)$ and $SU(4)$ domains contain $172270$ and $121682$ charge, length and parity blocks, including empty spaces. The one-flavour calculations resolve $2224$ and $1948$ blocks. Their cohomologies have dimensions $469$ and $883$. Proper products and holomorphic translations intersect in dimensions $108$ and $180$. [Block lists and exact calculation](../algorithms/su_full_jet_census_20261206/README.md)

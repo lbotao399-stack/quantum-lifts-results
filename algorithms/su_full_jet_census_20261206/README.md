@@ -8,6 +8,39 @@ The manifest fixes the calculation before the cohomology calculation on this dom
 python3 -B frontier.py --verify data
 ~~~
 
+## Exact cochain and finite-colour identity dimensions
+
+| Group | All native blocks | Empty | Nonempty | Blocks with finite-colour identities | Finite cochain dimension | Identity dimension |
+|---|---:|---:|---:|---:|---:|---:|
+| $SU(3)$ | 172270 | 77010 | 95260 | 86525 | 1831486776 | 14036231161 |
+| $SU(4)$ | 121682 | 54781 | 66901 | 52664 | 1637572463 | 1370805391 |
+
+Each row of the two tables gives the stable trace dimension, the dimension at finite colour and their difference at the specified native charge, length and charge-conjugation parity. [Three colours](data/su3-cochains.csv.gz) · [Four colours](data/su4-cochains.csv.gz) · [Expanded file hashes](data/cochains.json)
+
+At length $Y$, let $\sigma$ permute the adjoint factors. First retain the scalar endomorphism in each defining-matrix slot. Schur–Weyl decomposition identifies the invariant endomorphisms with one matrix algebra for each partition $\lambda$ of $Y$ with at most $N$ rows. On this algebra $\sigma$ acts by conjugation in its real orthogonal representation. Writing $\chi_\lambda$ for its character, the ordinary trace on the matrix algebra is $\chi_\lambda(\sigma)^2$. Composing with transpose sends a matrix $B$ to $\rho_\lambda(\sigma)B^{\mathsf T}\rho_\lambda(\sigma)^{\mathsf T}$. Its trace on matrix units is $\operatorname{Tr}(\rho_\lambda(\sigma)^2)=\chi_\lambda(\sigma^2)$. Sum each trace over the stated partitions. At $N\ge Y$ every partition contributes.
+
+To remove the scalar endomorphisms, retain a subset of the permutation cycles and multiply by $(-1)$ for each removed cycle. Native charge conjugation negates the transpose on every traceless slot, supplying $(-1)^Y$ to the transpose trace. The two conjugation multiplicities are half the sum and half the difference of the resulting ordinary and twisted characters after the graded permutation average. Trace contractions span the finite invariant space by polarization in the defining and dual indices. Its dimension subtracted from the stable dimension therefore counts all finite-colour identities, also at fixed conjugation parity. [Finite-colour spanning argument](../charge_fibre_discovery_20261205/README.md#finite-colour-relations)
+
+For a cycle of length $k$, the sign of a fermionic letter is $\epsilon=(-1)^{k-1}$. The two commuting Taylor variables are $z_+,z_-$, and $t_1,t_2,t_3$ record the three theta degrees. A letter with an even number of theta indices is fermionic. Summing all allowed letters in this cycle gives
+
+$$
+\epsilon\left(
+\frac{(1+\epsilon t_1^k)(1+\epsilon t_2^k)(1+\epsilon t_3^k)}
+{(1-z_+^k)(1-z_-^k)}-1\right).
+$$
+
+The subtracted constant removes the undifferentiated ghost. Multiply these factors over cycles, extract the native charge, and average over the permutations. The constructor uses integer polynomial shifts and symmetric-group character recursion. The checker extracts characters from the alternant, computes the stable twisted trace by counting square roots of the permutation $\sigma^2$, and expands the five single-variable series separately. All $172270+121682=293952$ rows agree. Reversing the literal traces and reducing in their archived polynomial bases independently gives both parities on 36 three-colour and 18 four-colour blocks. [Constructor](cochain_dimensions.py) · [Independent checker](review_cochain_dimensions.py) · [Review receipt](data/cochains-review.json)
+
+The classical differential increases length by one and preserves the native charge and conjugation parity. At 366 nonempty three-colour blocks and 339 four-colour blocks both adjacent cochain spaces vanish. Their exact cohomology dimensions sum to 930 and 1806 respectively. If finite-colour and stable cochains have equal dimension at outgoing length $Y+1$, the derivative of a lift of any finite-colour cycle belongs to the zero identity space. The lifted trace is therefore closed at stable rank. This excludes fortuity in 17806 nonempty three-colour blocks and 18518 nonempty four-colour blocks. [Bounds by level](data/character-bounds.json) · [Adjacent-space calculation](character_bounds.py)
+
+With the pinned native source as `production`, the full checks are
+
+~~~sh
+python -B cochain_dimensions.py --repository "$production" --verify data
+python -B review_cochain_dimensions.py --repository "$production" --verify data/cochains-review.json
+python -B character_bounds.py --verify data/character-bounds.json
+~~~
+
 ## One flavour and at most one dotted jet
 
 Take each of the three scalar flavours and both dotted directions. The table counts ordinary native blocks and all their classes. A proper product has at least two positive-degree factors. Translations are the images of the two holomorphic derivatives from the preceding native degrees. The last column is the positive-degree quotient by their sum. [Rational bases and identities](data/scalar-axes.json) · [Independent minors and dimensions](data/scalar-axes-review.json)
