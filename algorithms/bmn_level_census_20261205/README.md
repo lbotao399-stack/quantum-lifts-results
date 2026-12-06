@@ -10,7 +10,9 @@ The complete two-flavour classical cohomology consists of proper products. Its f
 | $Sp(3)$, $2J=3$ | 0 | 0 | 0 | 1 | 3 | 2 | 3 | 1 |
 | $G_2$, $2J=1$ | 0 | 5 | 4 | 3 | 3 | 2 | 1 | 1 |
 
-The [three-flavour calculation](THREE_FLAVOURS.md) additionally determines the complete cohomology of five symplectic and seven exceptional highest weights.
+The [three-flavour calculation](THREE_FLAVOURS.md) additionally determines the complete cohomology of five symplectic and nine exceptional highest weights.
+
+Every class at $2J=0,8,9$ vanishes in both groups. With the earlier exceptional singlet included once, 109 of 170 nonempty exceptional blocks and 78 of 171 symplectic blocks are now solved. [Scalar primitives and both top differentials](BALANCED.md) · [Every solved and open block](data/level-coverage.json)
 
 ## Cochains
 

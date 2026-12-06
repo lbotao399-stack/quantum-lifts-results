@@ -11,6 +11,8 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(10,4,1)$ | $(53,72,0)$ | $(5,10,0)$ |
 | $(10,3,2)$ | open | $(0,21,3)$ |
 | $(9,5,1)$ | open | $(3,6,0)$ |
+| $(8,6,1)$ | open | $(2,4,0)$ |
+| $(7,7,1)$ | open | $(1,2,0)$ |
 
 ## Calculation
 
@@ -42,11 +44,11 @@ $$
 286-283=3 .
 $$
 
-Multiplication by the three-flavour Weyl denominator recovers the highest weights in the table. The proper-product subspace is invariant under flavour rotation, and the alternation uses only complete ordinary weights. Including the earlier two-flavour results, this calculation covers 54 of 171 nonempty symplectic blocks and 67 of 170 exceptional blocks. The earlier exceptional singlet is recorded separately in the [native calculation](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/bmn_rank_certificates_20261117). [Charge inventory](three_flavour_inventory.py)
+Multiplication by the three-flavour Weyl denominator recovers the highest weights in the table. The proper-product subspace is invariant under flavour rotation, and the alternation uses only complete ordinary weights. Including the earlier two-flavour results, this calculation covers 54 of 171 nonempty symplectic blocks and 83 of 170 exceptional blocks. The earlier exceptional singlet is recorded separately in the [native calculation](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/bmn_rank_certificates_20261117). [Charge inventory](three_flavour_inventory.py)
 
 ## Reproduction
 
-Set the native checkout and compile the two libraries as in [the two-flavour reproduction](README.md#reproduction). Each archive contains the ordinary-weight source words, graded evaluation specifications, full-rectangle hashes, named proper products, nonzero minor determinants and the independent review. The reviewer expands the commutators symbolically before matrix multiplication, checks $Q_0^2$ on every selected source, and evaluates the Cartan products by antisymmetrizing their ordered odd coordinates. It reproduces 51214361 symplectic and 33820945 exceptional boundary entries. [Symplectic certificates](data/three-Sp3.zip) · [Exceptional certificates](data/three-G2.zip)
+Set the native checkout and compile the two libraries as in [the two-flavour reproduction](README.md#reproduction). Each archive contains the ordinary-weight source words, graded evaluation specifications, full-rectangle hashes, named proper products, nonzero minor determinants and the independent review. The reviewer expands the commutators symbolically before matrix multiplication, checks $Q_0^2$ on every selected source, and evaluates the Cartan products by antisymmetrizing their ordered odd coordinates. It reproduces 51214361 symplectic and 132835351 exceptional boundary entries. [Symplectic certificates](data/three-Sp3.zip) · [Exceptional certificates](data/three-G2.zip)
 
 ~~~sh
 for g in Sp3 G2

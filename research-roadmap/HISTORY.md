@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — All scalar and upper-spin flavour sectors at level 30
+
+The complete scalar row and both highest spin rows vanish for both groups. An explicit primitive works at every symplectic rank for odd scalar degree. At the exceptional balanced weight, 7879 native primitives span all scalar cochains. Independent evaluations check 62141673 scalar entries. Two further complete exceptional flavour columns have zero primitive quotients. The coverage inventory now resolves 109 of 170 exceptional and 78 of 171 symplectic nonempty blocks, with overlapping certificates counted once. [Proof and computational witnesses](../algorithms/bmn_level_census_20261205/BALANCED.md)
+
 ## 2026-12-05 — Twelve level-30 three-flavour highest weights
 
 Five complete symplectic and seven complete exceptional columns contain only universal proper products. The independent computation reproduces 85035306 entries across the native boundary evaluations. [Cohomology and computational certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md)
