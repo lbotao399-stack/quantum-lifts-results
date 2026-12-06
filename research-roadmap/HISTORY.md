@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Symplectic level-30 spin-two cohomology at (7,5,3)
+
+The two adjacent boundary ranks exhaust the $43491$ cochains in this flavour block. The symplectic census now resolves 165 of 171 nonempty blocks. [Exact minors and independent reconstruction](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-spin-two-block-at-753)
+
 ## 2026-12-06 — Cartan injectivity in all Taylor degrees through eight
 
 Cartan-injective native charges detect all 67 allowed diagrams. This proves perturbative survival of all 193173 classes in that domain, including 93326 above physical level 18. Every allowed arrow through level 19 lands inside the injective region. [Exact weight tests and page bounds](../algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-through-taylor-degree-eight)

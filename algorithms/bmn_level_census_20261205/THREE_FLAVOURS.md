@@ -19,7 +19,7 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(7,7,1)$ | $(10,17,0,0)$ | $(1,2,0,0)$ |
 | $(7,6,2)$ | $(13,82,18,0)$ | $(0,7,5,0)$ |
 | $(7,5,3)$ | open | $(0,3,17,1)$ |
-| $(7,4,4)$ | open | $(0,2,10,1)$ |
+| $(7,4,4)$ | $(3,52,31,1)$ | $(0,2,10,1)$ |
 | $(6,6,3)$ | $(3,40,24,0)$ | $(0,2,9,0)$ |
 | $(6,5,4)$ | open | $(0,0,14,1)$ |
 | $(5,5,5)$ | $(1,4,7,0)$ | $(0,0,4,0)$ |
@@ -170,6 +170,16 @@ $$
 $$
 
 The three boundary minors have determinants $225,117,31$ modulo $251$. The literal spin-four reconstruction checks all $22441\cdot22697=509343377$ entries of the evaluation frame. Adjoining 52 closed proper products to the complete incoming boundary gives determinant $152$ modulo $251$. Their Cartan restriction has rank $51$, certified by determinant $78571$ modulo $1000003$ and an integral relation across all $13119$ coefficient columns. Replacing one native product by that relation gives determinant $83$ modulo $251$. The spin-three Cartan kernel is one copy of the $(7,4,4)$ flavour representation, of dimension $4\cdot1\cdot5/2=10$. The complete column has multiplicities $3,52,31,1$ at $2J=1,3,5,7$ and zero at every other spin. [Spin-three and spin-four certificates](data/middle-Sp3-7-4-4.zip) · [Spin-five boundary and products](data/highest-Sp3-7-4-4.zip)
+
+### The symplectic spin-two block at (7,5,3)
+
+At flavour highest weight $(7,5,3)$ the outgoing and incoming classical differentials have minors of orders $13433$ and $30058$, with determinants $72$ and $37$ modulo $251$. Nilpotence bounds the sum of their rational ranks by the cochain dimension. The two minors attain that bound, so both ranks are exact and the spin-two cohomology vanishes.
+
+$$
+43491-13433-30058=0.
+$$
+
+The incoming calculation expands $30058$ highest-weight sources, checks $60116$ flavour-root equations and reconstructs all $30058\cdot30106=904926148$ entries in the evaluation matrix. [Outgoing differential](data/first-spin-Sp3-7-5-3.zip) · [Incoming differential](data/middle-Sp3-7-5-3.zip)
 
 ## Calculation
 
