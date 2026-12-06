@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — The 45th original three-colour stage
+
+Second target 19 raises the joint rank from 39060 to 40549 at prime 1000033. Both independent reductions recover the same original chart. Direct evaluation gives 270596 zero solution residuals. [Complete stage receipts](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
+
 ## 2026-12-05 — Fourth- and fifth-order native trace actions
 
 At three colours all 456 and 1047 coordinates of the respective $Q^2$ identities vanish on the tested words. Omitting the highest-order action leaves 217 and 367 nonzero coordinates. Independent matrix-unit contractions also verify the actions on the polarized fourth trace identity at three and four colours. The induced positive fourth differential remains open. [Native calculation and receipts](../algorithms/pure_jet_orders_20261205/FANS.md)

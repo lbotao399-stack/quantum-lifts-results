@@ -1,6 +1,6 @@
 # Original SU(3) correction coefficients at level 30
 
-For the R-007 representative $O_0$, the corrections $y,z$ obey $Q_0y=-Q_1O_0$ and $Q_1y+Q_0z=-Q_2O_0$. The following computations use the original trace basis and evaluation coordinates over the field with 1000033 elements. Both reductions reproduce every archived row and column digest through the first 44 production stages. [Original source, frame and elimination inputs](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_independent_prime_20261118)
+For the R-007 representative $O_0$, the corrections $y,z$ obey $Q_0y=-Q_1O_0$ and $Q_1y+Q_0z=-Q_2O_0$. The following computations use the original trace basis and evaluation coordinates over the field with 1000033 elements. Both reductions reproduce every archived row and column digest through the first 45 production stages. [Original source, frame and elimination inputs](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_independent_prime_20261118)
 
 | Equations solved jointly | Variables | Rank | Free coefficients | Original evaluations | Native minor modulo 1000033 |
 |---|---:|---:|---:|---:|---:|
@@ -8,6 +8,9 @@ For the R-007 representative $O_0$, the corrections $y,z$ obey $Q_0y=-Q_1O_0$ an
 | All first targets and the first 20 second targets | 77639 | 25811 | 51828 | 44953 | 520537 |
 | All first targets and the first 27 second targets | 77639 | 33412 | 44227 | 54626 | 167148 |
 | All first targets and the first 31 second targets | 77639 | 39060 | 38579 | 63359 | 172396 |
+| All first targets and the first 32 second targets | 77639 | 40549 | 37090 | 67649 | 471941 |
+
+Second target 19 adds 1489 independent equations. Direct substitution checks 311 original matrices with 796046111 entries and gives $4\cdot67649=270596$ zero residuals. Each of the 45 normalized charts agrees entrywise in both reductions. [Original rows](data/native-stages/direct-45.json) · [Requested pivots](data/native-stages/recovered-45.json.gz) · [Pivots discovered from the matrices](data/native-stages/discovered-45.json.gz)
 
 The next four original second targets, in order, add ranks $1977,1864,1384,423$. Both reductions agree through stage 44. Direct substitution into 297 original blocks with 672236711 entries gives 253436 zero affine and homogeneous residuals. [Original-coordinate check](data/native-stages/direct-44.json) · [Recovered chart](data/native-stages/recovered-44.json.gz) · [Independent pivot discovery](data/native-stages/discovered-44.json.gz)
 
