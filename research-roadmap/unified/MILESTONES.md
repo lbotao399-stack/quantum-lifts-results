@@ -1123,9 +1123,9 @@ Maximum: **17 points**.
 
 **Scored prerequisites:** F-A05, F-C01, F-C03, L-C08.
 
-**Assessment:** All 594 level-30 highest-weight/spin positions have exact unsigned characters. The sixteen two-flavour columns have zero primitive quotient, with every class a universal proper product. The earlier complete G2 singlet remains independently available.
+**Assessment:** All 594 level-30 highest-weight/spin positions have exact unsigned characters. Complete certificates resolve 122 of 170 nonempty exceptional blocks and 99 of 171 symplectic blocks, with overlaps counted once. Every resolved class is a proper product. The primitive and fortuitous quotients on the remaining blocks are open.
 
-**Next calculation:** Determine the three-flavour classical images and proper-product quotients across the remaining nonempty blocks in the published level census.
+**Next calculation:** Compute the remaining three-flavour native differentials and test the full proper-product span on noncommuting fields wherever Cartan restriction leaves a signed residual.
 
 #### Source test L-B07
 
@@ -1145,7 +1145,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [bmn_level30_two_flavours_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1a1622607ef16393f8ae8a42e6a8798845bfaddf/algorithms/bmn_level_census_20261205/README.md).
+**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [bmn_level30_two_flavours_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1a1622607ef16393f8ae8a42e6a8798845bfaddf/algorithms/bmn_level_census_20261205/README.md); [bmn_level30_scalar_and_high_spin](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b2526dbc015be9bb4a2a0a31aef4ff1873c6a328/algorithms/bmn_level_census_20261205/BALANCED.md); [bmn_level30_spin_seven](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f76cbebe06c8a1758c7b96a9ca685fdbbe219f07/algorithms/bmn_level_census_20261205/SPIN_SEVEN.md); [bmn_level30_three_flavour_columns](https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c3e3aa57d30e880606c7640839ed00c386b891c/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md).
 
 ### L-B08
 

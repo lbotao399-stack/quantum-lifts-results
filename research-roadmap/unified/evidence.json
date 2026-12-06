@@ -726,5 +726,29 @@
     "path": "algorithms/f4_complete_source_20261124/D04_STATUS.md",
     "finding": "The five-scalar bracket quotient has dimension 11850852. The rational mixed ranks 1,8,10,38 leave at most 3547 homogeneous coefficients after accounting for multiplicities.",
     "review": "Young projection and weight counts agree. A dual-coordinate reconstruction checks 292992 mixed entries and the exact kernels saturate the certified minors."
+  },
+  "bmn_level30_scalar_and_high_spin": {
+    "title": "Complete scalar and top-spin vanishing in both level-30 flavour censuses",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b2526dbc015be9bb4a2a0a31aef4ff1873c6a328/algorithms/bmn_level_census_20261205/BALANCED.md",
+    "commit": "b2526dbc015be9bb4a2a0a31aef4ff1873c6a328",
+    "path": "algorithms/bmn_level_census_20261205/BALANCED.md",
+    "finding": "Every flavour sector at spin labels zero, eight and nine has zero classical cohomology.",
+    "review": "The exceptional scalar minor has order 7879. Independent native substitutions check 62141673 entries, alongside explicit symplectic primitives and both top maps."
+  },
+  "bmn_level30_spin_seven": {
+    "title": "Complete level-30 spin-seven product cohomology",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f76cbebe06c8a1758c7b96a9ca685fdbbe219f07/algorithms/bmn_level_census_20261205/SPIN_SEVEN.md",
+    "commit": "f76cbebe06c8a1758c7b96a9ca685fdbbe219f07",
+    "path": "algorithms/bmn_level_census_20261205/SPIN_SEVEN.md",
+    "finding": "Each group has 80 classes in four flavour irreducibles, all products of one v2 and three w2 gravitons.",
+    "review": "Independent symbolic variation verifies the native outgoing minors of orders 6707 and 14858. Cartan product minors and the degree-15 flavour character determine all 27 highest weights."
+  },
+  "bmn_level30_three_flavour_columns": {
+    "title": "Seventeen complete three-flavour level-30 columns",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c3e3aa57d30e880606c7640839ed00c386b891c/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
+    "commit": "9c3e3aa57d30e880606c7640839ed00c386b891c",
+    "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
+    "finding": "Seven symplectic and ten exceptional three-flavour highest weights have zero primitive and fortuitous quotients at every spin.",
+    "review": "The last three columns alone have 618906183 independently reproduced joint boundary coordinates. The reconstructed flavour characters recover all three ordinary cohomology columns."
   }
 }
