@@ -902,5 +902,13 @@
     "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
     "finding": "The singlet has cohomology dimensions 1, 4 and 7 at twice-spins 1, 3 and 5. Every other spin vanishes. The spin-one multiplicity at highest weight (8,4,3) is 13.",
     "review": "Literal noncommuting boundary evaluations and integral Cartan coefficient minors reproduce 11829-4639-7186=4, 13411-7186-6225=0 and 12296-1894-10389=13. Each positive multiplicity is attained by proper products."
+  },
+  "level30_native_specialization_spins_one_seven": {
+    "title": "Native symplectic-to-exceptional product maps at spins one and seven",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b44e96347e2c203258f2684dff0524dc0f63206/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "commit": "7b44e96347e2c203258f2684dff0524dc0f63206",
+    "path": "algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "finding": "The complete symplectic spin-one dimension is 73589. Specializing its universal products to the exceptional trace-zero Cartan plane has rank 8431 and kernel dimension 65158. At spin seven specialization is an isomorphism on 80 classes.",
+    "review": "At every one of the 27 highest weights, the rational coefficient matrices reproduce all target monomials. Independent exact evaluations on twelve integer assignments verify all 560 source rows and the primitive integer kernel vectors. The five new cohomology blocks have matching native and proper-product bounds."
   }
 }
