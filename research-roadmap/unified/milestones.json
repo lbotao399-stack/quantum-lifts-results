@@ -1073,7 +1073,8 @@
         "level30_cartan_plane_specialization",
         "sp3_level30_four_boundary_blocks",
         "sp3_level30_spin_five_cartan_character",
-        "sp3_level30_complete_cartan_product_index"
+        "sp3_level30_complete_cartan_product_index",
+        "sp3_level30_complete_flavour_singlet"
       ],
       "next_action": "Compute the remaining symplectic boundary ranks at spin labels one through five and test proper products against the complete incoming images.",
       "id": "L-B07",
@@ -1089,7 +1090,7 @@
         "L-C08"
       ],
       "receipts": [],
-      "assessment": "All 170 nonempty exceptional blocks and 146 of 171 nonempty symplectic blocks have exact level-30 cohomology and proper-product certificates. The complete exceptional Cartan kernel has dimension 383. The full symplectic Cartan product image has dimension 169079, with a signed difference of 170 from the native index at five flavour highest weights. The remaining 25 symplectic blocks keep the two-family test open. All resolved primitive and fortuitous quotients vanish."
+      "assessment": "All 170 exceptional blocks and 149 of 171 nonempty symplectic blocks at level 30 have exact classical cohomology and proper-product certificates. The symplectic flavour singlet is complete, with multiplicities 1, 4 and 7 at spin labels 1, 3 and 5. The remaining 22 symplectic blocks enter the two-family test. All resolved fortuitous and primitive quotients vanish."
     },
     {
       "title": "Autonomous discovery finds a new independent generator family",

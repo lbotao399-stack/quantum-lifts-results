@@ -894,5 +894,13 @@
     "path": "algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
     "finding": "The four nonzero symplectic Cartan product images have dimensions 73589, 86039, 9371 and 80. Their total dimension 169079 leaves index difference 170, supported at five flavour highest weights. The (8,5,2) column is complete with nonzero multiplicities 24, 140 and 28. All four newly resolved native blocks are spanned by proper products.",
     "review": "A second integer elimination and a coefficient determinant at every dominant ordinary weight reproduce the spin-three character. Weyl alternation and interlacing agree on all 136 weights. The resulting index agrees with the independently archived length index in all 27 columns for both groups. Independent native boundary and product checks give 0, 28, 24 and 3 in the four new blocks."
+  },
+  "sp3_level30_complete_flavour_singlet": {
+    "title": "Complete symplectic level-30 flavour singlet",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/df38cb4f2bb41f7ff23277573d18903520a6b21b/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
+    "commit": "df38cb4f2bb41f7ff23277573d18903520a6b21b",
+    "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
+    "finding": "The singlet has cohomology dimensions 1, 4 and 7 at twice-spins 1, 3 and 5. Every other spin vanishes. The spin-one multiplicity at highest weight (8,4,3) is 13.",
+    "review": "Literal noncommuting boundary evaluations and integral Cartan coefficient minors reproduce 11829-4639-7186=4, 13411-7186-6225=0 and 12296-1894-10389=13. Each positive multiplicity is attained by proper products."
   }
 }
