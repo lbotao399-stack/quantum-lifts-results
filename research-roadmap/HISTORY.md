@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Full perturbative survival through level 16 at three and four colours
+
+The coupled native equations have parity-preserving corrections for every one of the $13064+20796=33860$ classical basis vectors. The raw second-order rank sums are $29$ at both ranks. All induced first- and second-order ranks vanish. [Explicit lifts and separate trace replay](../algorithms/su_full_jet_census_20261206/README.md#perturbative-fate-through-level-16)
+
 ## 2026-12-06 — Complete symplectic (7,4,4) column
 
 At spin labels three and four the cohomology multiplicities are $52$ and $0$. All 52 classes are proper products, with Cartan rank $51$. The two-family level-30 census resolves $170+164=334$ of 341 nonempty blocks. [Adjacent ranks and integral Cartan relation](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-column-at-744)

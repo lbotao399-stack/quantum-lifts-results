@@ -114,3 +114,31 @@ do
   cmp "$scratch/su$n-review.json" "data/su$n-through16-review.json"
 done
 ~~~
+
+## Perturbative fate through level 16
+
+For native degrees $(a,b,i,j,k)$, the physical level is $3(a+b)+2(i+j+k)$. Across the complete charge chain, the largest possible order is $\min(a,b)+\min(i,j,k)$. Six times this bound is at most the physical level. Through level 16 the 507 chains per group therefore require orders zero, one or two. The respective numbers of chains are $389,106,12$. All finite-colour identities and both conjugation parities enter. [Pinned quantum action and degree shifts](../charge_fibre_discovery_20261205/README.md#corrections-and-boundaries)
+
+| Group | Classical dimension | Sum of raw $Q_1$ ranks | Sum of raw $Q_2$ ranks | Chosen nonzero first corrections | Chosen nonzero second corrections | Permanent dimension |
+|---|---:|---:|---:|---:|---:|---:|
+| $SU(3)$ | 13064 | 9716 | 29 | 4727 | 465 | 13064 |
+| $SU(4)$ | 20796 | 13912 | 29 | 7072 | 833 | 20796 |
+
+For every displayed classical representative $X_0$, the certificate gives the allowed corrections $X_1,X_2$ of the same conjugation parity. At each existing grade they solve
+
+$$
+Q_0 X_0=0,\qquad Q_0 X_1=-Q_1 X_0,\qquad Q_0 X_2=-Q_2 X_0-Q_1 X_1.
+$$
+
+Every classical basis vector at every grade thus extends to a total cycle. To recover the full freedom, take the leading coefficient of any total cycle, subtract the lifts of its classical class and the total differential of a primitive of the remaining classical boundary, and repeat at the next grade. The finite grade interval exhausts this procedure. Both induced differentials have rank zero. [Three-colour matrices and lifts](data/su3-quantum-through16.zip) · [Four-colour matrices and lifts](data/su4-quantum-through16.zip)
+
+Native integer contractions and a separate pairwise and triple trace implementation agree on the finite maps. Both check descent from every stable trace, commutation with conjugation and nilpotence in the complete finite spaces. The trace calculation also constructs the total differential at each degree. Its rational rank equals the sum of the diagonal classical ranks at that degree. This independently excludes any lost pair of classes. [Calculation and trace replay](filtered_levels.py) · [Verified dimensions and archive hashes](data/quantum-through16-review.json)
+
+~~~sh
+for n in 3 4
+do
+  python -B filtered_levels.py --repository "$production" --classical "data/su$n-through16.zip" --colours "$n" --through 16 --implementation native --out "$scratch/su$n-quantum.zip"
+  cmp "$scratch/su$n-quantum.zip" "data/su$n-quantum-through16.zip"
+  python -B filtered_levels.py --repository "$production" --classical "data/su$n-through16.zip" --colours "$n" --through 16 --implementation trace --verify "data/su$n-quantum-through16.zip"
+done
+~~~
