@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Six-colour fifth-page glueball decision
+
+All five allowed incoming ranks of the fifth glueball power vanish. Finite-colour Cartan restriction determines all maximal-length targets along the chain. Independent character calculations agree on 374 letter contents, and two integral charts recover each of the 472 free terminal corrections. The general higher-page engine and streamed-solver gate remain open. [Proof, fifth-page source and native matrix](../algorithms/pure_jet_orders_20261205/README.md)
+
 ## 2026-12-05 — Candidate-free quantum corrections at three and four colours
 
 The two registered charge blocks have 35 and six permanent classes in their requested grades. Independent character counts, trace operations and rational kernel and boundary checks reproduce every page. Each run resumes from a deliberate interruption. L-C08 awaits its L-C05 prerequisite. [Complete calculation and replay](../algorithms/charge_fibre_discovery_20261205/README.md)
