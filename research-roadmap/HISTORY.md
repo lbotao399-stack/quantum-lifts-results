@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Candidate-free quantum corrections at three and four colours
+
+The two registered charge blocks have 35 and six permanent classes in their requested grades. Independent character counts, trace operations and rational kernel and boundary checks reproduce every page. Each run resumes from a deliberate interruption. L-C08 awaits its L-C05 prerequisite. [Complete calculation and replay](../algorithms/charge_fibre_discovery_20261205/README.md)
+
 ## 2026-12-05 — Exact stages of the SU3 source constraints
 
 The first source ratio is forced at stage 13 and the second at stage 41. An explicit rational primitive with 866 nonzero coordinates accommodates independent rescaling of the second source through stage 40. A nonzero Ward evaluation on the next target proves the threshold. [Proof and original evaluation frames](../algorithms/su3_coupled_rank_20261205/SOURCES.md#the-first-stage-that-forces-each-coefficient)

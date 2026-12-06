@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+Starting from group and charge, the complete three-colour block at $(1,1,1,1,1)$ has $4+6+20+5=35$ permanent classes. The four-colour block at $(0,0,2,1,1)$ has $1+2+3=6$. All are images of stable classical cycles. [Native equations, independent character counts and rational certificates](algorithms/charge_fibre_discovery_20261205/README.md)
+
 In the $SU(3)$ R-007 equations, changing the relative direct second-order source coefficient while enforcing its target requires residuals on at least two other target profiles. One rational correction attains 35 of the 37 equations, with residuals only on 21 and 32. Its classical derivative proves a 37395-term trace identity that first fails at four colours. [Proof and rational certificates](algorithms/su3_coupled_rank_20261205/SOURCES.md#two-unavoidable-second-target-residuals)
 
 The three source amplitudes remain unrestricted through the twelfth original stage. The first ratio is fixed at stage 13 and the second at stage 41. [Rational proof of both thresholds](algorithms/su3_coupled_rank_20261205/SOURCES.md#the-first-stage-that-forces-each-coefficient)
