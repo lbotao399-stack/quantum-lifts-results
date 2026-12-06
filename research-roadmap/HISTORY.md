@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Twelve level-30 three-flavour highest weights
+
+Five complete symplectic and seven complete exceptional columns contain only universal proper products. The independent computation reproduces 85035306 entries across the native boundary evaluations. [Cohomology and computational certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md)
+
 ## 2026-12-05 — Unified score 61/100
 
 The two streamed production solves meet L-C05. The registered candidate-free charge runs meet L-C08, and the unrestricted order recursion with positive first/third controls and a complete fifth-order decision meets L-D06. Each earns one point. The independent reruns reproduce all 42 fifth-order packet members and both charge-block archives. The ledger now records 33 of 67 gates met and 16 points earned above the frozen baseline. [SU(3) production solve](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md) · [F4 production solve](../algorithms/f4_exterior_covariants_20261205/FIBRES.md) · [Candidate-free runs](../algorithms/charge_fibre_discovery_20261205/README.md) · [Higher orders](../algorithms/pure_jet_orders_20261205/ORDERS.md)

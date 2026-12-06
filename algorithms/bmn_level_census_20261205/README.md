@@ -10,6 +10,8 @@ The complete two-flavour classical cohomology consists of proper products. Its f
 | $Sp(3)$, $2J=3$ | 0 | 0 | 0 | 1 | 3 | 2 | 3 | 1 |
 | $G_2$, $2J=1$ | 0 | 5 | 4 | 3 | 3 | 2 | 1 | 1 |
 
+The [three-flavour calculation](THREE_FLAVOURS.md) additionally determines the complete cohomology of five symplectic and seven exceptional highest weights.
+
 ## Cochains
 
 For a permutation of the letters, each cycle of length $k$ contributes the adjoint character evaluated on the $k$th power of the torus element. In the flavour character choose one of the seven letters for that cycle. An odd letter contributes the sign $(-1)^{k-1}$. Multiply by the permutation class size and divide by the factorial of the cochain length. Extract the colour singlet by the constant term after multiplication by the Weyl denominator. The three-variable alternant extracts the flavour highest weights. Retaining the fermion counter separately resolves boson–fermion cancellations. All 594 flavour and spin counts, including each fermion coefficient, agree with the archived character calculation. Their sums are 1350612 and 360698 highest-weight cochains respectively. [Independent source tables](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/bmn_rank_certificates_20261117/evidence/inputs)
