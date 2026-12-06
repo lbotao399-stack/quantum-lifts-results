@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete symplectic level-30 flavour singlet
+
+The singlet has multiplicities $1,4,7$ at spin labels $1,3,5$ and zero elsewhere. The spin-one multiplicity at highest weight $(8,4,3)$ is $13$. Proper-product minors attain all three newly verified bounds. This resolves 149 of 171 nonempty symplectic blocks. [Exact boundary ranks and products](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-flavour-singlet)
+
 ## 2026-12-06 — Complete level-30 Cartan product index
 
 At $Sp(3)$ spin label three the universal proper products have Cartan rank $86039$. Across all spins their rank is $169079$, leaving index difference $170$ at five highest weights. Four new native cohomology multiplicities complete the $(8,5,2)$ column and bring the symplectic census to 146 of 171 nonempty blocks. [Index and weight decomposition](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#symplectic-proper-products-and-the-native-index) · [Native ranks and products](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-completed-symplectic-column-at-852)

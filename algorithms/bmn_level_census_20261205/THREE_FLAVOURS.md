@@ -14,7 +14,7 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(9,4,2)$ | $(29,162,20,0)$ | $(0,20,5,0)$ |
 | $(9,3,3)$ | $(12,79,20,0)$ | $(0,6,6,0)$ |
 | $(8,6,1)$ | $(28,48,1,0)$ | $(2,4,0,0)$ |
-| $(8,5,2)$ | open | $(0,13,7,0)$ |
+| $(8,5,2)$ | $(24,140,28,0)$ | $(0,13,7,0)$ |
 | $(8,4,3)$ | open | $(0,5,13,1)$ |
 | $(7,7,1)$ | $(10,17,0,0)$ | $(1,2,0,0)$ |
 | $(7,6,2)$ | open | $(0,7,5,0)$ |
@@ -22,7 +22,7 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(7,4,4)$ | open | $(0,2,10,1)$ |
 | $(6,6,3)$ | open | $(0,2,9,0)$ |
 | $(6,5,4)$ | open | $(0,0,14,1)$ |
-| $(5,5,5)$ | open | $(0,0,4,0)$ |
+| $(5,5,5)$ | $(1,4,7,0)$ | $(0,0,4,0)$ |
 
 ### The final exceptional columns
 
@@ -95,6 +95,16 @@ The corresponding Cartan coefficient determinants are $465035$ and $328922$ modu
 | $(6,5,4)$ | 1 | $10665-1457-9205=3$ | $555113$ |
 
 The spin-five boundary minors at $(8,5,2)$ and $(6,6,3)$ have determinants $37$ and $133$ modulo $251$. The spin-two boundary at $(6,5,4)$ has determinant $140$ in the same field. The proper products attain all three positive bounds. The complete $(8,5,2)$ column has multiplicities $24,140,28$ at $2J=1,3,5$, with zero at every other spin. [$(8,5,2)$ fifth boundary](data/highest-Sp3-8-5-2.zip) · [$(8,5,2)$ middle boundaries](data/middle-Sp3-8-5-2.zip) · [$(6,6,3)$](data/highest-Sp3-6-6-3.zip) · [$(6,5,4)$](data/first-spin-Sp3-6-5-4.zip)
+
+### The symplectic flavour singlet
+
+| Highest weight | $2J$ | Cochain dimension minus adjacent ranks | Proper-product determinant modulo $1000003$ |
+|---|---:|---|---:|
+| $(8,4,3)$ | 1 | $12296-1894-10389=13$ | $661076$ |
+| $(5,5,5)$ | 3 | $11829-4639-7186=4$ | $704654$ |
+| $(5,5,5)$ | 4 | $13411-7186-6225=0$ | |
+
+The spin-two boundary minor at $(8,4,3)$ has determinant $102$ modulo $251$. At $(5,5,5)$ the spin-three, four and five determinants are $15,158,217$ in the same field. The independent proper products attain the remaining dimensions. The complete level-30 flavour singlet has one class at $2J=1$, four at $2J=3$ and seven at $2J=5$. Every other spin vanishes. [$(8,4,3)$ witnesses](data/first-spin-Sp3-8-4-3.zip) · [Singlet middle boundaries and four products](data/middle-Sp3-5-5-5.zip) · [Singlet fifth boundary](data/highest-Sp3-5-5-5.zip)
 
 ## Calculation
 
