@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+In the $SU(3)$ R-007 equations, changing the relative direct second-order source coefficient while enforcing its target requires residuals on at least two other target profiles. One rational correction attains 35 of the 37 equations, with residuals only on 21 and 32. Its classical derivative proves a 37395-term trace identity that first fails at four colours. [Proof and rational certificates](algorithms/su3_coupled_rank_20261205/SOURCES.md#two-unavoidable-second-target-residuals)
+
 For level-30 $SU(3)$, independent numerical reductions recover all 10308 free first-correction coordinates and the original particular at prime 1000033. Adding the first 20 second-correction targets gives joint rank 25811 on 77639 variables. [Native elimination and direct residuals](algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
 
 On second targets 12, 28 and 29 the rational classical image has codimension 27. The quantum action fills this quotient. Two of its conditions couple targets 28 and 29. [Explicit conditions on all incident coefficients](algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md)

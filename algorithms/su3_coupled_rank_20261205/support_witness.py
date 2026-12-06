@@ -43,9 +43,12 @@ def wedge(k, left, right):
 def integer_evaluate(words, coefficients, fields, k):
     largest = max(int(np.max(np.abs(m))) for _,m in fields)
     length = max(sum(map(len, word)) for word in words)
-    # Each ordered product of traces has at most 3**length colour assignments
+    matrix_size = fields[0][1].shape[-1]
+    if any(m.shape[-2:] != (matrix_size,matrix_size) for _,m in fields):
+        raise ValueError("Colour matrices must use one common size")
+    # Each ordered product of traces has at most matrix_size**length colour assignments
     # and at most k! assignments of distinct exterior generators.
-    if (3*largest)**length * factorial(k) >= 2**62:
+    if (matrix_size*largest)**length * factorial(k) >= 2**62:
         raise OverflowError("The integer exterior evaluation requires a wider accumulator")
 
     def multiply(a, b, matrix):

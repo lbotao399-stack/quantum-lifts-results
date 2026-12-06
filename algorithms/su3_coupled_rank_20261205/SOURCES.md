@@ -39,6 +39,52 @@ $$
 
 This includes the full 10308-dimensional first-correction freedom. The 424-coefficient solution of the isolated target-31 classical equation necessarily produces an image in at least one further target. [Isolated target-31 calculation](PROJECTIONS.md)
 
+## Two unavoidable second-target residuals
+
+Fix a rational solution of the complete first equation with the common source coefficient $\alpha=\beta$. Change the coefficient of $(-Q_2O_0)_{31}$ to $\gamma\ne\alpha$ and require the second equation on target 31. The minimum number of violated equations among the other 36 target profiles is **two**. It is attained on targets **21 and 32**. Thus 35 of the 37 second targets can hold simultaneously, including target 31.
+
+The differential identities give
+
+$$
+Q_0\bigl(\gamma(-Q_2O_0)-Q_1y-Q_0z\bigr)
+=(\gamma-\alpha)Q_0(-Q_2O_0)_{31}.
+$$
+
+A species $(s,d)$ records the number $s$ of theta slots and the dotted Taylor degree $d$. In exterior degree five the right-hand side has two letters of species $(0,1)$, one of $(0,2)$, five of $(1,0)$ and two of $(2,0)$. The native letter splits give precisely seven parent profiles. The entries below are the two daughter species.
+
+| Parent | 19 | 20 | 21 | 24 | 25 | 31 | 32 |
+|---|---|---|---|---|---|---|---|
+| Daughters | $(0,1),(1,0)$ | $(0,1),(2,0)$ | $(1,0),(2,0)$ | $(0,2),(1,0)$ | $(0,2),(2,0)$ | $(0,1),(0,1)$ | $(1,0),(1,0)$ |
+
+For the next two evaluations, “diagonal line” means the span of $\operatorname{diag}(1,1,-2)$, and “block” means the traceless block-diagonal matrices of sizes $2+1$. “Full” allows every traceless matrix. Species outside the four displayed columns are set to zero. Each omitted parent has vanishing signed letter derivative into the specified profile on the assignment. A direct test uses every admissible parent letter in all 37 profiles. The last column evaluates $Q_0(-Q_2O_0)_{31}$.
+
+| $(1,0)$ | $(2,0)$ | $(0,1)$ | $(0,2)$ | Possible parents | Exact coefficient |
+|---|---|---|---|---|---:|
+| block | diagonal line | block | diagonal line | 19, 31, 32 | $-5472000$ |
+| diagonal line | full | block | full | 20, 21, 24, 25, 31 | $4129056$ |
+
+Once the residual at 31 vanishes, a nonzero residual must occur in each of the disjoint sets $\{19,32\}$ and $\{20,21,24,25\}$. Expanding all 23055 source terms gives 61480 distinct five-generator cyclic multitraces and reproduces both exact coefficients. The original matrix product rule gives residues 528198 and 128924 modulo 1000033. [Colour assignments and rational evaluations](sparse_source_ward.py) · [Expanded-polynomial and signed-letter checks](data/source-ward/independent.json)
+
+For the pure target-31 source, take $y=0$. Prescribe the 269 rational coefficients on classical source profiles 41 and 53 in the packet below. Their images can occur only on targets 18, 21, 31 and 32. Direct substitution gives the prescribed source on all 480 coordinates of target 31 and zero on all 108 coordinates of target 18. The evaluation frames separate the two rational cochain spaces by minors of orders 434 and 73, with determinants 813115 and 241818 modulo 1000033. On targets 21 and 32 the first native coordinates are 190467 and 301239 at that prime. For any fixed first correction, take an extension at the original relative coefficient and add $\gamma-\alpha$ times this primitive to its second correction. This attains the minimum for that same first correction. [Rational coefficients](data/source-ward/conditions.json.gz) · [Original target checks and basis minors](data/source-ward/colour-rank.json)
+
+The three second targets $\{19,31,32\}$ are inclusion-minimal for enforcing $\gamma=\alpha$ given the first equation. On removing 31 the two remaining right-hand sides vanish. On removing 32 the 269-coefficient primitive solves the remaining pair. On removing 19 a different primitive with 424 coefficients in classical source profile 38 solves the remaining pair. Its only possible targets are 16, 19, 24 and 31. Both primitives reproduce the target-31 source over the rationals. The second row of the colour table also forces $\gamma=\alpha$ by stage 41 of the original ordering. [Support inventories and exact substitutions](check_sparse_source_ward.py)
+
+## A trace identity at three colours
+
+The three-fermion part of $Q_0(-Q_2O_0)_{31}$ contains two letters of species $(0,2)$, seven of $(1,0)$ and one of $(2,0)$. Its only possible parents are 16, 17, 18 and 31. In these four profiles the image of the 269-coefficient primitive equals the pure target-31 source. Consequently its next projected derivative equals the corresponding component of $Q_0^2z=0$. This proves an identity of 37395 cyclic multitraces on arbitrary traceless $3\times3$ colour matrices with the original exterior signs.
+
+Keep these same trace coefficients and evaluate on traceless $4\times4$ matrices. The top coefficient of three exterior generators at the supplied integral point is $3012705532/15$. Both direct differentiation of the 23055 source terms and evaluation of the expanded trace polynomial give this number. Restricting the three-colour identity to a smaller diagonal block proves vanishing for every matrix size at most three. Embedding the four-colour point as a diagonal block gives the same nonzero value at every larger size. This rank comparison concerns the fixed trace polynomial. [Integral assignment, direct checks and supporting frames](colour_rank_identity.py) · [Exact values](data/source-ward/colour-rank.json)
+
+With the original production checkout in `production`, regenerated rational actions in `actions`, and their original-prime row batches in `native`, the following commands reproduce these certificates.
+
+~~~sh
+python -B sparse_source_ward.py --repository "$production" --actions "$actions" --out "$scratch/conditions.json.gz"
+python -B check_sparse_source_ward.py --repository "$production" --actions "$actions" \
+  --payload "$scratch/conditions.json.gz" --out "$scratch/independent.json"
+python -B colour_rank_identity.py --repository "$production" --native "$native" --actions "$actions" \
+  --payload "$scratch/conditions.json.gz" --out "$scratch/colour-rank.json"
+~~~
+
 ## Exact values on the original evaluation frames
 
 The lifted frames preserve the two independent diagonal entries of each colour matrix and set the third to minus their sum. After clearing the trace coefficients' common denominator, a length-$L$ monomial with $f$ odd letters has each exterior coefficient bounded in absolute value by $(3M)^L f!$, where $M$ is the largest absolute integral matrix entry. There are at most $3^L$ colour assignments and at most $f!$ assignments of the specified exterior generators. Multiplying by the sum of the absolute cleared coefficients bounds each coordinate of the polynomial. The product of the distinct reconstruction primes exceeds twice that bound in each of the three profiles. The signed residue in this interval is therefore unique. [Bounded reconstruction](integer_rhs.py) · [Independent check](check_integer_rhs.py)

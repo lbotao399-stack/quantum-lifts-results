@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Sharp support of a mismatched SU3 source
+
+With the direct second source rescaled relative to the full first equation and its own target enforced, exactly two second-target failures are unavoidable. A rational primitive realizes the bound. The same primitive proves a three-colour identity on 37395 cyclic multitraces whose four-colour value is $3012705532/15$ at an integral point. [Proof and original evaluations](../algorithms/su3_coupled_rank_20261205/SOURCES.md#two-unavoidable-second-target-residuals)
+
 ## 2026-12-05 — Exact simultaneous second-target conditions
 
 The three-profile classical and coupled SU3 ranks are 1575 and 1602. Twenty-five conditions act in individual target profiles and two test the shared image. Independent substitution into the production maps recovers the order-27 quantum minor and the cancellation on the complete first-correction space at prime 1000033. [Exact covectors and native replay](../algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md)
