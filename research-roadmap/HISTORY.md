@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete symplectic (7,4,4) column
+
+At spin labels three and four the cohomology multiplicities are $52$ and $0$. All 52 classes are proper products, with Cartan rank $51$. The two-family level-30 census resolves $170+164=334$ of 341 nonempty blocks. [Adjacent ranks and integral Cartan relation](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-column-at-744)
+
 ## 2026-12-06 — Complete unitary full-jet cohomology through level 16
 
 Every full-jet block through level 16 is resolved for $SU(3)$ and $SU(4)$. The classical cohomology dimensions are $13064$ and $20796$. All classes lift to stable rank. The positive-degree quotients by proper products and translations have dimensions $104$ and $232$. [Cycle representatives, duals and level counts](../algorithms/su_full_jet_census_20261206/README.md#complete-classical-cohomology-through-level-16)

@@ -161,6 +161,16 @@ Forty highest-weight proper products have Cartan coefficient determinant $485923
 
 At $(8,4,3)$ the joint minor of the incoming boundary and the 123 proper products has determinant $101$ modulo $251$. The full Cartan coefficient matrix of these products has rational rank $121$. Replacing the indicated product rows by the two integral Cartan relations gives noncommuting determinants $31,64$ modulo $251$. Each copy of the $(8,4,3)$ flavour representation has dimension $5\cdot2\cdot7/2=35$, so the spin-three kernel on restriction has dimension $2\cdot35=70$ in this column. At $(7,5,3)$ the 52 spin-five products have Cartan coefficient determinant $682416$ modulo $1000003$. [Complete middle boundaries and the two relations](data/middle-Sp3-8-4-3.zip) · [Spin-five minor and products](data/highest-Sp3-7-5-3.zip)
 
+### The complete symplectic column at (7,4,4)
+
+At spin labels $2J=3,4$, the adjacent boundary ranks give
+
+$$
+41046-18553-22441=52,\qquad 37524-22441-15083=0.
+$$
+
+The three boundary minors have determinants $225,117,31$ modulo $251$. The literal spin-four reconstruction checks all $22441\cdot22697=509343377$ entries of the evaluation frame. Adjoining 52 closed proper products to the complete incoming boundary gives determinant $152$ modulo $251$. Their Cartan restriction has rank $51$, certified by determinant $78571$ modulo $1000003$ and an integral relation across all $13119$ coefficient columns. Replacing one native product by that relation gives determinant $83$ modulo $251$. The spin-three Cartan kernel is one copy of the $(7,4,4)$ flavour representation, of dimension $4\cdot1\cdot5/2=10$. The complete column has multiplicities $3,52,31,1$ at $2J=1,3,5,7$ and zero at every other spin. [Spin-three and spin-four certificates](data/middle-Sp3-7-4-4.zip) · [Spin-five boundary and products](data/highest-Sp3-7-4-4.zip)
+
 ## Calculation
 
 For ordinary weight $(x,y,z)$, an irreducible polynomial flavour representation of highest weight $(a,b,c)$ contributes once for each integer $p$ satisfying
