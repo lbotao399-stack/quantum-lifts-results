@@ -1030,5 +1030,13 @@
     "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
     "finding": "Both adjacent minors saturate the finite cochain dimension: 43491 minus 13433 minus 30058 is zero.",
     "review": "The literal differential reconstruction recovered all 904926148 entries and determinant 37 modulo 251. An independent comparison with the original character and both boundary receipts recovered zero cohomology."
+  },
+  "unitary_fourth_through27": {
+    "title": "Vanishing of all fourth differentials through level 27 at SU3 and SU4",
+    "path": "algorithms/su_full_jet_census_20261206/README.md",
+    "finding": "The Cartan ranks of the level-26 and level-27 fourth-order targets are 53 and 10 for SU3 and 61 and 11 for SU4. All allowed fourth-order arrows through level 27 vanish under the pinned pagewise theorem.",
+    "review": "An independent literal trace differential and sorted-monomial diagonal expansion reconstruct the selected boundary and joint determinants. The charge manifest counts one fourth-order source at 24, three at 26 and two at 27.",
+    "commit": "eb1c905177e5f6f1c315b0ccf92b048f4a2a4d05",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/eb1c905177e5f6f1c315b0ccf92b048f4a2a4d05/algorithms/su_full_jet_census_20261206/README.md#fourth-order-targets-through-level-27"
   }
 }

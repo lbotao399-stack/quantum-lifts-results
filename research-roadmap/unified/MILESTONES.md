@@ -1854,9 +1854,9 @@ Maximum: **20 points**.
 
 **Scored prerequisites:** F-A01, F-A02, F-A03, F-A04.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** All possible fourth differentials at SU3 and SU4 through physical level 27 vanish by full target Cartan injectivity. Six charge arrows at level 28 remain candidates at each rank. A positive fourth differential in the undeformed theory is outstanding.
 
-**Next calculation:** Choose a complete source/target channel surviving d1,d2,d3 and decide its full d4 quotient.
+**Next calculation:** Test the level-28 targets with their complete lower-page source and target spaces, or identify a different complete channel with a nonzero fourth differential.
 
 #### Source test F-E06
 
@@ -1879,6 +1879,8 @@ Maximum: **20 points**.
 **Original protocols:** certificates, novelty.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [unitary_fourth_through27](https://github.com/lbotao399-stack/quantum-lifts-results/blob/eb1c905177e5f6f1c315b0ccf92b048f4a2a4d05/algorithms/su_full_jet_census_20261206/README.md#fourth-order-targets-through-level-27).
 
 ### L-D04
 
