@@ -24,6 +24,30 @@ def boundary_rank(packet, review, group, weight, spin):
     return rank
 
 
+def quotient_lower(packet, review, boundary, group, weight, spin, counts, ranks):
+    fields = ("group", "weight", "spin", "prime", "incoming_rank", "product_rank_lower",
+              "combined_rank", "determinant")
+    if (any(packet[k] != review[k] for k in fields)
+            or (packet["group"], packet["weight"], packet["spin"]) != (group, list(weight), spin)
+            or not 0 <= spin < len(counts) - 1):
+        raise ValueError("Incompatible image and product certificates")
+    incoming = ranks[spin + 1]
+    following = ranks[spin + 2] if spin + 2 < len(ranks) else 0
+    if (packet["incoming_rank"] != incoming or counts[spin + 1] - following != incoming
+            or boundary["prime"] != packet["prime"] or boundary["rank_lower"] != incoming):
+        raise ArithmeticError("The adjacent maps do not exhaust the indicated source")
+    recipes, columns = packet["recipes"], packet["columns"]
+    width, lower = boundary["width"], packet["product_rank_lower"]
+    if (len(recipes) != lower or len({tuple(r) for r in recipes}) != lower
+            or len(packet["witnesses"]) != lower or any(len(r) < 2 for r in recipes)
+            or packet["combined_rank"] != incoming + lower or len(columns) != incoming + lower
+            or len(set(columns)) != len(columns) or any(not 0 <= c < width for c in columns)
+            or review["literal_product_coordinates"] != width * lower
+            or not 0 < packet["determinant"] < packet["prime"]):
+        raise ArithmeticError("The combined noncommuting product minor is invalid")
+    return lower
+
+
 def assemble(repository, data, folder, group, weight, points):
     setup(repository)
     with ZipFile(data / f"{group}.zip") as archive:
@@ -50,11 +74,26 @@ def assemble(repository, data, folder, group, weight, points):
     factors = [proper_products(group, weight, spin, points, 2026120601 + spin)
                for spin in range(len(counts))]
     lower = [products(group, weight, record) for record in factors]
+    joint_spins = []
+    for spin in range(len(counts) - 1):
+        path = folder / f"products-at-{spin}.json"
+        checked = folder / f"products-at-{spin}-review.json"
+        if path.is_file() != checked.is_file():
+            raise ValueError("The joint product packet and independent review must both be present")
+        if path.is_file():
+            packet, review = (json.loads(p.read_bytes()) for p in (path, checked))
+            boundary = json.loads((folder / f"{spin+1}.json").read_bytes())
+            native = quotient_lower(packet, review, boundary, group, weight, spin, counts, ranks)
+            lower[spin] = max(lower[spin], native)
+            joint_spins.append(spin)
     if any(lo > hi for lo, hi in zip(lower, upper)):
         raise ArithmeticError("The certified dimensions contradict one another")
-    return dict(group=group, level=30, weight=weight, dimensions=counts, outgoing=ranks,
-                products=factors, proper_lower=lower, cohomology_upper=upper,
-                complete=(lower == upper), joint_coordinates=entries)
+    record = dict(group=group, level=30, weight=weight, dimensions=counts, outgoing=ranks,
+                  products=factors, proper_lower=lower, cohomology_upper=upper,
+                  complete=(lower == upper), joint_coordinates=entries)
+    if joint_spins:
+        record["noncommuting_product_spins"] = joint_spins
+    return record
 
 
 if __name__ == "__main__":

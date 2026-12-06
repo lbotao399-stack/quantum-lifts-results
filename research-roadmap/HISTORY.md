@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — A nonzero class with zero Cartan restriction
+
+At exceptional ordinary weight $(9,3,3)$ and spin three, the cohomology has dimension $18307-8132-10025=150$. All 150 classes are products. One integral combination vanishes on every Cartan polynomial coefficient and has noncommuting replacement determinant 123 modulo 251. The full column and sixteen spin-six highest-weight certificates bring the resolved total to 134 of 170 exceptional and 107 of 171 symplectic blocks. [Integral relation](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md) · [Spin-six certificates](../algorithms/bmn_level_census_20261205/SPIN_SIX.md)
+
 ## 2026-12-06 — Three further complete level-30 flavour columns
 
 The symplectic highest weights $(10,3,2)$ and $(9,5,1)$ and the exceptional highest weight $(9,4,2)$ contain only proper products. Independent symbolic variations reproduce 618906183 joint boundary coordinates. The census covers 99 of 171 nonempty symplectic blocks and 122 of 170 exceptional blocks. [Native ranks, product minors and reproduction](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md)

@@ -6,6 +6,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 from spin_seven import verify_balanced
+from spin_six import checked_rows
 from three_flavour_inventory import inventory
 
 
@@ -37,6 +38,8 @@ def coverage(repository, folder, group):
     if (row["level"]!=30 or row["spin"]!=7 or row["total_dimension"]!=80
             or len(seven)!=len(row["columns"]) or set(seven)!={tuple(c["weight"]) for c in chars["columns"]}):
         raise ValueError("Incomplete spin-seven flavour character")
+    with ZipFile(folder/"spin-six.zip") as archive:
+        six=checked_rows(archive,group,chars,seven)
     old = {}
     if group=="G2":
         path=repository/"data/N4_G2_BMN_j30_555_classical_20261118.csv"
@@ -63,6 +66,8 @@ def coverage(repository, folder, group):
                 known["balanced_top_spin"]=0
             if s==7:
                 known["spin_seven_products"]=seven[w]
+            if s==6 and w in six:
+                known["spin_six_native_highest_weight"]=six[w]["cohomology_upper"]
             if w==(5,5,5) and s in old:
                 if old[s][0]!=d:
                     raise ArithmeticError("The archived singlet cochain dimension differs")

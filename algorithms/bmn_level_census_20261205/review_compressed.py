@@ -40,7 +40,7 @@ def literal_trace_evaluator(frame,group,libraries):
     return evaluate
 
 
-def review(repository,libraries,packet,python_traces=False):
+def review(repository,libraries,packet,python_traces=False,matrix_path=None):
     classes=setup(repository)
     from fortuity.bmn.words import Q_expr,Q_multi,charges_of_content,content
 
@@ -131,6 +131,9 @@ def review(repository,libraries,packet,python_traces=False):
     det=determinant(joint[:,indices],prime)
     if not det or det!=packet["determinant"] or len(source)!=packet["rank_lower"]:
         raise ArithmeticError("The independent joint determinant disagrees")
+    if matrix_path is not None:
+        with matrix_path.open("wb") as stream:
+            np.save(stream,joint,allow_pickle=False)
     return dict(group=group,weight=weight,spin=spin,prime=prime,rank=len(source),determinant=det,
                 joint_coordinates=joint.size,literal_trace_values=full,numpy_control_values=controls)
 
@@ -159,10 +162,11 @@ if __name__=="__main__":
         p.add_argument("--"+key,type=Path,required=True)
     p.add_argument("--top-review",type=Path)
     p.add_argument("--python-traces",action="store_true")
+    p.add_argument("--matrix",type=Path)
     a=p.parse_args()
     packet=json.loads(a.packet.read_bytes())
     repo,lib=a.repository.resolve(),a.libraries.resolve()
-    result=review(repo,lib,packet,a.python_traces)
+    result=review(repo,lib,packet,a.python_traces,a.matrix)
     if a.top_review:
         result["spin_seven"]=upper_spin_seven(repo,lib,packet,json.loads(a.top_review.read_bytes()))
     a.out.write_text(json.dumps(result,indent=2)+"\n")

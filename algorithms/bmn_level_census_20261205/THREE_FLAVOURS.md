@@ -12,6 +12,7 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(10,3,2)$ | $(30,122,9)$ | $(0,21,3)$ |
 | $(9,5,1)$ | $(44,66,1)$ | $(3,6,0)$ |
 | $(9,4,2)$ | open | $(0,20,5)$ |
+| $(9,3,3)$ | open | $(0,6,6)$ |
 | $(8,6,1)$ | open | $(2,4,0)$ |
 | $(7,7,1)$ | open | $(1,2,0)$ |
 
@@ -68,6 +69,8 @@ $$
 The independent calculations reproduce 618906183 joint boundary coordinates across the three columns. Signed Weyl alternation on the certified ordinary cohomology gives the highest weights in the first table. [Symplectic $(10,3,2)$](data/column-Sp3-10-3-2.zip) · [Symplectic $(9,5,1)$](data/column-Sp3-9-5-1.zip) · [Exceptional $(9,4,2)$](data/column-G2-9-4-2.zip)
 
 ## Reproduction
+
+The exceptional $(9,3,3)$ column requires evaluation of proper products modulo the full incoming differential on noncommuting fields. Its spin-three Cartan restriction has a one-dimensional kernel. [Complete charge column and integral kernel](CARTAN_KERNEL.md)
 
 Compile the two prime-251 libraries as in the [spin-seven calculation](SPIN_SEVEN.md#reproduction). For each archive the command regenerates every source selection from charge and probe settings, re-evaluates each independent minor and compares every packet byte for byte.
 

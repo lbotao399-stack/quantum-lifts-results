@@ -37,7 +37,7 @@ def inventory(two, three, extra=()):
             raise ValueError("The archive has extra or duplicate entries")
     compressed_entries = 0
     for path in extra:
-        from compact_column import boundary_rank
+        from compact_column import boundary_rank, quotient_lower
         with ZipFile(path) as archive:
             col=json.loads(archive.read("column.json"))
             weight=tuple(col["weight"])
@@ -58,6 +58,16 @@ def inventory(two, three, extra=()):
                 checked+=review["joint_coordinates"]
             upper=[d-out-inc for d,out,inc in zip(dims,ranks,ranks[1:]+[0])]
             lower=[len(r["witnesses"]) for r in products]
+            joint_spins=col.get("noncommuting_product_spins",[])
+            if joint_spins!=sorted(set(joint_spins)):
+                raise ValueError("Duplicate noncommuting product spin")
+            for spin in joint_spins:
+                a,b=f"products-at-{spin}.json",f"products-at-{spin}-review.json"
+                names.update((a,b))
+                boundary=json.loads(archive.read(f"{spin+1}.json"))
+                native=quotient_lower(json.loads(archive.read(a)),json.loads(archive.read(b)),
+                                      boundary,group,weight,spin,dims,ranks)
+                lower[spin]=max(lower[spin],native)
             if (len(names)!=len(archive.namelist()) or set(archive.namelist())!=names
                     or col["joint_coordinates"]!=checked or not lower==col["proper_lower"]==col["cohomology_upper"]==upper):
                 raise ArithmeticError("The ordinary column is not saturated by proper products")

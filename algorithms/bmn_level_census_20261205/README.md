@@ -10,9 +10,9 @@ The complete two-flavour classical cohomology consists of proper products. Its f
 | $Sp(3)$, $2J=3$ | 0 | 0 | 0 | 1 | 3 | 2 | 3 | 1 |
 | $G_2$, $2J=1$ | 0 | 5 | 4 | 3 | 3 | 2 | 1 | 1 |
 
-The [three-flavour calculation](THREE_FLAVOURS.md) additionally determines the complete cohomology of seven symplectic and ten exceptional highest weights.
+The [three-flavour calculation](THREE_FLAVOURS.md) additionally determines the complete cohomology of seven symplectic and eleven exceptional highest weights.
 
-Every class at $2J=0,8,9$ vanishes in both groups. At $2J=7$ each group has 80 proper-product classes in four irreducible flavour representations. Including the earlier exceptional singlet once, 122 of 170 nonempty exceptional blocks and 99 of 171 symplectic blocks are solved. [Scalar and upper-spin vanishing](BALANCED.md) · [Spin-seven cohomology](SPIN_SEVEN.md) · [Every solved and open block](data/level-coverage.json)
+Every class at $2J=0,8,9$ vanishes in both groups. At $2J=7$ each group has 80 proper-product classes in four irreducible flavour representations. The $2J=6$ singlet vanishes in both groups. The complete exceptional $(9,3,3)$ column contains a spin-three proper product combination in the kernel of Cartan restriction. The census resolves 134 of 170 nonempty exceptional blocks and 107 of 171 symplectic blocks. [Scalar and upper-spin vanishing](BALANCED.md) · [Spin seven](SPIN_SEVEN.md) · [Spin six](SPIN_SIX.md) · [Cartan kernel](CARTAN_KERNEL.md) · [Every solved and open block](data/level-coverage.json)
 
 ## Cochains
 

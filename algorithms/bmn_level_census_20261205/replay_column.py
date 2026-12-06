@@ -33,11 +33,27 @@ def replay(repository, libraries, archive_path, folder, spins=None):
                 args.append("--cyclic")
             subprocess.run([sys.executable,"-B",str(here/"compressed_images.py"),*common,*args,
                             "--out",str(folder/name)],check=True)
+            saved_matrix=[]
+            if spin-1 in column.get("noncommuting_product_spins",[]):
+                saved_matrix=["--matrix",str(folder/f"products-at-{spin-1}.npy")]
             subprocess.run([sys.executable,"-B",str(here/"review_compressed.py"),*common,
-                            "--packet",str(folder/name),"--out",str(folder/review_name)],check=True)
+                            "--packet",str(folder/name),"--out",str(folder/review_name),*saved_matrix],check=True)
             for member in (name,review_name):
                 if (folder/member).read_bytes()!=archive.read(member):
                     raise ArithmeticError(("Published and regenerated packets differ",member))
+        for s in column.get("noncommuting_product_spins",[]):
+            adjacent={j for j in (s+1,s+2) if j<len(column["dimensions"])}
+            if not adjacent.issubset(requested):
+                continue
+            name=f"products-at-{s}.json"
+            receipt=f"products-at-{s}-review.json"
+            options=[sys.executable,"-B",str(here/"product_quotient.py"),*common,"--boundaries",str(folder),
+                     "--spin",str(s),"--matrix",str(folder/f"products-at-{s}.npy")]
+            subprocess.run([*options,"--out",str(folder/name)],check=True)
+            subprocess.run([*options,"--review",str(folder/name),"--out",str(folder/receipt)],check=True)
+            for member in (name,receipt):
+                if (folder/member).read_bytes()!=archive.read(member):
+                    raise ArithmeticError(("The regenerated quotient certificate differs",member))
         if requested==allowed:
             counts={p["points"] for p in column["products"]}
             if len(counts)!=1:
