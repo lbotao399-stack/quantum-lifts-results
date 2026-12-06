@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Trace-zero Cartan specialization
+
+All exceptional Weyl-invariant Cartan tensors lift to symplectic ones. At level 30 the specialization has kernel dimension $271146-28115=243031$. On the spin-one product images the kernel dimension is $73589-8431=65158$, and on the Cartan cokernels it is $4585-182=4403$. At spin seven the 80-dimensional product images are isomorphic. [Proof and finite checks](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#specialization-to-the-exceptional-cartan-plane)
+
 ## 2026-12-06 — Symplectic spin-one Cartan restriction
 
 At level 30 the $Sp(3)$ spin-one restriction has rank $73589$ and cokernel dimension $4585$. Signed-colour orbit enumeration reproduces the Cartan target dimension $78174$. The native $(8,5,2)$ spin-one and $(7,6,2)$ spin-two cohomology dimensions are $24$ and $0$. [Restriction calculation](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#symplectic-spin-one-restriction) · [Native ranks](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#two-further-symplectic-blocks)
