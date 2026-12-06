@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Complete three-colour jet equations through order five
+
+The two-letter targets at dotted degrees $(3,3),(4,4),(5,5)$ each survive every allowed incoming order. At order five the bare map has rank one on the 46 leading cochains. Its unique classical cycle is a boundary. An independent ordered-path calculation recovers 2024838 nonzero coefficients and checks 30 rational kernel vectors on 100524 equations. In the parent degree 26 boundaries leave four permanent classes. [Exact calculations and replay](../algorithms/pure_jet_orders_20261205/TERMINAL_JETS.md)
+
 ## 2026-12-05 — The 45th original three-colour stage
 
 Second target 19 raises the joint rank from 39060 to 40549 at prime 1000033. Both independent reductions recover the same original chart. Direct evaluation gives 270596 zero solution residuals. [Complete stage receipts](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)

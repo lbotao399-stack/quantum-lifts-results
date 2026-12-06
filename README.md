@@ -4,6 +4,8 @@ Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://gith
 
 The native $SU(N)$ supercharge now acts on dotted multitraces at any order permitted by their letters. Two explicit three-colour words have fourth- and fifth-order trace coefficients $-3996/35$ and $-8457/35$. Independent matrix-unit contractions recover all 16 and 19 output coefficients as polynomials in $N$. [Exact bare actions, nilpotence and trace identities](algorithms/pure_jet_orders_20261205/FANS.md)
 
+At $SU(3)$ the two-letter target of dotted degree $(5,5)$ survives all five incoming orders. The bare $Q_5$ has rank one. The full correction system has 3936 variables, rank 3906 and 30 free coefficients. After quotienting by the preceding 26 boundaries there are four permanent parent classes, all at grade four. [Full equations, representatives and nonexactness covectors](algorithms/pure_jet_orders_20261205/TERMINAL_JETS.md)
+
 At $SU(6)$ the fifth glueball power survives all five allowed incoming orders. A fifth-page flavour singlet has Cartan coefficient $-18000$, and the target has coefficient $720$. All five correction polynomials are explicit. Independent trace substitution cancels 198103 pairs of nonzero coefficients. [Proof and integral primitive constructions](algorithms/pure_jet_orders_20261205/README.md) · [Native polynomials and recursive equations](algorithms/pure_jet_orders_20261205/ORDERS.md)
 
 Starting from group and charge, the complete three-colour block at $(1,1,1,1,1)$ has $4+6+20+5=35$ permanent classes. The four-colour block at $(0,0,2,1,1)$ has $1+2+3=6$. All are images of stable classical cycles. [Native equations, independent character counts and rational certificates](algorithms/charge_fibre_discovery_20261205/README.md)

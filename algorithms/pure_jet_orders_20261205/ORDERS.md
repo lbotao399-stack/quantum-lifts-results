@@ -1,5 +1,7 @@
 # Native correction equations through the fifth page
 
+The general trace kernel also acts on sources where a bare $Q_5$ is nonzero. The complete $(5,5)$ two-letter target has zero fifth incoming rank at three colours. [Displaced fan actions](FANS.md) · [Full finite-colour equations](TERMINAL_JETS.md)
+
 For the [six-colour flavour singlet](README.md#an-actual-flavour-singlet-fifth-source), the coefficients $O_s$ below give the finite polynomial
 $$
 Q\bigl(O_0+\hbar O_1+\hbar^2O_2+\hbar^3O_3+\hbar^4O_4+\hbar^5O_5\bigr)=0 .
