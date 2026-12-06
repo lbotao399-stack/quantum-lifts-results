@@ -1,12 +1,15 @@
 # Original SU(3) correction coefficients at level 30
 
-For the R-007 representative $O_0$, the corrections $y,z$ obey $Q_0y=-Q_1O_0$ and $Q_1y+Q_0z=-Q_2O_0$. The following computations use the original trace basis and evaluation coordinates over the field with 1000033 elements. Both reductions reproduce every archived row and column digest through the first 40 production stages. [Original source, frame and elimination inputs](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_independent_prime_20261118)
+For the R-007 representative $O_0$, the corrections $y,z$ obey $Q_0y=-Q_1O_0$ and $Q_1y+Q_0z=-Q_2O_0$. The following computations use the original trace basis and evaluation coordinates over the field with 1000033 elements. Both reductions reproduce every archived row and column digest through the first 44 production stages. [Original source, frame and elimination inputs](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_independent_prime_20261118)
 
 | Equations solved jointly | Variables | Rank | Free coefficients | Original evaluations | Native minor modulo 1000033 |
 |---|---:|---:|---:|---:|---:|
 | All 13 first targets | 28311 | 18003 | 10308 | 34901 | 263720 |
 | All first targets and the first 20 second targets | 77639 | 25811 | 51828 | 44953 | 520537 |
 | All first targets and the first 27 second targets | 77639 | 33412 | 44227 | 54626 | 167148 |
+| All first targets and the first 31 second targets | 77639 | 39060 | 38579 | 63359 | 172396 |
+
+The next four original second targets, in order, add ranks $1977,1864,1384,423$. Both reductions agree through stage 44. Direct substitution into 297 original blocks with 672236711 entries gives 253436 zero affine and homogeneous residuals. [Original-coordinate check](data/native-stages/direct-44.json) · [Recovered chart](data/native-stages/recovered-44.json.gz) · [Independent pivot discovery](data/native-stages/discovered-44.json.gz)
 
 The first-order zero-free particular and the complete list of 10308 free indices match the original production files. The first 27 second targets impose $33412-18003=15409$ additional independent conditions on the joint variables. [First-stage certificates](data/native-stages/discovered-13.json.gz) · [Joint certificates](data/native-stages/discovered-40.json.gz)
 
@@ -32,14 +35,14 @@ python "$production/algorithms/su3_independent_prime_20261118/build_native.py"
 python -B first_native.py --repository "$production" --folder "$scratch/native" \
   --targets 0 1 2 3 4 5 6 7 8 9 10 11 12
 python -B first_native.py --repository "$production" --folder "$scratch/native" --order 2 \
-  --targets 13 18 36 30 17 4 2 35 12 31 28 29 8 9 15 16 3 11 21 25 0 1 26 32 20 33 34
+  --targets 13 18 36 30 17 4 2 35 12 31 28 29 8 9 15 16 3 11 21 25 0 1 26 32 20 33 34 24 10 14 27
 python -B native_stages.py --repository "$production" --inputs "$scratch/native" \
-  --exact "$scratch/exact" --out "$scratch/recovered" --count 40
+  --exact "$scratch/exact" --out "$scratch/recovered" --count 44
 python -B native_stages.py --repository "$production" --inputs "$scratch/native" \
-  --exact "$scratch/exact" --out "$scratch/discovered" --count 40 --discover
+  --exact "$scratch/exact" --out "$scratch/discovered" --count 44 --discover
 python -B check_native_stages.py --repository "$production" --native "$scratch/native" \
   --exact "$scratch/exact" --recovered "$scratch/recovered" --discovered "$scratch/discovered" \
-  --count 40 --out "$scratch/direct-40.json"
+  --count 44 --out "$scratch/direct-44.json"
 ```
 
 The complete system has 50 original stages. Its full production replay and end-to-end resource measurement remain open.
