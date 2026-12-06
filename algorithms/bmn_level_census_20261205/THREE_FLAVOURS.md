@@ -20,7 +20,7 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(7,6,2)$ | $(13,82,18,0)$ | $(0,7,5,0)$ |
 | $(7,5,3)$ | open | $(0,3,17,1)$ |
 | $(7,4,4)$ | open | $(0,2,10,1)$ |
-| $(6,6,3)$ | open | $(0,2,9,0)$ |
+| $(6,6,3)$ | $(3,40,24,0)$ | $(0,2,9,0)$ |
 | $(6,5,4)$ | open | $(0,0,14,1)$ |
 | $(5,5,5)$ | $(1,4,7,0)$ | $(0,0,4,0)$ |
 
@@ -139,6 +139,16 @@ $$
 $$
 
 Every class in this block is a proper product, and its Cartan restriction has zero kernel. [Adjacent native ranks and Cartan products](data/highest-Sp3-8-4-3.zip) · [Native product witnesses](data/native-products-Sp3-8-4-3.json)
+
+### The complete symplectic column at (6,6,3)
+
+The incoming spin-four minor at spin three has order $19254$ and determinant $72$ modulo $251$. Its literal reconstruction checks $19254\cdot19510=375645540$ coordinates. The consecutive dimensions are
+
+$$
+34747-15453-19254=40,\qquad 32562-19254-13308=0.
+$$
+
+Forty highest-weight proper products have Cartan coefficient determinant $485923$ modulo $1000003$. The multiplicities in the complete column are $3,40,24$ at $2J=1,3,5$. All other spin labels give zero. [Spin-three and spin-four boundaries and products](data/middle-Sp3-6-6-3.zip) · [Fifth boundary](data/highest-Sp3-6-6-3.zip)
 
 ## Calculation
 

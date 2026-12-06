@@ -356,6 +356,29 @@ $$
 
 The last quotient has dimensions $46451,66377,8531,80$ at $2J=1,3,5,7$. The certificate also gives the dimensions at each ordinary flavour weight after the shift by the first scalar. [Level-30 product character](data/product-index.json) · [Weight-by-weight inclusions](data/sp3-scalar-images.json)
 
+## All scalar factors at symplectic spin five
+
+The native scalar generators $u_2,u_4,u_6$ have $6,15,28$ independent flavour polarizations. Their spin-five source dimensions at levels $26,22,18$ are $840,48,0$. Multiplication by all six quadratics from level 22 to level 26 has rank $6\cdot48=288$. The independent six-diagonal coefficient minors attain the source dimension at every ordinary flavour weight. [Multiplication minors and flavour characters](data/sp3-scalar-ideal-five.json)
+
+| Scalar factors | Tensor-product domain | Native image at level 30 | Kernel |
+|---|---:|---:|---:|
+| All $u_2$ | $6\cdot840=5040$ | 4320 | 720 |
+| All $u_4$ | $15\cdot48=720$ | 720 | 0 |
+| All $u_6$ | $28\cdot0=0$ | 0 | 0 |
+| Combined | 5760 | 5040 | 720 |
+
+For each unordered pair of distinct quadratic traces, the two orders of multiplication give the same native class. Their differences, applied to every level-22 spin-five class, give $\binom{6}{2}\cdot48=720$ independent relations. Indeed, the ordered products with one quadratic and one level-22 source form an independent set of $288$ classes at level 26. In the tensor product with the outer quadratic, exchanging the two distinct traces pairs disjoint ordered basis elements.
+
+Independently, project the complete rational product relations to the recipe coordinates containing no quadratic factor. The number of those coordinates minus the projected relation rank is the dimension of the Cartan product space modulo quadratic products. Repeating this calculation for the quartic factors and for all scalar factors, and evaluating the selected dressed traces on the six diagonal entries, gives Cartan image ranks $4320,720,5040$. The quadratic upper bound $5040-720=4320$ is attained. The quartic map is injective, and the two native images have zero intersection. The quotient of the full spin-five Cartan product image by scalar products has dimension $9371-5040=4331$. [Exact rational projections and independent coefficient minors](scalar_ideal_five.py)
+
+At spin one each proper-product recipe contains exactly one $v_n$ and at least one scalar trace, so the scalar image is the whole $73589$-dimensional native cohomology. At spin seven all three source levels have zero cohomology. None of the 80 spin-seven classes belongs to the scalar image. [Native spin-one basis](data/first-spin-Sp3-image.json) · [Spin-seven products](SPIN_SEVEN.md)
+
+## Scalar preimages of the symplectic spin-three Cartan kernel at (9,3,3)
+
+The $79$ native product classes at highest weight $(9,3,3)$ have Cartan rank $78$. Expand their single integral Cartan relation in the original trace recipes. Of its $613$ nonzero summands, $595$ contain a quadratic scalar. Removing one such scalar gives closed sources at level 26. Removing a sextic scalar from each of the other $18$ summands gives closed sources at level 18. Grouping by the extracted polarization gives six quadratic terms and six sextic terms. Each of these twelve source polynomials restricts nontrivially to the Cartan.
+
+Multiplying the twelve sources back by their scalar factors reproduces all $3014$ native multitrace coefficients. Their sum has zero Cartan polynomial. Replacing the indicated product row by this sum in the native boundary and product minor gives determinant $67$ modulo $251$. Thus the scalar products contain the entire $(9,3,3)$ Cartan-kernel representation, of dimension $(9-3+1)(3-3+1)(9-3+2)/2=28$. [Twelve scalar preimages](data/sp3-933-scalar-preimage.json) · [Literal reassembly and integral Cartan cancellation](scalar_kernel_preimage.py) · [Native quotient minor](data/middle-Sp3-9-3-3.zip)
+
 ## Reproduction
 
 Use the production checkout and prime-251 library from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). The first command reconstructs the charge column, all native minors and the product certificates. The second computes the integral relation from the regenerated products.
@@ -385,6 +408,8 @@ do
 done
 python -B scalar_product_images.py --repository "$production" --verify data/sp3-scalar-images.json \
     data/sp3-level18-native.zip data/sp3-level22-native.zip data/sp3-level26-native.zip
+python -B scalar_ideal_five.py --repository "$production" --verify data/sp3-scalar-ideal-five.json
+python -B scalar_kernel_preimage.py --repository "$production" --verify data/sp3-933-scalar-preimage.json
 python -B replay_column.py --repository "$production" --libraries "$scratch/lib" \
     --archive data/column-G2-9-3-3.zip --scratch "$scratch/933"
 python -B cartan_kernel.py --repository "$production" --products "$scratch/933/products-at-3.json" \

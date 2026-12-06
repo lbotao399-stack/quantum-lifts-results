@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Polarized scalar products and the complete symplectic (6,6,3) column
+
+The quadratic and quartic trace images at spin five have dimensions $4320,720$ and zero intersection. Commuting two quadratic traces accounts for the entire $720$-dimensional kernel. At spin three the 28-dimensional $(9,3,3)$ Cartan-kernel representation lies in the scalar product image. The complete $(6,6,3)$ column brings the census to 328 of 341 blocks. [Polarized multiplication](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#all-scalar-factors-at-symplectic-spin-five) · [Native column](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-column-at-663)
+
 ## 2026-12-06 — Quadratic scalar multiplication into symplectic level 30
 
 The complete derivative-free source levels 18, 22 and 26 have dimensions $2653,11982,47640$. Multiplication by the indicated powers of the native quadratic trace is injective at all three levels. At level 30 the spin-five cohomology at $(8,4,3)$ has dimension $46$ and is spanned by proper products. The two-family census covers 326 of 341 nonempty blocks. [Scalar multiplication](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#quadratic-scalar-multiplication-into-symplectic-level-30) · [Spin-five ranks](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-fifth-spin-block-at-843)
