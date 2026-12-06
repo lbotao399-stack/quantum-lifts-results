@@ -58,6 +58,8 @@ def replay(repository,libraries,data,group,weight,folder):
             opts.extend(["--weight",*map(str,weight)])
         if "source_factor" in packet:
             opts.extend(["--source-factor",str(packet["source_factor"])])
+        if packet.get("shared_traces"):
+            opts.append("--shared-traces")
         subprocess.run([*common,"run",*paths,*opts,"--out",str(folder/"boundary.json")],check=True)
         subprocess.run([*common,"review",*paths,"--packet",str(folder/"boundary.json"),
                         "--out",str(folder/"review.json")],check=True)

@@ -10,9 +10,9 @@ The complete two-flavour classical cohomology consists of proper products. Its f
 | $Sp(3)$, $2J=3$ | 0 | 0 | 0 | 1 | 3 | 2 | 3 | 1 |
 | $G_2$, $2J=1$ | 0 | 5 | 4 | 3 | 3 | 2 | 1 | 1 |
 
-The [three-flavour calculation](THREE_FLAVOURS.md) additionally determines the complete cohomology of seven symplectic and twelve exceptional highest weights.
+The [three-flavour calculation](THREE_FLAVOURS.md) additionally determines the complete cohomology of eight symplectic and twelve exceptional highest weights.
 
-Every class at $2J=0,8,9$ vanishes in both groups. At $2J=7$ each group has 80 proper-product classes in four irreducible flavour representations. At $2J=6$ all exceptional weights and the symplectic singlet vanish. The complete exceptional $(9,3,3)$ column contains a spin-three proper product combination in the kernel of Cartan restriction. The integral product generates 28 independent classes with zero Cartan restriction. The census resolves 140 of 170 nonempty exceptional blocks and 108 of 171 symplectic blocks. [Scalar and upper-spin vanishing](BALANCED.md) · [Spin seven](SPIN_SEVEN.md) · [Spin six](SPIN_SIX.md) · [Cartan kernel](CARTAN_KERNEL.md) · [Every solved and open block](data/level-coverage.json)
+Every class at $2J=0,8,9$ vanishes in both groups. At $2J=7$ each group has 80 proper-product classes in four irreducible flavour representations. At $2J=6$ all exceptional weights and the symplectic singlet vanish. The complete exceptional $(9,3,3)$ column contains a spin-three proper product combination in the kernel of Cartan restriction. The integral product generates 28 independent classes with zero Cartan restriction. The census resolves 141 of 170 nonempty exceptional blocks and 120 of 171 symplectic blocks. [Scalar and upper-spin vanishing](BALANCED.md) · [Spin seven](SPIN_SEVEN.md) · [Spin six](SPIN_SIX.md) · [Cartan kernel](CARTAN_KERNEL.md) · [Every solved and open block](data/level-coverage.json)
 
 The complete two-flavour windows with at most two marked slots at levels 18, 22, 26 and 30 have exact colour characters, native boundary witnesses and proper-product bases. [Derivation and registered comparison](TWO_IMPURITY.md)
 

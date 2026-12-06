@@ -131,7 +131,7 @@ def select_sources(spin,weight,dimensions,factor,seed):
     return recipes,rows,sum(seen.values())
 
 
-def run(repository, libraries, data, group, spin, width, seed, weight=None, factor=None):
+def run(repository, libraries, data, group, spin, width, seed, weight=None, factor=None, shared_traces=False):
     classes = setup(repository)
     with ZipFile(data/f"{group}.zip") as archive:
         chars=json.loads(archive.read("characters.json"))
@@ -141,7 +141,10 @@ def run(repository, libraries, data, group, spin, width, seed, weight=None, fact
         return {int(d):v for d,v in column["blocks"][s]["by_fermions"].items()}
     table=probes(fermions(spin-1),fermions(spin),width,seed)
     recipes,rows,generated=select_sources(spin,weight,fermions(spin),factor,seed)
-    joint,total,_=evaluate(group,251,width,rows,table,classes,libraries)
+    evaluator = evaluate
+    if shared_traces:
+        from shared_trace_evaluation import evaluate as evaluator
+    joint,total,_=evaluator(group,251,width,rows,table,classes,libraries)
     selected,cols,det=panel_minor(joint,251)
     record=dict(group=group,level=30,highest_weight=highest,spin=spin,prime=251,width=width,
                 seed=seed,probes=table,examined_sources=len(rows),native_evaluations=total,
@@ -151,6 +154,8 @@ def run(repository, libraries, data, group, spin, width, seed, weight=None, fact
         record["construction"]="highest_tensor_product"
     if factor is not None:
         record.update(source_factor=factor,generated_sources=generated)
+    if shared_traces:
+        record["shared_traces"] = True
     return record
 
 
@@ -168,7 +173,10 @@ def review(repository,libraries,data,packet,previous=None):
     if len({json.dumps(recipe) for recipe in recipes})!=len(recipes):
         raise ValueError("Repeated singlet source")
     rows=expand_sources(recipes,spin,highest if construction=="highest_tensor_product" else None)
-    joint,total,controls=evaluate(group,prime,packet["width"],rows,packet["probes"],classes,libraries,True)
+    evaluator = evaluate
+    if packet.get("shared_traces"):
+        from shared_trace_evaluation import evaluate as evaluator
+    joint,total,controls=evaluator(group,prime,packet["width"],rows,packet["probes"],classes,libraries,True)
     if sha256(joint.astype("<u2",copy=False).tobytes()).hexdigest()!=packet["evaluation_sha256"]:
         raise ArithmeticError("The integral symbolic variations give different singlet coordinates")
     cols=packet["evaluation_columns"]
@@ -223,6 +231,7 @@ if __name__=="__main__":
     parser.add_argument("--width",type=int)
     parser.add_argument("--weight",type=int,nargs=3)
     parser.add_argument("--source-factor",type=int)
+    parser.add_argument("--shared-traces",action="store_true")
     parser.add_argument("--seed",type=int,default=12061206)
     parser.add_argument("--packet",type=Path)
     parser.add_argument("--incoming-review",type=Path)
@@ -234,7 +243,7 @@ if __name__=="__main__":
             parser.error("Supply a dominant flavour weight of total degree fifteen")
         if a.source_factor is not None and a.source_factor<1:
             parser.error("The source sampling factor must be positive")
-        result=run(a.repository.resolve(),a.libraries.resolve(),a.data,a.group,a.spin,a.width,a.seed,a.weight,a.source_factor)
+        result=run(a.repository.resolve(),a.libraries.resolve(),a.data,a.group,a.spin,a.width,a.seed,a.weight,a.source_factor,a.shared_traces)
     else:
         if a.packet is None:
             parser.error("review requires a packet")

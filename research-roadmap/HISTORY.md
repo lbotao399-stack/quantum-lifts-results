@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Direct level-30 highest-weight cohomology
+
+At symplectic $(7,7,1)$ the cohomology consists of ten proper products at spin one and seventeen at spin three. At $(8,6,1)$ the spin-three dimension is $10109-4763-5298=48$. At exceptional $(7,6,2)$ the spin-five dimension is $4159-1158-2996=5$. The census resolves 141 of 170 nonempty exceptional blocks and 120 of 171 symplectic blocks. [Native boundary and proper-product minors](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#direct-symplectic-highest-weights)
+
 ## 2026-12-06 — The lower-level source of the exceptional Cartan kernel
 
 All sixteen dominant ordinary weights at $G_2$ level 22 are resolved. The spin-three restriction kernel has dimension 42. Multiplication by two quadratic scalar traces and flavour variation maps onto the full 28-dimensional level-30 summand of highest weight $(9,3,3)$. The quotient by proper products vanishes throughout level 22. [Native product, boundary and restriction certificates](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#the-level-22-source-of-the-level-30-kernel)

@@ -12,7 +12,7 @@ At derivative-free level 30 and $2J=7$, both $Sp(3)$ and $G_2$ have exactly 80 c
 
 Every level-30 derivative-free class at $2J=0,8,9$ vanishes for $Sp(3)$ and $G_2$. The exceptional scalar proof gives 7879 explicit primitives and a full determinant of 218 modulo 251. [Proof and complete block inventory](algorithms/bmn_level_census_20261205/BALANCED.md)
 
-At level 30, seven three-flavour highest weights of $Sp(3)$ and twelve of $G_2$ have zero primitive quotient at every spin. At highest weight $(10,3,2)$ the spin-three multiplicity is 122 for $Sp(3)$ and 21 for $G_2$. At spin five the multiplicities are nine and three. [Cohomology, native witnesses and independent checks](algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md)
+At level 30, eight three-flavour highest weights of $Sp(3)$ and thirteen of $G_2$ have zero primitive quotient at every spin. The complete symplectic $(7,7,1)$ column has ten proper-product classes at $2J=1$ and seventeen at $2J=3$. At highest weight $(10,3,2)$ the spin-three multiplicity is 122 for $Sp(3)$ and 21 for $G_2$. At spin five the multiplicities are nine and three. [Cohomology, native witnesses and independent checks](algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md)
 
 At derivative-free level 30 every two-flavour classical class of $Sp(3)$ and $G_2$ is a proper product. The 16 complete flavour columns have zero primitive quotient. At ordinary weight $(8,7,0)$ the symplectic cohomology dimensions are 132 and 10 at spins $2J=1,3$. The exceptional cohomology has dimension 19 at $2J=1$. [All two-flavour cohomology and the complete level character census](algorithms/bmn_level_census_20261205/README.md)
 

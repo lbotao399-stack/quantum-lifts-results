@@ -1,6 +1,6 @@
 # Three-flavour cohomology at level 30
 
-The seven letters, the spin label $2J$ and the classical differential $Q_0$ are those of the [level census](README.md). The following are multiplicities at flavour **highest weight**. Every displayed class has a representative that is a product of at least two universal closed traces of positive degree. The fortuitous and primitive quotients vanish on these columns. Each triple gives the multiplicities at $2J=1,3,5$ in that order. Every other spin in a solved column has zero cohomology.
+The seven letters, the spin label $2J$ and the classical differential $Q_0$ are those of the [level census](README.md). The following are multiplicities at flavour **highest weight**. The displayed cohomology is spanned by products of at least two universal closed traces of positive degree. The fortuitous and primitive quotients vanish on these columns. Each triple gives the multiplicities at $2J=1,3,5$ in that order. Every other spin in a solved column has zero cohomology.
 
 | Flavour highest weight | $Sp(3)$ | $G_2$ |
 |---|---:|---:|
@@ -15,7 +15,7 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(9,3,3)$ | open | $(0,6,6)$ |
 | $(8,6,1)$ | open | $(2,4,0)$ |
 | $(8,5,2)$ | open | $(0,13,7)$ |
-| $(7,7,1)$ | open | $(1,2,0)$ |
+| $(7,7,1)$ | $(10,17,0)$ | $(1,2,0)$ |
 
 ## Calculation
 
@@ -79,7 +79,32 @@ $$
 
 Cartan minors of proper products attain each bound. Weyl alternation gives highest-weight multiplicities $0,13,7$ at spins one, three and five. [Complete native column and independent boundary checks](data/column-G2-8-5-2.zip)
 
+## Direct symplectic highest weights
+
+At $(7,7,1)$ the symplectic cochain dimensions at $2J=0,1,2,3,4,5,6$ are $347,1721,3666,4621,3456,1434,310$. The scalar proof fixes the first outgoing rank at 347. The four consecutive outgoing minors from spin two through five have orders $1364,2302,2302,1154$ and determinants $162,49,81,183$ modulo 251. The incoming rank at spin five is 280. Applying both flavour raising operators to every selected source over the integers gives zero. Independent symbolic variations reproduce $1149853261$ literal trace values. Hence the cohomology bounds from spins one to five are
+
+$$
+\begin{aligned}
+1721-347-1364&=10, &3666-1364-2302&=0,\\
+4621-2302-2302&=17, &3456-2302-1154&=0,\\
+1434-1154-280&=0 .
+\end{aligned}
+$$
+
+For each positive bound, take integral linear combinations of proper closed products and expand them as native graded multitraces. Both simple raising operators annihilate each combination exactly. Restriction to commuting colour variables and exterior fermion coordinates gives identical integral polynomial coefficients before and after expanding the products. The selected coefficient minors have determinants $174911$ and $301395$ modulo $1000003$ at spins one and three. They attain both upper bounds. [Full $(7,7,1)$ certificates](data/highest-Sp3-7-7-1.zip) · [Integral products](highest_product_minor.py)
+
+At spin five this calculation also gives $2403-407-1995=1$ at $(8,6,1)$ and $2957-274-2663=20$ at $(9,3,3)$. The corresponding product minors have determinants $991363$ and $660453$ modulo $1000003$. At $(8,6,1)$ the spin-four group vanishes since $6758-1995-4763=0$. The cohomology in each of these blocks is generated entirely by proper products. [$(8,6,1)$ certificates](data/highest-Sp3-8-6-1.zip) · [$(9,3,3)$ certificates](data/highest-Sp3-9-3-3.zip)
+
+At $(8,6,1)$ the spin-three calculation gives $10109-4763-5298=48$. At symplectic $(9,4,2)$ and exceptional $(7,6,2)$ the spin-five calculations give $3909-542-3347=20$ and $4159-1158-2996=5$. The three integral proper-product minors have determinants $289332$, $8096$ and $32343$ modulo $1000003$, respectively. [Symplectic $(8,6,1)$](data/highest-Sp3-8-6-1.zip) · [Symplectic $(9,4,2)$](data/highest-Sp3-9-4-2.zip) · [Exceptional $(7,6,2)$](data/highest-G2-7-6-2.zip)
+
 ## Reproduction
+
+The direct highest-weight driver rebuilds each native source minor, independently expands its differential and reconstructs the integral product witnesses. Use the same production checkout and prime-251 libraries as for the ordinary columns.
+
+~~~sh
+python -B highest_column.py --repository "$production" --libraries "$scratch/lib" \
+    --archive data/highest-Sp3-7-7-1.zip
+~~~
 
 The exceptional $(9,3,3)$ column requires evaluation of proper products modulo the full incoming differential on noncommuting fields. Its spin-three Cartan restriction has a one-dimensional kernel. [Complete charge column and integral kernel](CARTAN_KERNEL.md)
 
