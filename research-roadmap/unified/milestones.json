@@ -1031,9 +1031,10 @@
       "evidence": [
         "conventions",
         "discussion",
-        "su3_su4_full_jet_scalar_axes"
+        "su3_su4_full_jet_scalar_axes",
+        "su3_su4_full_jet_colour_identity_characters"
       ],
-      "next_action": "Compute both charge-conjugation characters over the entire domain and use each nonempty length complex for the remaining differential and product calculations.",
+      "next_action": "Compute the finite and stable classical differentials in complete level order, retaining trace representatives, exact non-boundary witnesses, all proper products and translation descendants.",
       "id": "L-B06",
       "track": "C",
       "points": 1,
@@ -1045,7 +1046,7 @@
         "F-A05"
       ],
       "receipts": [],
-      "assessment": "The full native charge, length and parity domains are frozen. The one-flavour axes with at most one dotted Taylor degree resolve 2224 of 172270 SU3 blocks and 1948 of 121682 SU4 blocks, including empty spaces. The other sectors still require uniform finite-colour cohomology and product and descendant certificates."
+      "assessment": "The complete SU3 and SU4 domains contain 172270 and 121682 blocks. Every stable and finite cochain dimension and finite-colour identity dimension is verified at fixed conjugation parity. The scalar-axis product and translation quotients are exact. Full differential, proper-product and descendant certificates on the remaining nonempty spaces are outstanding."
     },
     {
       "title": "Unseeded discovery completes two gauge-family level scans",
