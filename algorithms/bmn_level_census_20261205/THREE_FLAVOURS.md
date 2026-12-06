@@ -107,12 +107,46 @@ At $2J=1$ the outgoing rank at each flavour highest weight equals its full scala
 |---|---:|---:|---:|---:|
 | $(7,4,4)$ | 1615 | 166 | 1449 | 139 |
 | $(8,4,3)$ | 2390 | 320 | 2070 | 156 |
+| $(6,5,4)$ | 1942 | 230 | 1712 | 103 |
+| $(7,5,3)$ | 3010 | 441 | 2569 | 171 |
+| $(7,6,2)$ | 1650 | 215 | 1435 | 231 |
+| $(6,6,3)$ | 1354 | 151 | 1203 | 51 |
 
 $$
-1615-166-1449=0,\qquad 2390-320-2070=0 .
+\begin{aligned}
+1615-166-1449&=0, &2390-320-2070&=0,\\
+1942-230-1712&=0, &3010-441-2569&=0,\\
+1650-215-1435&=0, &1354-151-1203&=0 .
+\end{aligned}
 $$
 
-To construct the sources, fill each flavour column with its highest alternating tensor and pair the remaining scalar and fermion slots by the identity. Permute the slots among the traces, vary the resulting integral cochains with the native differential $Q_0$, and select independent rows. The verifier applies both flavour raising operators and $Q_0^2$ to every chosen source over the integers. It expands $Q_0$ before matrix substitution and recovers every entry in the two image rectangles. A nonzero determinant gives a rational rank lower bound. Each bound exhausts the kernel at spin one. [Construction](paired_sources.py) · [Literal variation and determinant](first_spin.py) · [$(7,4,4)$](data/first-spin-G2-7-4-4.zip) · [$(8,4,3)$](data/first-spin-G2-8-4-3.zip)
+To construct the sources, fill each flavour column with its highest alternating tensor and pair the remaining scalar and fermion slots by the identity. Permute the slots among the traces, vary the resulting integral cochains with the native differential $Q_0$, and select independent rows. The verifier applies both flavour raising operators and $Q_0^2$ to every chosen source over the integers. It expands $Q_0$ before matrix substitution and recovers every entry in the six image rectangles. Each nonzero determinant gives a rational rank lower bound that exhausts the kernel at spin one. These six computations complete the 27 flavour positions at $2J=1$. [Construction](paired_sources.py) · [Literal variation](first_spin.py) · [$(7,4,4)$](data/first-spin-G2-7-4-4.zip) · [$(8,4,3)$](data/first-spin-G2-8-4-3.zip) · [$(6,5,4)$](data/first-spin-G2-6-5-4.zip) · [$(7,5,3)$](data/first-spin-G2-7-5-3.zip) · [$(7,6,2)$](data/first-spin-G2-7-6-2.zip) · [$(6,6,3)$](data/first-spin-G2-6-6-3.zip)
+
+### The Cartan restriction image
+
+At spin one there are thirteen scalar letters and one matter fermion. The rank-two Weyl representation of $G_2$ has two scalar matrices $I,-I$, four other rotations of traces $1,1,-1,-1$, and six traceless reflections. The contribution of each Weyl matrix $g$ to the dimension is $3\operatorname{Tr}(g)$ times the degree-thirteen coefficient of $\det(I-tg)^{-3}$. Averaging gives
+
+$$
+\binom{18}{5}+[t^{13}](1-t+t^2)^{-3}=8568+45=8613 ,
+$$
+
+where $[t^{13}]$ extracts the indicated coefficient. The scalar flavour diagrams are $(13-k,k,0)$ for $0\leq k\leq6$. Tensoring with the fermion adds two boxes in distinct rows. For each $k$ the Weyl multiplicity is the average of $\operatorname{Tr}(g)(\det g)^k\operatorname{Tr}(\operatorname{Sym}^{13-2k}g)$, giving $5,4,3,3,2,1,1$ in order. Direct alternating subtraction of the ordinary flavour weights gives the same 27 multiplicities. [Flavour characters and integral product minors](data/first-spin-G2-restriction.json)
+
+At each of the fourteen positive Cartan multiplicities, the native proper-product minor attains the full cohomology dimension. The other thirteen highest weights have zero cohomology. Cartan restriction is therefore injective on the entire spin-one group. Only $(13,1,1)$ has Cartan multiplicity greater than the image, with nine and seven respectively. Its flavour representation has dimension $13\cdot1\cdot14/2=91$. The cohomology has dimension $8613-2\cdot91=8431$, and the cokernel consists of two copies of $(13,1,1)$.
+
+For a Cartan letter, subscripts outside parentheses label its three diagonal coordinates of sum zero in the native seven-dimensional representation. Two representatives of the cokernel are the following Weyl sums, for $j=1,2$. The sum runs over coordinate permutations, and the factor two includes simultaneous sign reversal of all fourteen letters.
+
+$$
+2\sum_{\substack{\sigma\in S_3\\\mathrm{permutations}}}
+\big((\phi_1)_{\sigma(2)}\big)^{12}
+\left[
+(\phi_1)_{\sigma(1)}(\psi_1)_{\sigma(j)}
++(\phi_2)_{\sigma(1)}(\psi_2)_{\sigma(j)}
++(\phi_3)_{\sigma(1)}(\psi_3)_{\sigma(j)}
+\right].
+$$
+
+The three terms in brackets contract the scalar and dual fermion flavours. The twelve remaining first-flavour scalars are highest weight. Together with the seven restricted proper products, these polynomials have a coefficient minor of determinant $316432$ modulo $1000003$. Expanding the twelve signed Weyl matrices over the integers gives the same minor. [Construction](first_spin_restriction.py) · [Independent polynomial expansion](review_first_spin_restriction.py)
 
 ## Reproduction
 
@@ -123,6 +157,9 @@ python -B highest_column.py --repository "$production" --libraries "$scratch/lib
     --archive data/highest-Sp3-7-7-1.zip
 python -B first_spin.py --repository "$production" --libraries "$scratch/lib" \
     replay data/first-spin-G2-7-4-4.zip
+python -B first_spin_restriction.py --repository "$production" --out "$scratch/first-spin-restriction.json"
+cmp "$scratch/first-spin-restriction.json" data/first-spin-G2-restriction.json
+python -B review_first_spin_restriction.py --repository "$production" data/first-spin-G2-restriction.json
 ~~~
 
 The exceptional $(9,3,3)$ column requires evaluation of proper products modulo the full incoming differential on noncommuting fields. Its spin-three Cartan restriction has a one-dimensional kernel. [Complete charge column and integral kernel](CARTAN_KERNEL.md)

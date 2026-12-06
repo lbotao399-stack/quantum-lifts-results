@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — The complete exceptional spin-one cohomology at level 30
+
+All 27 highest weights are resolved. The 8431 cohomology classes restrict injectively to a Cartan space of dimension 8613. Two explicit highest-weight Weyl sums extend the seven lifted copies at $(13,1,1)$ to nine. Their joint determinant is 316432 modulo 1000003. [Flavour decomposition and integral coefficients](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-cartan-restriction-image)
+
 ## 2026-12-06 — Exceptional spin-one boundaries
 
 At level 30 the spin-one cohomology vanishes at flavour highest weights $(7,4,4)$ and $(8,4,3)$. The incoming native minors have orders 1449 and 2070 and determinants 139 and 156 modulo 251. [Cochain dimensions and certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#exceptional-spin-one-highest-weights)
