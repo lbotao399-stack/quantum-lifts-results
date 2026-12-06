@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Exceptional spin-six vanishing and a 28-dimensional Cartan kernel subrepresentation
+
+At spin six the last exceptional highest weight gives $5038-1109-3929=0$, completing all 27 positions. At spin three the two simple raising targets of the integral Cartan-null class have injective restrictions of ranks 77 and 113. Its highest weight $(9,3,3)$ generates 28 independent proper-product classes. [Spin-six calculation](../algorithms/bmn_level_census_20261205/SPIN_SIX.md) · [Flavour orbit](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#flavour-orbit-at-spin-three)
+
 ## 2026-12-06 — A nonzero class with zero Cartan restriction
 
 At exceptional ordinary weight $(9,3,3)$ and spin three, the cohomology has dimension $18307-8132-10025=150$. All 150 classes are products. One integral combination vanishes on every Cartan polynomial coefficient and has noncommuting replacement determinant 123 modulo 251. The full column and sixteen spin-six highest-weight certificates bring the resolved total to 134 of 170 exceptional and 107 of 171 symplectic blocks. [Integral relation](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md) · [Spin-six certificates](../algorithms/bmn_level_census_20261205/SPIN_SIX.md)

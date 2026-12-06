@@ -15,6 +15,14 @@ The singlet sources contract scalar and matter-fermion flavour slots with the in
 
 The archive stores one nonzero outgoing minor and its independent check for each listed weight. For each weight, the outgoing rank plus the incoming rank equals the full unsigned highest-weight multiplicity. The two singlet reviews evaluate 520662870 and 2923130016 literal trace values respectively. [Certificates by group and weight](data/spin-six.zip) · [Coverage with overlaps counted once](data/level-coverage.json)
 
+For $G_2$ the last open highest weight at this spin is $(6,5,4)$. Its unsigned cochain dimension is $5038$ and the incoming rank from spin seven is $1109$. A native minor of order $3929$ has determinant $76$ modulo $251$. Independent variations verify $7858$ raising equations, $3929$ nilpotence equations and $2779259044$ literal trace values. Thus
+
+$$
+5038-1109-3929=0 .
+$$
+
+Among the 27 dominant flavour triples at level 30, twelve have no spin-six cochains. Each of the fifteen nonempty highest-weight blocks now has zero cohomology. Complete reducibility gives vanishing for the entire exceptional spin-six flavour representation. [Block inventory](data/level-coverage.json)
+
 Use the prime-251 libraries from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). To regenerate a certificate, give its group and highest weight. For example,
 
 ~~~sh
