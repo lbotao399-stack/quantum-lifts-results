@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Native symplectic and exceptional product specialization
+
+The complete spin-one specialization has rank $8431$ and kernel dimension $65158$. At spin seven it is an isomorphism on all 80 classes. Five further cohomology blocks complete the symplectic spin-one row and the $(7,6,2)$ column. The census covers 154 of 171 symplectic blocks. [Specialization matrices](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#specialization-on-native-cohomology-at-spins-one-and-seven) · [Boundary ranks](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#completion-of-the-symplectic-spin-one-row)
+
 ## 2026-12-06 — Complete symplectic level-30 flavour singlet
 
 The singlet has multiplicities $1,4,7$ at spin labels $1,3,5$ and zero elsewhere. The spin-one multiplicity at highest weight $(8,4,3)$ is $13$. Proper-product minors attain all three newly verified bounds. This resolves 149 of 171 nonempty symplectic blocks. [Exact boundary ranks and products](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-flavour-singlet)

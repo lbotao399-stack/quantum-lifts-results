@@ -17,7 +17,7 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(8,5,2)$ | $(24,140,28,0)$ | $(0,13,7,0)$ |
 | $(8,4,3)$ | open | $(0,5,13,1)$ |
 | $(7,7,1)$ | $(10,17,0,0)$ | $(1,2,0,0)$ |
-| $(7,6,2)$ | open | $(0,7,5,0)$ |
+| $(7,6,2)$ | $(13,82,18,0)$ | $(0,7,5,0)$ |
 | $(7,5,3)$ | open | $(0,3,17,1)$ |
 | $(7,4,4)$ | open | $(0,2,10,1)$ |
 | $(6,6,3)$ | open | $(0,2,9,0)$ |
@@ -105,6 +105,20 @@ The spin-five boundary minors at $(8,5,2)$ and $(6,6,3)$ have determinants $37$ 
 | $(5,5,5)$ | 4 | $13411-7186-6225=0$ | |
 
 The spin-two boundary minor at $(8,4,3)$ has determinant $102$ modulo $251$. At $(5,5,5)$ the spin-three, four and five determinants are $15,158,217$ in the same field. The independent proper products attain the remaining dimensions. The complete level-30 flavour singlet has one class at $2J=1$, four at $2J=3$ and seven at $2J=5$. Every other spin vanishes. [$(8,4,3)$ witnesses](data/first-spin-Sp3-8-4-3.zip) · [Singlet middle boundaries and four products](data/middle-Sp3-5-5-5.zip) · [Singlet fifth boundary](data/highest-Sp3-5-5-5.zip)
+
+### Completion of the symplectic spin-one row
+
+At level 30 the last spin-one block has flavour highest weight $(7,5,3)$. The scalar boundary has rank $2522$, and the spin-two boundary contains a minor of order $13433$ with determinant $72$ modulo $251$. The eleven proper products have Cartan coefficient determinant $791419$ modulo $1000003$.
+
+| Highest weight | $2J$ | Cochain dimension minus outgoing and incoming ranks | Proper-product determinant modulo $1000003$ |
+|---|---:|---:|---:|
+| $(7,5,3)$ | 1 | $15966-2522-13433=11$ | $791419$ |
+| $(7,6,2)$ | 4 | $25637-16214-9423=0$ | |
+| $(7,6,2)$ | 5 | $12441-9423-3000=18$ | $697495$ |
+| $(7,4,4)$ | 2 | $26178-7625-18553=0$ | |
+| $(7,4,4)$ | 5 | $21098-15083-5984=31$ | $927793$ |
+
+This completes the $(7,6,2)$ column. Its multiplicities at $2J=1,3,5$ are $13,82,18$, with zero at all other spins. The fifth boundary determinants for $(7,6,2)$ and $(7,4,4)$ are $123$ and $31$ modulo $251$. [Spin-one witnesses](data/first-spin-Sp3-7-5-3.zip) · [$(7,6,2)$ fifth boundary](data/highest-Sp3-7-6-2.zip) · [$(7,4,4)$ third boundary](data/middle-Sp3-7-4-4.zip) · [$(7,4,4)$ fifth boundary](data/highest-Sp3-7-4-4.zip)
 
 ## Calculation
 

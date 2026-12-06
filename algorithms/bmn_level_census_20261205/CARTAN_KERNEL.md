@@ -315,6 +315,17 @@ $$
 
 Every other highest weight gives zero. Choosing independent native product lifts of each Cartan product basis leaves $170$ more odd-spin than even-spin classes in the quotient, since $28+2\cdot35+2\cdot27+10+8=170$. At $(9,3,3)$ the extra highest vector is already identified as a proper product with zero Cartan restriction. The index alone leaves the native representatives and cancelling pairs at open weights undetermined. For the completed exceptional census the same difference is $21926-21543=383=155+228$, and the independent native calculation identifies the two kernel dimensions at spins three and five. [All 27 highest weights in both groups](data/product-index.json) · [Index and character checks](product_index.py)
 
+## Specialization on native cohomology at spins one and seven
+
+At level 30 and spin labels $2J=1,7$, the native classes of both groups are spanned by universal proper products and restrict injectively to their colour Cartans. The exceptional Cartan is the trace-zero plane of the three positive symplectic diagonal entries, with their three negative partners. The additional zero entry in the seven-dimensional exceptional trace contributes zero to every positive-degree word. Restricting each symplectic product polynomial to this plane gives its exceptional product polynomial. A relation between symplectic classes vanishes on the plane, and injectivity on the exceptional side makes the induced map on these two cohomology rows well defined. [Cartan substitution](data/cartan-plane.json) · [Complete symplectic spin-one restriction](data/restriction-Sp3-1.json)
+
+| $2J$ | Symplectic dimension | Exceptional dimension | Rank | Kernel dimension |
+|---:|---:|---:|---:|---:|
+| 1 | 73589 | 8431 | 8431 | $73589-8431=65158$ |
+| 7 | 80 | 80 | 80 | $80-80=0$ |
+
+At $2J=7$ the four nonzero highest weights are $(8,4,3),(7,5,3),(7,4,4),(6,5,4)$. In the recorded product bases the coefficient is $1$ on each. Their flavour dimensions sum to $35+27+10+8=80$. At $2J=1$ the coefficient comparison constructs a preimage of every exceptional highest-weight class and gives integer vectors spanning the rational kernel. A second calculation evaluates all 556 spin-one and four spin-seven source vectors on twelve integer Cartan assignments with six independent exterior generators. The target evaluations have full column-space dimension, and each recorded kernel vector evaluates to zero. [Rational matrices, preimages and kernels](data/native-specialization-1-7.json) · [Independent integer evaluation](review_native_specialization.py)
+
 ## Reproduction
 
 Use the production checkout and prime-251 library from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). The first command reconstructs the charge column, all native minors and the product certificates. The second computes the integral relation from the regenerated products.
@@ -334,6 +345,9 @@ python -B cartan_plane.py --repository "$production" --verify data/cartan-plane.
 python -B flavour_spectrum.py --repository "$production" --group G2 --verify data/flavour-spectrum-G2.json
 python -B restriction_spectrum.py --repository "$production" --group G2 --all-spins --verify data/restriction-G2.json
 python -B restriction_spectrum.py --repository "$production" --group Sp3 --spin 7 --verify data/restriction-Sp3-7.json
+python -B restriction_spectrum.py --repository "$production" --group Sp3 --spin 1 --verify data/restriction-Sp3-1.json
+python -B native_product_specialization.py --repository "$production" --verify data/native-specialization-1-7.json
+python -B review_native_specialization.py --repository "$production" data/native-specialization-1-7.json
 python -B replay_column.py --repository "$production" --libraries "$scratch/lib" \
     --archive data/column-G2-9-3-3.zip --scratch "$scratch/933"
 python -B cartan_kernel.py --repository "$production" --products "$scratch/933/products-at-3.json" \
