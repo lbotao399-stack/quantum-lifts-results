@@ -774,5 +774,21 @@
     "path": "algorithms/bmn_level_census_20261205/SPIN_SIX.md",
     "finding": "All fifteen nonempty and twelve empty exceptional highest-weight positions vanish at spin six. The last block satisfies 5038-1109-3929=0.",
     "review": "The last native determinant is 76 modulo 251. Independent variation checks 3929 nilpotence equations, 7858 raising equations and 2779259044 literal trace values. The coverage inventory removes overlapping certificates."
+  },
+  "level30_direct_highest": {
+    "title": "Direct level-30 highest-weight cohomology and proper products",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b5decff3e16e5efeec223726649b0fe32a1d2b2a/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
+    "commit": "b5decff3e16e5efeec223726649b0fe32a1d2b2a",
+    "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
+    "finding": "The symplectic (7,7,1) and (8,6,1) columns have multiplicities (10,17,0) and (28,48,1) at spins one, three and five. Fourteen symplectic and two exceptional positions have been added since 170a30e.",
+    "review": "Integral products pass exact closure, both raising equations and two Cartan polynomial expansions. The native boundary checks reproduce each full rectangular hash, all integer nilpotence checks and the nonzero determinants."
+  },
+  "level30_singlet_multiplication": {
+    "title": "The four exceptional spin-five singlets and their level-22 sources",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b5decff3e16e5efeec223726649b0fe32a1d2b2a/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "commit": "b5decff3e16e5efeec223726649b0fe32a1d2b2a",
+    "path": "algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "finding": "The full and Cartan-null source multiplicity spaces of dimensions four and three have multiplication ranks three and two. The fifth flavour trace of the quadratic fermionic graviton completes the four-dimensional target.",
+    "review": "All 78 ordinary source products and eight Cartan relations are reconstructed. Direct singlet projection agrees with contraction after projection. The three noncommuting determinants are 51, 196 and 118 modulo 251."
   }
 }
