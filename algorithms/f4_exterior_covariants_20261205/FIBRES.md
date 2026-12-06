@@ -61,3 +61,21 @@ do
 done
 python -B review_integral.py --replays "$scratch"
 ```
+
+## Cost of the complete native solve
+
+The measured replay starts with the original cochain recipes. It builds both integral middle frames and every incident predecessor action, constructs the separating covectors, solves for the prescribed 6991 free coordinates and checks the result on the native tables. It also decomposes the original closed product. All 34 trace and graph reconstruction passes agree with the published coordinates. The two rational projections and the original modular frame give respectively 1851, 2236 and 3720 zero coordinates on the recovered relation. [Measured commands and checks](data/integral/resource-costs.json.gz)
+
+| Invocation | User plus system CPU seconds |
+|---|---:|
+| Initial run, including the interruption at stage 44 | 4166.01 |
+| Restart through stage 106 | 13682.96 |
+| Sixteen additional independent evaluations | 11776.76 |
+| Total | 29625.73 |
+
+The largest individual process used 1627586560 bytes of resident memory. The total includes the parent processes and the interrupted attempt. The nested child counters independently give 29621.540841 CPU seconds. Each integral table is compared with the original before the solution is accepted. [Restartable calculation](replay_fibre.py) · [Independent evaluations](parallel_reviews.py) · [Receipt check](resource_costs.py)
+
+~~~sh
+python -B replay_fibre.py run "$scratch"
+python -B resource_costs.py verify data/integral/resource-costs.json.gz
+~~~
