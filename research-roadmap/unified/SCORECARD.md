@@ -87,7 +87,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 0 / 1 | open |
 | [L-D06](MILESTONES.md#l-d06) | The higher-page engine has no hard-coded order ceiling | 1 / 1 | met |
 | [L-D09](MILESTONES.md#l-d09) | The first incoming order is predicted uniformly for orthogonal powers | 0 / 1 | open |
-| [L-D10](MILESTONES.md#l-d10) | Almost all perturbative lifts in the frozen region are decided | 0 / 1 | open |
+| [L-D10](MILESTONES.md#l-d10) | Almost all perturbative lifts in the frozen region are decided | 0 / 1 | partial |
 | [L-E01](MILESTONES.md#l-e01) | Known protected sectors are rigorously removed from the instanton search | 1 / 1 | met |
 | [L-E02](MILESTONES.md#l-e02) | The instanton normalization machinery passes a physical control | 1 / 1 | met |
 | [L-E03](MILESTONES.md#l-e03) | One complete physical instanton source/target channel is fixed | 0 / 1 | open |

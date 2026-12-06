@@ -974,5 +974,13 @@
     "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
     "finding": "At spin labels three and four the cohomology multiplicities are 52 and zero. All 52 spin-three classes are proper products. Their integral Cartan coefficient matrix has rank 51, with one nonexact kernel representation of dimension 10.",
     "review": "The literal trace reconstruction verifies all 509343377 entries of the fourth-spin frame. A separate native substitution reproduces the joint product determinant 152 modulo 251. Cartan coefficient elimination gives the rank-51 minor and an integral relation with noncommuting determinant 83."
+  },
+  "unitary_full_jet_quantum_through16": {
+    "title": "Complete perturbative fate of SU3 and SU4 full jets through level 16",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/adf40a011700032c8851d17f0ca5ae403c66898c/algorithms/su_full_jet_census_20261206/README.md",
+    "commit": "adf40a011700032c8851d17f0ca5ae403c66898c",
+    "path": "algorithms/su_full_jet_census_20261206/README.md",
+    "finding": "All 13064 three-colour classes and 20796 four-colour classes survive every allowed perturbative order. The 507 chains at each rank have maxima zero, one and two in 389, 106 and 12 cases. The aggregate raw second-order rank is 29 at both ranks. The induced second differential vanishes on every charge.",
+    "review": "Independent integer native and Python trace implementations reproduce the finite maps, conjugation commutation, nilpotence and parity-preserving lifts. At every total degree the full rational rank equals the diagonal classical rank sum."
   }
 }

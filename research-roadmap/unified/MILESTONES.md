@@ -1820,7 +1820,7 @@ Maximum: **20 points**.
 
 **Scored prerequisites:** F-A01, F-A02, F-A03, F-A04.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** The full SU3 and SU4 jet complexes through level 16 have zero induced second differential on every classical class. At both ranks the raw second-order cochain rank sum is 29. A positive second-page certificate is outstanding.
 
 **Next calculation:** Choose a complete d1-surviving source/target channel and decide its full d2 quotient.
 
@@ -1845,6 +1845,8 @@ Maximum: **20 points**.
 **Original protocols:** certificates, novelty.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [unitary_full_jet_quantum_through16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/adf40a011700032c8851d17f0ca5ae403c66898c/algorithms/su_full_jet_census_20261206/README.md).
 
 ### F-E06
 
@@ -2000,13 +2002,13 @@ Maximum: **20 points**.
 
 ### L-D10
 
-**Almost all perturbative lifts in the frozen region are decided — 1 points — open**
+**Almost all perturbative lifts in the frozen region are decided — 1 points — partial**
 
 **Scored prerequisites:** F-E04, L-B10, L-D04, L-D05, L-D06.
 
-**Assessment:** Neither complete denominators nor this coverage are available. No valid positive undeformed-N4 second differential or order-four-and-higher example was located.
+**Assessment:** Every classical class through level 16 in the full SU3 and SU4 jet complexes survives to its final page, with 13064 and 20796 permanent classes. The full core denominators, remaining groups and named frontier targets are open.
 
-**Next calculation:** Generate the per-block order bounds and a work queue from the certified classical census.
+**Next calculation:** Extend the charge-resolved order bounds and parity-preserving corrections beyond level 16 and retain every open core or named target in the coverage denominator.
 
 #### Source test L-D10
 
@@ -2026,7 +2028,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md).
+**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [unitary_full_jet_quantum_through16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/adf40a011700032c8851d17f0ca5ae403c66898c/algorithms/su_full_jet_census_20261206/README.md).
 
 ## F · Physical instanton programme / 非微扰
 

@@ -1552,9 +1552,11 @@
       "title": "First positive undeformed-N4 d2 certificate in the stated complex",
       "scope": "One new nonzero d2 in the same relative holomorphic complex and conventions used by the repository.",
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        "unitary_full_jet_quantum_through16"
+      ],
       "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
+      "assessment": "The full SU3 and SU4 jet complexes through level 16 have zero induced second differential on every classical class. At both ranks the raw second-order cochain rank sum is 29. A positive second-page certificate is outstanding.",
       "next_action": "Choose a complete d1-surviving source/target channel and decide its full d2 quotient.",
       "id": "F-E05",
       "track": "E",
@@ -1704,13 +1706,14 @@
     {
       "title": "Almost all perturbative lifts in the frozen region are decided",
       "scope": "The core region and every named frontier target in SCOPE.md.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "discussion",
         "f4_withdrawal",
-        "conventions"
+        "conventions",
+        "unitary_full_jet_quantum_through16"
       ],
-      "next_action": "Generate the per-block order bounds and a work queue from the certified classical census.",
+      "next_action": "Extend the charge-resolved order bounds and parity-preserving corrections beyond level 16 and retain every open core or named target in the coverage denominator.",
       "id": "L-D10",
       "track": "E",
       "points": 1,
@@ -1725,7 +1728,7 @@
         "L-D06"
       ],
       "receipts": [],
-      "assessment": "Neither complete denominators nor this coverage are available. No valid positive undeformed-N4 second differential or order-four-and-higher example was located."
+      "assessment": "Every classical class through level 16 in the full SU3 and SU4 jet complexes survives to its final page, with 13064 and 20796 permanent classes. The full core denominators, remaining groups and named frontier targets are open."
     },
     {
       "title": "Known protected sectors are rigorously removed from the instanton search",
