@@ -23,6 +23,8 @@ $$
 
 Among the 27 dominant flavour triples at level 30, twelve have no spin-six cochains. Each of the fifteen nonempty highest-weight blocks now has zero cohomology. Complete reducibility gives vanishing for the entire exceptional spin-six flavour representation. [Block inventory](data/level-coverage.json)
 
+For the symplectic highest weight $(6,6,3)$, the independent minor has determinant $91$ modulo $251$ and gives $6446-1164-5282=0$. Three symplectic spin-six positions remain open.
+
 Use the prime-251 libraries from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). To regenerate a certificate, give its group and highest weight. For example,
 
 ~~~sh

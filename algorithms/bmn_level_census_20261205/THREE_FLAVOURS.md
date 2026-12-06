@@ -14,6 +14,7 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(9,4,2)$ | open | $(0,20,5)$ |
 | $(9,3,3)$ | open | $(0,6,6)$ |
 | $(8,6,1)$ | open | $(2,4,0)$ |
+| $(8,5,2)$ | open | $(0,13,7)$ |
 | $(7,7,1)$ | open | $(1,2,0)$ |
 
 ## Calculation
@@ -67,6 +68,16 @@ $$
 $$
 
 The independent calculations reproduce 618906183 joint boundary coordinates across the three columns. Signed Weyl alternation on the certified ordinary cohomology gives the highest weights in the first table. [Symplectic $(10,3,2)$](data/column-Sp3-10-3-2.zip) · [Symplectic $(9,5,1)$](data/column-Sp3-9-5-1.zip) · [Exceptional $(9,4,2)$](data/column-G2-9-4-2.zip)
+
+## Exceptional ordinary weight $(8,5,2)$
+
+The native boundary ranks from spin one through seven are $1697,8457,14215,12935,6025,1383,100$. The only nonzero cohomology dimensions are
+
+$$
+10254-1697-8457=100,\qquad 27286-14215-12935=136,\qquad 7423-6025-1383=15 .
+$$
+
+Cartan minors of proper products attain each bound. Weyl alternation gives highest-weight multiplicities $0,13,7$ at spins one, three and five. [Complete native column and independent boundary checks](data/column-G2-8-5-2.zip)
 
 ## Reproduction
 
