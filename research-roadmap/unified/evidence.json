@@ -966,5 +966,13 @@
     "path": "algorithms/su_full_jet_census_20261206/README.md",
     "finding": "Each group has 8484 registered blocks. The exact cohomology dimensions are 13064 and 20796. The stable-cycle image is surjective in every block. Modulo the unit, all proper products and both translations, the quotient dimensions are 104 and 232.",
     "review": "Independent integer traceless-colour frames, native letter differentials, cycle and dual pairings, stable-image ranks, exhaustive products and translations reproduce both archives. The polynomial-entry and antisymmetrizer solvers give identical certificates for every charge through level 14."
+  },
+  "sp3_complete_744": {
+    "title": "Complete symplectic (7,4,4) cohomology and spin-three Cartan kernel",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f7e49312103bcf5f68011a33d246987d2c078a35/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
+    "commit": "f7e49312103bcf5f68011a33d246987d2c078a35",
+    "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
+    "finding": "At spin labels three and four the cohomology multiplicities are 52 and zero. All 52 spin-three classes are proper products. Their integral Cartan coefficient matrix has rank 51, with one nonexact kernel representation of dimension 10.",
+    "review": "The literal trace reconstruction verifies all 509343377 entries of the fourth-spin frame. A separate native substitution reproduces the joint product determinant 152 modulo 251. Cartan coefficient elimination gives the rank-51 minor and an integral relation with noncommuting determinant 83."
   }
 }
