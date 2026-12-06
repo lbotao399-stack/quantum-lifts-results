@@ -69,6 +69,43 @@ For the pure target-31 source, take $y=0$. Prescribe the 269 rational coefficien
 
 The three second targets $\{19,31,32\}$ are inclusion-minimal for enforcing $\gamma=\alpha$ given the first equation. On removing 31 the two remaining right-hand sides vanish. On removing 32 the 269-coefficient primitive solves the remaining pair. On removing 19 a different primitive with 424 coefficients in classical source profile 38 solves the remaining pair. Its only possible targets are 16, 19, 24 and 31. Both primitives reproduce the target-31 source over the rationals. The second row of the colour table also forces $\gamma=\alpha$ by stage 41 of the original ordering. [Support inventories and exact substitutions](check_sparse_source_ward.py)
 
+## The first stage that forces each coefficient
+
+In the original production order, first target 9 enters last at stage 13. Through stage 12, scaling the original solution by $\beta$ solves every equation present. At stage 13 the nonzero first-order coefficient $2064805490/3$ forces $\alpha=\beta$.
+
+To vary $\gamma$ with $\alpha=\beta$ fixed, add a second correction supported on classical source profiles 14 and 38. Their only possible targets are, respectively, $\{2,6,16\}$ and $\{16,19,24,31\}$. Of these six targets, only 2, 16 and 31 occur in the first 40 stages. The rational vector in the packet satisfies
+
+$$
+(Q_0z)_2=0,\qquad (Q_0z)_{16}=0,\qquad (Q_0z)_{31}=(-Q_2O_0)_{31}.
+$$
+
+Its 866 nonzero coefficients lie on an order-866 minor of determinant 350798 modulo 1000033. Direct substitution checks all $178+768+480=1426$ rational evaluations. On the three target spaces the evaluation maps have full-rank minors of orders 146, 734 and 434, with respective determinants 917319, 491432 and 813115 at the same prime. Hence the equalities hold as cochain identities. Adding $(\gamma-\alpha)z$ to the original scaled solution accommodates every rational $\gamma$ through stage 40. [Rational primitive and selected minor](data/source-ward/stage-40-primitive.json.gz) · [Separate substitution and target-frame checks](data/source-ward/stage-41-review.json)
+
+Stage 41 adds target 24. The Ward evaluation with coefficient 4129056 then sees only targets $20,21,24,25,31$, all present. Any solution gives $4129056(\gamma-\alpha)=0$. The resulting exact conditions on the original three input coefficients are
+
+| Production stages imposed | Necessary and sufficient condition |
+|---|---|
+| 1 through 12 | All rational triples are admitted |
+| 13 through 40 | $\alpha=\beta$ |
+| 41 through 50 | $\alpha=\beta=\gamma$ |
+
+To reproduce, recover the four classical action blocks for the pairs (target, source) $(2,14),(16,14),(16,38),(31,38)$ with the rational action command below. Supply these blocks to the exact solve and independent check. [Rational solver](source_threshold.py) · [Independent checker](check_source_threshold.py)
+
+~~~sh
+package="$production/algorithms/su3_independent_prime_20261118"
+reference="$production/data/N4_SU3_j30_independent_residuals_20261118.json"
+for pair in '2 14' '16 14' '16 38' '31 38'
+do
+  set -- $pair
+  python -B action.py --package "$package" --reference "$reference" --order 2 \
+    --target "$1" --kind second_Q0 --source "$2" --chunk 8 --folder "$scratch/exact"
+done
+python -B source_threshold.py --repository "$production" --actions "$scratch/exact" \
+  --out "$scratch/stage-40.json.gz"
+python -B check_source_threshold.py --repository "$production" --actions "$scratch/exact" \
+  --payload "$scratch/stage-40.json.gz" --out "$scratch/stage-41.json"
+~~~
+
 ## A trace identity at three colours
 
 The three-fermion part of $Q_0(-Q_2O_0)_{31}$ contains two letters of species $(0,2)$, seven of $(1,0)$ and one of $(2,0)$. Its only possible parents are 16, 17, 18 and 31. In these four profiles the image of the 269-coefficient primitive equals the pure target-31 source. Consequently its next projected derivative equals the corresponding component of $Q_0^2z=0$. This proves an identity of 37395 cyclic multitraces on arbitrary traceless $3\times3$ colour matrices with the original exterior signs.

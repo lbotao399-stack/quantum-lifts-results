@@ -4,6 +4,8 @@ Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://gith
 
 In the $SU(3)$ R-007 equations, changing the relative direct second-order source coefficient while enforcing its target requires residuals on at least two other target profiles. One rational correction attains 35 of the 37 equations, with residuals only on 21 and 32. Its classical derivative proves a 37395-term trace identity that first fails at four colours. [Proof and rational certificates](algorithms/su3_coupled_rank_20261205/SOURCES.md#two-unavoidable-second-target-residuals)
 
+The three source amplitudes remain unrestricted through the twelfth original stage. The first ratio is fixed at stage 13 and the second at stage 41. [Rational proof of both thresholds](algorithms/su3_coupled_rank_20261205/SOURCES.md#the-first-stage-that-forces-each-coefficient)
+
 For level-30 $SU(3)$, two native eliminations reproduce 40 of the 50 original stages at prime 1000033. They give rank 33412 with 44227 free coefficients. On all first targets and second targets 12, 28 and 29, the rational joint rank is 19578. Exactly 17976 independent first sources extend when the three second sources vanish. [Production stages](algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md) · [Rational source conditions](algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md#which-first-order-sources-extend)
 
 On second targets 12, 28 and 29 the rational classical image has codimension 27. The quantum action fills this quotient. Two of its conditions couple targets 28 and 29. [Explicit conditions on all incident coefficients](algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md)

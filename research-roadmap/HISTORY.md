@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Exact stages of the SU3 source constraints
+
+The first source ratio is forced at stage 13 and the second at stage 41. An explicit rational primitive with 866 nonzero coordinates accommodates independent rescaling of the second source through stage 40. A nonzero Ward evaluation on the next target proves the threshold. [Proof and original evaluation frames](../algorithms/su3_coupled_rank_20261205/SOURCES.md#the-first-stage-that-forces-each-coefficient)
+
 ## 2026-12-05 — SU3 source conditions on the full first image
 
 On second targets 12, 28 and 29, exactly 17976 of the 18003 independent rational first-source directions extend at zero second source. The complementary 27 directions are explicit and have determinant 47304. Independent native reductions also agree through 40 of 50 original stages. The full production gate remains partial. [Exact source calculation](../algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md#which-first-order-sources-extend) · [Original stage checks](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
