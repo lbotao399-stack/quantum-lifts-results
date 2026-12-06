@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete unitary full-jet cohomology through level 16
+
+Every full-jet block through level 16 is resolved for $SU(3)$ and $SU(4)$. The classical cohomology dimensions are $13064$ and $20796$. All classes lift to stable rank. The positive-degree quotients by proper products and translations have dimensions $104$ and $232$. [Cycle representatives, duals and level counts](../algorithms/su_full_jet_census_20261206/README.md#complete-classical-cohomology-through-level-16)
+
 ## 2026-12-06 — Complete symplectic (8,4,3) column
 
 The classical multiplicities are $13,123,46,1$ at spin labels $1,3,5,7$ and zero at every other spin. The spin-three Cartan kernel has dimension $70$ after flavour multiplicity. At $(7,5,3)$ the fifth-spin multiplicity is $52$. The census resolves $170+162=332$ of 341 nonempty blocks. [Boundary and product certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-column-at-843)

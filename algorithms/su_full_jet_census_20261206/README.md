@@ -84,3 +84,33 @@ From this directory use Python with python-flint and the [pinned production sour
 python -B scalar_axes.py --verify data/scalar-axes.json
 python -B review_scalar_axes.py --repository "$production" --verify data/scalar-axes-review.json
 ~~~
+
+## Complete classical cohomology through level 16
+
+Each archive gives the stable trace basis, its finite-colour quotient, the classical differential, closed representatives and duals against the complete boundary. The counts include the unit once for each group. Both conjugation parities and both dotted directions enter at every allowed charge and length. [Three-colour certificates](data/su3-through16.zip) · [Four-colour certificates](data/su4-through16.zip)
+
+| Group | Registered blocks | Nonzero cohomology blocks | Cohomology dimension | Proper products | Translations | Intersection | Positive quotient | Fortuitous quotient |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| $SU(3)$ | 8484 | 1962 | 13064 | 12234 | 4346 | 3621 | 104 | 0 |
+| $SU(4)$ | 8484 | 1985 | 20796 | 19393 | 6026 | 4856 | 232 | 0 |
+
+Antisymmetrizing $N+1$ defining-colour slots gives integral identities. After graded cyclic reduction, their rational rank equals the difference between the stable and finite characters for each letter content. Independently, evaluate the proposed basis on integer traceless matrices, polarizing each repeated odd letter with exterior coefficients. The evaluation matrix has the full character rank, and the displayed quotient coordinates give every evaluated trace exactly. The checker then differentiates every trace letter by letter. In each conjugation sector it verifies closure, annihilation of the full incoming differential by the duals, identity pairing on the representatives, and equality of the adjacent ranks plus the cohomology dimension with the character. Evaluation of the same duals on stable cycles surjects onto finite cohomology in every block. [Antisymmetrizers](trace_identities.py) · [Native construction](low_levels.py) · [Independent verifier](review_low_levels.py)
+
+Enumerating all pairs of positive-degree classes and both total derivatives gives the two image spaces. Their intersection is counted once. Removing the unit gives
+
+$$
+13064-1-12234-4346+3621=104,\qquad
+20796-1-19393-6026+4856=232.
+$$
+
+At level 16 itself, the three-colour dimension is $5481+1959-1830=5610$. The four-colour dimension is $9243+2838-2595=9486$. Every class at this level is a sum of proper products and translations. The last positive-degree quotient in the checked interval occurs at level 12 for three colours and level 14 for four colours. [Three-colour level counts](data/su3-through16-review.json) · [Four-colour level counts](data/su4-through16-review.json)
+
+~~~sh
+for n in 3 4
+do
+  python -B low_levels.py --repository "$production" --colours "$n" --through 16 --out "$scratch/su$n.zip"
+  cmp "$scratch/su$n.zip" "data/su$n-through16.zip"
+  python -B review_low_levels.py --repository "$production" --archive "$scratch/su$n.zip" --colours "$n" --through 16 --out "$scratch/su$n-review.json"
+  cmp "$scratch/su$n-review.json" "data/su$n-through16-review.json"
+done
+~~~
