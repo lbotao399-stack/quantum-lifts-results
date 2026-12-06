@@ -12,7 +12,7 @@ The complete two-flavour classical cohomology consists of proper products. Its f
 
 The [three-flavour calculation](THREE_FLAVOURS.md) additionally determines the complete cohomology of five symplectic and nine exceptional highest weights.
 
-Every class at $2J=0,8,9$ vanishes in both groups. With the earlier exceptional singlet included once, 109 of 170 nonempty exceptional blocks and 78 of 171 symplectic blocks are now solved. [Scalar primitives and both top differentials](BALANCED.md) · [Every solved and open block](data/level-coverage.json)
+Every class at $2J=0,8,9$ vanishes in both groups. At $2J=7$ each group has 80 proper-product classes in four irreducible flavour representations. Including the earlier exceptional singlet once, 116 of 170 nonempty exceptional blocks and 88 of 171 symplectic blocks are solved. [Scalar and upper-spin vanishing](BALANCED.md) · [Spin-seven cohomology](SPIN_SEVEN.md) · [Every solved and open block](data/level-coverage.json)
 
 ## Cochains
 

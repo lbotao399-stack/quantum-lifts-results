@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 from zipfile import ZipFile
 
+from spin_seven import verify_balanced
 from three_flavour_inventory import inventory
 
 
@@ -26,6 +27,16 @@ def coverage(repository, folder, group):
     empty_spins = {r["spin"] for r in top["rows"] if r["complete"] and not r["cohomology_upper"]}
     if empty_spins!={8,9}:
         raise ValueError("The complete top two spin rows are required")
+    with ZipFile(folder/"spin-seven.zip") as archive:
+        boundary=json.loads(archive.read(group+"/boundary.json"))
+        review=json.loads(archive.read(group+"/review.json"))
+    verify_balanced(boundary,review,top,group)
+    flavours=json.loads((folder/"spin-seven-flavours.json").read_bytes())
+    row,=[r for r in flavours if r["group"]==group]
+    seven={tuple(c["weight"]):c["highest"] for c in row["columns"]}
+    if (row["level"]!=30 or row["spin"]!=7 or row["total_dimension"]!=80
+            or len(seven)!=len(row["columns"]) or set(seven)!={tuple(c["weight"]) for c in chars["columns"]}):
+        raise ValueError("Incomplete spin-seven flavour character")
     old = {}
     if group=="G2":
         path=repository/"data/N4_G2_BMN_j30_555_classical_20261118.csv"
@@ -50,6 +61,8 @@ def coverage(repository, folder, group):
                 known["scalar_boundary_proof"]=0
             if s in empty_spins:
                 known["balanced_top_spin"]=0
+            if s==7:
+                known["spin_seven_products"]=seven[w]
             if w==(5,5,5) and s in old:
                 if old[s][0]!=d:
                     raise ArithmeticError("The archived singlet cochain dimension differs")
