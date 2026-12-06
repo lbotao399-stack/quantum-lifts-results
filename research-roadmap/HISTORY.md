@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete derivative-free perturbative source counts at both unitary endpoints
+
+The 172 three-colour and 145 four-colour Fortuity highest-weight columns reproduce every positive-level native derivative-free cochain dimension. Quantum products and the existing R-007 completion account for all 123629 and 408181 classes including the unit. At level 28 all six fourth-order source charges consist of graviton products at both ranks. [Reconstruction, native checks and inputs](../algorithms/su_full_jet_census_20261206/README.md#derivative-free-sources-and-the-fourth-differential-at-level-28)
+
 ## 2026-12-06 — Complete four-colour level 19 and Taylor-diagram cohomology
 
 The $26$ independent endpoint determinants complete all $210$ four-colour charges at level 19. Degrees nine and ten supply $98670+48279$ three-colour and $342415+135390$ four-colour permanent classes. At three colours the unique fifth-order charge arrow through level 30 has zero image. [Proof and certificates](../algorithms/su_full_jet_census_20261206/README.md#the-four-colour-level-19-census-and-taylor-summands)

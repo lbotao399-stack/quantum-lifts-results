@@ -404,3 +404,47 @@ do
   python -B schur_survivors.py --repository "$production" --colours "$n" --verify "data/su$n-schur-survivors.json"
 done
 ~~~
+
+## Derivative-free sources and the fourth differential at level 28
+
+At physical level $j=28$ an order-four source has at least four of each of the three theta degrees. The two dotted orders must both vanish. The six allowed source charges are the three permutations each of $(6,4,4)$ and $(5,5,4)$. Decompose each ordinary charge into the flavour representations of all 24 dominant triples at this level. Interlacing patterns and the alternating Weyl formula agree on every multiplicity. There are 23 contributing triples at $(6,4,4)$ and 24 at $(5,5,4)$. [Three-colour contributions by spin](data/su3-bmn-sources.json) · [Four-colour contributions by spin](data/su4-bmn-sources.json)
+
+| Group | Ordinary flavour | Cohomology dimensions at spin labels $2J=0,1,2,3,4,5,6$ | Total |
+|---|---|---|---:|
+| $SU(3)$ | $(6,4,4)$ | $30,116,209,239,193,97,18$ | 902 |
+| $SU(3)$ | $(5,5,4)$ | $30,121,220,256,212,115,25$ | 979 |
+| $SU(4)$ | $(6,4,4)$ | $276,1096,1951,1925,1052,263,23$ | 6586 |
+| $SU(4)$ | $(5,5,4)$ | $286,1167,2127,2149,1221,331,33$ | 7314 |
+
+The classical boundary and graviton ranks are inputs from the published Fortuity computation on full noncommuting colour matrices. At each spin its table gives the cochain dimension, cohomology and rank of graviton products modulo incoming boundaries. Starting at spin zero with zero outgoing rank, subtract the outgoing rank and cohomology from the cochain dimension to recover the incoming rank. This becomes the outgoing rank at the next spin. Adding the graviton rank to the incoming rank recovers the joint boundary and product rank. At length 11 of the four-colour $(5,5,4)$ charge this gives
+
+$$
+346355-171422-172784=2149,\qquad
+172784+2149=174933,\qquad
+171422+174933=346355 .
+$$
+
+In the last equality both ranks are lower bounds over the rationals and the outgoing differential kills the joint space. Their sum is the exact finite-colour dimension. The same saturation holds at each spin of all six sources. The check here independently reconstructs ordinary cochain dimensions from the repository's two conjugation characters, tests the column indices, and compares every lower-level cohomology dimension through level 16 with its native lifted basis. The large highest-weight minors are taken from the published calculation. [Three-colour input and method](https://github.com/davidsd/fortuity-ai/blob/4256f207986029540060fb44dd494746828f65ce/data/su3/bmn_hw_cohomology_j30.meta.json) · [Four-colour input and method](https://github.com/davidsd/fortuity-ai/blob/4256f207986029540060fb44dd494746828f65ce/data/su4/bmn_hw_cohomology_j28.meta.json) · [Reconstruction](bmn_sources.py)
+
+Each product factor is a classical cycle of type $u_n,v_n,w_n$ with $n$ at most the number of colours. The largest factor level is 10 at three colours and 12 at four. Literal variation annihilates all 52 and 107 generator components, respectively. Every class in their native factor blocks has a closed perturbative completion by the lower-level calculation. The marked product of these completions is closed and has the required ordinary product as its leading term. A positive-order incoming map to zero dotted degrees would require negative dotted degrees. Thus the $3(902+979)=5643$ and $3(6586+7314)=41700$ source classes survive, and all six fourth differentials at each rank vanish. Together with the lower physical levels this gives $d_4=0$ through level 28. [Native lower-level corrections](data/quantum-through16-review.json) · [Quantum-product identity](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels/blob/dcab65c7d758aef018b61e0b71ce398dca20c4d4/main.tex#L3495)
+
+The same reconstruction covers every derivative-free charge in the two registered windows. At four colours the product ranks saturate every column. At three colours the sole quotient has spin label five, highest weight $(7,4,4)$, and multiplicity $5-4=1$. Its representative is R-007. The pinned rational correction equations extend it through the last allowed order four. Flavour rotations commute with the supercharge, so all $(3+1)(0+1)(3+0+2)/2=10$ components of this representation survive. [Identification of R-007 modulo products and boundaries](https://github.com/davidsd/fortuity-ai/blob/4256f207986029540060fb44dd494746828f65ce/data/su3/dmk_o330_hw.meta.json) · [All four correction equations](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d7f5f88bc17ba457654cc00d00fc412c778e4064/algorithms/su3_coupled_rank_20261205/README.md#extension-through-the-last-allowed-order)
+
+| Group | Through physical level | Ordinary derivative-free charges | Multi-graviton classes, including the unit | R-007 components in the quotient | Permanent classes |
+|---|---:|---:|---:|---:|---:|
+| $SU(3)$ | 30 | 816 | 123619 | 10 | 123629 |
+| $SU(4)$ | 28 | 680 | 408181 | 0 | 408181 |
+
+At level 20 the independent Cartan product determinants reach every derivative-free cohomology dimension at each length. The resulting Cartan ranks are 3819 and 12192 across all 66 charges. At levels above 20 the derivative-free classes have total Taylor degree above ten. Their dimensions, 115758 and 386478, can therefore be added to the earlier bounds through degree ten without overlap. [Three-colour product determinants](data/su3-level20-span.zip) · [Four-colour product determinants](data/su4-level20-span.zip)
+
+~~~sh
+upstream=https://raw.githubusercontent.com/davidsd/fortuity-ai/4256f207986029540060fb44dd494746828f65ce
+for n in 3 4
+do
+  j=30
+  if [ "$n" = 4 ]; then j=28; fi
+  curl -fsSL "$upstream/data/su$n/bmn_hw_cohomology_j$j.json" -o "$scratch/su$n-bmn.json"
+  python -B bmn_sources.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --colours "$n" --verify "data/su$n-bmn-sources.json"
+done
+~~~
