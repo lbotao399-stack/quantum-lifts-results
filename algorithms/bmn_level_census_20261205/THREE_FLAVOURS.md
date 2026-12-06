@@ -46,6 +46,12 @@ at $2J=1,3,5,7$. The quotient by proper products vanishes in every block. Interl
 
 At symplectic highest weights $(7,4,4)$ and $(5,5,5)$ the spin-one calculations give $8717-1089-7625=3$ and $2276-415-1860=1$. The incoming minors have determinants $82,170$ modulo $251$. The Cartan coefficient minors of the three products and the single product have determinants $336666,73728$ modulo $1000003$. [Three products](data/first-spin-Sp3-7-4-4.zip) · [Singlet product](data/first-spin-Sp3-5-5-5.zip)
 
+### Two further symplectic blocks
+
+At highest weight $(8,5,2)$ and $2J=1$, the native cochain dimension, outgoing rank and incoming rank give $11045-1755-9266=24$. The incoming minor has determinant $225$ modulo $251$. The 24 proper products have Cartan coefficient determinant $642445$ modulo $1000003$, so they span this cohomology. [Boundary and product witnesses](data/first-spin-Sp3-8-5-2.zip)
+
+At $(7,6,2)$ and $2J=2$, the outgoing minor of order $7232$ and the incoming minor of order $15085$ have determinants $101$ and $27$ modulo $251$. Since $22317-7232-15085=0$, this rational cohomology vanishes. The literal variations reproduce $228281305$ entries of the incoming boundary. [Outgoing minor](data/first-spin-Sp3-7-6-2.zip) · [Incoming minor](data/middle-Sp3-7-6-2.zip)
+
 ## Calculation
 
 For ordinary weight $(x,y,z)$, an irreducible polynomial flavour representation of highest weight $(a,b,c)$ contributes once for each integer $p$ satisfying

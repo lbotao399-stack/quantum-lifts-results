@@ -234,6 +234,29 @@ At spin label three, the highest weights $(9,3,3),(8,4,3),(7,5,3),(7,4,4),(6,6,3
 
 All $21926$ classes have even letter length. In each of the twelve highest weights with an archived parity bound, the measured Cartan rank attains the published product lower bound. The exact kernel therefore attains the archived index difference separately in every one of those twelve weights. [Full restriction and all twelve comparisons](data/restriction-G2.json) · [Native flavour spectrum](data/flavour-spectrum-G2.json)
 
+## Symplectic spin-one restriction
+
+At level 30 and $2J=1$, the $Sp(3)$ Cartan restriction has rank $73589$ in a target of dimension $78174$. Each word contains thirteen scalars and one matter fermion. In a Cartan monomial, mark the colour of that fermion. Its scalar degree is odd. The scalar degrees of the two unmarked colours are even. Signed colour permutations identify the two orders of the unmarked scalar exponent triples. Counting these orbits at each of the 136 ordinary weights reproduces the Weyl character of the Cartan target. [Signed-permutation character](data/cartan-character-Sp3.json) · [Orbit count](symplectic_first_spin.py)
+
+The 556 highest-weight proper products give nonzero integral coefficient minors modulo $1000003$. For each weight they attain the Cartan dimension or the certified source dimension. Direct expansion on the six diagonal entries reproduces every named minor. A trace with odd length vanishes there. A trace with even length contributes twice its value on each of the three positive entries. The cokernel has the following flavour multiplicities. [All product witnesses and determinants](data/first-spin-Sp3-image.json)
+
+| Highest weight | Restriction rank | Cartan dimension | Cokernel multiplicity | Flavour dimension |
+|---|---:|---:|---:|---:|
+| $(13,1,1)$ | 27 | 37 | 10 | 91 |
+| $(12,2,1)$ | 46 | 53 | 7 | 143 |
+| $(11,3,1)$ | 55 | 63 | 8 | 162 |
+| $(10,4,1)$ | 53 | 57 | 4 | 154 |
+| $(9,5,1)$ | 44 | 49 | 5 | 125 |
+| $(8,6,1)$ | 28 | 29 | 1 | 81 |
+| $(7,7,1)$ | 10 | 12 | 2 | 28 |
+
+$$
+10(91)+7(143)+8(162)+4(154)+5(125)+81+2(28)=4585,
+\qquad 78174-4585=73589.
+$$
+
+The dimension of the spin-one kernel still requires the remaining native boundary ranks. [Cohomology census](data/level-coverage.json)
+
 ## Reproduction
 
 Use the production checkout and prime-251 library from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). The first command reconstructs the charge column, all native minors and the product certificates. The second computes the integral relation from the regenerated products.
@@ -241,6 +264,7 @@ Use the production checkout and prime-251 library from [the spin-seven calculati
 ~~~sh
 python -B cartan_character.py --group G2 --verify data/cartan-character-G2.json
 python -B cartan_character.py --group Sp3 --verify data/cartan-character-Sp3.json
+python -B symplectic_first_spin.py --repository "$production" --verify data/first-spin-Sp3-image.json
 python -B flavour_spectrum.py --repository "$production" --group G2 --verify data/flavour-spectrum-G2.json
 python -B restriction_spectrum.py --repository "$production" --group G2 --all-spins --verify data/restriction-G2.json
 python -B restriction_spectrum.py --repository "$production" --group Sp3 --spin 7 --verify data/restriction-Sp3-7.json

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Symplectic spin-one Cartan restriction
+
+At level 30 the $Sp(3)$ spin-one restriction has rank $73589$ and cokernel dimension $4585$. Signed-colour orbit enumeration reproduces the Cartan target dimension $78174$. The native $(8,5,2)$ spin-one and $(7,6,2)$ spin-two cohomology dimensions are $24$ and $0$. [Restriction calculation](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#symplectic-spin-one-restriction) · [Native ranks](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#two-further-symplectic-blocks)
+
 ## 2026-12-06 — Complete exceptional level-30 cohomology and colour restriction
 
 The four nonzero $G_2$ spin rows have dimensions $8431,10759,2656,80$. Proper products span every class in all 170 nonempty blocks. Of these $21926$ classes, $155+228=383$ lie in the Cartan kernel. The twelve archived parity bounds are attained separately. At $Sp(3)$ the spin-one multiplicities at $(7,4,4)$ and $(5,5,5)$ are $3$ and $1$. [Exact spectrum](../algorithms/bmn_level_census_20261205/data/flavour-spectrum-G2.json) · [Cartan dimensions and independent checks](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#the-complete-exceptional-restriction-map)
