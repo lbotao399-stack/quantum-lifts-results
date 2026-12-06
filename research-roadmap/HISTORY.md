@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Symplectic spin two at flavour weight (6,6,3)
+
+The adjacent native boundary ranks exhaust all $6382+15453=21835$ cochains. The level-30 census covers 155 of 171 symplectic blocks and all 170 exceptional blocks. [Boundary minors](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-second-spin-block-at-663)
+
 ## 2026-12-06 — Native symplectic and exceptional product specialization
 
 The complete spin-one specialization has rank $8431$ and kernel dimension $65158$. At spin seven it is an isomorphism on all 80 classes. Five further cohomology blocks complete the symplectic spin-one row and the $(7,6,2)$ column. The census covers 154 of 171 symplectic blocks. [Specialization matrices](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#specialization-on-native-cohomology-at-spins-one-and-seven) · [Boundary ranks](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#completion-of-the-symplectic-spin-one-row)

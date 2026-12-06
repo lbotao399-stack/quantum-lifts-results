@@ -120,6 +120,16 @@ At level 30 the last spin-one block has flavour highest weight $(7,5,3)$. The sc
 
 This completes the $(7,6,2)$ column. Its multiplicities at $2J=1,3,5$ are $13,82,18$, with zero at all other spins. The fifth boundary determinants for $(7,6,2)$ and $(7,4,4)$ are $123$ and $31$ modulo $251$. [Spin-one witnesses](data/first-spin-Sp3-7-5-3.zip) · [$(7,6,2)$ fifth boundary](data/highest-Sp3-7-6-2.zip) · [$(7,4,4)$ third boundary](data/middle-Sp3-7-4-4.zip) · [$(7,4,4)$ fifth boundary](data/highest-Sp3-7-4-4.zip)
 
+### The symplectic second-spin block at (6,6,3)
+
+At flavour highest weight $(6,6,3)$ and spin label $2J=2$ the symplectic cochain space has dimension $21835$. The outgoing and incoming minors have orders $6382$ and $15453$ and determinants $129$ and $205$ modulo $251$. The incoming image lies in the outgoing kernel by $Q_0^2=0$. Both rational rank bounds are equalities because
+
+$$
+21835-6382-15453=0.
+$$
+
+The classical cohomology and both its fortuitous and proper-product quotients vanish in this block. [Outgoing boundary](data/first-spin-Sp3-6-6-3.zip) · [Incoming boundary](data/middle-Sp3-6-6-3.zip)
+
 ## Calculation
 
 For ordinary weight $(x,y,z)$, an irreducible polynomial flavour representation of highest weight $(a,b,c)$ contributes once for each integer $p$ satisfying
