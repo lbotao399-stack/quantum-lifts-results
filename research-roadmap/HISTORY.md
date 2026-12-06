@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Four complete colour blocks of the seventh-power mixed-ghost map
+
+The scalar singlet, the two nonsinglet symmetric-square types and the third exterior harmonic have mixed ranks $1,8,10,38$ on $2,9,11,40$ coefficients. The last type occurs twice. The dual calculation checks 292992 entries and the rational kernels saturate all four ranks. This gives 94 further independent conditions on the homogeneous Ward extension. [Proof and native matrices](../algorithms/f4_complete_source_20261124/D04_STATUS.md#mixed-ghost-equations-on-four-scalar-colour-types)
+
 ## 2026-12-05 — Five scalar spectators in the seventh-power Ward equation
 
 Two native projections give scalar-bracket rank $3376048$ in dimension $15226900$. Tensoring the resulting quotient with the marked adjoint and removing the guaranteed total derivatives leaves at most 10068 and 15254 rows in the two dotted channels. The seventh-power second differential is open. [Proof, complete characters and native rank certificates](../algorithms/f4_complete_source_20261124/D04_STATUS.md#five-undifferentiated-scalar-spectators)

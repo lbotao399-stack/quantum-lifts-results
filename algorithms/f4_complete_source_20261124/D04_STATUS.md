@@ -117,3 +117,73 @@ python -B seventh_spectator_character.py --repository "$production" --blocks "$s
 cmp "$scratch/young.json" data/seventh-spectators/young-ranks.json
 cmp "$scratch/character.json" data/seventh-spectators/character.json
 ~~~
+
+## Mixed-ghost equations on four scalar colour types
+
+After the scalar-bracket equations there are 3642 homogeneous coefficients.
+For each scalar colour representation, the two five-ghost factors range over
+the same two highest-weight modules $(0,1,0,3)$ and $(0,0,3,0)$.
+Identical factors contribute their symmetric square and distinct factors
+contribute their tensor product. The following ranks hold over the rationals.
+
+| Scalar Dynkin label | Copies in six-scalar quotient | Coefficients per copy | Mixed rank per copy | Free per copy |
+|---|---:|---:|---:|---:|
+| $(0,0,0,0)$ | 1 | 2 | 1 | 1 |
+| $(0,0,0,2)$ | 1 | 9 | 8 | 1 |
+| $(2,0,0,0)$ | 1 | 11 | 10 | 1 |
+| $(0,0,2,0)$ | 2 | 40 | 38 | 2 |
+
+The first three scalar representations are the eigenspaces of the quadratic
+Casimir on the symmetric square of the adjoint, of eigenvalues $0,26,40$
+in the native metric. The fourth is the kernel of the bracket contraction in
+the third exterior power. Fix the highest vector in the first five-ghost
+factor and the lowest in the other. The remaining scalar tensor has weight
+equal to the difference of their highest weights. The simple-root raising
+and lowering equations determine its allowed coefficients. For identical
+ghost factors the longest Weyl element implements their exchange. The
+computed seed dimensions agree with the Weyl-character multiplicities in
+each of the three ghost channels.
+
+The mixed bracket inserts one ghost of each dotted species. Its transpose
+therefore has two four-ghost factors and one open adjoint slot. Contraction
+within either four-ghost factor commutes with the mixed contraction, so only
+the four-ghost harmonics enter. Each is the irreducible $(0,0,2,1)$. Take the
+highest vector in the first and the lowest in the second, and run over all 52
+adjoint colours. This tests the entire mixed equation. Indeed, diagonal
+raising generates the second factor from its lowest vector while fixing the
+highest vector in the first. Diagonal lowering then generates the first
+factor by induction on the lowering degree, since its action on the second
+factor is already in the span.
+
+The rational calculation implements the adjoint action on scalar tensors.
+The check transfers it onto individual dual coordinates, reconstructs the
+mixed bracket from the native metric and structure constants, and compares
+every allowed entry modulo 1009. For each block the certified minor and
+the displayed rational kernel exhaust its coefficient space. The two tests
+share the native Casimir identity. The four minor determinants modulo 1009 are
+$243,629,823,702$ in table order. In the singlet the native norms $-2,4$
+give $(-2\cdot741,4\cdot748)=-2(741,-1496)$, recovering the original
+Ward line in the exported coordinates. [Exact matrices and kernel generators for
+the symmetric square](data/seventh-mixed/square.json.gz) · [Third exterior
+harmonic](data/seventh-mixed/harmonic-three.json.gz) · [Symmetric-square
+minors](data/seventh-mixed/square-review.json) · [Exterior
+minors](data/seventh-mixed/harmonic-three-review.json)
+
+The scalar quotient contains two independent copies of the fourth type.
+Thus the upper bound on the remaining homogeneous coefficients is
+
+$$
+3642-1-8-10-2\cdot38=3547.
+$$
+
+The other scalar colour types and the inhomogeneous differentiated-scalar
+equations still enter the $d_2$ decision at $S^7$.
+
+~~~sh
+for scalar in square harmonic-three
+do
+  python -B seventh_mixed_square.py --repository "$production" --scalar "$scalar" --out "$scratch/$scalar.json"
+  python -B seventh_mixed_dual.py --repository "$production" --packet "$scratch/$scalar.json" --out "$scratch/$scalar-review.json"
+  cmp "$scratch/$scalar-review.json" "data/seventh-mixed/$scalar-review.json"
+done
+~~~
