@@ -1,6 +1,6 @@
 # Original SU(3) correction coefficients at level 30
 
-For the R-007 representative $O_0$, the corrections $y,z$ obey $Q_0y=-Q_1O_0$ and $Q_1y+Q_0z=-Q_2O_0$. The following computations use the original trace basis and evaluation coordinates over the field with 1000033 elements. Both reductions reproduce every archived row and column digest through the first 47 production stages. [Original source, frame and elimination inputs](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_independent_prime_20261118)
+For the R-007 representative $O_0$, the corrections $y,z$ obey $Q_0y=-Q_1O_0$ and $Q_1y+Q_0z=-Q_2O_0$. The following computations use the original trace basis and evaluation coordinates over the field with 1000033 elements. Both reductions reproduce every archived row and column digest on all 50 production stages. [Original source, frame and elimination inputs](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_independent_prime_20261118)
 
 | Equations solved jointly | Variables | Rank | Free coefficients | Original evaluations | Native minor modulo 1000033 |
 |---|---:|---:|---:|---:|---:|
@@ -10,6 +10,9 @@ For the R-007 representative $O_0$, the corrections $y,z$ obey $Q_0y=-Q_1O_0$ an
 | All first targets and the first 31 second targets | 77639 | 39060 | 38579 | 63359 | 172396 |
 | All first targets and the first 32 second targets | 77639 | 40549 | 37090 | 67649 | 471941 |
 | All first targets and the first 34 second targets | 77639 | 44572 | 33067 | 76313 | 690739 |
+| All 13 first and all 37 second targets | 77639 | 50147 | 27492 | 100307 | 926115 |
+
+Second targets 5, 22 and 23 add $3612,1963,0$ independent equations. The last target is fully implied by the preceding stages. Thus the total rank is $44572+3612+1963=50147$. The computed free indices and particular solution match the two original digests. Direct source-row multiplication in all 378 uneliminated matrices reads 1739328032 coefficients and gives $4\cdot100307=401228$ zero residuals. Both elimination methods verify 4889240847 reduced entries. [Full archived pivot computation](data/native-stages/recovered-50.json.gz) · [Independent pivot calculation](data/native-stages/discovered-50.json.gz) · [Original-coordinate check](data/native-stages/direct-50.json)
 
 The successive ranks on second targets 6 and 7 are $135$ and $3888$, giving $40549+135+3888=44572$. Substituting the particular solution, two homogeneous vectors and the archived solution into all 338 original matrices checks 977569907 entries and gives $4\cdot76313=305252$ zero residuals. [Original equations](data/native-stages/direct-47.json) · [Archived pivot choice](data/native-stages/recovered-47.json.gz) · [Independent pivot discovery](data/native-stages/discovered-47.json.gz)
 
@@ -28,6 +31,19 @@ A separate integer matrix multiplication, accumulated directly by source row, su
 For any supplied native right-hand side, solve the selected evaluation rows and substitute the result into every omitted row. Each omitted row minus its unique combination of selected rows annihilates the entire map. A nonzero pairing with the right-hand side certifies inconsistency. Its coefficient on that omitted row is one and its coefficients on all other omitted rows vanish. These covectors are independent and span the dual of the evaluation cokernel. When all pairings vanish, backward substitution gives the unique solution at the prescribed values of the free coefficients. [Affine solver](source_response.py) · [Original evaluation covectors](source_separators.py)
 
 At stage 13 one such covector pairs with the separate first sources on targets 9 and 12 to give 775425 and 224608 modulo 1000033. Their sum vanishes. At stage 37 the same computation recovers the full 77639 coordinates of an independently prescribed solution. Direct multiplication into all 222 original action blocks verifies 195168 solution entries and 155278 zero evaluations on variables for two exported covectors. [Stage 13](data/native-stages/source-response-13.json) · [Stage 37](data/native-stages/source-response-37.json) · [Dual coefficients](data/native-stages/source-separators-37.json.gz)
+
+Across all 50 stages the evaluation cokernel has dimension $100307-50147=50160$. Three dual covectors on original evaluation rows 27074, 56603 and 91712 annihilate all $3\cdot77639=232917$ coefficient columns tested with multiplicity. Their evaluations on the three native sources are
+
+$$
+\begin{pmatrix}
+775425&224608&0\\
+15362&147139&837532\\
+906518&807597&285951
+\end{pmatrix}
+\pmod{1000033}.
+$$
+
+Every row sums to zero. The first two rows and first two columns have determinant $179826$ modulo $1000033$. The original solution realizes the equal-amplitude source, so the three amplitudes extend precisely on the line they span together, with 27492 free corrections. An independently prescribed vector was recovered in all 77639 coordinates. [Full dual covectors](data/native-stages/source-separators-50.json.gz) · [Direct original tests](data/native-stages/source-response-50.json)
 
 The two source constructions start from the same 6139-term rational trace operator. The integer native kernel and the trace-splitting implementation separately reproduce all 213104 first-order and 23055 second-order terms, including signs and denominators. [Reconstruction](quantum_source_replay.py) · [Native coefficients](data/source-transfer/native-source.json) · [Trace coefficients](data/source-transfer/trace-source.json)
 
@@ -90,14 +106,18 @@ python "$production/algorithms/su3_independent_prime_20261118/build_native.py"
 python -B first_native.py --repository "$production" --folder "$scratch/native" \
   --targets 0 1 2 3 4 5 6 7 8 9 10 11 12
 python -B first_native.py --repository "$production" --folder "$scratch/native" --order 2 \
-  --targets 13 18 36 30 17 4 2 35 12 31 28 29 8 9 15 16 3 11 21 25 0 1 26 32 20 33 34 24 10 14 27 19 6 7
+  --targets 13 18 36 30 17 4 2 35 12 31 28 29 8 9 15 16 3 11 21 25 0 1 26 32 20 33 34 24 10 14 27 19 6 7 5 22 23
 python -B native_stages.py --repository "$production" --inputs "$scratch/native" \
-  --exact "$scratch/exact" --out "$scratch/recovered" --count 47
+  --exact "$scratch/exact" --out "$scratch/recovered" --count 50
 python -B native_stages.py --repository "$production" --inputs "$scratch/native" \
-  --exact "$scratch/exact" --out "$scratch/discovered" --count 47 --discover
+  --exact "$scratch/exact" --out "$scratch/discovered" --count 50 --discover
 python -B check_native_stages.py --repository "$production" --native "$scratch/native" \
   --exact "$scratch/exact" --recovered "$scratch/recovered" --discovered "$scratch/discovered" \
-  --count 47 --out "$scratch/direct-47.json"
+  --count 50 --out "$scratch/direct-50.json"
 ```
 
-The complete system has 50 original stages. Its full production replay and end-to-end resource measurement remain open.
+The measured construction starts from the original basis recipes. It compiles the kernels, rebuilds the two source variations and their nonzero right-hand sides, and constructs all 378 incident maps. The 123 timed invocations include the circuit construction, restarts, both eliminations, the original affine tests and the dual tests. Their CPU times sum to 122733.06 seconds. The largest individual process used 7782006784 bytes of resident memory. The full count includes the repeated prefix work and the failed measured calls. It makes no timing comparison with another solver. [Original timing transcripts and full matrix inventory](data/native-stages/full-costs.json.gz)
+
+~~~sh
+python -B native_costs.py --repository "$production" --packet data/native-stages/full-costs.json.gz
+~~~

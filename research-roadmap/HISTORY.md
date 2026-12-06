@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — All 50 native SU(3) correction stages
+
+Independent pivot discovery and recovery in the historical gauge reproduce the complete rank-50147 solution with 27492 free coefficients. Direct substitution checks all 1739328032 coefficients of the 378 original maps. Three explicit covectors give rank two on the three prescribed sources. The 123 timing receipts cover construction through the independent checks. [Complete calculation and resource receipts](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
+
 ## 2026-12-05 — Four complete colour blocks of the seventh-power mixed-ghost map
 
 The scalar singlet, the two nonsinglet symmetric-square types and the third exterior harmonic have mixed ranks $1,8,10,38$ on $2,9,11,40$ coefficients. The last type occurs twice. The dual calculation checks 292992 entries and the rational kernels saturate all four ranks. This gives 94 further independent conditions on the homogeneous Ward extension. [Proof and native matrices](../algorithms/f4_complete_source_20261124/D04_STATUS.md#mixed-ghost-equations-on-four-scalar-colour-types)
