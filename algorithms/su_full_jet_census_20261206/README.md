@@ -340,12 +340,12 @@ done
 
 ## Permanent products and translations at levels 19 and 20
 
-| Group | Physical level | Ordinary charges | Independent permanent classes | Charges with complete classical cohomology at this revision |
+| Group | Physical level | Ordinary charges | Independent permanent classes | Charges with complete classical cohomology |
 |---|---:|---:|---:|---:|
 | $SU(3)$ | 19 | 210 | 27612 | 174 |
-| $SU(4)$ | 19 | 210 | 54420 | 174 |
+| $SU(4)$ | 19 | 210 | 54420 | 210 |
 | $SU(3)$ | 20 | 270 | 46236 | 132 |
-| $SU(4)$ | 20 | 270 | 96243 | 132 |
+| $SU(4)$ | 20 | 270 | 96243 | 213 |
 
 The lower-level certificates give closed quantum representatives for every factor and every translation predecessor used here. At level $19$ these come from levels through $16$, and at level $20$ from levels through $17$. The marked product of two closed representatives is closed and has their ordinary product as its leading term. Holomorphic translations commute with the supercharge and give the two native Taylor derivatives. Thus each of the tested classical dressings has a closed completion. [Parent calculations](data/su4-through17-review.json) · [Quantum-product chain identity](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels/blob/dcab65c7d758aef018b61e0b71ce398dca20c4d4/main.tex#L3495)
 
@@ -371,4 +371,36 @@ do
   done
 done
 python -B dressed_survivors.py --repository "$production" --verify data/dressed-survivors.json
+~~~
+
+## The four-colour level-19 census and Taylor summands
+
+At $SU(4)$ charge $(1,0,3,3,2)$ the six nonzero classical dimensions in increasing trace length are $2,25,191,377,302,76$. Their sum is $973$. At length seven and negative charge conjugation the classical cochain dimension is $3199$. The incoming rank minor has order $1335$, and the joint outgoing differential and Cartan minor has order $1864$ and determinant $517325$ modulo $1000003$. The kernel bound is $3199-1335-1864=0$. Literal trace variation and exterior-monomial evaluation give zero kernel at every length and both parities, using 26 determinants in total. [Certificate and independent replay](data/su4-cartan-targets.zip)
+
+All $30$ Taylor diagrams of total degree nine now occur in a four-colour charge with injective Cartan restriction. Consequently the $210$ ordinary charges at physical level 19 have exact classical cohomology. The product and translation determinants give
+
+$$
+54102+17442-17124=54420.
+$$
+
+Every class has a stable lift and a closed perturbative completion. The cumulative dimension through level 19 is $68463+54420=122883$. At Taylor degree nine an order-$r$ differential for $r>0$ has target degree at most eight. In the opposite direction an incoming image has zero Cartan restriction on its page. These two facts give $161759+180656=342415$ permanent classes at degree nine, or $461150$ through degree nine. The first physical levels with an unexcluded first, second, third or fourth differential at this rank are $22,24,26,28$, respectively. [Dressing and intersection ranks](data/su4-level19-span-review.json) · [Cartan witnesses and charge enumeration](data/su4-cartan-target-support.json)
+
+At each trace length and conjugation parity, the kernel of restriction in the polarized Taylor complex is a representation of the symmetric group. If an irreducible summand occurred in that kernel, every ordinary weight whose tableaux detect that diagram would have a kernel. Thus one injective weight certifies the entire summand even in other weights that also contain unresolved diagrams. Distinct diagrams give linearly independent Cartan images. In the certified summand, only lengths with conjugation parity $(-1)^Y$ contribute to cohomology, where $Y$ counts letters. Its dimension at each parity is the signed cochain index multiplied by that parity. Solve for these two indices using the signed permutation characters. The square character matrices have determinant $1$ at both degrees and ranks. Strip tableaux recover the two original indices at every registered charge. If each possible outgoing target of a charge also injects, the detected subspace there survives every perturbative page. [Character inversion and reconstruction](schur_survivors.py)
+
+| Group | Total Taylor degree | Detected diagrams | Registered ordinary charges | Dimension proved inside these charges | Permanent classes proved |
+|---|---:|---:|---:|---:|---:|
+| $SU(3)$ | 9 | 24 of 30 | 715 | 98670 | 98670 |
+| $SU(3)$ | 10 | 14 of 42 | 1001 | 86514 | 48279 |
+| $SU(4)$ | 9 | 30 of 30 | 715 | 342415 | 342415 |
+| $SU(4)$ | 10 | 9 of 42 | 960 | 135390 | 135390 |
+
+Together with degrees zero through eight, the disjoint degree ranges prove at least $74438+98670+48279=221387$ permanent classes at three colours and $118735+342415+135390=596540$ at four colours. The counts use each rank's registered physical endpoint. [Three-colour diagram multiplicities](data/su3-schur-survivors.json) · [Four-colour diagram multiplicities](data/su4-schur-survivors.json)
+
+At three colours a fifth differential requires at least five copies of every theta coordinate. Through physical level 30 the only source charge is $(0,0,5,5,5)$, with target $(5,5,0,0,0)$. The target has $1+8+7+1=17$ classical classes and injective Cartan restriction. Its incoming fifth differential therefore vanishes under the pagewise Cartan theorem. Every higher order would require physical level at least $36$. [The 26 target determinants](data/su3-cartan-targets.zip) · [Complete charge shifts](data/su3-cartan-target-support.json) · [Pagewise theorem and hypotheses](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+~~~sh
+for n in 3 4
+do
+  python -B schur_survivors.py --repository "$production" --colours "$n" --verify "data/su$n-schur-survivors.json"
+done
 ~~~

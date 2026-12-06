@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete four-colour level 19 and Taylor-diagram cohomology
+
+The $26$ independent endpoint determinants complete all $210$ four-colour charges at level 19. Degrees nine and ten supply $98670+48279$ three-colour and $342415+135390$ four-colour permanent classes. At three colours the unique fifth-order charge arrow through level 30 has zero image. [Proof and certificates](../algorithms/su_full_jet_census_20261206/README.md#the-four-colour-level-19-census-and-taylor-summands)
+
 ## 2026-12-06 — Vanishing of the complete symplectic spin-two row
 
 The last highest-weight calculation gives $32354-9205-23149=0$ at $(6,5,4)$. All $136$ ordinary weights have zero spin-two cohomology. This resolves $170+167=337$ of the $341$ nonempty blocks in the two-family level-30 census. [Rational ranks and native replay](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-row-at-spin-label-two)
