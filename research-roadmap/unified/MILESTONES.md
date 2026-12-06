@@ -634,13 +634,13 @@ Maximum: **23 points**.
 
 ### L-C05
 
-**A solver avoids storing the full dense maps — 1 points — partial**
+**A solver avoids storing the full dense maps — 1 points — met**
 
 **Scored prerequisites:** F-A03, L-C03, L-C04.
 
-**Assessment:** The full rational F4 predecessor is solved. The complete SU3 coupled rational rank is 50147 with 27492 free coefficients. Both independent reductions and original-coordinate checks reproduce 45 of 50 production stages at prime 1000033, with rank 40549.
+**Assessment:** Complete native solutions are available for both production workloads. The SU3 prime-1000033 solver retains 27492 free coefficients and matches every archived chart. The F4 characteristic-zero computation retains 6991 free coefficients on 10007 predecessors. Both measured constructions include certificate generation and independent verification.
 
-**Next calculation:** Complete the remaining original SU3 stage reductions and confirm the full particular, homogeneous chart and end-to-end construction and certificate costs for both workloads.
+**Next calculation:** Use the two published complete workloads for prospectively frozen CPU and memory comparisons.
 
 #### Source test L-C05
 
@@ -660,7 +660,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md); [f4_native_predecessor_solver_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1200f9621687b892b21b452d04d010966515fa8a/algorithms/f4_exterior_covariants_20261205/FIBRES.md); [su3_native_coefficients_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PRIME_LIFT.md); [su3_native_shared_solve_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PROJECTIONS.md); [su3_sixteen_native_extensions_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4b62d039a7ed16e30ef90d505684dbb5f6db8449/algorithms/su3_coupled_rank_20261205/WARD.md); [su3_original_native_stages_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/06d71ae5b41493024b02ad2eb66a6cf58e97f64f/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [su3_joint_quantum_cokernel_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/38fc15f973baa1b313f10a38ba6f382970590106/algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md); [su3_native_fortyfour_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e0c871ae47cb531ce93c91d1448b3077a0568786/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [su3_original_stage45_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b14a53b36357599c54fd8e23135bec8562653f8d/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md).
+**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md); [f4_native_predecessor_solver_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1200f9621687b892b21b452d04d010966515fa8a/algorithms/f4_exterior_covariants_20261205/FIBRES.md); [su3_native_coefficients_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PRIME_LIFT.md); [su3_native_shared_solve_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PROJECTIONS.md); [su3_sixteen_native_extensions_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4b62d039a7ed16e30ef90d505684dbb5f6db8449/algorithms/su3_coupled_rank_20261205/WARD.md); [su3_original_native_stages_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/06d71ae5b41493024b02ad2eb66a6cf58e97f64f/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [su3_joint_quantum_cokernel_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/38fc15f973baa1b313f10a38ba6f382970590106/algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md); [su3_native_fortyfour_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e0c871ae47cb531ce93c91d1448b3077a0568786/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [su3_original_stage45_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b14a53b36357599c54fd8e23135bec8562653f8d/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [su3_complete_native_fibre_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/65b036868ae6519dc291f2a1d9dd02ee98650314/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [f4_complete_native_costs_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e7a09ad2d08ac0ee50cf76cbb9d92588af9087e9/algorithms/f4_exterior_covariants_20261205/FIBRES.md).
 
 ### L-C06
 
@@ -724,13 +724,13 @@ Maximum: **23 points**.
 
 ### L-C08
 
-**Group and charges alone drive a complete discovery run — 1 points — partial**
+**Group and charges alone drive a complete discovery run — 1 points — met**
 
 **Scored prerequisites:** F-A05, L-C03, L-C05.
 
-**Assessment:** The registered candidate-free full-jet and derivative-free blocks are completely solved, with independent native/substitution checks and interrupted restarts. The scored prerequisite L-C05 is partial.
+**Assessment:** Both registered charge blocks run from group and native degrees alone. All relations, classical and permanent classes, corrections and boundaries are checked through the charge cutoff. Fresh forced interruptions and restarts, independent substitution and corrupt-packet rejection pass at both ranks.
 
-**Next calculation:** Complete the full SU3/F4 production solve and cost evidence required by L-C05, then verify the two pinned charge-block receipts against the gate.
+**Next calculation:** Extend candidate-free discovery beyond the two certified charge blocks.
 
 #### Source test L-C08
 
@@ -1123,9 +1123,9 @@ Maximum: **17 points**.
 
 **Scored prerequisites:** F-A05, F-C01, F-C03, L-C08.
 
-**Assessment:** 41 product sectors per group and the complete G2 column are useful inputs; they do not exhaust the level.
+**Assessment:** All 594 level-30 highest-weight/spin positions have exact unsigned characters. The sixteen two-flavour columns have zero primitive quotient, with every class a universal proper product. The earlier complete G2 singlet remains independently available.
 
-**Next calculation:** Enumerate the unresolved character-nonzero blocks before launching the complete solver.
+**Next calculation:** Determine the three-flavour classical images and proper-product quotients across the remaining nonempty blocks in the published level census.
 
 #### Source test L-B07
 
@@ -1145,7 +1145,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md).
+**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [bmn_level30_two_flavours_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1a1622607ef16393f8ae8a42e6a8798845bfaddf/algorithms/bmn_level_census_20261205/README.md).
 
 ### L-B08
 
@@ -1880,13 +1880,13 @@ Maximum: **20 points**.
 
 ### L-D04
 
-**The F4 seventh-power second differential is decided — 1 points — open**
+**The F4 seventh-power second differential is decided — 1 points — partial**
 
 **Scored prerequisites:** F-A02, F-A03.
 
-**Assessment:** First-page survival is established by the 68-coefficient Ward certificate; the second page remains open.
+**Assessment:** The complete source inventory, first-page survival and intermediate rank are certified. Five-scalar spectator brackets and four mixed colour blocks are resolved. The remaining homogeneous mixed dimension is at most 3547.
 
-**Next calculation:** Generate the exact second-source inventory before testing further special ansatzes.
+**Next calculation:** Impose the remaining mixed-ghost and differentiated-scalar equations on the scalar-bracket image and decide the actual intersection pairing.
 
 #### Source test L-D04
 
@@ -1906,7 +1906,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_seventh_scalar_equations_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/680cbbf09db7226ffdf9291e4ae92a2036ff98e3/algorithms/f4_complete_source_20261124/D04_STATUS.md).
 
 ### L-D05
 
@@ -1940,13 +1940,13 @@ Maximum: **20 points**.
 
 ### L-D06
 
-**The higher-page engine has no hard-coded order ceiling — 1 points — partial**
+**The higher-page engine has no hard-coded order ceiling — 1 points — met**
 
 **Scored prerequisites:** F-A03, L-C03, L-C05.
 
-**Assessment:** The recursive solver retains every homogeneous correction for supplied native blocks. An SU trace backend generates the full charge-bounded actions, including nonzero bare Q5. Independent calculations decide the complete three-colour fifth-order jet fibre and the six-colour fifth glueball power. Both positive orthogonal controls replay. L-C05 remains partial.
+**Assessment:** The recursive solver retains every homogeneous correction and uses the native charge cutoff. The positive first and third controls give -3 and 8640. At three colours the complete fifth-order system has 3936 inputs, rank 3906, 30 kernel directions and four permanent parent classes. Its bare Q5 is nonzero and its induced incoming rank is zero.
 
-**Next calculation:** Complete the L-C05 production prerequisite and check its final receipts against the independently verified higher-page calculations.
+**Next calculation:** Apply the charge-bounded construction to an unresolved incoming differential.
 
 #### Source test L-D06
 

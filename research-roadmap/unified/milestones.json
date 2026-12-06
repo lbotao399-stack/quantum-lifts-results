@@ -656,7 +656,7 @@
     {
       "title": "A solver avoids storing the full dense maps",
       "scope": "The SU3 second-correction task and the F4 source task, with all original variables retained.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
         "distributed_maps",
         "coupled_solver",
@@ -668,9 +668,11 @@
         "su3_original_native_stages_20261205",
         "su3_joint_quantum_cokernel_20261205",
         "su3_native_fortyfour_20261205",
-        "su3_original_stage45_20261205"
+        "su3_original_stage45_20261205",
+        "su3_complete_native_fibre_20261205",
+        "f4_complete_native_costs_20261205"
       ],
-      "next_action": "Complete the remaining original SU3 stage reductions and confirm the full particular, homogeneous chart and end-to-end construction and certificate costs for both workloads.",
+      "next_action": "Use the two published complete workloads for prospectively frozen CPU and memory comparisons.",
       "id": "L-C05",
       "track": "B",
       "points": 1,
@@ -682,8 +684,24 @@
         "L-C03",
         "L-C04"
       ],
-      "receipts": [],
-      "assessment": "The full rational F4 predecessor is solved. The complete SU3 coupled rational rank is 50147 with 27492 free coefficients. Both independent reductions and original-coordinate checks reproduce 45 of 50 production stages at prime 1000033, with rank 40549."
+      "receipts": [
+        {
+          "commit": "65b036868ae6519dc291f2a1d9dd02ee98650314",
+          "path": "algorithms/su3_coupled_rank_20261205/data/native-stages/full-costs.json.gz",
+          "command": "From the SU3 directory run python -B native_costs.py --repository \"$production\" --packet data/native-stages/full-costs.json.gz. The complete native construction, both eliminations and the direct substitutions are specified in NATIVE_STAGES.md.",
+          "exit_code": 0,
+          "independent_review": "The 50-stage direct native check validates all 378 matrices, the two affine digests and 401228 residuals. Direct source duals give rank two. A separate sum of the time transcripts reproduces 122733.06 CPU seconds."
+        },
+        {
+          "commit": "e7a09ad2d08ac0ee50cf76cbb9d92588af9087e9",
+          "path": "algorithms/f4_exterior_covariants_20261205/data/integral/resource-costs.json.gz",
+          "command": "From the F4 directory run python -B replay_fibre.py run \"$scratch\", then python -B resource_costs.py verify data/integral/resource-costs.json.gz.",
+          "exit_code": 0,
+          "independent_review": "The native frame and full affine solver reproduce both integral projections, the original modular reduction and the closed-product decomposition. Independent construction of every projected coordinate and separate summation of the three parent transcripts agree."
+        }
+      ],
+      "assessment": "Complete native solutions are available for both production workloads. The SU3 prime-1000033 solver retains 27492 free coefficients and matches every archived chart. The F4 characteristic-zero computation retains 6991 free coefficients on 10007 predecessors. Both measured constructions include certificate generation and independent verification.",
+      "accepted_date": "2026-12-06"
     },
     {
       "title": "Total processor time improves by a factor of at least ten",
@@ -733,13 +751,13 @@
     {
       "title": "Group and charges alone drive a complete discovery run",
       "scope": "At least one full-jet block and one derivative-free block, with no hand-supplied state.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
         "fortuity",
         "coupled_solver",
         "candidate_free_charge_fibres_20261205"
       ],
-      "next_action": "Complete the full SU3/F4 production solve and cost evidence required by L-C05, then verify the two pinned charge-block receipts against the gate.",
+      "next_action": "Extend candidate-free discovery beyond the two certified charge blocks.",
       "id": "L-C08",
       "track": "B",
       "points": 1,
@@ -760,7 +778,8 @@
           "independent_review": "data/su3-review.json and data/su4-review.json. Independent character counts and trace operations reproduce both complete calculations. Four corruptions are rejected per group."
         }
       ],
-      "assessment": "The registered candidate-free full-jet and derivative-free blocks are completely solved, with independent native/substitution checks and interrupted restarts. The scored prerequisite L-C05 is partial."
+      "assessment": "Both registered charge blocks run from group and native degrees alone. All relations, classical and permanent classes, corrections and boundaries are checked through the charge cutoff. Fresh forced interruptions and restarts, independent substitution and corrupt-packet rejection pass at both ranks.",
+      "accepted_date": "2026-12-06"
     },
     {
       "title": "The same engine runs across three gauge families",
@@ -1024,9 +1043,10 @@
       "status": "partial",
       "evidence": [
         "g2_column",
-        "fortuity"
+        "fortuity",
+        "bmn_level30_two_flavours_20261205"
       ],
-      "next_action": "Enumerate the unresolved character-nonzero blocks before launching the complete solver.",
+      "next_action": "Determine the three-flavour classical images and proper-product quotients across the remaining nonempty blocks in the published level census.",
       "id": "L-B07",
       "track": "C",
       "points": 1,
@@ -1040,7 +1060,7 @@
         "L-C08"
       ],
       "receipts": [],
-      "assessment": "41 product sectors per group and the complete G2 column are useful inputs; they do not exhaust the level."
+      "assessment": "All 594 level-30 highest-weight/spin positions have exact unsigned characters. The sixteen two-flavour columns have zero primitive quotient, with every class a universal proper product. The earlier complete G2 singlet remains independently available."
     },
     {
       "title": "Autonomous discovery finds a new independent generator family",
@@ -1534,12 +1554,13 @@
     {
       "title": "The F4 seventh-power second differential is decided",
       "scope": "All admissible second-page sources of the level-42 seventh-power target.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "f4_withdrawal",
-        "discussion"
+        "discussion",
+        "f4_seventh_scalar_equations_20261205"
       ],
-      "next_action": "Generate the exact second-source inventory before testing further special ansatzes.",
+      "next_action": "Impose the remaining mixed-ghost and differentiated-scalar equations on the scalar-bracket image and decide the actual intersection pairing.",
       "id": "L-D04",
       "track": "E",
       "points": 1,
@@ -1551,7 +1572,7 @@
         "F-A03"
       ],
       "receipts": [],
-      "assessment": "First-page survival is established by the 68-coefficient Ward certificate; the second page remains open."
+      "assessment": "The complete source inventory, first-page survival and intermediate rank are certified. Five-scalar spectator brackets and four mixed colour blocks are resolved. The remaining homogeneous mixed dimension is at most 3547."
     },
     {
       "title": "The three high-order orthogonal targets reach their final page",
@@ -1578,7 +1599,7 @@
     {
       "title": "The higher-page engine has no hard-coded order ceiling",
       "scope": "Every order permitted by the finite charge/length bounds of a supplied target.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
         "coupled_solver",
         "orthogonal_d3",
@@ -1587,7 +1608,7 @@
         "su_native_displaced_fans_20261205",
         "su3_complete_fifth_jet_fibre_20261205"
       ],
-      "next_action": "Complete the L-C05 production prerequisite and check its final receipts against the independently verified higher-page calculations.",
+      "next_action": "Apply the charge-bounded construction to an unresolved incoming differential.",
       "id": "L-D06",
       "track": "E",
       "points": 1,
@@ -1599,8 +1620,24 @@
         "L-C03",
         "L-C05"
       ],
-      "receipts": [],
-      "assessment": "The recursive solver retains every homogeneous correction for supplied native blocks. An SU trace backend generates the full charge-bounded actions, including nonzero bare Q5. Independent calculations decide the complete three-colour fifth-order jet fibre and the six-colour fifth glueball power. Both positive orthogonal controls replay. L-C05 remains partial."
+      "receipts": [
+        {
+          "commit": "bb3ac76a76bfc36c66e8b5c25fe1131e17b01fcf",
+          "path": "algorithms/pure_jet_orders_20261205/data/pure-terminal/order-5-review.json",
+          "command": "Execute sparse_fibre.py, review_terminal_words.py and source_pages.py with n=5 as in TERMINAL_JETS.md; run review_recursion.py on both candidate-free archives.",
+          "exit_code": 0,
+          "independent_review": "Fresh production of all 42 archive members gave byte-identical inputs and actions. Independent ordered contractions reproduce 2024838 nonzero coefficients. The exact parent packet and all 39 affine prefixes agree."
+        },
+        {
+          "commit": "70d3bcf9f60e05b2aeba2776a5f4a2133cc50b45",
+          "path": "algorithms/pure_jet_orders_20261205/data/orthogonal/fibres.json",
+          "command": "Run both orthogonal_relations.py methods, the native first-pair and third-order controls and replay_orthogonal.py as in ORDERS.md.",
+          "exit_code": 0,
+          "independent_review": "A separate first-order contraction gives -3. Both 29-by-257 third-order relation matrices agree and all 26 homogeneous changes preserve the coefficient 8640. The new affine fibre packet matches the pinned file."
+        }
+      ],
+      "assessment": "The recursive solver retains every homogeneous correction and uses the native charge cutoff. The positive first and third controls give -3 and 8640. At three colours the complete fifth-order system has 3936 inputs, rank 3906, 30 kernel directions and four permanent parent classes. Its bare Q5 is nonzero and its induced incoming rank is zero.",
+      "accepted_date": "2026-12-06"
     },
     {
       "title": "The first incoming order is predicted uniformly for orthogonal powers",

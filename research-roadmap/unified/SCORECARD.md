@@ -2,26 +2,26 @@
 
 # Current unified research score
 
-**58/100**; raw earned points **58/100**; **30/67** gates met.
+**61/100**; raw earned points **61/100**; **33/67** gates met.
 
 Rubric 1.0 · 2026-12-06 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **13**. Net official change from the fixed baseline: **+13**.
+New scientific gate points after the merger: **16**. Net official change from the fixed baseline: **+16**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
 | Area | Earned | Maximum |
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
-| B · Algorithms and Pro discovery / 算法 | 12 | 23 |
+| B · Algorithms and Pro discovery / 算法 | 14 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 10 | 17 |
 | D · Physical understanding and prediction / 物理 | 9 | 13 |
-| E · Perturbative lifts / 微扰提升 | 10 | 20 |
+| E · Perturbative lifts / 微扰提升 | 11 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **58** | **100** |
+| **Total** | **61** | **100** |
 
 ## High-score thresholds
 
@@ -50,10 +50,10 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-B08](MILESTONES.md#f-b08) | A structural algorithmic improvement with a proof | 2 / 2 | met |
 | [L-C03](MILESTONES.md#l-c03) | One certificate format handles three gauge families | 1 / 1 | met |
 | [L-C04](MILESTONES.md#l-c04) | The complete F4 sixth-power source is usable natively | 1 / 1 | met |
-| [L-C05](MILESTONES.md#l-c05) | A solver avoids storing the full dense maps | 0 / 1 | partial |
+| [L-C05](MILESTONES.md#l-c05) | A solver avoids storing the full dense maps | 1 / 1 | met |
 | [L-C06](MILESTONES.md#l-c06) | Total processor time improves by a factor of at least ten | 0 / 1 | open |
 | [L-C07](MILESTONES.md#l-c07) | Peak memory improves by a factor of at least ten | 0 / 1 | open |
-| [L-C08](MILESTONES.md#l-c08) | Group and charges alone drive a complete discovery run | 0 / 1 | partial |
+| [L-C08](MILESTONES.md#l-c08) | Group and charges alone drive a complete discovery run | 1 / 1 | met |
 | [L-C09](MILESTONES.md#l-c09) | The same engine runs across three gauge families | 1 / 1 | met |
 | [L-C10](MILESTONES.md#l-c10) | The improved framework moves the completed frontier | 0 / 1 | open |
 | [F-C01](MILESTONES.md#f-c01) | A complete finite-rank fortuitous quotient | 3 / 3 | met |
@@ -83,9 +83,9 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-E04](MILESTONES.md#f-e04) | A complete negative second-differential decision | 2 / 2 | met |
 | [F-E05](MILESTONES.md#f-e05) | First positive undeformed-N4 d2 certificate in the stated complex | 0 / 2 | open |
 | [F-E06](MILESTONES.md#f-e06) | First positive undeformed-N4 d4 certificate in the stated complex | 0 / 3 | open |
-| [L-D04](MILESTONES.md#l-d04) | The F4 seventh-power second differential is decided | 0 / 1 | open |
+| [L-D04](MILESTONES.md#l-d04) | The F4 seventh-power second differential is decided | 0 / 1 | partial |
 | [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 0 / 1 | open |
-| [L-D06](MILESTONES.md#l-d06) | The higher-page engine has no hard-coded order ceiling | 0 / 1 | partial |
+| [L-D06](MILESTONES.md#l-d06) | The higher-page engine has no hard-coded order ceiling | 1 / 1 | met |
 | [L-D09](MILESTONES.md#l-d09) | The first incoming order is predicted uniformly for orthogonal powers | 0 / 1 | open |
 | [L-D10](MILESTONES.md#l-d10) | Almost all perturbative lifts in the frozen region are decided | 0 / 1 | open |
 | [L-E01](MILESTONES.md#l-e01) | Known protected sectors are rigorously removed from the instanton search | 1 / 1 | met |
@@ -115,8 +115,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | F-B05 | F-B04 | Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks. |
 | F-B07 | F-B06 | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
 | F-C06 | None | Build a family registry with common constructions, three members per family and explicit equivalence exclusions. |
-| L-D04 | None | Generate the exact second-source inventory before testing further special ansatzes. |
-| L-C05 | None | Complete the remaining original SU3 stage reductions and confirm the full particular, homogeneous chart and end-to-end construction and certificate costs for both workloads. |
+| L-D04 | None | Impose the remaining mixed-ghost and differentiated-scalar equations on the scalar-bracket image and decide the actual intersection pairing. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).
