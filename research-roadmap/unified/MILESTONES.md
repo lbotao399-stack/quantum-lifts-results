@@ -1854,9 +1854,9 @@ Maximum: **20 points**.
 
 **Scored prerequisites:** F-A01, F-A02, F-A03, F-A04.
 
-**Assessment:** All possible fourth differentials at SU3 and SU4 through physical level 27 vanish by full target Cartan injectivity. Six charge arrows at level 28 remain candidates at each rank. A positive fourth differential in the undeformed theory is outstanding.
+**Assessment:** Every fourth differential through physical level 28 at SU3 and SU4 vanishes. At level 28 the six source charges have 5643 and 41700 classical classes, all with product completions. A positive fourth differential is outstanding.
 
-**Next calculation:** Test the level-28 targets with their complete lower-page source and target spaces, or identify a different complete channel with a nonzero fourth differential.
+**Next calculation:** Test the SU3 level-29 one-derivative source or its Cartan target, and seek a positive fourth differential beyond the exclusion.
 
 #### Source test F-E06
 
@@ -1880,7 +1880,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
 
-**Pinned evidence:** [unitary_fourth_through27](https://github.com/lbotao399-stack/quantum-lifts-results/blob/eb1c905177e5f6f1c315b0ccf92b048f4a2a4d05/algorithms/su_full_jet_census_20261206/README.md#fourth-order-targets-through-level-27).
+**Pinned evidence:** [unitary_fourth_through27](https://github.com/lbotao399-stack/quantum-lifts-results/blob/eb1c905177e5f6f1c315b0ccf92b048f4a2a4d05/algorithms/su_full_jet_census_20261206/README.md#fourth-order-targets-through-level-27); [unitary_bmn_complete_sources](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a15a8db9f6bc4eb70b47b05b4708f2f9e83f5109/algorithms/su_full_jet_census_20261206/README.md#derivative-free-sources-and-the-fourth-differential-at-level-28).
 
 ### L-D04
 
@@ -2008,7 +2008,7 @@ Maximum: **20 points**.
 
 **Scored prerequisites:** F-E04, L-B10, L-D04, L-D05, L-D06.
 
-**Assessment:** In the registered physical windows, disjoint Taylor degrees through ten give at least 221387 permanent classes at SU3 and 596540 at SU4. Every SU4 class through Taylor degree nine survives, including all 54420 classes at physical level 19. The SU3 order-five map vanishes in the only possible charge channel through level 30. The higher frozen core and named frontier targets remain open.
+**Assessment:** All 123629 three-colour and 408181 four-colour derivative-free classes survive through the registered endpoints. Adding only degrees above ten to the disjoint Taylor ledger gives at least 337145 and 983018 permanent classes. The remaining full-jet and named frontier decisions are open.
 
 **Next calculation:** Complete the missing finite-colour kernel bounds and determine the final fate of classes outside the proven dressing span and the named targets.
 
@@ -2030,7 +2030,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [unitary_full_jet_quantum_through16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/adf40a011700032c8851d17f0ca5ae403c66898c/algorithms/su_full_jet_census_20261206/README.md); [unitary_one_direction_current_algebra](https://github.com/lbotao399-stack/quantum-lifts-results/blob/672981a178e9869aeb830d2971b65c976635d1c3/algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order); [unitary_full_jet_level17](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c9bc6d12755020747a9efd854de618b45ad636ca/algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17); [unitary_complete_level18_cartan](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3a2c938b02864be07ba2f75f181c5f7dbeb44748/algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction); [unitary_cartan_taylor_degree_eight](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0e84a30dd328ea8a0ffc57f0b4d1892036bca5ac/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-through-taylor-degree-eight); [unitary_level19_20_dressed_survivors](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b22c86d1c310c618f343b70c54449749fc848b7/algorithms/su_full_jet_census_20261206/README.md#permanent-products-and-translations-at-levels-19-and-20); [unitary_taylor_summands_and_level19](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5dbf039267565b714e919f84ecfb420a3492a521/algorithms/su_full_jet_census_20261206/README.md#the-four-colour-level-19-census-and-taylor-summands).
+**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [unitary_full_jet_quantum_through16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/adf40a011700032c8851d17f0ca5ae403c66898c/algorithms/su_full_jet_census_20261206/README.md); [unitary_one_direction_current_algebra](https://github.com/lbotao399-stack/quantum-lifts-results/blob/672981a178e9869aeb830d2971b65c976635d1c3/algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order); [unitary_full_jet_level17](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c9bc6d12755020747a9efd854de618b45ad636ca/algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17); [unitary_complete_level18_cartan](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3a2c938b02864be07ba2f75f181c5f7dbeb44748/algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction); [unitary_cartan_taylor_degree_eight](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0e84a30dd328ea8a0ffc57f0b4d1892036bca5ac/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-through-taylor-degree-eight); [unitary_level19_20_dressed_survivors](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b22c86d1c310c618f343b70c54449749fc848b7/algorithms/su_full_jet_census_20261206/README.md#permanent-products-and-translations-at-levels-19-and-20); [unitary_taylor_summands_and_level19](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5dbf039267565b714e919f84ecfb420a3492a521/algorithms/su_full_jet_census_20261206/README.md#the-four-colour-level-19-census-and-taylor-summands); [unitary_bmn_complete_sources](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a15a8db9f6bc4eb70b47b05b4708f2f9e83f5109/algorithms/su_full_jet_census_20261206/README.md#derivative-free-sources-and-the-fourth-differential-at-level-28).
 
 ## F · Physical instanton programme / 非微扰
 
