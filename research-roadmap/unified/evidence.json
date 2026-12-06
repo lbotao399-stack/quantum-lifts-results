@@ -950,5 +950,13 @@
     "path": "algorithms/su_full_jet_census_20261206/README.md",
     "finding": "Both conjugation parities are known at all 293952 registered blocks. There are 95260 nonempty SU3 cochain spaces and 66901 for SU4. At 366 and 339 nonempty blocks both adjacent spaces vanish. The outgoing identity test excludes fortuity at 17806 and 18518 nonempty blocks.",
     "review": "Independent symmetric-group alternants, permutation square roots and single-variable Taylor series reproduce all 293952 results. Direct trace reversal and finite polynomial coordinates agree on all 54 archived charge-fibre control blocks."
+  },
+  "sp3_complete_843_and_753_fifth": {
+    "title": "Complete symplectic (8,4,3) cohomology and the fifth-spin (7,5,3) quotient",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/625737c21137f75ed0445fec5f4a5ba602befc63/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
+    "commit": "625737c21137f75ed0445fec5f4a5ba602befc63",
+    "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
+    "finding": "The (8,4,3) column has multiplicities 13,123,46,1 at odd spin labels 1 through 7. Its 123 spin-three products have Cartan rank 121. The 52 fifth-spin (7,5,3) products span their cohomology.",
+    "review": "Separate literal trace expansions reproduce the three new minors of orders 21674, 23217 and 24194. The independent Cartan expansion checks 12540 columns and both relations."
   }
 }
