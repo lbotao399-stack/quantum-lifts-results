@@ -2,7 +2,7 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
-At $SU(6)$ the fifth glueball power survives all five allowed incoming orders. A fifth-page flavour singlet has Cartan coefficient $-18000$, while the target has coefficient $720$. The classical terminal map has rank $94$ in $95$ rows. [Proof and both integral primitive constructions](algorithms/pure_jet_orders_20261205/README.md)
+At $SU(6)$ the fifth glueball power survives all five allowed incoming orders. A fifth-page flavour singlet has Cartan coefficient $-18000$, and the target has coefficient $720$. All five correction polynomials are explicit. Independent trace substitution cancels 198103 pairs of nonzero coefficients. [Proof and integral primitive constructions](algorithms/pure_jet_orders_20261205/README.md) · [Native polynomials and recursive equations](algorithms/pure_jet_orders_20261205/ORDERS.md)
 
 Starting from group and charge, the complete three-colour block at $(1,1,1,1,1)$ has $4+6+20+5=35$ permanent classes. The four-colour block at $(0,0,2,1,1)$ has $1+2+3=6$. All are images of stable classical cycles. [Native equations, independent character counts and rational certificates](algorithms/charge_fibre_discovery_20261205/README.md)
 

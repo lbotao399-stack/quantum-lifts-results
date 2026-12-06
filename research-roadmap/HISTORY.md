@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Literal fifth-order corrections and the complete orthogonal relation fibre
+
+The six-colour singlet now has explicit corrections of sizes 13887, 90110, 140822, 20109 and 86. The independent Fierz implementation reproduces 198103 exact cancellations. At $SO(11)$ the 29 independent relations span three commuting correction directions. All 26 remaining freedoms annihilate the terminal pairing, and a single determinant relation gives $-17280+180\cdot144=8640$. [Native polynomials, positive controls and rational charts](../algorithms/pure_jet_orders_20261205/ORDERS.md)
+
 ## 2026-12-05 — Six-colour fifth-page glueball decision
 
 All five allowed incoming ranks of the fifth glueball power vanish. Finite-colour Cartan restriction determines all maximal-length targets along the chain. Independent character calculations agree on 374 letter contents, and two integral charts recover each of the 472 free terminal corrections. The general higher-page engine and streamed-solver gate remain open. [Proof, fifth-page source and native matrix](../algorithms/pure_jet_orders_20261205/README.md)

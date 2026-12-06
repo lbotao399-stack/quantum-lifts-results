@@ -1,6 +1,6 @@
 # The fifth power of the six-colour glueball
 
-In the native relative complex of undeformed four-dimensional $\mathcal N=4$ Yang–Mills theory, put $S=\operatorname{Tr}(\lambda_+\lambda_-)$ in the defining representation. At $SU(6)$ and physical level $j=30$, the target of $S^5$ is one-dimensional on every page. The five possible incoming differentials have ranks $(0,0,0,0,0)$. The fifth source contains a nonzero flavour singlet that reaches that page.
+In the native relative complex of undeformed four-dimensional $\mathcal N=4$ Yang–Mills theory, put $S=\operatorname{Tr}(\lambda_+\lambda_-)$ in the defining representation. At $SU(6)$ and physical level $j=30$, the target of $S^5$ is one-dimensional on every page. The five possible incoming differentials have ranks $(0,0,0,0,0)$. The fifth source contains a nonzero flavour singlet with five explicit quantum corrections. [All six trace polynomials and independent native checks](ORDERS.md)
 
 ## Classical quotient at maximal length
 
