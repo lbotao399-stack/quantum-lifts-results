@@ -1,24 +1,50 @@
 # Three-flavour cohomology at level 30
 
-The seven letters, the spin label $2J$ and the classical differential $Q_0$ are those of the [level census](README.md). The following are multiplicities at flavour **highest weight**. The displayed cohomology is spanned by products of at least two universal closed traces of positive degree. The fortuitous and primitive quotients vanish on these columns. Each triple gives the multiplicities at $2J=1,3,5$ in that order. Every other spin in a solved column has zero cohomology.
+The seven letters, the spin label $2J$ and the classical differential $Q_0$ are those of the [level census](README.md). The following are multiplicities at flavour **highest weight**. The displayed cohomology is spanned by products of at least two universal closed traces of positive degree. The fortuitous and primitive quotients vanish on these columns. Each entry lists the multiplicities at $2J=1,3,5,7$ in order. All other spins in a completed column vanish. [Complete block inventory](data/level-coverage.json)
 
 | Flavour highest weight | $Sp(3)$ | $G_2$ |
-|---|---:|---:|
-| $(13,1,1)$ | $(27,0,0)$ | $(7,0,0)$ |
-| $(12,2,1)$ | $(46,25,0)$ | $(7,6,0)$ |
-| $(11,3,1)$ | $(55,53,0)$ | $(6,10,0)$ |
-| $(11,2,2)$ | $(19,58,0)$ | $(0,14,0)$ |
-| $(10,4,1)$ | $(53,72,0)$ | $(5,10,0)$ |
-| $(10,3,2)$ | $(30,122,9)$ | $(0,21,3)$ |
-| $(9,5,1)$ | $(44,66,1)$ | $(3,6,0)$ |
-| $(9,4,2)$ | open | $(0,20,5)$ |
-| $(9,3,3)$ | open | $(0,6,6)$ |
-| $(8,6,1)$ | $(28,48,1)$ | $(2,4,0)$ |
-| $(8,5,2)$ | open | $(0,13,7)$ |
-| $(7,7,1)$ | $(10,17,0)$ | $(1,2,0)$ |
-| $(7,6,2)$ | open | $(0,7,5)$ |
-| $(6,6,3)$ | open | $(0,2,9)$ |
-| $(5,5,5)$ | open | $(0,0,4)$ |
+|---|---|---|
+| $(13,1,1)$ | $(27,0,0,0)$ | $(7,0,0,0)$ |
+| $(12,2,1)$ | $(46,25,0,0)$ | $(7,6,0,0)$ |
+| $(11,3,1)$ | $(55,53,0,0)$ | $(6,10,0,0)$ |
+| $(11,2,2)$ | $(19,58,0,0)$ | $(0,14,0,0)$ |
+| $(10,4,1)$ | $(53,72,0,0)$ | $(5,10,0,0)$ |
+| $(10,3,2)$ | $(30,122,9,0)$ | $(0,21,3,0)$ |
+| $(9,5,1)$ | $(44,66,1,0)$ | $(3,6,0,0)$ |
+| $(9,4,2)$ | $(29,162,20,0)$ | $(0,20,5,0)$ |
+| $(9,3,3)$ | $(12,79,20,0)$ | $(0,6,6,0)$ |
+| $(8,6,1)$ | $(28,48,1,0)$ | $(2,4,0,0)$ |
+| $(8,5,2)$ | open | $(0,13,7,0)$ |
+| $(8,4,3)$ | open | $(0,5,13,1)$ |
+| $(7,7,1)$ | $(10,17,0,0)$ | $(1,2,0,0)$ |
+| $(7,6,2)$ | open | $(0,7,5,0)$ |
+| $(7,5,3)$ | open | $(0,3,17,1)$ |
+| $(7,4,4)$ | open | $(0,2,10,1)$ |
+| $(6,6,3)$ | open | $(0,2,9,0)$ |
+| $(6,5,4)$ | open | $(0,0,14,1)$ |
+| $(5,5,5)$ | open | $(0,0,4,0)$ |
+
+### The final exceptional columns
+
+In each entry subtract the outgoing and incoming $Q_0$ ranks from the indicated cochain dimension. The last column records the number of independent proper products at $2J=3$.
+
+| $G_2$ highest weight | $2J=2$ | $2J=3$ | $2J=4$ | Products |
+|---|---:|---:|---:|---:|
+| $(7,5,3)$ | $9294-2569-6725=0$ | $16533-6725-9805=3$ | $17566-9805-7761=0$ | 3 |
+| $(7,4,4)$ | $5627-1449-4178=0$ | $10141-4178-5961=2$ | $10775-5961-4814=0$ | 2 |
+| $(6,5,4)$ | $6777-1712-5065=0$ | $13186-5065-8121=0$ | $15608-8121-7487=0$ | 0 |
+
+The incoming spin-three minors have determinants $7,141,17$ modulo $251$ in the displayed order. Appending the three and two product rows gives determinants $75,46$ modulo $251$. The exact cochain counts therefore bound the cohomology by the constructed product dimensions in all three columns. [$(7,5,3)$](data/middle-G2-7-5-3.zip) · [$(7,4,4)$](data/middle-G2-7-4-4.zip) · [$(6,5,4)$](data/middle-G2-6-5-4.zip)
+
+Summing the 27 exceptional highest weights with their flavour characters gives
+
+$$
+8431+10759+2656+80=21926
+$$
+
+at $2J=1,3,5,7$. The quotient by proper products vanishes in every block. Interlacing patterns and Weyl alternation give the same multiplicity for each of the 136 ordinary flavour weights in every row. All 21 available direct ordinary-weight columns and the twelve archived signed indices agree. [Full character](data/flavour-spectrum-G2.json) · [Independent flavour reconstructions](flavour_spectrum.py)
+
+At symplectic highest weights $(7,4,4)$ and $(5,5,5)$ the spin-one calculations give $8717-1089-7625=3$ and $2276-415-1860=1$. The incoming minors have determinants $82,170$ modulo $251$. The Cartan coefficient minors of the three products and the single product have determinants $336666,73728$ modulo $1000003$. [Three products](data/first-spin-Sp3-7-4-4.zip) · [Singlet product](data/first-spin-Sp3-5-5-5.zip)
 
 ## Calculation
 
@@ -227,6 +253,20 @@ python -B review_first_spin_restriction.py --repository "$production" data/first
 The exceptional $(9,3,3)$ column requires evaluation of proper products modulo the full incoming differential on noncommuting fields. Its spin-three Cartan restriction has a one-dimensional kernel. [Complete charge column and integral kernel](CARTAN_KERNEL.md)
 
 Compile the two prime-251 libraries as in the [spin-seven calculation](SPIN_SEVEN.md#reproduction). For each archive the command regenerates every source selection from charge and probe settings, re-evaluates each independent minor and compares every packet byte for byte.
+
+The evaluator contracts the last letter of a trace directly with the preceding matrix. At prime $251$ every matrix entry is first reduced to $0,\ldots,250$. For at most nine exterior slots, each diagonal entry accumulates at most $7\binom{9}{4}250^2=55125000$ in absolute value. Reduction of each diagonal entry before tracing keeps the complete native calculation within signed 32-bit arithmetic. To use this version, build the two additional libraries from the evaluator in this checkout. The control compares both coefficient widths, symbolic expansion of the differential and independent NumPy trace products.
+
+~~~sh
+evaluator="../../algorithms/bmn_rank_certificates_20261117/runtime/work/sp3-native.nosync"
+for n in 6 7
+do
+    c++ -O3 -std=c++17 -fPIC -shared -DTRACE_FRAME_PRIME=251 -DTRACE_FRAME_MATRIX_SIZE="$n" \
+        -DTRACE_FRAME_NARROW "$evaluator/bmn_derivation_rank_v1.cpp" \
+        -o "$scratch/lib/bmn_derivation_rank_v1_d${n}_p251_i32.dylib"
+done
+python -B check_trace_precision.py --repository "$production" --libraries "$scratch/lib" > "$scratch/trace-precision.json"
+cmp "$scratch/trace-precision.json" data/trace-precision.json
+~~~
 
 ~~~sh
 for packet in data/column-*.zip

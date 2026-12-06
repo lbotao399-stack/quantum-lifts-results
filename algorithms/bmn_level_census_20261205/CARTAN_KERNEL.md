@@ -171,11 +171,79 @@ The target flavour representation has dimension $1\cdot4\cdot5/2=10$. Equivarian
 python -B quadratic_trace_multiplication.py --repository "$production" --verify data/quadratic-trace-multiplication.json
 ~~~
 
+## Complete exceptional spin-five restriction
+
+At $2J=5$ the last three $G_2$ highest-weight multiplicities follow by subtracting the incoming and outgoing boundary ranks from the cochain dimension.
+
+$$
+\begin{aligned}
+(7,5,3)&:\quad 10955-3177-7761=17,\\
+(7,4,4)&:\quad 7123-2299-4814=10,\\
+(6,5,4)&:\quad 11430-3929-7487=14 .
+\end{aligned}
+$$
+
+The outgoing minors have determinants $225,173,174$ modulo $251$. The independently evaluated proper products attain each upper bound. [$(7,5,3)$](data/highest-G2-7-5-3.zip) · [$(7,4,4)$](data/highest-G2-7-4-4.zip) · [$(6,5,4)$](data/highest-G2-6-5-4.zip)
+
+The eleven nonzero highest weights, in decreasing lexicographic order, have cohomology multiplicities $3,5,6,7,13,5,17,10,9,14,4$. Their flavour dimensions give
+
+$$
+3\cdot80+5\cdot81+6\cdot28+7\cdot64+13\cdot35+5\cdot35
++17\cdot27+10\cdot10+9\cdot10+14\cdot8+4=2656 .
+$$
+
+In the same order the restriction ranks are $3,5,6,7,13,5,15,3,7,4,0$. The five nonzero kernel multiplicities give
+
+$$
+2\cdot27+7\cdot10+2\cdot10+10\cdot8+4=228,\qquad
+2656-228=2428,\qquad 5706-2428=3278 .
+$$
+
+The Cartan target has dimension $5706$. The coefficient minors and integral relations give image rank $2428$ and cokernel dimension $3278$. [All highest weights and determinants](data/restriction-G2.json) · [Restriction calculation](restriction_spectrum.py)
+
+## The complete colour Cartan target at level 30
+
+Write $\mathfrak h$ for the colour Cartan subalgebra. For a Weyl element $g$ acting on $\mathfrak h$, the scalar and field-strength multiplicities use $[t^n]\det(I-tg)^{-1}$, the trace on the $n$th symmetric power. Each fermion species uses $[t^n]\det(I+tg)$, the trace on the $n$th exterior power. Here $[t^n]$ extracts the coefficient of degree $n$. Multiply the seven letter contributions at each native flavour weight and spin, then average over the $12$ exceptional or $48$ symplectic Weyl elements. Weyl inversion acts by $(-1)^{15-2J}$ because the total number of letters is $15-2J$. Every even-spin Cartan space vanishes.
+
+| Spin $2J$ | $G_2$ Cartan dimension | $Sp(3)$ Cartan dimension |
+|---:|---:|---:|
+| 1 | 8613 | 78174 |
+| 3 | 12640 | 133788 |
+| 5 | 5706 | 53040 |
+| 7 | 1118 | 6051 |
+| 9 | 38 | 93 |
+
+The second calculation uses the symmetric and exterior Cauchy decompositions of the scalar and fermion flavours, the principal minors of the integral Weyl matrices, and explicit flavour weight multiplicities. It reproduces all $136$ ordinary flavour weights at each spin. The native spin-seven product minors have rank $80$ for each group, giving cokernels of dimensions $1118-80=1038$ and $6051-80=5971$. [Both Cartan calculations](cartan_character.py) · [Exceptional character](data/cartan-character-G2.json) · [Symplectic character](data/cartan-character-Sp3.json) · [Spin-seven product minors](SPIN_SEVEN.md)
+
+At $G_2$ highest weights $(7,4,4)$ and $(8,4,3)$ the spin-three Cartan target has dimensions $0$ and $3$. Both exceptional classes at $(7,4,4)$ therefore have zero restriction. The five classes at $(8,4,3)$ map onto their target with a two-dimensional kernel. At $Sp(3)$ weights $(9,3,3)$ and $(9,4,2)$ the target dimensions are $123,263$. The native products give ranks $78,162$, kernel dimensions $1,0$ and cokernel dimensions $45,101$. [Native boundaries and products](THREE_FLAVOURS.md#three-complete-columns-at-spins-two-through-four) · [Exceptional $(7,4,4)$](data/middle-G2-7-4-4.zip)
+
+## The complete exceptional restriction map
+
+All $170$ nonempty $G_2$ blocks have exact cohomology and proper-product certificates. Summing the multiplicities with their flavour dimensions gives the following restriction to the colour Cartan.
+
+| $2J$ | Cohomology | Cartan target | Image | Kernel | Cokernel |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 8431 | 8613 | 8431 | 0 | 182 |
+| 3 | 10759 | 12640 | 10604 | 155 | 2036 |
+| 5 | 2656 | 5706 | 2428 | 228 | 3278 |
+| 7 | 80 | 1118 | 80 | 0 | 1038 |
+| 9 | 0 | 38 | 0 | 0 | 38 |
+| **All spins** | **21926** | **28115** | **21543** | **383** | **6572** |
+
+At spin label three, the highest weights $(9,3,3),(8,4,3),(7,5,3),(7,4,4),(6,6,3)$ have kernel multiplicities $1,2,1,2,1$. Thus $28+2\cdot35+27+2\cdot10+10=155$. At $(7,5,3)$ the $440$ integral Cartan coefficients have rank two on three native classes. The relation with coefficients $9,4$ has replacement determinant $9\cdot75=173\bmod 251$. Both classes at $(7,4,4)$ vanish on the Cartan and give a joint noncommuting determinant $46\bmod 251$. [Integral product and boundary records](data/middle-G2-7-5-3.zip) · [Two classes at $(7,4,4)$](data/middle-G2-7-4-4.zip)
+
+All $21926$ classes have even letter length. In each of the twelve highest weights with an archived parity bound, the measured Cartan rank attains the published product lower bound. The exact kernel therefore attains the archived index difference separately in every one of those twelve weights. [Full restriction and all twelve comparisons](data/restriction-G2.json) · [Native flavour spectrum](data/flavour-spectrum-G2.json)
+
 ## Reproduction
 
 Use the production checkout and prime-251 library from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). The first command reconstructs the charge column, all native minors and the product certificates. The second computes the integral relation from the regenerated products.
 
 ~~~sh
+python -B cartan_character.py --group G2 --verify data/cartan-character-G2.json
+python -B cartan_character.py --group Sp3 --verify data/cartan-character-Sp3.json
+python -B flavour_spectrum.py --repository "$production" --group G2 --verify data/flavour-spectrum-G2.json
+python -B restriction_spectrum.py --repository "$production" --group G2 --all-spins --verify data/restriction-G2.json
+python -B restriction_spectrum.py --repository "$production" --group Sp3 --spin 7 --verify data/restriction-Sp3-7.json
 python -B replay_column.py --repository "$production" --libraries "$scratch/lib" \
     --archive data/column-G2-9-3-3.zip --scratch "$scratch/933"
 python -B cartan_kernel.py --repository "$production" --products "$scratch/933/products-at-3.json" \

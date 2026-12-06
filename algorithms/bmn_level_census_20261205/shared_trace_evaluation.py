@@ -8,6 +8,29 @@ from compressed_images import compiled, make_frame
 from review_compressed import literal_trace_evaluator
 
 
+def coefficient_blocks(selected, words, row_count, prime):
+    where = {w:j for j,w in enumerate(words)}
+    nnz = sum(len(e) for _,e in selected)
+    ii, jj = np.empty(nnz,dtype=np.int32), np.empty(nnz,dtype=np.int32)
+    cc = np.empty(nnz,dtype=np.int64)
+    pos = 0
+    for i,e in selected:
+        for w,c in e.items():
+            j = where.get(w)
+            if j is not None and c % prime:
+                ii[pos], jj[pos], cc[pos] = i, j, c % prime
+                pos += 1
+    coefficients = csc_matrix((cc[:pos], (ii[:pos],jj[:pos])), shape=(row_count,len(words)))
+    del ii, jj, cc, where
+    batches = []
+    for first in range(0,len(words),384):
+        last = min(first+384, len(words))
+        block = coefficients[:,first:last]
+        active = np.unique(block.indices)
+        batches.append((first,last,active,block.tocsr()[active]))
+    return batches
+
+
 def evaluate(group, prime, width, rows, table, classes, libraries, symbolic=False):
     from fortuity.bmn.words import content
 
@@ -25,26 +48,7 @@ def evaluate(group, prime, width, rows, table, classes, libraries, symbolic=Fals
         words = sorted({w for _,e in selected for w in e})
         if symbolic:
             words = [w for w in words if sum(content(w)[3:6]) == degree]
-        where = {w:j for j,w in enumerate(words)}
-        nnz = sum(len(e) for _,e in selected)
-        ii, jj = np.empty(nnz,dtype=np.int32), np.empty(nnz,dtype=np.int32)
-        cc = np.empty(nnz,dtype=np.int64)
-        pos = 0
-        for i,e in selected:
-            for w,c in e.items():
-                j = where.get(w)
-                if j is not None and c % prime:
-                    ii[pos], jj[pos], cc[pos] = i, j, c % prime
-                    pos += 1
-        coefficients = csc_matrix((cc[:pos], (ii[:pos],jj[:pos])), shape=(len(rows),len(words)))
-        del ii, jj, cc, where
-        batches = []
-        for first in range(0,len(words),384):
-            last = min(first+384, len(words))
-            block = coefficients[:,first:last]
-            active = np.unique(block.indices)
-            batches.append((first,last,active,block.tocsr()[active]))
-        del coefficients
+        batches = coefficient_blocks(selected, words, len(rows), prime)
         for start in range(0,frame.P,24):
             stop = min(start+24,frame.P)
             cols = destination[start*frame.cpp:stop*frame.cpp]

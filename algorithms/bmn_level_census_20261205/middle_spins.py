@@ -36,6 +36,20 @@ def read(archive):
     return scope, ranks, products
 
 
+def boundary_rank(group, weight, spin, p, r):
+    size, cols = len(p["witnesses"]), p["evaluation_columns"]
+    if ((p["group"], p["level"], tuple(p["highest_weight"]), p["spin"], p["prime"],
+         p["construction"]) != (group, 30, weight, spin, 251, "paired_flavour_slots")
+            or any(p[k] != r[k] for k in ("group", "highest_weight", "spin", "prime", "determinant"))
+            or not 0 < p["determinant"] < 251 or not 0 < size == p["rank_lower"] == r["outgoing_lower"]
+            or len(cols) != size or len(set(cols)) != size or any(j < 0 or j >= p["width"] for j in cols)
+            or r["joint_coordinates"] != size*p["width"] or r["nilpotence_checks"] != size
+            or r["root_equations"] != size*(4 if weight == (5,5,5) else 2)
+            or min(r["literal_trace_values"], r["numpy_controls"]) <= 0):
+        raise ArithmeticError(("Invalid paired highest-weight boundary", group, weight, spin))
+    return size
+
+
 def checked(archive, group, characters, adjacent):
     scope, packets, products = read(archive)
     weight = tuple(scope["weight"])
@@ -45,16 +59,7 @@ def checked(archive, group, characters, adjacent):
     dims = {b["spin"]: b["dimension"] for b in column["blocks"]}
     ranks = dict(adjacent)
     for spin, (p, r) in packets.items():
-        size, cols = len(p["witnesses"]), p["evaluation_columns"]
-        if ((p["group"], p["level"], tuple(p["highest_weight"]), p["spin"], p["prime"],
-             p["construction"]) != (group, 30, weight, spin, 251, "paired_flavour_slots")
-                or any(p[k] != r[k] for k in ("group", "highest_weight", "spin", "prime", "determinant"))
-                or not 0 < p["determinant"] < 251 or not 0 < size == p["rank_lower"] == r["outgoing_lower"]
-                or len(cols) != size or len(set(cols)) != size or any(j < 0 or j >= p["width"] for j in cols)
-                or r["joint_coordinates"] != size*p["width"] or r["nilpotence_checks"] != size
-                or r["root_equations"] != size*(4 if weight == (5,5,5) else 2)
-                or min(r["literal_trace_values"], r["numpy_controls"]) <= 0):
-            raise ArithmeticError(("Invalid paired highest-weight boundary", group, weight, spin))
+        size = boundary_rank(group, weight, spin, p, r)
         ranks[spin] = max(size, ranks.get(spin, 0))
     lower = 0
     if products is not None and "incoming_rank" not in products:
@@ -100,8 +105,32 @@ def replay(repository, libraries, archive):
             raise ArithmeticError("The integral Cartan product minor differs")
 
 
+def fourth_search_bounds(repository, data, group, column, characters):
+    from highest_column import native_product_bounds, sixth_boundaries
+    from highest_product_minor import run as cartan_products
+
+    weight = tuple(column["weight"])
+    tag = group + "-" + "-".join(map(str, weight))
+    with ZipFile(data / ("middle-" + tag + ".zip")) as archive:
+        scope, packets, _ = read(archive)
+    if (scope["group"], scope["level"], tuple(scope["weight"])) != (group, 30, weight):
+        raise ValueError("The spin-three boundary belongs to a different column")
+    third = boundary_rank(group, weight, 3, *packets[3])
+    lower_third = cartan_products(repository, group, weight, 3, 16)["rank"]
+    dims = [block["dimension"] for block in column["blocks"]]
+    upper = dims[3] - third - lower_third
+    six = sixth_boundaries(data, group, characters)
+    products = native_product_bounds(data, group, six)
+    fifth_products = products[weight]["product_rank"] if weight in products else 0
+    fifth_upper = dims[5] - six[weight]["outgoing_lower"] - fifth_products
+    # Reaching this sampling goal can close spin four once the fifth rank is verified.
+    # A missed goal or positive middle cohomology does not invalidate the native minor.
+    goal = min(upper, max(0, dims[4] - fifth_upper))
+    return upper, goal
+
+
 def discover(repository, libraries, data, group, weight, spin, limit, batch, prior=None,
-             extra_columns=48):
+             extra_columns=48, from_third=False, cache_bytes=0, cache_directory=None):
     from compressed_images import setup
     from first_spin import checked as first
     from highest_column import checked as upper_column, native_product_bounds
@@ -112,6 +141,13 @@ def discover(repository, libraries, data, group, weight, spin, limit, batch, pri
     with ZipFile(data/(group+".zip")) as counts:
         characters = json.loads(counts.read("characters.json"))
     column = highest_column(characters, group, weight)
+    if from_third:
+        if spin != 4:
+            raise ValueError("A spin-three certificate bounds an incoming spin-four image")
+        upper, goal = fourth_search_bounds(repository, data, group, column, characters)
+        return discover_bordered(group, column, spin, upper, limit, batch, setup(repository), libraries,
+                                 prior, extra_columns, stop_rank=goal, cache_bytes=cache_bytes,
+                                 cache_directory=cache_directory)
     if spin == 3:
         with ZipFile(data/("first-spin-"+tag+".zip")) as archive:
             key, first_spin = first(archive, group, characters)
@@ -130,7 +166,7 @@ def discover(repository, libraries, data, group, weight, spin, limit, batch, pri
     if key != weight:
         raise ValueError("Adjacent boundary has the wrong highest weight")
     return discover_bordered(group, column, spin, cap, limit, batch, setup(repository), libraries,
-                             prior, extra_columns)
+                             prior, extra_columns, cache_bytes=cache_bytes, cache_directory=cache_directory)
 
 
 if __name__ == "__main__":
@@ -147,6 +183,10 @@ if __name__ == "__main__":
     p.add_argument("--extra-columns", type=int, default=48,
                    help="Evaluation columns beyond the boundary rank cap, available for testing products")
     p.add_argument("--resume", type=Path)
+    p.add_argument("--from-third", action="store_true",
+                   help="Use a verified spin-three boundary while the spin-five search is in progress")
+    p.add_argument("--cache-mib", type=int, default=0,
+                   help="Disk-backed native word image cache for this search, in MiB")
     p.add_argument("--out", type=Path)
     a = p.parse_args()
     if a.discover:
@@ -154,7 +194,8 @@ if __name__ == "__main__":
             p.error("discovery requires group, weight and output path")
         prior = json.loads(a.resume.read_bytes()) if a.resume else None
         record = discover(a.repository.resolve(), a.libraries.resolve(), a.data, a.group, tuple(a.weight),
-                          a.discover, a.limit, a.batch, prior, a.extra_columns)
+                          a.discover, a.limit, a.batch, prior, a.extra_columns, a.from_third,
+                          cache_bytes=a.cache_mib*1024**2, cache_directory=a.out.parent)
         a.out.write_text(json.dumps(record,separators=(",",":"))+"\n")
     else:
         if a.archive is None:

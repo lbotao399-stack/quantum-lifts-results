@@ -9,34 +9,35 @@ from pathlib import Path
 import numpy as np
 from scipy.sparse import csr_matrix
 
-from compressed_images import make_frame, setup
+from compressed_images import frame_library, make_frame, setup
 from modular_minors import determinant
 from review_three import dimensions, products
 from three_flavour_products import proper_products
 
 
-def literal_trace_evaluator(frame,group,libraries):
-    size={"G2":7,"Sp3":6}[group]
-    symbol=ctypes.CDLL(str(libraries/f"bmn_derivation_rank_v1_d{size}_p{frame.p}.dylib")).trace_frame_evaluate
+def literal_trace_evaluator(frame,group,libraries,*,narrow=None):
+    library, coefficient = frame_library(libraries, group, frame.p, narrow)
+    symbol=library.trace_frame_evaluate_i32 if coefficient == np.int32 else library.trace_frame_evaluate
     def array(dtype):
         return np.ctypeslib.ndpointer(dtype=dtype,flags="C_CONTIGUOUS")
-    symbol.argtypes=[ctypes.c_int]*5+[array(np.int32),array(np.uint64),array(np.int64),
-                     ctypes.c_int,array(np.uint64),array(np.uint8),array(np.int64)]
+    symbol.argtypes=[ctypes.c_int]*5+[array(np.int32),array(np.uint64),array(coefficient),
+                     ctypes.c_int,array(np.uint64),array(np.uint8),array(coefficient)]
     symbol.restype=ctypes.c_int
     raw=[np.ascontiguousarray(frame.L[i][1]).reshape(-1) for i in range(7)]
     offsets=np.asarray([0,0,*np.cumsum([a.size for a in raw[:-1]])],dtype=np.uint64)
     parities=np.asarray([0,*[frame.L[i][0] for i in range(7)]],dtype=np.int32)
-    matrices=np.ascontiguousarray(np.concatenate(raw),dtype=np.int64)
+    matrices=np.concatenate(raw)
+    matrices=np.ascontiguousarray(matrices % frame.p if coefficient == np.int32 else matrices,dtype=coefficient)
     def evaluate(words):
         encoded=[b"".join(bytes(l+1 for l in tr)+bytes(1) for tr in w) for w in words]
         starts=np.asarray([0,*np.cumsum([len(v) for v in encoded])],dtype=np.uint64)
         data=np.frombuffer(b"".join(encoded),dtype=np.uint8)
-        values=np.empty((len(words),frame.ncols),dtype=np.int64)
+        values=np.empty((len(words),frame.ncols),dtype=coefficient)
         code=symbol(frame.k,frame.P,frame.degrees[0],frame.p,7,parities,offsets,matrices,
                     len(words),starts,data,values)
         if code:
             raise ArithmeticError("The literal trace backend rejected a target monomial")
-        return values
+        return values.astype(np.int64, copy=False)
     return evaluate
 
 

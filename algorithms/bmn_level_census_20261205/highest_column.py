@@ -42,6 +42,46 @@ def native_product_bounds(data, group, six):
     return packets
 
 
+def sixth_boundaries(data, group, characters):
+    flavours = json.loads((data/"spin-seven-flavours.json").read_bytes())
+    irrep, = (r for r in flavours if r["group"] == group)
+    seven = {tuple(c["weight"]): c["highest"] for c in irrep["columns"]}
+    with ZipFile(data/"spin-six.zip") as archive:
+        return checked_rows(archive, group, characters, seven)
+
+
+def paired_review(repository, libraries, packet, dimension, incoming):
+    from paired_sources import review
+
+    receipt = review(repository, libraries, packet)
+    upper = dimension - incoming - receipt["outgoing_lower"]
+    if upper < 0:
+        raise ArithmeticError("The adjacent native ranks exceed the cochain dimension")
+    return dict(receipt, dimension=dimension, incoming_lower=incoming, cohomology_upper=upper)
+
+
+def discover_five(repository, libraries, data, group, weight, limit, batch, prior=None,
+                  cache_bytes=0, cache_directory=None):
+    from compressed_images import setup
+    from first_spin import highest_column
+    from highest_product_minor import run as cartan_products
+    from paired_sources import discover_bordered
+
+    with ZipFile(data/(group+".zip")) as archive:
+        characters = json.loads(archive.read("characters.json"))
+    column = highest_column(characters, group, weight)
+    six = sixth_boundaries(data, group, characters)
+    incoming = six[weight]["outgoing_lower"]
+    lower = cartan_products(repository, group, weight, 5, 16)
+    native = native_product_bounds(data, group, six)
+    native_rank = native[weight]["product_rank"] if weight in native else 0
+    dimension = column["blocks"][5]["dimension"]
+    target = dimension - incoming - max(lower["rank"], native_rank)
+    boundary = discover_bordered(group, column, 5, target, limit, batch, setup(repository),
+                                 libraries, prior, cache_bytes=cache_bytes, cache_directory=cache_directory)
+    return boundary, dimension, incoming, lower
+
+
 def checked(archive, group, characters, six, native=None):
     names = archive.namelist()
     scope = json.loads(archive.read("scope.json"))
@@ -102,25 +142,26 @@ def replay(repository, libraries, data, archive_path):
         group, w = scope["group"], tuple(scope["weight"])
         with ZipFile(data/f"{group}.zip") as source:
             chars = json.loads(source.read("characters.json"))
-        flavours = json.loads((data/"spin-seven-flavours.json").read_bytes())
-        irrep, = (c for c in flavours if c["group"] == group)
-        seven = {tuple(c["weight"]):c["highest"] for c in irrep["columns"]}
-        with ZipFile(data/"spin-six.zip") as upper:
-            six = checked_rows(upper, group, chars, seven)
+        six = sixth_boundaries(data, group, chars)
         native = native_product_bounds(data, group, six)
         _, bounds = checked(archive, group, chars, six, native)
         previous = six[w]
         for spin in sorted(bounds, reverse=True):
             if spin >= 2:
                 packet = json.loads(archive.read(f"{spin}/boundary.json"))
-                construction = w if packet.get("construction") == "highest_tensor_product" else None
-                fresh = run(repository,libraries,data,group,spin,packet["width"],packet["seed"],
-                            construction,packet.get("source_factor"),packet.get("shared_traces",False))
-                if json.loads(json.dumps(fresh)) != packet:
-                    raise ArithmeticError(("Reconstructed boundary differs", group, w, spin))
                 receipt = json.loads(archive.read(f"{spin}/review.json"))
-                previous = review(repository,libraries,data,packet,previous,
-                                  shared_traces=receipt.get("shared_trace_review",False))
+                if packet.get("construction") == "paired_flavour_slots":
+                    column, = (c for c in chars["columns"] if tuple(c["weight"]) == w)
+                    previous = paired_review(repository, libraries, packet, column["blocks"][spin]["dimension"],
+                                             previous["outgoing_lower"])
+                else:
+                    construction = w if packet.get("construction") == "highest_tensor_product" else None
+                    fresh = run(repository,libraries,data,group,spin,packet["width"],packet["seed"],
+                                construction,packet.get("source_factor"),packet.get("shared_traces",False))
+                    if json.loads(json.dumps(fresh)) != packet:
+                        raise ArithmeticError(("Reconstructed boundary differs", group, w, spin))
+                    previous = review(repository,libraries,data,packet,previous,
+                                      shared_traces=receipt.get("shared_trace_review",False))
                 if previous != receipt:
                     raise ArithmeticError(("Reconstructed variation differs", group, w, spin))
             name = f"{spin}/products.json"

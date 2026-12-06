@@ -97,6 +97,8 @@ if __name__ == "__main__":
     build.add_argument("--limit", type=int, default=12000)
     build.add_argument("--batch", type=int, default=384)
     build.add_argument("--bordered", action="store_true", help="Append independent evaluations by a Schur complement")
+    build.add_argument("--cache-mib", type=int, default=0,
+                       help="Disk-backed native word image cache for this search, in MiB")
     build.add_argument("--resume", type=Path, help="Reconstruct a previous boundary packet before extending it")
     build.add_argument("--out", type=Path, required=True)
     check = modes.add_parser("replay")
@@ -117,9 +119,10 @@ if __name__ == "__main__":
         scalar, first = (b["dimension"] for b in column["blocks"][:2])
         search = (a.group, column, 2, first-scalar-products["rank"], a.limit, a.batch,
                   setup(repository), libraries)
-        if a.bordered or a.resume:
+        if a.bordered or a.resume or a.cache_mib:
             prior = json.loads(a.resume.read_bytes()) if a.resume else None
-            packet = discover_bordered(*search, prior=prior)
+            packet = discover_bordered(*search, prior=prior, cache_bytes=a.cache_mib*1024**2,
+                                       cache_directory=a.out.parent)
         else:
             packet = discover(*search)
         packet.update(level=30, construction="paired_flavour_slots")

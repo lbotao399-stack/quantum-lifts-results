@@ -68,28 +68,44 @@ extern "C" int bmn_derivation_evaluate(int k,int points,int degree,int prime,int
             if(!trace.empty()||words[i].empty()||std::abs(found_degree-degree)!=1)
                 throw std::runtime_error("derivation word shape or degree");
         }
-        DifferentialState matrix_identity;
-        matrix_identity.value={0,std::vector<I>(std::size_t(points)*matrix_entries)};
-        for(int point=0;point<points;++point)for(int i=0;i<matrix_size;++i)matrix_identity.value.values[std::size_t(point)*matrix_entries+i*(matrix_size+1)]=1;
         std::string previous;std::vector<DifferentialState> stack;stack.reserve(16);
         for(auto& [word,trace]:traces) {
-            unsigned common=0;while(common<std::min(word.size(),previous.size())&&word[common]==previous[common])++common;
+            unsigned common=0;while(common<std::min(word.size()-1,stack.size())&&word[common]==previous[common])++common;
             stack.resize(common);
-            for(unsigned i=common;i<word.size();++i) {
-                const auto& state=stack.empty()?matrix_identity:stack.back();
-                int letter=(unsigned char)word[i],dl=parity[letter];DifferentialState following;following.count=state.count+dl;
-                for(const auto& [current,image]:state.images)if(current+dl<=degree)
-                    add_polynomial(following.images,context.matrix_letter(image,letter),1);
-                if(state.value.degree>=0) {
-                    for(const auto& [current,image]:qletters[letter])if(state.count+current<=degree)
-                        add_polynomial(following.images,matrix_product(context,state.value,image),state.count%2?-1:1);
-                    if(state.count+dl<=degree)following.value=context.matrix_letter(state.value,letter);
-                }
-                stack.push_back(std::move(following));
+            if (stack.empty()) {
+                const int first = static_cast<unsigned char>(word.front());
+                DifferentialState state;
+                state.count = parity[first];
+                if (state.count <= degree) state.value = context.first(first);
+                state.images = qletters[first];
+                stack.push_back(std::move(state));
+                common = 1;
             }
-            const auto& state=stack.back();trace.count=state.count;
-            if(state.value.degree>=0)trace.value=context.trace(state.value);
-            for(const auto& [current,image]:state.images)trace.images[current]=context.trace(image);
+            for(unsigned i=common;i<word.size();++i) {
+                const auto& state = stack.back();
+                const int letter = static_cast<unsigned char>(word[i]);
+                const int dl = parity[letter];
+                const bool last = i + 1 == word.size();
+                auto append_letter = [&](const Polynomial& left) {
+                    return last ? context.trace_product(left, dl, matrices + matrix_offsets[letter])
+                                : context.matrix_letter(left, letter);
+                };
+                DifferentialState following;
+                following.count = state.count + dl;
+                for(const auto& [current,image]:state.images)if(current+dl<=degree)
+                    add_polynomial(following.images,append_letter(image),1);
+                if(state.value.degree>=0) {
+                    for (const auto& [current, image] : qletters[letter]) {
+                        if (state.count + current > degree) continue;
+                        auto value = last ? context.trace_product(state.value, current, image.values.data())
+                                          : matrix_product(context, state.value, image);
+                        add_polynomial(following.images, std::move(value), state.count % 2 ? -1 : 1);
+                    }
+                    if(state.count+dl<=degree)following.value=append_letter(state.value);
+                }
+                if (last) trace = std::move(following);
+                else stack.push_back(std::move(following));
+            }
             previous=word;
         }
         DifferentialState scalar_identity;scalar_identity.value={0,std::vector<I>(points,1)};

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete exceptional level-30 cohomology and colour restriction
+
+The four nonzero $G_2$ spin rows have dimensions $8431,10759,2656,80$. Proper products span every class in all 170 nonempty blocks. Of these $21926$ classes, $155+228=383$ lie in the Cartan kernel. The twelve archived parity bounds are attained separately. At $Sp(3)$ the spin-one multiplicities at $(7,4,4)$ and $(5,5,5)$ are $3$ and $1$. [Exact spectrum](../algorithms/bmn_level_census_20261205/data/flavour-spectrum-G2.json) · [Cartan dimensions and independent checks](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#the-complete-exceptional-restriction-map)
+
 ## 2026-12-06 — Three complete level-30 flavour columns
 
 Spin-three cohomology at $G_2$ weight $(8,4,3)$ and $Sp(3)$ weights $(9,3,3),(9,4,2)$ has dimensions $5,79,162$. Proper products attain all three. Colour Cartan restriction has nullities $2,1,0$ on their highest-weight spaces. The adjacent even spins vanish in each column. [Rank calculations and native certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#three-complete-columns-at-spins-two-through-four)

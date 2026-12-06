@@ -138,12 +138,16 @@ def discover(group, column, spin, target, limit, batch, classes, libraries):
 
 
 def discover_bordered(group, column, spin, target, limit, batch, classes, libraries, prior=None,
-                      extra_columns=48):
+                      extra_columns=48, stop_rank=None, cache_bytes=0, cache_directory=None, checkpoint=None):
     from bordered_minor import BorderedMinor
 
     weight = tuple(column["weight"])
     if target < 0 or min(limit, batch, extra_columns) < 1:
         raise ValueError("Expected a nonnegative rank bound and positive sample and batch sizes")
+    if stop_rank is None:
+        stop_rank = target
+    if not 0 <= stop_rank <= target:
+        raise ValueError("The sampling goal must lie inside the proven rank bound")
     dimensions = [{int(k): v for k, v in b["by_fermions"].items()} for b in column["blocks"]]
     width = target + extra_columns
     frame = probes(dimensions[spin-1], dimensions[spin], width, 2180731)
@@ -153,49 +157,70 @@ def discover_bordered(group, column, spin, target, limit, batch, classes, librar
     seed = 39117
     examined = 0
 
+    if cache_bytes < 0:
+        raise ValueError("The word cache size must be nonnegative")
+    cache = None
+    if cache_bytes:
+        from cached_images import CachedImages
+        cache = CachedImages(group, width, frame, classes, libraries, cache_bytes, cache_directory)
+
+    def snapshot():
+        record = dict(group=group, level=30, highest_weight=list(weight), spin=spin, prime=251, width=width,
+                      probes=frame, construction="paired_flavour_slots", witnesses=list(witnesses),
+                      evaluation_columns=list(minor.pivots), determinant=minor.determinant,
+                      rank_lower=len(witnesses), examined=examined, evaluation_sha256=result_hash.hexdigest())
+        record["bordered_search"] = dict(seed=seed, limit=limit, batch=batch,
+                                         prior_sha256=prior["evaluation_sha256"] if prior else None)
+        if stop_rank != target:
+            record["bordered_search"]["stop_rank"] = stop_rank
+        return record
+
     def extend(items):
         rows = [(i, q, expr) for i, (_, q, expr) in enumerate(items)]
-        values, _, _ = evaluate(group, 251, width, rows, frame, classes, libraries)
+        if cache is None:
+            values, _, _ = evaluate(group, 251, width, rows, frame, classes, libraries)
+        else:
+            values, _, _ = cache.evaluate(rows)
         selected = minor.extend(values)
         witnesses.extend(items[i][0] for i in selected)
         result_hash.update(values[selected].astype("<u2", copy=False).tobytes())
         return values
 
-    if prior is not None:
-        if (prior["group"] != group or tuple(prior["highest_weight"]) != weight or prior["spin"] != spin
-                or prior["prime"] != 251 or prior["width"] != width or prior["probes"] != frame
-                or prior["rank_lower"] != len(prior["witnesses"]) or prior["rank_lower"] > target):
-            raise ValueError("The previous native packet belongs to a different search or frame")
-        old_hash = sha256()
-        for start in range(0, len(prior["witnesses"]), batch):
-            items = []
-            for raw, assign in prior["witnesses"][start:start+batch]:
-                layout = tuple(map(tuple, raw))
-                q = sum(trace.count(1) for trace in layout)
-                items.append(((layout, assign), q, expression(weight, layout, assign)))
-            values = extend(items)
-            old_hash.update(values.astype("<u2", copy=False).tobytes())
-        if old_hash.hexdigest() != prior["evaluation_sha256"] or len(witnesses) != prior["rank_lower"]:
-            raise ArithmeticError("The earlier literal source rows do not reconstruct the saved independent frame")
-        seed += int(old_hash.hexdigest()[:8], 16)
-        examined = prior["examined"]
-    stream = islice(candidates(weight, spin, seed), limit)
-    while len(witnesses) < target:
-        items = list(islice(stream, batch))
-        if not items:
-            break
-        extend(items)
-        examined += len(items)
-        if len(witnesses) > target:
-            raise ArithmeticError("The native rank exceeds the cohomological upper bound")
-        print(group, weight, spin, len(witnesses), target, flush=True)
-    record = dict(group=group, level=30, highest_weight=list(weight), spin=spin, prime=251, width=width,
-                  probes=frame, construction="paired_flavour_slots", witnesses=witnesses,
-                  evaluation_columns=minor.pivots, determinant=minor.determinant,
-                  rank_lower=len(witnesses), examined=examined, evaluation_sha256=result_hash.hexdigest())
-    record["bordered_search"] = dict(seed=seed, limit=limit, batch=batch,
-                                     prior_sha256=prior["evaluation_sha256"] if prior else None)
-    return record
+    try:
+        if prior is not None:
+            if (prior["group"] != group or tuple(prior["highest_weight"]) != weight or prior["spin"] != spin
+                    or prior["prime"] != 251 or prior["width"] != width or prior["probes"] != frame
+                    or prior["rank_lower"] != len(prior["witnesses"]) or prior["rank_lower"] > target):
+                raise ValueError("The previous native packet belongs to a different search or frame")
+            old_hash = sha256()
+            for start in range(0, len(prior["witnesses"]), batch):
+                items = []
+                for raw, assign in prior["witnesses"][start:start+batch]:
+                    layout = tuple(map(tuple, raw))
+                    q = sum(trace.count(1) for trace in layout)
+                    items.append(((layout, assign), q, expression(weight, layout, assign)))
+                values = extend(items)
+                old_hash.update(values.astype("<u2", copy=False).tobytes())
+            if old_hash.hexdigest() != prior["evaluation_sha256"] or len(witnesses) != prior["rank_lower"]:
+                raise ArithmeticError("The earlier literal source rows do not reconstruct the saved independent frame")
+            seed += int(old_hash.hexdigest()[:8], 16)
+            examined = prior["examined"]
+        stream = islice(candidates(weight, spin, seed), limit)
+        while len(witnesses) < stop_rank:
+            items = list(islice(stream, batch))
+            if not items:
+                break
+            extend(items)
+            examined += len(items)
+            if len(witnesses) > target:
+                raise ArithmeticError("The native rank exceeds the cohomological upper bound")
+            print(group, weight, spin, len(witnesses), target, flush=True)
+            if checkpoint is not None:
+                checkpoint(snapshot())
+    finally:
+        if cache is not None:
+            cache.close()
+    return snapshot()
 
 
 def reviewed_frame(repository, libraries, packet):

@@ -30,14 +30,25 @@ def make_frame(classes,group,degree,points,k,seed,prime):
     raise ValueError(group)
 
 
-def compiled(libraries,group,prime,frame,degree):
-    from fortuity.bmn.words import QLET
+def frame_library(libraries, group, prime, narrow=None):
     size={"G2":7,"Sp3":6}[group]
-    library=ctypes.CDLL(str(libraries/f"bmn_derivation_rank_v1_d{size}_p{prime}.dylib"))
+    name = f"bmn_derivation_rank_v1_d{size}_p{prime}"
+    if narrow is None:
+        narrow = prime == 251 and (libraries/(name+"_i32.dylib")).is_file()
+    if narrow and prime != 251:
+        raise ValueError("The 32-bit evaluation requires prime 251")
+    coefficient = np.int32 if narrow else np.int64
+    library=ctypes.CDLL(str(libraries/(name+("_i32.dylib" if narrow else ".dylib"))))
+    return library, coefficient
+
+
+def compiled(libraries,group,prime,frame,degree,*,narrow=None):
+    from fortuity.bmn.words import QLET
+    library, coefficient = frame_library(libraries, group, prime, narrow)
     def vector(dtype):
         return np.ctypeslib.ndpointer(dtype=dtype,flags="C_CONTIGUOUS")
-    i,u,q,b=vector(np.int32),vector(np.uint64),vector(np.int64),vector(np.uint8)
-    native=library.bmn_derivation_evaluate
+    i,u,q,b=vector(np.int32),vector(np.uint64),vector(coefficient),vector(np.uint8)
+    native=library.bmn_derivation_evaluate_i32 if coefficient == np.int32 else library.bmn_derivation_evaluate
     native.argtypes=[ctypes.c_int]*5+[i,u,q,ctypes.c_int,i,ctypes.c_int,u,b,q]
     native.restype=ctypes.c_int
     parity=np.zeros(8,dtype=np.int32)
@@ -45,7 +56,7 @@ def compiled(libraries,group,prime,frame,degree):
     values=[]
     offset=0
     for l,(odd,raw) in sorted(frame.L.items()):
-        a=np.ascontiguousarray(raw,dtype=np.int64).ravel()
+        a=np.ascontiguousarray(raw % prime if coefficient == np.int32 else raw,dtype=coefficient).ravel()
         parity[l+1]=odd
         offsets[l+1]=offset
         offset+=len(a)
@@ -61,12 +72,12 @@ def compiled(libraries,group,prime,frame,degree):
                 buf.append(0)
             ends.append(len(buf))
         data=np.frombuffer(buf,dtype=np.uint8)
-        out=np.empty((len(words),frame.ncols),dtype=np.int64)
+        out=np.empty((len(words),frame.ncols),dtype=coefficient)
         status=native(frame.k,frame.P,degree,prime,7,parity,offsets,matrices,len(rules),rules,len(words),
                       np.asarray(ends,dtype=np.uint64),data,out)
         if status:
             raise ArithmeticError("The pinned graded matrix evaluator rejected the native words")
-        return out
+        return out.astype(np.int64, copy=False)
     return evaluate
 
 

@@ -10,9 +10,9 @@ The complete two-flavour classical cohomology consists of proper products. Its f
 | $Sp(3)$, $2J=3$ | 0 | 0 | 0 | 1 | 3 | 2 | 3 | 1 |
 | $G_2$, $2J=1$ | 0 | 5 | 4 | 3 | 3 | 2 | 1 | 1 |
 
-Nine symplectic and fifteen exceptional highest weights with three nonzero flavour degrees have complete cohomology. [Three-flavour calculation](THREE_FLAVOURS.md)
+All 170 nonempty $G_2$ blocks are resolved. The only nonzero cohomology occurs at $2J=1,3,5,7$ with dimensions $8431,10759,2656,80$. All $21926$ classes are proper products. Restriction to the colour Cartan has rank $21543$, kernel dimension $383$ and cokernel dimension $6572$. The kernel dimensions at $2J=3,5$ are $155,228$. [Full flavour spectrum](data/flavour-spectrum-G2.json) · [Boundary and proper-product calculations](THREE_FLAVOURS.md#the-final-exceptional-columns) · [Cartan restriction](CARTAN_KERNEL.md#the-complete-exceptional-restriction-map)
 
-Every class at $2J=0,8,9$ vanishes in both groups. At $2J=7$ each group has 80 proper-product classes in four irreducible flavour representations. At $2J=6$ all 27 highest weights vanish in each group. At $2J=3$, multiplication from level 22 gives 28 independent exceptional classes with zero Cartan restriction at $(9,3,3)$ and ten more at $(6,6,3)$, including flavour multiplicities. At spin one the full exceptional cohomology consists of 8431 proper products, with injective Cartan restriction and a cokernel of dimension 182. The census resolves 159 of 170 nonempty exceptional blocks and 132 of 171 symplectic blocks. [Scalar and upper-spin vanishing](BALANCED.md) · [Spin seven](SPIN_SEVEN.md) · [Spin six](SPIN_SIX.md) · [Cartan kernel](CARTAN_KERNEL.md) · [Every solved and open block](data/level-coverage.json)
+At $Sp(3)$, 134 of 171 nonempty blocks are resolved, including eleven complete three-flavour columns. At spin label seven the 80 proper products map injectively to the 6051-dimensional Cartan space. At spin label six every cohomology class vanishes. [Flavour columns](THREE_FLAVOURS.md) · [Spin seven](SPIN_SEVEN.md) · [Spin six](SPIN_SIX.md) · [Every solved and open block](data/level-coverage.json)
 
 The complete two-flavour windows with at most two marked slots at levels 18, 22, 26 and 30 have exact colour characters, native boundary witnesses and proper-product bases. [Derivation and registered comparison](TWO_IMPURITY.md)
 

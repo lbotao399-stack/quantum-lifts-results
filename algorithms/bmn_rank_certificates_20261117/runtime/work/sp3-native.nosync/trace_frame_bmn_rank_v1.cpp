@@ -7,12 +7,22 @@
 #include <string>
 #include <unordered_map>
 #include <vector>
-using I=std::int64_t;
 #ifndef TRACE_FRAME_PRIME
 #define TRACE_FRAME_PRIME 1000003
 #endif
 #ifndef TRACE_FRAME_MATRIX_SIZE
 #define TRACE_FRAME_MATRIX_SIZE 6
+#endif
+#ifdef TRACE_FRAME_NARROW
+static_assert(TRACE_FRAME_PRIME == 251 && TRACE_FRAME_MATRIX_SIZE <= 7,
+              "32-bit products require the prime-251 colour frames");
+// At exterior degree at most nine, each coefficient contains at most
+// 126 signed products per inner colour. 7 * 126 * 250^2 fits in int32.
+using I = std::int32_t;
+#define trace_frame_evaluate trace_frame_evaluate_i32
+#define bmn_derivation_evaluate bmn_derivation_evaluate_i32
+#else
+using I = std::int64_t;
 #endif
 constexpr int matrix_size=TRACE_FRAME_MATRIX_SIZE;
 constexpr int matrix_entries=matrix_size*matrix_size;
@@ -79,6 +89,32 @@ struct Context {
         for(unsigned i=0;i<result.values.size();++i){const I* a=matrix.values.data()+std::size_t(i)*matrix_entries;I value=0;for(int j=0;j<matrix_size;++j)value+=a[j*(matrix_size+1)];result.values[i]=residue(value);}
         return result;
     }
+    Polynomial trace_product(const Polynomial& left, int right_degree, const I* right) {
+        const int degree = left.degree + right_degree;
+        const auto& pairs = table(left.degree, right_degree);
+        const auto left_count = masks[left.degree].size();
+        const auto right_count = masks[right_degree].size();
+        const auto output_count = masks[degree].size();
+        Polynomial result{degree, std::vector<I>(std::size_t(points) * output_count)};
+        for (int point = 0; point < points; ++point) {
+            for (std::size_t out = 0; out < output_count; ++out) {
+                I diagonal[matrix_size]{};
+                for (const Pair& pair : pairs[out]) {
+                    const I* a = left.values.data() + (point * left_count + pair.left) * matrix_entries;
+                    const I* b = right + (point * right_count + pair.right) * matrix_entries;
+                    for (int row = 0; row < matrix_size; ++row) {
+                        for (int inner = 0; inner < matrix_size; ++inner) {
+                            diagonal[row] += pair.sign * a[row * matrix_size + inner] * b[inner * matrix_size + row];
+                        }
+                    }
+                }
+                I trace_value = 0;
+                for (I value : diagonal) trace_value += residue(value);
+                result.values[point * output_count + out] = residue(trace_value);
+            }
+        }
+        return result;
+    }
     Polynomial scalar_product(const Polynomial& left,const Polynomial& right) {
         int degree=left.degree+right.degree;if(degree>maximum)throw std::runtime_error("product degree overflow");
         int nl=masks[left.degree].size(),nr=masks[right.degree].size(),no=masks[degree].size();
@@ -112,11 +148,13 @@ extern "C" int trace_frame_evaluate(int k,int points,int degree,int prime,int le
         }
         std::string previous;std::vector<Polynomial> matrix_stack;matrix_stack.reserve(16);
         for(auto& [word,value]:traces) {
-            unsigned common=0;while(common<std::min(word.size(),previous.size())&&word[common]==previous[common])++common;
+            unsigned common=0;while(common<std::min(word.size()-1,matrix_stack.size())&&word[common]==previous[common])++common;
             matrix_stack.resize(common);
             if(matrix_stack.empty()){matrix_stack.push_back(context.first((unsigned char)word[0]));common=1;}
-            for(unsigned i=common;i<word.size();++i)matrix_stack.push_back(context.matrix_letter(matrix_stack.back(),(unsigned char)word[i]));
-            value=context.trace(matrix_stack.back());previous=word;
+            for(unsigned i=common;i+1<word.size();++i)matrix_stack.push_back(context.matrix_letter(matrix_stack.back(),(unsigned char)word[i]));
+            const int last = static_cast<unsigned char>(word.back());
+            value = context.trace_product(matrix_stack.back(), parity[last], matrices + matrix_offsets[last]);
+            previous=word;
         }
         std::vector<std::string> previous_word;std::vector<Polynomial> scalar_stack;scalar_stack.reserve(16);
         auto columns=std::size_t(points)*context.masks[degree].size();
