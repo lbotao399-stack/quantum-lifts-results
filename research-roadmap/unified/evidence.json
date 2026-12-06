@@ -750,5 +750,29 @@
     "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
     "finding": "Seven symplectic and ten exceptional three-flavour highest weights have zero primitive and fortuitous quotients at every spin.",
     "review": "The last three columns alone have 618906183 independently reproduced joint boundary coordinates. The reconstructed flavour characters recover all three ordinary cohomology columns."
+  },
+  "two_impurity_paired_cpu": {
+    "title": "Paired production CPU measurements for two gauge families",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/7ea4af6b5b5eb9c03697defd141163959522082e/algorithms/bmn_level_census_20261205/TWO_IMPURITY.md",
+    "commit": "7ea4af6b5b5eb9c03697defd141163959522082e",
+    "path": "algorithms/bmn_level_census_20261205/TWO_IMPURITY.md",
+    "finding": "All twelve two-flavour columns per group agree across the registered trace reference, optimized native implementation and Python/FLINT control. The five-pair median CPU and worst-new/best-reference RSS comparisons pass on both groups.",
+    "review": "The independent review regenerates 24 complete columns and both certificate encodings, then verifies the 40 fresh-process outputs, paired schedule, exact hashes and resource arithmetic."
+  },
+  "exceptional_cartan_module": {
+    "title": "Exceptional Cartan kernel of highest weight (9,3,3)",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/04ab496f850ca933408bafb5d440bee4ad90d7b8/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "commit": "04ab496f850ca933408bafb5d440bee4ad90d7b8",
+    "path": "algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "finding": "An integral spin-three proper product has zero Cartan restriction and generates one 28-dimensional flavour module. The two raising targets have injective restrictions of ranks 77 and 113.",
+    "review": "The independent native replay reproduces the full (9,3,3) charge column, 149 independent Cartan coefficient rows and one integral relation. The flavour check reconstructs the 42 letter commutators, both target minors and all 28 inverse lowering coefficients."
+  },
+  "exceptional_spin_six": {
+    "title": "Complete exceptional level-30 spin-six vanishing",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/04ab496f850ca933408bafb5d440bee4ad90d7b8/algorithms/bmn_level_census_20261205/SPIN_SIX.md",
+    "commit": "04ab496f850ca933408bafb5d440bee4ad90d7b8",
+    "path": "algorithms/bmn_level_census_20261205/SPIN_SIX.md",
+    "finding": "All fifteen nonempty and twelve empty exceptional highest-weight positions vanish at spin six. The last block satisfies 5038-1109-3929=0.",
+    "review": "The last native determinant is 76 modulo 251. Independent variation checks 3929 nilpotence equations, 7858 raising equations and 2779259044 literal trace values. The coverage inventory removes overlapping certificates."
   }
 }

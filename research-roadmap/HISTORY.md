@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Unified score 62/100
+
+The two predeclared production windows pass L-C06. Five alternating pairs per group give median processor times of 251755 and 3993 microseconds for $G_2$, and 274232 and 6074 for $Sp(3)$. Both groups also pass against the independently implemented Python/FLINT control. The ledger records 34 of 67 gates and 17 points above the fixed baseline. [Complete timing receipts and independent replay](../algorithms/bmn_level_census_20261205/TWO_IMPURITY.md)
+
 ## 2026-12-06 — Exceptional spin-six vanishing and a 28-dimensional Cartan kernel subrepresentation
 
 At spin six the last exceptional highest weight gives $5038-1109-3929=0$, completing all 27 positions. At spin three the two simple raising targets of the integral Cartan-null class have injective restrictions of ranks 77 and 113. Its highest weight $(9,3,3)$ generates 28 independent proper-product classes. [Spin-six calculation](../algorithms/bmn_level_census_20261205/SPIN_SIX.md) · [Flavour orbit](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#flavour-orbit-at-spin-three)

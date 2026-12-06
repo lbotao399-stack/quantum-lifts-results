@@ -706,12 +706,13 @@
     {
       "title": "Total processor time improves by a factor of at least ten",
       "scope": "Two predeclared production tasks from different gauge families.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "optimization",
-        "distributed_maps"
+        "distributed_maps",
+        "two_impurity_paired_cpu"
       ],
-      "next_action": "Freeze workloads, exact output hashes and baseline commands before optimizing.",
+      "next_action": "Retain the pinned raw paired trials, full certificates and independent replay.",
       "id": "L-C06",
       "track": "B",
       "points": 1,
@@ -722,8 +723,16 @@
         "F-A04",
         "L-C03"
       ],
-      "receipts": [],
-      "assessment": "Enumeration is faster, but full recipe regeneration does not show a reliable total-stage gain. No end-to-end factor-ten result is established."
+      "receipts": [
+        {
+          "commit": "7ea4af6b5b5eb9c03697defd141163959522082e",
+          "path": "algorithms/bmn_level_census_20261205/data/two-impurity-trials.json",
+          "command": "Use the five-pair and review_two_impurity.py commands in TWO_IMPURITY.md with native colour revision c778cd7c3ceb72ad8082d791b2aee5f0df082164.",
+          "exit_code": 0,
+          "independent_review": "Published cycle characters and unrestricted native trace variations regenerate the reference certificate. Rational colour-basis construction and literal FLINT matrices regenerate the new certificate. All 40 matched outputs and all four CPU and memory comparisons passed."
+        }
+      ],
+      "assessment": "The preregistered four-level windows for G2 and Sp3 agree in all 24 complete columns. The five-pair reference/native median CPU times are 251755/3993 and 274232/6074 microseconds. Worst new RSS is below best reference RSS in both groups. The independent faster Python/FLINT control also passes the tenfold bound."
     },
     {
       "title": "Peak memory improves by a factor of at least ten",
@@ -1047,7 +1056,9 @@
         "bmn_level30_two_flavours_20261205",
         "bmn_level30_scalar_and_high_spin",
         "bmn_level30_spin_seven",
-        "bmn_level30_three_flavour_columns"
+        "bmn_level30_three_flavour_columns",
+        "exceptional_cartan_module",
+        "exceptional_spin_six"
       ],
       "next_action": "Compute the remaining three-flavour native differentials and test the full proper-product span on noncommuting fields wherever Cartan restriction leaves a signed residual.",
       "id": "L-B07",
@@ -1063,7 +1074,7 @@
         "L-C08"
       ],
       "receipts": [],
-      "assessment": "All 594 level-30 highest-weight/spin positions have exact unsigned characters. Complete certificates resolve 122 of 170 nonempty exceptional blocks and 99 of 171 symplectic blocks, with overlaps counted once. Every resolved class is a proper product. The primitive and fortuitous quotients on the remaining blocks are open."
+      "assessment": "All 594 level-30 highest-weight/spin positions have exact unsigned characters. Complete certificates resolve 135 of 170 nonempty exceptional blocks and 107 of 171 symplectic blocks. Every exceptional spin-six class vanishes. The spin-three Cartan kernel contains a 28-dimensional module of proper products. The remaining primitive and fortuitous quotients are open."
     },
     {
       "title": "Autonomous discovery finds a new independent generator family",

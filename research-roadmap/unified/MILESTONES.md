@@ -664,13 +664,13 @@ Maximum: **23 points**.
 
 ### L-C06
 
-**Total processor time improves by a factor of at least ten — 1 points — open**
+**Total processor time improves by a factor of at least ten — 1 points — met**
 
 **Scored prerequisites:** F-A04, L-C03.
 
-**Assessment:** Enumeration is faster, but full recipe regeneration does not show a reliable total-stage gain. No end-to-end factor-ten result is established.
+**Assessment:** The preregistered four-level windows for G2 and Sp3 agree in all 24 complete columns. The five-pair reference/native median CPU times are 251755/3993 and 274232/6074 microseconds. Worst new RSS is below best reference RSS in both groups. The independent faster Python/FLINT control also passes the tenfold bound.
 
-**Next calculation:** Freeze workloads, exact output hashes and baseline commands before optimizing.
+**Next calculation:** Retain the pinned raw paired trials, full certificates and independent replay.
 
 #### Source test L-C06
 
@@ -690,7 +690,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [optimization](https://github.com/lbotao399-stack/quantum-lifts-results/blob/715d185f85e9277c7cc7a54cec80e6bdb2a65544/algorithms/optimization_20261122/README.md); [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md).
+**Pinned evidence:** [optimization](https://github.com/lbotao399-stack/quantum-lifts-results/blob/715d185f85e9277c7cc7a54cec80e6bdb2a65544/algorithms/optimization_20261122/README.md); [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [two_impurity_paired_cpu](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7ea4af6b5b5eb9c03697defd141163959522082e/algorithms/bmn_level_census_20261205/TWO_IMPURITY.md).
 
 ### L-C07
 
@@ -1123,7 +1123,7 @@ Maximum: **17 points**.
 
 **Scored prerequisites:** F-A05, F-C01, F-C03, L-C08.
 
-**Assessment:** All 594 level-30 highest-weight/spin positions have exact unsigned characters. Complete certificates resolve 122 of 170 nonempty exceptional blocks and 99 of 171 symplectic blocks, with overlaps counted once. Every resolved class is a proper product. The primitive and fortuitous quotients on the remaining blocks are open.
+**Assessment:** All 594 level-30 highest-weight/spin positions have exact unsigned characters. Complete certificates resolve 135 of 170 nonempty exceptional blocks and 107 of 171 symplectic blocks. Every exceptional spin-six class vanishes. The spin-three Cartan kernel contains a 28-dimensional module of proper products. The remaining primitive and fortuitous quotients are open.
 
 **Next calculation:** Compute the remaining three-flavour native differentials and test the full proper-product span on noncommuting fields wherever Cartan restriction leaves a signed residual.
 
@@ -1145,7 +1145,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [bmn_level30_two_flavours_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1a1622607ef16393f8ae8a42e6a8798845bfaddf/algorithms/bmn_level_census_20261205/README.md); [bmn_level30_scalar_and_high_spin](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b2526dbc015be9bb4a2a0a31aef4ff1873c6a328/algorithms/bmn_level_census_20261205/BALANCED.md); [bmn_level30_spin_seven](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f76cbebe06c8a1758c7b96a9ca685fdbbe219f07/algorithms/bmn_level_census_20261205/SPIN_SEVEN.md); [bmn_level30_three_flavour_columns](https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c3e3aa57d30e880606c7640839ed00c386b891c/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md).
+**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [bmn_level30_two_flavours_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1a1622607ef16393f8ae8a42e6a8798845bfaddf/algorithms/bmn_level_census_20261205/README.md); [bmn_level30_scalar_and_high_spin](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b2526dbc015be9bb4a2a0a31aef4ff1873c6a328/algorithms/bmn_level_census_20261205/BALANCED.md); [bmn_level30_spin_seven](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f76cbebe06c8a1758c7b96a9ca685fdbbe219f07/algorithms/bmn_level_census_20261205/SPIN_SEVEN.md); [bmn_level30_three_flavour_columns](https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c3e3aa57d30e880606c7640839ed00c386b891c/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [exceptional_cartan_module](https://github.com/lbotao399-stack/quantum-lifts-results/blob/04ab496f850ca933408bafb5d440bee4ad90d7b8/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [exceptional_spin_six](https://github.com/lbotao399-stack/quantum-lifts-results/blob/04ab496f850ca933408bafb5d440bee4ad90d7b8/algorithms/bmn_level_census_20261205/SPIN_SIX.md).
 
 ### L-B08
 

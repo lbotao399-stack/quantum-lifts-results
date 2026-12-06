@@ -2,26 +2,26 @@
 
 # Current unified research score
 
-**61/100**; raw earned points **61/100**; **33/67** gates met.
+**62/100**; raw earned points **62/100**; **34/67** gates met.
 
 Rubric 1.0 · 2026-12-06 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **16**. Net official change from the fixed baseline: **+16**.
+New scientific gate points after the merger: **17**. Net official change from the fixed baseline: **+17**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
 | Area | Earned | Maximum |
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
-| B · Algorithms and Pro discovery / 算法 | 14 | 23 |
+| B · Algorithms and Pro discovery / 算法 | 15 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 10 | 17 |
 | D · Physical understanding and prediction / 物理 | 9 | 13 |
 | E · Perturbative lifts / 微扰提升 | 11 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **61** | **100** |
+| **Total** | **62** | **100** |
 
 ## High-score thresholds
 
@@ -51,7 +51,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-C03](MILESTONES.md#l-c03) | One certificate format handles three gauge families | 1 / 1 | met |
 | [L-C04](MILESTONES.md#l-c04) | The complete F4 sixth-power source is usable natively | 1 / 1 | met |
 | [L-C05](MILESTONES.md#l-c05) | A solver avoids storing the full dense maps | 1 / 1 | met |
-| [L-C06](MILESTONES.md#l-c06) | Total processor time improves by a factor of at least ten | 0 / 1 | open |
+| [L-C06](MILESTONES.md#l-c06) | Total processor time improves by a factor of at least ten | 1 / 1 | met |
 | [L-C07](MILESTONES.md#l-c07) | Peak memory improves by a factor of at least ten | 0 / 1 | open |
 | [L-C08](MILESTONES.md#l-c08) | Group and charges alone drive a complete discovery run | 1 / 1 | met |
 | [L-C09](MILESTONES.md#l-c09) | The same engine runs across three gauge families | 1 / 1 | met |
