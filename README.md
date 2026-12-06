@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+At derivative-free level 30 every two-flavour classical class of $Sp(3)$ and $G_2$ is a proper product. The 16 complete flavour columns have zero primitive quotient. At ordinary weight $(8,7,0)$ the symplectic cohomology dimensions are 132 and 10 at spins $2J=1,3$. The exceptional cohomology has dimension 19 at $2J=1$. [All two-flavour cohomology and the complete level character census](algorithms/bmn_level_census_20261205/README.md)
+
 For the seventh $F_4$ glueball, the five-scalar spectator quotient has dimension $11850852$ and 22 inequivalent irreducible summands of multiplicity one. The mixed-ghost equation on four six-scalar colour types leaves at most $3642-1-8-10-2\cdot38=3547$ homogeneous coefficients. [Scalar spectator quotient](algorithms/f4_complete_source_20261124/D04_STATUS.md#five-undifferentiated-scalar-spectators) · [Exact mixed-ghost equations](algorithms/f4_complete_source_20261124/D04_STATUS.md#mixed-ghost-equations-on-four-scalar-colour-types)
 
 The native $SU(N)$ supercharge now acts on dotted multitraces at any order permitted by their letters. Two explicit three-colour words have fourth- and fifth-order trace coefficients $-3996/35$ and $-8457/35$. Independent matrix-unit contractions recover all 16 and 19 output coefficients as polynomials in $N$. [Exact bare actions, nilpotence and trace identities](algorithms/pure_jet_orders_20261205/FANS.md)

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Complete two-flavour Sp(3) and G₂ BMN cohomology at level 30
+
+The unsigned character computation agrees on all 594 flavour and spin blocks. Native boundary minors and universal proper products exhaust the 16 two-flavour columns. Independent symbolic variations reproduce 12879516 boundary entries. Three-flavour cohomology remains to be completed. [Proof, source and full computational witnesses](../algorithms/bmn_level_census_20261205/README.md)
+
 ## 2026-12-05 — All 50 native SU(3) correction stages
 
 Independent pivot discovery and recovery in the historical gauge reproduce the complete rank-50147 solution with 27492 free coefficients. Direct substitution checks all 1739328032 coefficients of the 378 original maps. Three explicit covectors give rank two on the three prescribed sources. The 123 timing receipts cover construction through the independent checks. [Complete calculation and resource receipts](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)

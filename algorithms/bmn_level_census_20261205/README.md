@@ -1,0 +1,65 @@
+# Derivative-free cohomology at level 30 for Sp(3) and G₂
+
+The seven native letters are the three scalars, three matter fermions and the field strength. The level is twice the sum of the three flavour degrees. At level 30 there are 27 dominant flavour triples per group. The exact unsigned cochain counts give 171 nonempty flavour and spin blocks for $Sp(3)$ and 170 for $G_2$. The spin label is $2J$, equal to the number of matter fermions plus twice the number of field strengths. [Character calculation](characters.py) · [All symplectic blocks](data/Sp3.zip) · [All exceptional blocks](data/G2.zip)
+
+The complete two-flavour classical cohomology consists of proper products. Its fortuitous quotient and its quotient by proper products both vanish at every spin. In the table the column indexed by $b$ has flavour highest weight $(15-b,b,0)$. All spin labels omitted from the table have zero cohomology.
+
+| Group and spin | $b=0$ | $b=1$ | $b=2$ | $b=3$ | $b=4$ | $b=5$ | $b=6$ | $b=7$ |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| $Sp(3)$, $2J=1$ | 0 | 16 | 21 | 26 | 24 | 22 | 15 | 8 |
+| $Sp(3)$, $2J=3$ | 0 | 0 | 0 | 1 | 3 | 2 | 3 | 1 |
+| $G_2$, $2J=1$ | 0 | 5 | 4 | 3 | 3 | 2 | 1 | 1 |
+
+## Cochains
+
+For a permutation of the letters, each cycle of length $k$ contributes the adjoint character evaluated on the $k$th power of the torus element. In the flavour character choose one of the seven letters for that cycle. An odd letter contributes the sign $(-1)^{k-1}$. Multiply by the permutation class size and divide by the factorial of the cochain length. Extract the colour singlet by the constant term after multiplication by the Weyl denominator. The three-variable alternant extracts the flavour highest weights. Retaining the fermion counter separately resolves boson–fermion cancellations. All 594 flavour and spin counts, including each fermion coefficient, agree with the archived character calculation. Their sums are 1350612 and 360698 highest-weight cochains respectively. [Independent source tables](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/bmn_rank_certificates_20261117/evidence/inputs)
+
+## Cycles and boundaries
+
+With third flavour degree zero the letters are $X=\phi_1$, $Y=\phi_2$ and $\psi_3$. The native classical differential fixes $X,Y$ and gives $Q_0\psi_3=[X,Y]$. Since $[X,Y]=[X+uY,Y]$ for a scalar variable $u$, graded cyclicity gives
+
+$$
+Q_0\operatorname{Tr}\!\left((X+uY)^{d-1}\psi_3\right)
+=\operatorname{Tr}\!\left((X+uY)^{d-1}[X+uY,Y]\right)=0 .
+$$
+
+Every coefficient of this trace and of $\operatorname{Tr}((X+uY)^d)$ is a universal closed cochain. The product witnesses use at least two positive-degree factors. On the Cartan every boundary vanishes. The signed-permutation Weyl group of $Sp(3)$ acts on three Cartan coordinates. For $G_2$ the group permutes three coordinates of sum zero and can reverse all their signs. Averaging the two symmetric-power characters and the exterior-power character counts every Cartan invariant of each weight. The stored product minors attain those dimensions. [Product witnesses and Weyl calculation](cartan_products.py)
+
+For the ordinary weight $(8,7,0)$ of $Sp(3)$, the cochain dimensions in increasing spin are $315,2258,3397,2521,1237,346,34,0$. Direct substitution of noncommuting Lie matrices gives consecutive boundary ranks $315,1811,1586,925,312,34$. The Cartan product ranks are 132 at spin one and 10 at spin three. In particular,
+
+$$
+2258-315-1811=132,\qquad
+3397-1811-1586=0,\qquad
+2521-1586-925=10 .
+$$
+
+At the same ordinary weight of $G_2$ the cochain dimensions are $71,526,846,659,351,116,14,0$. The six boundary ranks are $71,436,410,249,102,14$. The sole nonzero cohomology dimension is $526-71-436=19$, again attained by proper products. In every weight, the two adjacent minor orders and the independent product minor order sum to the exact cochain dimension at each spin. This proves all the stated ranks over the rationals. Every multitrace used for a boundary is an actual invariant cochain. Rank saturation also accounts for all exceptional finite-colour invariants.
+
+The nonzero minors first give the dimensions on ordinary weights. Each two-row flavour representation contains every intervening two-flavour weight once. Subtracting the preceding ordinary weight therefore gives its highest-weight multiplicity. The product subspace is flavour invariant by polarization, so this subtraction also applies to the product quotient. The independent check expands each symbolic commutator before evaluating its traces and exterior signs. It reproduces 12058906 symplectic and 820610 exceptional boundary entries. [Native calculation](two_flavours.py) · [Independent calculation](review.py)
+
+The two-flavour calculation covers 32 nonempty highest-weight and spin blocks per group. The other 139 symplectic and 138 exceptional blocks have three nonzero flavour degrees. Their dimensions are included in the archives.
+
+## Reproduction
+
+Use the [native checkout](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164) as `production`, with the Python dependencies of its BMN rank package. From this directory, set `scratch` to a writable absolute path.
+
+~~~sh
+mkdir -p "$scratch/lib"
+native="$production/algorithms/bmn_rank_certificates_20261117/runtime/work/sp3-native.nosync"
+for n in 6 7
+do
+  c++ -std=c++17 -O3 -shared -fPIC -DTRACE_FRAME_MATRIX_SIZE="$n" -DTRACE_FRAME_PRIME=1000003 \
+    "$native/bmn_derivation_rank_v1.cpp" -o "$scratch/lib/bmn_derivation_rank_v1_d${n}_p1000003.dylib"
+done
+for g in Sp3 G2
+do
+  dir="$scratch/$g"
+  mkdir -p "$dir"
+  python -B characters.py --group "$g" --level 30 --out "$dir/characters.json"
+  python -B cartan_products.py --group "$g" --level 30 --out "$dir/cartan.json"
+  python -B two_flavours.py --repository "$production" --libraries "$scratch/lib" --group "$g" --level 30 --out "$dir/boundaries"
+  python -B review.py --repository "$production" --libraries "$scratch/lib" --group "$g" \
+    --characters "$dir/characters.json" --cartan "$dir/cartan.json" --boundaries "$dir/boundaries" --out "$dir/review.json"
+  unzip -p "data/$g.zip" review.json | cmp - "$dir/review.json"
+done
+~~~
