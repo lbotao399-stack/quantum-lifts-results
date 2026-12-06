@@ -55,10 +55,11 @@ def highest_weights(ordinary, weights):
         if multiplicity < 0:
             raise ArithmeticError("Negative highest-weight multiplicity")
         highest[weight] = multiplicity
-    # Independently reconstruct every ordered weight of total degree fifteen.
-    for i in range(16):
-        for j in range(16 - i):
-            weight = (i, j, 15 - i - j)
+    # Independently reconstruct every ordered weight in the homogeneous character.
+    degree, = {sum(w) for w in weights}
+    for i in range(degree+1):
+        for j in range(degree+1-i):
+            weight = (i, j, degree-i-j)
             rebuilt = sum(n * weight_multiplicity(w, weight) for w, n in highest.items() if n)
             if rebuilt != ordinary[weight]:
                 raise ArithmeticError(("Flavour character mismatch", weight))

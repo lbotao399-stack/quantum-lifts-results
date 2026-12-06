@@ -28,7 +28,12 @@ def weight_multiplicity(highest, weight):
 def dimensions(repository, group, level, weight):
     table = {"G2":"g2_parity_index_j28_j30_v1.json", "Sp3":"sp3_parity_index_j30_j32_v1.json"}
     path = repository/"algorithms/bmn_rank_certificates_20261117/evidence/inputs"/table[group]
-    source = next(row for row in json.loads(path.read_bytes())["levels"] if row["level"] == level)
+    if 2*sum(weight) != level:
+        raise ValueError("Ordinary weight and level differ")
+    source = next((row for row in json.loads(path.read_bytes())["levels"] if row["level"] == level), None)
+    if source is None:
+        from ordinary_colour import counts
+        return counts(group, weight)
     result = Counter()
     for column in source["columns"]:
         multiplicity = weight_multiplicity(column["weights"],weight)
@@ -182,11 +187,11 @@ def products(group, weight, row):
 
 def review(packet, repository, libraries):
     group,level,weight = packet["group"],packet["level"],packet["weight"]
-    if packet["prime"]!=PRIME or 2*sum(weight)!=level or sorted(weight,reverse=True)!=weight or min(weight)<1:
+    if packet["prime"]!=PRIME or 2*sum(weight)!=level or sorted(weight,reverse=True)!=weight or min(weight)<0:
         raise ValueError("Inconsistent three-flavour charge or prime")
     native(repository,libraries,group,0,1,0,0)
     dim = dimensions(repository,group,level,weight)
-    if packet["dimensions"]!=dim or len(packet["products"])!=len(dim) or len(packet["images"])!=len(dim)-1:
+    if packet["dimensions"]!=dim or len(packet["products"])!=len(dim) or len(packet["images"])!=max(len(dim)-1,0):
         raise ArithmeticError("The independent character inventory differs")
     if any(r["spin"]!=s for s,r in enumerate(packet["products"])):
         raise ValueError("The product sectors are unordered or missing")

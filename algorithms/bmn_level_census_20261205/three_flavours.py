@@ -62,8 +62,8 @@ def boundary(repository, libraries, group, weight, spin, dimensions, needed):
 
 def solve(repository, libraries, characters, weight, points, folder):
     group = characters["group"]
-    if not weight[0] >= weight[1] >= weight[2] > 0:
-        raise ValueError("Supply a dominant three-flavour weight")
+    if not weight[0] >= weight[1] >= weight[2] >= 0:
+        raise ValueError("Supply a dominant nonnegative flavour weight")
     native(repository,libraries,group,0,1,0,0)
     pieces = ordinary_dimensions(characters,weight)
     dims = [sum(p.values()) for p in pieces]

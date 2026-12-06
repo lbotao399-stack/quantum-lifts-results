@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — The lower-level source of the exceptional Cartan kernel
+
+All sixteen dominant ordinary weights at $G_2$ level 22 are resolved. The spin-three restriction kernel has dimension 42. Multiplication by two quadratic scalar traces and flavour variation maps onto the full 28-dimensional level-30 summand of highest weight $(9,3,3)$. The quotient by proper products vanishes throughout level 22. [Native product, boundary and restriction certificates](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#the-level-22-source-of-the-level-30-kernel)
+
 ## 2026-12-06 — Unified score 62/100
 
 The two predeclared production windows pass L-C06. Five alternating pairs per group give median processor times of 251755 and 3993 microseconds for $G_2$, and 274232 and 6074 for $Sp(3)$. Both groups also pass against the independently implemented Python/FLINT control. The ledger records 34 of 67 gates and 17 points above the fixed baseline. [Complete timing receipts and independent replay](../algorithms/bmn_level_census_20261205/TWO_IMPURITY.md)
