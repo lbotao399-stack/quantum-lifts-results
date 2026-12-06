@@ -1093,9 +1093,9 @@ Maximum: **17 points**.
 
 **Scored prerequisites:** F-A02, F-A05.
 
-**Assessment:** The root table reports these extensive frontiers and explicit classes. A uniform machine-checkable fortuity/generator census at this standard is not present.
+**Assessment:** The full native charge, length and parity domains are frozen. The one-flavour axes with at most one dotted Taylor degree resolve 2224 of 172270 SU3 blocks and 1948 of 121682 SU4 blocks, including empty spaces. The other sectors still require uniform finite-colour cohomology and product and descendant certificates.
 
-**Next calculation:** Import the per-level data and enumerate precisely which class, product and rational certificates remain absent.
+**Next calculation:** Compute both charge-conjugation characters over the entire domain and use each nonempty length complex for the remaining differential and product calculations.
 
 #### Source test L-B06
 
@@ -1115,7 +1115,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [su3_su4_full_jet_scalar_axes](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1c5bd2fed38e2d56ea9bc6c70957d41a9b7b9b4e/algorithms/su_full_jet_census_20261206/README.md).
 
 ### L-B07
 
