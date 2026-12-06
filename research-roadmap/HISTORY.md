@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — One-direction cohomology at every derivative order
+
+Theorem B of Fishel, Grojnowski and Teleman identifies the full native one-dotted, one-flavour cohomology. Its trace generators and translation images give $8692+7124=15816$ exact charge, length and conjugation blocks through the two registered endpoints. All $6739+8353=15092$ classes survive every allowed perturbative order. [Native trace generators and independent minors](../algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order)
+
 ## 2026-12-06 — Full perturbative survival through level 16 at three and four colours
 
 The coupled native equations have parity-preserving corrections for every one of the $13064+20796=33860$ classical basis vectors. The raw second-order rank sums are $29$ at both ranks. All induced first- and second-order ranks vanish. [Explicit lifts and separate trace replay](../algorithms/su_full_jet_census_20261206/README.md#perturbative-fate-through-level-16)

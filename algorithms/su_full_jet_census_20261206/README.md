@@ -85,6 +85,46 @@ python -B scalar_axes.py --verify data/scalar-axes.json
 python -B review_scalar_axes.py --repository "$production" --verify data/scalar-axes-review.json
 ~~~
 
+## One dotted direction at every derivative order
+
+Keep the first dotted coordinate $z$ and the first scalar flavour $\theta_1$ of the native superfield $\Psi$. Set the other coordinates to zero. At $\theta_1=0$, $\Psi$ has zero constant term in $z$, and $\partial_{\theta_1}\Psi$ is the scalar jet series including $\phi_1$. The unchanged Taylor-coefficient differential on this charge face is
+
+$$
+Q_0\Psi=\Psi^2,\qquad
+Q_0\partial_{\theta_1}\Psi=[\Psi,\partial_{\theta_1}\Psi],\qquad
+Q_0\partial_z\Psi=(\partial_z\Psi)\Psi+\Psi\,\partial_z\Psi .
+$$
+
+The positive dotted ghost modes are the alternating cochain inputs from $\mathfrak{sl}_N[z]/\mathfrak{sl}_N$. The scalar modes are the symmetric inputs from $\mathfrak{sl}_N[z]$. The three identities give the relative Lie algebra differential, with constant colour invariance imposed. At each fixed dotted degree and scalar count these polynomial cochains are finite dimensional. Theorem B of Fishel, Grojnowski and Teleman applies in each such weight. For the invariant polynomials $\operatorname{Tr}(X^d)$ of degrees $2\le d\le N$, its two generators are the following native traces. Here $[z^r]$ extracts a Taylor coefficient, and all evaluations are at $\theta_1=0$.
+
+$$
+\begin{array}{c|c|c|c}
+\text{trace representative}&\text{dotted degree}&\text{scalar count}&\text{length}\\ \hline
+[z^r]\operatorname{Tr}((\partial_{\theta_1}\Psi)^d),\quad r\ge0
+    &r&d&d\\
+[z^{r-1}]\operatorname{Tr}((\partial_z\Psi)(\partial_{\theta_1}\Psi)^{d-1}),\quad r\ge1
+    &r&d-1&d
+\end{array}
+$$
+
+The first family generates a polynomial algebra, the second an exterior algebra. In the second row, the ghost of dotted degree $i$ enters with coefficient $i$ from $\partial_z$. Substitution of the three differential identities and graded cyclicity give zero for both traces. The theorem gives spanning and independence after complexification. The traces and differential are rational, so the same bases work over the rationals. Every basis product lifts by the same expression to stable colour. In these native charges both endpoints of the correction interval are zero, hence every class is permanent. [Theorem B and its two cocycles, p. 182](https://annals.math.princeton.edu/wp-content/uploads/annals-v168-n1-p05.pdf#page=8)
+
+Trace reversal gives conjugation parity $(-1)^Y$ at total length $Y$. Proper products contain at least two factors. Holomorphic translation sends each coefficient $[z^k]$ of either series to $(k+1)[z^{k+1}]$. It preserves factor count and is injective on positive-degree polynomials in the even and odd modes. Indeed, for a largest occupied mode in any generator family, the coefficient of its raised mode in the derivative is a nonzero integer times the partial derivative with respect to the original mode. This argument also holds for the exterior partial derivative. The translation kernel therefore consists of constants. Modulo proper products and translations only the initial modes of the two families remain.
+
+| Group | Endpoint | Registered blocks | Cohomology including unit | Proper products | Translations | Intersection | Positive quotient |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| $SU(3)$ | 30 | 8692 | 6739 | 6534 | 3834 | 3648 | 18 |
+| $SU(4)$ | 28 | 7124 | 8353 | 8079 | 4368 | 4122 | 27 |
+
+Both dotted directions and all three scalar flavours enter the counts. Shared axes and the unit enter once per group. Above level 16, the charges with at least two dotted degrees contribute $6060$ and $7206$ permanent classes. For each charge, subtracting the incoming rank and the cohomology from the independently computed unsigned cochain character gives the outgoing rank at every length and parity. At the terminal length it is zero. [Trace monomials and finite and stable boundary ranks](data/one-direction-census.json)
+
+Evaluation at traceless diagonal jets kills every boundary. Polarizing the odd letters gives determinants of their coefficient vectors. The 196 three-colour and 169 four-colour nonzero minors verify independence in every nonempty cohomology sector up to relabelling. Through level 16 the analytic representatives pair invertibly with all 334 and 451 native cohomology duals on these faces. All adjacent ranks, product dimensions and translation dimensions there agree with the full-jet archives. [Native and Cartan checks](data/one-direction-review.json)
+
+~~~sh
+python -B current_algebra.py --verify data/one-direction-census.json
+python -B review_current_algebra.py --repository "$production" --census data/one-direction-census.json --verify data/one-direction-review.json
+~~~
+
 ## Complete classical cohomology through level 16
 
 Each archive gives the stable trace basis, its finite-colour quotient, the classical differential, closed representatives and duals against the complete boundary. The counts include the unit once for each group. Both conjugation parities and both dotted directions enter at every allowed charge and length. [Three-colour certificates](data/su3-through16.zip) · [Four-colour certificates](data/su4-through16.zip)
