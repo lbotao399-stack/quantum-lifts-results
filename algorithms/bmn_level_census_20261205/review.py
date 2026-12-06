@@ -70,7 +70,7 @@ def proper_products(packet):
     return result
 
 
-def check_image(row,repository,libraries,group,level,b,s):
+def check_image(row,repository,libraries,group,level,b,s,compiled=False):
     from fortuity.bmn.words import Q_multi, Q_expr, content, charges_of_content
     frame,_ = native(repository,libraries,group,s-1,row["points"],row["exterior_generators"],row["seed"])
     selected,columns = row["witnesses"],row["evaluation_columns"]
@@ -90,7 +90,13 @@ def check_image(row,repository,libraries,group,level,b,s):
         ix = {w:i for i,w in enumerate(words)}
         # NumPy exterior products and literal commutators are independent of the
         # C++ derivative evaluator. Accumulate with signed integer coefficients.
-        evaluated = frame.eval_words(words,dtype=np.int64)
+        if compiled:
+            from review_compressed import literal_trace_evaluator
+            evaluated = literal_trace_evaluator(frame,group,libraries)(words)
+            if words and not np.array_equal(evaluated[0],frame.eval_words(words[:1],dtype=np.int64)[0]):
+                raise ArithmeticError("The two literal trace backends differ")
+        else:
+            evaluated = frame.eval_words(words,dtype=np.int64)
         for e in exprs:
             v = np.zeros(frame.ncols,dtype=np.int64)
             for w,c in e.items():

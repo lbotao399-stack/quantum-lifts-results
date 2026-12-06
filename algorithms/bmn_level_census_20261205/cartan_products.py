@@ -24,7 +24,7 @@ def reflections(group):
         raise ValueError(group)
 
 
-def cartan_character(group, degree):
+def cartan_character(group, degree, max_b=None):
     group_matrices = list(reflections(group))
     rank = len(group_matrices[0])
     dimensions = {}
@@ -43,7 +43,7 @@ def cartan_character(group, degree):
                 if remainder:
                     raise ArithmeticError("Invalid exterior character")
                 exterior.append(en)
-        for b in range(degree//2+1):
+        for b in range((degree//2 if max_b is None else min(degree//2,max_b))+1):
             for spin in range(min(b,rank)+1):
                 key = b,spin
                 value = symmetric[degree-b-spin]*symmetric[b-spin]*exterior[spin]
@@ -78,11 +78,11 @@ def cartan_weights(group):
     return weights
 
 
-def run(group,level,prime=1000003):
+def run(group,level,prime=1000003,max_b=None):
     if level < 2 or level % 2:
         raise ValueError("Supply a positive even level")
     degree = level//2
-    theoretical = cartan_character(group,degree)
+    theoretical = cartan_character(group,degree,max_b)
     weights = cartan_weights(group)
     rank = weights.shape[1]
     points = max(theoretical.values(),default=0)+8
