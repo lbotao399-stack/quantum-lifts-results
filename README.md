@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+For level-30 $SU(3)$, independent numerical reductions recover all 10308 free first-correction coordinates and the original particular at prime 1000033. Adding the first 20 second-correction targets gives joint rank 25811 on 77639 variables. [Native elimination and direct residuals](algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
+
 In the full $SU(3)$ R-007 correction equations, the original sum spans the only soluble line in the three-dimensional space of direct source components. Appending all three source columns raises the rational rank from 50147 to 50149. Sixteen target equations have joint rational rank 4447. One eleven-letter Ward equation gives all 133 compatibility conditions between their local images. Fixing the coefficients already used by the first fourteen targets imposes twelve further conditions for extension to the last two. [Exact source coefficients](algorithms/su3_coupled_rank_20261205/SOURCES.md) · [Ward equation, extension proof and native minors](algorithms/su3_coupled_rank_20261205/WARD.md)
 
 The original three finite-field $SU(3)$ R-007 corrections reduce from one rational solution in the historical pivot gauge. All 28018 first-order pivot coefficients are nonzero and pairwise distinct. Twelve full target equations now have an explicit joint rational solver of rank 2037. [Three-prime proof](algorithms/su3_coupled_rank_20261205/PRIME_LIFT.md) · [Shared coefficients and native checks](algorithms/su3_coupled_rank_20261205/PROJECTIONS.md#twelve-equations-with-shared-correction-coefficients)

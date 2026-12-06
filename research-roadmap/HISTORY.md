@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — The complete original SU3 first-correction chart
+
+Two native eliminations recover 33 of 50 production stages. The complete first-order rank is 18003 at prime 1000033. The next 20 targets increase it to 25811. Direct substitution gives 179812 zero residuals on four vectors in 195 original action blocks. L-C05 remains partial. [Native equations and replay](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
+
 ## 2026-12-05 — Twelve conditions on intermediate SU3 correction coefficients
 
 Adding second targets 28 and 29 to the fourteen-equation solve raises its rational rank by 1188. The 5061 newly incident variables supply rank 1176. Exactly twelve independent equations select the old coefficient assignments that extend. Their dimension is 14186 and each has a 3885-dimensional fibre on the new variables. L-C05 remains partial at 58/100. [Proof, twelve covectors and original-coordinate checks](../algorithms/su3_coupled_rank_20261205/WARD.md#extending-an-assigned-correction-to-second-targets-28-and-29)

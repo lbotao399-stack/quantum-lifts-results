@@ -48,7 +48,7 @@ The historical elimination and this choice have $40132$ pivot variables in commo
 
 Independent replay rebuilt the twelve smaller classical minors and the four reverse substitutions, checked the original representatives in both source conventions, and tested all 7144616 reverse Ward equations in unrestricted colour coordinates. The large-sector calculation uses the pinned rank certificates. [Native minors](data/bmn-native.json) · [Source comparison](data/source.json) · [Ward equations](data/ward.json) · [Original stage comparison](data/chain.json)
 
-The [rational action and joint solution tables](PROJECTIONS.md) give explicit coefficients in the original correction variables. The [three-prime calculation](PRIME_LIFT.md) fixes all 77639 residue classes of the original rational particular and proves that every one of its 28018 first-order pivot coefficients is nonzero. The full coupled numerical elimination remains open under L-C05.
+The [rational action and joint solution tables](PROJECTIONS.md) give explicit coefficients in the original correction variables. The [three-prime calculation](PRIME_LIFT.md) fixes all 77639 residue classes of the original rational particular and proves that every one of its 28018 first-order pivot coefficients is nonzero. At prime 1000033, two reductions reconstruct all 13 first targets and the first 20 second targets in the [original production gauge](NATIVE_STAGES.md).
 
 ## Extension through the last allowed order
 
