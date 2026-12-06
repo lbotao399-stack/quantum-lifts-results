@@ -139,6 +139,38 @@ $$
 
 The four spin-five singlets above are independent of these four flavour representations. Together they give at least $224+4=228$ spin-five classes with zero Cartan restriction. [Native and factorwise calculation](native_highest_products.py) · [$(6,6,3)$](data/native-products-G2-6-6-3.json) · [$(7,4,4)$](data/native-products-G2-7-4-4.json) · [$(7,5,3)$](data/native-products-G2-7-5-3.json) · [$(6,5,4)$](data/native-products-G2-6-5-4.json)
 
+## Multiplication onto the two spin-three classes at $(6,6,3)$
+
+Write $X,Y$ for the first two native scalars. Their quadratic generators are twice their colour traces. The highest scalar multiplier of weight $(2,2,0)$ is
+
+$$
+4\left(\operatorname{Tr}(X^2)\operatorname{Tr}(Y^2)-\operatorname{Tr}(XY)^2\right).
+$$
+
+Dividing the two level-30 product representatives by this polynomial in the native generators gives integral level-22 highest-weight cycles at $(4,4,3)$ with $60$ and $41$ trace words. Multiplication in the graded trace algebra recovers the $110$ and $82$ target words coefficient by coefficient. The two source restrictions have a $2$-by-$66$ integer coefficient matrix of rank one. The combination with coefficients $(9,4)$ vanishes in every column. Appending the two multiplied cycles to the full incoming boundary gives determinant $60$ modulo $251$. Replacing the first cycle by the multiplied relation gives $9\cdot60=38\bmod 251$. Thus on the highest-weight multiplicity spaces,
+
+$$
+\begin{aligned}
+\text{full source}&\quad 4\longrightarrow 2,\qquad \text{rank }2,\quad \text{nullity }2,\\
+\text{source Cartan kernel}&\quad 3\longrightarrow 1,\qquad \text{rank }1,\quad \text{nullity }2 .
+\end{aligned}
+$$
+
+The two simple flavour lowering operators generate six nonzero scalar weights, each with a nonzero Cartan polynomial. They form the representation $(2,2,0)$, the dual symmetric square times the determinant squared. In its tensor product with the level-22 spin-three cohomology, the sources contributing to $(6,6,3)$ are $(6,4,1),(5,4,2),(4,4,3)$, each with tensor multiplicity one. Indeed, adding $(2,2,2)$ to the source shape must give $(6,6,3)$ with a horizontal strip of two additional boxes. Weyl alternation gives the same three contributions. The source copy counts are $4,8,4$ and their Cartan kernel counts are $0,1,3$.
+
+The target flavour representation has dimension $1\cdot4\cdot5/2=10$. Equivariance extends each independent highest-weight image to a full copy. On the $(6,6,3)$ isotypic component of the tensor product, the dimensions are
+
+| Source | Domain dimension | Image dimension | Nullity |
+|---|---:|---:|---:|
+| Full spin-three source | $10(4+8+4)=160$ | $20$ | $140$ |
+| Source Cartan kernel | $10(0+1+3)=40$ | $10$ | $30$ |
+
+[Integral source products and scalar orbit](data/quadratic-trace-multiplication.json) · [Native trace multiplication and character checks](quadratic_trace_multiplication.py)
+
+~~~sh
+python -B quadratic_trace_multiplication.py --repository "$production" --verify data/quadratic-trace-multiplication.json
+~~~
+
 ## Reproduction
 
 Use the production checkout and prime-251 library from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). The first command reconstructs the charge column, all native minors and the product certificates. The second computes the integral relation from the regenerated products.

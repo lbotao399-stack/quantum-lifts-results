@@ -122,7 +122,9 @@ def products_on_frame(group, weight, spin, packet, boundary, classes, libraries,
                   extra_columns=columns, witnesses=witnesses, literal_trace_words=[len(r) for _, _, r in rows],
                   product_sha256=sha256(products.astype("<u2", copy=False).tobytes()).hexdigest(),
                   cartan=restriction(group, weight, spin, cartan, 251, det) if count else None)
-    if saved is not None and json.loads(json.dumps(result)) != saved:
+    # The public packet also serves in-memory callers, before any JSON round trip.
+    result = json.loads(json.dumps(result))
+    if saved is not None and result != json.loads(json.dumps(saved)):
         raise ArithmeticError("The reconstructed product and restriction certificate differs")
     return result
 

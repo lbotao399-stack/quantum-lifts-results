@@ -7,6 +7,17 @@ from zipfile import ZipFile
 from spin_six import checked_rows
 
 
+def cartan_product_rank(product, group, weight, spin):
+    count = len(product["witnesses"])
+    if (tuple(product["weight"]) != weight or product["group"] != group or product["spin"] != spin
+            or not count == product["rank"] == len(product["monomials"])
+            or product["prime"] != 1000003 or not 0 < product["determinant"] < product["prime"]
+            or len({tuple(m) for m in product["monomials"]}) != count
+            or len(product["literal_trace_words"]) != count or not all(product["literal_trace_words"])):
+        raise ArithmeticError(("Inconsistent proper-product minor", group, weight, spin))
+    return count
+
+
 def check_native_product(native, group, weight, spin, incoming, determinant):
     count = len(native["witnesses"])
     if (native["group"] != group or tuple(native["weight"]) != weight or native["spin"] != spin
@@ -70,13 +81,7 @@ def checked(archive, group, characters, six, native=None):
         if name in names:
             expected.add(name)
             product = json.loads(archive.read(name))
-            lower = len(product["witnesses"])
-            if (tuple(product["weight"]) != w or product["group"] != group or product["spin"] != spin
-                    or not lower == product["rank"] == len(product["monomials"])
-                    or product["prime"] != 1000003 or not 0 < product["determinant"] < product["prime"]
-                    or len({tuple(m) for m in product["monomials"]}) != lower
-                    or len(product["literal_trace_words"]) != lower or not all(product["literal_trace_words"])):
-                raise ArithmeticError(("Inconsistent proper-product minor", group, w, spin))
+            lower = cartan_product_rank(product, group, w, spin)
         if spin == 5 and native and w in native:
             lower = max(lower, native[w]["product_rank"])
         if lower > upper:

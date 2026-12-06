@@ -16,6 +16,9 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(8,6,1)$ | $(28,48,1)$ | $(2,4,0)$ |
 | $(8,5,2)$ | open | $(0,13,7)$ |
 | $(7,7,1)$ | $(10,17,0)$ | $(1,2,0)$ |
+| $(7,6,2)$ | open | $(0,7,5)$ |
+| $(6,6,3)$ | open | $(0,2,9)$ |
+| $(5,5,5)$ | open | $(0,0,4)$ |
 
 ## Calculation
 
@@ -110,6 +113,33 @@ $$
 Nine proper products extend the full spin-five boundary to a minor of determinant $144$ modulo $251$. Cartan restriction has rank seven on their span. [Spin-two and spin-three boundaries](data/middle-G2-6-6-3.zip) · [Spin-five calculation](data/highest-G2-6-6-3.zip) · [Nine integral product representatives](data/native-products-G2-6-6-3.json)
 
 For $Sp(3)$ at $(9,3,3)$ the scalar cochain dimension is $941$. An incoming spin-two minor of order $3739$ has determinant $24$ modulo $251$. The spin-one cohomology has dimension $4692-941-3739=12$. Twelve integral proper products attain this dimension with coefficient determinant $819177$ modulo $1000003$. [Spin-one certificate](data/first-spin-Sp3-9-3-3.zip)
+
+### The complete exceptional columns at $(6,6,3)$ and $(7,6,2)$
+
+At $(6,6,3)$ the spin-four image has rank $5072$. Its minor has determinant $42$ modulo $251$. At spins three and four this gives
+
+$$
+8541-3467-5072=2,\qquad 9251-5072-4179=0 .
+$$
+
+Appending two closed proper products to the $5072$ boundary rows gives a minor of determinant $60$ modulo $251$. The complete column has two classes at spin three and nine at spin five. [Middle-spin minors](data/middle-G2-6-6-3.zip) · [Spin-five products](data/native-products-G2-6-6-3.json)
+
+At ordinary weight $(7,6,2)$ the successive outgoing ranks, starting at spin one, are $2139,11043,19735,19379,10114,2826,333,12$. The independent variation reproduces $1250708642$ matrix entries. Proper products attain all three positive dimensions
+
+$$
+13287-2139-11043=105,\quad 39263-19735-19379=149,\quad
+12960-10114-2826=20 .
+$$
+
+Subtracting the complete higher-weight characters gives multiplicities $0,7,5$ at highest weight $(7,6,2)$ and spins one, three and five. [Ordinary-weight archive](data/column-G2-7-6-2.zip) · [Character subtraction](three_flavour_inventory.py)
+
+At spin two the additional exceptional weights $(7,4,4),(8,4,3)$ and the symplectic weight $(9,3,3)$ have
+
+$$
+5627-1449-4178=0,\qquad 7139-2070-5069=0,\qquad 10123-3739-6384=0 .
+$$
+
+Their spin-three determinants are $214,119,17$ modulo $251$. At symplectic weight $(9,4,2)$ the spin-one multiplicity is $7675-1225-6421=29$. The $29$ proper products have Cartan coefficient determinant $258911$ modulo $1000003$. [Exceptional $(7,4,4)$](data/middle-G2-7-4-4.zip) · [Exceptional $(8,4,3)$](data/middle-G2-8-4-3.zip) · [Symplectic $(9,3,3)$](data/middle-Sp3-9-3-3.zip) · [Symplectic $(9,4,2)$](data/first-spin-Sp3-9-4-2.zip)
 
 ## Exceptional spin-one highest weights
 

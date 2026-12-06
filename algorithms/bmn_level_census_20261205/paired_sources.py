@@ -137,14 +137,15 @@ def discover(group, column, spin, target, limit, batch, classes, libraries):
                 evaluation_sha256=sha256(matrix.astype("<u2", copy=False).tobytes()).hexdigest())
 
 
-def discover_bordered(group, column, spin, target, limit, batch, classes, libraries, prior=None):
+def discover_bordered(group, column, spin, target, limit, batch, classes, libraries, prior=None,
+                      extra_columns=48):
     from bordered_minor import BorderedMinor
 
     weight = tuple(column["weight"])
-    if target < 0 or min(limit, batch) < 1:
+    if target < 0 or min(limit, batch, extra_columns) < 1:
         raise ValueError("Expected a nonnegative rank bound and positive sample and batch sizes")
     dimensions = [{int(k): v for k, v in b["by_fermions"].items()} for b in column["blocks"]]
-    width = target+48
+    width = target + extra_columns
     frame = probes(dimensions[spin-1], dimensions[spin], width, 2180731)
     minor = BorderedMinor(width, 251)
     witnesses = []

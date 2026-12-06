@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Two complete exceptional columns and the level-22 product map
+
+The full level-30 exceptional columns at $(6,6,3)$ and $(7,6,2)$ contain respectively $(2,9)$ and $(7,5)$ proper-product highest vectors at spins three and five. The quadratic-trace minor maps the four spin-three source copies at $(4,4,3)$ onto both target copies at $(6,6,3)$. On the full target isotypic component its scalar orbit has rank twenty and rank ten on the source Cartan kernel. Three additional middle-spin vanishing blocks and 29 proper products at symplectic $(9,4,2)$ are certified. [Complete columns](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-exceptional-columns-at-663-and-762) · [Level-22 multiplication](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#multiplication-onto-the-two-spin-three-classes-at-663)
+
 ## 2026-12-06 — Complete symplectic spin-six vanishing and exceptional spin-five products
 
 The last $Sp(3)$ spin-six multiplicity is $12865-2485-10380=0$. All 27 highest weights at this spin now vanish for each group. At exceptional weight $(6,6,3)$ the spin-two and spin-five multiplicities are zero and nine. Four exceptional spin-five representations contain 224 independent proper-product classes in the Cartan kernel. At symplectic weight $(9,3,3)$ the spin-one multiplicity is twelve. [Spin six](../algorithms/bmn_level_census_20261205/SPIN_SIX.md) · [Adjacent minors](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#adjacent-highest-weight-minors) · [Cartan kernels](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#spin-five-restriction-on-four-flavour-representations)
