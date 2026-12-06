@@ -862,5 +862,13 @@
     "path": "algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
     "finding": "The symplectic spin-one image has dimension 73589 and cokernel dimension 4585. Proper products span the 24-dimensional (8,5,2) spin-one block, and the (7,6,2) spin-two block vanishes.",
     "review": "The 556 highest-weight products pass integral closure and both raising equations. Direct diagonal expansion reconstructs every coefficient minor, and signed-colour orbit counts agree at all 136 ordinary weights. Independent native variations certify boundary minors of orders 9266 and 15085."
+  },
+  "level30_cartan_plane_specialization": {
+    "title": "Surjectivity onto the exceptional Cartan plane and the level-30 product image",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3bb817ff1dc75d59674a9c863e26e4546db272e7/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "commit": "3bb817ff1dc75d59674a9c863e26e4546db272e7",
+    "path": "algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "finding": "Restriction from the symplectic to the exceptional colour Cartan is onto invariant tensors in every degree. At level 30 its rank is 28115 and its rank on universal products is 21543. The induced spin-one map on Cartan cokernels is onto with kernel dimension 4403.",
+    "review": "Binomial expansion and independent integer-grid interpolation agree on all 72 bidegrees through fifteen. All 185 trace factors agree coefficient by coefficient under specialization. The two lifted missing highest vectors reproduce the nine-row determinant 316432 modulo 1000003."
   }
 }
