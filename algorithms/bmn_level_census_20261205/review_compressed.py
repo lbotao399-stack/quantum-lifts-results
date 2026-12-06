@@ -64,6 +64,9 @@ def review(repository,libraries,packet,python_traces=False):
     full=controls=0
     prime_bytes=np.dtype("<u2")
     used=set()
+    offset=0
+    if packet.get("layout","permuted") not in ("permuted","cyclic"):
+        raise ValueError("Unknown joint probe layout")
     for spec in packet["probes"]:
         d,k,points=spec["degree"],spec["k"],spec["points"]
         if d in used or not 0<=d<=k:
@@ -71,7 +74,11 @@ def review(repository,libraries,packet,python_traces=False):
         used.add(d)
         frame=make_frame(classes,group,d,points,k,spec["seed"],prime)
         rng=np.random.Generator(np.random.PCG64(spec["seed"]+117))
-        destination=rng.permutation(width)[:spec["keep"]]
+        if packet.get("layout")=="cyclic":
+            destination=(rng.permutation(spec["keep"])+offset)%width
+            offset+=spec["keep"]
+        else:
+            destination=rng.permutation(width)[:spec["keep"]]
         if not 0 < len(destination)==spec["keep"] <= frame.ncols:
             raise ValueError("Invalid probe selection")
         term_batches=[]

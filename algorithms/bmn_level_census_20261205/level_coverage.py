@@ -10,7 +10,7 @@ from three_flavour_inventory import inventory
 
 
 def coverage(repository, folder, group):
-    full = inventory(folder/f"{group}.zip",folder/f"three-{group}.zip")
+    full = inventory(folder/f"{group}.zip",folder/f"three-{group}.zip",sorted(folder.glob(f"column-{group}-*.zip")))
     highest = {tuple(i["weight"]):i["cohomology"] for i in full["highest"]}
     with ZipFile(folder/f"{group}.zip") as archive:
         chars = json.loads(archive.read("characters.json"))

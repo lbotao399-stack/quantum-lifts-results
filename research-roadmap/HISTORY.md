@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Three further complete level-30 flavour columns
+
+The symplectic highest weights $(10,3,2)$ and $(9,5,1)$ and the exceptional highest weight $(9,4,2)$ contain only proper products. Independent symbolic variations reproduce 618906183 joint boundary coordinates. The census covers 99 of 171 nonempty symplectic blocks and 122 of 170 exceptional blocks. [Native ranks, product minors and reproduction](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md)
+
 ## 2026-12-06 — Complete level-30 spin-seven cohomology for two gauge groups
 
 For each group the balanced weight has eight independent proper products. Their full flavour module has dimension $35+27+10+8=80$. Independent trace evaluation reproduces the native outgoing minors of orders 6707 and 14858. The level census now resolves 116 of 170 nonempty exceptional blocks and 88 of 171 symplectic blocks. [Proof, flavour decomposition and exact witnesses](../algorithms/bmn_level_census_20261205/SPIN_SEVEN.md)

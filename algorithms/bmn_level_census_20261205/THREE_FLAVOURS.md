@@ -9,8 +9,9 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(11,3,1)$ | $(55,53,0)$ | $(6,10,0)$ |
 | $(11,2,2)$ | $(19,58,0)$ | $(0,14,0)$ |
 | $(10,4,1)$ | $(53,72,0)$ | $(5,10,0)$ |
-| $(10,3,2)$ | open | $(0,21,3)$ |
-| $(9,5,1)$ | open | $(3,6,0)$ |
+| $(10,3,2)$ | $(30,122,9)$ | $(0,21,3)$ |
+| $(9,5,1)$ | $(44,66,1)$ | $(3,6,0)$ |
+| $(9,4,2)$ | open | $(0,20,5)$ |
 | $(8,6,1)$ | open | $(2,4,0)$ |
 | $(7,7,1)$ | open | $(1,2,0)$ |
 
@@ -44,9 +45,41 @@ $$
 286-283=3 .
 $$
 
-Multiplication by the three-flavour Weyl denominator recovers the highest weights in the table. The proper-product subspace is invariant under flavour rotation, and the alternation uses only complete ordinary weights. Including the earlier two-flavour results, this calculation covers 54 of 171 nonempty symplectic blocks and 83 of 170 exceptional blocks. The earlier exceptional singlet is recorded separately in the [native calculation](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/bmn_rank_certificates_20261117). [Charge inventory](three_flavour_inventory.py)
+Multiplication by the three-flavour Weyl denominator recovers the highest weights in the table. The proper-product subspace is invariant under flavour rotation, and the alternation uses only complete ordinary weights. Including the earlier two-flavour results, this calculation covers 67 of 171 nonempty symplectic blocks and 90 of 170 exceptional blocks. The earlier exceptional singlet is recorded separately in the [native calculation](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/bmn_rank_certificates_20261117). [Charge inventory](three_flavour_inventory.py)
+
+## Three further ordinary weights
+
+The three additional ordinary weights below use the complete scalar vanishing proof for the first incoming rank. The remaining ranks are certified by noncommuting native minors and independently expanded symbolic variations. Each list of ranks starts with the map from spin one to spin zero. The last column lists the independent proper products at spin labels one, three and five.
+
+| Group | Ordinary weight | Successive boundary ranks | Proper-product dimensions |
+|---|---|---|---|
+| $Sp(3)$ | $(10,3,2)$ | $2215,8421,8735,4423,781$ | $574,419,9$ |
+| $Sp(3)$ | $(9,5,1)$ | $2087,8162,9143,6060,1619,145$ | $458,231,1$ |
+| $G_2$ | $(9,4,2)$ | $1047,4924,7270,5566,1958,275$ | $91,113,8$ |
+
+For example, the exceptional ordinary weight has
+
+$$
+6062-1047-4924=91,\qquad
+12949-7270-5566=113,\qquad
+2241-1958-275=8 .
+$$
+
+The independent calculations reproduce 618906183 joint boundary coordinates across the three columns. Signed Weyl alternation on the certified ordinary cohomology gives the highest weights in the first table. [Symplectic $(10,3,2)$](data/column-Sp3-10-3-2.zip) · [Symplectic $(9,5,1)$](data/column-Sp3-9-5-1.zip) · [Exceptional $(9,4,2)$](data/column-G2-9-4-2.zip)
 
 ## Reproduction
+
+Compile the two prime-251 libraries as in the [spin-seven calculation](SPIN_SEVEN.md#reproduction). For each archive the command regenerates every source selection from charge and probe settings, re-evaluates each independent minor and compares every packet byte for byte.
+
+~~~sh
+for packet in data/column-*.zip
+do
+    python -B replay_column.py --repository "$production" --libraries "$scratch/lib" \
+        --archive "$packet" --scratch "$scratch/$(basename "$packet" .zip)"
+done
+~~~
+
+### Earlier ordinary-weight archives
 
 Set the native checkout and compile the two libraries as in [the two-flavour reproduction](README.md#reproduction). Each archive contains the ordinary-weight source words, graded evaluation specifications, full-rectangle hashes, named proper products, nonzero minor determinants and the independent review. The reviewer expands the commutators symbolically before matrix multiplication, checks $Q_0^2$ on every selected source, and evaluates the Cartan products by antisymmetrizing their ordered odd coordinates. It reproduces 51214361 symplectic and 132835351 exceptional boundary entries. [Symplectic certificates](data/three-Sp3.zip) · [Exceptional certificates](data/three-G2.zip)
 

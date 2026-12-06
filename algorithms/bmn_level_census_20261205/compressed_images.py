@@ -103,7 +103,23 @@ def source_words(spin,weight):
     return rows
 
 
-def run(repository,libraries,chars,weight,spin,width,prime,seed,out):
+def choose_sources(words, dimensions, factor, seed):
+    if factor is None:
+        return words
+    if factor < 1:
+        raise ValueError("The source sampling factor must be positive")
+    groups = {}
+    for i,(degree,_) in enumerate(words):
+        groups.setdefault(degree,[]).append(i)
+    rng = np.random.Generator(np.random.PCG64(seed))
+    chosen = []
+    for degree,indices in sorted(groups.items()):
+        count = min(len(indices),factor*dimensions.get(degree,0)+32)
+        chosen.extend(rng.choice(indices,size=count,replace=False).tolist())
+    return [words[i] for i in sorted(chosen)]
+
+
+def run(repository,libraries,chars,weight,spin,width,prime,seed,out,source_factor=None,cyclic=False):
     if width < 1 or prime not in (251,1009) or tuple(sorted(weight,reverse=True)) != tuple(weight):
         raise ValueError("Supply a positive probe width, a supported prime and a dominant weight")
     classes=setup(repository)
@@ -113,12 +129,20 @@ def run(repository,libraries,chars,weight,spin,width,prime,seed,out):
         raise ValueError("The source spin must be positive and present in the charge block")
     table=probes(dims[spin-1],dims[spin],width,seed)
     words=source_words(spin,weight)
+    original_count=len(words)
+    words=choose_sources(words,dims[spin],source_factor,seed+spin)
     values=np.zeros((len(words),width),dtype=np.uint16)
+    offset=0
     for probe in table:
         d=probe["degree"]
         frame=make_frame(classes,group,d,probe["points"],probe["k"],probe["seed"],prime)
         indices=np.array([i for i,(deg,_) in enumerate(words) if abs(deg-d)==1],dtype=int)
-        target=column_map(probe,width)
+        if cyclic:
+            rng=np.random.Generator(np.random.PCG64(probe["seed"]+117))
+            target=(offset+rng.permutation(probe["keep"]))%width
+            offset+=probe["keep"]
+        else:
+            target=column_map(probe,width)
         for first in range(0,frame.P,48):
             stop=min(frame.P,first+48)
             cols=target[first*frame.cpp:stop*frame.cpp]
@@ -134,7 +158,11 @@ def run(repository,libraries,chars,weight,spin,width,prime,seed,out):
     result=dict(group=group,level=chars["level"],weight=weight,spin=spin,prime=prime,seed=seed,
                 probes=table,width=width,witnesses=witnesses,evaluation_columns=cols,determinant=det,
                 evaluation_sha256=sha256(values[selected].astype("<u2").tobytes()).hexdigest(),
-                original_sources=len(words),rank_lower=len(selected))
+                original_sources=original_count,rank_lower=len(selected))
+    if source_factor is not None:
+        result.update(source_factor=source_factor,sampled_sources=len(words))
+    if cyclic:
+        result["layout"]="cyclic"
     out.write_text(json.dumps(result,separators=(",",":"))+"\n")
     print("rank",len(selected),"determinant",det,flush=True)
 
@@ -148,6 +176,8 @@ if __name__=="__main__":
     p.add_argument("--width",type=int,required=True)
     p.add_argument("--prime",type=int,choices=(251,1009),default=251)
     p.add_argument("--seed",type=int,default=120607)
+    p.add_argument("--source-factor",type=int)
+    p.add_argument("--cyclic",action="store_true")
     a=p.parse_args()
     run(a.repository.resolve(),a.libraries.resolve(),json.loads(a.characters.read_bytes()),tuple(a.weight),
-        a.spin,a.width,a.prime,a.seed,a.out)
+        a.spin,a.width,a.prime,a.seed,a.out,a.source_factor,a.cyclic)

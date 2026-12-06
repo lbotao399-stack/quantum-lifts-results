@@ -7,7 +7,7 @@ from pathlib import Path
 from zipfile import ZipFile
 
 
-def inventory(two, three):
+def inventory(two, three, extra=()):
     with ZipFile(two) as archive:
         characters = json.loads(archive.read("characters.json"))
         old = json.loads(archive.read("review.json"))
@@ -35,6 +35,34 @@ def inventory(two, three):
             ordinary[weight] = Counter(dict(enumerate(row["proper_lower"])))
         if len(names)!=len(archive.namelist()) or set(archive.namelist())!=names:
             raise ValueError("The archive has extra or duplicate entries")
+    compressed_entries = 0
+    for path in extra:
+        from compact_column import boundary_rank
+        with ZipFile(path) as archive:
+            col=json.loads(archive.read("column.json"))
+            weight=tuple(col["weight"])
+            if col["group"]!=group or col["level"]!=level or weight in ordinary or not col["complete"]:
+                raise ValueError("Duplicate or incomplete compact column")
+            dims, ranks, products = col["dimensions"], col["outgoing"], col["products"]
+            names={"column.json"}
+            if len(ranks)!=len(dims) or len(products)!=len(dims) or ranks[:2]!=[0,dims[0]]:
+                raise ValueError("Incomplete spin interval or scalar proof")
+            checked=0
+            for spin in range(2,len(dims)):
+                f,g=f"{spin}.json",f"{spin}-review.json"
+                names.update((f,g))
+                packet=json.loads(archive.read(f))
+                review=json.loads(archive.read(g))
+                if boundary_rank(packet,review,group,weight,spin)!=ranks[spin]:
+                    raise ArithmeticError("The ordinary column and the independent minor disagree")
+                checked+=review["joint_coordinates"]
+            upper=[d-out-inc for d,out,inc in zip(dims,ranks,ranks[1:]+[0])]
+            lower=[len(r["witnesses"]) for r in products]
+            if (len(names)!=len(archive.namelist()) or set(archive.namelist())!=names
+                    or col["joint_coordinates"]!=checked or not lower==col["proper_lower"]==col["cohomology_upper"]==upper):
+                raise ArithmeticError("The ordinary column is not saturated by proper products")
+            ordinary[weight]=Counter(dict(enumerate(lower)))
+            compressed_entries+=checked
     highest,remaining = [],[]
     covered_blocks = 0
     for col in characters["columns"]:
@@ -57,16 +85,17 @@ def inventory(two, three):
     return dict(group=group,level=level,highest=highest,unresolved_by_this_calculation=remaining,
                 total_highest_weights=len(characters["columns"]),covered_nonempty_blocks=covered_blocks,
                 total_nonempty_blocks=old["nonempty_highest_weight_spins"],
-                independent_three_flavour_entries=sum(r["verified_entries"] for r in reviews))
+                independent_three_flavour_entries=sum(r["verified_entries"] for r in reviews)+compressed_entries)
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--two",type=Path,required=True)
     p.add_argument("--three",type=Path,required=True)
+    p.add_argument("--extra",type=Path,nargs="*",default=[])
     p.add_argument("--out",type=Path)
     args = p.parse_args()
-    text = json.dumps(inventory(args.two,args.three),indent=2)+"\n"
+    text = json.dumps(inventory(args.two,args.three,args.extra),indent=2)+"\n"
     if args.out:
         args.out.write_text(text)
     else:
