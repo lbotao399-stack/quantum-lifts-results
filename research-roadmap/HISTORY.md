@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Five scalar spectators in the seventh-power Ward equation
+
+Two native projections give scalar-bracket rank $3376048$ in dimension $15226900$. Tensoring the resulting quotient with the marked adjoint and removing the guaranteed total derivatives leaves at most 10068 and 15254 rows in the two dotted channels. The seventh-power second differential is open. [Proof, complete characters and native rank certificates](../algorithms/f4_complete_source_20261124/D04_STATUS.md#five-undifferentiated-scalar-spectators)
+
 ## 2026-12-05 — Level-30 SU(3) correction through stage 47
 
 Two eliminations yield $77639-44572=33067$ free coefficients. Substitution in all 338 original matrices gives 305252 zero residuals. Independent circuit evaluation also reconstructs all 471264315 entries on second targets 5 and 22. [Normalized charts, matrix digests and residuals](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)

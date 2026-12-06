@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+For the seventh $F_4$ glueball, the five undifferentiated scalar colours modulo brackets form a space of dimension $11850852$, with 22 inequivalent irreducible summands of multiplicity one. Two native constructions give the same bracket rank in all 32 dominant weight blocks. [Scalar Ward calculation and remaining differentiated-scalar rows](algorithms/f4_complete_source_20261124/D04_STATUS.md#five-undifferentiated-scalar-spectators)
+
 The native $SU(N)$ supercharge now acts on dotted multitraces at any order permitted by their letters. Two explicit three-colour words have fourth- and fifth-order trace coefficients $-3996/35$ and $-8457/35$. Independent matrix-unit contractions recover all 16 and 19 output coefficients as polynomials in $N$. [Exact bare actions, nilpotence and trace identities](algorithms/pure_jet_orders_20261205/FANS.md)
 
 At $SU(3)$ the two-letter target of dotted degree $(5,5)$ survives all five incoming orders. The bare $Q_5$ has rank one. The full correction system has 3936 variables, rank 3906 and 30 free coefficients. After quotienting by the preceding 26 boundaries there are four permanent parent classes, all at grade four. [Full equations, representatives and nonexactness covectors](algorithms/pure_jet_orders_20261205/TERMINAL_JETS.md)
