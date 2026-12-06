@@ -846,5 +846,13 @@
     "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
     "finding": "The complete exceptional (8,4,3) and symplectic (9,3,3),(9,4,2) columns have spin-three multiplicities 5,79,162. Their Cartan restriction ranks are 3,78,162. Thirteen proper products exhaust the symplectic (7,6,2) spin-one cohomology.",
     "review": "Integral variation reconstructs the spin-three and spin-four image rectangles. Native product and boundary minors have determinants 58 and 83 modulo 251. Independent factorwise evaluation gives Cartan coefficient ranks 3 and 78, and the last Cartan minor has rank 162."
+  },
+  "level30_complete_g2_restriction": {
+    "title": "Complete level-30 exceptional BMN cohomology and colour Cartan restriction",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/26f415924d6e0999923690ab88cd334d1844454c/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "commit": "26f415924d6e0999923690ab88cd334d1844454c",
+    "path": "algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md",
+    "finding": "All 170 nonempty G2 blocks at level 30 have zero fortuitous and primitive quotients. The four nonzero spin rows have dimensions 8431, 10759, 2656 and 80. Of their 21926 proper-product classes, 383 lie in the Cartan kernel. The symplectic census resolves 134 of 171 nonempty blocks.",
+    "review": "Independent literal differentials give the three final spin-four minors of orders 9805, 5961 and 8121. The integral proper-product and restriction calculations give rank 21543 and cokernel dimension 6572. Weyl alternation and interlacing agree on all 136 ordinary weights, and all 21 direct ordinary columns and twelve archived parity bounds agree."
   }
 }

@@ -1067,9 +1067,10 @@
         "level30_spin_five_native_products",
         "level30_adjacent_native_ranks",
         "level30_quadratic_trace_and_complete_columns",
-        "level30_three_complete_columns_and_restriction"
+        "level30_three_complete_columns_and_restriction",
+        "level30_complete_g2_restriction"
       ],
-      "next_action": "Compute the remaining three-flavour native differentials and test the full proper-product span on noncommuting fields wherever Cartan restriction leaves a signed residual.",
+      "next_action": "Compute the remaining symplectic boundary ranks at spin labels two through five and compare the proper products with the full incoming image on noncommuting fields.",
       "id": "L-B07",
       "track": "C",
       "points": 1,
@@ -1083,7 +1084,7 @@
         "L-C08"
       ],
       "receipts": [],
-      "assessment": "All 594 level-30 highest-weight/spin positions have exact unsigned characters. Native boundary and proper-product certificates resolve 159 of 170 nonempty exceptional blocks and 132 of 171 symplectic blocks. All resolved primitive and fortuitous quotients vanish. The entire spin-six cohomology vanishes for both groups. The other 50 nonempty blocks remain open."
+      "assessment": "All 170 nonempty exceptional blocks and 134 of 171 nonempty symplectic blocks have exact level-30 cohomology and proper-product certificates. The 21926 exceptional classes have Cartan rank 21543 and kernel dimension 383. Every resolved primitive and fortuitous quotient vanishes. The remaining 37 symplectic blocks keep the two-family test open."
     },
     {
       "title": "Autonomous discovery finds a new independent generator family",
