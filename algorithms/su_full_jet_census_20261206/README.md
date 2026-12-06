@@ -250,3 +250,46 @@ do
   python -B review_schur_census.py --repository "$production" --certificate "data/su$n-schur8.json" --control "data/su$n-level17.zip" --verify "data/su$n-schur8-review.json"
 done
 ~~~
+
+## Complete level 18 and Cartan restriction
+
+At each rank the 196 ordinary charges form 39 orbits under the two dotted and three flavour permutations. The resulting 3510 blocks include every trace length and both charge-conjugation parities. In the three largest representative charges, the Taylor characters give the classical dimension and the proper-product dimension. For those charges the certificates exhibit a basis from lower-level products and translations. For the other 36 representatives they give the finite trace complexes, cycles and boundary-annihilating covectors. Each of the 12 permutations commutes with the classical letter differential and transports the two translations. The sign for permuting theta indices is retained on every letter. [Three-colour archive](data/su3-level18.zip) · [Four-colour archive](data/su4-level18.zip) · [Signed trace transport](orbit_level.py)
+
+| Group | Nonzero blocks | Proper products | Translations | Intersection | Classical dimension | Cartan rank |
+|---|---:|---:|---:|---:|---:|---:|
+| $SU(3)$ | 819 | 16159 | 5873 | 5703 | 16329 | 16329 |
+| $SU(4)$ | 840 | 30299 | 9609 | 9305 | 30603 | 30603 |
+
+All classes have stable lifts. The two dressing spaces have joint dimensions
+
+$$
+16159+5873-5703=16329,\qquad 30299+9609-9305=30603.
+$$
+
+Restrict each representative to traceless diagonal Taylor coefficients. After clearing its denominator, select a square matrix of coefficients of commuting and exterior monomials. Each determinant is nonzero modulo $1000003$, so the columns are independent over the rationals. For the three largest charges, the independent upper bound on the translation rank subtracts the relations from the two commuting translations of the common predecessor. It equals the minor lower bound in every sector. The independent replay expands sorted monomials with their exterior signs, checks all selected determinants, and recovers the ordinary-charge inventory directly. [Three-colour minors](data/su3-level18-cartan.json.gz) · [Four-colour minors](data/su4-level18-cartan.json.gz) · [Dressing determinants](review_cartan_dressings.py) · [Full replay](review_orbit_level.py)
+
+For native degrees $(a,b,i,j,k)$ the order-$r$ target is $(a+r,b+r,i-r,j-r,k-r)$ and its length is $Y+1-r$, where $Y$ is the source length. Physical level is conserved. The 133 charge chains have maximal orders $0,1,2,3$ with multiplicities $83,38,11,1$, respectively. For the classical cohomology $E_1$ the table gives an injective Cartan restriction $\rho_C$ on every target. The pagewise Cartan theorem for the formal supercharge, with its marked quantum product, gives $\rho_C d_r=0$ for the differential on page $r$. Inductively,
+
+$$
+E_r=E_1
+\quad\Longrightarrow\quad
+\operatorname{im}d_r\subseteq\ker(\rho_C|_{E_r})=0
+\quad\Longrightarrow\quad E_{r+1}=E_1 .
+$$
+
+Thus all 46932 classes at level 18 are permanent. At order three the sole chain connects $(0,0,3,3,3)$ to $(3,3,0,0,0)$. Even after imposing conjugation there are source and target dimensions $28\to2$ at three colours and $46\to2$, $130\to1$ at four colours. The Cartan argument gives rank zero in all three cases. Including lower levels gives $22622+16329=38951$ and $37860+30603=68463$ permanent classes. [Pagewise theorem and hypotheses](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md) · [Three-colour review](data/su3-level18-review.json) · [Four-colour review](data/su4-level18-review.json)
+
+~~~sh
+for n in 3 4
+do
+  python -B orbit_level.py solve --repository "$production" --colours "$n" --level 18 \
+    --base "data/su$n-through16.zip" --schur "data/su$n-schur8.json" --max-words 2400 \
+    --scratch "$scratch/su$n-native" --out "$scratch/su$n-level18.zip"
+  cmp "$scratch/su$n-level18.zip" "data/su$n-level18.zip"
+  python -B cartan_minors.py --repository "$production" --archive "data/su$n-level18.zip" \
+    --verify "data/su$n-level18-cartan.json.gz"
+  python -B review_orbit_level.py --repository "$production" --colours "$n" --level 18 \
+    --archive "data/su$n-level18.zip" --base "data/su$n-through16.zip" --schur "data/su$n-schur8.json" \
+    --minors "data/su$n-level18-cartan.json.gz" --verify "data/su$n-level18-review.json"
+done
+~~~

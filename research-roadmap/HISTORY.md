@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Full unitary level 18
+
+At $SU(3)$ and $SU(4)$ the classical dimensions and Cartan ranks at level 18 are $16329$ and $30603$. Under the pagewise Cartan theorem every induced map vanishes, including the third differential. Each rank contributes 3510 complete charge, length and parity blocks. [Representatives, minors and proof](../algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction)
+
 ## 2026-12-06 — All unitary classical multiplicities through Taylor degree eight
 
 At each rank, the character matrices for 67 partitions across nine degrees resolve 19734 native blocks. The stable image has dimension $74438$ for three colours and $118735$ for four. Proper products span $72539$ and $115451$ dimensions. [Exact multiplicities and signed-cycle verification](../algorithms/su_full_jet_census_20261206/README.md#classical-cohomology-through-total-taylor-degree-eight)
