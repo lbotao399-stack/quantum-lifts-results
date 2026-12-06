@@ -13,7 +13,7 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(9,5,1)$ | $(44,66,1)$ | $(3,6,0)$ |
 | $(9,4,2)$ | open | $(0,20,5)$ |
 | $(9,3,3)$ | open | $(0,6,6)$ |
-| $(8,6,1)$ | open | $(2,4,0)$ |
+| $(8,6,1)$ | $(28,48,1)$ | $(2,4,0)$ |
 | $(8,5,2)$ | open | $(0,13,7)$ |
 | $(7,7,1)$ | $(10,17,0)$ | $(1,2,0)$ |
 
@@ -96,6 +96,8 @@ For each positive bound, take integral linear combinations of proper closed prod
 At spin five this calculation also gives $2403-407-1995=1$ at $(8,6,1)$ and $2957-274-2663=20$ at $(9,3,3)$. The corresponding product minors have determinants $991363$ and $660453$ modulo $1000003$. At $(8,6,1)$ the spin-four group vanishes since $6758-1995-4763=0$. The cohomology in each of these blocks is generated entirely by proper products. [$(8,6,1)$ certificates](data/highest-Sp3-8-6-1.zip) · [$(9,3,3)$ certificates](data/highest-Sp3-9-3-3.zip)
 
 At $(8,6,1)$ the spin-three calculation gives $10109-4763-5298=48$. At symplectic $(9,4,2)$ and exceptional $(7,6,2)$ the spin-five calculations give $3909-542-3347=20$ and $4159-1158-2996=5$. The three integral proper-product minors have determinants $289332$, $8096$ and $32343$ modulo $1000003$, respectively. [Symplectic $(8,6,1)$](data/highest-Sp3-8-6-1.zip) · [Symplectic $(9,4,2)$](data/highest-Sp3-9-4-2.zip) · [Exceptional $(7,6,2)$](data/highest-G2-7-6-2.zip)
+
+The two lowest remaining symplectic spins at $(8,6,1)$ give $8406-5298-3108=0$ and $3783-3108-647=28$. The outgoing spin-two minor has determinant $203$ modulo $251$. The 28 integral spin-one products have coefficient determinant $732942$ modulo $1000003$. At exceptional $(8,4,3)$ the spin-five cohomology has dimension $5532-1319-4200=13$, attained by a proper-product minor of determinant $960842$ modulo $1000003$. [Complete symplectic column](data/highest-Sp3-8-6-1.zip) · [Exceptional spin-five certificate](data/highest-G2-8-4-3.zip)
 
 ## Reproduction
 

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — The four exceptional spin-five singlets
+
+The level-22 multiplication by $w_2$ has image dimension three in the level-30 singlet. Its restriction to the source Cartan kernel has rank two. The fifth flavour trace of $v_2$ completes the four-dimensional target. The symplectic $(8,6,1)$ column has proper-product dimensions $28,48,1$ at spins one, three and five. [Exact singlet calculation](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#the-four-spin-five-flavour-singlets) · [Complete symplectic column](../algorithms/bmn_level_census_20261205/data/highest-Sp3-8-6-1.zip)
+
 ## 2026-12-06 — Direct level-30 highest-weight cohomology
 
 At symplectic $(7,7,1)$ the cohomology consists of ten proper products at spin one and seventeen at spin three. At $(8,6,1)$ the spin-three dimension is $10109-4763-5298=48$. At exceptional $(7,6,2)$ the spin-five dimension is $4159-1158-2996=5$. The census resolves 141 of 170 nonempty exceptional blocks and 120 of 171 symplectic blocks. [Native boundary and proper-product minors](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#direct-symplectic-highest-weights)

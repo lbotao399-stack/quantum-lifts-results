@@ -93,6 +93,32 @@ $$
 
 [Exact multiplicities and native pairings](data/cartan-multiplication.json)
 
+## The four spin-five flavour singlets
+
+At $G_2$ level 30, highest weight $(5,5,5)$ and spin label $2J=5$, the classical cohomology has dimension $3030-1960-1066=4$. Multiplication by the quadratic closed graviton $w_2$, followed by projection to the flavour singlet, reaches exactly three of these classes. Its source at level 22 and spin three is the $(4,4,3)$ multiplicity space. This is the only source shape that yields $(5,5,5)$ on tensoring with the flavour representation $(2,1,1)$ of $w_2$. The level-22 character gives source dimension four and Cartan kernel dimension three. [Source character and 78 ordinary-weight representatives](data/level22-restriction.zip)
+
+Project each of the 78 representatives to highest weight and couple it to $w_2$. Direct singlet projection of the unprojected product gives the same cycle after the three flavour components in the contraction are averaged. Rational elimination of the resulting trace coefficients gives image dimension at most three. On the eight ordinary Cartan relations the same elimination gives dimension at most two. Adjoin the selected cycles in order to the 1066 independent incoming boundaries. The last row is the flavour trace of the fifth power of the native odd traceless graviton matrix $v_2$.
+
+| Rows added | Minor order | Determinant modulo 251 |
+|---|---:|---:|
+| Two products from the source Cartan kernel | 1068 | 51 |
+| One further product from the full source | 1069 | 196 |
+| $\operatorname{tr}_{\mathrm{flavour}}(v_2^5)$ | 1070 | 118 |
+
+The determinants use the primitive integral representatives specified in the certificate. The native fifth trace equals 1215 times its integral row, giving $1215\cdot118=49\pmod{251}$ in the native normalization. Thus the multiplication ranks on the restricted and full source are $2$ and $3$. Their respective nullities are $3-2=1$ and $4-3=1$. The fifth trace spans the one-dimensional quotient by the image of $w_2$. [Integral coefficients, rank checks and native trace counts](data/singlet-multiplication.json)
+
+All four classes vanish on restriction to the colour Cartan. Before taking colour Weyl invariants, the two Cartan coordinates of each letter give the following flavour-singlet multiplicities. The six terms in each row are the signed weights of the three-flavour Weyl denominator.
+
+$$
+\begin{aligned}
+5\text{ matter fermions}:&\quad 108-92-92+48+72-44=0,\\
+3\text{ matter fermions}:&\quad 1008-888-888+568+728-528=0,\\
+1\text{ matter fermion}:&\quad 648-588-588+432+504-408=0.
+\end{aligned}
+$$
+
+The reconstruction also checks every integral Cartan coefficient of the selected products and all four flavour-root equations. [Multiplication and independent flavour projection](singlet_multiplication.py)
+
 ## Reproduction
 
 Use the production checkout and prime-251 library from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). The first command reconstructs the charge column, all native minors and the product certificates. The second computes the integral relation from the regenerated products.
@@ -110,4 +136,7 @@ python -B level22_restriction.py --repository "$production" --libraries "$scratc
 python -B cartan_multiplication.py --repository "$production" --libraries "$scratch/lib" \
     --level30-replay "$scratch/933" --out "$scratch/cartan-multiplication.json"
 cmp "$scratch/cartan-multiplication.json" data/cartan-multiplication.json
+python -B singlet_multiplication.py --repository "$production" --libraries "$scratch/lib" \
+    --out "$scratch/singlet-multiplication.json"
+cmp "$scratch/singlet-multiplication.json" data/singlet-multiplication.json
 ~~~

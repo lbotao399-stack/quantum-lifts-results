@@ -1,0 +1,169 @@
+{
+  "group": "G2",
+  "source_level": 22,
+  "source_weight": [
+    4,
+    4,
+    3
+  ],
+  "source_spin": 3,
+  "target_level": 30,
+  "target_weight": [
+    5,
+    5,
+    5
+  ],
+  "target_spin": 5,
+  "source_ordinary_recipes": 78,
+  "source_ordinary_relations": 8,
+  "domain": 4,
+  "restricted_domain": 3,
+  "cartan_character": [
+    {
+      "fermions": 5,
+      "strengths": 0,
+      "signed_weights": [
+        108,
+        -92,
+        -92,
+        48,
+        72,
+        -44
+      ],
+      "singlets": 0
+    },
+    {
+      "fermions": 3,
+      "strengths": 1,
+      "signed_weights": [
+        1008,
+        -888,
+        -888,
+        568,
+        728,
+        -528
+      ],
+      "singlets": 0
+    },
+    {
+      "fermions": 1,
+      "strengths": 2,
+      "signed_weights": [
+        648,
+        -588,
+        -588,
+        432,
+        504,
+        -408
+      ],
+      "singlets": 0
+    }
+  ],
+  "literal_bases": {
+    "source": [
+      3,
+      5,
+      12,
+      14
+    ],
+    "full_image": [
+      3,
+      12,
+      14
+    ],
+    "kernel_image": [
+      2,
+      4
+    ]
+  },
+  "witnesses": [
+    {
+      "family": "kernel_image",
+      "index": 2,
+      "integer_multiplier": [
+        1,
+        144
+      ],
+      "trace_words": 504
+    },
+    {
+      "family": "kernel_image",
+      "index": 4,
+      "integer_multiplier": [
+        1,
+        108
+      ],
+      "trace_words": 522
+    },
+    {
+      "family": "full_image",
+      "index": 3,
+      "integer_multiplier": [
+        15,
+        16
+      ],
+      "trace_words": 258
+    },
+    {
+      "family": "full_image",
+      "index": 12,
+      "integer_multiplier": [
+        5,
+        3
+      ],
+      "trace_words": 264
+    },
+    {
+      "family": "full_image",
+      "index": 14,
+      "integer_multiplier": [
+        5,
+        27
+      ],
+      "trace_words": 198
+    },
+    {
+      "family": "trace_v2_fifth",
+      "index": 0,
+      "integer_multiplier": [
+        1,
+        1215
+      ],
+      "trace_words": 15
+    }
+  ],
+  "boundary_rank": 1066,
+  "boundary_determinant": 72,
+  "prime": 251,
+  "selected_product_rows": [
+    0,
+    1,
+    2,
+    5
+  ],
+  "added_columns": [
+    1066,
+    1067,
+    1068,
+    1069
+  ],
+  "minors": [
+    {
+      "order": 1068,
+      "determinant": 51
+    },
+    {
+      "order": 1069,
+      "determinant": 196
+    },
+    {
+      "order": 1070,
+      "determinant": 118
+    }
+  ],
+  "restricted_image_rank": 2,
+  "image_rank": 3,
+  "cokernel": 1,
+  "boundary_trace_values": 281576142,
+  "product_trace_values": 543411
+}
