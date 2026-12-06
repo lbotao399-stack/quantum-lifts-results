@@ -37,6 +37,8 @@ The independent check reconstructs the ordered determinant and substitutes every
 
 ## Twelve equations with shared correction coefficients
 
+The [fourteen-target extension](WARD.md) identifies every compatibility condition with a classical Ward equation on two target profiles.
+
 Use first targets 1, 5, 8 and second targets 2, 4, 13, 17, 18, 30, 31, 35, 36 in the original zero-based ordering. Their exact joint rank is **2037**. There are 15311 incident correction variables, of which 2126 enter several targets. Prescribe any rational values on 13274 incident free coordinates. The remaining 2037 coefficients are uniquely determined. The other 62328 native variables do not enter these twelve equations. [Chart](data/shared-targets/chart.json.gz) · [Dimensions](data/shared-targets/result.json)
 
 In each local elimination, write every incident row as a rational combination of pivot rows. A pivot variable appearing only in this target is fixed by its own scalar equation after the shared variables are known. This removes 1629 scalar equations. Streaming the original variable indices through the other 408 equations gives a square with determinant 865681 modulo 1000033. Solve on that square and substitute in the twelve local equations. The independent determinant on the original evaluation rows is 58085 modulo 1000033. Direct substitution checks all 5034487 entries of the local homogeneous relations and all 2501 entries of a single rational solution with 15311 nonzero incident coefficients. [Solver](shared_targets.py) · [Local checks](data/shared-targets/local-review.json) · [Joint substitution](data/shared-targets/native-review.json)

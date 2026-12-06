@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — A complete two-profile SU3 Ward equation
+
+The length-eleven successor of first targets 1 and 3 has dimension 143. The joint incoming and outgoing rational ranks are 661 and 143 in 804 native cochains. The complex is exact there. With fourteen full target equations the native rational rank is 3259. All 133 inter-profile compatibility relations come from this one successor, with independently checked native minors and integer covectors. L-C05 remains partial at 58/100. [Proof and replay](../algorithms/su3_coupled_rank_20261205/WARD.md)
+
 ## 2026-12-05 — Compatibility of all three direct SU3 source components
 
 The three profile-supported source columns increase the rational rank of the complete R-007 system from 50147 to 50149. Their original sum spans the whole intersection of their span with the image. The direct second-order term fails classical closure on a specified integral colour assignment for every choice of first-correction gauge. All 100307 original right-hand-side coordinates have bounded integer reconstruction, and all 50 original digests agree. The full numerical elimination required by L-C05 remains open at 58/100. [Exact calculation](../algorithms/su3_coupled_rank_20261205/SOURCES.md)
