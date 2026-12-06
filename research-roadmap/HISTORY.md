@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Four symplectic level-30 blocks
+
+At $(7,6,2)$ and $2J=3$ the cohomology has multiplicity $82$. At $(6,6,3)$ and $2J=1$ it has multiplicity $3$. Proper products span both spaces. The spin-two cohomology vanishes at $(8,5,2)$ and $(5,5,5)$. This resolves 140 of 171 nonempty symplectic blocks. [Exact ranks and witnesses](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#four-symplectic-boundary-calculations)
+
 ## 2026-12-06 — Trace-zero Cartan specialization
 
 All exceptional Weyl-invariant Cartan tensors lift to symplectic ones. At level 30 the specialization has kernel dimension $271146-28115=243031$. On the spin-one product images the kernel dimension is $73589-8431=65158$, and on the Cartan cokernels it is $4585-182=4403$. At spin seven the 80-dimensional product images are isomorphic. [Proof and finite checks](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#specialization-to-the-exceptional-cartan-plane)

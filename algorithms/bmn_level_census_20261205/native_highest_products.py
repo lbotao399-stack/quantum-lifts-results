@@ -12,8 +12,9 @@ import numpy as np
 from cartan_kernel import coefficient_rows, restriction
 from compressed_images import setup
 from highest_product_minor import highest_kernel, integral_rows
-from modular_minors import determinant, modular_matrix
+from modular_minors import determinant
 from panel_minor import panel_minor
+from prime251_elimination import factor
 from product_quotient import expand_recipe, product_rows, recipes_at
 from shared_trace_evaluation import evaluate
 from singlet_images import expand_sources
@@ -90,9 +91,11 @@ def products_on_frame(group, weight, spin, packet, boundary, classes, libraries,
     if saved is None:
         used = set(base)
         rest = [j for j in range(packet["width"]) if j not in used]
-        extension = modular_matrix(boundary[:, base], 251).solve(modular_matrix(boundary[:, rest], 251))
-        residual = (products[:, rest].astype(np.int64)
-                    - products[:, base].astype(np.int64) @ np.array(extension.tolist(), dtype=np.int64)) % 251
+        boundary_det, coefficients = factor(boundary[:, base].T, products[:, base].T)
+        if not boundary_det or boundary_det != packet["determinant"]:
+            raise ArithmeticError("The solved boundary block has the wrong determinant")
+        from bordered_minor import product
+        residual = product(coefficients.T, boundary[:, rest], 251, products[:, rest])
         selected, extra, _ = panel_minor(residual, 251)
         columns = [rest[i] for i in extra]
         witnesses = [witnesses[i] for i in selected]

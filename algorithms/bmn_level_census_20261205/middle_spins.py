@@ -130,7 +130,7 @@ def fourth_search_bounds(repository, data, group, column, characters):
 
 
 def discover(repository, libraries, data, group, weight, spin, limit, batch, prior=None,
-             extra_columns=48, from_third=False, cache_bytes=0, cache_directory=None):
+             extra_columns=48, from_third=False, cache_bytes=0, cache_directory=None, screen_layouts=False):
     from compressed_images import setup
     from first_spin import checked as first
     from highest_column import checked as upper_column, native_product_bounds
@@ -147,7 +147,7 @@ def discover(repository, libraries, data, group, weight, spin, limit, batch, pri
         upper, goal = fourth_search_bounds(repository, data, group, column, characters)
         return discover_bordered(group, column, spin, upper, limit, batch, setup(repository), libraries,
                                  prior, extra_columns, stop_rank=goal, cache_bytes=cache_bytes,
-                                 cache_directory=cache_directory)
+                                 cache_directory=cache_directory, screen_layouts=screen_layouts)
     if spin == 3:
         with ZipFile(data/("first-spin-"+tag+".zip")) as archive:
             key, first_spin = first(archive, group, characters)
@@ -166,7 +166,8 @@ def discover(repository, libraries, data, group, weight, spin, limit, batch, pri
     if key != weight:
         raise ValueError("Adjacent boundary has the wrong highest weight")
     return discover_bordered(group, column, spin, cap, limit, batch, setup(repository), libraries,
-                             prior, extra_columns, cache_bytes=cache_bytes, cache_directory=cache_directory)
+                             prior, extra_columns, cache_bytes=cache_bytes, cache_directory=cache_directory,
+                             screen_layouts=screen_layouts)
 
 
 if __name__ == "__main__":
@@ -183,6 +184,7 @@ if __name__ == "__main__":
     p.add_argument("--extra-columns", type=int, default=48,
                    help="Evaluation columns beyond the boundary rank cap, available for testing products")
     p.add_argument("--resume", type=Path)
+    p.add_argument("--screen-layouts", action="store_true", help="Eliminate dependent formal trace sources before evaluation")
     p.add_argument("--from-third", action="store_true",
                    help="Use a verified spin-three boundary while the spin-five search is in progress")
     p.add_argument("--cache-mib", type=int, default=0,
@@ -195,7 +197,7 @@ if __name__ == "__main__":
         prior = json.loads(a.resume.read_bytes()) if a.resume else None
         record = discover(a.repository.resolve(), a.libraries.resolve(), a.data, a.group, tuple(a.weight),
                           a.discover, a.limit, a.batch, prior, a.extra_columns, a.from_third,
-                          cache_bytes=a.cache_mib*1024**2, cache_directory=a.out.parent)
+                          cache_bytes=a.cache_mib*1024**2, cache_directory=a.out.parent, screen_layouts=a.screen_layouts)
         a.out.write_text(json.dumps(record,separators=(",",":"))+"\n")
     else:
         if a.archive is None:

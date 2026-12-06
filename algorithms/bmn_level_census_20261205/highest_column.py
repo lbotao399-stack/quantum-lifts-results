@@ -61,7 +61,7 @@ def paired_review(repository, libraries, packet, dimension, incoming):
 
 
 def discover_five(repository, libraries, data, group, weight, limit, batch, prior=None,
-                  cache_bytes=0, cache_directory=None):
+                  cache_bytes=0, cache_directory=None, screen_layouts=False):
     from compressed_images import setup
     from first_spin import highest_column
     from highest_product_minor import run as cartan_products
@@ -78,7 +78,8 @@ def discover_five(repository, libraries, data, group, weight, limit, batch, prio
     dimension = column["blocks"][5]["dimension"]
     target = dimension - incoming - max(lower["rank"], native_rank)
     boundary = discover_bordered(group, column, 5, target, limit, batch, setup(repository),
-                                 libraries, prior, cache_bytes=cache_bytes, cache_directory=cache_directory)
+                                 libraries, prior, cache_bytes=cache_bytes, cache_directory=cache_directory,
+                                 screen_layouts=screen_layouts)
     return boundary, dimension, incoming, lower
 
 

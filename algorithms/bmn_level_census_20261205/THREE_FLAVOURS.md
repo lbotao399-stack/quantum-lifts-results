@@ -52,6 +52,29 @@ At highest weight $(8,5,2)$ and $2J=1$, the native cochain dimension, outgoing r
 
 At $(7,6,2)$ and $2J=2$, the outgoing minor of order $7232$ and the incoming minor of order $15085$ have determinants $101$ and $27$ modulo $251$. Since $22317-7232-15085=0$, this rational cohomology vanishes. The literal variations reproduce $228281305$ entries of the incoming boundary. [Outgoing minor](data/first-spin-Sp3-7-6-2.zip) · [Incoming minor](data/middle-Sp3-7-6-2.zip)
 
+### Four symplectic boundary calculations
+
+At level 30, subtract the two adjacent classical differential ranks from the cochain dimension at the indicated flavour highest weight. Each displayed boundary determinant is reduced modulo $251$. The scalar outgoing rank at $(6,6,3)$ equals the scalar cochain dimension by the [scalar boundary proof](README.md).
+
+| Highest weight | $2J$ | Cohomology multiplicity | Outgoing and incoming determinants |
+|---|---:|---|---|
+| $(8,5,2)$ | 2 | $27099-9266-17833=0$ | $225,\ 232$ |
+| $(7,6,2)$ | 3 | $31381-15085-16214=82$ | $27,\ 118$ |
+| $(6,6,3)$ | 1 | $7358-973-6382=3$ | scalar proof, $129$ |
+| $(5,5,5)$ | 2 | $6499-1860-4639=0$ | $170,\ 15$ |
+
+At $(7,6,2)$ the 82 closed proper products have Cartan coefficient determinant $288926$ modulo $1000003$. At $(6,6,3)$ the three products give $326671$ in the same field. Classical boundaries vanish on commuting Cartan inputs. The integral products therefore attain both rational upper bounds. Including flavour multiplicities gives $82\cdot35+3\cdot10=2900$ classes in these two blocks. [$(8,5,2)$](data/middle-Sp3-8-5-2.zip) · [$(7,6,2)$](data/middle-Sp3-7-6-2.zip) · [$(6,6,3)$](data/first-spin-Sp3-6-6-3.zip) · [$(5,5,5)$](data/middle-Sp3-5-5-5.zip)
+
+~~~sh
+for weight in 8-5-2 7-6-2 5-5-5
+do
+    python -B middle_spins.py --repository "$production" --libraries "$scratch/lib" \
+        "data/middle-Sp3-$weight.zip"
+done
+python -B first_spin.py --repository "$production" --libraries "$scratch/lib" \
+    replay data/first-spin-Sp3-6-6-3.zip
+~~~
+
 ## Calculation
 
 For ordinary weight $(x,y,z)$, an irreducible polynomial flavour representation of highest weight $(a,b,c)$ contributes once for each integer $p$ satisfying

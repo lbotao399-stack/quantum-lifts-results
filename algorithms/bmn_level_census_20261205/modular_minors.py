@@ -29,6 +29,10 @@ def pivots(values, prime):
 def determinant(values, prime):
     if values.shape[0] != values.shape[1]:
         raise ValueError("A determinant requires a square matrix")
+    if prime == 251 and len(values) >= 1024 and np.issubdtype(values.dtype, np.integer):
+        from prime251_elimination import factor
+        reduced = values if values.min() >= 0 and values.max() < prime else values % prime
+        return factor(reduced)[0]
     return int(modular_matrix(values, prime).det()) if values.size else 1
 
 
