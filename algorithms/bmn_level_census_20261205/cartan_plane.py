@@ -194,18 +194,22 @@ def level_rows(data):
     characters = [load("cartan-character-"+g+".json") for g in ("Sp3","G2")]
     exceptional = load("restriction-G2.json")
     first = load("first-spin-Sp3-image.json")
+    fifth = load("product-character-Sp3-5.json")
     seventh = load("restriction-Sp3-7.json")
-    if any(r["level"] != 30 for r in [*characters,exceptional,first,seventh]):
+    if any(r["level"] != 30 for r in [*characters,exceptional,first,fifth,seventh]):
         raise ValueError("Unexpected BMN level")
     if ([r["group"] for r in characters] != ["Sp3","G2"] or exceptional["group"] != "G2"
             or (first["group"],first["spin"],seventh["group"],seventh["spin"]) != ("Sp3",1,"Sp3",7)):
         raise ValueError("Wrong source, target or spin")
+    from symplectic_product_character import assemble
+    if assemble(5,fifth["blocks"]) != fifth:
+        raise ArithmeticError("Inconsistent spin-five product character")
     with ZipFile(data/"balanced.zip") as z:
         top = json.loads(z.read("Sp3/top-review.json"))
     if top["group"] != "Sp3" or top["number_of_flavour_columns"] != 27:
         raise ValueError("Incomplete symplectic upper-spin census")
     known = {r["spin"]:0 for r in top["rows"] if r["complete"] and r["cohomology_upper"] == 0}
-    known.update({1:first["rank"], 7:seventh["rank"]})
+    known.update({1:first["rank"], 5:fifth["dimension"], 7:seventh["rank"]})
     result = []
     for left,right,native in zip(*(c["rows"] for c in characters),exceptional["rows"],strict=True):
         s = left["spin"]

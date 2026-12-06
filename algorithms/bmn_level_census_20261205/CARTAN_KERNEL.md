@@ -280,6 +280,19 @@ The finite check separately enumerates signed-permutation orbits on two commutin
 
 At spin one the kernel on the symplectic native Cartan image has dimension $73589-8431=65158$. On the two Cartan cokernels the specialization is surjective with kernel dimension $4585-182=4403$. Both exceptional missing highest vectors at $(13,1,1)$ lift explicitly. In the first Weyl sum the contracted scalar and fermion occupy the same colour, and each other colour has even degree. In the second sum fix the colour of the twelve scalars and the fermion. On the plane the sum of the contracted scalar over the other two colours equals minus its value at that fixed colour. The resulting polynomial also has even degree in each symplectic colour. The two lifts reproduce the exceptional nine-row determinant $316432$ modulo $1000003$. At spin seven the map on the two 80-dimensional native Cartan images is an isomorphism. These are maps of Cartan polynomials and their indicated subspaces and quotients. [Explicit lifts and coefficient checks](cartan_plane.py)
 
+## Symplectic proper products at spin five
+
+Restrict every proper product of the native $u_n,v_n,w_n$ with $n=2,4,6$ to the $Sp(3)$ Cartan at level 30 and $2J=5$. At the 27 dominant ordinary weights there are $3373$ products. Nonzero coefficient minors select $2444$ independent rows across those weights. The other $929$ rows have integral relations, each with its own nonzero leading coefficient and only selected rows in the remaining terms. At ordinary weight $(5,5,5)$ the rank is $927-295=632$. [Weights, minors and integral relations](data/product-character-Sp3-5.json)
+
+The coefficient calculation keeps one monomial per signed-permutation orbit. The independent check instead expands each trace on all six diagonal entries, preserves exterior signs, and verifies every relation on every integer coefficient. Flavour permutations recover all 136 ordinary weights. Their ranks give
+
+$$
+\dim(\text{symplectic Cartan product image})=9371,\qquad
+53040-9371=43669 .
+$$
+
+On the exceptional Cartan plane the universal factors specialize to their exceptional counterparts. The restriction on the product images is surjective, with kernel dimension $9371-2428=6943$. On the quotients of the Cartan spaces by their product images the kernel dimension is $43669-(5706-2428)=40391$. These two dimensions add to the full plane kernel $47334$. [Independent coefficient check](review_symplectic_product_character.py) · [Specialization](data/cartan-plane.json)
+
 ## Reproduction
 
 Use the production checkout and prime-251 library from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). The first command reconstructs the charge column, all native minors and the product certificates. The second computes the integral relation from the regenerated products.
@@ -288,6 +301,9 @@ Use the production checkout and prime-251 library from [the spin-seven calculati
 python -B cartan_character.py --group G2 --verify data/cartan-character-G2.json
 python -B cartan_character.py --group Sp3 --verify data/cartan-character-Sp3.json
 python -B symplectic_first_spin.py --repository "$production" --verify data/first-spin-Sp3-image.json
+python -B symplectic_product_character.py --repository "$production" --spin 5 --out "$scratch/Sp3-products-5.json"
+cmp "$scratch/Sp3-products-5.json" data/product-character-Sp3-5.json
+python -B review_symplectic_product_character.py --repository "$production" data/product-character-Sp3-5.json
 python -B cartan_plane.py --repository "$production" --verify data/cartan-plane.json
 python -B flavour_spectrum.py --repository "$production" --group G2 --verify data/flavour-spectrum-G2.json
 python -B restriction_spectrum.py --repository "$production" --group G2 --all-spins --verify data/restriction-G2.json

@@ -75,6 +75,16 @@ python -B first_spin.py --repository "$production" --libraries "$scratch/lib" \
     replay data/first-spin-Sp3-6-6-3.zip
 ~~~
 
+### Spin three at $(8,5,2)$ and spin five at $(5,5,5)$
+
+The two pairs of outgoing and incoming boundary minors have determinants $(232,39)$ and $(217,8)$ modulo $251$. Their rational cohomology multiplicities are
+
+$$
+35514-17833-17541=140,\qquad 9089-6225-2857=7 .
+$$
+
+The corresponding Cartan coefficient determinants are $465035$ and $328922$ modulo $1000003$. Both upper bounds are attained by proper products. For the seven singlets, the joint noncommuting minor of the incoming boundary and products has determinant $112$ modulo $251$. [$(8,5,2)$](data/middle-Sp3-8-5-2.zip) · [$(5,5,5)$](data/highest-Sp3-5-5-5.zip) · [Singlet product representatives](data/native-products-Sp3-5-5-5.json)
+
 ## Calculation
 
 For ordinary weight $(x,y,z)$, an irreducible polynomial flavour representation of highest weight $(a,b,c)$ contributes once for each integer $p$ satisfying

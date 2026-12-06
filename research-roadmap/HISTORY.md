@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Symplectic spin-five product character
+
+At level 30, the universal proper products span a $9371$-dimensional subspace on the symplectic Cartan at $2J=5$. Restriction to the exceptional plane has kernel dimension $9371-2428=6943$ on this subspace. Native differential and product minors also give cohomology multiplicities $140$ at $(8,5,2)$, $2J=3$, and $7$ at $(5,5,5)$, $2J=5$. The symplectic census covers 142 of 171 nonempty blocks. [Product character](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#symplectic-proper-products-at-spin-five) · [Native cohomology](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md)
+
 ## 2026-12-06 — Four symplectic level-30 blocks
 
 At $(7,6,2)$ and $2J=3$ the cohomology has multiplicity $82$. At $(6,6,3)$ and $2J=1$ it has multiplicity $3$. Proper products span both spaces. The spin-two cohomology vanishes at $(8,5,2)$ and $(5,5,5)$. This resolves 140 of 171 nonempty symplectic blocks. [Exact ranks and witnesses](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#four-symplectic-boundary-calculations)
