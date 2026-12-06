@@ -195,6 +195,21 @@ This supplies the last spin-five highest weight. Across all $27$ highest weights
 python -B restriction_spectrum.py --repository "$production" --group Sp3 --spin 5 --verify data/restriction-Sp3-5.json
 ~~~
 
+### The complete symplectic row at spin label two
+
+At level $30$, the last unresolved $2J=2$ highest weight is $(6,5,4)$. The outgoing and incoming minors have orders $9205$ and $23149$, with determinants $140$ and $175$ modulo $251$. The integral differential squares to zero. The sum of these two rational rank lower bounds exhausts the cochain dimension,
+
+$$
+32354-9205-23149=0.
+$$
+
+The independent spin-three replay expands the native differential and checks all $23149$ highest-weight sources, $46298$ root equations and $23149\cdot23197=536987353$ evaluation entries. Across the $27$ highest weights there are $24$ nonempty spin-two blocks with total highest-weight cochain dimension $275811$. Their cohomology vanishes. Flavour interlacing and Weyl alternation give zero in each of the $136$ ordinary weights. [Outgoing minor](data/first-spin-Sp3-6-5-4.zip) · [Incoming minor and independent replay](data/middle-Sp3-6-5-4.zip) · [Ordinary character](data/flavour-spectrum-Sp3.json)
+
+~~~sh
+python -B middle_spins.py --repository "$production" --libraries "$scratch/lib" data/middle-Sp3-6-5-4.zip
+python -B flavour_spectrum.py --repository "$production" --group Sp3 --verify data/flavour-spectrum-Sp3.json
+~~~
+
 ## Calculation
 
 For ordinary weight $(x,y,z)$, an irreducible polynomial flavour representation of highest weight $(a,b,c)$ contributes once for each integer $p$ satisfying

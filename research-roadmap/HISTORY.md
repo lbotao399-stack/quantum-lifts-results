@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Vanishing of the complete symplectic spin-two row
+
+The last highest-weight calculation gives $32354-9205-23149=0$ at $(6,5,4)$. All $136$ ordinary weights have zero spin-two cohomology. This resolves $170+167=337$ of the $341$ nonempty blocks in the two-family level-30 census. [Rational ranks and native replay](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-row-at-spin-label-two)
+
 ## 2026-12-06 — Permanent dressed classes at physical levels 19 and 20
 
 At three colours the two levels have at least $27612$ and $46236$ permanent classes. At four colours the bounds are $54420$ and $96243$. Their Cartan minors and the independent exterior-polynomial replay cover all $960$ rank and charge pairs. [224511 independent classes](../algorithms/su_full_jet_census_20261206/README.md#permanent-products-and-translations-at-levels-19-and-20)
