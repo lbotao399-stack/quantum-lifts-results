@@ -37,7 +37,9 @@ def original_targets(package, reference, actions, right, report, pivots, vector)
         rows = np.zeros((len(pivots), width), dtype=np.uint32)
         total = fmpz_mat(1, width)
         divisor = 1
-        for kind, source, t, n, ncols, checksum in meta["matrices"]:
+        matrices = [m for m in meta["matrices"]
+                    if not report.get("classical_only") or m[0] == "second_Q0"]
+        for kind, source, t, n, ncols, checksum in matrices:
             if (t,ncols) != (target,width):
                 raise ValueError("Incorrect native incident block")
             folder = actions / f"e{order}_t{t:02}_{kind}_{source:02}"
@@ -74,7 +76,7 @@ def original_targets(package, reference, actions, right, report, pivots, vector)
             raise ArithmeticError(f"Nonzero original rational residual in equation {order}, target {target}")
         square_rows.append(rows)
         receipts.append({"order":order, "target":target, "zero_rational_residuals":width,
-                         "verified_production_matrices":len(meta["matrices"])})
+                         "verified_production_matrices":len(matrices)})
     joined = nmod_mat(np.hstack(square_rows).tolist(), PRIME)
     echelon, rank = joined.rref()
     if rank != len(pivots):
@@ -91,11 +93,12 @@ def verify(package, reference, archive, actions, right, charts, folder):
     report, packet = read(folder/"result.json"), read(folder/"chart.json.gz")
     active, pivots = set(packet["active"]), packet["pivots"]
     free = sorted(active - set(pivots))
-    original, pin = load_vector(archive, None)
-    given = {i:int(original[i]) for i in free}
-    restored = recover(charts, folder, given, PRIME)
-    if any(restored.get(i,0) != int(original[i]) for i in active):
-        raise ArithmeticError("Masked native production coordinates failed to reconstruct")
+    if not report.get("classical_only"):
+        original, pin = load_vector(archive, None)
+        given = {i:int(original[i]) for i in free}
+        restored = recover(charts, folder, given, PRIME)
+        if any(restored.get(i,0) != int(original[i]) for i in active):
+            raise ArithmeticError("Masked native production coordinates failed to reconstruct")
     # Prescribe every active free coordinate, including all shared nonpivot coordinates.
     given = {i:Fraction((-1)**(i%2)*(1+i%11), 1+i%7) for i in free}
     solution = recover(charts, folder, given)
@@ -105,11 +108,21 @@ def verify(package, reference, archive, actions, right, charts, folder):
     digest = sha256()
     for i in sorted(active):
         digest.update(f"{i} {solution.get(i,0)}\n".encode())
-    return {"targets":receipts, "rational_rank":len(pivots), "native_minor_mod_1000033":minor,
-            "native_free_coordinates_tested":len(free), "active_nonzero_rational_values":sum(bool(solution[i]) for i in active),
-            "rational_vector_sha256":digest.hexdigest(), "production_vector_sha256":pin,
-            "masked_production_coordinates_reconstructed":len(pivots),
-            "nonzero_masked_values":sum(int(original[i])!=0 for i in pivots)}
+    result = {"targets":receipts, "rational_rank":len(pivots), "native_minor_mod_1000033":minor,
+              "native_free_coordinates_tested":len(free),
+              "active_nonzero_rational_values":sum(bool(solution[i]) for i in active),
+              "rational_vector_sha256":digest.hexdigest()}
+    if report.get("classical_only"):
+        def residue(x):
+            return x.numerator * pow(x.denominator, -1, PRIME) % PRIME
+        restored = recover(charts, folder, {i:residue(v) for i,v in given.items()}, PRIME)
+        if any(restored.get(i,0) != residue(solution[i]) for i in active):
+            raise ArithmeticError("The modular classical solve differs from the rational vector")
+        result.update(classical_only=True, modular_coordinates_checked=len(active))
+    else:
+        result.update(production_vector_sha256=pin, masked_production_coordinates_reconstructed=len(pivots),
+                      nonzero_masked_values=sum(int(original[i])!=0 for i in pivots))
+    return result
 
 
 if __name__ == "__main__":

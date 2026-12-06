@@ -22,6 +22,8 @@ $$
 
 The fixed-$y$ homogeneous dimension is $49328-32144=17184$. [Target and rank witnesses](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_j30_classical_ranks/bmn_return/README.md)
 
+On second targets 12, 28 and 29 the joint classical rank is 1575 in 1602 dimensions. All 27 independent conditions on the incident first coefficients are explicit. [Rational quantum image and native verification](JOINT_QUOTIENT.md)
+
 ## Every first correction extends
 
 For any difference $h$ of first corrections, $Q_0h=0$. Nilpotency gives $Q_0Q_1h=-Q_1Q_0h=0$. The Cartan-image theorem gives $\rho_C([Q_1h])=0$, hence $[Q_1h]=c[T_0]$ for a rational coefficient $c$. On classical cohomology each of the four reverse Taylor operations anticommutes with the induced first differential $d_1$. The composition contains two lowerings in each dotted direction. It kills $[h]$ of dotted degrees $(1,1)$, while it takes $[T_0]$ to $240$ times the nonzero nine-letter zero-dotted-degree product. Applying the composition gives $c=0$. Therefore $Q_1h$ is a classical boundary for every $h$. [Cartan-image theorem](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md) · [Reverse Ward identities](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_j30_classical_ranks/bmn_return/README.md#the-nine-letter-target-survives-every-perturbative-page)

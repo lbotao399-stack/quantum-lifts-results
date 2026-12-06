@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-05 — Exact simultaneous second-target conditions
+
+The three-profile classical and coupled SU3 ranks are 1575 and 1602. Twenty-five conditions act in individual target profiles and two test the shared image. Independent substitution into the production maps recovers the order-27 quantum minor and the cancellation on the complete first-correction space at prime 1000033. [Exact covectors and native replay](../algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md)
+
 ## 2026-12-05 — The complete original SU3 first-correction chart
 
 Two native eliminations recover 33 of 50 production stages. The complete first-order rank is 18003 at prime 1000033. The next 20 targets increase it to 25811. Direct substitution gives 179812 zero residuals on four vectors in 195 original action blocks. L-C05 remains partial. [Native equations and replay](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)

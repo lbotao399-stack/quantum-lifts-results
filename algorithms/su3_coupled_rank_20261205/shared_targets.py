@@ -35,8 +35,8 @@ def relations(folder, result):
     digest = sha256()
     seen = set(result["pivot_variables"])
     rank = result["rational_rank"]
-    if result["classical_only"] or len(seen) != len(result["pivot_variables"]) or len(seen) != rank:
-        raise ValueError("Expected a complete local map and distinct native pivots")
+    if len(seen) != len(result["pivot_variables"]) or len(seen) != rank:
+        raise ValueError("Expected distinct native pivots")
     for path in sorted(folder.glob("[0-9]*.json.gz"), key=order):
         raw = gzip.decompress(path.read_bytes())
         block = json.loads(raw)
@@ -129,14 +129,19 @@ def check_image(batches, nums, cols, rhs):
         check([row for _,row in rows])
 
 
-def build(folders, output):
+def build(folders, output, classical_only=False):
     charts = [(folder, read(folder / "result.json")) for folder in folders]
     keys = [(chart["order"], chart["target"]) for _,chart in charts]
     if not keys or len(set(keys)) != len(keys):
         raise ValueError("Supply distinct original target equations")
+    if any(c["classical_only"] != classical_only or (classical_only and c["order"] != 2)
+           for _,c in charts):
+        raise ValueError("Classical-only and coupled charts require separate solves")
     membership = Counter()
     for folder, chart in charts:
         membership.update(i for i,_,_ in units(folder, chart))
+    if classical_only and any(i < 28311 for i in membership):
+        raise ValueError("The classical second map contains a first-correction variable")
     direct, rhs, local = [], [], []
     for folder, chart in charts:
         pivots = chart["pivot_variables"]
@@ -168,6 +173,8 @@ def build(folders, output):
               "joint_rational_rank":len(pivots), "active_free_variables":len(membership)-len(pivots),
               "native_free_variables":77639-len(pivots), "stored_interface_entries":len(cols)**2,
               "chart_bytes":path.stat().st_size, "chart_sha256":sha256(path.read_bytes()).hexdigest()}
+    if classical_only:
+        report.update(classical_only=True, native_free_variables=49328-len(pivots))
     write(output / "result.json", report)
     return report
 
@@ -238,11 +245,13 @@ def solve_interface(packet, rhs, modulus):
 
 def recover(folders, output, free, prime=None):
     path = output / "chart.json.gz"
-    if sha256(path.read_bytes()).hexdigest() != read(output / "result.json")["chart_sha256"]:
+    report = read(output / "result.json")
+    if sha256(path.read_bytes()).hexdigest() != report["chart_sha256"]:
         raise ValueError("Joined chart and receipt differ")
     packet = read(path)
     pivots = set(packet["pivots"])
-    if pivots & free.keys() or any(not 0 <= i < 77639 for i in free):
+    first = 28311 if report.get("classical_only") else 0
+    if pivots & free.keys() or any(not first <= i < 77639 for i in free):
         raise ValueError("Prescribe only original, nonpivot variable indices")
     values = dict(free)
     if prime is not None:
@@ -281,14 +290,16 @@ if __name__ == "__main__":
     parser.add_argument("--charts", nargs="+", required=True, type=Path)
     parser.add_argument("--folder", type=Path, required=True)
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("build")
+    build_cmd = commands.add_parser("build")
+    build_cmd.add_argument("--classical-only", action="store_true",
+                           help="Use only the second correction in all supplied equations")
     run = commands.add_parser("solve")
     run.add_argument("--free", type=Path, required=True, help="JSON object of original free indices and rational strings")
     run.add_argument("--modulus", type=int, help="A positive power of 1000033 for a modular solve")
     run.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     if args.command == "build":
-        print(json.dumps(build(args.charts, args.folder), indent=2))
+        print(json.dumps(build(args.charts, args.folder, args.classical_only), indent=2))
     else:
         free = {int(i):Fraction(x) for i, x in read(args.free).items()}
         vector = recover(args.charts, args.folder, free, args.modulus)
