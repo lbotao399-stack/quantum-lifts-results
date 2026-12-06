@@ -326,6 +326,36 @@ At level 30 and spin labels $2J=1,7$, the native classes of both groups are span
 
 At $2J=7$ the four nonzero highest weights are $(8,4,3),(7,5,3),(7,4,4),(6,5,4)$. In the recorded product bases the coefficient is $1$ on each. Their flavour dimensions sum to $35+27+10+8=80$. At $2J=1$ the coefficient comparison constructs a preimage of every exceptional highest-weight class and gives integer vectors spanning the rational kernel. A second calculation evaluates all 556 spin-one and four spin-seven source vectors on twelve integer Cartan assignments with six independent exterior generators. The target evaluations have full column-space dimension, and each recorded kernel vector evaluates to zero. [Rational matrices, preimages and kernels](data/native-specialization-1-7.json) · [Independent integer evaluation](review_native_specialization.py)
 
+## Quadratic scalar multiplication into symplectic level 30
+
+Let $u_2=2\operatorname{Tr}(X^2)$ be the native quadratic generator of the first scalar $X$. Multiplication by $u_2$ raises the level by four and preserves the spin label $2J$. The source calculation on the seven derivative-free letters gives the following rational ranks. Each row includes every flavour weight of the indicated level.
+
+| Source level | Nonempty highest-weight and spin blocks | Multiplier to level 30 | Rank at $2J=1$ | Rank at $2J=3$ | Rank at $2J=5$ | Total rank |
+|---:|---:|---|---:|---:|---:|---:|
+| 18 | 45 | $u_2^3$ | 2301 | 352 | 0 | 2653 |
+| 22 | 75 | $u_2^2$ | 8679 | 3255 | 48 | 11982 |
+| 26 | 115 | $u_2$ | 27138 | 19662 | 840 | 47640 |
+
+At each source weight, the outgoing boundary rank, incoming boundary rank and number of independent Cartan products add to the cochain dimension. For example, at level 26 and highest weight $(5,4,4)$, spin five has $1580-1174-401=5$ classes. The adjacent determinants are $243$ and $235$ modulo $251$. Direct multiplication of the six diagonal trace entries verifies a nonzero Cartan minor for every highest-weight multiplicity space. Equivariance of Cartan restriction under flavour then gives injectivity on every source. [Level 18](data/sp3-level18-native.zip) · [Level 22](data/sp3-level22-native.zip) · [Level 26](data/sp3-level26-native.zip)
+
+For the three positive symplectic diagonal entries $x_1,x_2,x_3$ of $X$, the negative partners give
+
+$$
+u_2\big|_{\mathrm{Cartan}}=4(x_1^2+x_2^2+x_3^2).
+$$
+
+The Cartan algebra is free over the polynomial ring in the even coordinates, with a basis of exterior monomials in the odd coordinates. Multiplication by this nonzero polynomial is injective on each coefficient. Since a boundary restricts to zero, any native source class whose product is a boundary already restricts to zero and hence vanishes. All three maps in the table have zero kernel. At $(5,4,4)$ the order-five coefficient determinant changes from $81399$ to $4^5\cdot81399=352327\pmod{1000003}$ after multiplication by $u_2$. [Source and image minors](data/sp3-scalar-images.json) · [Independent diagonal expansion](scalar_product_images.py)
+
+The three images are nested because their multipliers are successive powers of the same closed trace. Inside the $169079$-dimensional Cartan image of level-30 proper products, the successive quotient dimensions are
+
+$$
+11982-2653=9329,\qquad
+47640-11982=35658,\qquad
+169079-47640=121439 .
+$$
+
+The last quotient has dimensions $46451,66377,8531,80$ at $2J=1,3,5,7$. The certificate also gives the dimensions at each ordinary flavour weight after the shift by the first scalar. [Level-30 product character](data/product-index.json) · [Weight-by-weight inclusions](data/sp3-scalar-images.json)
+
 ## Reproduction
 
 Use the production checkout and prime-251 library from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). The first command reconstructs the charge column, all native minors and the product certificates. The second computes the integral relation from the regenerated products.
@@ -348,6 +378,13 @@ python -B restriction_spectrum.py --repository "$production" --group Sp3 --spin 
 python -B restriction_spectrum.py --repository "$production" --group Sp3 --spin 1 --verify data/restriction-Sp3-1.json
 python -B native_product_specialization.py --repository "$production" --verify data/native-specialization-1-7.json
 python -B review_native_specialization.py --repository "$production" data/native-specialization-1-7.json
+for j in 18 22 26
+do
+    python -B lower_level_columns.py --repository "$production" --libraries "$scratch/lib" \
+        --level "$j" --verify "data/sp3-level${j}-native.zip"
+done
+python -B scalar_product_images.py --repository "$production" --verify data/sp3-scalar-images.json \
+    data/sp3-level18-native.zip data/sp3-level22-native.zip data/sp3-level26-native.zip
 python -B replay_column.py --repository "$production" --libraries "$scratch/lib" \
     --archive data/column-G2-9-3-3.zip --scratch "$scratch/933"
 python -B cartan_kernel.py --repository "$production" --products "$scratch/933/products-at-3.json" \

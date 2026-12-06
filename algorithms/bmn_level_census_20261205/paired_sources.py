@@ -86,7 +86,7 @@ def source_layouts(weight, spin):
     pool = []
     for fermions in range(spin % 2, spin+1, 2):
         strengths = (spin-fermions)//2
-        scalars = 15-spin-fermions-strengths
+        scalars = sum(weight)-spin-fermions-strengths
         if scalars >= 0 and tensor(weight, scalars, fermions, strengths) is not None:
             pool.extend((fermions, layout) for layout in layouts(scalars, fermions, strengths))
     return pool
@@ -171,7 +171,7 @@ def discover(group, column, spin, target, limit, batch, classes, libraries):
 
 def discover_bordered(group, column, spin, target, limit, batch, classes, libraries, prior=None,
                       extra_columns=48, stop_rank=None, cache_bytes=0, cache_directory=None, checkpoint=None,
-                      screen_layouts=False, adapt_layouts=False):
+                      screen_layouts=False, adapt_layouts=False, evaluation_width=None):
     from bordered_minor import BorderedMinor
 
     weight = tuple(column["weight"])
@@ -182,7 +182,9 @@ def discover_bordered(group, column, spin, target, limit, batch, classes, librar
     if not 0 <= stop_rank <= target:
         raise ValueError("The sampling goal must lie inside the proven rank bound")
     dimensions = [{int(k): v for k, v in b["by_fermions"].items()} for b in column["blocks"]]
-    width = target + extra_columns
+    width = target + extra_columns if evaluation_width is None else evaluation_width
+    if width < max(1, stop_rank):
+        raise ValueError("The evaluation frame must accommodate the requested sampling rank")
     frame = probes(dimensions[spin-1], dimensions[spin], width, 2180731)
     minor = BorderedMinor(width, 251)
     witnesses = []
@@ -198,7 +200,7 @@ def discover_bordered(group, column, spin, target, limit, batch, classes, librar
         cache = CachedImages(group, width, frame, classes, libraries, cache_bytes, cache_directory)
 
     def snapshot():
-        record = dict(group=group, level=30, highest_weight=list(weight), spin=spin, prime=251, width=width,
+        record = dict(group=group, level=2*sum(weight), highest_weight=list(weight), spin=spin, prime=251, width=width,
                       probes=frame, construction="paired_flavour_slots", witnesses=list(witnesses),
                       evaluation_columns=list(minor.pivots), determinant=minor.determinant,
                       rank_lower=len(witnesses), examined=examined, evaluation_sha256=result_hash.hexdigest())
@@ -271,56 +273,37 @@ def discover_bordered(group, column, spin, target, limit, batch, classes, librar
 
 def reviewed_frame(repository, libraries, packet):
     from compressed_images import setup
+    from literal_boundary import evaluate_boundary
     from modular_minors import determinant
-    from singlet_contractions import check_invariance
 
     classes = setup(repository)
-    from fortuity.bmn.words import Q_expr, Q_multi, charges_of_content, content
-    from protected import graph_expr
 
     group, weight, spin = packet["group"], tuple(packet["highest_weight"]), packet["spin"]
-    if ((packet["level"], packet["prime"], packet["construction"]) != (30, 251, "paired_flavour_slots")
-            or group not in ("Sp3","G2") or not 1 <= spin <= 9 or len(weight) != 3 or sum(weight) != 15
+    if ((packet["level"], packet["prime"], packet["construction"]) != (2*sum(weight), 251, "paired_flavour_slots")
+            or group not in ("Sp3","G2") or not 1 <= spin <= 2*sum(weight)//3 or len(weight) != 3
             or min(weight) < 0 or tuple(sorted(weight, reverse=True)) != weight):
         raise ValueError("Unexpected source, spin or prime")
-    @lru_cache(maxsize=32768)
-    def word_image(word):
-        variation = Q_multi(word)
-        if Q_expr(variation):
-            raise ArithmeticError("The second integral variation of a trace monomial is nonzero")
-        return (charges_of_content(content(word)),
-                tuple((w, value) for (_, w), value in graph_expr(variation).items()))
-
-    rows = []
-    for i, (raw, assignment) in enumerate(packet["witnesses"]):
-        layout = tuple(map(tuple, raw))
-        source = expression(weight, layout, assignment)
-        if not source:
-            raise ArithmeticError("The reconstructed integral source is zero")
-        check_invariance(source, singlet=weight == (5, 5, 5))
-        image = Counter()
-        for word, coefficient in source.items():
-            charge, terms = word_image(word)
-            if charge != (spin, *weight):
-                raise ArithmeticError("The reconstructed integral source has the wrong charge")
-            for w, v in terms:
-                image[w] += coefficient*v
-        rows.append((i, sum(trace.count(1) for trace in layout), {w: c for w, c in image.items() if c}))
-    word_image.cache_clear()
-    joint, total, controls = evaluate(group, 251, packet["width"], rows, packet["probes"],
-                                      classes, libraries, symbolic=True)
-    if sha256(joint.astype("<u2", copy=False).tobytes()).hexdigest() != packet["evaluation_sha256"]:
+    count = len(packet["witnesses"])
+    joint, total, controls = evaluate_boundary(weight, spin, packet, classes, libraries)
+    digest = sha256()
+    for begin in range(0, count, 128):
+        digest.update(joint[begin:begin+128].astype("<u2", copy=False).tobytes())
+    if digest.hexdigest() != packet["evaluation_sha256"]:
         raise ArithmeticError("Literal and native image coordinates differ")
     columns = packet["evaluation_columns"]
-    if (len(rows) != len(columns) or len(set(columns)) != len(columns)
+    if (count != len(columns) or len(set(columns)) != len(columns)
             or any(i < 0 or i >= packet["width"] for i in columns)):
         raise ArithmeticError("Invalid column labels in the native minor")
-    det = determinant(joint[:, columns], 251)
-    if not det or det != packet["determinant"] or len(rows) != packet["rank_lower"]:
+    if count >= 1024:
+        from prime251_elimination import factor
+        det = factor(joint, columns=columns)[0]
+    else:
+        det = determinant(joint[:, columns], 251)
+    if not det or det != packet["determinant"] or count != packet["rank_lower"]:
         raise ArithmeticError("The image minor differs")
     receipt = dict(group=group, highest_weight=list(weight), spin=spin, prime=251, determinant=det,
-                   outgoing_lower=len(rows), nilpotence_checks=len(rows),
-                   root_equations=(4 if weight == (5, 5, 5) else 2)*len(rows),
+                   outgoing_lower=count, nilpotence_checks=count,
+                   root_equations=(4 if len(set(weight)) == 1 else 2)*count,
                    joint_coordinates=joint.size, literal_trace_values=total, numpy_controls=controls)
     return receipt, joint
 

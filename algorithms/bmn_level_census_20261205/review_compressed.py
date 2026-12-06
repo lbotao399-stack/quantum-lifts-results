@@ -15,7 +15,7 @@ from review_three import dimensions, products
 from three_flavour_products import proper_products
 
 
-def literal_trace_evaluator(frame,group,libraries,*,narrow=None):
+def literal_trace_evaluator(frame,group,libraries,*,narrow=None,packed=False):
     library, coefficient = frame_library(libraries, group, frame.p, narrow)
     symbol=library.trace_frame_evaluate_i32 if coefficient == np.int32 else library.trace_frame_evaluate
     def array(dtype):
@@ -29,7 +29,7 @@ def literal_trace_evaluator(frame,group,libraries,*,narrow=None):
     matrices=np.concatenate(raw)
     matrices=np.ascontiguousarray(matrices % frame.p if coefficient == np.int32 else matrices,dtype=coefficient)
     def evaluate(words):
-        encoded=[b"".join(bytes(l+1 for l in tr)+bytes(1) for tr in w) for w in words]
+        encoded = words if packed else [b"".join(bytes(l+1 for l in tr)+bytes(1) for tr in w) for w in words]
         starts=np.asarray([0,*np.cumsum([len(v) for v in encoded])],dtype=np.uint64)
         data=np.frombuffer(b"".join(encoded),dtype=np.uint8)
         values=np.empty((len(words),frame.ncols),dtype=coefficient)

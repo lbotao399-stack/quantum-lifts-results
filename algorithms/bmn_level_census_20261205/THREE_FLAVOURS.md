@@ -130,6 +130,16 @@ $$
 
 The classical cohomology and both its fortuitous and proper-product quotients vanish in this block. [Outgoing boundary](data/first-spin-Sp3-6-6-3.zip) · [Incoming boundary](data/middle-Sp3-6-6-3.zip)
 
+### The symplectic fifth-spin block at (8,4,3)
+
+At flavour highest weight $(8,4,3)$ and spin label $2J=5$, the independent outgoing and incoming minors have determinants $210$ and $96$ modulo $251$. The $46$ closed proper products have Cartan coefficient determinant $166962$ modulo $1000003$. The lower and upper bounds coincide over the rationals,
+
+$$
+46=16238-12789-3403 .
+$$
+
+Every class in this block is a proper product, and its Cartan restriction has zero kernel. [Adjacent native ranks and Cartan products](data/highest-Sp3-8-4-3.zip) · [Native product witnesses](data/native-products-Sp3-8-4-3.json)
+
 ## Calculation
 
 For ordinary weight $(x,y,z)$, an irreducible polynomial flavour representation of highest weight $(a,b,c)$ contributes once for each integer $p$ satisfying

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Quadratic scalar multiplication into symplectic level 30
+
+The complete derivative-free source levels 18, 22 and 26 have dimensions $2653,11982,47640$. Multiplication by the indicated powers of the native quadratic trace is injective at all three levels. At level 30 the spin-five cohomology at $(8,4,3)$ has dimension $46$ and is spanned by proper products. The two-family census covers 326 of 341 nonempty blocks. [Scalar multiplication](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#quadratic-scalar-multiplication-into-symplectic-level-30) · [Spin-five ranks](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-fifth-spin-block-at-843)
+
 ## 2026-12-06 — Symplectic spin two at flavour weight (6,6,3)
 
 The adjacent native boundary ranks exhaust all $6382+15453=21835$ cochains. The level-30 census covers 155 of 171 symplectic blocks and all 170 exceptional blocks. [Boundary minors](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-second-spin-block-at-663)

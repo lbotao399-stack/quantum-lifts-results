@@ -8,6 +8,53 @@ from flint import nmod_mat
 import numpy as np
 
 from prime251_elimination import factor
+from bordered_minor import product
+
+
+def check_centered_products():
+    rng = np.random.default_rng(2511024)
+    cases = 0
+    for inner in (1023, 1024, 1025, 33011):
+        width = 1024**2 // inner + 1
+        left = rng.integers(251, size=(9, inner), dtype=np.uint8)
+        right = rng.integers(251, size=(width, inner), dtype=np.uint8).T
+        left[0] = 125
+        left[1] = 126
+        right[:, 0] = 125
+        right[:, 1] = 126
+        exact = left.astype(np.int64) @ right.astype(np.int64)
+        offsets = rng.integers(251, size=exact.shape, dtype=np.uint16)
+        for rhs in (None, offsets):
+            expected = (exact if rhs is None else rhs - exact) % 251
+            if not np.array_equal(product(left, right, 251, rhs), expected):
+                raise ArithmeticError("Centered products differ from integer dot products")
+            cases += 1
+    return cases
+
+
+def check_product_quotients():
+    """Both boundary solves must reproduce the determinant of the full appended minor."""
+    rng = np.random.default_rng(404251)
+    cases = 0
+    for rows in (1, 7, 67, 131):
+        columns = rng.permutation(rows+13)
+        base, extra = columns[:rows], columns[rows:]
+        boundary = rng.integers(251, size=(rows, len(columns)), dtype=np.uint8)
+        products = rng.integers(251, size=(len(extra), len(columns)), dtype=np.uint8)
+        # Row swaps force a new pivot panel, even in the smallest nonsingular example.
+        boundary[:, base] = np.eye(rows, dtype=np.uint8)[::-1]
+        big = np.vstack((boundary,products))[:, columns]
+        expected = int(nmod_mat(big.tolist(),251).det())
+        for transpose in (False, True):
+            rhs = products[:,base].T if transpose else boundary[:,extra]
+            det, solution = factor(boundary, rhs, block_size=5, tile_height=11, columns=base,
+                                   transpose=transpose)
+            left, right = (solution.T, boundary[:,extra]) if transpose else (products[:,base], solution)
+            schur = product(left, right, 251, products[:,extra])
+            if det * int(nmod_mat(schur.tolist(),251).det()) % 251 != expected:
+                raise ArithmeticError("The full product determinant differs from its Schur complement")
+            cases += 1
+    return cases
 
 
 def check_small():
@@ -69,5 +116,7 @@ if __name__ == "__main__":
     parser.add_argument("--frame", type=Path)
     args = parser.parse_args()
     print("FLINT controls", check_small(), flush=True)
+    print("Centered integer products", check_centered_products(), flush=True)
+    print("Appended product determinants", check_product_quotients(), flush=True)
     if args.frame:
         print(json.dumps(check_frame(args.frame)), flush=True)

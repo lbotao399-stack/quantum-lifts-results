@@ -3,20 +3,38 @@ import numpy as np
 from flint import nmod_mat
 
 
-def factor(matrix, rhs=None, block_size=128, tile_height=192):
+def factor(matrix, rhs=None, block_size=128, tile_height=192, *, columns=None, transpose=False):
     prime = 251
-    if matrix.ndim != 2 or matrix.shape[0] != matrix.shape[1] or not 1 <= block_size <= 256:
+    if matrix.ndim != 2 or not 1 <= block_size <= 256:
         raise ValueError("A square residue matrix and a block size in 1..256 are required")
     if tile_height < 1 or block_size*(prime-1)**2 >= 2**24:
         raise ValueError("An exact binary32 dot product is required")
     size = matrix.shape[0]
+    if columns is None:
+        if matrix.shape[1] != size:
+            raise ValueError("A square residue matrix is required")
+    else:
+        columns = np.asarray(columns)
+        if (columns.shape != (size,) or columns.size and (
+                not np.issubdtype(columns.dtype,np.integer) or columns.min() < 0
+                or columns.max() >= matrix.shape[1] or len(np.unique(columns)) != size)):
+            raise ValueError("Invalid columns for the selected square minor")
+        columns = columns.astype(np.intp, copy=False)
     arrays = [matrix] if rhs is None else [matrix, rhs]
     for a in arrays:
         if (a.ndim != 2 or a.shape[0] != size or not np.issubdtype(a.dtype,np.integer)
                 or (a.size and (a.min() < 0 or a.max() >= prime))):
             raise ValueError("Every input must consist of reduced prime-251 residues")
-    work = np.empty((size,sum(a.shape[1] for a in arrays)),dtype=np.uint8)
-    work[:,:size] = matrix
+    work = np.empty((size,size + (0 if rhs is None else rhs.shape[1])),dtype=np.uint8)
+    if columns is None:
+        work[:,:size] = matrix.T if transpose else matrix
+    else:
+        for first in range(0,size,tile_height):
+            last = min(first+tile_height,size)
+            if transpose:
+                work[first:last,:size] = matrix[:,columns[first:last]].T
+            else:
+                work[first:last,:size] = np.take(matrix[first:last],columns,axis=1)
     if rhs is not None:
         work[:,size:] = rhs
     det = 1
