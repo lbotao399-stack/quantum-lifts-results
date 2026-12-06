@@ -3,6 +3,7 @@ import argparse
 from collections import Counter
 import json
 from pathlib import Path
+from zipfile import ZipFile
 
 from flint import fmpz_mat, nmod_mat
 
@@ -71,4 +72,13 @@ if __name__ == "__main__":
     p.add_argument("records", nargs="+", type=Path)
     a = p.parse_args()
     for path in a.records:
-        print(json.dumps(review(a.repository.resolve(), json.loads(path.read_bytes()))), flush=True)
+        if path.suffix == ".zip":
+            from middle_spins import read
+            with ZipFile(path) as archive:
+                scope, _, record = read(archive)
+            if (record is None or "incoming_rank" not in record or record["spin"] != 3
+                    or scope["group"] != record["group"] or scope["weight"] != record["weight"]):
+                raise ValueError("The middle-spin archive must contain a matching native product record")
+        else:
+            record = json.loads(path.read_bytes())
+        print(json.dumps(review(a.repository.resolve(), record)), flush=True)

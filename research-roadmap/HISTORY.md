@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Three complete level-30 flavour columns
+
+Spin-three cohomology at $G_2$ weight $(8,4,3)$ and $Sp(3)$ weights $(9,3,3),(9,4,2)$ has dimensions $5,79,162$. Proper products attain all three. Colour Cartan restriction has nullities $2,1,0$ on their highest-weight spaces. The adjacent even spins vanish in each column. [Rank calculations and native certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#three-complete-columns-at-spins-two-through-four)
+
 ## 2026-12-06 — Two complete exceptional columns and the level-22 product map
 
 The full level-30 exceptional columns at $(6,6,3)$ and $(7,6,2)$ contain respectively $(2,9)$ and $(7,5)$ proper-product highest vectors at spins three and five. The quadratic-trace minor maps the four spin-three source copies at $(4,4,3)$ onto both target copies at $(6,6,3)$. On the full target isotypic component its scalar orbit has rank twenty and rank ten on the source Cartan kernel. Three additional middle-spin vanishing blocks and 29 proper products at symplectic $(9,4,2)$ are certified. [Complete columns](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-exceptional-columns-at-663-and-762) · [Level-22 multiplication](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#multiplication-onto-the-two-spin-three-classes-at-663)

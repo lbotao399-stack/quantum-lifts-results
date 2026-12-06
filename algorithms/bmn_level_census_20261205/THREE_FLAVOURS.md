@@ -141,6 +141,22 @@ $$
 
 Their spin-three determinants are $214,119,17$ modulo $251$. At symplectic weight $(9,4,2)$ the spin-one multiplicity is $7675-1225-6421=29$. The $29$ proper products have Cartan coefficient determinant $258911$ modulo $1000003$. [Exceptional $(7,4,4)$](data/middle-G2-7-4-4.zip) · [Exceptional $(8,4,3)$](data/middle-G2-8-4-3.zip) · [Symplectic $(9,3,3)$](data/middle-Sp3-9-3-3.zip) · [Symplectic $(9,4,2)$](data/first-spin-Sp3-9-4-2.zip)
 
+### Three complete columns at spins two through four
+
+The following differences subtract the two adjacent native differential ranks from the cochain dimension at the indicated flavour highest weight. The last column gives the rank of the spin-three classes after restriction to the colour Cartan.
+
+| Group and highest weight | $2J=2$ | $2J=3$ | $2J=4$ | Cartan rank at $2J=3$ |
+|---|---:|---:|---:|---:|
+| $G_2$, $(8,4,3)$ | $7139-2070-5069=0$ | $11489-5069-6415=5$ | $10615-6415-4200=0$ | $3$ |
+| $Sp(3)$, $(9,3,3)$ | $10123-3739-6384=0$ | $12533-6384-6070=79$ | $8733-6070-2663=0$ | $78$ |
+| $Sp(3)$, $(9,4,2)$ | $17452-6421-11031=0$ | $20055-11031-8862=162$ | $12209-8862-3347=0$ | $162$ |
+
+Appending the five exceptional cycles to the $6415$ incoming boundaries gives determinant $58$ modulo $251$. Appending the $79$ symplectic cycles to the $6070$ incoming boundaries gives determinant $83$ modulo $251$. At $(9,4,2)$ the $162$ integral products already have Cartan coefficient determinant $572312$ modulo $1000003$. These lower bounds attain the three cohomology dimensions. Including the previously resolved spins, the complete exceptional column has multiplicities $5,13,1$ at spins $3,5,7$. The two symplectic columns have multiplicities $12,79,20$ and $29,162,20$ at spins $1,3,5$. [Exceptional archive](data/middle-G2-8-4-3.zip) · [Symplectic $(9,3,3)$](data/middle-Sp3-9-3-3.zip) · [Symplectic $(9,4,2)$](data/middle-Sp3-9-4-2.zip)
+
+On the five exceptional products the full integral restriction matrix has $434$ monomial columns and rank three. Its two independent relations give noncommuting replacement determinants $20$ and $97$ modulo $251$. On the $79$ symplectic products the restriction matrix has $7626$ monomial columns and rank $78$. Its relation gives replacement determinant $67$ modulo $251$. Including flavour multiplicities, these spin-three restriction kernels contribute $2(5\cdot2\cdot7/2)=70$ exceptional classes and $1(7\cdot1\cdot8/2)=28$ symplectic classes. [Integral relations and factorwise rank check](review_product_restriction.py)
+
+At symplectic highest weight $(7,6,2)$ the spin-one dimension is $8516-1271-7232=13$. The spin-two boundary and the thirteen Cartan products have determinants $101$ modulo $251$ and $661076$ modulo $1000003$, respectively. [Boundary and product certificates](data/first-spin-Sp3-7-6-2.zip)
+
 ## Exceptional spin-one highest weights
 
 At $2J=1$ the outgoing rank at each flavour highest weight equals its full scalar cochain dimension, by [scalar vanishing](BALANCED.md#explicit-scalar-primitives). The following incoming minors use $2J=2$ sources. The last column gives the determinant modulo 251.
@@ -199,6 +215,8 @@ python -B highest_column.py --repository "$production" --libraries "$scratch/lib
     --archive data/highest-Sp3-7-7-1.zip
 python -B middle_spins.py --repository "$production" --libraries "$scratch/lib" \
     data/middle-G2-6-6-3.zip
+python -B review_product_restriction.py --repository "$production" \
+    data/middle-G2-8-4-3.zip data/middle-Sp3-9-3-3.zip
 python -B first_spin.py --repository "$production" --libraries "$scratch/lib" \
     replay data/first-spin-G2-7-4-4.zip
 python -B first_spin_restriction.py --repository "$production" --out "$scratch/first-spin-restriction.json"
