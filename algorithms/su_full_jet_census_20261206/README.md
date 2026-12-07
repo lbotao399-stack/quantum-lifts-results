@@ -2183,3 +2183,48 @@ for n in 3 4; do
     --packet "$packet.json" --verify "$packet-review.json"
 done
 ~~~
+
+## Six higher-degree Taylor multiplicities
+
+At the three-colour rotation weight $(4,0,4,4,0)$ the length-eight cochain space has dimension $6559$. The incoming and outgoing classical differential minors give $6559-3004-3491=64$ as an upper bound on the cohomology. On subtracting the known Taylor summands at every length, only the diagram $(6,2,2,2)$ remains, with multiplicity one in this rotation. Its upper bounds at lengths six through nine are $(10,15,24,4)$ and vanish elsewhere. The two conjugation-resolved Euler characters give $15+4=19$ and $10+24=34$ as lower bounds on the respective totals. Equality fixes each length over the rationals. Independent frames at the second prime give the same adjacent ranks. [Native minors](data/su3-degree12-edge-40440.zip) · [Independent character calculation](data/su3-next-rotation-lengths-review.json)
+
+| Group | Dotted-first rotation weight | Taylor diagram | Odd lengths | Even lengths |
+|---|---|---|---:|---:|
+| $SU(3)$ | $(3,1,9,0,0)$ | $(4,2,1,1,1,1,1,1,1)$ | 30 | 34 |
+| $SU(3)$ | $(2,0,8,3,0)$ | $(4,2,2,1,1,1,1,1)$ | 38 | 38 |
+| $SU(3)$ | $(5,1,6,0,0)$ | $(6,2,1,1,1,1)$ | 57 | 49 |
+| $SU(3)$ | $(4,0,4,4,0)$ | $(6,2,2,2)$ | 19 | 34 |
+| $SU(4)$ | $(3,1,8,0,0)$ | $(4,2,1,1,1,1,1,1)$ | 77 | 80 |
+| $SU(4)$ | $(2,0,5,5,0)$ | $(4,2,2,2,2)$ | 38 | 39 |
+
+An ordinary charge has a certified classical dimension when every Taylor summand contributing to its character has certified multiplicity. Expanding the six diagrams settles $48+90+60+24=222$ additional three-colour charges at levels 27 through 30 and $12+27+24+9=72$ four-colour charges at levels 25 through 28. Of the newly classified three-colour charges, twelve at level 29 and nine at level 30 meet a possible higher differential. The table includes the unit once in each window. [Three-colour charges](data/su3-next-rotation-charges.json) · [Four-colour charges](data/su4-next-rotation-charges.json)
+
+| Group and level cutoff | Classical charges / all | Classical dimension on those charges | Charges with exact final dimension | Final dimension on those charges |
+|---|---:|---:|---:|---:|
+| $SU(3)$, 30 | 5714 / 7364 | 3927319 | 5693 | 3894952 |
+| $SU(4)$, 28 | 4103 / 5543 | 2963462 | 4103 | 2963462 |
+
+To reproduce the multiplicities and both charge tables from the native archives, use the pinned derivative-free inputs above. The first and second primes are $1000003$ and $1000033$.
+
+~~~sh
+for n in 3 4; do
+  case "$n" in
+    3) census=data/su3-level26-nine-edges.json
+       set -- --edge data/su3-degree13-edge-31900.zip --edge data/su3-degree13-edge-20830.zip \
+         --edge data/su3-degree12-edge-51600.zip --edge data/su3-degree12-edge-40440.zip ;;
+    4) census=data/su4-level24-ten-edges.json
+       set -- --edge data/su4-degree12-edge-31800.zip --edge data/su4-degree12-edge-20550.zip ;;
+  esac
+  source="$scratch/su$n-bmn.json"
+  lengths="data/su$n-next-rotation-lengths"
+  charges="data/su$n-next-rotation-charges"
+  python -B rotation_length_extension.py --repository "$production" --source "$source" --census "$census" \
+    --colours "$n" "$@" --verify "$lengths.json"
+  python -B review_rotation_length_extension.py --repository "$production" --source "$source" --census "$census" \
+    --packet "$lengths.json" --verify "$lengths-review.json"
+  python -B exact_window_charges.py --repository "$production" --source "$source" --census "$census" \
+    --colours "$n" --indices "data/su$n-taylor-page-indices.json" --extension "$lengths.json" --verify "$charges.json"
+  python -B review_exact_window_charges.py --repository "$production" --source "$source" --census "$census" \
+    --packet "$charges.json" --extension "$lengths.json" --verify "$charges-review.json"
+done
+~~~

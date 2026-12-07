@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+Six Taylor multiplicities determine the classical dimensions of 222 additional three-colour and 72 four-colour charges. The exact final-page counts now cover 5693 of 7364 charges through level 30 at three colours and 4103 of 5543 through level 28 at four colours. [Charge tables, minors and proofs](algorithms/su_full_jet_census_20261206/README.md#six-higher-degree-taylor-multiplicities)
+
 At $SU(3)$ level 26 the proper products span $910656$ of $910905$ classes. Both dotted translations add $231$ dimensions, leaving $18$. Across the 5491 classified positive three-colour charges, 84 of the 329 fortuitous dimensions are dotted translations modulo stable classes and products. The joint quotient has dimension $245$. The same quotient vanishes in all 4030 classified four-colour charges. [Product bases, the diagonal kernel and the translation quotient](algorithms/su_full_jet_census_20261206/README.md#the-complete-three-colour-level-26-product-space)
 
 Four full Taylor charges are spanned by proper products, with ranks $752,2275$ at three colours and $414,1385$ at four. Their seven new diagram multiplicities extend the joint stable-colour and product classification to 5452 and 4021 positive charges. [Native products and independent determinants](algorithms/su_full_jet_census_20261206/README.md#proper-products-on-four-mixed-taylor-charges)

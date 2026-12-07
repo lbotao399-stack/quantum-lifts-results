@@ -12,7 +12,7 @@ from review_rotation_page_indices import highest_columns as decompose, native_co
 from schur_characters import branching, partitions, transpose
 
 
-def known_lengths(data, n, source, census):
+def known_lengths(data, n, source, census, extension=None):
     first = {3:12, 4:11}[n]
     lengths = {}
     pins = {}
@@ -72,13 +72,28 @@ def known_lengths(data, n, source, census):
                 raise ArithmeticError("A second measurement gives different multiplicities")
         pure = load("su4-pure-all-lengths.json")
         put(tuple(pure["diagram"]),[0]+[r["dimension"]-r["incoming"]-r["outgoing"] for r in pure["by_length"]])
+    if extension is not None:
+        extra = read(extension)
+        receipt = extension.with_stem(extension.stem+"-review")
+        edge_names = {row["edge"] for row in extra["diagrams"]}
+        expected = {**pins, **{k:digest(data/k) for k in edge_names if Path(k).name == k}}
+        if (extra["colours"] != n or extra["derivative_free_blob"] != SOURCE_BLOBS[n]
+                or len(edge_names) != len(extra["diagrams"]) or not edge_names <= expected.keys()
+                or extra["input_sha256"] != expected or read(receipt)["packet_sha256"] != digest(extension)):
+            raise ValueError("The additional rotation ranks lack a matching independent check")
+        for row in extra["diagrams"]:
+            shape = tuple(row["diagram"])
+            if shape in lengths:
+                raise ValueError("A polarized diagram has already been classified")
+            put(shape,row["by_length"])
+        pins.update({p.name:digest(p) for p in (extension,receipt)})
     return lengths,pins
 
 
-def calculate(repository, data, n, source, census, index_path=None):
+def calculate(repository, data, n, source, census, index_path=None, extension=None):
     cutoff = {3:30, 4:28}[n]
     first = {3:12, 4:11}[n]
-    lengths,pins = known_lengths(data,n,source,census)
+    lengths,pins = known_lengths(data,n,source,census,extension)
     native = data/f"su{n}-cochains.csv.gz"
     proof = index_path or data/f"su{n}-rotation-page-indices.json"
     indices = read(proof)
@@ -175,11 +190,12 @@ if __name__ == "__main__":
     parser.add_argument("--source",type=Path,required=True)
     parser.add_argument("--census",type=Path,required=True)
     parser.add_argument("--indices",type=Path)
+    parser.add_argument("--extension",type=Path,help="Independently checked additional Taylor rotations")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out",type=Path)
     mode.add_argument("--verify",type=Path)
     args=parser.parse_args()
-    result=calculate(args.repository.resolve(),args.data,args.colours,args.source,args.census,args.indices)
+    result=calculate(args.repository.resolve(),args.data,args.colours,args.source,args.census,args.indices,args.extension)
     raw=(json.dumps(result,separators=(",",":"))+"\n").encode()
     if args.out:
         args.out.write_bytes(raw)

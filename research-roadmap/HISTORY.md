@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Six higher-degree Taylor multiplicities
+
+Two-prime adjacent differential ranks and conjugation-resolved indices determine four Taylor diagrams at three colours and two at four. The newly certified classical dimensions total $3927319-3654556=272763$ and $2963462-2894246=69216$. At three colours $5714-5693=21$ classically resolved charges still meet possible higher differentials. [Minors, character replay and charge counts](../algorithms/su_full_jet_census_20261206/README.md#six-higher-degree-taylor-multiplicities)
+
 ## Complete three-colour level-26 product and translation ranks
 
 All 615 classical charges now have exact joint ranks. The independent calculation detects $9325$ proper products on the diagonal of the balanced charge and recovers the other two from the derivative-free graviton kernel. In the four-colour window a further $9479$ product columns close the nine outstanding product ranks among charges with known cohomology. The joint quotient by stable classes, proper products and both dotted translations has dimension $245$ across the 5491 classified positive three-colour charges and zero across 4030 four-colour charges. [Certificates and charge tables](../algorithms/su_full_jet_census_20261206/README.md#the-complete-three-colour-level-26-product-space)

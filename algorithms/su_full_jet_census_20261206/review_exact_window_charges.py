@@ -47,7 +47,7 @@ def contains(highest, w):
             and highest[4] <= min(w[2:]) and max(w[2:]) <= highest[2])
 
 
-def review(repository, data, source, census, packet):
+def review(repository, data, source, census, packet, extension=None):
     result = read(packet)
     n = result["colours"]
     cutoff, first = CUTOFFS[n], {3:12, 4:11}[n]
@@ -87,6 +87,18 @@ def review(repository, data, source, census, packet):
         known.update(tuple(r["diagram"]) for r in read(data/"su3-degree12-exact-charges.json")["known_diagrams"])
     else:
         known.add(tuple(read(data/"su4-pure-all-lengths.json")["diagram"]))
+    if extension is not None:
+        proof=extension.with_stem(extension.stem+"-review")
+        extra=read(proof)
+        if (result["input_sha256"].get(extension.name)!=digest(extension)
+                or result["input_sha256"].get(proof.name)!=digest(proof)
+                or extra["packet_sha256"]!=digest(extension) or extra["colours"]!=n):
+            raise ValueError("Missing the independently checked rotation extension")
+        for row in extra["rotations"]:
+            shape=tuple(row["diagram"])
+            if shape in known:
+                raise ValueError("A measured diagram occurs twice")
+            known.add(shape)
     counts = Counter(map(sum, known))
     if {int(q):k for q,k in result["diagrams_by_degree"].items()} != counts:
         raise ArithmeticError("The list of known Taylor diagrams differs")
@@ -143,11 +155,12 @@ if __name__ == "__main__":
     p.add_argument("--source", type=Path, required=True)
     p.add_argument("--census", type=Path, required=True)
     p.add_argument("--packet", type=Path, required=True)
+    p.add_argument("--extension",type=Path)
     mode = p.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out", type=Path)
     mode.add_argument("--verify", type=Path)
     a = p.parse_args()
-    receipt = review(a.repository.resolve(), a.data, a.source, a.census, a.packet)
+    receipt = review(a.repository.resolve(), a.data, a.source, a.census, a.packet, a.extension)
     raw = (json.dumps(receipt, indent=2)+"\n").encode()
     if a.out:
         a.out.write_bytes(raw)
