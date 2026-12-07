@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 from zipfile import ZipFile
 
+from bmn_sources import SOURCE_BLOBS
 from cartan_taylor import tested_axes
 from frontier import CUTOFFS, blocks
 from review_cartan_target_ranks import review
@@ -73,6 +74,21 @@ def calculate(repository, data, n, replay=False):
     with ZipFile(level) as z:
         known.update(tuple(w) for r in json.loads(z.read("level.json"))["representatives"] for w in r["orbit"])
     known.update(archive_weights(repository,data,targets,n,replay))
+    bmn_file = data / f"su{n}-bmn-sources.json"
+    span_file = data / f"su{n}-level20-span.zip"
+    bmn = contents(bmn_file)
+    for path in (bmn_file,span_file):
+        pins[path.name] = sha256(path.read_bytes()).hexdigest()
+    comparison = bmn["degree10_cartan"]
+    pure = {tuple(w):h for w,h in comparison["injective"]}
+    if (bmn["upstream_git_blob"] != SOURCE_BLOBS[n] or bmn["colours"] != n
+            or bmn["native_character_sha256"] != pins[counts.name]
+            or comparison["archive_sha256"] != pins[span_file.name]
+            or set(pure) != {(i,j,10-i-j) for i in range(11) for j in range(11-i)}
+            or len(pure) != len(comparison["injective"])
+            or min(pure.values()) < 0 or sum(pure.values()) != bmn["by_level"]["20"]["classical"]):
+        raise ValueError("The derivative-free level-20 Cartan determinants or upper bounds differ")
+    known.update((0,0,*w) for w in pure)
     detected = {}
     diagrams = {}
     injectable = set()
@@ -109,6 +125,8 @@ def calculate(repository, data, n, replay=False):
     degrees = defaultdict(Counter)
     arrows = defaultdict(Counter)
     eligible = defaultdict(Counter)
+    remaining = defaultdict(Counter)
+    fourth = []
     for w,rows in charge_rows.items():
         q = sum(w)
         j = 2*q+sum(w[:2])
@@ -118,9 +136,21 @@ def calculate(repository, data, n, replay=False):
             target = w[0]+r,w[1]+r,*(x-r for x in w[2:])
             if 2*sum(target)+sum(target[:2])!=j or target not in charge_rows:
                 raise ArithmeticError("A charge shift leaves its physical level")
+            target_injective = restricts_injectively(target)
             eligible[j][r] += 1
-            arrows[j][r] += int(not restricts_injectively(target))
-            all_targets_injective = all_targets_injective and restricts_injectively(target)
+            arrows[j][r] += int(not target_injective)
+            all_targets_injective = all_targets_injective and target_injective
+            # The full derivative-free source certificate gives closed
+            # completions for all of its classes, including the SU(3) threshold.
+            source_closed = w[:2] == (0,0)
+            if source_closed and bmn["by_level"][str(j)]["classical"] != (
+                    bmn["by_level"][str(j)]["gravitons"] + bmn["by_level"][str(j)]["threshold"]):
+                raise ArithmeticError("The derivative-free source is incomplete")
+            remaining[j][r] += int(not (source_closed or target_injective))
+            if r == 4:
+                fourth.append(dict(level=j, source=w, target=target,
+                                   closed_derivative_free_source=source_closed,
+                                   injective_cartan_target=target_injective))
         if not restricts_injectively(w):
             continue
         if set(rows)!={(y,p) for y in range(q+1) for p in (-1,1)}:
@@ -139,7 +169,9 @@ def calculate(repository, data, n, replay=False):
         raise ArithmeticError("Parity-refined Euler counts disagree with the earlier native cohomology")
     return dict(colours=n, input_sha256=pins, theorem_sha256=THEOREM_SHA256, diagrams=diagrams,
                 detected=detected, by_degree=dict(sorted(degrees.items())), by_level=dict(sorted(levels.items())),
-                eligible_charge_arrows=dict(sorted(eligible.items())), unexcluded_charge_arrows=dict(sorted(arrows.items())))
+                eligible_charge_arrows=dict(sorted(eligible.items())), unexcluded_charge_arrows=dict(sorted(arrows.items())),
+                after_derivative_free_sources=dict(sorted(remaining.items())),
+                fourth_order_sources=sorted(fourth,key=lambda row:(row["level"],row["source"])))
 
 
 if __name__=="__main__":

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Both unitary full-jet censuses through physical level 20
+
+The $210+270$ ordinary charges at levels 19 and 20 are resolved at both ranks, with cumulative dimensions $112799$ and $219126$ through level 20. All 13 possible $SU(3)$ fourth differentials at level 30 vanish. Recomputing the degree-nine and degree-ten Taylor characters raises the full-window permanent-class lower bounds to $2348388$ and $4958342$. [Native ranks and charge inventory](../algorithms/su_full_jet_census_20261206/README.md#complete-unitary-census-through-physical-level-20)
+
 ## 2026-12-06 — Permanent unitary Taylor hook classes
 
 The unitary census resolves 12 wider Taylor hooks at three colours and six at four. Their Cartan-detected graviton classes and the reduction of possible incoming ranks increase the disjoint permanent-class bounds by $537496+7060=544556$ and $439948+8640=448588$. [Ranks, proof and replay](../algorithms/su_full_jet_census_20261206/README.md#permanent-taylor-hook-classes)

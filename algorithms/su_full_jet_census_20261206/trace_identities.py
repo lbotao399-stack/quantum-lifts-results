@@ -66,27 +66,40 @@ def quotient(n, shape, words, dimension):
 
     def generate():
         slots = tuple(range(size))
-        subsets = sorted(combinations(slots, n+1),
-                         key=lambda s: -len({labels[i] for i in s}))
-        for subset in subsets:
-            other = tuple(i for i in slots if i not in subset)
-            alternating = [(s, sign(s)) for s in permutations(subset)]
-            for positions in combinations(slots, n+1):
-                outside = tuple(i for i in slots if i not in positions)
-                for order in permutations(other):
-                    action = [0]*size
-                    for i,j in zip(outside, order, strict=True):
-                        action[i] = j
-                    row = Counter()
-                    for s, phase in alternating:
-                        for i,j in zip(positions, s, strict=True):
-                            action[i] = j
-                        c, column = contraction(tuple(action))
-                        if c:
-                            row[column] += phase*c
-                    keep({i:x for i,x in row.items() if x})
-                    if len(selected) == needed:
-                        return
+        occurrences = [tuple(i for i in slots if labels[i] == label) for label in range(len(shape))]
+        anchors = []
+        for column, word in enumerate(words):
+            available = [iter(group) for group in occurrences]
+            action = [0]*size
+            for trace in word:
+                cycle = [next(available[label]) for label in trace]
+                for i,j in zip(cycle, cycle[1:]+cycle[:1], strict=True):
+                    action[i] = j
+            anchor = tuple(action)
+            phase, index = contraction(anchor)
+            if not phase or index != column:
+                raise ArithmeticError("A labelled permutation represents the wrong trace")
+            anchors.append(anchor)
+
+        # Any nonzero alternating row contains a surviving trace. Permuting
+        # its cut images and relabelling equal occurrences changes only the
+        # overall sign, so one labelled permutation per stable trace suffices.
+        alternating = [(order,sign(order)) for order in permutations(range(n+1))]
+        cuts = sorted(combinations(slots,n+1), key=lambda cut: -len({labels[i] for i in cut}))
+        for cut in cuts:
+            for anchor in anchors:
+                images = [anchor[i] for i in cut]
+                action = list(anchor)
+                row = Counter()
+                for order,phase in alternating:
+                    for i,j in zip(cut,order,strict=True):
+                        action[i] = images[j]
+                    c,column = contraction(tuple(action))
+                    if c:
+                        row[column] += phase*c
+                keep({i:x for i,x in row.items() if x})
+                if len(selected) == needed:
+                    return
     generate()
     contraction.cache_clear()
     if len(selected) != needed:

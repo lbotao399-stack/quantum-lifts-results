@@ -342,16 +342,16 @@ done
 
 | Group | Physical level | Ordinary charges | Independent permanent classes | Charges with complete classical cohomology |
 |---|---:|---:|---:|---:|
-| $SU(3)$ | 19 | 210 | 27612 | 174 |
+| $SU(3)$ | 19 | 210 | 27612 | 210 |
 | $SU(4)$ | 19 | 210 | 54420 | 210 |
-| $SU(3)$ | 20 | 270 | 46236 | 132 |
-| $SU(4)$ | 20 | 270 | 96243 | 213 |
+| $SU(3)$ | 20 | 270 | 46236 | 270 |
+| $SU(4)$ | 20 | 270 | 96243 | 270 |
 
 The lower-level certificates give closed quantum representatives for every factor and every translation predecessor used here. At level $19$ these come from levels through $16$, and at level $20$ from levels through $17$. The marked product of two closed representatives is closed and has their ordinary product as its leading term. Holomorphic translations commute with the supercharge and give the two native Taylor derivatives. Thus each of the tested classical dressings has a closed completion. [Parent calculations](data/su4-through17-review.json) · [Quantum-product chain identity](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels/blob/dcab65c7d758aef018b61e0b71ce398dca20c4d4/main.tex#L3495)
 
 At each charge and trace length, restrict the leading terms to traceless diagonal fields. The selected coefficient determinant is nonzero modulo $1000003$. A rational dependence on any later page would put a linear combination with nonzero Cartan image in an incoming differential, contradicting the pagewise Cartan theorem. The independent replay expands the lower representatives in exterior monomials and recomputes each determinant. It tests all $26$ dominant charges at level $19$ and all $46$ at level $20$ at both ranks. [Minor construction](cartan_level_span.py) · [Independent replay](review_cartan_level_span.py) · [Pagewise theorem](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
 
-The four sets are disjoint by rank and physical level. They give $27612+54420+46236+96243=224511$ independent permanent classes. In each conjugation parity the selected classes attain its signed Euler characteristic with the Cartan length sign. At a charge with injective classical Cartan restriction this also proves completeness, including the proper-product and translation subspaces and their intersection. At the remaining charges, additional classical classes in opposite length parities can cancel in the Euler characteristic. [Counts and input hashes](data/dressed-survivors.json) · [Three-colour level 19](data/su3-level19-span.zip) · [Four-colour level 19](data/su4-level19-span.zip) · [Three-colour level 20](data/su3-level20-span.zip) · [Four-colour level 20](data/su4-level20-span.zip)
+The four sets are disjoint by rank and physical level. They give $27612+54420+46236+96243=224511$ independent permanent classes. In each conjugation parity the selected classes attain its signed Euler characteristic with the Cartan length sign. Cartan restriction is injective at every one of these charges. The computed dressing ranks therefore exhaust the cohomology at each length and parity, including the intersection of proper products and translations. [Counts and input hashes](data/dressed-survivors.json) · [Three-colour level 19](data/su3-level19-span.zip) · [Four-colour level 19](data/su4-level19-span.zip) · [Three-colour level 20](data/su3-level20-span.zip) · [Four-colour level 20](data/su4-level20-span.zip)
 
 ~~~sh
 for n in 3 4
@@ -373,6 +373,21 @@ done
 python -B dressed_survivors.py --repository "$production" --verify data/dressed-survivors.json
 ~~~
 
+## Complete unitary census through physical level 20
+
+At three colours the charge $(1,0,3,3,2)$ has classical dimensions $2,23,119,156,81,16$ at lengths four through nine. The sum is $397$. At length seven and negative conjugation, the cochain dimension is $1506$ and the adjacent differential ranks are $763$ and $587$. Appending the Cartan coefficient functionals raises the outgoing rank to $743$, giving $1506-763-743=0$ for the Cartan kernel. The charge $(5,0,2,2,0)$ gives another $93$ Cartan-detected classes. The independent replay rebuilds $26$ and $25$ determinants from the literal trace differential. Relabelling equal trace slots in the finite-colour antisymmetrizer gives the same rational quotient as exhaustive labelled permutations on all 70 tested nontrivial contents of lengths four through six at the two ranks. [Three-colour determinants](data/su3-cartan-targets.zip) · [Trace relations](trace_identities.py) · [Independent replay](review_cartan_target_ranks.py)
+
+With these charge tests, all 30 Taylor diagrams of degree nine inject at both ranks. The pure three-theta Cartan minors at degree ten cover the remaining physical level-20 charges. The two lower-level dressing spaces and their exact intersection give the unsigned dimensions
+
+| Group | Level 19 | Level 20 | Cumulative through level 20 |
+|---|---:|---:|---:|
+| $SU(3)$ | $27450+10152-9990=27612$ | $46071+17262-17097=46236$ | $38951+27612+46236=112799$ |
+| $SU(4)$ | $54102+17442-17124=54420$ | $95874+31284-30915=96243$ | $68463+54420+96243=219126$ |
+
+All 210 ordinary charges at level 19 and all 270 at level 20 are included at both ranks. Each class is a stable product or translation with a closed completion and independent Cartan image. The exact fortuitous quotient and the quotient by products and translations both vanish at these two levels. [Three-colour level-20 ranks](data/su3-level20-span-review.json) · [Four-colour level-20 ranks](data/su4-level20-span-review.json) · [Complete charge tally](data/dressed-survivors.json)
+
+For an order-$r$ map, remove each source whose whole cohomology admits closed completions and each target with injective Cartan restriction. In both windows this excludes $d_1,d_2,d_3$ through physical levels $22,24,26$, respectively. At $SU(3)$ level 30 the ten derivative-free fourth-order sources have closed completions. The three remaining sources have dotted degrees $(2,0),(1,1),(0,2)$ and theta degrees $(4,4,4)$. Their targets have dotted degrees $(6,4),(5,5),(4,6)$ and zero theta degrees. Every two-row diagram detected by $(6,4)$ occurs at $(5,5)$, whose full Cartan kernel vanishes. Thus all thirteen fourth differentials at level 30 vanish. The six dotted and flavour permutations of the level-29 source $(1,0,5,4,4)$ remain in this calculation. [Three-colour fourth-order sources and targets](data/su3-cartan-target-support.json) · [Four-colour calculation](data/su4-cartan-target-support.json)
+
 ## The four-colour level-19 census and Taylor summands
 
 At $SU(4)$ charge $(1,0,3,3,2)$ the six nonzero classical dimensions in increasing trace length are $2,25,191,377,302,76$. Their sum is $973$. At length seven and negative charge conjugation the classical cochain dimension is $3199$. The incoming rank minor has order $1335$, and the joint outgoing differential and Cartan minor has order $1864$ and determinant $517325$ modulo $1000003$. The kernel bound is $3199-1335-1864=0$. Literal trace variation and exterior-monomial evaluation give zero kernel at every length and both parities, using 26 determinants in total. [Certificate and independent replay](data/su4-cartan-targets.zip)
@@ -383,18 +398,18 @@ $$
 54102+17442-17124=54420.
 $$
 
-Every class has a stable lift and a closed perturbative completion. The cumulative dimension through level 19 is $68463+54420=122883$. At Taylor degree nine an order-$r$ differential for $r>0$ has target degree at most eight. In the opposite direction an incoming image has zero Cartan restriction on its page. These two facts give $161759+180656=342415$ permanent classes at degree nine, or $461150$ through degree nine. The first physical levels with an unexcluded first, second, third or fourth differential at this rank are $22,24,26,28$, respectively. [Dressing and intersection ranks](data/su4-level19-span-review.json) · [Cartan witnesses and charge enumeration](data/su4-cartan-target-support.json)
+Every class has a stable lift and a closed perturbative completion. The cumulative dimension through level 19 is $68463+54420=122883$. At Taylor degree nine an order-$r$ differential for $r>0$ has target degree at most eight. In the opposite direction an incoming image has zero Cartan restriction on its page. These two facts give $161759+180656=342415$ permanent classes at degree nine, or $461150$ through degree nine. Cartan targets alone exclude the first, second and third differentials through levels $21,23,25$. The complete derivative-free sources below extend each exclusion by one level. [Dressing and intersection ranks](data/su4-level19-span-review.json) · [Cartan witnesses and charge enumeration](data/su4-cartan-target-support.json)
 
 At each trace length and conjugation parity, the kernel of restriction in the polarized Taylor complex is a representation of the symmetric group. If an irreducible summand occurred in that kernel, every ordinary weight whose tableaux detect that diagram would have a kernel. Thus one injective weight certifies the entire summand even in other weights that also contain unresolved diagrams. Distinct diagrams give linearly independent Cartan images. In the certified summand, only lengths with conjugation parity $(-1)^Y$ contribute to cohomology, where $Y$ counts letters. Its dimension at each parity is the signed cochain index multiplied by that parity. Solve for these two indices using the signed permutation characters. The square character matrices have determinant $1$ at both degrees and ranks. Strip tableaux recover the two original indices at every registered charge. If each possible outgoing target of a charge also injects, the detected subspace there survives every perturbative page. [Character inversion and reconstruction](schur_survivors.py)
 
 | Group | Total Taylor degree | Detected diagrams | Registered ordinary charges | Dimension proved inside these charges | Permanent classes proved |
 |---|---:|---:|---:|---:|---:|
-| $SU(3)$ | 9 | 24 of 30 | 715 | 98670 | 98670 |
-| $SU(3)$ | 10 | 14 of 42 | 1001 | 86514 | 48279 |
+| $SU(3)$ | 9 | 30 of 30 | 715 | 187798 | 187798 |
+| $SU(3)$ | 10 | 25 of 42 | 1001 | 184590 | 184590 |
 | $SU(4)$ | 9 | 30 of 30 | 715 | 342415 | 342415 |
-| $SU(4)$ | 10 | 9 of 42 | 960 | 135390 | 135390 |
+| $SU(4)$ | 10 | 20 of 42 | 960 | 447206 | 447206 |
 
-Together with degrees zero through eight, the disjoint degree ranges prove at least $74438+98670+48279=221387$ permanent classes at three colours and $118735+342415+135390=596540$ at four colours. The counts use each rank's registered physical endpoint. [Three-colour diagram multiplicities](data/su3-schur-survivors.json) · [Four-colour diagram multiplicities](data/su4-schur-survivors.json)
+Together with degrees zero through eight, the disjoint degree ranges prove at least $74438+187798+184590=446826$ permanent classes at three colours and $118735+342415+447206=908356$ at four colours. The counts use each rank's registered physical endpoint. [Three-colour diagram multiplicities](data/su3-schur-survivors.json) · [Four-colour diagram multiplicities](data/su4-schur-survivors.json)
 
 At three colours a fifth differential requires at least five copies of every theta coordinate. Through physical level 30 the only source charge is $(0,0,5,5,5)$, with target $(5,5,0,0,0)$. The target has $1+8+7+1=17$ classical classes and injective Cartan restriction. Its incoming fifth differential therefore vanishes under the pagewise Cartan theorem. Every higher order would require physical level at least $36$. [The 26 target determinants](data/su3-cartan-targets.zip) · [Complete charge shifts](data/su3-cartan-target-support.json) · [Pagewise theorem and hypotheses](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
 
@@ -468,7 +483,7 @@ For a target of native charge $(a,b,i,j,k)$ and letter number $Y$, an incoming d
 | 15 | 47806 | 47806 | outside the registered window | outside the registered window |
 | Total | 1944180 | 1352117 | 4693143 | 3563848 |
 
-These rows include the derivative-free subspace once. Combining the disjoint degrees with the preceding Taylor-degree-ten calculation gives at least $221387+1352117=1573504$ and $596540+3563848=4160388$ permanent classes. [Three-colour ordinary charges](data/su3-bmn-taylor.json) · [Four-colour ordinary charges](data/su4-bmn-taylor.json)
+These rows include the derivative-free subspace once. Combining the disjoint degrees with the preceding Taylor-degree-ten calculation gives at least $446826+1352117=1798943$ and $908356+3563848=4472204$ permanent classes. [Three-colour ordinary charges](data/su3-bmn-taylor.json) · [Four-colour ordinary charges](data/su4-bmn-taylor.json)
 
 ~~~sh
 for n in 3 4
@@ -497,7 +512,7 @@ For perturbative order $r$, the target has Taylor degree $q-r$ and length $q+1-r
 
 The signed colour-orbit count and an independent cycle average over the Weyl group agree at every ordinary charge. For a cycle of length $k$, an even variable contributes $(1-t^k)^{-1}$ and an odd variable contributes $1-(-t)^k$ to its respective character, with $t$ recording that variable's degree. Removing the centre multiplies the even character by $1-t$ and divides the odd character by $1+t$. The classical, proper-product and translation dimensions agree with the archived trace and dressing calculations in all 1463 ordinary charges through level 20 at each rank. [Three-colour counts](data/su3-maximal-length.json) · [Four-colour counts](data/su4-maximal-length.json)
 
-Above Taylor degree ten, the earlier incoming bound at $Y=q$ used sources of length $q+r-1$ at source degree $q+r$. Repeating its rotation-character calculation at this single length gives the exact overlap with its previous lower bound. The increases are $972+1560+2357=4889$ at three colours and $13412+24138=37550$ at four. Keeping all other lengths as previously certified gives at least $1573504+4889=1578393$ and $4160388+37550=4197938$ independent permanent classes in the two frozen windows. [Previous bound](#closed-taylor-descendants-above-degree-ten)
+Above Taylor degree ten, the earlier incoming bound at $Y=q$ used sources of length $q+r-1$ at source degree $q+r$. Repeating its rotation-character calculation at this single length gives the exact overlap with its previous lower bound. The increases are $972+1560+2357=4889$ at three colours and $13412+24138=37550$ at four. Keeping all other lengths as previously certified gives at least $1798943+4889=1803832$ and $4472204+37550=4509754$ independent permanent classes in the two frozen windows. [Previous bound](#closed-taylor-descendants-above-degree-ten)
 
 ~~~sh
 for n in 3 4
@@ -526,8 +541,8 @@ On the one-direction face the two current-algebra traces are Taylor coefficients
 The previously counted derivative-free Taylor summands have first row at most three. Their Cartan images lie in those same summands. A combination with a nonzero wider-hook component therefore cannot be an incoming boundary, even if the perturbative differential mixes Taylor diagrams. Every wider-hook class counted here is below maximal length. At a possible source of an incoming differential, remove the cochains of these wider hooks from the earlier source bound, since their full classical cohomology admits closed completions. Applying the resulting bound at fixed dotted spin, flavour and length gives the last column. Omitting maximal-length targets from this increase accounts for the previous maximal-length calculation exactly once. The two full-window lower bounds become
 
 $$
-1578393+537496+7060=2122949,\qquad
-4197938+439948+8640=4646526 .
+1803832+537496+7060=2348388,\qquad
+4509754+439948+8640=4958342 .
 $$
 
 Independent multiplication of the current-algebra Hilbert factors recovers every listed hook multiplicity. It also agrees with the native Taylor calculation at all 480 hook length and parity positions of degrees one through eight at each rank. Subtracting complete rotation characters in order of decreasing highest weight reproduces the two incoming-rank gains. [Three-colour certificate](data/su3-taylor-hooks.json) · [Four-colour certificate](data/su4-taylor-hooks.json) · [Independent calculation](review_taylor_hooks.py)
