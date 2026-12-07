@@ -47,7 +47,7 @@ def contains(highest, w):
             and highest[4] <= min(w[2:]) and max(w[2:]) <= highest[2])
 
 
-def review(repository, data, source, census, packet, extension=None):
+def review(repository, data, source, census, packet, extension=None, cartan=None):
     result = read(packet)
     n = result["colours"]
     cutoff, first = CUTOFFS[n], {3:12, 4:11}[n]
@@ -107,10 +107,61 @@ def review(repository, data, source, census, packet, extension=None):
     if len(index_names) != 1:
         raise ValueError("Expected one pinned formal differential inventory")
     indices = read(data/index_names[0])
-    if result["arrows_excluded_by_length_and_conjugation"]:
-        raise ValueError("This independent count retains every registered possible arrow")
+    excluded = {(tuple(a),tuple(b)) for a,b in result["arrows_excluded_by_length_and_conjugation"]}
+    if excluded:
+        from exact_window_charges import known_lengths
+        from review_first_order_taylor_channels import rotation
+        from review_rotation_page_indices import highest_columns as rotation_columns
+        colour_traces(repository)
+        lengths,_ = known_lengths(data,n,source,census,extension)
+        highest = rotation_columns(ordinary)
+        support = {}
+        for w in {tuple(v) for edge in indices["possible_arrows"] for v in edge}:
+            finite = highest[w]
+            support[w] = {(y,c) for (y,c),k in finite.items() if k}
+            pieces = rotation(w)
+            if sum(w)<first or not pieces.keys()<=lengths.keys():
+                continue
+            h = [sum(k*lengths[s][y] for s,k in pieces.items()) for y in range(sum(w)+1)]
+            defect = sum(h) - sum(c*(-1)**y*k for (y,c),k in finite.items())
+            if defect<0:
+                raise ArithmeticError("An Euler lower bound exceeds the measured character")
+            support[w] = {(y,c) for y,c in support[w] if h[y] and (defect or c==(-1)**y)}
+        zeros = set()
+        for left,right in indices["possible_arrows"]:
+            a,b = tuple(left),tuple(right)
+            shift = 1-(b[0]-a[0])
+            if not any((y-shift,c) in support[a] for y,c in support[b]):
+                zeros.add((a,b))
+        if excluded != zeros:
+            raise ArithmeticError("Length and conjugation supports give different arrows")
+    if ("cartan_exclusions" in result) != (cartan is not None):
+        raise ValueError("Supply the Cartan exclusion certificate declared by the charge table")
+    if cartan is not None:
+        cert = read(cartan)
+        check_path = cartan.with_stem(cartan.stem+"-review")
+        checked = read(check_path)
+        if (cert["colours"]!=n or cert["cutoff"]!=cutoff
+                or cert["input_sha256"].get(index_names[0])!=digest(data/index_names[0])
+                or result["input_sha256"].get(cartan.name)!=digest(cartan)
+                or result["input_sha256"].get(check_path.name)!=digest(check_path)
+                or checked["packet_sha256"]!=digest(cartan)
+                or checked["excluded_arrows"]!=len(cert["excluded_arrows"])):
+            raise ValueError("The Cartan rank proof has different endpoints or inputs")
+        pairs = [[row["source"],row["target"]] for row in cert["excluded_arrows"]]
+        allowed = {tuple(map(tuple,pair)) for pair in indices["possible_arrows"]}
+        if (result["cartan_exclusions"] != {"certificate":cartan.name,"arrows":sorted(pairs)}
+                or len({tuple(map(tuple,pair)) for pair in pairs}) != len(pairs)
+                or any(tuple(map(tuple,pair)) not in allowed for pair in pairs)):
+            raise ValueError("The recorded Cartan exclusions differ from the reviewed native arrows")
+        for row in cert["excluded_arrows"]:
+            if not (row["source_closed"] or row["target_injective"]):
+                raise ArithmeticError("Missing reason for the zero map")
+            excluded.add((tuple(row["source"]),tuple(row["target"])))
     endpoints = defaultdict(set)
     for pair in indices["possible_arrows"]:
+        if tuple(map(tuple,pair)) in excluded:
+            continue
         for v in pair:
             endpoints[sum(v),sum(v[:2])].add(tuple(v))
     colour_traces(repository)
@@ -156,11 +207,12 @@ if __name__ == "__main__":
     p.add_argument("--census", type=Path, required=True)
     p.add_argument("--packet", type=Path, required=True)
     p.add_argument("--extension",type=Path)
+    p.add_argument("--cartan",type=Path)
     mode = p.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out", type=Path)
     mode.add_argument("--verify", type=Path)
     a = p.parse_args()
-    receipt = review(a.repository.resolve(), a.data, a.source, a.census, a.packet, a.extension)
+    receipt = review(a.repository.resolve(), a.data, a.source, a.census, a.packet, a.extension, a.cartan)
     raw = (json.dumps(receipt, indent=2)+"\n").encode()
     if a.out:
         a.out.write_bytes(raw)

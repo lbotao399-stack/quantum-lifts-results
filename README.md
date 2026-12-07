@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+The eleven new Taylor multiplicities fix the classical and final formal dimensions on 225 further three-colour charges and 39 four-colour charges. The new dimensions sum to $181188+57432=238620$. [Native ranks and character checks](algorithms/su_full_jet_census_20261206/README.md#eleven-further-taylor-multiplicities)
+
 Six second differentials have rank zero by Cartan restriction. This settles all 21 previously ambiguous final dimensions among the 5714 classically resolved three-colour charges and raises the full-window permanent lower bound to $15311182$. [Target rotations and independent replay](algorithms/su_full_jet_census_20261206/README.md#six-vanishing-second-differentials)
 
 Six Taylor multiplicities determine the classical dimensions of 222 additional three-colour and 72 four-colour charges. The resolved charges cover 5714 of 7364 through level 30 at three colours and 4103 of 5543 through level 28 at four colours. [Charge tables, minors and proofs](algorithms/su_full_jet_census_20261206/README.md#six-higher-degree-taylor-multiplicities)

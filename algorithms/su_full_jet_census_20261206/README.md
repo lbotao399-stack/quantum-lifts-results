@@ -2271,3 +2271,48 @@ for n in 3 4; do
   python -B review_graviton_page_bounds.py --repository "$production" --packet "$bounds.json" --verify "$bounds-review.json"
 done
 ~~~
+
+## Eleven further Taylor multiplicities
+
+The table lists the two dotted charges followed by the three flavour charges. The last two columns count the new irreducible diagram at odd and even letter length, respectively. On each of the eleven rotations the native maps give the same rank at $1000003$ and $1000033$ in every length. After subtracting the known diagrams, the two conjugation-resolved Euler indices attain the resulting upper bounds over the rationals.
+
+| Colours | Rotation highest weight | Taylor diagram | Odd | Even |
+|---:|---|---|---:|---:|
+| 3 | [(2,0,10,2,0)](data/su3-q14-edge-2-0-10-2-0.zip) | (4,2,1,1,1,1,1,1,1,1) | 38 | 38 |
+| 3 | [(4,0,8,1,0)](data/su3-q13-edge-4-0-8-1-0.zip) | (5,2,1,1,1,1,1,1) | 55 | 60 |
+| 3 | [(1,0,8,2,2)](data/su3-q13-edge-1-0-8-2-2.zip) | (4,3,1,1,1,1,1,1) | 45 | 47 |
+| 3 | [(2,0,9,3,0)](data/su3-q14-edge-2-0-9-3-0.zip) | (4,2,2,1,1,1,1,1,1) | 44 | 49 |
+| 3 | [(2,0,6,6,0)](data/su3-q14-edge-2-0-6-6-0.zip) | (4,2,2,2,2,2) | 6 | 12 |
+| 3 | [(1,0,9,2,2)](data/su3-q14-edge-1-0-9-2-2.zip) | (4,3,1,1,1,1,1,1,1) | 57 | 60 |
+| 3 | [(2,0,6,5,0)](data/su3-q13-edge-2-0-6-5-0.zip) | (4,2,2,2,2,1) | 14 | 20 |
+| 3 | [(2,0,7,4,0)](data/su3-q13-edge-2-0-7-4-0.zip) | (4,2,2,2,1,1,1) | 34 | 28 |
+| 3 | [(1,0,4,4,4)](data/su3-q13-edge-1-0-4-4-4.zip) | (4,3,3,3) | 4 | 6 |
+| 4 | [(2,2,4,3,0)](data/su4-degree11-edge-22430.zip) | (4,4,2,1) | 32 | 35 |
+| 4 | [(2,0,9,2,0)](data/su4-q13-edge-2-0-9-2-0.zip) | (4,2,1,1,1,1,1,1,1) | 109 | 110 |
+
+For the four-colour weight $(2,2,4,3,0)$, the length-eight cohomology has dimension $19253-8498-10524=231$. Subtracting the known Taylor summands at each length leaves $1,12,23,23,8$ copies of $(4,4,2,1)$ at lengths five through nine. The odd and even totals are $1+23+8=32$ and $12+23=35$. [Three-colour length reconstruction](data/su3-further-rotations-lengths-review.json) · [Four-colour length reconstruction](data/su4-further-rotations-lengths-review.json)
+
+Weyl subtraction and an independent signed-permutation calculation give the same ordinary-charge dimensions. Removing the six previously certified zero second differentials from the incident arrows gives the following exact final-page counts. The three-colour increase is $5939-5714=225$ charges and $4108507-3927319=181188$ dimensions. The four-colour increase is $4142-4103=39$ charges and $3020894-2963462=57432$ dimensions. [Three-colour charge check](data/su3-further-rotations-charges-review.json) · [Four-colour charge check](data/su4-further-rotations-charges-review.json) · [Six zero maps](#six-vanishing-second-differentials)
+
+The following replay reads the rotation order from the published packets. Run it in this directory with the pinned production checkout and derivative-free inputs used above.
+
+~~~sh
+for n in 3 4; do
+  case "$n" in
+    3) census=data/su3-level26-nine-edges.json ;;
+    4) census=data/su4-level24-ten-edges.json ;;
+  esac
+  source="$scratch/su$n-bmn.json"
+  lengths="data/su$n-further-rotations-lengths"
+  charges="data/su$n-further-rotations-charges"
+  cartan="data/su$n-graviton-page-bounds.json"
+  set --
+  for edge in $(python -c 'import json,sys; print(" ".join(v["edge"] for v in json.load(open(sys.argv[1]))["diagrams"]))' "$lengths.json"); do
+    set -- "$@" --edge "data/$edge"
+  done
+  python -B rotation_length_extension.py --repository "$production" --source "$source" --census "$census" --colours "$n" "$@" --verify "$lengths.json"
+  python -B review_rotation_length_extension.py --repository "$production" --source "$source" --census "$census" --packet "$lengths.json" --verify "$lengths-review.json"
+  python -B exact_window_charges.py --repository "$production" --source "$source" --census "$census" --colours "$n" --indices "data/su$n-taylor-page-indices.json" --extension "$lengths.json" --cartan "$cartan" --verify "$charges.json"
+  python -B review_exact_window_charges.py --repository "$production" --source "$source" --census "$census" --packet "$charges.json" --extension "$lengths.json" --cartan "$cartan" --verify "$charges-review.json"
+done
+~~~

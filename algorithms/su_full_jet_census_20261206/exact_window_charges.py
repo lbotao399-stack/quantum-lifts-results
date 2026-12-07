@@ -90,7 +90,7 @@ def known_lengths(data, n, source, census, extension=None):
     return lengths,pins
 
 
-def calculate(repository, data, n, source, census, index_path=None, extension=None):
+def calculate(repository, data, n, source, census, index_path=None, extension=None, cartan=None):
     cutoff = {3:30, 4:28}[n]
     first = {3:12, 4:11}[n]
     lengths,pins = known_lengths(data,n,source,census,extension)
@@ -134,7 +134,20 @@ def calculate(repository, data, n, source, census, index_path=None, extension=No
         right = support.get(b,irreps[b])
         pairs = [(y,p) for y,p in left if (y+1-r,p) in right]
         (possible if pairs else excluded).append((a,b))
-    incident = {w for edge in possible for w in edge}
+    cartan_zero = set()
+    if cartan is not None:
+        certificate = read(cartan)
+        review_path = cartan.with_stem(cartan.stem + "-review")
+        review = read(review_path)
+        pins.update({p.name:digest(p) for p in (cartan, review_path)})
+        cartan_zero = {(tuple(row["source"]), tuple(row["target"])) for row in certificate["excluded_arrows"]}
+        if ((certificate["colours"], certificate["cutoff"]) != (n, cutoff)
+                or certificate["input_sha256"].get(proof.name) != pins[proof.name]
+                or review["packet_sha256"] != pins[cartan.name]
+                or review["excluded_arrows"] != len(cartan_zero)
+                or not cartan_zero <= set(possible + excluded)):
+            raise ValueError("Cartan exclusion belongs to a different differential inventory")
+    incident = {w for edge in possible if edge not in cartan_zero for w in edge}
     # Positive-character expansion marks every ordinary weight which receives
     # even one unresolved highest-weight space, including multiplicities.
     unknown_classical, unknown_final = set(), set()
@@ -176,10 +189,13 @@ def calculate(repository, data, n, source, census, index_path=None, extension=No
     totals = Counter()
     for v in levels.values():
         totals.update(v)
-    return dict(colours=n, cutoff=cutoff, input_sha256=pins, derivative_free_blob=SOURCE_BLOBS[n],
-                diagrams_by_degree={q:sum(sum(s)==q for s in lengths) for q in shapes},
-                levels=dict(sorted(levels.items())), totals=totals,
-                arrows_excluded_by_length_and_conjugation=excluded, exact_ordinary_charges=rows)
+    result = dict(colours=n, cutoff=cutoff, input_sha256=pins, derivative_free_blob=SOURCE_BLOBS[n],
+                  diagrams_by_degree={q:sum(sum(s)==q for s in lengths) for q in shapes},
+                  levels=dict(sorted(levels.items())), totals=totals,
+                  arrows_excluded_by_length_and_conjugation=excluded, exact_ordinary_charges=rows)
+    if cartan is not None:
+        result["cartan_exclusions"] = dict(certificate=cartan.name, arrows=sorted(cartan_zero))
+    return result
 
 
 if __name__ == "__main__":
@@ -191,11 +207,13 @@ if __name__ == "__main__":
     parser.add_argument("--census",type=Path,required=True)
     parser.add_argument("--indices",type=Path)
     parser.add_argument("--extension",type=Path,help="Independently checked additional Taylor rotations")
+    parser.add_argument("--cartan",type=Path,help="Reviewed Cartan exclusions on the same rotation inventory")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out",type=Path)
     mode.add_argument("--verify",type=Path)
     args=parser.parse_args()
-    result=calculate(args.repository.resolve(),args.data,args.colours,args.source,args.census,args.indices,args.extension)
+    result=calculate(args.repository.resolve(),args.data,args.colours,args.source,args.census,args.indices,
+                     args.extension,args.cartan)
     raw=(json.dumps(result,separators=(",",":"))+"\n").encode()
     if args.out:
         args.out.write_bytes(raw)

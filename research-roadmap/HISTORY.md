@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Eleven further Taylor multiplicities
+
+Across the two unitary windows, 145 adjacent differential ranks give 264 additional exact ordinary charges. The final dimensions on the resolved charges are $4108507$ for $SU(3)$ and $3020894$ for $SU(4)$. [Length and charge certificates](../algorithms/su_full_jet_census_20261206/README.md#eleven-further-taylor-multiplicities)
+
 ## Six vanishing second differentials
 
 Graviton-product ranks $341,353,463$ and the earlier diagonal minors determine the Cartan kernels of six full target rotations. The three-colour dimensions on 21 additional final-page charges sum to $32367$. The lower bound over the full three-colour window increases by $2470$. [Native ranks and charge support](../algorithms/su_full_jet_census_20261206/README.md#six-vanishing-second-differentials)
