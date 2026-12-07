@@ -44,7 +44,7 @@ extern "C" int trace_coefficients(int colours, int length, int words, int sample
                                   const std::uint8_t *labels, unsigned odd,
                                   const std::uint8_t *traces, const std::uint8_t *monomials,
                                   std::int64_t *result) {
-    if (colours < 2 || colours > 4 || length < 1 || length > max_length
+    if (colours < 2 || colours > 5 || length < 1 || length > max_length
             || words < 0 || samples < 0 || (odd >> length)) return 1;
     Coefficient c{};
     c.colours = colours;

@@ -43,7 +43,7 @@ def candidate(word, n, shape, rng):
 
 def quotient(n, shape, words, dimension):
     count = len(words)
-    if n not in (3,4) or not 0 <= dimension <= count:
+    if n not in (3,4,5) or not 0 <= dimension <= count:
         raise ValueError("Unexpected colour rank or character dimension")
     if not dimension:
         return (), [[] for _ in words]

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Exact unitary rank dependence of the primitive rectangle
+
+At four and five colours the negative-parity length-seven dimensions at weight $(5,5,0,0,0)$ are exhausted by the adjacent ranks, $1157-683-474=0$ and $1291-726-565=0$. The cochains at lengths six, seven and eight are already stable at six colours. The 64-component diagram occurs at three colours and disappears at every higher colour. [Finite minors and stable-range proof](../algorithms/su_full_jet_census_20261206/README.md#disappearance-of-the-rectangle-at-four-and-all-higher-colours)
+
 ## 2026-12-07 — Primitive three-colour class and complete level 24
 
 The 475 charges at level 24 give $344823$ permanent classes, with $247$ dimensions modulo proper products and one dimension modulo both products and translations. The remaining seven-letter class is the unique level-24 component of the primitive Taylor diagram $(5,5)$. Its 64 components occupy 54 ordinary charges at levels 24 through 30. A rational trace, a nonzero diagonal coefficient and stable acyclicity certify fortuity. The two new degree-eleven rotation witnesses raise the permanent lower bound through level 30 by $126464$ to $4885425$. [Proof and reproduction](../algorithms/su_full_jet_census_20261206/README.md#the-primitive-three-colour-class-at-level-24)

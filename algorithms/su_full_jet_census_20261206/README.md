@@ -1043,3 +1043,26 @@ cmp "$scratch/dress24.json" data/su3-level24-dotted-span-review.json
 python -B level24_dressings.py --repository "$production" --source "$scratch/su3-bmn.json" \
   --verify data/su3-level24-dressings.json
 ~~~
+
+## Disappearance of the rectangle at four and all higher colours
+
+At dotted-first weight $(5,5,0,0,0)$ the negative-parity trace dimensions and adjacent ranks are
+
+| Number of colours | Length six | Incoming rank | Length seven | Outgoing rank | Length eight | Cohomology at length seven |
+|---|---:|---:|---:|---:|---:|---:|
+| 3 | 689 | 344 | 499 | 154 | 179 | 1 |
+| 4 | 1167 | 683 | 1157 | 474 | 626 | 0 |
+| 5 | 1219 | 726 | 1291 | 565 | 786 | 0 |
+| At least 6 | 1219 | 726 | 1292 | 566 | 789 | 0 |
+
+The four- and five-colour minors exhaust the middle dimensions, $683+474=1157$ and $726+565=1291$. Literal letter splitting in independently constructed antisymmetrizer quotients reproduces the minors modulo $1000003$ and both full ranks modulo $1000033$. In each case the exact rational composition vanishes. [Finite minors](data/pure-dotted-colour-ranks.json) · [Independent replay](data/pure-dotted-colour-ranks-review.json)
+
+The finite-colour and stable characters agree at six colours in all three negative-parity spaces. Restriction to traceless upper-left blocks maps each trace to the same trace, so increasing the number of colours can only remove trace identities. The stable trace spaces already bound the dimensions from above. Thus all three spaces and both maps agree with their stable versions for every number of colours at least six. The $(5,5)$ weight detects a whole copy of the rectangular diagram. Its multiplicity at length seven and negative parity is consequently one at three colours and zero at every higher colour.
+
+~~~sh
+python -B pure_dotted_colour_ranks.py --repository "$production" --out "$scratch/colour-ranks.json"
+cmp "$scratch/colour-ranks.json" data/pure-dotted-colour-ranks.json
+python -B pure_dotted_colour_ranks.py --repository "$production" --verify data/pure-dotted-colour-ranks.json \
+  --receipt "$scratch/colour-ranks-review.json"
+cmp "$scratch/colour-ranks-review.json" data/pure-dotted-colour-ranks-review.json
+~~~
