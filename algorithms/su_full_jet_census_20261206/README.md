@@ -1927,3 +1927,40 @@ for n in 3 4; do
     --verify "data/su$n-taylor-window-charges-review.json"
 done
 ~~~
+
+## Final-page indices on Taylor summands
+
+Fix a physical rotation and a charge-conjugation parity. In a Taylor diagram of degree $q$, the native cochains of length $Y$ enter the Euler characteristic with sign $(-1)^{Y-q}$. The classical differential preserves the diagram and increases $Y-q$ by one. At order $r$ the shifts are $(Y,q)\mapsto(Y+1-r,q-r)$, again increasing $Y-q$ by one.
+
+At order one every length with positive rank upper bound satisfies $q-Y+2\leq12$ in both windows. The twelve-slot identity therefore permits only the determinant partner of each source diagram. Connect these partners at equal physical rotation multiplicity. At every possible higher-order map put **all** source and target diagrams in one component. This keeps the full freedom of those maps. At the first page the cohomology splits by Taylor diagram. The first differential preserves the resulting components, so taking its cohomology preserves their direct sum. Induction over the remaining orders gives a separate final Euler characteristic for each component. The calculation refines the 39 three-colour and 29 four-colour rotation components that have a possible map.
+
+For one resulting component let $\chi$ be its signed cochain dimension. Let $e$ and $o$ count the previously certified permanent classes of even and odd $Y-q$, respectively. After subtracting them, the difference of the two final dimensions is $\chi-e+o$. Hence that component contributes at least
+
+$$
+e+o+\lvert\chi-e+o\rvert .
+$$
+
+For example, at four colours and level 25 the rotations $(1,0,4,4,3)$ and $(2,1,3,3,2)$ have physical multiplicity six. Each conjugation parity splits into thirteen components. Their lower bounds sum to 416 and 446, giving an increase of $6[(416-360)+(446-400)]=612$ for this rotation pair alone.
+
+| Group | Physical level | Earlier lower bound | Additional dimensions | Final lower bound |
+|---|---:|---:|---:|---:|
+| $SU(3)$ | 28 | 2176602 | 145830 | 2322432 |
+| $SU(3)$ | 29 | 3062604 | 556344 | 3618948 |
+| $SU(3)$ | 30 | 4425125 | 1132100 | 5557225 |
+| $SU(4)$ | 25 | 1515714 | 2916 | 1518630 |
+| $SU(4)$ | 26 | 2445048 | 140382 | 2585430 |
+| $SU(4)$ | 27 | 3953368 | 382156 | 4335524 |
+| $SU(4)$ | 28 | 6338223 | 912630 | 7250853 |
+
+Summing over the complete windows gives $13474438+1834274=15308712$ through level 30 at three colours and $16334143+1438084=17772227$ through level 28 at four colours. The unresolved rotation pairs number 52 and 37 at first order, 21 and 16 at second order.
+
+The direct calculation uses signed permutation characters on each Taylor diagram. The independent check instead subtracts interlacing characters from 172270 and 121682 ordinary cochain rows and recovers the diagrams in order of minimal dotted degree. It tests closure of each proposed partition under every allowed determinant shift and every possible higher-order map. The even and odd cochain counts reproduce the lower bound for each of the 1114 and 784 components. [Three-colour calculation](data/su3-taylor-component-indices.json) · [Independent check](data/su3-taylor-component-indices-review.json) · [Four-colour calculation](data/su4-taylor-component-indices.json) · [Independent check](data/su4-taylor-component-indices-review.json)
+
+~~~sh
+for n in 3 4; do
+  python -B taylor_component_indices.py --repository "$production" --colours "$n" \
+    --verify "data/su$n-taylor-component-indices.json"
+  python -B review_taylor_component_indices.py --packet "data/su$n-taylor-component-indices.json" \
+    --verify "data/su$n-taylor-component-indices-review.json"
+done
+~~~

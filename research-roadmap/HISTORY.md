@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Final-page indices on Taylor summands
+
+Separating the determinant-related Taylor summands adds $1834274$ to the three-colour formal survivor lower bound and $1438084$ to the four-colour bound. The independent calculation reconstructs all $1114+784$ parity components from the ordinary finite cochains. [Level-by-level bounds and certificates](../algorithms/su_full_jet_census_20261206/README.md#final-page-indices-on-taylor-summands)
+
 ## Twelve-slot Taylor Ward identity
 
 The three-colour solve fixes 8857 rational coefficients. A four-colour replay passes 2349916 equations. Determinant-weight selection excludes 44 three-colour and 39 four-colour first-order rotation pairs. The lower bounds on the final formal dimensions rise by $3053444$ and $3572408$. [Colour separation, exact ranks and charge inventories](../algorithms/su_full_jet_census_20261206/README.md#twelve-slot-reverse-taylor-identity-and-the-first-differential)

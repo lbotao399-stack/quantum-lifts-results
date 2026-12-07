@@ -2,7 +2,7 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
-The final formal page has dimension at least $13474438$ for $SU(3)$ through level 30 and $16334143$ for $SU(4)$ through level 28. The twelve-slot Taylor Ward identity excludes 44 and 39 first-order rotation pairs, respectively. [Rank bounds, rational coefficients and independent checks](algorithms/su_full_jet_census_20261206/README.md#twelve-slot-reverse-taylor-identity-and-the-first-differential)
+The final formal page has dimension at least $15308712$ for $SU(3)$ through level 30 and $17772227$ for $SU(4)$ through level 28. The twelve-slot Ward identity separates the Taylor diagrams on which the first differential can act. Their Euler characteristics give the bounds even with all 21 and 16 possible second-order rotation pairs retained. [Calculation and independent finite-cochain check](algorithms/su_full_jet_census_20261206/README.md#final-page-indices-on-taylor-summands) · [Ward identity](algorithms/su_full_jet_census_20261206/README.md#twelve-slot-reverse-taylor-identity-and-the-first-differential)
 
 All 390 ordinary charges at $SU(4)$ level 23 have exact cohomology of total dimension $512754$. Proper products span $512304$ dimensions. Translations supply the remaining $450$, and the full stable image has dimension $512754$. [Cohomology and rank certificates](algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-23-and-its-one-dot-products) · [Per-charge product and translation quotients](algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-modulo-proper-products-and-translations)
 
