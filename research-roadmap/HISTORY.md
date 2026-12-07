@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Stable colour in the two unitary windows
+
+The classical stable-colour and proper-product ranks are now exact together on 5243 nonzero three-colour charges and 3841 nonzero four-colour charges. Their fortuitous quotients have dimensions 329 and zero. At three-colour degree eleven the stable image has dimension $2070090-255=2069835$ through level 30. [Stable trace proof and per-charge ranks](../algorithms/su_full_jet_census_20261206/README.md#stable-colour-and-the-proper-product-quotient)
+
 ## Wrapped D3 pairings at six colours
 
 Four odd Slater states correspond to four dressed Pfaffians at scalar degree eleven. The independent skew-matrix calculation reproduces all fifteen two-point coefficients and the relation $(1,-12,12,32,-48)$. At dotted-first charge $(1,1,9,1,1)$ the four polarized descendants have Cartan multiplier $1210$ and survive every formal order. [Finite-rank proof and pairings](../algorithms/so6_wrapped_giant/README.md)

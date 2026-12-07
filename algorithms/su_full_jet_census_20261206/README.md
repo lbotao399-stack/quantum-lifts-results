@@ -2053,3 +2053,38 @@ for n in 3 4; do
     --census "$census" --charges "$charges" --mixed "$face.json" --packet "$window.json" --verify "$window-review.json"
 done
 ~~~
+
+## Stable colour and the proper-product quotient
+
+Polarize the $q$ Taylor slots into distinct even labels. A stable single trace of length $Y$ is a cyclically ordered partition of the labels into $Y$ nonempty blocks. Each block is one odd relative letter. Rotating the first block to the end contributes $(-1)^{Y-1}$. The native $Q_0$ replaces one block by two nonempty ordered blocks. Splitting the block in position $i$, starting at $i=1$, contributes $(-1)^{i-1}$.
+
+Place the $q$ labels on an oriented circle, allowing coincidences, and divide by simultaneous rotation. Fixing the first label at the origin identifies this space with $(S^1)^{q-1}$. A cyclic partition specifies an open simplex of dimension $Y-1$ with positive successive gaps adding to one. The faces set one gap to zero and merge its two blocks. Orienting by the ordered gaps gives the cyclic sign $(-1)^{Y-1}$ and the successive face signs $(-1)^{i-1}$. Thus the transpose of the cellular boundary is the native splitting differential. The single vertex has zero coboundary. Omitting its one-letter trace by tracelessness leaves the positive-dimensional cohomology unchanged.
+
+At length $Y\ge2$ the connected stable cohomology is the $(Y-1)$st exterior power of the standard representation of the $q$ slot permutations. Indeed the degree-one rational cohomology of the torus is the subspace of the $q$ circle classes with coefficient sum zero. Its exterior power is the hook $(q-Y+1,1^{Y-1})$. Specialization to two even and three odd Taylor coordinates applies graded slot permutations. In characteristic zero the slot projection is exact. Stable multi-traces form the free graded-commutative algebra on cyclic words, and $Q_0$ preserves each trace factor. The Künneth formula and exactness of signed symmetrization therefore put every stable class of non-hook Taylor type in the proper-product image. Direct rational elimination on 5634 native cyclic words reproduces the hook multiplicities in all 366 length sectors of the 94 dominant charges of degrees two through six. [Rational trace and character check](review_stable_colour_window.py)
+
+Conversely, a proper product lifts whenever both factors lift. Each factor has degree at least two by tracelessness. Its diagram lies inside the target diagram by restriction of polarized slots. At a non-hook target with all eligible factors liftable, the stable image therefore equals the proper-product image. The one-even, one-odd current-algebra calculation supplies stable trace representatives on every hook. At zero dotted degree, graviton products lift in colour. The sole three-colour derivative-free excess occurs at flavour highest weight $(7,4,4)$ and has dimension $5-4=1$. Every proper factor has smaller degree and is graviton-generated there. Every degree-fifteen graviton product has at least two factors, since a single graviton has degree at most five. The same one-dimensional quotient holds on the transposed Taylor diagram $(3,3,3,3,1,1,1)$. [Derivative-free ranks](data/su3-bmn-sources.json) · [Hook representatives](#permanent-taylor-hook-classes)
+
+At three-colour degree eleven all proper factors have degree at most nine and lift in colour. The full non-hook quotient consists of $(6,5)$ and $(5,5,1)$ once each. Of their $128+192=320$ components, 255 enter the level-30 window. At four-colour degree ten the three single-graviton hooks span the entire quotient by proper products and all factors lift. The table counts ordinary charges of positive Taylor degree in the respective windows.
+
+| Group and scope | Charges with exact stable rank | Nonzero charges there | Classical dimension | Stable image | Fortuitous quotient |
+|---|---:|---:|---:|---:|---:|
+| $SU(3)$, degree eleven through level 30 | 1260 | 1260 | 2070090 | 2069835 | 255 |
+| $SU(4)$, degree ten through level 28 | 960 | 960 | 1278321 | 1278321 | 0 |
+| $SU(3)$, all certified charges through level 30 | 5266 | 5243 | 3230136 | 3229807 | 329 |
+| $SU(4)$, all certified charges through level 28 | 3862 | 3841 | 2461285 | 2461285 | 0 |
+
+The three-colour total splits as $64+255+10=329$ from the original rectangle, its first translations, and R-007. Every listed charge has an exact proper-product rank and an exact quotient by products and dotted translations. The first calculation uses subdiagram containment and strip tableaux. The second restricts one slot at a time in the Young graph and independently reconstructs the ordinary weights by signed permutation cycles. Each table contains only charges with a separately certified classical dimension. [Three-colour ranks](data/su3-stable-colour-window.json) · [Independent check](data/su3-stable-colour-window-review.json) · [Four-colour ranks](data/su4-stable-colour-window.json) · [Independent check](data/su4-stable-colour-window-review.json)
+
+~~~sh
+for n in 3 4; do
+  case "$n" in
+    3) charges=data/su3-level26-formal-charges.json ;;
+    4) charges=data/su4-level24-formal-charges.json ;;
+  esac
+  packet="data/su$n-stable-colour-window"
+  python -B stable_colour_window.py --colours "$n" --source "$scratch/su$n-bmn.json" \
+    --charges "$charges" --verify "$packet.json"
+  python -B review_stable_colour_window.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --charges "$charges" --packet "$packet.json" --verify "$packet-review.json"
+done
+~~~

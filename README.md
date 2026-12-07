@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+The classical stable-colour and proper-product ranks are now exact together on 5243 nonzero three-colour charges and 3841 nonzero four-colour charges. Their fortuitous quotients have dimensions 329 and zero. At three-colour degree eleven the stable image has dimension $2070090-255=2069835$ through level 30. [Stable trace proof and per-charge ranks](algorithms/su_full_jet_census_20261206/README.md#stable-colour-and-the-proper-product-quotient)
+
 The wrapped D3-brane oscillator gives the complete four-state degree-eleven scalar block of $SO(6)$. All fifteen predicted two-point coefficients agree with direct Wick contractions on $104625$ colour monomials. Four mixed-flavour descendants have independent Cartan restrictions and survive the formal perturbative supercharge. [State correspondence, pairings and native replay](algorithms/so6_wrapped_giant/README.md)
 
 Proper products have rank $2069294$ in all 1260 three-colour degree-eleven charges through level 30 and $1276844$ in all 960 four-colour degree-ten charges through level 28. The quotient by products and both dotted translations has dimension $171$ and $0$ in these two slices. [Trace polynomials, both-prime determinants and weight tables](algorithms/su_full_jet_census_20261206/README.md#complete-proper-product-characters-at-degrees-eleven-and-ten)
