@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Symplectic (6,5,4) and the derivative-free perturbative spectrum
+
+The final two spins at $(6,5,4)$ give zero and 37 classical classes. All 37 have proper-product witnesses, including one with vanishing Cartan restriction. At level 30 all 21926 exceptional classes and at least 169195 symplectic classes survive perturbatively. [Native cohomology](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-column-at-654) · [Perturbative proof](../algorithms/bmn_level_census_20261205/README.md#perturbative-survival-at-level-30)
+
 ## 2026-12-06 — Three-colour degree ten and physical level 22
 
 The two remaining degree-ten Taylor diagrams are detected at $(4,4,1,1,0)$. All $634054$ classes of that degree are permanent. At physical level 22 the 360 charges contribute $121113+6729=127842$ permanent classes. At degree eleven the native Cartan minors and an independent character solve give $188755+188444=377199$ permanent classes in 22 diagrams. The full-window lower bound is $2889260$. [Derivation and certificates](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-22-and-the-degree-eleven-cartan-image)

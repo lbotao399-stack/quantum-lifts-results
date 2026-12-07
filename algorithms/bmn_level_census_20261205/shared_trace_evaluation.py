@@ -1,5 +1,6 @@
 """Evaluate each distinct native multitrace once per field assignment and fermion degree."""
 from copy import copy
+from contextlib import nullcontext
 from tempfile import TemporaryFile
 
 import numpy as np
@@ -50,12 +51,21 @@ def evaluate(group, prime, width, rows, table, classes, libraries, symbolic=Fals
 
 
 def evaluate_prepared(group, prime, width, count, table, classes, libraries, prepare, symbolic, packed=False):
+    # The literal replay writes large frames to disk. Keep a contiguous panel
+    # for each group of probes until every trace contribution has been added.
+    with TemporaryFile() if packed else nullcontext(None) as strips:
+        return evaluate_panels(group, prime, width, count, table, classes, libraries,
+                               prepare, symbolic, packed, strips)
+
+
+def evaluate_panels(group, prime, width, count, table, classes, libraries, prepare, symbolic, packed, strips):
     if packed and count*width*2 >= 128*1024**2:
         with TemporaryFile() as backing:
             joint = np.memmap(backing, dtype=np.uint16, shape=(count,width), mode="w+")
     else:
         joint = np.zeros((count,width), dtype=np.uint16)
     offset = total = controls = 0
+    positions = []
     for spec in table:
         degree, k, keep = spec["degree"], spec["k"], spec["keep"]
         frame = make_frame(classes, group, degree, spec["points"], k, spec["seed"], prime)
@@ -70,6 +80,7 @@ def evaluate_prepared(group, prime, width, count, table, classes, libraries, pre
             cols = destination[start*frame.cpp:stop*frame.cpp]
             if not len(cols):
                 break
+            panel = np.zeros((count,len(cols)), dtype=np.uint16)
             part = copy(frame)
             part.P = stop-start
             part.ncols = part.P*frame.cpp
@@ -93,8 +104,23 @@ def evaluate_prepared(group, prime, width, count, table, classes, libraries, pre
                         if not np.array_equal(check[0],values[0]):
                             raise ArithmeticError("Independent exterior trace evaluation differs")
                         controls += check.size
-                    index = np.ix_(indices,cols)
-                    joint[index] = (joint[index]+block @ values[:,:len(cols)]) % prime
+                    panel[indices] = (panel[indices]+block @ values[:,:len(cols)]) % prime
                     total += values.size
+            if strips is None:
+                joint[:,cols] = (joint[:,cols].astype(np.uint32) + panel) % prime
+            else:
+                positions.append((strips.tell(), cols))
+                strips.write(memoryview(panel))
         print(group,degree,total,flush=True)
+    if strips is not None:
+        strips.flush()
+        for row in range(0,count,128):
+            end = min(row+128,count)
+            merged = np.zeros((end-row,width), dtype=np.uint32)
+            for position,cols in positions:
+                strips.seek(position + row*len(cols)*np.dtype(np.uint16).itemsize)
+                part = np.fromfile(strips, dtype=np.uint16, count=(end-row)*len(cols))
+                merged[:,cols] += part.reshape(end-row,len(cols))
+                merged[:,cols] %= prime
+            joint[row:end] = merged
     return joint,total,controls

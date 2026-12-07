@@ -21,8 +21,18 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(7,5,3)$ | open | $(0,3,17,1)$ |
 | $(7,4,4)$ | $(3,52,31,1)$ | $(0,2,10,1)$ |
 | $(6,6,3)$ | $(3,40,24,0)$ | $(0,2,9,0)$ |
-| $(6,5,4)$ | open | $(0,0,14,1)$ |
+| $(6,5,4)$ | $(3,37,34,1)$ | $(0,0,14,1)$ |
 | $(5,5,5)$ | $(1,4,7,0)$ | $(0,0,4,0)$ |
+
+### The symplectic column at (6,5,4)
+
+At spin label four the outgoing minor of order $31125$ has determinant $115$ modulo $251$. Literal variation reproduces $976733625$ evaluation coordinates. At spin labels four and three the cohomology dimensions are bounded above by
+
+$$
+54839-23714-31125=0,\qquad 54311-23149-31125=37.
+$$
+
+Appending 37 closed proper products to the incoming spin-three boundaries gives a joint minor of order $31162$ and determinant $207$ modulo $251$. This attains the upper bound over the rationals. On the colour Cartan, the integral coefficient matrix on 13992 monomials has rank 36. Its selected minor has determinant $707851$ modulo $1000003$. Replacing one product by the primitive integral kernel relation gives determinant $171$ modulo $251$ before restriction. The single kernel copy therefore contributes $2\cdot2\cdot4/2=8$ ordinary cohomology classes. [Boundary, products and integral relation](data/middle-Sp3-6-5-4.zip) · [Independent factorwise restriction](review_product_restriction.py)
 
 ### The final exceptional columns
 

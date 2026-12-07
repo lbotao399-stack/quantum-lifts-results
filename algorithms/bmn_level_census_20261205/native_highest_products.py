@@ -9,6 +9,7 @@ from zipfile import ZipFile
 
 import numpy as np
 
+from bordered_minor import product
 from cartan_kernel import coefficient_rows, restriction
 from compressed_images import setup
 from highest_product_minor import highest_kernel, integral_rows
@@ -91,12 +92,11 @@ def products_on_frame(group, weight, spin, packet, boundary, classes, libraries,
     if saved is None:
         used = set(base)
         rest = [j for j in range(packet["width"]) if j not in used]
-        boundary_det, coefficients = factor(boundary[:, base].T, products[:, base].T)
+        boundary_det, coefficients = factor(boundary, products[:, base].T, columns=base, transpose=True)
         if not boundary_det or boundary_det != packet["determinant"]:
             raise ArithmeticError("The solved boundary block has the wrong determinant")
-        from bordered_minor import product
         residual = product(coefficients.T, boundary[:, rest], 251, products[:, rest])
-        selected, extra, _ = panel_minor(residual, 251)
+        selected, extra, product_det = panel_minor(residual, 251)
         columns = [rest[i] for i in extra]
         witnesses = [witnesses[i] for i in selected]
         rows = [rows[i] for i in selected]
@@ -107,7 +107,14 @@ def products_on_frame(group, weight, spin, packet, boundary, classes, libraries,
     if (len(columns) != count or len(set(base+columns)) != len(base)+count
             or any(j < 0 or j >= packet["width"] for j in columns)):
         raise ValueError("Invalid columns for the extended native image")
-    det = determinant(np.vstack((boundary, products))[:, base+columns], 251)
+    if saved is not None:
+        # Recover the same Schur complement from a right solve on the selected columns.
+        boundary_det, coefficients = factor(boundary, boundary[:, columns], columns=base)
+        if not boundary_det or boundary_det != packet["determinant"]:
+            raise ArithmeticError("The independent boundary determinant differs")
+        residual = product(products[:, base], coefficients, 251, products[:, columns])
+        product_det = determinant(residual, 251)
+    det = boundary_det * product_det % 251
     if not det:
         raise ArithmeticError("The product classes are dependent modulo the full boundary")
     # Evaluate the factors individually before graded multiplication on the same fields.
