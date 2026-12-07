@@ -1,0 +1,152 @@
+{
+  "colours": 4,
+  "degree": 12,
+  "cutoff": 28,
+  "upstream_git_blob": "d884711aae4fe1e640a563d212fad39eddbc7cb5",
+  "theorem_sha256": "b107a66d00c105379771911fab6f8dea82a04398b2898ee5eadecebff4b08ecd",
+  "input_sha256": {
+    "su4-level20-parents-review.json": "88e5410270a8b737588b6a82693270e68d14c8c9b3e182024af6c0a4725330b6",
+    "su4-cochains.csv.gz": "10836e69ecedd30bd51a9aae4df5cb2a32263794b681ee5221ba75258738e8ed",
+    "su4-bmn-taylor.json": "f68b5cba74acc2d798f608251acc78e8e73e40760af27900a933b797badc9f68",
+    "su4-taylor-hooks.json": "e8cc0c1bd56a09c3190b9f6e68465bd8ef30aa33bec1852c5454d2578c9daaaf",
+    "su4-full-window-hooks.json": "6b8e86e2288dc5b651efe33b27ccfaeff81a34f782eac72a51be48664bf49cb4",
+    "su4-degree12-balanced-minors.json": "1e68931c325c806aff49b314c3338cd2ba45ee350618a9b0c63ec431d850b2fb"
+  },
+  "native": [
+    {
+      "weight": [
+        0,
+        0,
+        4,
+        4,
+        4
+      ],
+      "certificate_sha256": "1e68931c325c806aff49b314c3338cd2ba45ee350618a9b0c63ec431d850b2fb",
+      "lengths": [
+        {
+          "length": 0,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 1,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 2,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 3,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 4,
+          "finite": 2,
+          "incoming": 0,
+          "outgoing": 2,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 5,
+          "finite": 46,
+          "incoming": 2,
+          "outgoing": 44,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 6,
+          "finite": 887,
+          "incoming": 44,
+          "outgoing": 842,
+          "cohomology": 1,
+          "cartan_rank": 1
+        },
+        {
+          "length": 7,
+          "finite": 6744,
+          "incoming": 842,
+          "outgoing": 5875,
+          "cohomology": 27,
+          "cartan_rank": 27
+        },
+        {
+          "length": 8,
+          "finite": 23665,
+          "incoming": 5875,
+          "outgoing": 17558,
+          "cohomology": 232,
+          "cartan_rank": 232
+        },
+        {
+          "length": 9,
+          "finite": 43048,
+          "incoming": 17558,
+          "outgoing": 24847,
+          "cohomology": 643,
+          "cartan_rank": 643
+        },
+        {
+          "length": 10,
+          "finite": 42258,
+          "incoming": 24847,
+          "outgoing": 16585,
+          "cohomology": 826,
+          "cartan_rank": 826
+        },
+        {
+          "length": 11,
+          "finite": 21414,
+          "incoming": 16585,
+          "outgoing": 4294,
+          "cohomology": 535,
+          "cartan_rank": 535
+        },
+        {
+          "length": 12,
+          "finite": 4445,
+          "incoming": 4294,
+          "outgoing": 0,
+          "cohomology": 151,
+          "cartan_rank": 151
+        }
+      ],
+      "full_image": []
+    }
+  ],
+  "narrow_diagrams": 19,
+  "registered_charges": 890,
+  "kernel": [],
+  "total_kernel_weights": 0,
+  "possible_incoming": [],
+  "narrow_closed_by_level": {
+    "24": 53079,
+    "25": 273072,
+    "26": 560226,
+    "27": 587816,
+    "28": 333879
+  },
+  "possible_loss_by_level": {},
+  "narrow_closed": 1808072,
+  "narrow_permanent_lower": 1808072,
+  "previous_narrow_lower": 1064077,
+  "increase": 743995,
+  "full_window_permanent_lower": 6992392
+}

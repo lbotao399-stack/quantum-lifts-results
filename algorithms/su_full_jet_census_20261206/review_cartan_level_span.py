@@ -61,7 +61,7 @@ def recipes(sizes, w, y, p):
                 yield (direction,i)
 
 
-def check_column(archive, n, w, dy, cert):
+def check_column(archive, n, w, dy, cert, allow_partial=False):
     theta = [i for i,x in enumerate(w[2:]) if x]
     letters = [(a,b,t) for a in range(w[0]+1) for b in range(w[1]+1)
                for k in range(len(theta)+1) for t in combinations(theta,k) if a or b or t]
@@ -84,8 +84,9 @@ def check_column(archive, n, w, dy, cert):
             raise ArithmeticError(("Independent determinant or dressing subspace differs",n,w,y,p))
         remaining[p] -= h
         totals.update(nonzero=1,dimension=h,products=pr,translations=tr,intersection=pr+tr-h)
-    if any(remaining.values()):
-        raise ArithmeticError("The native witnesses fail to attain both parity-refined Euler characteristics")
+    expected = cert.get("unreached_signed_index", [0,0]) if allow_partial else [0,0]
+    if (remaining[-1], remaining[1]) != tuple(expected) or min(expected) < 0:
+        raise ArithmeticError("The native witnesses disagree with the stated parity-refined residuals")
     for method in (check.vector, check.representative, check.sector, check.translation, check.evaluate, check.trace):
         method.cache_clear()
     return totals

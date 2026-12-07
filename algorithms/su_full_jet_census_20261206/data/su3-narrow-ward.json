@@ -1,0 +1,102 @@
+{
+  "colours": 3,
+  "cutoff": 30,
+  "input_sha256": {
+    "su3-degree12-restriction.json": "96df568c41ba1338653a33b8d27869cb09e7cd0292ff81dbee0cc90c977625fe",
+    "su3-taylor-hooks.json": "52b80e9c76ef282ec828ee3e0bfe67fe361dbf976935e9061a3d49828fcb516a",
+    "su3-bmn-taylor.json": "114611c90629bf9c6718c33ae741897deb0065aea3e5363ecc93c418f511ad07",
+    "reverse-ward-nine.json": "9e27d5435511762419ababb1663a20518ea8a7c9325c93f3ab11852e46fbd032",
+    "reverse-ward-nine-native.json": "3c0073c913177b63ac8f0a89a0b91e1b27733738e79efeb816309d83856f8db3",
+    "su3-bmn-sources.json": "0d4efa599ffe04e6c225d8eae1aa984dbd9bfd6a604ad47f2007ce8e41f6dc43"
+  },
+  "absent_first_order_partners": {
+    "12": 19,
+    "13": 21
+  },
+  "degrees": {
+    "12": {
+      "maximum_pair_degree": 9,
+      "closed_by_level": {
+        "24": 11552,
+        "25": 59442,
+        "26": 121902,
+        "27": 127810,
+        "28": 72705,
+        "29": 21600,
+        "30": 2696
+      },
+      "closed": 417707
+    },
+    "13": {
+      "maximum_pair_degree": 9,
+      "closed_by_level": {
+        "26": 19092,
+        "27": 101084,
+        "28": 213600,
+        "29": 231936,
+        "30": 137644
+      },
+      "closed": 703356
+    }
+  },
+  "remaining_channels": [
+    {
+      "target": [
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      "lengths": {
+        "9": 1
+      },
+      "rotation_dimension": 6,
+      "possible_sources": [
+        [
+          2,
+          [
+            1,
+            0,
+            5,
+            4,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "target": [
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "lengths": {
+        "9": 1
+      },
+      "rotation_dimension": 1,
+      "possible_sources": [
+        [
+          2,
+          [
+            1,
+            1,
+            4,
+            4,
+            4
+          ]
+        ]
+      ]
+    }
+  ],
+  "possible_loss_by_level": {
+    "29": 6,
+    "30": 1
+  },
+  "narrow_twelve_permanent_lower": 417700,
+  "previous_narrow_thirteen_lower": 398100,
+  "narrow_thirteen_permanent": 703356,
+  "full_window_permanent_lower": 4419225
+}

@@ -844,3 +844,73 @@ The physical-level increments are $15054+85416$ at levels 29 and 30, and $17710+
 python -B full_window_hooks.py --colours 3 --verify data/su3-full-window-hooks.json
 python -B full_window_hooks.py --colours 4 --verify data/su4-full-window-hooks.json
 ~~~
+
+## Degree-twelve Cartan kernel and the first differential
+
+The degree-twelve Taylor diagrams of width at most three are exactly the nineteen diagrams seen on the derivative-free face. At length nine and ordinary charge $(0,0,4,4,4)$ the finite dimension and the two adjacent boundary ranks give
+
+$$
+SU(3):\quad 11316-5439-5739=138,\qquad
+SU(4):\quad 43048-17558-24847=643.
+$$
+
+The three-colour Cartan minor has rank $137$ and determinant $419496$ modulo $1000003$. Expanding all $2262$ proper products on $928$ diagonal monomials gives rational rank $137$. The native graviton products span classical cohomology at this charge, and the maximum single-graviton Taylor degree is five. Every such graviton product at degree twelve therefore occurs in the proper-product span. At $(0,0,5,4,3)$ all $423$ classes restrict independently. At four colours the balanced charge already detects all $2415$ classes, including the $643$ at length nine. [Three-colour balanced minor](data/su3-degree12-balanced-minors.json) · [Adjacent charge](data/su3-degree12-adjacent-minors.json) · [Four-colour balanced minor](data/su4-degree12-balanced-minors.json)
+
+At three colours the only missing copy is the length-nine diagram $(3,3,3,3)$. Its pure flavour weight is the singlet $(4,4,4)$ of the known level-24 operator R-002. Independently, the singlet multiplicity is zero on the entire length-nine Cartan cochain space, even before the Weyl projection. The coefficient count uses the two independent traceless diagonal entries of each of the seven derivative-free letters. Its $64$ Taylor weights give the full classical kernel in these nineteen diagrams. The four-colour kernel is zero. [Kernel reconstruction](degree_twelve_restriction.py) · [Independent diagonal character](review_narrow_taylor.py) · [Fortuity R-002 and its representative](https://github.com/davidsd/fortuity-ai/blob/4256f207986029540060fb44dd494746828f65ce/data/su3/graviton_class_vanishing_on_diagonal_j24.json)
+
+For the first differential $d_1$, the reverse Taylor operator $\bar P_0$ has a two-input correction $\bar P_1$. The rational coefficient equations on single letters and pairs through nine total Taylor slots give $2560$ coefficients from $131848$ equations. The native replay checks $9674274$ component equations on all $8\times8$ ordered colour inputs in the traceless three-colour basis, including coincident colours. The identity on invariant polynomials is
+
+$$
+\{Q_0,\bar P_0\}=0,\qquad \{Q_1,\bar P_0\}+\{Q_0,\bar P_1\}=0 .
+$$
+
+The rightmost simultaneous colour rotation annihilates an invariant. The remaining anticommutator has differential order at most two. The single-letter and two-letter computations therefore determine it on products. Signed dotted and flavour permutations conjugate the verified shear into each of the six choices. Together with the exact forward shears, the identity makes the first differential a Taylor intertwiner with weight shift $(1,1\mid-1,-1,-1)$. [Nine-slot coefficients](data/reverse-ward-nine.json) · [Native replay](data/reverse-ward-nine-native.json) · [Earlier seven-slot construction and gauge term](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_j30_classical_ranks/bmn_return/README.md#the-nine-letter-target-survives-every-perturbative-page)
+
+In the existing two-even, three-odd order, write $\lambda$ for the target diagram and $\lambda'$ for its transpose. Its two even highest-weight labels are the first two row lengths. The odd labels are $\max(\lambda'_i-2,0)$ for $i=1,2,3$, indexing the first three columns. Subtracting the shift of $d_1$ makes every odd source label positive. The third column of the source would extend below its second row, so the second row must contain at least three boxes. A target with $\lambda_2\le3$ instead requires a source second row of length $\lambda_2-1\le2$. This excludes the projection of every first-order image onto that target. For a target of degree $q$ and length $Y$, the source has $q+1$ slots on $Y$ letters. Two inputs use at most $q+1-(Y-2)$ slots. Its maximum is nine on the nonzero narrow summands at both degrees twelve and thirteen. [Native length bounds and polynomial partner enumeration](narrow_taylor_ward.py)
+
+Every class in the narrow summands at these degrees has a closed graviton completion. At degree thirteen through level 30, a higher incoming order requires two dots of each kind, hence a derivative-free level-30 source. Its $47796+10=47806$ classes all have closed completions. Thus the $703356$ narrow degree-thirteen classes survive. At degree twelve the three-colour kernel leaves at most two order-two channels. In the native dotted-first convention their rotation highest weights and dimensions are
+
+| Source | Target | Dimension at risk |
+|---|---|---:|
+| $(1,0,5,4,4)$ | $(3,2,3,2,2)$ | 6 |
+| $(1,1,4,4,4)$ | $(3,3,2,2,2)$ | 1 |
+
+An order-three source for the last target is derivative-free and closed. At four colours Cartan restriction and the closed completions protect all $1808072$ narrow degree-twelve classes through level 28. The following totals replace only the previously counted contributions of the same degrees and diagrams.
+
+$$
+417707-6-1=417700,\qquad
+3930526+(417700-234257)+(703356-398100)=4419225,
+$$
+
+$$
+6248397+(1808072-1064077)=6992392.
+$$
+
+The independent character check extracts the pure-flavour multiplicities from the finite cochain Euler characters in the two conjugation parities. Graviton saturation fixes the sign at length $Y$ to $(-1)^Y$. For a cycle of length $k$ in a permutation of the Taylor slots its signed trace is $2t^k+3(-1)^{k-1}$, where the exponent of $t$ counts dotted slots. Character averaging reproduces each of the physical-level totals. [Three-colour counts and remaining channels](data/su3-narrow-ward.json) · [Four-colour counts](data/su4-degree12-restriction.json) · [Independent character replay](review_narrow_taylor.py)
+
+Use the production checkout, pinned Fortuity files and level-19 parent archives from the degree-eleven calculation. The level-20 archive contains the complete parents needed for the degree-twelve products. The exact replay rebuilds the listed minors from native trace representatives.
+
+~~~sh
+for n in 3 4
+do
+  python -B dressed_representatives.py --repository "$production" --colours "$n" --level 20 \
+    --previous "$scratch/su$n-parent19.zip" --factors "$scratch/su$n-through17.zip" \
+    --previous-receipt "data/su$n-level19-parents-review.json" \
+    --out "$scratch/su$n-parent20.zip" --receipt "$scratch/su$n-parent20.json"
+  cmp "$scratch/su$n-parent20.json" "data/su$n-level20-parents-review.json"
+done
+python -B degree_twelve_restriction.py --repository "$production" --colours 3 \
+  --source "$scratch/su3-bmn.json" --parents "$scratch/su3-parent20.zip" \
+  --minors data/su3-degree12-balanced-minors.json data/su3-degree12-adjacent-minors.json \
+  --verify data/su3-degree12-restriction.json
+python -B degree_twelve_restriction.py --repository "$production" --colours 4 \
+  --source "$scratch/su4-bmn.json" --parents "$scratch/su4-parent20.zip" \
+  --minors data/su4-degree12-balanced-minors.json --verify data/su4-degree12-restriction.json
+python -B reverse_taylor_bound.py --repository "$production" --out "$scratch/reverse-ward-nine.json"
+cmp "$scratch/reverse-ward-nine.json" data/reverse-ward-nine.json
+python -B reverse_taylor_bound.py --repository "$production" --verify data/reverse-ward-nine.json \
+  --input-colours 0 1 2 3 4 5 6 7 --receipt "$scratch/reverse-ward-nine-native.json"
+cmp "$scratch/reverse-ward-nine-native.json" data/reverse-ward-nine-native.json
+python -B narrow_taylor_ward.py --source "$scratch/su3-bmn.json" --verify data/su3-narrow-ward.json
+python -B review_narrow_taylor.py --repository "$production" --verify data/narrow-character-review.json
+~~~

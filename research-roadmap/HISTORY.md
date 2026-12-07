@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Degree-twelve Cartan restriction and the nine-slot Taylor identity
+
+At three colours the balanced length-nine block has classical dimension $11316-5439-5739=138$ and Cartan rank $137$. All $9674274$ native component equations of the first-order reverse Taylor identity vanish with the solved correction. The three-colour narrow degree-thirteen dimension is $703356$, with every class permanent. Two order-two channels of dimensions $6$ and $1$ remain possible at degree twelve. The full-window lower bounds are $4419225$ and $6992392$. [Ranks, proof and replay](../algorithms/su_full_jet_census_20261206/README.md#degree-twelve-cartan-kernel-and-the-first-differential)
+
 ## 2026-12-07 — All hooks at the registered unitary endpoints
 
 At three colours the six additional Taylor hooks give $14315+53364+32791=100470$ permanent classes. At four colours six hooks give $4410+50925+64495=119830$. The full-window lower bounds are $3930526$ through level 30 and $6248397$ through level 28. The computation checks 64 auxiliary Cartan determinants and counts each ordinary charge inside its original endpoint. [Proof and coefficients](../algorithms/su_full_jet_census_20261206/README.md#all-taylor-hooks-in-the-registered-windows)

@@ -146,7 +146,7 @@ def compact_span(dressings, diagonal):
                 basis=[labels[j] for j in basis], determinant=profile["determinant"])
 
 
-def column(su, base, n, w, dy, compact=False, checkpoint=None):
+def column(su, base, n, w, dy, compact=False, checkpoint=None, allow_partial=False):
     diagonal = Diagonal(n, w)
     parents = native_parents(base,n,w)
     limit = {p:sum(p*(-1)**y*finite for (y,par),(_,finite) in dy.items() if par==p) for p in (-1,1)}
@@ -175,14 +175,19 @@ def column(su, base, n, w, dy, compact=False, checkpoint=None):
             if remaining[p] < 0:
                 raise ArithmeticError(("More independent cycles than the signed character", n, w, y, p))
             rows.append(dict(length=y, parity=p, **record))
-    if any(remaining.values()):
+    if any(remaining.values()) and not allow_partial:
         raise ArithmeticError(("Products and translations have not exhausted the signed character", n,w,remaining))
     diagonal.word.cache_clear()
     diagonal.trace.cache_clear()
-    return dict(weight=w, colours=n, nonzero_sectors=rows)
+    record = dict(weight=w, colours=n, nonzero_sectors=rows)
+    if any(remaining.values()):
+        record["unreached_signed_index"] = [remaining[-1], remaining[1]]
+    return record
 
 
-def solve(repository, data, base, n, level, scratch, destination, compact=False):
+def solve(repository, data, base, n, level, scratch, destination, compact=False, weight=None, allow_partial=False):
+    if allow_partial and weight is None:
+        raise ValueError("Partial rank bounds require a single selected charge")
     su = native(repository)
     charges = dimensions(data,n,level)
     pins = dict(base_sha256=sha256(base.read_bytes()).hexdigest(),
@@ -191,24 +196,36 @@ def solve(repository, data, base, n, level, scratch, destination, compact=False)
     covered = set()
     totals = Counter()
     manifest = []
-    for w in sorted({dominant(k) for k in charges}):
+    weights = sorted({dominant(k) for k in charges})
+    if weight is not None:
+        if tuple(weight) not in weights:
+            raise ValueError("The selected charge is not a registered dominant charge at this level")
+        weights = [tuple(weight)]
+    for w in weights:
         tag = "-".join(map(str,w))+".json"
         path = scratch/tag
         if path.is_file():
             record = json.loads(path.read_bytes())
             if (record["colours"], tuple(record["weight"]),record["inputs"]) != (n,w,pins):
                 raise ValueError("The existing charge has different inputs")
+            if "unreached_signed_index" in record and not allow_partial:
+                raise ValueError("A partial charge cannot be used in a complete level")
         else:
             checkpoint = None
             if compact:
                 key = sha256(json.dumps([n,w,pins],sort_keys=True).encode()).hexdigest()
                 checkpoint = scratch / "lengths" / key
                 checkpoint.mkdir(parents=True, exist_ok=True)
-            record = column(su, base, n, w, charges[w], compact, checkpoint)
+            record = column(su, base, n, w, charges[w], compact, checkpoint, allow_partial)
             record["inputs"] = pins
             temp = path.with_suffix(".writing")
             temp.write_text(json.dumps(record,separators=(",",":"))+"\n")
             temp.replace(path)
+        if weight is not None:
+            temp = destination.with_suffix(".writing")
+            temp.write_bytes(path.read_bytes())
+            temp.replace(destination)
+            return
         orbit = sorted({rename_weight(w,*s) for s in PERMUTATIONS})
         if any(v in covered or charges[v] != charges[w] for v in orbit):
             raise ArithmeticError("Overlapping or unequal charge orbit")
@@ -242,5 +259,7 @@ if __name__ == "__main__":
     p.add_argument("--scratch", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--compact", action="store_true", help="Stream integral polynomials into compressed coefficient rows")
+    p.add_argument("--weight", type=int, nargs=5, help="Export the minors of one registered dominant charge as JSON")
+    p.add_argument("--allow-partial", action="store_true", help="Record an unreached signed index in a single-charge certificate")
     a = p.parse_args()
-    solve(a.repository.resolve(), a.data, a.base, a.colours, a.level, a.scratch, a.out, a.compact)
+    solve(a.repository.resolve(), a.data, a.base, a.colours, a.level, a.scratch, a.out, a.compact, a.weight, a.allow_partial)
