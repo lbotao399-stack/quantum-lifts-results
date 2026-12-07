@@ -1472,12 +1472,13 @@
     {
       "title": "A giant-graviton description reproduces a fortuitous result",
       "scope": "One explicitly selected non-Abelian fortuitous family or complete finite charge block.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "fortuity_paper",
-        "discussion"
+        "discussion",
+        "so6_wrapped_d3_pfaffian_pairings"
       ],
-      "next_action": "Choose one completely certified family and formulate a finite-rank brane quantization problem with testable outputs.",
+      "next_action": "Extend the correspondence to a finite block with an unprotected worldvolume excitation.",
       "id": "L-F07",
       "track": "D",
       "points": 1,
@@ -1489,8 +1490,16 @@
         "L-B08",
         "L-D06"
       ],
-      "receipts": [],
-      "assessment": "No such matched giant-graviton calculation is present in the audited record."
+      "receipts": [
+        {
+          "commit": "502c34e56e8fe3408307414a3ff2b1c27ffa4b93",
+          "path": "algorithms/so6_wrapped_giant/README.md",
+          "command": "python -B algorithms/so6_wrapped_giant/verify.py --production /path/to/c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+          "exit_code": 0,
+          "independent_review": "A separate native calculation expanded the five Pfaffian trace products on all 15 independent skew entries. It reproduced all 15 symmetric Wick coefficients, detected one rational relation on all 104625 monomials and found rank four on six Cartan jet specializations. Replaying the committed files passed. Changing the off-diagonal pairing by one was rejected."
+        }
+      ],
+      "assessment": "The finite-flux orientifold oscillator reproduces the full four-dimensional SO(6) degree-eleven scalar block, all 15 leading two-point coefficients and the single finite-rank trace relation. The four polarized double-translation descendants have independent Cartan restrictions and survive the admissible first-order channels. The oscillator predictions were frozen locally before the independent native computation."
     },
     {
       "title": "One physical mechanism explains and predicts the observed patterns",

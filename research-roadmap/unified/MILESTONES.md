@@ -1543,13 +1543,13 @@ Maximum: **13 points**.
 
 ### L-F07
 
-**A giant-graviton description reproduces a fortuitous result — 1 points — open**
+**A giant-graviton description reproduces a fortuitous result — 1 points — met**
 
 **Scored prerequisites:** F-D02, L-B08, L-D06.
 
-**Assessment:** No such matched giant-graviton calculation is present in the audited record.
+**Assessment:** The finite-flux orientifold oscillator reproduces the full four-dimensional SO(6) degree-eleven scalar block, all 15 leading two-point coefficients and the single finite-rank trace relation. The four polarized double-translation descendants have independent Cartan restrictions and survive the admissible first-order channels. The oscillator predictions were frozen locally before the independent native computation.
 
-**Next calculation:** Choose one completely certified family and formulate a finite-rank brane quantization problem with testable outputs.
+**Next calculation:** Extend the correspondence to a finite block with an unprotected worldvolume excitation.
 
 #### Source test L-F07
 
@@ -1569,7 +1569,7 @@ Maximum: **13 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [fortuity_paper](https://arxiv.org/abs/2402.10129v3); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [fortuity_paper](https://arxiv.org/abs/2402.10129v3); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [so6_wrapped_d3_pfaffian_pairings](https://github.com/lbotao399-stack/quantum-lifts-results/blob/502c34e56e8fe3408307414a3ff2b1c27ffa4b93/algorithms/so6_wrapped_giant/README.md).
 
 ### L-F08
 

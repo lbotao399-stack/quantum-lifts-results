@@ -1390,5 +1390,13 @@
     "review": "Independent sorted Cartan monomials reproduce 15 minors on explicit closed trace products at both 1000003 and 1000033. The signed native Euler and permutation characters reconstruct the upper bounds independently.",
     "commit": "e99bd92328f5bd8182b7fcc1b9e913196e913f5c",
     "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e99bd92328f5bd8182b7fcc1b9e913196e913f5c/algorithms/su_full_jet_census_20261206/README.md#complete-proper-product-characters-at-degrees-eleven-and-ten"
+  },
+  "so6_wrapped_d3_pfaffian_pairings": {
+    "title": "Wrapped SO(6) D3 states, finite-colour pairings and protected polarized descendants",
+    "path": "algorithms/so6_wrapped_giant/README.md",
+    "commit": "502c34e56e8fe3408307414a3ff2b1c27ffa4b93",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/502c34e56e8fe3408307414a3ff2b1c27ffa4b93/algorithms/so6_wrapped_giant/README.md",
+    "finding": "The complete scalar charge (0,0,11,0,0) has four reflection-odd wrapped-D3 states outside the stable SO restriction image. The locally frozen oscillator predictions include an off-diagonal coefficient 135862272000 and the relation (1,-12,12,32,-48). Four descendants at (1,1,9,1,1) survive the incoming and outgoing first-order channels under the pagewise Cartan theorem.",
+    "review": "A separate native calculation expanded the five Pfaffian trace products on all 15 independent skew entries. It reproduced all 15 symmetric Wick coefficients, detected one rational relation on all 104625 monomials and found rank four on six Cartan jet specializations. Replaying the committed files passed. Changing the off-diagonal pairing by one was rejected."
   }
 }

@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**65/100**; raw earned points **65/100**; **37/67** gates met.
+**66/100**; raw earned points **66/100**; **38/67** gates met.
 
 Rubric 1.0 · 2026-12-07 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **20**. Net official change from the fixed baseline: **+20**.
+New scientific gate points after the merger: **21**. Net official change from the fixed baseline: **+21**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -17,11 +17,11 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | A · Scientific foundation / 可信基础 | 13 | 13 |
 | B · Algorithms and Pro discovery / 算法 | 15 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 13 | 17 |
-| D · Physical understanding and prediction / 物理 | 9 | 13 |
+| D · Physical understanding and prediction / 物理 | 10 | 13 |
 | E · Perturbative lifts / 微扰提升 | 11 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **65** | **100** |
+| **Total** | **66** | **100** |
 
 ## High-score thresholds
 
@@ -75,7 +75,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-F04](MILESTONES.md#l-f04) | One lifted fortuitous class has an explicit recombining multiplet | 1 / 1 | met |
 | [L-F05](MILESTONES.md#l-f05) | Quantum products predict lifts beyond undressed classes | 0 / 1 | open |
 | [L-F06](MILESTONES.md#l-f06) | S-duality makes successful new operator-level predictions | 0 / 1 | open |
-| [L-F07](MILESTONES.md#l-f07) | A giant-graviton description reproduces a fortuitous result | 0 / 1 | open |
+| [L-F07](MILESTONES.md#l-f07) | A giant-graviton description reproduces a fortuitous result | 1 / 1 | met |
 | [L-F08](MILESTONES.md#l-f08) | One physical mechanism explains and predicts the observed patterns | 0 / 1 | open |
 | [F-E01](MILESTONES.md#f-e01) | A uniform first-differential lift family | 2 / 2 | met |
 | [F-E02](MILESTONES.md#f-e02) | Three certified orthogonal third-differential targets | 4 / 4 | met |
