@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Both translation images at three-colour level 26
+
+The joint translation rank is $210396+210396-46236=374556$ across all 615 charges. Six native minors at the balanced mixed charge settle the intersection in all 66 mixed two-dot charges. Six further degree-twelve diagrams give exact cohomology in 579 charges. [Proof, native ranks and replay](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-26-cohomology-and-translations)
+
 ## 2026-12-07 — Complete three-colour level-25 dressing quotient
 
 All $336840$ three-dot classes at level 25 are proper products, and $132564$ are translations. Across all 510 charges the dimension outside products and translations is $562152-(561918+228072-227844)=6$. The stable image has dimension $562146$. [Level-25 determinants and receipts](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-25-dressing-quotient) · [Product and translation characters at Taylor degrees nine and ten](../algorithms/su_full_jet_census_20261206/README.md#proper-products-and-translations-at-taylor-degrees-nine-and-ten)

@@ -28,7 +28,8 @@ def native_record(directory, member, command, env=None):
     return record
 
 
-def calculate(repository, data, colours, weight, output, scratch=None, stream_review=False, edge_minors=False):
+def calculate(repository, data, colours, weight, output, scratch=None, stream_review=False,
+              edge_minors=False, sparse_minors=False):
     root, pins = native_inputs(repository)
     degree = sum(weight)
     level = 2*degree + sum(weight[:2])
@@ -52,11 +53,16 @@ def calculate(repository, data, colours, weight, output, scratch=None, stream_re
         directory.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory() as build:
         binary = Path(build)/"adjacent"
-        first_source = source.with_name("adjacent_edge_minor.cpp") if edge_minors else source
+        first_sources = [source]
+        if sparse_minors:
+            first_sources = [source.with_name(k) for k in ("sparse_adjacent_edge.cpp", "sparse_minor.cpp")]
+        elif edge_minors:
+            first_sources = [source.with_name("adjacent_edge_minor.cpp")]
         subprocess.run(["c++", "-std=c++17", "-O3", "-I", str(root/"native"),
-                        "-I", str(root), str(first_source), "-o", str(binary)], check=True)
-        if edge_minors:
-            first_hash = sha256(first_source.read_bytes()).hexdigest()
+                        "-I", str(root), *map(str, first_sources), "-o", str(binary)], check=True)
+        if edge_minors or sparse_minors:
+            hashes = {p.name: sha256(p.read_bytes()).hexdigest() for p in first_sources}
+            first_hash = "-".join(hashes.values())
             edges = []
             for y in range(1, degree+1):
                 trial = seed_for(colours, prime, tag+f"/minor/{y}")
@@ -69,7 +75,7 @@ def calculate(repository, data, colours, weight, output, scratch=None, stream_re
                 edges.append({k: edge[k] for k in ("length", "seed", "source", "target", "minor")})
                 print(weight, "minor", y, edge["minor"]["rank"], flush=True)
             first = dict(mode="adjacent_rotation_minors", gauge=gauge, sector=list(native), j=level, prime=prime,
-                         seed=seed, edge_source_sha256={first_source.name:first_hash}, edges=edges)
+                         seed=seed, edge_source_sha256=hashes, edges=edges)
         else:
             first = native_record(directory, "minors.json", [str(binary), gauge, *map(str, native), str(prime), str(seed)])
         if (first["mode"] != "adjacent_rotation_minors" or first["gauge"] != gauge
@@ -84,14 +90,17 @@ def calculate(repository, data, colours, weight, output, scratch=None, stream_re
                 raise ArithmeticError("The native frames differ from the independent Weyl character")
             ranks.append(checked_minor(edge["minor"], dims[y+1], dims[y], prime))
 
-        chain = Path(build)/"chain"
-        subprocess.run(["c++", "-std=c++17", "-O3", str(root/"native/engine.cpp"), "-o", str(chain)], check=True)
         env = {**os.environ, "A_MARGIN": "3", "A_CHECK": "1", "A_SCALAR": "0", "A_VERB": "0",
                "A_NORHO": "1", "PAR_THREADS": "1"}
         reviewed = []
         # The independent builder regenerates its own frames and rank elimination.
         # Bound the saved frames, including the two neighbouring lengths at each cut.
         chain_end = min(6, degree) if stream_review else degree
+        if sparse_minors:
+            chain_end = 0
+        if chain_end:
+            chain = Path(build)/"chain"
+            subprocess.run(["c++", "-std=c++17", "-O3", str(root/"native/engine.cpp"), "-o", str(chain)], check=True)
         for start in range(1, chain_end+1, 3):
             stop = min(start+2, chain_end)
             args = [str(chain), "chain", gauge, *map(str, native), str(start), str(stop), str(second), str(other)]
@@ -109,7 +118,7 @@ def calculate(repository, data, colours, weight, output, scratch=None, stream_re
                 reviewed.append(dict(length=y, dimension=dims[y], incoming=ranks[y-1], outgoing=ranks[y],
                                      cohomology_upper=upper))
         replay_sources = {}
-        if stream_review and chain_end < degree:
+        if chain_end < degree:
             edge_source = Path(__file__).with_name("review_adjacent_edge.cpp")
             edge_hash = sha256(edge_source.read_bytes()).hexdigest()
             replay_sources[edge_source.name] = edge_hash
@@ -155,8 +164,11 @@ if __name__ == "__main__":
     p.add_argument("--scratch", type=Path, help="Retain completed native packets between runs")
     p.add_argument("--stream-review", action="store_true",
                    help="Check edges above length six one target skeleton at a time")
-    p.add_argument("--edge-minors", action="store_true",
-                   help="Build and checkpoint the first-prime minors in separate length frames")
+    framing = p.add_mutually_exclusive_group()
+    framing.add_argument("--edge-minors", action="store_true",
+                         help="Build and checkpoint the first-prime minors in separate length frames")
+    framing.add_argument("--sparse-minors", action="store_true",
+                         help="Evaluate batches of target functionals and check every edge on a fresh full frame")
     args = p.parse_args()
     calculate(args.repository.resolve(), args.data, args.colours, tuple(args.weight), args.out, args.scratch,
-              args.stream_review, args.edge_minors)
+              args.stream_review, args.edge_minors, args.sparse_minors)

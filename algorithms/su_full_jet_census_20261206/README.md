@@ -1548,3 +1548,57 @@ cmp "$scratch/su3-level25-three-dot-span.zip" data/su3-level25-three-dot-span.zi
 python -B level25_complete.py --repository "$production" --base "$scratch/su3-parent22.zip" \
   --packet data/su3-level25-three-dot-span.zip --all-minors --verify data/su3-level25-complete.json
 ~~~
+
+## Three-colour level-26 cohomology and translations
+
+At the six dotted-first rotation highest weights below, the ranks of the two adjacent classical differentials bound cohomology from above at each letter length. The sum of the absolute Euler characteristics in the two charge-conjugation parities bounds it from below in each Taylor diagram. The two bounds agree after restriction to each rotation weight. For example, at length eight and weight $(2,2,4,4,0)$ the exact dimension is $8301-3476-4753=72$. The first calculation records the nonzero minors at $1000003$. Independent frames at $1000033$ give the same adjacent ranks. [First two rotation columns](data/su3-degree12-two-dot-extremes.zip) · [Independent review](data/su3-degree12-two-dot-extremes-review.json) · [Length-eight example](data/su3-degree12-edge-22440.zip)
+
+| Rotation weight | $(2,2,4,4,0)$ | $(3,0,5,4,0)$ | $(3,0,6,3,0)$ | $(3,3,6,0,0)$ | $(4,1,7,0,0)$ | $(4,2,6,0,0)$ |
+|---|---:|---:|---:|---:|---:|---:|
+| Exact dimension | 157 | 136 | 225 | 147 | 198 | 321 |
+
+Subtracting the previously determined Taylor multiplicities gives six further degree-twelve diagrams by length. At physical level 26 this increases the exact coverage from 99 to 162 of the 198 degree-twelve charges. Across all degrees the 579 resolved charges have $358350+367143=725493$ formal permanent classes. The signed index gives a further lower bound of $185412$ on the other 36 charges. [Length vectors, parity checks and remaining charges](data/su3-level26-reconstructed-progress.json) · [Taylor-character reconstruction](level26_cohomology.py)
+
+Each dotted translation maps level 23 into level 26 at the same letter length. The two individual images are injective because their parent classes restrict independently to nonconstant diagonal jet polynomials. The two translations commute, so translating a level-20 class in both directions gives a common image. For final dotted degree at least two in either direction, the lowering identity proves that every common image arises this way. A zero component gives zero intersection. This leaves dotted degrees $(1,1)$. [Translation and lowering on the native coefficients](#proper-products-and-translations-at-taylor-degrees-nine-and-ten)
+
+At the balanced flavour weight $(4,3,3)$, take both sets of translated level-23 trace representatives. For lengths six through eleven their single-parent dimensions are $(53,261,447,362,151,27)$, and the common level-20 dimensions are $(15,52,67,46,13,0)$. Thus the joint ranks are at most $(91,470,827,678,289,54)$. Evaluating the native diagonal coefficients gives minors of precisely those orders, with determinants $(241401,473552,18700,285967,591964,144686)$ modulo $1000003$. A second implementation differentiates the trace words and recovers the same six determinants. The intersection modulo the double translations is a polynomial flavour representation of degree ten. Every possible irreducible contains $(4,3,3)$, as checked by two flavour character calculations. Its vanishing at this weight proves vanishing in all 66 mixed charges. [Native coefficient and flavour tests](level26_corner.py) · [Selected monomials and determinants](data/su3-level26-mixed-translations.json)
+
+| Taylor degree | Charges | Each single image | Intersection | Joint translation image |
+|---:|---:|---:|---:|---:|
+| 9 | 27 | 372 | 201 | 543 |
+| 10 | 105 | 31824 | 12357 | 51291 |
+| 11 | 180 | 130410 | 29859 | 230961 |
+| 12 | 198 | 47790 | 3819 | 91761 |
+| 13 | 105 | 0 | 0 | 0 |
+| **All** | **615** | **210396** | **46236** | **374556** |
+
+All perturbative differentials at this level vanish. The joint translation image has dimension $210396+210396-46236=374556$. The formal cohomology modulo translations has dimension at least $910905-374556=536349$. [Charge and length ranks](data/su3-level26-translations.json) · [Independent parent counts and lower-degree checks](level26_translations.py) · [Page cutoffs](data/su3-degree11-complete.json)
+
+~~~sh
+python -B rotation_minors.py --repository "$production" --colours 3 --prime 1000003 \
+  --weight 3 3 6 0 0 --weight 4 1 7 0 0 --scratch "$scratch/rotations" \
+  --out "$scratch/su3-degree12-two-dot-extremes.zip"
+cmp "$scratch/su3-degree12-two-dot-extremes.zip" data/su3-degree12-two-dot-extremes.zip
+python -B review_rotation_minors.py --repository "$production" --archive data/su3-degree12-two-dot-extremes.zip \
+  --verify data/su3-degree12-two-dot-extremes-review.json
+replay_level26_edge() {
+  label=$1
+  shift
+  python -B adjacent_rotation.py --repository "$production" --colours 3 --stream-review \
+    --scratch "$scratch/edges" --out "$scratch/su3-degree12-edge-$label.zip" "$@"
+  cmp "$scratch/su3-degree12-edge-$label.zip" "data/su3-degree12-edge-$label.zip"
+}
+replay_level26_edge 22440 --sparse-minors --weight 2 2 4 4 0
+replay_level26_edge 30540 --edge-minors --weight 3 0 5 4 0
+replay_level26_edge 30630 --edge-minors --weight 3 0 6 3 0
+replay_level26_edge 42600 --edge-minors --weight 4 2 6 0 0
+python -B level26_cohomology.py --repository "$production" --source "$scratch/su3-bmn.json" \
+  --rotations data/su3-degree12-two-dot-extremes.zip --review data/su3-degree12-two-dot-extremes-review.json \
+  --edges data/su3-degree12-edge-22440.zip data/su3-degree12-edge-30540.zip \
+    data/su3-degree12-edge-30630.zip data/su3-degree12-edge-42600.zip \
+  --verify data/su3-level26-reconstructed-progress.json
+python -B level26_corner.py --repository "$production" --base "$scratch/su3-parent20.zip" \
+  --verify data/su3-level26-mixed-translations.json
+python -B level26_translations.py --mixed data/su3-level26-mixed-translations.json \
+  --verify data/su3-level26-translations.json
+~~~
