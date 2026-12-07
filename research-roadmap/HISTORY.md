@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Three-colour level-22 product and translation quotients
+
+Across all 360 charges proper products have rank 127647, translations have rank 49614 and their intersection has dimension 49419. The joint rank equals the complete cohomology dimension 127842. [Representatives and native readback](../algorithms/su_full_jet_census_20261206/README.md#products-and-translations-at-three-colour-level-22)
+
 ## 2026-12-06 — Symplectic (6,5,4) and the derivative-free perturbative spectrum
 
 The final two spins at $(6,5,4)$ give zero and 37 classical classes. All 37 have proper-product witnesses, including one with vanishing Cartan restriction. At level 30 all 21926 exceptional classes and at least 169195 symplectic classes survive perturbatively. [Native cohomology](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-column-at-654) · [Perturbative proof](../algorithms/bmn_level_census_20261205/README.md#perturbative-survival-at-level-30)

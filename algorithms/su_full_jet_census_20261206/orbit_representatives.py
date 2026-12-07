@@ -16,11 +16,13 @@ from review_orbit_level import reviewed_cartan
 from weight_columns import classes, name
 
 
-def basis(su, data, n, record):
+def basis(su, data, n, record, parent_archive=None):
     if "rows" in record:
         return classes(record)
     w = tuple(record["weight"])
-    parents = native_parents(data / f"su{n}-through16.zip", n, w)
+    if parent_archive is None:
+        parent_archive = data / f"su{n}-through16.zip"
+    parents = native_parents(parent_archive, n, w)
     result = {}
     for row in record["nonzero_sectors"]:
         length, parity = row["length"], row["parity"]
@@ -39,7 +41,8 @@ def basis(su, data, n, record):
             if not vector:
                 raise ArithmeticError("A certified dressing has zero leading trace")
             vectors.append(vector)
-        if not len(vectors) == row["cohomology"] == row["cartan_lower"] or not row["determinant"]:
+        dimension = row["dimension"] if "dimension" in row else row["cohomology"]
+        if len(vectors) != dimension or row.get("cartan_lower", dimension) != dimension or not row["determinant"]:
             raise ArithmeticError("The lower-level dressing basis is incomplete")
         result[length,parity] = vectors
     return result

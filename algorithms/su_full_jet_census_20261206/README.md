@@ -628,3 +628,26 @@ python -B degree_eleven_census.py --repository "$production" --replay \
     --verify data/su3-degree11-census.json
 python -B review_degree_eleven.py data/su3-degree11-census.json
 ~~~
+
+## Products and translations at three-colour level 22
+
+In the 360 ordinary charges, the level-22 character has 7698 registered length and parity blocks. The 1794 nonzero blocks contain 127842 classes. Proper products span 127647 classes and the two holomorphic translations span 49614. Their intersection has dimension 49419. Thus 78228 classes remain in the product space modulo the intersection, and 195 remain in the translation space modulo the intersection. The joint span is
+
+$$
+127647+49614-49419=127842.
+$$
+
+For each of the 59 dominant charges the listed products and derivatives are closed leading representatives. Pairing them with their selected Cartan coefficient functionals gives a nonzero minor modulo $1000003$. Exact integer elimination on the same coordinates gives the ranks of the complete two subspaces. Transport under signed permutations covers all 360 charges. Their joint rank equals the independently computed full cohomology dimension at this level. The quotient by products and translations is zero. [Individual minors and intersections](data/su3-level22-span.zip) · [Independent check](data/su3-level22-span-review.json) · [Cohomology upper bound](data/su3-degree10-census.json)
+
+The 210 charges of level 19 supply 27612 parent representatives, with 116 nonzero determinants before orbit transport. Starting from the level-18 archive reconstructed above, the following commands rebuild the parents and repeat the Cartan tests. [Parent construction](dressed_representatives.py) · [Parent receipt](data/su3-level19-parents-review.json)
+
+~~~sh
+python -B dressed_representatives.py --repository "$production" --colours 3 --level 19 \
+    --previous "$scratch/su3-parent18.zip" --factors data/su3-through16.zip \
+    --previous-receipt data/su3-level18-parents-review.json \
+    --out "$scratch/su3-parent19.zip" --receipt "$scratch/su3-parent19.json"
+cmp "$scratch/su3-parent19.json" data/su3-level19-parents-review.json
+python -B review_cartan_level_span.py --repository "$production" --colours 3 --level 22 \
+    --base "$scratch/su3-parent19.zip" --archive data/su3-level22-span.zip --out "$scratch/su3-span22.json"
+cmp "$scratch/su3-span22.json" data/su3-level22-span-review.json
+~~~
