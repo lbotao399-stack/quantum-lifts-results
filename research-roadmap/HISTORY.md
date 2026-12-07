@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Wrapped D3 pairings at six colours
+
+Four odd Slater states correspond to four dressed Pfaffians at scalar degree eleven. The independent skew-matrix calculation reproduces all fifteen two-point coefficients and the relation $(1,-12,12,32,-48)$. At dotted-first charge $(1,1,9,1,1)$ the four polarized descendants have Cartan multiplier $1210$ and survive every formal order. [Finite-rank proof and pairings](../algorithms/so6_wrapped_giant/README.md)
+
 ## Complete proper-product characters at three-colour degree eleven and four-colour degree ten
 
 Mixed-weight determinants of orders totaling $130,275,94$ fix the last eight and five Taylor diagrams of the two quotients. The quotients by products and by products plus translations are now determined together on 5256 three-colour and 3862 four-colour positive charges. [Exact rank calculations](../algorithms/su_full_jet_census_20261206/README.md#complete-proper-product-characters-at-degrees-eleven-and-ten)

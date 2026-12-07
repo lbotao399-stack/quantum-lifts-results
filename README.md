@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+The wrapped D3-brane oscillator gives the complete four-state degree-eleven scalar block of $SO(6)$. All fifteen predicted two-point coefficients agree with direct Wick contractions on $104625$ colour monomials. Four mixed-flavour descendants have independent Cartan restrictions and survive the formal perturbative supercharge. [State correspondence, pairings and native replay](algorithms/so6_wrapped_giant/README.md)
+
 Proper products have rank $2069294$ in all 1260 three-colour degree-eleven charges through level 30 and $1276844$ in all 960 four-colour degree-ten charges through level 28. The quotient by products and both dotted translations has dimension $171$ and $0$ in these two slices. [Trace polynomials, both-prime determinants and weight tables](algorithms/su_full_jet_census_20261206/README.md#complete-proper-product-characters-at-degrees-eleven-and-ten)
 
 All 615 ordinary charges at three-colour level 26 give $910905$ formal permanent classes. At four-colour level 24, 454 of 475 charges give $687051$ classes. Across the two frozen windows, proper-product and translation quotients are both determined at 4758 and 3549 positive charges, respectively. [Census, quotient dimensions and independent checks](algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-26-and-product-quotients-in-both-windows)
