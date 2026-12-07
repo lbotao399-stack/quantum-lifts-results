@@ -30,13 +30,19 @@ def minor(height, columns):
                 indices.append(row)
                 values.append(value)
         offsets.append(len(indices))
-    rows = np.empty(min(height,len(columns)),dtype=np.intc)
+    return compressed_minor(height, np.frombuffer(offsets, dtype=np.intc),
+                            np.frombuffer(indices, dtype=np.intc), np.frombuffer(values, dtype=np.intc))
+
+
+def compressed_minor(height, offsets, indices, values):
+    width = len(offsets) - 1
+    if len(indices) != len(values) or len(indices) >= 2**31 or not 0 <= width < 2**31:
+        raise ValueError("Invalid compressed-column dimensions")
+    rows = np.empty(min(height,width),dtype=np.intc)
     selected = np.empty_like(rows)
     determinant = np.zeros(1,dtype=np.intc)
     _, routine = backend()
-    rank = routine(height,len(columns),len(indices),np.frombuffer(offsets,dtype=np.intc),
-                   np.frombuffer(indices,dtype=np.intc),np.frombuffer(values,dtype=np.intc),
-                   rows,selected,determinant)
+    rank = routine(height,width,len(indices),offsets,indices,values,rows,selected,determinant)
     if rank == -2:
         raise MemoryError("The sparse elimination workspace exhausted memory")
     if rank < 0 or not determinant[0]:

@@ -1,14 +1,18 @@
 """Construct products, translations and separating Cartan coefficients at a full physical level."""
 import argparse
 from collections import Counter
+from array import array
+from functools import lru_cache
 from hashlib import sha256
 import json
 from pathlib import Path
+import random
+from tempfile import NamedTemporaryFile
 from zipfile import ZipFile
 
 from flint import fmpz_mat, nmod_mat
 
-from cartan_dressings import Diagonal, PRIME, coefficient_rows, dressing_columns, native_parents, pivot_indices
+from cartan_dressings import Diagonal, PRIME, coefficient_rows, dressing_columns, iter_dressings, native_parents, pivot_indices
 from low_levels import native, save
 from orbit_level import PERMUTATIONS, dimensions, dominant, rename_weight
 
@@ -20,19 +24,129 @@ def span(columns, labels, products, upper):
     if not keys:
         raise ArithmeticError("Nonzero diagonal polynomials lost every coefficient modulo the prime")
     entries = [[poly.get(key, 0) for poly in columns] for key in keys]
+    return ranks_on_coefficients(entries, keys, labels, products)
+
+
+def ranks_on_coefficients(entries, keys, labels, products):
     matrix = nmod_mat([[v % PRIME for v in row] for row in entries], PRIME)
     basis = pivot_indices(matrix)
     det = int(nmod_mat([[row[j] % PRIME for j in basis] for row in entries], PRIME).det())
     if len(basis) != len(keys) or not det:
         raise ArithmeticError("The chosen dual coefficients fail to separate the cycles")
     proper = fmpz_mat([row[:products] for row in entries]).rank() if products else 0
-    translations = fmpz_mat([row[products:] for row in entries]).rank() if products<len(columns) else 0
+    translations = fmpz_mat([row[products:] for row in entries]).rank() if products<len(labels) else 0
     return dict(dimension=len(keys), products=proper, translations=translations,
                 intersection=proper+translations-len(keys), monomials=keys,
                 basis=[labels[j] for j in basis], determinant=det)
 
 
-def column(su, base, n, w, dy):
+def exact_sparse_rank(matrix, exact):
+    """Compute the rational rank on each connected component of the coefficient support."""
+    import numpy as np
+    from scipy.sparse import bmat
+    from scipy.sparse.csgraph import connected_components, maximum_bipartite_matching
+    from sparse_minor import compressed_minor
+
+    if not matrix.nnz:
+        return 0
+    support = matrix.copy()
+    support.data = np.ones(support.nnz, dtype=np.int8)
+    _, groups = connected_components(bmat([[None, support], [support.T, None]], format="csr"),
+                                     directed=False)
+    height = matrix.shape[0]
+    by_row, by_column = {}, {}
+    for i in np.flatnonzero(np.diff(matrix.indptr)):
+        by_row.setdefault(groups[i], []).append(i)
+    for j in np.unique(matrix.indices):
+        by_column.setdefault(groups[height+j], []).append(j)
+    residues = np.asarray([c % PRIME for c in exact], dtype=np.intc)
+    rank = 0
+    for group, rows in by_row.items():
+        block = matrix[rows][:, by_column[group]]
+        upper = int(np.count_nonzero(maximum_bipartite_matching(block, perm_type="column") >= 0))
+        mod = block.copy()
+        mod.data = residues[mod.data]
+        mod.eliminate_zeros()
+        witness = compressed_minor(mod.shape[1], mod.indptr, mod.indices, mod.data)
+        lower = len(witness["columns"])
+        if lower == upper:
+            rank += lower
+            continue
+        integral = fmpz_mat(*block.shape)
+        for i in range(block.shape[0]):
+            for k in range(block.indptr[i], block.indptr[i+1]):
+                integral[i, int(block.indices[k])] = exact[block.data[k]]
+        native_rank = integral.rank()
+        if not lower <= native_rank <= upper:
+            raise ArithmeticError("Incompatible modular, rational and support ranks")
+        rank += native_rank
+    return rank
+
+
+def compact_span(dressings, diagonal):
+    import numpy as np
+    from scipy.sparse import csc_matrix
+    from sparse_minor import compressed_minor
+
+    # Permuting the first N-1 colours fixes the last traceless entry. Rows
+    # in one monomial orbit differ only by the exterior reordering sign.
+    colours = diagonal.n-1
+    even_mask = sum(((1 << diagonal.width)-1) << (diagonal.width*colours*i)
+                    for i in range(len(diagonal.basis)))
+    odd_mask = sum(1 << (colours*i) for i in range(len(diagonal.basis)))
+
+    @lru_cache(maxsize=65536)
+    def representative(key):
+        even, odd = key
+        lanes = [((even >> (diagonal.width*j)) & even_mask, (odd >> j) & odd_mask)
+                 for j in range(colours)]
+        return all(a >= b for a,b in zip(lanes,lanes[1:]))
+
+    monomials, coefficients = {}, {}
+    offsets, row_ids, codes = array("i", [0]), array("i"), array("i")
+    labels = []
+    for label, polynomial in dressings:
+        labels.append(label)
+        for key, coefficient in polynomial.items():
+            if not representative(key):
+                continue
+            row_ids.append(monomials.setdefault(key, len(monomials)))
+            codes.append(coefficients.setdefault(coefficient, len(coefficients)))
+        offsets.append(len(row_ids))
+    if not labels:
+        return None
+    exact = list(coefficients)
+    matrix = csc_matrix((np.frombuffer(codes, dtype=np.intc), np.frombuffer(row_ids, dtype=np.intc),
+                         np.frombuffer(offsets, dtype=np.intc)), shape=(len(monomials), len(labels))).tocsr()
+    del row_ids, codes, offsets, coefficients
+    representative.cache_clear()
+    keys = list(monomials)
+    random.Random(1795).shuffle(keys)
+    matrix = matrix[[monomials[key] for key in keys]]
+    del monomials
+    residues = np.asarray([c % PRIME for c in exact], dtype=np.intc)
+    mod = matrix.copy()
+    mod.data = residues[mod.data]
+    mod.eliminate_zeros()
+    profile = compressed_minor(len(labels), mod.indptr, mod.indices, mod.data)
+    del mod
+    pivots = profile["columns"]
+    keys = [keys[i] for i in pivots]
+    if not keys:
+        raise ArithmeticError("Nonzero diagonal polynomials lost every coefficient modulo the prime")
+    selected = matrix[pivots]
+    del matrix
+    products = sum(len(label) == 8 for label in labels)
+    basis = profile["rows"]
+    proper = (len(keys) if all(j < products for j in basis)
+              else exact_sparse_rank(selected[:, :products], exact))
+    translations = exact_sparse_rank(selected[:, products:], exact)
+    return dict(dimension=len(keys), products=proper, translations=translations,
+                intersection=proper+translations-len(keys), monomials=keys,
+                basis=[labels[j] for j in basis], determinant=profile["determinant"])
+
+
+def column(su, base, n, w, dy, compact=False, checkpoint=None):
     diagonal = Diagonal(n, w)
     parents = native_parents(base,n,w)
     limit = {p:sum(p*(-1)**y*finite for (y,par),(_,finite) in dy.items() if par==p) for p in (-1,1)}
@@ -42,8 +156,20 @@ def column(su, base, n, w, dy):
         p = (-1)**y
         if not dy[y,p][1]:
             continue
-        columns, labels, products = dressing_columns(su, diagonal, parents, w, y, p)
-        record = span(columns, labels, products, remaining[p])
+        path = checkpoint / f"{y}.json" if checkpoint else None
+        if path and path.is_file():
+            record = json.loads(path.read_bytes())
+        else:
+            if compact:
+                record = compact_span(iter_dressings(su, diagonal, parents, w, y, p), diagonal)
+            else:
+                columns, labels, products = dressing_columns(su, diagonal, parents, w, y, p)
+                record = span(columns, labels, products, remaining[p])
+            if path:
+                with NamedTemporaryFile(mode="w", dir=checkpoint, delete=False) as out:
+                    json.dump(record, out, separators=(",", ":"))
+                Path(out.name).replace(path)
+                print("length", w, y, record["dimension"] if record else 0, flush=True)
         if record is not None:
             remaining[p] -= record["dimension"]
             if remaining[p] < 0:
@@ -56,7 +182,7 @@ def column(su, base, n, w, dy):
     return dict(weight=w, colours=n, nonzero_sectors=rows)
 
 
-def solve(repository, data, base, n, level, scratch, destination):
+def solve(repository, data, base, n, level, scratch, destination, compact=False):
     su = native(repository)
     charges = dimensions(data,n,level)
     pins = dict(base_sha256=sha256(base.read_bytes()).hexdigest(),
@@ -73,7 +199,12 @@ def solve(repository, data, base, n, level, scratch, destination):
             if (record["colours"], tuple(record["weight"]),record["inputs"]) != (n,w,pins):
                 raise ValueError("The existing charge has different inputs")
         else:
-            record = column(su, base, n, w, charges[w])
+            checkpoint = None
+            if compact:
+                key = sha256(json.dumps([n,w,pins],sort_keys=True).encode()).hexdigest()
+                checkpoint = scratch / "lengths" / key
+                checkpoint.mkdir(parents=True, exist_ok=True)
+            record = column(su, base, n, w, charges[w], compact, checkpoint)
             record["inputs"] = pins
             temp = path.with_suffix(".writing")
             temp.write_text(json.dumps(record,separators=(",",":"))+"\n")
@@ -110,5 +241,6 @@ if __name__ == "__main__":
     p.add_argument("--level", type=int, required=True)
     p.add_argument("--scratch", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
+    p.add_argument("--compact", action="store_true", help="Stream integral polynomials into compressed coefficient rows")
     a = p.parse_args()
-    solve(a.repository.resolve(), a.data, a.base, a.colours, a.level, a.scratch, a.out)
+    solve(a.repository.resolve(), a.data, a.base, a.colours, a.level, a.scratch, a.out, a.compact)

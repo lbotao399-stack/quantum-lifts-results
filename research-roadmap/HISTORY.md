@@ -1,5 +1,13 @@
 # Roadmap history
 
+## 2026-12-07 — All hooks at the registered unitary endpoints
+
+At three colours the six additional Taylor hooks give $14315+53364+32791=100470$ permanent classes. At four colours six hooks give $4410+50925+64495=119830$. The full-window lower bounds are $3930526$ through level 30 and $6248397$ through level 28. The computation checks 64 auxiliary Cartan determinants and counts each ordinary charge inside its original endpoint. [Proof and coefficients](../algorithms/su_full_jet_census_20261206/README.md#all-taylor-hooks-in-the-registered-windows)
+
+## 2026-12-07 — Four-colour level-22 product quotient
+
+All 360 charges give $294975+99354-98961=295368$ independent classes. The quotient by proper products has dimension $393$. Translations span this quotient. All determinants and rational ranks replay from the level-19 parent archive. [Certificates and reproduction](../algorithms/su_full_jet_census_20261206/README.md#products-and-translations-at-four-colour-level-22)
+
 ## 2026-12-07 — Three-colour degree-eleven Cartan image
 
 Two more injective charges give $1175915$ classes in 34 Taylor diagrams. Three ordinary-weight inequalities, with nonnegative coefficients $768,384,384$, give $69504+72576=142080$ further permanent classes. Accounting for the 2220 already counted at level 23 raises the full-window lower bound from $3459148$ to $3830056$. [Native minors, weight identities and exact replay](../algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-eleven-image-through-level-30)

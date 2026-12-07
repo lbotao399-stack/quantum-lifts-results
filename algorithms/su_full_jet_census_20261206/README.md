@@ -789,3 +789,58 @@ python -B balanced_bmn_cartan.py --repository "$production" --colours 4 \
     --certificate data/su4-degree11-balanced-minors.json --verify data/su4-degree11-balanced.json
 python -B review_balanced_bmn_cartan.py --repository "$production" data/su4-degree11-balanced.json
 ~~~
+
+## Products and translations at four-colour level 22
+
+The 59 dominant charges cover all 360 ordinary charges and 7698 length/parity blocks. In the 1854 nonzero blocks the proper products and translations have dimensions $294975$ and $99354$. Their intersection has dimension $98961$. The native classical dimension at this level gives
+
+$$
+294975+99354-98961=295368,\qquad 295368-294975=393,\qquad
+295368-(294975+99354-98961)=0.
+$$
+
+The constructor selects integral Cartan coefficients up to simultaneous permutations of the first three diagonal entries. Rows related by such a permutation differ by the exterior reordering sign. The checker decodes each selected monomial into a sorted list of independent diagonal variables. It recomputes products with the Grassmann sign and translations by raising one variable in each parent monomial with its divided-power coefficient. In each block it verifies the joint determinant and both rational ranks. The full cohomology dimension was fixed by the degree-ten and derivative-free calculations above. The product and translation ranks are therefore exact in cohomology. [Cartan minors](data/su4-level22-span.zip) · [Independent replay](data/su4-level22-span-review.json)
+
+~~~sh
+python -B cartan_level_span.py --repository "$production" --colours 4 --level 22 --compact \
+    --base "$scratch/su4-parent19.zip" --scratch "$scratch/su4-span22" --out "$scratch/su4-span22.zip"
+cmp "$scratch/su4-span22.zip" data/su4-level22-span.zip
+python -B review_cartan_level_span.py --repository "$production" --colours 4 --level 22 \
+    --base "$scratch/su4-parent19.zip" --archive data/su4-level22-span.zip --out "$scratch/su4-span22-review.json"
+cmp "$scratch/su4-span22-review.json" data/su4-level22-span-review.json
+~~~
+
+## All Taylor hooks in the registered windows
+
+At total Taylor degree $q$ and physical level $j$, the two dotted directions contribute $j-2q$ boxes. Each of the three theta directions contributes at most one box to the first row of a Taylor diagram. A hook of first-row length $k$ in this charge therefore satisfies
+
+$$
+k\leq \min(q,j-2q+3).
+$$
+
+On the face with one dotted and one theta direction, dotted degree $k-1$ detects the hooks of widths $k-1$ and $k$. The neighbouring face of dotted degree zero detects only the column. At each letter number, successive subtraction gives the multiplicity of width $k$ and its proper-product multiplicity. The auxiliary face has physical level $2q+k-1\leq j+2$. Thus one-direction faces through levels 32 and 30 suffice for the original three- and four-colour windows through levels 30 and 28. The ordinary charges counted below all lie in those original windows. [One-direction current algebra](#one-dotted-direction-at-every-derivative-order) · [Taylor polarization and closed completions](#permanent-taylor-hook-classes)
+
+The polynomial and exterior trace generators give the face dimensions by explicit monomial enumeration and by multiplication of their Hilbert factors. At the two added face levels, 33 three-colour and 31 four-colour nonzero Cartan determinants verify independence. For each retained diagram the exterior-power character agrees with strip addition at every registered weight. The following increments exclude all previously counted diagrams. Each new class has letter number strictly below $q$ and first-row length at least four. This also removes overlap with the maximal-length and derivative-free Taylor counts. [Constructor and checks](full_window_hooks.py)
+
+| Colours | Taylor degree | Additional hook widths | Additional permanent classes |
+|---:|---:|---|---:|
+| 3 | 12 | 8, 9 | $455\cdot29+70\cdot16=14315$ |
+| 3 | 13 | 6, 7 | $768\cdot58+140\cdot63=53364$ |
+| 3 | 14 | 4, 5 | $781\cdot31+165\cdot52=32791$ |
+| 4 | 11 | 8, 9 | $300\cdot14+42\cdot5=4410$ |
+| 4 | 12 | 6, 7 | $595\cdot75+105\cdot60=50925$ |
+| 4 | 13 | 4, 5 | $650\cdot77+135\cdot107=64495$ |
+
+At three colours all $100470$ new classes are proper products. At four colours the new proper-product dimension is $119488$ and the quotient has dimension $119830-119488=342$. The resulting lower bounds on formal permanent cohomology are
+
+$$
+3830056+14315+53364+32791=3930526,\qquad
+6128567+4410+50925+64495=6248397.
+$$
+
+The physical-level increments are $15054+85416$ at levels 29 and 30, and $17710+102120$ at levels 27 and 28. [Three-colour minors and multiplicities](data/su3-full-window-hooks.json) · [Four-colour minors and multiplicities](data/su4-full-window-hooks.json)
+
+~~~sh
+python -B full_window_hooks.py --colours 3 --verify data/su3-full-window-hooks.json
+python -B full_window_hooks.py --colours 4 --verify data/su4-full-window-hooks.json
+~~~

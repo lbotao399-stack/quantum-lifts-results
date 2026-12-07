@@ -122,8 +122,7 @@ def weight_dims(source,n,w):
                         for j in (2,4)) for i,(y,p) in enumerate(certificate['coordinates'])}
 
 
-def dressing_columns(su, cartan, parents, w, y, p):
-    columns, labels = [], []
+def iter_dressings(su, cartan, parents, w, y, p):
     @lru_cache(maxsize=None)
     def parent_diagonal(charge, length, parity, index):
         return cartan.expression(parents[charge][length,parity][index])
@@ -139,9 +138,7 @@ def dressing_columns(su, cartan, parents, w, y, p):
                         continue
                     value = multiply(parent_diagonal(lower,length,parity,i), parent_diagonal(upper,*other,j))
                     if value:
-                        labels.append([lower,length,parity,i,upper,*other,j])
-                        columns.append(value)
-    nproducts = len(columns)
+                        yield [lower,length,parity,i,upper,*other,j], value
     for direction in (0,1):
         if w[direction]:
             parent = list(w)
@@ -149,8 +146,15 @@ def dressing_columns(su, cartan, parents, w, y, p):
             for i, vector in enumerate(parents[tuple(parent)].get((y,p),())):
                 value = cartan.expression(derivative(su,vector,direction))
                 if value:
-                    labels.append([direction,i])
-                    columns.append(value)
+                    yield [direction,i], value
+
+
+def dressing_columns(su, cartan, parents, w, y, p):
+    columns, labels = [], []
+    for label, value in iter_dressings(su, cartan, parents, w, y, p):
+        labels.append(label)
+        columns.append(value)
+    nproducts = sum(len(label) == 8 for label in labels)
     return columns,labels,nproducts
 
 

@@ -7,12 +7,11 @@ import json
 from pathlib import Path
 from zipfile import ZipFile
 
-from flint import fmpz_mat, nmod_mat
-
 from frontier import blocks
 from low_levels import native
 from orbit_level import check_letters, dimensions
 from review_cartan_dressings import CoordinateCheck
+from review_dressing_coefficients import sector_ranks
 from weight_columns import name
 
 
@@ -80,21 +79,7 @@ def check_column(archive, n, w, dy, cert):
         basis = [tuple(tuple(v) if isinstance(v,list) else v for v in r) for r in row["basis"]]
         if len(basis)!=h or len(keys)!=h or len(set(keys))!=h or len(set(basis))!=h:
             raise ValueError("Invalid dual basis")
-        keep = set(basis)
-        selected = {}
-        proper, translated = [], []
-        for recipe in recipes(sizes,w,y,p):
-            polynomial = check.selected_vector(recipe,y,p)
-            coords = [polynomial.get(k,0) for k in keys]
-            if recipe in keep:
-                selected[recipe] = coords
-            if any(coords):
-                (proper if len(recipe)==8 else translated).append(coords)
-        if set(selected)!=keep:
-            raise ArithmeticError("The published representative is absent from the complete factor enumeration")
-        det = int(nmod_mat([[x % 1000003 for x in selected[r]] for r in basis],1000003).det())
-        pr = int(fmpz_mat(proper).rank()) if proper else 0
-        tr = int(fmpz_mat(translated).rank()) if translated else 0
+        det, pr, tr = sector_ranks(check, keys, basis, recipes(sizes,w,y,p), y, p)
         if not det or (det,pr,tr,pr+tr-h)!=(row["determinant"],row["products"],row["translations"],row["intersection"]):
             raise ArithmeticError(("Independent determinant or dressing subspace differs",n,w,y,p))
         remaining[p] -= h
