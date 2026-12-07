@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Six vanishing second differentials
+
+Graviton-product ranks $341,353,463$ and the earlier diagonal minors determine the Cartan kernels of six full target rotations. The three-colour dimensions on 21 additional final-page charges sum to $32367$. The lower bound over the full three-colour window increases by $2470$. [Native ranks and charge support](../algorithms/su_full_jet_census_20261206/README.md#six-vanishing-second-differentials)
+
 ## Six higher-degree Taylor multiplicities
 
 Two-prime adjacent differential ranks and conjugation-resolved indices determine four Taylor diagrams at three colours and two at four. The newly certified classical dimensions total $3927319-3654556=272763$ and $2963462-2894246=69216$. At three colours $5714-5693=21$ classically resolved charges still meet possible higher differentials. [Minors, character replay and charge counts](../algorithms/su_full_jet_census_20261206/README.md#six-higher-degree-taylor-multiplicities)

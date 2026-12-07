@@ -2228,3 +2228,46 @@ for n in 3 4; do
     --packet "$charges.json" --extension "$lengths.json" --verify "$charges-review.json"
 done
 ~~~
+
+## Six vanishing second differentials
+
+At the following ordinary weights, independent graviton products exhaust the classical cohomology on restriction to diagonal matrices. Each reported rank is the order of a determinant that is nonzero at both primes. [Three-colour determinants](data/su3-higher-graviton-faces-review.json) · [Four-colour determinants](data/su4-higher-graviton-faces-review.json)
+
+| Group | Dotted-first weight | Letter lengths | Ranks | Total |
+|---|---|---|---|---:|
+| $SU(3)$ | $(2,0,8,3,0)$ | 8 through 13 | $2,36,114,127,56,6$ | 341 |
+| $SU(3)$ | $(5,0,6,1,0)$ | 6 through 10 | $18,97,141,82,15$ | 353 |
+| $SU(4)$ | $(3,0,8,1,0)$ | 8 through 12 | $43,149,191,76,4$ | 463 |
+
+The kernel of classical Cartan restriction is a Taylor subrepresentation. A vanishing kernel on a weight excludes the kernel on every copy of each diagram occurring at that weight. On the previously computed balanced $SU(3)$ weight $(1,1,4,3,3)$, the two missing diagonal dimensions have already been assigned to the diagram $(3,3,3,3)$ at length nine. Removing this diagram, the three-colour product certificates give 54 Cartan-injective diagrams. All 33 four-colour diagrams tested this way are Cartan-injective. Taylor coefficients of single gravitons have closed completions, and the marked product of closed completions has their ordinary product as its leading term. [Balanced kernel calculation](#the-complete-three-colour-level-26-product-space) · [Graviton completion and marked product](#permanent-taylor-hook-classes)
+
+For the six target rotations below, Weyl subtraction shows that each Taylor summand is among the detected diagrams or the previously certified hooks. Cartan restriction is therefore injective on the entire classical target. Every incoming perturbative boundary restricts to zero on its page. In particular, the induced second differential $d_2$ has rank zero in each row, including all first-correction choices. [Three-colour calculation](data/su3-graviton-page-bounds.json) · [Four-colour calculation](data/su4-graviton-page-bounds.json) · [Pagewise Cartan theorem](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+| Group | Source rotation | Target rotation | Rank of $d_2$ |
+|---|---|---|---:|
+| $SU(3)$ | $(1,0,8,3,2)$ | $(3,2,6,1,0)$ | 0 |
+| $SU(3)$ | $(1,1,8,2,2)$ | $(3,3,6,0,0)$ | 0 |
+| $SU(3)$ | $(2,0,8,2,2)$ | $(4,2,6,0,0)$ | 0 |
+| $SU(4)$ | $(1,0,7,3,2)$ | $(3,2,5,1,0)$ | 0 |
+| $SU(4)$ | $(1,1,7,2,2)$ | $(3,3,5,0,0)$ | 0 |
+| $SU(4)$ | $(2,0,7,2,2)$ | $(4,2,5,0,0)$ | 0 |
+
+At three colours the remaining allowed differentials have no support on the 21 ordinary charges identified above. Their final dimensions sum to $12\cdot2155+6\cdot674+3\cdot821=32367$. The exact final dimension on all 5714 classically resolved charges is $3894952+32367=3927319$. Separating the uncoupled rotations in the conjugation-resolved Euler count raises the lower bound for the **entire** three-colour window from $15308712$ to $15311182$. The four-colour window retains its bound of $17772227$. The replay rebuilds the Taylor cochain multiplicities from all ordinary character rows and counts the maximal even-odd cancellations after subtracting permanent classes. [Three-colour independent check](data/su3-graviton-page-bounds-review.json) · [Four-colour independent check](data/su4-graviton-page-bounds-review.json)
+
+~~~sh
+for n in 3 4; do
+  case "$n" in
+    3) census=data/su3-level26-nine-edges.json; set -- --weight 2 0 8 3 0 --weight 5 0 6 1 0 ;;
+    4) census=data/su4-level24-ten-edges.json; set -- --weight 3 0 8 1 0 ;;
+  esac
+  source="$scratch/su$n-bmn.json"
+  faces="data/su$n-higher-graviton-faces"
+  bounds="data/su$n-graviton-page-bounds"
+  python -B evaluated_product_faces.py --repository "$production" --source "$source" --census "$census" \
+    --extension "data/su$n-next-rotation-lengths.json" --colours "$n" --lanes 7 "$@" --verify "$faces.json"
+  python -B review_evaluated_product_faces.py --repository "$production" --source "$source" \
+    --charges "data/su$n-next-rotation-charges.json" --packet "$faces.json" --verify "$faces-review.json"
+  python -B graviton_page_bounds.py --repository "$production" --source "$source" --colours "$n" --verify "$bounds.json"
+  python -B review_graviton_page_bounds.py --repository "$production" --packet "$bounds.json" --verify "$bounds-review.json"
+done
+~~~

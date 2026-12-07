@@ -202,10 +202,10 @@ def weight_certificate(su,n,w,dimensions,lanes,kernel=None):
     return face
 
 
-def calculate(repository,data,source,census,n,weights,lanes):
+def calculate(repository,data,source,census,n,weights,lanes,extension=None):
     if lanes<1 or len(set(weights))!=len(weights):
         raise ValueError("Duplicate weights or no exterior generators")
-    known,pins=known_lengths(data,n,source,census)
+    known,pins=known_lengths(data,n,source,census,extension)
     su=native(repository)
     faces=[]
     for w in weights:
@@ -224,6 +224,7 @@ if __name__=="__main__":
     for key in ("repository","source","census"):
         p.add_argument("--"+key,type=Path,required=True)
     p.add_argument("--data",type=Path,default=Path(__file__).resolve().parent/"data")
+    p.add_argument("--extension",type=Path)
     p.add_argument("--colours",type=int,choices=(3,4),required=True)
     p.add_argument("--weight",type=int,nargs=5,action="append",required=True)
     p.add_argument("--lanes",type=int,required=True)
@@ -231,7 +232,7 @@ if __name__=="__main__":
     m.add_argument("--out",type=Path)
     m.add_argument("--verify",type=Path)
     a=p.parse_args()
-    record=calculate(a.repository.resolve(),a.data,a.source,a.census,a.colours,list(map(tuple,a.weight)),a.lanes)
+    record=calculate(a.repository.resolve(),a.data,a.source,a.census,a.colours,list(map(tuple,a.weight)),a.lanes,a.extension)
     raw=(json.dumps(record,separators=(",",":"))+"\n").encode()
     if a.out:
         a.out.write_bytes(raw)
