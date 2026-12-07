@@ -1398,5 +1398,13 @@
     "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/502c34e56e8fe3408307414a3ff2b1c27ffa4b93/algorithms/so6_wrapped_giant/README.md",
     "finding": "The complete scalar charge (0,0,11,0,0) has four reflection-odd wrapped-D3 states outside the stable SO restriction image. The locally frozen oscillator predictions include an off-diagonal coefficient 135862272000 and the relation (1,-12,12,32,-48). Four descendants at (1,1,9,1,1) survive the incoming and outgoing first-order channels under the pagewise Cartan theorem.",
     "review": "A separate native calculation expanded the five Pfaffian trace products on all 15 independent skew entries. It reproduced all 15 symmetric Wick coefficients, detected one rational relation on all 104625 monomials and found rank four on six Cartan jet specializations. Replaying the committed files passed. Changing the off-diagonal pairing by one was rejected."
+  },
+  "unitary_stable_colour_and_products": {
+    "title": "The stable image and proper products at two unitary ranks",
+    "path": "algorithms/su_full_jet_census_20261206/README.md",
+    "finding": "The classical stable-colour image and proper products are determined simultaneously in 5243 nonzero SU(3) charges containing 3230136 classes, and 3841 nonzero SU(4) charges containing 2461285 classes. In these sectors the fortuitous dimensions are 329 and zero. All degree-eleven SU(3) charges in the frozen window have stable rank 2069835 out of 2070090.",
+    "review": "The cyclic trace complex is the cellular cochain complex of labelled circle positions modulo rotation. Independent rational elimination matches its connected hooks on 5634 native words. Young restriction and signed cycles independently reproduce all reported ordinary charges. Remaining charge/length blocks are outside this claim.",
+    "commit": "4e33ed270df6310b46e9e55fe4b47472251a52a7",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/4e33ed270df6310b46e9e55fe4b47472251a52a7/algorithms/su_full_jet_census_20261206/README.md#stable-colour-and-the-proper-product-quotient"
   }
 }
