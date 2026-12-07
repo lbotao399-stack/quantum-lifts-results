@@ -1062,9 +1062,10 @@
         "su3_level26_translation_images",
         "unitary_translation_product_ward",
         "su3_seven_letter_exterior_translations",
-        "su4_level23_four_rotations"
+        "su4_level23_four_rotations",
+        "su4_complete_level23_and_one_dot_products"
       ],
-      "next_action": "Resolve the last three Taylor diagrams in each new level and determine the proper-product quotients.",
+      "next_action": "Resolve the remaining three-colour level-26 Taylor diagram and finish the four-colour level-23 proper-product census.",
       "id": "L-B06",
       "track": "C",
       "points": 1,
@@ -1076,7 +1077,7 @@
         "F-A05"
       ],
       "receipts": [],
-      "assessment": "The complete cohomology and dressing quotients reach SU(3) level 25 and SU(4) level 22. Exact cohomology covers 579 of 615 three-colour level-26 charges and 366 of 390 four-colour level-23 charges."
+      "assessment": "Complete cohomology reaches SU(3) level 25 and SU(4) level 23. All 390 four-colour level-23 charges have total dimension 512754, with all 166716 one-dot dimensions spanned by proper products. At three colours 579 of 615 level-26 charges are resolved."
     },
     {
       "title": "Unseeded discovery completes two gauge-family level scans",
@@ -1817,7 +1818,8 @@
         "su3_wide_degree_twelve_survival_bounds",
         "su3_one_dot_product_diagrams",
         "su4_level23_four_rotations",
-        "unitary_formal_rotation_indices"
+        "unitary_formal_rotation_indices",
+        "su4_complete_level23_and_one_dot_products"
       ],
       "next_action": "Compute the order-two maps from the two reduced three-colour source diagrams and continue the remaining regional and named-target calculations.",
       "id": "L-D10",
@@ -1834,7 +1836,7 @@
         "L-D06"
       ],
       "receipts": [],
-      "assessment": "The independently reproduced formal lower bounds are 10420994 at three colours through level 30 and 12372947 at four colours through level 28. The charge and rotation selection leaves 117 and 94 possible pairs, all at orders one and two. Individual ranks, regional coverage and named targets remain open."
+      "assessment": "Formal survivor dimensions are at least 10420994 for SU(3) through level 30 and 12761735 for SU(4) through level 28. Two more four-colour first-order maps vanish. There remain 117 three-colour and 92 four-colour rotation pairs at orders one and two. At four colours 3863 of 5543 complete ordinary charges have exactly 2461286 final dimensions. Regional and named targets remain open."
     },
     {
       "title": "Known protected sectors are rigorously removed from the instanton search",
