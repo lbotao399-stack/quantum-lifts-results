@@ -109,7 +109,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 |---|---|---|
 | F-B04 | None | Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio. |
 | F-B06 | None | After the generic engine exists, freeze an unseen SO(11) search window and run one fully logged budgeted discovery trial. |
-| F-E05 | None | Choose a complete d1-surviving source/target channel and decide its full d2 quotient. |
+| F-E05 | None | Test an admissible higher-level or different-family channel whose target has a nonzero Cartan kernel and compute the full first-page quotient. |
 | F-E06 | None | Search beyond the two excluded unitary windows or use a different gauge family, with both endpoints and every lower correction accounted for. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
 | F-B05 | F-B04 | Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks. |
