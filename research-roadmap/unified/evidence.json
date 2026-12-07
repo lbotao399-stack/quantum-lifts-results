@@ -1238,5 +1238,21 @@
     "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5210e70abb36ba9b82d68e77f3200e312485a8c8/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-of-all-64-four-colour-components",
     "finding": "The complete nine-letter Taylor multiplet at SU(4) contributes 1, 6, 15, 20, 15, 6 and 1 permanent classes at physical levels 30 through 36. This extends the perturbative decision to the full rectangle.",
     "review": "The reverse Taylor identity passes 764799 rational four-colour equations on single letters and all 225 ordered colour pairs. Exterior lowering, strip tableaux and signed cycles give identical weights. Degree-ten Cartan injectivity excludes the only second-order target at (5,5,0,0,0), length eight. All higher outgoing orders are kinematically empty."
+  },
+  "su4_rectangle_all_lengths": {
+    "title": "All letter lengths of the four-colour Taylor rectangle",
+    "path": "algorithms/su_full_jet_census_20261206/README.md",
+    "commit": "88d05ace32455848e5cbbcde21e7ed36532c7428",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/88d05ace32455848e5cbbcde21e7ed36532c7428/algorithms/su_full_jet_census_20261206/README.md#all-lengths-of-the-four-colour-rectangle",
+    "finding": "The positive-parity proper products have multiplicities 1, 1 and 2 at lengths four, six and eight. The length-nine primitive gives one more copy. The 320 permanent dimensions at physical levels 30 through 36 split as 5, 30, 75, 100, 75, 30 and 5.",
+    "review": "The finite cochain character agrees with the native minor dimensions. Rational exterior-monomial product ranks and the length-nine cycle attain the adjacent-rank bounds. At primes 1000003 and 1000033 the two terminal parity ranks are 1 and 18."
+  },
+  "su3_narrow_second_sources": {
+    "title": "Two source diagrams of the three-colour second differential",
+    "path": "algorithms/su_full_jet_census_20261206/README.md",
+    "commit": "88d05ace32455848e5cbbcde21e7ed36532c7428",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/88d05ace32455848e5cbbcde21e7ed36532c7428/algorithms/su_full_jet_census_20261206/README.md#two-source-diagrams-for-the-three-colour-second-differential",
+    "finding": "After removing classes obtained from completed derivative-free sources, the level-29 channel has Taylor diagram (4,3,3,3,1). The level-30 channel also admits (4,4,3,3). The possible boundary dimensions on the two target levels are (0,0), (0,1) and (6,1).",
+    "review": "Weyl alternation and labelled equivariant surjections agree on all twelve cochain dimensions. Six complementary forward shears pair the fifth exterior power nondegenerately with the top line. The two actual second-page ranks remain open."
   }
 }
