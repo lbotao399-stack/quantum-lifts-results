@@ -506,3 +506,38 @@ do
     --colours "$n" --verify "data/su$n-maximal-length.json"
 done
 ~~~
+
+## Permanent Taylor hook classes
+
+At Taylor degree $q$, use the face with one dotted coordinate of degree $a$ and one theta coordinate of degree $q-a$. Adding its horizontal and vertical strips gives just the hooks with first row $a$ and $a+1$, each once when $0<a<q$. At $a=0$ only the column occurs. At each length and conjugation parity, subtract the preceding hook from the known face dimension. Apply this subtraction to cochains, both boundary ranks, cohomology and the image of proper products. Classical Taylor polarization preserves all five spaces. The kernel of Cartan restriction is also a Taylor subrepresentation. The native Cartan minor on the face has full cohomology rank, so neither hook can contain a copy of that kernel. [Current-algebra basis and Cartan minors](#one-dotted-direction-at-every-derivative-order)
+
+For example, at three colours and $q=11$, the hook $(4,1,1,1,1,1,1,1)$ has cohomology multiplicities $9,9,2$ at lengths $8,9,10$. For any ordinary charge, the hook representation is the exterior power of the standard permutation representation whose degree equals the number of boxes below the first row. Restricted to the permutations within the five charge entries, the standard representation splits into the standard representations of the occupied entries and one fewer trivial directions than occupied entries. A dotted entry contributes the trivial character in exterior degree zero. A theta entry of positive size $k$ contributes the sign character in degree $k-1$. Choose the remaining exterior directions from the trivial part. This binomial coefficient agrees with successive Taylor strip addition at every charge. [Hook calculation](taylor_hooks.py)
+
+On the one-direction face the two current-algebra traces are Taylor coefficients of the pure $d\theta_1$ component and the component with one $dz$ of $\operatorname{Tr}(d\Psi)^d$. The latter component contains $d$ cyclically equal terms. The span of products of Taylor coefficients of these differential forms is preserved by classical linear changes of supercoordinates. Its quotient in cohomology vanishes on the face, hence on both detected hooks. To complete any such class, express it in these graviton components and use the marked product. At order $n\ge1$ the kernel contains $3n$ relative odd differences. The $n+1$ contracted first differentials remove at most $n+1$ of them. A total odd Taylor derivative annihilates each relative difference, leaving degree at least $2n-1>0$ at coincidence. Thus all Taylor coefficients have closed single-graviton representatives. The quantum product gives closed completions of their products. Every incoming image has zero Cartan restriction on its page, while these hooks restrict injectively. All their classes survive. [Single-graviton and marked-product proof](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels/blob/dcab65c7d758aef018b61e0b71ce398dca20c4d4/main.tex#L4695) · [Pagewise restriction](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+| Group | Taylor degree | Permanent hook classes with first row at least four | Proper products among them | Further permanent classes in the derivative-free Taylor summands |
+|---|---:|---:|---:|---:|
+| $SU(3)$ | 11 | 155285 | 154856 | 2880 |
+| $SU(3)$ | 12 | 246113 | 246113 | 4180 |
+| $SU(3)$ | 13 | 136098 | 136098 | 0 |
+| $SU(4)$ | 11 | 229360 | 229360 | 8640 |
+| $SU(4)$ | 12 | 210588 | 210588 | 0 |
+
+The previously counted derivative-free Taylor summands have first row at most three. Their Cartan images lie in those same summands. A combination with a nonzero wider-hook component therefore cannot be an incoming boundary, even if the perturbative differential mixes Taylor diagrams. Every wider-hook class counted here is below maximal length. At a possible source of an incoming differential, remove the cochains of these wider hooks from the earlier source bound, since their full classical cohomology admits closed completions. Applying the resulting bound at fixed dotted spin, flavour and length gives the last column. Omitting maximal-length targets from this increase accounts for the previous maximal-length calculation exactly once. The two full-window lower bounds become
+
+$$
+1578393+537496+7060=2122949,\qquad
+4197938+439948+8640=4646526 .
+$$
+
+Independent multiplication of the current-algebra Hilbert factors recovers every listed hook multiplicity. It also agrees with the native Taylor calculation at all 480 hook length and parity positions of degrees one through eight at each rank. Subtracting complete rotation characters in order of decreasing highest weight reproduces the two incoming-rank gains. [Three-colour certificate](data/su3-taylor-hooks.json) · [Four-colour certificate](data/su4-taylor-hooks.json) · [Independent calculation](review_taylor_hooks.py)
+
+~~~sh
+for n in 3 4
+do
+  python -B taylor_hooks.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --colours "$n" --verify "data/su$n-taylor-hooks.json"
+  python -B review_taylor_hooks.py --source "$scratch/su$n-bmn.json" \
+    --colours "$n" "data/su$n-taylor-hooks.json"
+done
+~~~

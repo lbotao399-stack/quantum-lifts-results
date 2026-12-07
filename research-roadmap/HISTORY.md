@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Permanent unitary Taylor hook classes
+
+The unitary census resolves 12 wider Taylor hooks at three colours and six at four. Their Cartan-detected graviton classes and the reduction of possible incoming ranks increase the disjoint permanent-class bounds by $537496+7060=544556$ and $439948+8640=448588$. [Ranks, proof and replay](../algorithms/su_full_jet_census_20261206/README.md#permanent-taylor-hook-classes)
+
 ## 2026-12-06 — Complete maximal-length cohomology in both full-jet windows
 
 At maximal letter length, diagonal restriction identifies the full classical cohomology with the signed permutation invariants of the traceless first Taylor coefficients. All 51921 three-colour and 271472 four-colour classes survive. Removing the overlap with the preceding Taylor calculation raises the two permanent lower bounds to 1578393 and 4197938. [Proof, exact counts and replay](../algorithms/su_full_jet_census_20261206/README.md#all-maximal-length-classes-and-their-perturbative-fate)
