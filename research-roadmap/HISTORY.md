@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Primitive three-colour class and complete level 24
+
+The 475 charges at level 24 give $344823$ permanent classes, with $247$ dimensions modulo proper products and one dimension modulo both products and translations. The remaining seven-letter class is the unique level-24 component of the primitive Taylor diagram $(5,5)$. Its 64 components occupy 54 ordinary charges at levels 24 through 30. A rational trace, a nonzero diagonal coefficient and stable acyclicity certify fortuity. The two new degree-eleven rotation witnesses raise the permanent lower bound through level 30 by $126464$ to $4885425$. [Proof and reproduction](../algorithms/su_full_jet_census_20261206/README.md#the-primitive-three-colour-class-at-level-24)
+
 ## 2026-12-07 — Complete three-colour level 23
 
 The three missing rotation sectors have zero Cartan kernel at every length. The full level has $210198+82914-82716=210396$ classes across all 390 ordinary charges. The quotient by proper products has dimension $198$ and is spanned by translations. Ten rotation witnesses certify 44 Taylor diagrams at degree eleven. Their $1657731$ permanent classes raise the three-colour bound through level 30 to $4758961$. [Proof, minors and second-prime replay](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-23-from-rotation-highest-weights)

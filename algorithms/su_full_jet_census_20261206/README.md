@@ -971,3 +971,75 @@ python -B degree_eleven_rotations.py --repository "$production" \
   --packet data/su3-degree11-rotation-extra.zip data/su3-degree11-rotation-extra-review.json \
   --verify data/su3-degree11-rotations.json
 ~~~
+
+## The primitive three-colour class at level 24
+
+At dotted-first weight $(5,5,0,0,0)$ and negative charge conjugation, the trace spaces at letter numbers $Y=6,7,8$ have the following rational dimensions. The arrows are labelled by the ranks of the classical differential $Q_0$.
+
+$$
+\begin{array}{c|ccccc|c}
+&Y=6&&Y=7&&Y=8&\dim H^{7}(Q_0)\\ \hline
+SU(3)&689&\xrightarrow{344}&499&\xrightarrow{154}&179&1\\
+\text{stable rank}&1219&\xrightarrow{726}&1292&\xrightarrow{566}&789&0
+\end{array}
+$$
+
+The selected 155 columns of the finite outgoing-plus-Cartan minor give a one-dimensional rational kernel of the outgoing map. Its representative has 229 native trace terms. Applying $Q_0$ gives 519 trace terms before the three-colour identities and zero afterwards. The archived diagonal monomial has coefficient $24/5$. Every boundary restricts to zero. At stable rank the two nonzero minors have orders 726 and 566, their sum equals 1292, and the two rational maps compose to zero. Thus no stable class restricts to this finite class. Independent letter splitting, finite-colour antisymmetrizers, and elimination at $1000033$ reproduce these results. [Rational trace and minors](data/su3-pure-dotted-primitive.json) · [Independent calculation](review_pure_dotted_primitive.py) · [Replay receipt](data/su3-pure-dotted-primitive-review.json)
+
+At all 34 nonzero proper subcharges of $(5,5,0,0,0)$ the negative-parity cohomology vanishes. Their parity indices are exact by Cartan injectivity through degree ten. Each proper product of negative parity would require a negative-parity factor. Each dotted translation also preserves parity. At pure dotted charges $(5,5),(6,4),(7,3),(8,2),(9,1),(10,0)$ the negative-parity dimensions are $1,0,0,0,0,0$. Their two-variable characters isolate exactly one copy of the diagram $(5,5)$ at length seven.
+
+Polarization commutes with the differential, restriction in colour, and multiplication. Hence the whole diagram lies outside the stable image and the product image. A total translation inserts one Taylor slot in each possible position in a trace. Its multilinear map induces from permutations of the nine original slots. Removing a corner from $(5,5)$ leaves only $(5,4)$. That predecessor already has zero negative-parity cohomology at pure dotted weight $(5,4,0,0,0)$, where its multiplicity in the weight character is one. Therefore the diagram also survives the translation quotient. The weight counts from strip tableaux and signed permutation cycles agree. The degree-ten Cartan theorem applies separately at every resulting charge. Every incoming differential restricts to zero and every outgoing target has lower degree with injective restriction. All 64 classes survive formally. [Polarization and products](#classical-cohomology-through-total-taylor-degree-eight) · [Degree-ten Cartan proof](data/su3-degree10-census.json)
+
+| Physical level | 24 | 25 | 26 | 27 | 28 | 29 | 30 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Ordinary charges carrying the diagram | 1 | 6 | 12 | 16 | 12 | 6 | 1 |
+| Primitive fortuitous dimensions | 1 | 6 | 15 | 20 | 15 | 6 | 1 |
+
+At degree eleven the two further rotation highest weights $(2,0,4,3,2)$ and $(2,2,4,3,0)$ have zero Cartan kernel in all 22 length blocks. They supply the missing diagrams $(5,3,2,1)$ and $(4,4,2,1)$. At level 24 all 165 degree-eleven ordinary charges are accounted for. They have $80829+80742=161571$ permanent classes. The 46 certified diagrams contribute $1784195$ degree-eleven classes through level 30. The full-window lower bound increases to $4758961+1784195-1657731=4885425$. It already includes the degree-ten rectangle. [Native minors](data/su3-level24-rotation.zip) · [Second-prime review](data/su3-level24-rotation-review.json) · [Degree-eleven character](data/su3-degree11-level24-rotations.json)
+
+| Level-24 charge domain | Charges | Cohomology | Proper products | Translations | Intersection |
+|---|---:|---:|---:|---:|---:|
+| Positive dotted degree | 384 | 333271 | 333024 | 137867 | 137621 |
+| Derivative-free | 91 | 11552 | 11552 | 0 | 0 |
+| Full level | 475 | 344823 | 344576 | 137867 | 137621 |
+
+All product and translation parents in the positive-dotted calculation lift to stable rank. At the balanced charge $(2,2,2,2,2)$ the rectangular class supplies the one missing negative-parity dimension. The maximal dressing minor together with this class exhausts the parity index, so the selected coordinate projection is injective on the full dressing image over the rationals. In this charge the length-seven dressing rank is 2227 and the full dimension is 2228. Every other positive-dotted charge exhausts its index by the dressing minors alone. All 11552 derivative-free classes are graviton products. The largest single-graviton Taylor degree is five, whereas this face has degree twelve. The whole-level quotients and cumulative count are
+
+$$
+344823-344576=247,\qquad
+344823-344576-137867+137621=1,\qquad
+528135+344823=872958.
+$$
+
+[Full level-24 certificate](data/su3-level24-dressings.json) · [Dressing minors](data/su3-level24-dotted-span.zip) · [Independent product and translation ranks](data/su3-level24-dotted-span-review.json) · [Derivative-free input](https://github.com/davidsd/fortuity-ai/blob/4256f207986029540060fb44dd494746828f65ce/data/su3/bmn_hw_cohomology_j30.json)
+
+Use the native checkout, restored parent archives and derivative-free input specified above.
+
+~~~sh
+python -B pure_dotted_primitive.py --repository "$production" --verify data/su3-pure-dotted-primitive.json
+python -B review_pure_dotted_primitive.py --repository "$production" \
+  --certificate data/su3-pure-dotted-primitive.json --verify data/su3-pure-dotted-primitive-review.json
+python -B rotation_minors.py --repository "$production" --colours 3 --prime 1000003 \
+  --weight 2 0 4 3 2 --weight 2 2 4 3 0 --scratch "$scratch/rotation24" --out "$scratch/rotation24.zip"
+cmp "$scratch/rotation24.zip" data/su3-level24-rotation.zip
+python -B review_rotation_minors.py --repository "$production" --archive data/su3-level24-rotation.zip \
+  --verify data/su3-level24-rotation-review.json
+python -B degree_eleven_rotations.py --repository "$production" \
+  --packet data/su3-level23-rotation.zip data/su3-level23-rotation-review.json \
+  --packet data/su3-degree11-rotation-extra.zip data/su3-degree11-rotation-extra-review.json \
+  --packet data/su3-level24-rotation.zip data/su3-level24-rotation-review.json \
+  --verify data/su3-degree11-level24-rotations.json
+python -B dressed_representatives.py --repository "$production" --colours 3 --level 21 \
+  --previous "$scratch/su3-parent20.zip" --factors "$scratch/su3-parent18.zip" \
+  --previous-receipt data/su3-level20-parents-review.json --out "$scratch/su3-parent21.zip" \
+  --receipt "$scratch/su3-parent21.json"
+cmp "$scratch/su3-parent21.json" data/su3-level21-parents-review.json
+python -B cartan_level_span.py --repository "$production" --colours 3 --level 24 --compact --dotted-only \
+  --allow-partial --base "$scratch/su3-parent21.zip" --scratch "$scratch/dress24" --out "$scratch/dress24.zip"
+cmp "$scratch/dress24.zip" data/su3-level24-dotted-span.zip
+python -B review_cartan_level_span.py --repository "$production" --colours 3 --level 24 --dotted-only \
+  --base "$scratch/su3-parent21.zip" --archive data/su3-level24-dotted-span.zip --out "$scratch/dress24.json"
+cmp "$scratch/dress24.json" data/su3-level24-dotted-span-review.json
+python -B level24_dressings.py --repository "$production" --source "$scratch/su3-bmn.json" \
+  --verify data/su3-level24-dressings.json
+~~~

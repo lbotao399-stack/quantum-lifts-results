@@ -185,17 +185,21 @@ def column(su, base, n, w, dy, compact=False, checkpoint=None, allow_partial=Fal
     return record
 
 
-def solve(repository, data, base, n, level, scratch, destination, compact=False, weight=None, allow_partial=False):
-    if allow_partial and weight is None:
-        raise ValueError("Partial rank bounds require a single selected charge")
+def solve(repository, data, base, n, level, scratch, destination, compact=False, weight=None,
+          allow_partial=False, dotted_only=False):
+    if allow_partial and weight is None and not dotted_only:
+        raise ValueError("Select a charge or the positive-dotted face for partial rank bounds")
     su = native(repository)
     charges = dimensions(data,n,level)
+    if dotted_only:
+        charges = {w:rows for w,rows in charges.items() if any(w[:2])}
     pins = dict(base_sha256=sha256(base.read_bytes()).hexdigest(),
                 character_sha256=sha256((data/f"su{n}-cochains.csv.gz").read_bytes()).hexdigest())
     scratch.mkdir(parents=True, exist_ok=True)
     covered = set()
     totals = Counter()
     manifest = []
+    residuals = {}
     weights = sorted({dominant(k) for k in charges})
     if weight is not None:
         if tuple(weight) not in weights:
@@ -231,6 +235,8 @@ def solve(repository, data, base, n, level, scratch, destination, compact=False,
             raise ArithmeticError("Overlapping or unequal charge orbit")
         covered.update(orbit)
         manifest.append(dict(member=tag, orbit=orbit))
+        if "unreached_signed_index" in record:
+            residuals[tag] = record["unreached_signed_index"]
         rows = record["nonzero_sectors"]
         totals["registered_blocks"] += len(orbit)*len(charges[w])
         totals["nonzero"] += len(orbit)*len(rows)
@@ -241,6 +247,10 @@ def solve(repository, data, base, n, level, scratch, destination, compact=False,
         raise ArithmeticError("Missing ordinary charge")
     scope = dict(colours=n,level=level,prime=PRIME, inputs=pins, representatives=manifest,
                  dimensions=totals, ordinary_charges=len(charges))
+    if dotted_only:
+        scope["charge_scope"] = "positive_dotted_degree"
+    if residuals:
+        scope["unreached_signed_indices"] = residuals
     temp = destination.with_suffix(".writing")
     with ZipFile(temp, "w") as archive:
         for item in manifest:
@@ -259,7 +269,10 @@ if __name__ == "__main__":
     p.add_argument("--scratch", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
     p.add_argument("--compact", action="store_true", help="Stream integral polynomials into compressed coefficient rows")
-    p.add_argument("--weight", type=int, nargs=5, help="Export the minors of one registered dominant charge as JSON")
-    p.add_argument("--allow-partial", action="store_true", help="Record an unreached signed index in a single-charge certificate")
+    group = p.add_mutually_exclusive_group()
+    group.add_argument("--weight", type=int, nargs=5, help="Export the minors of one registered dominant charge as JSON")
+    group.add_argument("--dotted-only", action="store_true", help="Include every charge with positive total dotted degree")
+    p.add_argument("--allow-partial", action="store_true", help="Record each unreached signed index explicitly")
     a = p.parse_args()
-    solve(a.repository.resolve(), a.data, a.base, a.colours, a.level, a.scratch, a.out, a.compact, a.weight, a.allow_partial)
+    solve(a.repository.resolve(), a.data, a.base, a.colours, a.level, a.scratch, a.out,
+          a.compact, a.weight, a.allow_partial, a.dotted_only)
