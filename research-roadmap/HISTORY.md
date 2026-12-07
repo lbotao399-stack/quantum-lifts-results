@@ -1,5 +1,13 @@
 # Roadmap history
 
+## 2026-12-07 — Second reverse Ward identity and three further F4 mixed blocks
+
+The complete second-order reverse Taylor identity passes all $1545148$ rational output equations on $90304$ admitted colour assignments. A separate universal colour calculation has determinant $128$, and literal native trace reconnections agree on $432$ coefficients. The two previously unresolved maps into the three-colour length-nine diagram $(3,3,3,3)$ have rank zero. All 64 components survive formally, adding $6+1=7$ to the registered lower bound: $8596746+7=8596753$. The full source and every homogeneous first correction are retained; wider degree-twelve targets remain separate. [Exact identity, all-order proof and replay](../algorithms/su3_second_reverse_ward_20261207/README.md).
+
+For the seventh $F_4$ power, the scalar types $(0,0,0,3)$, $(0,0,0,4)$ and $(0,0,0,5)$ have complete rational ranks $13,23,23$ in $14,24,25$ columns. Separate implementations reconstruct $1920576$ matrix coefficients across two primes and verify $69852$ rational kernel coordinates. Each new type occurs once, so the remaining homogeneous bound is $3547-13-23-23=3488$. All $20936$ first-correction freedoms remain allowed. The other scalar types and differentiated-scalar intersection still prevent a complete second-map decision. [Full rational packets and independent decisive checks](../algorithms/f4_mixed_symmetric_20261207/README.md).
+
+The sole score remains **65/100**, with **37/67** gates met. The positive-only F-E05 test and the complete L-D04 and regional tests are unchanged. Concurrent level-26 census and translation work is preserved; the README's stale 62-point summary is corrected to the already-existing 65-point ledger, without new credit.
+
 ## 2026-12-07 — Translation ranks modulo proper products
 
 A quadratic change of the dotted and exterior coordinates determines the product intersection from the two lower physical levels. At three colours the intersections are $374325,612262,996189$ at levels 26–28. At four colours they are $174972,307117,535848$ at levels 23–25. [Native identity and rank checks](../algorithms/su_full_jet_census_20261206/README.md#translation-ranks-modulo-proper-products)

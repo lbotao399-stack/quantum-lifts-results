@@ -1060,7 +1060,8 @@
         "su3_complete_level25_cohomology",
         "su3_complete_level25_dressing_quotient",
         "su3_level26_translation_images",
-        "unitary_translation_product_ward"
+        "unitary_translation_product_ward",
+        "su3_second_reverse_ward_and_narrow_survival"
       ],
       "next_action": "Complete the remaining level-26 Taylor diagrams and proper-product ranks at three colours and extend the four-colour cohomology beyond level 22.",
       "id": "L-B06",
@@ -1623,10 +1624,11 @@
         "unitary_taylor_summands_and_level19",
         "su3_degree_eleven_level22",
         "su3_narrow_second_sources",
-        "su3_complete_degree_eleven_and_third_order_window"
+        "su3_complete_degree_eleven_and_third_order_window",
+        "su3_second_reverse_ward_and_narrow_survival"
       ],
       "receipts": [],
-      "assessment": "Every three-colour second differential through physical level 28 vanishes. At levels 29 and 30 the charge and Cartan tests leave 72 and 84 ordinary degree-fourteen to degree-twelve pairs before the additional symmetry restrictions. A positive second differential remains open.",
+      "assessment": "Every three-colour second differential through physical level 28 vanishes. At levels 29 and 30 the two previously isolated narrow target channels also have rank zero by the exact second reverse Taylor identity and complete polynomial-source exclusion. Wider degree-twelve targets remain unresolved. No positive second differential is certified.",
       "next_action": "Test an admissible higher-level or different-family channel whose target has a nonzero Cartan kernel and compute the full first-page quotient.",
       "id": "F-E05",
       "track": "E",
@@ -1674,7 +1676,8 @@
       "evidence": [
         "f4_withdrawal",
         "discussion",
-        "f4_seventh_scalar_equations_20261205"
+        "f4_seventh_scalar_equations_20261205",
+        "f4_three_symmetric26_mixed_blocks_20261207"
       ],
       "next_action": "Impose the remaining mixed-ghost and differentiated-scalar equations on the scalar-bracket image and decide the actual intersection pairing.",
       "id": "L-D04",
@@ -1688,7 +1691,7 @@
         "F-A03"
       ],
       "receipts": [],
-      "assessment": "The complete source inventory, first-page survival and intermediate rank are certified. Five-scalar spectator brackets and four mixed colour blocks are resolved. The remaining homogeneous mixed dimension is at most 3547."
+      "assessment": "The complete source inventory, first-page survival and intermediate rank are certified. Five-scalar spectator brackets and seven mixed colour types are resolved. Three new rational ranks 13,23,23 reduce the remaining homogeneous coefficient bound from 3547 to 3488, with independent exact kernel checks. All 20936 first-correction freedoms remain; the other mixed types and differentiated-scalar intersection are still open."
     },
     {
       "title": "The three high-order orthogonal targets reach their final page",
@@ -1813,9 +1816,10 @@
         "su3_narrow_second_sources",
         "su3_complete_degree_eleven_and_third_order_window",
         "su3_wide_degree_twelve_survival_bounds",
-        "su3_one_dot_product_diagrams"
+        "su3_one_dot_product_diagrams",
+        "su3_second_reverse_ward_and_narrow_survival"
       ],
-      "next_action": "Compute the order-two maps from the two reduced three-colour source diagrams and continue the remaining regional and named-target calculations.",
+      "next_action": "Resolve the complete wider degree-twelve Cartan kernels and any surviving second-page maps, with the required Ward bounds at each length; continue the F4 and orthogonal named targets.",
       "id": "L-D10",
       "track": "E",
       "points": 1,
@@ -1830,7 +1834,7 @@
         "L-D06"
       ],
       "receipts": [],
-      "assessment": "The formal permanent lower bounds are 8596746 at three colours through level 30 and 6992392 at four colours through level 28. All three-colour differentials of order at least three vanish through level 30. The full regional and named-target tests remain open."
+      "assessment": "The formal permanent lower bounds are 8596753 at three colours through level 30 and 6992392 at four colours through level 28. The complete narrow (3,3,3,3) length-nine multiplet now survives every order; both previously isolated second maps have rank zero. All three-colour differentials of order at least three vanish through level 30. The wider degree-twelve kernels and full regional and named-target tests remain open."
     },
     {
       "title": "Known protected sectors are rigorously removed from the instanton search",

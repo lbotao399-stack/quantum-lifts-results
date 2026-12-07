@@ -1318,5 +1318,21 @@
     "review": "1640 native lowering/differential identities and 2460 translation commutators pass. The formula reproduces both ranks in 2498 independently evaluated charge-length blocks and at 35 previously resolved whole levels. The entire three-colour level-26 intersection also sums by charge and length.",
     "commit": "212e8150d5b62570f1931466b49b2e662b5fe793",
     "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/212e8150d5b62570f1931466b49b2e662b5fe793/algorithms/su_full_jet_census_20261206/README.md#translation-ranks-modulo-proper-products"
+  },
+  "su3_second_reverse_ward_and_narrow_survival": {
+    "title": "Second reverse Taylor identity and complete survival of the narrow three-colour degree-twelve kernel",
+    "path": "algorithms/su3_second_reverse_ward_20261207/README.md",
+    "commit": "af35473d64ae9120d7062aaab137d218d90a286b",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/af35473d64ae9120d7062aaab137d218d90a286b/algorithms/su3_second_reverse_ward_20261207/README.md",
+    "finding": "The complete seven-slot second-order reverse Taylor identity has zero rational residual on all 90304 admitted colour assignments. The polynomial highest-weight source for the length-nine (3,3,3,3) target is absent. Both remaining narrow second-differential ranks are zero, all 64 target components survive formally, and the registered three-colour lower bound rises from 8596746 to 8596753. Wider degree-twelve targets remain separate; no positive second differential is claimed.",
+    "review": "The full calculation checks 1545148 rational output equations and 3470872 composite coefficients. Independent literal native trace reconnections agree on 432 coefficients. A separate internal colour implementation proves faithfulness of the complete tree space with determinant 128 and checks all 512 adjoint triangles. Root replayed one full 394887-equation shard, the trace check, universal colour proof and complete source/count certificate. All homogeneous first corrections and all finite-colour relations are retained. This is internal implementation review, not external human peer review."
+  },
+  "f4_three_symmetric26_mixed_blocks_20261207": {
+    "title": "Three complete symmetric-26 mixed blocks in the F4 seventh-power source",
+    "path": "algorithms/f4_mixed_symmetric_20261207/README.md",
+    "commit": "61e2c383877e38b5710f2d60a2ca48596e8257de",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/61e2c383877e38b5710f2d60a2ca48596e8257de/algorithms/f4_mixed_symmetric_20261207/README.md",
+    "finding": "The complete scalar types (0,0,0,3), (0,0,0,4), (0,0,0,5) have rational ranks 13,23,23 in 14,24,25 columns, with full nullities 1,1,2. Each occurs once in the complete six-scalar quotient. The remaining homogeneous coefficient bound is 3547-13-23-23=3488. All 20936 homogeneous first corrections remain available; the other scalar types and differentiated-scalar intersection remain unresolved.",
+    "review": "A separate internal implementation reconstructs all 1512,7380,30480 allowed output rows at primes 1009 and 1013, including omitted zero rows, and independently contracts every claimed kernel over the rationals. The three blocks pass 1920576 modular coefficient comparisons and 69852 exact rational kernel equations. Independent full scalar characters, complete extremal constraints and the cubic-fixed Weyl action establish scope; four corruption controls are rejected. The rank-eight degree-two control supplies no new credit. Deterministic packet/reviewer hashes and successful runtime receipts are included; this is internal AI implementation review, not external human peer review."
   }
 }

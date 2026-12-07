@@ -263,6 +263,10 @@ metric and polarize both output coordinates, including repeated even and
 odd output letters. Its complete tensor span would then justify the smaller
 number of colour evaluations. No such higher-slot result is claimed here.
 
+The [complete wider cochain census and stopped native attempt](WIDE_ATTEMPT.md)
+retain all 72 parity counts for the three remaining wide diagrams. The
+unfinished native solve produced no rank or Cartan-kernel certificate.
+
 ## Replay
 
 Use the [pinned native checkout](https://github.com/lbotao399-stack/quantum-lifts-results/tree/0b2e1a6724361fb2666089bfbe0c1a36a23d48a1)

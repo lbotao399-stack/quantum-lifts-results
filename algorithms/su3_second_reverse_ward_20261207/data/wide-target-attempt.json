@@ -1,0 +1,135 @@
+{
+  "schema": "su3-wide-target-unfinished-attempt-v1",
+  "status": "intentionally_stopped_before_cap",
+  "reason": "The original wrapper queued three weights. It was stopped during the first solve to prevent the other two from starting and to finish the accepted publication pass.",
+  "exploratory_only": true,
+  "scored_pro_trial": false,
+  "gauge": "SU3",
+  "dotted_first_weight": [
+    7,
+    5,
+    0,
+    0,
+    0
+  ],
+  "length": 9,
+  "prime": 1000003,
+  "seed": 330731222,
+  "planned_cap_seconds": 900,
+  "timeout_reached": false,
+  "launch_time_recorded": false,
+  "launch_after_utc": "2026-12-07T16:06:33.934369+00:00",
+  "termination_observed_utc": "2026-12-07T16:16:45.808606+00:00",
+  "elapsed_seconds_upper_bound": "611.874237",
+  "time_evidence": "Launch followed the timestamped universal_colour.py verification edit; termination preceded the recorded UTC observation. The original wrapper did not persist its monotonic start time, so no exact elapsed duration is asserted.",
+  "termination": "SIGINT through the unified exec session; exited with status 130 and session closed",
+  "exit_status": 130,
+  "completed_native_packets": 0,
+  "later_weights_started": [],
+  "all_length_native_run_started": false,
+  "ranks": null,
+  "cartan_kernel_dimension": null,
+  "native_stage": "Unreported: pinned driver sets VERB=0 and the wrapper retained stdout until native exit.",
+  "launch_results_commit": "028b732b4ff4dbeb597c149ba5379ec0e0d13496",
+  "native_repository_commit": "0b2e1a6724361fb2666089bfbe0c1a36a23d48a1",
+  "launch_driver_sha256": {
+    "rotation_minors.py": "2324e1e87c8becdd0cb7a77bcc1c01b1772edfe6bcd0a0a2b6d136e82ec3b8e6",
+    "cochain_dimensions.py": "01a5b887b45bd69bf1ba2d542ce3d352c7cb9aa796cd85f59606d0ebeb18af08",
+    "polarized_cochains.py": "c22edf1d1164222c56db9a30c288bb9ce21a47567e22cadcef27794685f60d49",
+    "degree_eleven_rotations.py": "de0555dc698713493f9da500607e25bdf844aacd2ee4331866882546a9a16faf",
+    "schur_characters.py": "6075ddc55becd9b64446dd984d948826985e54741dad0efc8414cf42a4ba05be"
+  },
+  "driver_provenance": "These five files were checked byte-identical against launch commit 028b732 after the concurrent repository fast-forward. No later source bytes are attributed to the attempt.",
+  "native_root": "algorithms/dual_singlets_20261118/taylor_hooks",
+  "native_source_sha256": {
+    "su2_cartan_kernel.cpp": "dbf93c451502ec920ff36817eda29fe6284965e75b37bf1d8097f16fb3a017af",
+    "unitary_parity.cpp": "b84e5afc7d3164867917d37c653bd425487c45eeec2c743bdbcc3316d9c1185c",
+    "native/sha256.json": "e9b4b27cc87fc4970ea43b65db417227695c90c9569a8d065f7c660bfec8f525",
+    "native/core.h": "99d7f3a7defa28bc7856d805afcdcacee00de886c93d66c89debaf2e1e22f226",
+    "native/levels.h": "ea2d3498ff69cdd3ff8d0ae3abd39db797caab2746555b51b34cb1c9158b4161",
+    "native/batch.h": "e14ebe2d7af80db3eab7ffd4d28e41c51a27d703796169a3afa86ebcbe2edf19",
+    "native/trace.h": "57eaf1989bf2dd2fdd7861a896c0095bae5effd17f20aad940922655ba95d900",
+    "native/q1.h": "4f278a520159d500e5d94ecf5cff512d03e5e976e1f3d511fbf9bbaa43b03ead",
+    "native/linalg.h": "1db225bdc51d3c1fce0647a70b9eb77dcacdd522b7c06bf691eb410b0a338777",
+    "native/engine.cpp": "70696f6615383c3d88e585b69570cd4256145da2db58e222faec29aa21ed12ae",
+    "native/d1.h": "8f67e1241a80a345e168ebe88ae854895c933d66499920ac41aa6936ce553aec"
+  },
+  "native_character_engine": {
+    "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/src/exact_dims.py",
+    "sha256": "8dd059e835f67ee1886744f06fa5bdf5d3fe74bae525b53731c347853ab8528c"
+  },
+  "native_arguments": [
+    "0",
+    "0",
+    "0",
+    "7",
+    "5",
+    "9",
+    "1000003",
+    "330731222",
+    "SU3"
+  ],
+  "environment": {
+    "PAR_THREADS": "1"
+  },
+  "cochain_census_sha256": "2e3ca3573a3ef7a7016dba7bb8245a165e55a20f60f933676681239679fe6b23",
+  "cochain_census": "wide-target-cochains.json",
+  "ordinary_weight_decomposition": [
+    {
+      "weight": [
+        7,
+        5,
+        0,
+        0,
+        0
+      ],
+      "diagrams": [
+        [
+          7,
+          5
+        ]
+      ]
+    },
+    {
+      "weight": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "diagrams": [
+        [
+          6,
+          6
+        ]
+      ]
+    },
+    {
+      "weight": [
+        6,
+        5,
+        1,
+        0,
+        0
+      ],
+      "diagrams": [
+        [
+          7,
+          5
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          5,
+          1
+        ]
+      ]
+    }
+  ],
+  "resumption": "Replay the exact cochain census and validated source hashes, then run only the first native weight with the explicit 900-second process-group timeout in WIDE_ATTEMPT.md. No partial frame was serialized, so the native solve restarts from its deterministic seed.",
+  "scope": "Exact cochain counts only. No completed Q0 minor, no Cartan-kernel decision, no differential decision and no score increment."
+}

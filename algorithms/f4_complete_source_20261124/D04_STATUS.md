@@ -187,3 +187,13 @@ do
   cmp "$scratch/$scalar-review.json" "data/seventh-mixed/$scalar-review.json"
 done
 ~~~
+
+## Three further symmetric-26 mixed blocks
+
+The complete scalar types $(0,0,0,3)$, $(0,0,0,4)$ and $(0,0,0,5)$ have coefficient dimensions $14,24,25$, rational ranks $13,23,23$, and nullities $1,1,2$. Independent dual-coordinate reconstruction checks every allowed row at primes $1009$ and $1013$; its separate rational contraction annihilates every kernel vector. Each type occurs once in the complete six-scalar quotient. The earlier bound therefore improves to
+
+$$
+3547-13-23-23=3488.
+$$
+
+All $20936$ homogeneous first corrections remain available. The other scalar types, differentiated-scalar equations and actual inhomogeneous intersection remain open. [Complete calculation, input pins and independent review](../f4_mixed_symmetric_20261207/README.md).
