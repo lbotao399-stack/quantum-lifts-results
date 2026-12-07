@@ -1243,3 +1243,57 @@ python -B review_rotation_minors.py --repository "$production" \
     --archive data/su3-degree11-pure-rotations.zip --verify data/su3-degree11-pure-review.json
 python -B degree_eleven_pure.py --repository "$production" --verify data/su3-degree11-pure.json
 ~~~
+
+## Complete three-colour degree-eleven character
+
+At total Taylor degree eleven, the last five rotation highest weights give the following dimensions in the two charge-conjugation sectors. The central column counts the negative sector. Each row includes all eleven letter lengths.
+
+| Dotted-first weight | Negative | Positive |
+|---|---:|---:|
+| $(4,4,1,1,1)$ | 20 | 46 |
+| $(4,4,3,0,0)$ | 41 | 44 |
+| $(5,0,2,2,2)$ | 29 | 61 |
+| $(5,0,3,3,0)$ | 39 | 67 |
+| $(5,2,4,0,0)$ | 128 | 115 |
+
+At weight $(5,0,2,2,2)$ and letter length six, the cochain dimension is $5824$, the incoming rank is $2096$, and the stacked outgoing and Cartan map has rank at least $3728$. Thus the Cartan kernel on rational cohomology has dimension at most $5824-2096-3728=0$. The outgoing rank in the native calculation is $3683$. The two modular calculations agree on $5824-2096-3683=45$. All 55 length blocks have zero Cartan kernel by the same bound. The first calculation records the integral minor indices and determinants modulo $1000003$. A second calculation builds the nullspace and restricts it directly modulo $1000033$. [First two weights](data/su3-degree11-singlet-and-flavour.zip) · [Second-prime replay](data/su3-degree11-singlet-and-flavour-review.json) · [Last three weights](data/su3-degree11-last-rotations.zip) · [Second-prime replay](data/su3-degree11-last-rotations-review.json)
+
+Cartan restriction respects the classical Taylor decomposition. A rotation component with zero kernel detects every Taylor diagram occurring in it. Signed permutation characters and strip tableaux give the same decomposition. The successive packets detect $34,37,44,46,48,52,56$ diagrams. This exhausts the partitions of eleven. At letter length $Y$, diagonal evaluation has charge conjugation $(-1)^Y$. In each parity the signed cochain Euler characteristic therefore gives its cohomology dimension. Direct projection of the eleven labelled slots checks both Euler characteristics separately for every diagram. The five ordinary charges are nonnegative and sum to eleven, giving $\binom{15}{4}=1365$ charge tuples. [Individual diagram multiplicities and witnesses](data/su3-degree11-all-rotations.json)
+
+Every outgoing differential at this degree has a Cartan-injective target of degree at most ten. Every incoming image restricts to zero. Thus all these classes survive the formal perturbative supercharge. Through physical level 30 the 1260 charge tuples give $1009436+1060654=2070090$ permanent classes. Including levels 31 through 33 gives $1014298+1072008=2086306$. Replacing the previous 46-diagram contribution in the registered full-window lower bound gives
+
+$$
+4885425-1784195+2070090=5171320.
+$$
+
+For a differential of order $r$, let $q$ be the total Taylor degree of its source and $j$ its physical level. The target degree is $q-r$. A derivative-free source has a closed completion through level 30. Any other source has at least one dotted slot, hence $j\geq 2q+1$. A target outside the proved Cartan injection has $q-r\geq12$. Any remaining arrow therefore satisfies
+
+$$
+j\geq 2(12+r)+1.
+$$
+
+All first differentials vanish through level 26, all second differentials through level 28, and every order of at least three through level 30. The minimum cost of the three odd charges of an order-$r$ source is $6r$, so orders above five have no source in this window. At levels 29 and 30 the surviving charge test for order two requires degree fourteen. The two dotted directions contribute one or two slots respectively. Subtracting two slots of each of the three odd flavours gives $2\binom{9}{2}=72$ and $3\binom{8}{2}=84$ ordinary charge pairs before further symmetry and cohomology restrictions. [Complete character and charge-pair inventory](data/su3-degree11-complete.json) · [Pagewise Cartan theorem](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+~~~sh
+python -B rotation_minors.py --repository "$production" --colours 3 --prime 1000003 \
+  --weight 4 4 1 1 1 --weight 4 4 3 0 0 --scratch "$scratch/eleven-mixed" --out "$scratch/mixed.zip"
+cmp "$scratch/mixed.zip" data/su3-degree11-singlet-and-flavour.zip
+python -B rotation_minors.py --repository "$production" --colours 3 --prime 1000003 \
+  --weight 5 0 2 2 2 --weight 5 0 3 3 0 --weight 5 2 4 0 0 \
+  --scratch "$scratch/eleven-last" --out "$scratch/last.zip"
+cmp "$scratch/last.zip" data/su3-degree11-last-rotations.zip
+for packet in su3-degree11-singlet-and-flavour su3-degree11-last-rotations
+do
+  python -B review_rotation_minors.py --repository "$production" \
+    --archive "data/$packet.zip" --verify "data/$packet-review.json"
+done
+python -B degree_eleven_rotations.py --repository "$production" \
+  --packet data/su3-level23-rotation.zip data/su3-level23-rotation-review.json \
+  --packet data/su3-degree11-rotation-extra.zip data/su3-degree11-rotation-extra-review.json \
+  --packet data/su3-level24-rotation.zip data/su3-level24-rotation-review.json \
+  --packet data/su3-degree11-pure-rotations.zip data/su3-degree11-pure-review.json \
+  --packet data/su3-degree11-singlet-and-flavour.zip data/su3-degree11-singlet-and-flavour-review.json \
+  --packet data/su3-degree11-last-rotations.zip data/su3-degree11-last-rotations-review.json \
+  --verify data/su3-degree11-all-rotations.json
+python -B degree_eleven_complete.py --repository "$production" --verify data/su3-degree11-complete.json
+~~~

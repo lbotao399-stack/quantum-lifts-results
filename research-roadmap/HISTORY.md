@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — All 56 three-colour degree-eleven Taylor diagrams
+
+The 1260 registered degree-eleven charges give $1009436+1060654=2070090$ permanent classes. The full-window lower bound is $4885425-1784195+2070090=5171320$. An order-$r$ source outside the derivative-free face with target degree at least twelve requires physical level at least $2(12+r)+1$. This excludes every third and higher differential throughout the three-colour window. [Exact character, native minors and independent replays](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-degree-eleven-character)
+
 ## 2026-12-07 — Degree-eleven three-colour product and translation classes
 
 At three colours the degree-eleven Taylor diagrams $(6,5)$ and $(7,4)$ contribute 2176 permanent components. Proper products account for 2048, and the remaining 128 belong to the copy containing the translation of the seven-letter primitive. [Native ranks and rational representatives](../algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-eleven-diagrams-at-pure-dotted-charge)
