@@ -1342,3 +1342,67 @@ The two narrow second-order targets at levels 29 and 30 remain unresolved. [Leng
 python -B levels25_26_indices.py --repository "$production" --verify data/su3-levels25-26-indices.json
 python -B degree_twelve_protected_weights.py --repository "$production" --verify data/su3-degree12-protected-weights.json
 ~~~
+
+## Three-colour proper products with one dotted slot at level 25
+
+At Taylor degree twelve, one dotted slot and eleven flavour slots give physical level 25. The two dotted directions and the 78 flavour weights give $2\cdot78=156$ charges. At all sixteen dominant charges, the products of positive-degree classes have at least 90,018 independent diagonal restrictions after summing their orbit dimensions. The only deficit from the signed index occurs at dotted-first charge $(1,0,4,4,3)$ and its five permutations. [Integral trace and coefficient minors](data/su3-level25-one-dot-span.zip) · [Independent evaluations of both dressing spaces](data/su3-level25-one-dot-span-review.json)
+
+The length-nine Taylor diagram $(3,3,3,3)$ has one Cartan-null copy. Its derivative-free component is a proper product, since the graviton products span that component and a single three-colour graviton has Taylor degree at most five. Each forward shear acts by the graded product rule. The one-dot part has one component at each of those six charges. They remain independent of the detected products because they restrict to zero and occupy distinct weights. All differentials vanish at this level. Thus the proper products already give at least $90018+6=90024$ permanent classes in this sector.
+
+Removing the single dotted slot from a translation gives a derivative-free level-22 parent. All 6729 parent classes are proper products. Translation preserves their product span. The independently measured Cartan minors attain the upper bound given by the two parent spaces, so the translation rank and its intersection with proper products are both $2\cdot6729=13458$. [Parent census](data/su3-bmn-sources.json) · [Derivative-free Cartan kernel](data/su3-degree12-restriction.json)
+
+At the rotation highest weight $(1,0,4,4,3)$, the length-nine middle dimension and adjacent ranks give $3694-2272-1418=4$. Stacking Cartan restriction with the outgoing differential gives a kernel of dimension at most $3694-2272-1421=1$. The known null copy attains this bound. Across all lengths the three Taylor diagrams are $(3,3,3,2,1)$, $(3,3,3,3)$ and $(4,3,3,2)$, each once. The lower bounds below attain the adjacent-rank upper bounds at every length. After subtracting the two narrow diagrams, $(4,3,3,2)$ has exactly $3,9,10,2$ proper-product copies at lengths $6,7,8,9$ and zero elsewhere. [Complete adjacent minors](data/su3-level25-rotations.zip) · [Independent kernel calculation at a second prime](data/su3-level25-rotations-review.json)
+
+For the other diagrams, the complete product image over the field of $1000003$ elements gives a rational lower bound **in each flavour representation**. To see this, take the integral diagonal coefficient lattice with denominators prime to $1000003$. Every possible nonzero proper factor has at most ten Taylor slots. For zero or one fixed dotted slot, all 30,071 integral parent vectors in 505 charge spaces retain their full ranks after reduction. A square minor invertible at this prime gives a left inverse over this coefficient ring. Thus the parent vectors span the intersection of their rational spaces with the coefficient lattice. Flavour rotations preserve these lattices. The reduced products consequently span a flavour submodule inside the reduction of the saturated rational product image. [Parent-rank check and complete product-column elimination](one_dot_product_ranks.py) · [Character by length and charge](data/su3-one-dot-product-ranks.json)
+
+The flavour degree is eleven. The order $11!$ is invertible at the certificate prime, so the permutation algebra on the eleven slots is split semisimple. Its centralizer on tensor space is a product of matrix algebras, giving the same polynomial Schur characters there as over the rationals. The saturated rational space has the same weight dimensions after reduction. Inclusion of the reduced product submodule therefore bounds each rational highest-weight multiplicity from below. Direct expansion of these highest weights recovers all 156 ordinary product ranks.
+
+Multiplication and diagonal restriction commute with polarizing the twelve Taylor slots. In the multilinear coefficient spaces both are permutation-equivariant. Projection to a Taylor diagram over the rationals therefore transports the detected copies to every weight of the diagram. With only one dotted slot, a diagram wider than three must have just one box in its fourth column. Removing that box gives the transpose of the flavour highest weight. Subtracting the known narrow Cartan multiplicities isolates the following lower bounds. Signed permutation characters independently give the same branching as strip addition. Each detected copy is permanent because every outgoing target has degree at most eleven and injects into the Cartan, while every incoming image restricts to zero. [Pagewise Cartan theorem](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+| Four-column non-hook diagram | Proper-product copies detected |
+|---|---:|
+| $(4,2,1,1,1,1,1,1)$ | 53 |
+| $(4,2,2,1,1,1,1)$ | 60 |
+| $(4,2,2,2,1,1)$ | 44 |
+| $(4,2,2,2,2)$ | 16 |
+| $(4,3,1,1,1,1,1)$ | 69 |
+| $(4,3,2,1,1,1)$ | 100 |
+| $(4,3,2,2,1)$ | 70 |
+| $(4,3,3,1,1)$ | 43 |
+| $(4,3,3,2)$ | 24 |
+
+| Level | Permanent proper-product dimensions in the nine diagrams | Already in the lower bound | Increase |
+|---:|---:|---:|---:|
+| 25 | 28512 | 28512 | 0 |
+| 26 | 157131 | 157131 | 0 |
+| 27 | 344034 | 335286 | 8748 |
+| 28 | 387351 | 370443 | 16908 |
+| 29 | 239022 | 109476 | 129546 |
+| 30 | 77544 | 0 | 77544 |
+
+Subtracting the old bound separately within each dotted-spin multiplet gives $8364000+8748+16908+129546+77544=8596746$ formal permanent dimensions through level 30. The full level-25 primitive quotient remains open. [Length multiplicities, overlap calculation and complete balanced rotation](data/su3-one-dot-product-diagrams.json)
+
+~~~sh
+python -B dressed_representatives.py --repository "$production" --colours 3 --level 22 \
+  --previous "$scratch/su3-parent21.zip" --factors "$scratch/su3-parent19.zip" \
+  --previous-receipt data/su3-level21-parents-review.json --out "$scratch/su3-parent22.zip" \
+  --receipt "$scratch/su3-parent22.json"
+cmp "$scratch/su3-parent22.json" data/su3-level22-parents-review.json
+python -B cartan_level_span.py --repository "$production" --colours 3 --level 25 \
+  --dotted-degree 1 --allow-partial --compact --base "$scratch/su3-parent22.zip" \
+  --scratch "$scratch/su3-level25" --out "$scratch/su3-level25-one-dot-span.zip"
+cmp "$scratch/su3-level25-one-dot-span.zip" data/su3-level25-one-dot-span.zip
+python -B review_cartan_level_span.py --repository "$production" --colours 3 --level 25 \
+  --dotted-degree 1 --base "$scratch/su3-parent22.zip" --archive data/su3-level25-one-dot-span.zip \
+  --out "$scratch/su3-level25-one-dot-span-review.json"
+cmp "$scratch/su3-level25-one-dot-span-review.json" data/su3-level25-one-dot-span-review.json
+python -B rotation_minors.py --repository "$production" --colours 3 --prime 1000003 --weight 1 0 4 4 3 \
+  --scratch "$scratch/su3-level25-rotations" --out "$scratch/su3-level25-rotations.zip"
+cmp "$scratch/su3-level25-rotations.zip" data/su3-level25-rotations.zip
+python -B review_rotation_minors.py --repository "$production" --archive data/su3-level25-rotations.zip \
+  --verify data/su3-level25-rotations-review.json
+python -B one_dot_product_ranks.py --repository "$production" --base "$scratch/su3-parent22.zip" \
+  --verify data/su3-one-dot-product-ranks.json
+python -B one_dot_product_diagrams.py --repository "$production" --source "$scratch/su3-bmn.json" \
+  --verify data/su3-one-dot-product-diagrams.json
+~~~

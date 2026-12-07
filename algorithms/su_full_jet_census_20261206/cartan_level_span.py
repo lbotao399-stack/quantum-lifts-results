@@ -186,13 +186,19 @@ def column(su, base, n, w, dy, compact=False, checkpoint=None, allow_partial=Fal
 
 
 def solve(repository, data, base, n, level, scratch, destination, compact=False, weight=None,
-          allow_partial=False, dotted_only=False):
-    if allow_partial and weight is None and not dotted_only:
-        raise ValueError("Select a charge or the positive-dotted face for partial rank bounds")
+          allow_partial=False, dotted_only=False, dotted_degree=None):
+    if dotted_degree is not None and (dotted_degree < 0 or dotted_only or weight is not None):
+        raise ValueError("Select a single nonnegative dotted degree as the charge scope")
+    if allow_partial and weight is None and not dotted_only and dotted_degree is None:
+        raise ValueError("Select a charge or a dotted sector for partial rank bounds")
     su = native(repository)
     charges = dimensions(data,n,level)
     if dotted_only:
         charges = {w:rows for w,rows in charges.items() if any(w[:2])}
+    if dotted_degree is not None:
+        charges = {w:rows for w,rows in charges.items() if sum(w[:2]) == dotted_degree}
+        if not charges:
+            raise ValueError("The selected level contains no charges at this dotted degree")
     pins = dict(base_sha256=sha256(base.read_bytes()).hexdigest(),
                 character_sha256=sha256((data/f"su{n}-cochains.csv.gz").read_bytes()).hexdigest())
     scratch.mkdir(parents=True, exist_ok=True)
@@ -249,6 +255,8 @@ def solve(repository, data, base, n, level, scratch, destination, compact=False,
                  dimensions=totals, ordinary_charges=len(charges))
     if dotted_only:
         scope["charge_scope"] = "positive_dotted_degree"
+    if dotted_degree is not None:
+        scope["charge_scope"] = {"dotted_degree": dotted_degree}
     if residuals:
         scope["unreached_signed_indices"] = residuals
     temp = destination.with_suffix(".writing")
@@ -272,7 +280,8 @@ if __name__ == "__main__":
     group = p.add_mutually_exclusive_group()
     group.add_argument("--weight", type=int, nargs=5, help="Export the minors of one registered dominant charge as JSON")
     group.add_argument("--dotted-only", action="store_true", help="Include every charge with positive total dotted degree")
+    group.add_argument("--dotted-degree", type=int, help="Include every charge at this total dotted degree")
     p.add_argument("--allow-partial", action="store_true", help="Record each unreached signed index explicitly")
     a = p.parse_args()
     solve(a.repository.resolve(), a.data, a.base, a.colours, a.level, a.scratch, a.out,
-          a.compact, a.weight, a.allow_partial, a.dotted_only)
+          a.compact, a.weight, a.allow_partial, a.dotted_only, a.dotted_degree)

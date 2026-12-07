@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Level-25 products and their Taylor components
+
+At three colours, the 156 charges with one dotted slot contain at least $90018+6=90024$ permanent proper products, including all 13458 translations. The balanced rotation has exactly 24 copies of $(4,3,3,2)$. Transporting the detected products in nine four-column diagrams adds $8748+16908+129546+77544=232746$ independent permanent dimensions through level 30, bringing the lower bound to $8596746$. [Trace minors, character calculation and overlap subtraction](../algorithms/su_full_jet_census_20261206/README.md#three-colour-proper-products-with-one-dotted-slot-at-level-25)
+
 ## 2026-12-07 — Three-colour index and dotted-spin survival bounds
 
 Levels 25 and 26 have at least $562152$ and $910905$ formal permanent classes. At degree twelve, removing previously counted narrow diagrams and hooks leaves $28512+204081$ additional dimensions there. Dotted spin and the nine-slot Ward identity protect at least $2960087$ further dimensions at levels 27 through 30. The registered three-colour lower bound is $5171320+232593+2960087=8364000$. [Character calculations and length bounds](../algorithms/su_full_jet_census_20261206/README.md#degree-twelve-survivors-from-the-finite-cochain-character)
