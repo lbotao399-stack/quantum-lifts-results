@@ -90,6 +90,14 @@ def edge_bounds(repository, data, path, *, colours=3, degree=12):
         raise ValueError("The native minor implementation differs")
     edge_review = dict(after_length=6 if names == ("adjacent_edge_minor.cpp",) else 0,
                        source_sha256={"review_adjacent_edge.cpp":digest(package/"review_adjacent_edge.cpp")})
+    start = check["edge_review"].get("compact_from")
+    if start is not None:
+        if type(start) is not int or not edge_review["after_length"] < start <= degree:
+            raise ValueError("Invalid compact review interval")
+        if start == edge_review["after_length"]+1:
+            edge_review["source_sha256"].clear()
+        edge_review["compact_from"] = start
+        edge_review["source_sha256"]["compact_adjacent_review.cpp"] = digest(package/"compact_adjacent_review.cpp")
     level = 2*degree + sum(w[:2])
     if (len(w) != 5 or min(w) < 0 or sum(w) != degree or check["level"] != level
             or (check["colours"], check["prime"], check["check_prime"]) != (colours, 1000003, 1000033)

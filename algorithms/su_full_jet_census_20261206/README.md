@@ -1964,3 +1964,59 @@ for n in 3 4; do
     --verify "data/su$n-taylor-component-indices-review.json"
 done
 ~~~
+
+## Complete three-colour level 26 and product quotients in both windows
+
+The five Taylor degrees at three-colour level 26 give the following exact dimensions on the final formal page. The higher-page exclusions at this level are those of the [degree-eleven census](data/su3-degree11-complete.json). For degree twelve, the two adjacent classical ranks leave an upper bound at each letter length. Its sum equals the sum of the absolute Euler characteristics of the Taylor summands in each conjugation parity. Equality fixes every length dimension over the rationals. The signed permutation characters and the strip tableaux give the same ordinary weights. [Adjacent ranks and length vectors](data/su3-level26-nine-edges.json) · [Independent ordinary-character check](data/su3-level26-formal-charges-review.json)
+
+| Taylor degree | 9 | 10 | 11 | 12 | 13 | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| Ordinary charges | 27 | 105 | 180 | 198 | 105 | 615 |
+| Final formal dimension | 663 | 76023 | 475221 | 339906 | 19092 | 910905 |
+
+At four colours the highest weight $(4,2,5,0,0)$ has successive cohomology dimensions $3,38,113,178,109,23$ at lengths five through ten. In particular, length eight gives $9101-3880-5043=178$. The sum is $464$. Subtracting the previously measured summands isolates $(5,3,1,1,1)$ with negative and positive multiplicities $61$ and $63$. Independent finite-colour frames at primes $1000003$ and $1000033$ produce the same eleven ranks. At level 24, $454$ of the $475$ ordinary charges now have exact final dimensions totaling $687051$. The remaining 21 charges involve $(4,4,2,1)$ or $(5,3,2,1)$. [Two-prime minors](data/su4-degree11-edge-42500.zip) · [Rotation decomposition](data/su4-level24-ten-edges.json) · [Independent charge check](data/su4-level24-formal-charges-review.json)
+
+At positive Taylor degree, the quotient of classical cohomology by proper products has nonnegative integral Taylor multiplicities. A saturated ordinary product span forces every summand in its weight character to have product codimension zero. The one-even, one-odd face fixes the hook multiplicities by single-trace counting. For each charge whose entire character is fixed, the [translation Ward identity](#translation-ranks-modulo-proper-products) subtracts the two translated parent dimensions in the product quotient and restores their common parent. The vacuum has zero translation. [Three-colour ranks](data/su3-product-quotient-window.json) · [Four-colour ranks](data/su4-product-quotient-window.json)
+
+| Group and cutoff | Positive charges with exact ranks | Cohomology there | Proper-product rank | Quotient by products | Quotient by products and translations |
+|---|---:|---:|---:|---:|---:|
+| $SU(3)$ through 30 | 4758 of 7363 | 1870376 | 1866952 | 3424 | 168 |
+| $SU(4)$ through 28 | 3549 of 5542 | 1929806 | 1925095 | 4711 | 232 |
+
+The signed-cycle reconstruction checks 327 and 258 diagram codimensions. The charge-by-charge translation images agree with 456 independently computed ranks at three-colour level 26 and all 390 at four-colour level 23. [Three-colour review](data/su3-product-quotient-window-review.json) · [Four-colour review](data/su4-product-quotient-window-review.json)
+
+~~~sh
+set --
+for tag in 11433 20433 20442 20532 22440 22530 30540 30630 42600; do
+  set -- "$@" "data/su3-degree12-edge-$tag.zip"
+done
+python -B level26_cohomology.py --repository "$production" --source "$scratch/su3-bmn.json" \
+  --rotations data/su3-degree12-two-dot-extremes.zip --review data/su3-degree12-two-dot-extremes-review.json \
+  --edges "$@" --verify data/su3-level26-nine-edges.json
+python -B adjacent_rotation.py --repository "$production" --colours 4 --weight 4 2 5 0 0 \
+  --stream-minors --stream-review --compact-review-from 8 --scratch "$scratch/edges" --out "$scratch/su4-42500.zip"
+cmp "$scratch/su4-42500.zip" data/su4-degree11-edge-42500.zip
+set --
+for tag in 10433 10442 10532 11333 20333 30440 30530 33500 41600 42500; do
+  set -- "$@" --edge "data/su4-degree11-edge-$tag.zip"
+done
+python -B su4_level23.py --repository "$production" "$@" \
+  --rotation data/su4-level23-31700.zip data/su4-level23-31700-review.json \
+  --rotation data/su4-level23-three-rotations.zip data/su4-level23-three-rotations-review.json \
+  --verify data/su4-level24-ten-edges.json
+for n in 3 4; do
+  case "$n" in
+    3) census=data/su3-level26-nine-edges.json; prefix=data/su3-level26-formal-charges ;;
+    4) census=data/su4-level24-ten-edges.json; prefix=data/su4-level24-formal-charges ;;
+  esac
+  python -B exact_window_charges.py --repository "$production" --colours "$n" --source "$scratch/su$n-bmn.json" \
+    --census "$census" --indices "data/su$n-taylor-page-indices.json" --verify "$prefix.json"
+  python -B review_exact_window_charges.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --census "$census" --packet "$prefix.json" --verify "$prefix-review.json"
+  quotient="data/su$n-product-quotient-window"
+  python -B product_quotient_window.py --colours "$n" --source "$scratch/su$n-bmn.json" \
+    --census "$census" --charges "$prefix.json" --verify "$quotient.json"
+  python -B review_product_quotient_window.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --census "$census" --charges "$prefix.json" --packet "$quotient.json" --verify "$quotient-review.json"
+done
+~~~

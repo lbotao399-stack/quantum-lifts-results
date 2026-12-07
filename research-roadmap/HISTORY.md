@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Complete three-colour level 26
+
+The $615$ three-colour dimensions sum to $910905$. The four-colour rotation $(4,2,5,0,0)$ isolates 124 copies of a degree-eleven Taylor diagram and settles nine additional level-24 charges. Signed-cycle arithmetic verifies the two product and translation quotient censuses. [Lengths, ranks and replays](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-26-and-product-quotients-in-both-windows)
+
 ## Final-page indices on Taylor summands
 
 Separating the determinant-related Taylor summands adds $1834274$ to the three-colour formal survivor lower bound and $1438084$ to the four-colour bound. The independent calculation reconstructs all $1114+784$ parity components from the ordinary finite cochains. [Level-by-level bounds and certificates](../algorithms/su_full_jet_census_20261206/README.md#final-page-indices-on-taylor-summands)
