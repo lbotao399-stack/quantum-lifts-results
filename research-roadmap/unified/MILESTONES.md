@@ -1155,7 +1155,7 @@ Maximum: **17 points**.
 
 **Assessment:** The candidate-free four-colour search at b9ff301 covered 87 charges and selected (6,6). Its 11758-term negative-parity trace is closed, nonexact, absent at stable rank and independent of all proper products, translations and the frozen public generator families. The colour algebra has rank three.
 
-**Next calculation:** Preserve the registration and use independent held-out ranks to test the family's classification.
+**Next calculation:** The nine-letter rank classification and the formal survival of the entire multiplet are pinned. Use a fresh prospective registration for the next discovery.
 
 #### Source test L-B08
 
@@ -1175,7 +1175,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [su4_registered_pure_dotted_primitive](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e25999b7d64585d48696d4710bf41a9425d5aa71/algorithms/su_full_jet_census_20261206/README.md#preregistered-four-colour-discovery-at-dotted-charge-66).
+**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [su4_registered_pure_dotted_primitive](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e25999b7d64585d48696d4710bf41a9425d5aa71/algorithms/su_full_jet_census_20261206/README.md#preregistered-four-colour-discovery-at-dotted-charge-66); [nine_letter_four_colour_survival](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5210e70abb36ba9b82d68e77f3200e312485a8c8/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-of-all-64-four-colour-components).
 
 ### L-B09
 
@@ -1205,7 +1205,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [rank_window](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/rank_persistence/README.md); [f1_tower](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-su3-f1-tower/ALL_ORDER_PROOF.md); [seven_letter_rectangle_colour_classification](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f21ba2ad842f7399c5361aa3732d470e933e5d43/algorithms/su_full_jet_census_20261206/README.md#disappearance-of-the-rectangle-at-four-and-all-higher-colours); [su4_registered_pure_dotted_primitive](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e25999b7d64585d48696d4710bf41a9425d5aa71/algorithms/su_full_jet_census_20261206/README.md#preregistered-four-colour-discovery-at-dotted-charge-66); [nine_letter_rectangle_all_colours](https://github.com/lbotao399-stack/quantum-lifts-results/blob/41f84cb97974c26c0c6fbeeefb50176c8fdee944/algorithms/su_full_jet_census_20261206/README.md#the-nine-letter-rectangle-at-every-colour).
+**Pinned evidence:** [rank_window](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/rank_persistence/README.md); [f1_tower](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-su3-f1-tower/ALL_ORDER_PROOF.md); [seven_letter_rectangle_colour_classification](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f21ba2ad842f7399c5361aa3732d470e933e5d43/algorithms/su_full_jet_census_20261206/README.md#disappearance-of-the-rectangle-at-four-and-all-higher-colours); [su4_registered_pure_dotted_primitive](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e25999b7d64585d48696d4710bf41a9425d5aa71/algorithms/su_full_jet_census_20261206/README.md#preregistered-four-colour-discovery-at-dotted-charge-66); [nine_letter_rectangle_all_colours](https://github.com/lbotao399-stack/quantum-lifts-results/blob/41f84cb97974c26c0c6fbeeefb50176c8fdee944/algorithms/su_full_jet_census_20261206/README.md#the-nine-letter-rectangle-at-every-colour); [nine_letter_four_colour_survival](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5210e70abb36ba9b82d68e77f3200e312485a8c8/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-of-all-64-four-colour-components).
 
 ### L-B10
 

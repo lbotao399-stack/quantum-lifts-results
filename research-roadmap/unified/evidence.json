@@ -1230,5 +1230,13 @@
     "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/41f84cb97974c26c0c6fbeeefb50176c8fdee944/algorithms/su_full_jet_census_20261206/README.md#the-nine-letter-rectangle-at-every-colour",
     "finding": "The primitive multiplicity at length nine in the (6,6) diagram is one at four colours and zero for all other SU(N), N >= 2. Predictions for five, six and seven colours were committed before testing. Equality of all three adjacent cochain dimensions with stable rank proves the tail.",
     "review": "Independently split the integral highest-weight traces and evaluate their images by signed, polarized matrix-unit contractions at 1000033. All ten ranks agree with direct trace coefficients at 1000003. The independent character agrees at all six colour choices, including stable rank. The earlier rational Cartan certificate supplies the missing four-colour lower bound."
+  },
+  "nine_letter_four_colour_survival": {
+    "title": "All 64 components of the four-colour rectangle survive to the final perturbative page",
+    "path": "algorithms/su_full_jet_census_20261206/README.md",
+    "commit": "5210e70abb36ba9b82d68e77f3200e312485a8c8",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5210e70abb36ba9b82d68e77f3200e312485a8c8/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-of-all-64-four-colour-components",
+    "finding": "The complete nine-letter Taylor multiplet at SU(4) contributes 1, 6, 15, 20, 15, 6 and 1 permanent classes at physical levels 30 through 36. This extends the perturbative decision to the full rectangle.",
+    "review": "The reverse Taylor identity passes 764799 rational four-colour equations on single letters and all 225 ordered colour pairs. Exterior lowering, strip tableaux and signed cycles give identical weights. Degree-ten Cartan injectivity excludes the only second-order target at (5,5,0,0,0), length eight. All higher outgoing orders are kinematically empty."
   }
 }
