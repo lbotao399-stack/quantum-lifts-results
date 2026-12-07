@@ -53,6 +53,11 @@ def calculate(repository, data, n):
     support = target_support(repository, data, n)
     if json.loads(json.dumps(support)) != recorded:
         raise ArithmeticError("The certified Cartan weights or native inputs differ")
+    return dict(colours=n, support_sha256=sha256(support_file.read_bytes()).hexdigest(),
+                degrees=degree_layers(repository, data, n, support))
+
+
+def degree_layers(repository, data, n, support):
     detected = {q: {tuple(r["diagram"]): r for r in rows} for q, rows in support["detected"].items()}
     cochains = characters(data / f"su{n}-cochains.csv.gz", max(detected))
     registered = {r[2:7] for r in blocks(n, CUTOFFS[n])}
@@ -99,7 +104,7 @@ def calculate(repository, data, n):
         layers.append(dict(degree=q, registered_charges=len(weights), diagram_count=len(diagrams),
                            inversion_charges=selected, character_determinant=determinant, detected=records,
                            totals=dict(sums), by_level=dict(sorted(by_level.items()))))
-    return dict(colours=n, support_sha256=sha256(support_file.read_bytes()).hexdigest(), degrees=layers)
+    return layers
 
 
 if __name__ == "__main__":

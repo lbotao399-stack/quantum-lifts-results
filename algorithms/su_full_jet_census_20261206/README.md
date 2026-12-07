@@ -556,3 +556,47 @@ do
     --colours "$n" "data/su$n-taylor-hooks.json"
 done
 ~~~
+
+## Three-colour level 21 and the last fourth-order target
+
+At three colours the last six possible level-29 fourth differentials have source charges obtained from $(1,0,5,4,4)$ by interchanging the two dotted directions and permuting the three theta directions. The target representative is $(5,4,1,0,0)$. At length six and positive conjugation parity its cochain dimension is $2557$. The incoming and outgoing minors have orders $1229$ and $1295$. Stacking the outgoing differential with diagonal coefficient functionals gives a minor of order $1328$ with determinant $966592$ modulo $1000003$. Thus
+
+$$
+2557-1229-1295=33,\qquad 2557-1229-1328=0 .
+$$
+
+The first number counts the classes at this length. The second bounds the kernel of their restriction to the Cartan. Across all lengths and both parities the 28 checked determinants give $2+1+31+11+33+5=83$ classes and zero kernel. An incoming differential has zero Cartan restriction on its page. All six fourth maps vanish. With the previously closed sources and targets, this excludes every fourth differential through level 30 at three colours and through level 28 at four. [Native determinants](data/su3-degree10-targets.zip) · [All fourth-order charge shifts](data/su3-degree10-census.json) · [Pagewise Cartan theorem](../perturbative_cartan_targets.md)
+
+For the level-21 charge $(1,0,3,3,3)$, the negative-parity length-seven block gives
+
+$$
+4342-1678-2389=275,\qquad 4342-1678-2664=0 .
+$$
+
+The joint determinant is $654619$ modulo $1000003$. The other lengths give $6+113+257+116+21$ classes, for a total of $788$. Each Taylor diagram occurring in this charge has zero restriction kernel throughout its isotypic component. Together with the lower-degree certificates this gives injective restriction in all 290 level-21 charges. Their outgoing maps have lower Taylor degree with injective targets. The 39 orbit representatives independently give the full proper-product and translation images. Their parents through level 18 have closed completions and stable lifts. The two images span every class, with dimensions
+
+$$
+76890+29424-29216=77098,\qquad 112799+77098=189897 .
+$$
+
+Here $29216$ is the intersection, and $189897$ is the cumulative dimension through level 21. In the full three-colour window the seven additional witness charges give 193 determinants. They detect 40 of the 42 degree-ten Taylor diagrams together with the earlier witnesses. In the detected diagrams there are $301548+318682=620230$ permanent classes. Replacing the preceding bound at degree ten gives $2348388-184590+620230=2784028$. [Dressing determinants](data/su3-level21-span.zip) · [Independent dressing ranks](data/su3-level21-span-review.json) · [Taylor characters and charge inventory](data/su3-degree10-census.json)
+
+The finite-colour quotient can be reconstructed from coefficients of the ordered multitraces in the independent entries of traceless matrices. In each trace, multiply the entries along a closed colour path and replace its last diagonal entry by minus the sum of the other diagonal entries. Order the odd entries with their exterior sign. Select monomial rows until their rank reaches the independently computed Weyl-character dimension. A nonsingular minor modulo $1000003$ proves the rational lower bound. Solving the selected rational matrix against every trace column then fixes all finite-colour identities. The row proposals use a fixed seed. The dimension and the exact rational reconstruction determine whether the calculation succeeds. Independent full polynomial expansion and the finite-colour antisymmetrizer recover the same rational coordinates in all twelve controls, with $120$ formal multitraces and total finite dimension $94$. [Integer coefficient evaluator](trace_coefficients.cpp) · [Rational reconstruction](trace_coefficients.py) · [Three-method control](data/trace-coefficient-review.json)
+
+Run from this directory with the pinned production checkout and a scratch directory.
+
+~~~sh
+python -B review_trace_coefficients.py --repository "$production" --verify data/trace-coefficient-review.json
+python -B level_extension.py --base data/su3-through16.zip --extension data/su3-level17.zip \
+    --colours 3 --level 17 --out "$scratch/su3-through17.zip"
+python -B orbit_representatives.py --repository "$production" --colours 3 \
+    --base "$scratch/su3-through17.zip" --out "$scratch/su3-parent18.zip"
+python -B orbit_representatives.py --repository "$production" --colours 3 \
+    --verify "$scratch/su3-parent18.zip" --receipt "$scratch/su3-parents.json"
+cmp "$scratch/su3-parents.json" data/su3-level18-parents-review.json
+python -B review_cartan_level_span.py --repository "$production" --colours 3 --level 21 \
+    --base "$scratch/su3-parent18.zip" --archive data/su3-level21-span.zip --out "$scratch/su3-span.json"
+cmp "$scratch/su3-span.json" data/su3-level21-span-review.json
+python -B degree_ten_census.py --repository "$production" --colours 3 --replay \
+    --verify data/su3-degree10-census.json
+~~~

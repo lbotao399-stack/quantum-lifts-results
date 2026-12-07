@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Three-colour level 21 and the complete fourth-order exclusion
+
+The proper products and translations span $76890+29424-29216=77098$ classes in all 290 three-colour charges at level 21. The last six level-29 fourth differentials have an 83-dimensional Cartan-injective target. All 31 possible three-colour fourth maps through level 30 vanish. The degree-ten Taylor calculation raises the full-window lower bound by $620230-184590=435640$ permanent classes. [Certificates and reproduction](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-21-and-the-last-fourth-order-target)
+
 ## 2026-12-06 — Both unitary full-jet censuses through physical level 20
 
 The $210+270$ ordinary charges at levels 19 and 20 are resolved at both ranks, with cumulative dimensions $112799$ and $219126$ through level 20. All 13 possible $SU(3)$ fourth differentials at level 30 vanish. Recomputing the degree-nine and degree-ten Taylor characters raises the full-window permanent-class lower bounds to $2348388$ and $4958342$. [Native ranks and charge inventory](../algorithms/su_full_jet_census_20261206/README.md#complete-unitary-census-through-physical-level-20)

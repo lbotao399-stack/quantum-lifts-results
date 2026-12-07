@@ -43,7 +43,10 @@ def finite_sector(n, shape, abstract_words, colour_method):
         sector = trace_coordinates(n, content, words)
         return sector["basis"], sector["coordinates"]
     from review import multiplicity
-    from trace_identities import quotient
+    if colour_method == "coefficients":
+        from trace_coefficients import quotient
+    else:
+        from trace_identities import quotient
 
     profile = tuple(sorted((m, odd) for odd, m in shape))
     return quotient(n, shape, abstract_words, multiplicity(n, profile))

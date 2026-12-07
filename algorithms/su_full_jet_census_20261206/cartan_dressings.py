@@ -85,9 +85,14 @@ class Diagonal:
 
 def native_parents(base,n,w):
     result = {}
+    missing = []
     with ZipFile(base) as z:
+        available = set(z.namelist())
         for lower in product(*(range(x+1) for x in w)):
             if any(lower) and lower!=w:
+                if name(n,lower) not in available:
+                    missing.append(lower)
+                    continue
                 record = json.loads(z.read(name(n,lower)))
                 if tuple(record['weight']) != lower or any(s['fortuitous_quotient'] for row in record['rows'] for s in row['sectors']):
                     raise ValueError('A lower charge is inconsistent or lacks a stable lift')
@@ -97,6 +102,12 @@ def native_parents(base,n,w):
                         denominator = lcm(*(int(c.q) for c in vector.values()))
                         for word in vector:
                             vector[word] = int(vector[word]*denominator)
+    for lower in missing:
+        other = tuple(i-j for i,j in zip(w,lower,strict=True))
+        if other in ((1,0,0,0,0),(0,1,0,0,0)) or other not in result or result[other]:
+            raise ValueError(('Missing a translation source or a possible nonzero proper factor',lower))
+        # This absent factor is used only in products with a certified zero space.
+        result[lower] = {}
     return result
 
 

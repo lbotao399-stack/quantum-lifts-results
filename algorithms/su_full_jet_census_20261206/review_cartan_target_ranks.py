@@ -109,7 +109,7 @@ def check_sector(space, target, row, raw, check, w, incoming):
     return outgoing, width-incoming-outgoing
 
 
-def review(repository, data, packet):
+def review(repository, data, packet, colour_method="antisymmetrizer"):
     n, w = packet["colours"], tuple(packet["weight"])
     if n not in (3,4) or len(w) != 5 or min(w) < 0 or not any(w):
         raise ValueError("Invalid native nonzero charge")
@@ -128,11 +128,11 @@ def review(repository, data, packet):
     letters = [(a,b,t) for a in range(w[0]+1) for b in range(w[1]+1)
                for size in range(len(theta)+1) for t in combinations(theta,size) if a or b or t]
     check = CoordinateCheck(None, n, w, letters)
-    space = TraceSpace(su,n,w,0,[dy[0,p] for p in (-1,1)])
+    space = TraceSpace(su,n,w,0,[dy[0,p] for p in (-1,1)],colour_method)
     incoming = {-1:0, 1:0}
     per_sector = []
     for y in ys:
-        target = TraceSpace(su,n,w,y+1,[dy.get((y+1,p),(0,0)) for p in (-1,1)])
+        target = TraceSpace(su,n,w,y+1,[dy.get((y+1,p),(0,0)) for p in (-1,1)],colour_method)
         verify_frame(su, space)
         raw = [{target.index[other]:v for other,v in classical(word).items()} for word in space.words]
         for row in packet["sectors"][2*y:2*y+2]:
@@ -161,10 +161,11 @@ if __name__ == "__main__":
     parser.add_argument("--repository", type=Path, required=True)
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent/"data")
     parser.add_argument("certificate", type=Path)
+    parser.add_argument("--colour-method",choices=("antisymmetrizer","coefficients"),default="antisymmetrizer")
     parser.add_argument("--out", type=Path)
     args = parser.parse_args()
     data = args.certificate.read_bytes()
-    result = review(args.repository.resolve(), args.data, json.loads(data))
+    result = review(args.repository.resolve(), args.data, json.loads(data),args.colour_method)
     result["certificate_sha256"] = sha256(data).hexdigest()
     if args.out:
         args.out.write_text(json.dumps(result, separators=(",",":"))+"\n")

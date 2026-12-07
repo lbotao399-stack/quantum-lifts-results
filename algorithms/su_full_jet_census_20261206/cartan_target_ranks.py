@@ -94,7 +94,7 @@ def measure(diagonal, space, target, parity, length, columns, incoming):
     return record
 
 
-def compute(repository, data, n, w):
+def compute(repository, data, n, w, colour_method="antisymmetrizer"):
     if min(w) < 0 or len(w) != 5:
         raise ValueError("Expected five nonnegative native degrees")
     if sha256((repository/"algorithms/perturbative_cartan_targets.md").read_bytes()).hexdigest() != THEOREM_SHA256:
@@ -103,11 +103,11 @@ def compute(repository, data, n, w):
     dy = dimensions(data, n, level)[w]
     su = native(repository)
     diagonal = Diagonal(n, w)
-    space = TraceSpace(su, n, w, 0, [dy[0,p] for p in (-1,1)])
+    space = TraceSpace(su, n, w, 0, [dy[0,p] for p in (-1,1)], colour_method)
     incoming = {-1:0, 1:0}
     sectors = []
     for y in range(sum(w)+1):
-        target = TraceSpace(su, n, w, y+1, [dy.get((y+1,p), (0,0)) for p in (-1,1)])
+        target = TraceSpace(su, n, w, y+1, [dy.get((y+1,p), (0,0)) for p in (-1,1)], colour_method)
         _, maps = derivatives(su, space, target)
         for parity in (-1,1):
             row = measure(diagonal, space, target, parity, y, maps[parity][1], incoming[parity])
@@ -128,11 +128,12 @@ if __name__ == "__main__":
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent/"data")
     parser.add_argument("--colours", type=int, choices=(3,4), required=True)
     parser.add_argument("--weight", type=int, nargs=5, required=True)
+    parser.add_argument("--colour-method", choices=("antisymmetrizer","coefficients"), default="antisymmetrizer")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out", type=Path)
     mode.add_argument("--verify", type=Path)
     args = parser.parse_args()
-    result = compute(args.repository.resolve(), args.data, args.colours, tuple(args.weight))
+    result = compute(args.repository.resolve(), args.data, args.colours, tuple(args.weight),args.colour_method)
     encoded = (json.dumps(result, separators=(",",":"))+"\n").encode()
     if args.out:
         args.out.write_bytes(encoded)

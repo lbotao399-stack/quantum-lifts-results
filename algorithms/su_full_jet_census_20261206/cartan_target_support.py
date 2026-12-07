@@ -20,7 +20,7 @@ def contents(path):
     return json.loads(path.read_bytes())
 
 
-def archive_weights(repository, data, path, n, replay):
+def archive_weights(repository, data, path, n, replay, colour_method="antisymmetrizer"):
     weights = set()
     with ZipFile(path) as z:
         if z.testzip() or len(set(z.namelist()))!=len(z.namelist()):
@@ -42,7 +42,7 @@ def archive_weights(repository, data, path, n, replay):
                 raise ValueError("Invalid native weight or determinant review")
             members.update((member,tag+"/review.json"))
             if replay:
-                independently = review(repository,data,packet)
+                independently = review(repository,data,packet,colour_method)
                 independently["certificate_sha256"] = sha256(payload).hexdigest()
                 if json.loads(json.dumps(independently))!=receipt:
                     raise ArithmeticError("Independent native determinant replay differs")
@@ -52,7 +52,7 @@ def archive_weights(repository, data, path, n, replay):
     return weights
 
 
-def calculate(repository, data, n, replay=False):
+def calculate(repository, data, n, replay=False, extension=None):
     theorem = repository/"algorithms/perturbative_cartan_targets.md"
     if sha256(theorem.read_bytes()).hexdigest()!=THEOREM_SHA256:
         raise ValueError("The pagewise Cartan theorem differs")
@@ -73,7 +73,15 @@ def calculate(repository, data, n, replay=False):
     known = tested_axes(current,checked)
     with ZipFile(level) as z:
         known.update(tuple(w) for r in json.loads(z.read("level.json"))["representatives"] for w in r["orbit"])
-    known.update(archive_weights(repository,data,targets,n,replay))
+    original = archive_weights(repository,data,targets,n,replay,
+                               "coefficients" if extension is not None else "antisymmetrizer")
+    known.update(original)
+    if extension is not None:
+        additional = archive_weights(repository,data,extension,n,replay,"coefficients")
+        if additional & original or any(sum(w) != 10 for w in additional):
+            raise ValueError("The extension requires distinct, new degree-ten charges")
+        pins[extension.name] = sha256(extension.read_bytes()).hexdigest()
+        known.update(additional)
     bmn_file = data / f"su{n}-bmn-sources.json"
     span_file = data / f"su{n}-level20-span.zip"
     bmn = contents(bmn_file)
