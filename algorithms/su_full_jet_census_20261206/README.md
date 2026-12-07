@@ -1066,3 +1066,48 @@ python -B pure_dotted_colour_ranks.py --repository "$production" --verify data/p
   --receipt "$scratch/colour-ranks-review.json"
 cmp "$scratch/colour-ranks-review.json" data/pure-dotted-colour-ranks-review.json
 ~~~
+
+## Preregistered four-colour discovery at dotted charge (6,6)
+
+The [registration](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b9ff301fa441c83b5a1eabc525c5054537532f46/algorithms/su_full_jet_census_20261206/data/su4-pure-dotted-registration.json) fixes all 87 pure dotted charges of total degree 11 through 16, both conjugation parities and the public family inventory. Two letter recursions and two colour characters give 45 dominant charges. At the first selected charge $(6,6,0,0,0)$, the Euler characteristics in negative and positive parity are $(-1,41)$ at four colours and $(0,45)$ at stable rank. [Complete screen](data/su4-pure-dotted-index-scan.json)
+
+**Stable image.** The classical differential splits one letter inside its trace. At stable rank the signed cyclic traces of length at least two freely generate the graded-commutative algebra. Over the rationals each connected complex splits into cohomology and pairs mapped isomorphically onto boundaries. On polynomials involving such a pair, the anticommutator of the differential with the reverse substitution counts the occurrences of the pair. Division by this positive integer contracts each such summand.
+
+For all 26 inequivalent subcharges of $(6,6)$ of total degree at least two, the signed necklace counts and adjacent minors resolve the connected complexes. The two implementations agree on all 64203 single traces. At subcharge $(i,j)$ the only connected class occurs at length two when $i,j>0$. It is the $(i-1,j-1)$ translation of the trace of the two first derivatives of the ghost. Its coefficient on the cyclic word with letters $(i,0)$ and $(0,j)$ is nonzero, and tracelessness removes every length-one predecessor. These generators have positive conjugation parity. Their products at $(6,6)$ have the following dimensions. [Connected ranks, determinants and product character](data/su4-pure-stable.json)
+
+| Length | 2 | 4 | 6 | 8 | 10 | 12 |
+|---|---:|---:|---:|---:|---:|---:|
+| Stable cohomology | 1 | 13 | 19 | 9 | 2 | 1 |
+
+**Rational representative.** The search pairs dotted slots at the selected charge, expands each signed trace product and eliminates its classical image. At length nine the 1476th trial gives a rational dependence after 249 independent images. The diagonal evaluations do not satisfy that dependence. The resulting negative-parity trace has 11758 terms. The rotation raising operator kills it before imposing colour identities. [Explicit rational coefficients](data/su4-pure-rational-cycle.json)
+
+Literal differentiation produces 8016 nonzero formal terms at length ten. The independent calculation polarizes each occurrence of each odd matrix. A permutation of the labelled occurrences joins indices around trace cycles. An off-diagonal coordinate fixes both ends of its colour edge. A diagonal coordinate in the traceless basis contributes $E_{ii}$ and $-E_{44}$, where $E_{ij}$ denotes a matrix unit. Summing compatible permutations with their exterior signs gives each integer coefficient. The ten content frames have the following independent Weyl dimensions and determinants modulo $1000033$.
+
+| Finite dimension | 148 | 216 | 222 | 871 | 1091 | 222 | 537 | 871 | 148 | 216 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Determinant | 613871 | 971610 | 14836 | 369088 | 686254 | 302155 | 791539 | 771719 | 871251 | 128992 |
+
+All 4542 independent coefficient functionals annihilate the derivative over the rationals. On traceless diagonal fields the trace itself has 24 nonzero coefficients. The first equals $940293$ modulo $1000033$. Every classical boundary restricts to zero because its letter substitutions are graded commutators. [Independent finite-colour and diagonal replay](data/su4-pure-rational-cycle-review.json)
+
+**Products and translations.** A factor of degree one has zero trace. Every other possible proper factor has degree at most ten and zero negative-parity cohomology in each of the 45 lower charges. A negative product requires a negative factor. Both translation parents have degree eleven and length nine. The rank-three Cartan has six odd degree-one generators, three for each dotted direction. Nine distinct generators therefore have total degree at least $6+2(9-6)=12$. Restriction commutes with translation. The nonzero diagonal coefficient separates the representative from the joint space of stable images, products, translations and boundaries.
+
+**Frozen inventory.** The rotation highest weight identifies the Taylor diagram $(6,6)$. Two branching calculations give its component dimensions and the number of occupied ordinary charges. [Complete inventory comparison](data/su4-pure-family.json)
+
+| Physical level | 30 | 31 | 32 | 33 | 34 | 35 | 36 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Components in one copy | 1 | 6 | 15 | 20 | 15 | 6 | 1 |
+| Charges | 1 | 6 | 12 | 16 | 12 | 6 | 1 |
+
+The 247 frozen claims, 552 named native inputs and 141 registered evidence entries include the earlier $SU(4)$ threshold at flavour-first weight $(4,2,2,2,2)$ and length nine. Each odd Taylor coordinate occurs at most once in each row, so the earlier weight has multiplicity zero in $(6,6)$. Every component lies above the historical full-jet frontier at level 28. All 20 matching auxiliary slots in the inventory are adjacent or correction slots. None of the 552 named inputs is a primary at length nine in this diagram. The three-colour $(5,5)$ rectangle vanishes at four colours. The frozen $SU(3)$ towers have a different gauge algebra. The orthogonal first family has even length and begins at $N=7$, outside the $SO(6)$ presentation of this algebra. The uniform unitary graviton traces specialize from stable rank. The pinned BMN manuscript concerns the derivative-free sector, whereas every weight in $(6,6)$ has positive dotted degree.
+
+The pure dotted weight has no outgoing positive order. An incoming order $r$ must have dotted-first source $(6-r,6-r,r,r,r)$ at length $8+r$, with $1\le r\le6$. Every induced image at these orders has zero Cartan restriction under the repository's pagewise theorem. The level-36 class survives all formal perturbative orders. [Pagewise theorem and hypotheses](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+Run from this directory with the native production tree at `c778cd7c3ceb72ad8082d791b2aee5f0df082164` in `$production`. Use the assembled public `research-roadmap/claim-ledger` at `d6ac4814ca39420459faee1a7ed07fa4c5fe7871`, the evidence file at `69a18aa6135297eaab3e8e3152b585583c0f7cde:research-roadmap/unified/evidence.json`, and `davidsd/fortuity-ai@4256f207986029540060fb44dd494746828f65ce:summary/fortuity-summary.tex`.
+
+~~~sh
+python -B pure_dotted_index_scan.py --repository "$production" --registration data/su4-pure-dotted-registration.json --verify data/su4-pure-dotted-index-scan.json
+python -B pure_dotted_stable.py --scan data/su4-pure-dotted-index-scan.json --native-replay "$production" --verify data/su4-pure-stable.json
+python -B pure_dotted_cycle.py --repository "$production" --scan data/su4-pure-dotted-index-scan.json --verify data/su4-pure-rational-cycle.json
+python -B review_pure_dotted_cycle.py --repository "$production" --scan data/su4-pure-dotted-index-scan.json --cycle data/su4-pure-rational-cycle.json --verify data/su4-pure-rational-cycle-review.json
+python -B pure_dotted_family.py --repository "$production" --ledger "$ledger" --frozen-evidence "$evidence" --linked-report "$report" --verify data/su4-pure-family.json
+~~~

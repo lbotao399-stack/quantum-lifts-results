@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Preregistered rank-three unitary discovery
+
+At four colours the first charge selected among 87 is $(6,6,0,0,0)$. A rational nine-letter negative-parity cycle has nonzero Cartan restriction. The stable dimension in its parity is zero, all 45 possible nontrivial lower factor charges have zero negative cohomology, and the two degree-eleven translation sources have zero length-nine diagonal restriction. An independent polarized matrix-unit calculation cancels all 8016 derivative terms on complete finite frames of total dimension 4542. The earlier four-colour threshold belongs to a different Taylor diagram. [Registration, explicit representative, inventory and replay](../algorithms/su_full_jet_census_20261206/README.md#preregistered-four-colour-discovery-at-dotted-charge-66)
+
 ## 2026-12-07 — Exact unitary rank dependence of the primitive rectangle
 
 At four and five colours the negative-parity length-seven dimensions at weight $(5,5,0,0,0)$ are exhausted by the adjacent ranks, $1157-683-474=0$ and $1291-726-565=0$. The cochains at lengths six, seven and eight are already stable at six colours. The 64-component diagram occurs at three colours and disappears at every higher colour. [Finite minors and stable-range proof](../algorithms/su_full_jet_census_20261206/README.md#disappearance-of-the-rectangle-at-four-and-all-higher-colours)
