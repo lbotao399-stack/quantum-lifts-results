@@ -1065,9 +1065,10 @@
         "su4_level23_four_rotations",
         "su4_complete_level23_and_one_dot_products",
         "su4_complete_level23_dressing_quotient",
-        "unitary_twelve_slot_reverse_ward"
+        "unitary_twelve_slot_reverse_ward",
+        "unitary_level26_and_window_product_quotients"
       ],
-      "next_action": "Resolve the remaining three-colour level-26 diagram and six four-colour level-24 diagrams, then compute the new levels' proper-product quotients.",
+      "next_action": "Resolve the two remaining four-colour degree-eleven diagrams at level 24 and the product codimensions on the higher Taylor summands.",
       "id": "L-B06",
       "track": "C",
       "points": 1,
@@ -1079,7 +1080,7 @@
         "F-A05"
       ],
       "receipts": [],
-      "assessment": "Complete cohomology reaches SU(3) level 25 and SU(4) level 23. Every four-colour level-23 joint quotient vanishes. Three additional four-colour rotations settle 418 of 475 charges at level 24, totaling 504009. At three colours 579 of 615 level-26 charges have certified cohomology."
+      "assessment": "Complete formal dimensions reach SU(3) level 26 (615 charges, 910905 classes) and SU(4) level 23. At four-colour level 24, 454 of 475 charges have dimension totaling 687051. Product and joint translation quotients are exact for 4758 of 7363 and 3549 of 5542 positive charges in the two frozen windows."
     },
     {
       "title": "Unseeded discovery completes two gauge-family level scans",
@@ -1823,7 +1824,8 @@
         "unitary_formal_rotation_indices",
         "su4_complete_level23_and_one_dot_products",
         "unitary_twelve_slot_reverse_ward",
-        "unitary_taylor_component_indices"
+        "unitary_taylor_component_indices",
+        "unitary_level26_and_window_product_quotients"
       ],
       "next_action": "Compute the residual ranks on the determinant-partner multiplicity spaces and the possible second-order maps with their complete homogeneous corrections.",
       "id": "L-D10",
@@ -1840,7 +1842,7 @@
         "L-D06"
       ],
       "receipts": [],
-      "assessment": "The Taylor-component Euler bounds on the final dimensions are 15308712 for SU(3) through level 30 and 17772227 for SU(4) through level 28. The unresolved rotation pairs number 52 and 37 at order one and 21 and 16 at order two. Exact final dimensions were certified for 5456/7364 and 3959/5543 whole charges. The other gauge families and named targets remain open."
+      "assessment": "Final dimensions are exact in 5492 of 7364 three-colour charges and 4031 of 5543 four-colour charges. The window lower bounds remain 15308712 and 17772227. The residual first- and second-order ranks and other gauge families are open."
     },
     {
       "title": "Known protected sectors are rigorously removed from the instanton search",
