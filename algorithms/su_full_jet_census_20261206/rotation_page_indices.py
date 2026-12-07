@@ -22,7 +22,7 @@ def sign(degree):
     return -1 if degree % 2 else 1
 
 
-def permanent_diagrams(repository, data, n, full):
+def permanent_diagrams(repository, data, n, full, one_dot_products=False):
     prefix = f"su{n}-"
     names = [prefix + s for s in ("cochains.csv.gz", "bmn-sources.json", "bmn-taylor.json",
                                    "taylor-hooks.json", "full-window-hooks.json",
@@ -84,6 +84,20 @@ def permanent_diagrams(repository, data, n, full):
                 shape = tuple(row["diagram"])
                 if shape in protected or polarized(shape) != (row["negative"], row["positive"]):
                     raise ArithmeticError("An additional Cartan summand overlaps or has a different index")
+                protected[shape] = polarized(shape)
+        if one_dot_products:
+            file = data/"su4-level23-one-dot.json"
+            products = read(file)
+            pins[file.name] = digest(file)
+            if (products["products"] != products["cohomology"] or products["ordinary_charges"] != 132
+                    or products["input_sha256"][paths[-1].name] != pins[paths[-1].name]
+                    or any(digest(data/k) != h for k,h in products["input_sha256"].items())):
+                raise ValueError("The balanced four-colour product certificate differs")
+            for row in products["additional_cartan_diagrams"]:
+                shape = tuple(row["diagram"])
+                if (shape in protected or sum(shape) != 11 or shape[0] != 4
+                        or polarized(shape) != (row["negative"],row["positive"])):
+                    raise ArithmeticError("The product diagram or its signed character differs")
                 protected[shape] = polarized(shape)
         zero_pages = {int(j): {int(r) for r,count in col.items() if count == 0}
                       for j,col in ten["remaining_charge_arrows"].items()}
@@ -153,10 +167,12 @@ def permanent_diagrams(repository, data, n, full):
     return protected, partial, zero_pages, pins
 
 
-def calculate(repository, data, n):
+def calculate(repository, data, n, one_dot_products=False):
     cutoff = CUTOFFS[n]
+    if one_dot_products and n != 4:
+        raise ValueError("The additional product packet is at four colours")
     full = characters(data/f"su{n}-cochains.csv.gz", cutoff//2)
-    protected, partial, zero_pages, pins = permanent_diagrams(repository, data, n, full)
+    protected, partial, zero_pages, pins = permanent_diagrams(repository, data, n, full, one_dot_products)
     permanent = {**protected, **partial}
     if full.keys() != {r[2:7] for r in blocks(n, cutoff) if r[-2:] == (0, 1)}:
         raise ValueError("An ordinary charge is missing from the frozen inventory")
@@ -262,11 +278,12 @@ if __name__ == "__main__":
     parser.add_argument("--repository", type=Path, required=True)
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent/"data")
     parser.add_argument("--colours", type=int, choices=(3,4), required=True)
+    parser.add_argument("--one-dot-products", action="store_true")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out", type=Path)
     mode.add_argument("--verify", type=Path)
     args = parser.parse_args()
-    result = calculate(args.repository.resolve(), args.data, args.colours)
+    result = calculate(args.repository.resolve(), args.data, args.colours, args.one_dot_products)
     raw = (json.dumps(result, separators=(",",":"))+"\n").encode()
     if args.out:
         args.out.write_bytes(raw)

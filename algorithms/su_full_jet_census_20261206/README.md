@@ -1747,3 +1747,71 @@ for n in 3 4; do
     --verify "data/su${n}-rotation-page-indices-review.json"
 done
 ~~~
+
+## Complete four-colour level 23 and its one-dot products
+
+The two adjacent classical differentials give the following cohomology multiplicities at dotted-first rotation highest weights. The nonzero minors at $1000003$ bound each differential rank from below over the rationals. The resulting cohomology upper bounds attain the two conjugation Euler bounds. A second evaluation at $1000033$ reproduces every edge rank. For example, at $(1,0,5,3,2)$ and letter length $Y=8$, the two ranks are $3863$ and $5262$. The cochain dimension is $9256$, leaving $9256-3863-5262=131$. [First rotation](data/su4-degree11-edge-10433.zip) · [Second rotation](data/su4-degree11-edge-10442.zip) · [Third rotation](data/su4-degree11-edge-10532.zip)
+
+| Rotation highest weight | $Y=6$ | 7 | 8 | 9 | 10 | 11 |
+|---|---:|---:|---:|---:|---:|---:|
+| $(1,0,4,3,3)$ | 7 | 27 | 48 | 25 | 5 | 0 |
+| $(1,0,4,4,2)$ | 9 | 37 | 63 | 38 | 9 | 1 |
+| $(1,0,5,3,2)$ | 14 | 68 | 131 | 96 | 22 | 2 |
+
+Subtracting the previously determined Taylor multiplicities fixes the three remaining diagrams. Their multiplicities in negative and positive conjugation parity are $(80,80)$ for $(4,3,2,1,1)$, $(37,40)$ for $(4,3,2,2)$ and $(27,32)$ for $(4,3,3,1)$. The $24+90+144+132=390$ ordinary charges at Taylor degrees $8,9,10,11$ therefore have exact dimensions
+
+$$
+414+47730+297894+166716=512754.
+$$
+
+All differential orders on level 23 vanish by the charge and Cartan tests. Including the lower levels gives $683582+512754=1196336$ formal classes. [Complete charge table](data/su4-level23-all-charges.json) · [Order exclusions](data/su4-degree10-census.json)
+
+At the ordinary weight $(1,0,4,3,3)$, take products of the certified lower-charge representatives and restrict each product to traceless diagonal fields. At lengths $6$ through $11$ the selected coefficient minors have orders $60,450,1356,1651,919,189$ and determinants $477120,21230,404323,642619,182511,659126$ modulo $1000003$. The replay reconstructs each entry using sorted trace monomials and the fermion signs. Their ranks exhaust the two exact parity dimensions,
+
+$$
+450+1651+189=2290,\qquad 60+1356+919=2335.
+$$
+
+Every dotted-spin and flavour representation at one dotted slot and ten flavour slots contains this balanced weight. The proper-product quotient is a representation, so its vanishing there forces it to vanish in all 132 charges. The product image has dimension $166716$. The two dotted translations of the $12192$ derivative-free level-20 parents lie in distinct dotted weights and span $24384$ of these dimensions. The three new Taylor diagrams occur at the balanced weight with multiplicities $2,1,1$. Cartan restriction and proper products commute with Taylor polarization, so each entire multiplicity space is Cartan-injective. [Product coefficients](data/su4-level23-one-dot-products.json) · [Independent determinants](data/su4-level23-one-dot-products-review.json) · [Transport and translations](data/su4-level23-one-dot.json)
+
+Every outgoing differential from these degree-eleven classes has a Cartan-injective target in degree at most ten. Every incoming image restricts to zero. In particular, the first-order maps from $(1,0,5,5,1)$ to $(2,1,4,4,0)$ and from $(1,0,6,4,1)$ to $(2,1,5,3,0)$ both have rank zero. The remaining pairs number $76$ at order one and $16$ at order two. Resolving the additional permanent summands increases the four-colour lower bound at levels $25,26,27,28$ by $31440,123576,160836,72936$, respectively,
+
+$$
+12372947+31440+123576+160836+72936=12761735.
+$$
+
+Of the $5543$ ordinary charges through level 28, $3863$ have exact classical and final dimensions totaling $2461286$. For a charge to enter this count, every contributing Taylor diagram must have certified cohomology and every contributing rotation must be free of unresolved incoming and outgoing maps. An independent signed permutation-cycle calculation reproduces the charge list from the native cochain indices and the measured diagram coverage. [All page components](data/su4-one-dot-page-indices.json) · [Independent page review](data/su4-one-dot-page-indices-review.json) · [Whole-charge dimensions](data/su4-exact-window-charges.json) · [Independent charge review](data/su4-exact-window-charges-review.json)
+
+Use the level-20 parent archive and pinned derivative-free source from the preceding calculations.
+
+~~~sh
+for tag in 10433 10442 10532; do
+  python -B adjacent_rotation.py --repository "$production" --colours 4 \
+    --weight $(printf '%s' "$tag" | sed 's/./& /g') --sparse-minors --stream-review \
+    --scratch "$scratch/edges" --out "$scratch/su4-degree11-edge-$tag.zip"
+  cmp "$scratch/su4-degree11-edge-$tag.zip" "data/su4-degree11-edge-$tag.zip"
+done
+python -B su4_level23.py --repository "$production" \
+  --rotation data/su4-level23-three-rotations.zip data/su4-level23-three-rotations-review.json \
+  --rotation data/su4-level23-31700.zip data/su4-level23-31700-review.json \
+  --edge data/su4-degree11-edge-10433.zip --edge data/su4-degree11-edge-10442.zip \
+  --edge data/su4-degree11-edge-10532.zip --verify data/su4-level23-all-charges.json
+python -B sampled_product_minors.py --repository "$production" --colours 4 --weight 1 0 4 3 3 \
+  --base "$scratch/su4-parent20.zip" --scratch "$scratch/product-minors" \
+  --verify data/su4-level23-one-dot-products.json
+python -B review_sampled_products.py --repository "$production" --base "$scratch/su4-parent20.zip" \
+  --packet data/su4-level23-one-dot-products.json --verify data/su4-level23-one-dot-products-review.json
+python -B su4_level23_one_dot.py --census data/su4-level23-all-charges.json \
+  --packet data/su4-level23-one-dot-products.json --receipt data/su4-level23-one-dot-products-review.json \
+  --verify data/su4-level23-one-dot.json
+python -B rotation_page_indices.py --repository "$production" --colours 4 --one-dot-products \
+  --verify data/su4-one-dot-page-indices.json
+python -B review_rotation_page_indices.py --packet data/su4-one-dot-page-indices.json \
+  --verify data/su4-one-dot-page-indices-review.json
+python -B exact_window_charges.py --repository "$production" --colours 4 --source "$scratch/su4-bmn.json" \
+  --census data/su4-level23-all-charges.json --indices data/su4-one-dot-page-indices.json \
+  --verify data/su4-exact-window-charges.json
+python -B review_exact_window_charges.py --repository "$production" --source "$scratch/su4-bmn.json" \
+  --census data/su4-level23-all-charges.json --packet data/su4-exact-window-charges.json \
+  --verify data/su4-exact-window-charges-review.json
+~~~

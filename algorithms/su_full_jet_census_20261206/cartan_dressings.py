@@ -93,7 +93,7 @@ def integral_classes(record):
     return result
 
 
-def native_parents(base,n,w,counts_only=False):
+def native_parents(base,n,w,counts_only=False, *, products_only=False):
     result = {}
     missing = []
     with ZipFile(base) as z:
@@ -113,7 +113,8 @@ def native_parents(base,n,w,counts_only=False):
                     result[lower] = integral_classes(record)
     for lower in missing:
         other = tuple(i-j for i,j in zip(w,lower,strict=True))
-        if other in ((1,0,0,0,0),(0,1,0,0,0)) or other not in result or result[other]:
+        if ((not products_only and other in ((1,0,0,0,0),(0,1,0,0,0)))
+                or other not in result or result[other]):
             raise ValueError(('Missing a translation source or a possible nonzero proper factor',lower))
         # This absent factor is used only in products with a certified zero space.
         result[lower] = {}
@@ -131,14 +132,22 @@ def weight_dims(source,n,w):
                         for j in (2,4)) for i,(y,p) in enumerate(certificate['coordinates'])}
 
 
-def iter_dressings(su, cartan, parents, w, y, p, read_sector=None):
+def iter_dressings(su, cartan, parents, w, y, p, read_sector=None, *, products_only=False):
     archived = read_sector is not None
     if read_sector is None:
         def read_sector(charge, length, parity):
             return parents[charge][length, parity]
-    @lru_cache(maxsize=None)
+    def evaluate(vector):
+        value = cartan.expression(vector)
+        if products_only:
+            # A selected product minor needs the resulting polynomial only.
+            cartan.word.cache_clear()
+            cartan.trace.cache_clear()
+        return value
+
+    @lru_cache(maxsize=8 if products_only else None)
     def parent_diagonal(charge, length, parity, index):
-        return cartan.expression(read_sector(charge, length, parity)[index])
+        return evaluate(read_sector(charge, length, parity)[index])
     for lower,left in parents.items():
         upper = tuple(a-b for a,b in zip(w,lower,strict=True))
         if lower>upper:
@@ -149,7 +158,7 @@ def iter_dressings(su, cartan, parents, w, y, p, read_sector=None):
             if not count:
                 continue
             for i in range(len(reps)):
-                value_left = cartan.expression(read_sector(lower, length, parity)[i])
+                value_left = evaluate(read_sector(lower, length, parity)[i])
                 for j in range(count):
                     if lower==upper and (length,parity,i)>(*other,j):
                         continue
@@ -161,6 +170,8 @@ def iter_dressings(su, cartan, parents, w, y, p, read_sector=None):
         if archived:
             cartan.word.cache_clear()
             cartan.trace.cache_clear()
+    if products_only:
+        return
     for direction in (0,1):
         if w[direction]:
             parent = list(w)
@@ -173,7 +184,7 @@ def iter_dressings(su, cartan, parents, w, y, p, read_sector=None):
                     yield [direction,i], value
 
 
-def archived_dressings(su, cartan, base, n, counts, w, y, p):
+def archived_dressings(su, cartan, base, n, counts, w, y, p, *, products_only=False):
     with ZipFile(base) as archive:
         @lru_cache(maxsize=2)
         def vectors(charge, length, parity):
@@ -183,7 +194,7 @@ def archived_dressings(su, cartan, base, n, counts, w, y, p):
             selected = dict(length=length, words=row["words"], sectors=[sector])
             return integral_classes(dict(rows=[selected]))[length, parity]
         try:
-            yield from iter_dressings(su, cartan, counts, w, y, p, vectors)
+            yield from iter_dressings(su, cartan, counts, w, y, p, vectors, products_only=products_only)
         finally:
             vectors.cache_clear()
             cartan.word.cache_clear()

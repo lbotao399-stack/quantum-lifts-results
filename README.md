@@ -2,9 +2,9 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
-The final formal page has dimension at least $10420994$ for $SU(3)$ through level 30 and $12372947$ for $SU(4)$ through level 28. Two independent decompositions of all 293952 native cochain rows agree. [Rotation characters, derivation and replay](algorithms/su_full_jet_census_20261206/README.md#formal-survivor-bounds-from-rotation-characters)
+The final formal page has dimension at least $10420994$ for $SU(3)$ through level 30 and $12761735$ for $SU(4)$ through level 28. The four-colour product calculation rules out two further first-order maps. [Three-colour rotation characters](algorithms/su_full_jet_census_20261206/README.md#formal-survivor-bounds-from-rotation-characters) · [Four-colour calculation and replay](algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-23-and-its-one-dot-products)
 
-At $SU(4)$ level 23, 366 of 390 charges contribute exactly $423960$ classes. The other 24 contribute at least $88794$. Four more Cartan-injective degree-eleven diagrams raise the formal permanent lower bound through level 28 to $8023794$. [Native ranks and charge census](algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-and-two-additional-three-colour-rotations)
+All 390 ordinary charges at $SU(4)$ level 23 have exact cohomology of total dimension $512754$. Proper products span all $166716$ classes in the 132 one-dot charges. [Native ranks and charge census](algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-23-and-its-one-dot-products)
 
 At $SU(3)$, exterior translations of the seven-letter rectangle give $192+192+64=448$ further formally permanent dimensions. Including the seed, $512$ dimensions survive the classical quotient by stable classes, proper products and dotted translations, with $302$ through level 30. [Proof, trace coefficients and target ranks](algorithms/su_full_jet_census_20261206/README.md#exterior-translations-of-the-three-colour-seven-letter-rectangle)
 

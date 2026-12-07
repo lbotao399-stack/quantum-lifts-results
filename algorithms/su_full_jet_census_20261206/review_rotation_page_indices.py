@@ -59,7 +59,7 @@ def native_cochains(path, n, cutoff):
     return ordinary
 
 
-def permanent_characters(n, cutoff, get, cochains):
+def permanent_characters(n, cutoff, get, cochains, one_dot_products=False):
     full, partial = {}, {}
     for suffix, rows, hfield in (("taylor-hooks", "hooks", 5), ("full-window-hooks", "new_diagrams", 2)):
         for record in get(f"su{n}-{suffix}.json")[rows]:
@@ -103,6 +103,16 @@ def permanent_characters(n, cutoff, get, cochains):
         for row in get("su4-level23-four-rotations.json")["additional_diagrams"]:
             if row["cartan_injective"]:
                 full[tuple(row["diagram"])] = Counter({-1: row["negative"], 1: row["positive"]})
+        if one_dot_products:
+            products = get("su4-level23-one-dot.json")
+            detected = branching(tuple(products["balanced_weight"]))
+            rows = {tuple(r["diagram"]):r for r in products["additional_cartan_diagrams"]}
+            if detected.keys() - full.keys() != rows.keys():
+                raise ArithmeticError("The balanced weight covers a different set of new diagrams")
+            for shape,row in rows.items():
+                if detected[shape] != row["balanced_multiplicity"]:
+                    raise ArithmeticError("The balanced product multiplicity differs")
+                full[shape] = Counter({-1: row["negative"], 1: row["positive"]})
     return full, partial
 
 
@@ -121,7 +131,7 @@ def check(data, packet):
     first = {3: 12, 4: 11}[n]
     ordinary = native_cochains(data/f"su{n}-cochains.csv.gz", n, cutoff)
     cochains = highest_columns(ordinary)
-    full, partial = permanent_characters(n, cutoff, get, cochains)
+    full, partial = permanent_characters(n, cutoff, get, cochains, "su4-level23-one-dot.json" in pins)
     detected = {**full, **partial}
     ordinary_spaces = {}
     for w in ordinary:

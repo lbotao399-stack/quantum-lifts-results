@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Complete four-colour level 23 and two first-order exclusions
+
+The last 24 charges contribute exactly $88794$ classes, giving $512754$ over all 390. At the balanced one-dot weight, six independent product minors of total rank $4625$ imply product saturation throughout its 132 charges. The resulting Cartan injections give two zero first-order maps and raise the four-colour formal bound through level 28 from $12372947$ to $12761735$. [Calculation and certificates](../algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-23-and-its-one-dot-products)
+
 ## Formal survivor bounds in both unitary windows
 
 Pairing the residual even and odd cochains after reserving the proved permanent subspaces raises the final dimension bounds by $1824248$ at three colours and $4349153$ at four. Positive-character subtraction and Weyl differences reproduce the same 978 and 752 connected components. [Calculation and checks](../algorithms/su_full_jet_census_20261206/README.md#formal-survivor-bounds-from-rotation-characters)

@@ -18,6 +18,9 @@ from taylor_dressing_characters import predecessor
 
 
 def balanced_basis(base, w, packet, dims):
+    colours = packet["colours"]
+    if tuple(packet["weight"]) != w or colours not in (3,4):
+        raise ValueError("The product packet has different colour or weight coordinates")
     theta = [k for k,x in enumerate(w[2:]) if x]
     letters = [(a,b,s) for a in range(w[0]+1) for b in range(w[1]+1)
                for k in range(len(theta)+1) for s in combinations(theta,k) if a or b or s]
@@ -27,7 +30,7 @@ def balanced_basis(base, w, packet, dims):
             y, par, size = row["length"], row["parity"], row["dimension"]
             if size != row["products"] or not size or par != (-1)**y:
                 raise ValueError("The selected block is missing a proper-product basis")
-            check = CoordinateCheck(parents, 3, w, letters)
+            check = CoordinateCheck(parents, colours, w, letters)
             keys = [check.monomial(k,(sum(w)+1).bit_length(),y) for k in row["monomials"]]
             labels = []
             for v,k,c,i,u,l,e,j in row["basis"]:
@@ -37,13 +40,14 @@ def balanced_basis(base, w, packet, dims):
                 labels.append((tuple(v),k,c,i,tuple(u),l,e,j))
             if len(keys) != size or len(set(keys)) != size or len(labels) != size or len(set(labels)) != size:
                 raise ValueError("Repeated or incomplete minor")
-            det, rank, _ = sector_ranks(check, keys, labels, labels, y, par)
+            det, rank, _ = sector_ranks(check, keys, labels, labels, y, par,
+                                        compact_parents=colours == 4)
             if rank != size or not det or det != row["determinant"]:
                 raise ArithmeticError(("The signed product determinant differs",w,y))
             results.append(dict(length=y, parity=par, products=rank, determinant=det))
             print("product minor", w, y, rank, det, flush=True)
     totals = [sum(r["products"] for r in results if r["parity"]==s) for s in (-1,1)]
-    if len({r["length"] for r in results}) != len(results) or totals != parity_index(dims,11):
+    if len({r["length"] for r in results}) != len(results) or totals != parity_index(dims,sum(w)):
         raise ArithmeticError("The selected product minors do not exhaust both cohomology parities")
     return results
 

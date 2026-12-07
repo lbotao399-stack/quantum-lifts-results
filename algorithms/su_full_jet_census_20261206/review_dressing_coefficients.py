@@ -10,8 +10,9 @@ from scipy.sparse.csgraph import connected_components, maximum_bipartite_matchin
 
 
 class SelectedCoefficients:
-    def __init__(self, check, keys):
+    def __init__(self, check, keys, *, compact_parents=False):
         self.check = check
+        self.compact_parents = compact_parents
         bits = max(1, len(keys[0]).bit_length())
         self.units = [1 << (bits * i) for i in range(len(check.variables))]
         self.rows = {sum(self.units[i] for i in key): j for j, key in enumerate(keys)}
@@ -27,8 +28,8 @@ class SelectedCoefficients:
                 if target is not None:
                     table[i] = target, raised[direction]
             self.raises.append(table)
-        self.parent = lru_cache(maxsize=512)(self.parent)
-        self.encode = lru_cache(maxsize=32768)(self.encode)
+        self.parent = lru_cache(maxsize=16 if compact_parents else 512)(self.parent)
+        self.encode = lru_cache(maxsize=8192 if compact_parents else 32768)(self.encode)
 
     def encode(self, monomial):
         key = sum(self.units[i] for i in monomial)
@@ -42,6 +43,9 @@ class SelectedCoefficients:
 
     def parent(self, weight, length, parity, index):
         value = self.check.polynomial(self.check.vector(weight, length, parity, index))
+        if self.compact_parents:
+            self.check.evaluate.cache_clear()
+            self.check.trace.cache_clear()
         return [(*self.encode(m), c) for m,c in value.items()]
 
     def product(self, label):
@@ -122,7 +126,7 @@ def rational_rank(columns, height):
     return rank
 
 
-def sector_ranks(check, keys, basis, labels, length, parity):
+def sector_ranks(check, keys, basis, labels, length, parity, *, compact_parents=False):
     from review_cartan_target_ranks import sparse_block_determinant
 
     h = len(keys)
@@ -131,7 +135,7 @@ def sector_ranks(check, keys, basis, labels, length, parity):
     selected = set()
     rows, columns, values = array("i"), array("i"), array("i")
     proper, translations = [], []
-    functionals = SelectedCoefficients(check, keys)
+    functionals = SelectedCoefficients(check, keys, compact_parents=compact_parents)
     try:
         for label in labels:
             j = positions.get(label)

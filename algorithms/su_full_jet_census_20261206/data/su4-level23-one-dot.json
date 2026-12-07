@@ -1,0 +1,242 @@
+{
+  "colours": 4,
+  "level": 23,
+  "input_sha256": {
+    "su4-cochains.csv.gz": "10836e69ecedd30bd51a9aae4df5cb2a32263794b681ee5221ba75258738e8ed",
+    "su4-level20-parents-review.json": "88e5410270a8b737588b6a82693270e68d14c8c9b3e182024af6c0a4725330b6",
+    "su4-level23-four-rotations.json": "b1725b14a66cb669517b327ae4f467d6352a6f5a3809ab4ae403c4e77d25a6ad",
+    "su4-bmn-sources.json": "dbe0f049e793a6f3a0279d3bd4d056f65b44fb2eba5b1ca8210fda4f9681efbe",
+    "su4-level23-all-charges.json": "725bbb160ef8ca5961d088df2f6296466e368a0d8eb5904809070bdf1c4ad00a",
+    "su4-level23-one-dot-products.json": "1b9c0a1b4b91ebb5df3d373d53c1fd44aac34e9a361ccb6927e17a7bb2c4d102",
+    "su4-level23-one-dot-products-review.json": "7d7e976331247e54e157a7440b4676ff3937c3f7d48cc38a2f566ba48d498e50"
+  },
+  "balanced_weight": [
+    1,
+    0,
+    4,
+    3,
+    3
+  ],
+  "balanced_length_minors": [
+    {
+      "length": 6,
+      "parity": 1,
+      "products": 60,
+      "determinant": 477120
+    },
+    {
+      "length": 7,
+      "parity": -1,
+      "products": 450,
+      "determinant": 21230
+    },
+    {
+      "length": 8,
+      "parity": 1,
+      "products": 1356,
+      "determinant": 404323
+    },
+    {
+      "length": 9,
+      "parity": -1,
+      "products": 1651,
+      "determinant": 642619
+    },
+    {
+      "length": 10,
+      "parity": 1,
+      "products": 919,
+      "determinant": 182511
+    },
+    {
+      "length": 11,
+      "parity": -1,
+      "products": 189,
+      "determinant": 659126
+    }
+  ],
+  "rotation_weights": [
+    {
+      "highest": [
+        1,
+        0,
+        4,
+        3,
+        3
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        1,
+        0,
+        4,
+        4,
+        2
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        1,
+        0,
+        5,
+        3,
+        2
+      ],
+      "balanced_multiplicity": 2
+    },
+    {
+      "highest": [
+        1,
+        0,
+        5,
+        4,
+        1
+      ],
+      "balanced_multiplicity": 2
+    },
+    {
+      "highest": [
+        1,
+        0,
+        5,
+        5,
+        0
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        1,
+        0,
+        6,
+        2,
+        2
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        1,
+        0,
+        6,
+        3,
+        1
+      ],
+      "balanced_multiplicity": 3
+    },
+    {
+      "highest": [
+        1,
+        0,
+        6,
+        4,
+        0
+      ],
+      "balanced_multiplicity": 3
+    },
+    {
+      "highest": [
+        1,
+        0,
+        7,
+        2,
+        1
+      ],
+      "balanced_multiplicity": 2
+    },
+    {
+      "highest": [
+        1,
+        0,
+        7,
+        3,
+        0
+      ],
+      "balanced_multiplicity": 4
+    },
+    {
+      "highest": [
+        1,
+        0,
+        8,
+        1,
+        1
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        1,
+        0,
+        8,
+        2,
+        0
+      ],
+      "balanced_multiplicity": 3
+    },
+    {
+      "highest": [
+        1,
+        0,
+        9,
+        1,
+        0
+      ],
+      "balanced_multiplicity": 2
+    },
+    {
+      "highest": [
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "balanced_multiplicity": 1
+    }
+  ],
+  "additional_cartan_diagrams": [
+    {
+      "diagram": [
+        4,
+        3,
+        2,
+        1,
+        1
+      ],
+      "negative": 80,
+      "positive": 80,
+      "balanced_multiplicity": 2
+    },
+    {
+      "diagram": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "negative": 37,
+      "positive": 40,
+      "balanced_multiplicity": 1
+    },
+    {
+      "diagram": [
+        4,
+        3,
+        3,
+        1
+      ],
+      "negative": 27,
+      "positive": 32,
+      "balanced_multiplicity": 1
+    }
+  ],
+  "ordinary_charges": 132,
+  "cohomology": 166716,
+  "products": 166716,
+  "translations": 24384,
+  "intersection": 24384,
+  "joint_quotient": 0
+}
