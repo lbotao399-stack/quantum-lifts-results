@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+At $SU(3)$ level 26, exactly $374325$ of the $374556$ translated dimensions are proper products. A jet-coordinate Ward identity gives the product intersections through level 28 at three colours and level 25 at four colours. [Proof and six whole-level calculations](algorithms/su_full_jet_census_20261206/README.md#translation-ranks-modulo-proper-products)
+
 At $SU(3)$ level 26 the two translation images have joint dimension $2\cdot210396-46236=374556$ across all 615 charges. Six additional Taylor diagrams give exact cohomology dimensions for 579 charges, totalling $725493$. The remaining 36 contribute at least $185412$. [Native minors and all translation ranks](algorithms/su_full_jet_census_20261206/README.md#three-colour-level-26-cohomology-and-translations)
 
 At $SU(3)$ level 25, proper products span $561918$ classes, translations span $228072$, and their intersection has dimension $227844$. The quotient has dimension $562152-561918-228072+227844=6$. Its six weights belong to the seven-letter Taylor diagram $(5,5)$. [All 510 charges and the 116 independently evaluated product determinants](algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-25-dressing-quotient)

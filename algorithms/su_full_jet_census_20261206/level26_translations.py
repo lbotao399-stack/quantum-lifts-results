@@ -10,7 +10,7 @@ from orbit_level import PERMUTATIONS, dimensions, rename_weight
 from schur_survivors import parity_index
 
 
-def parent_lengths(data, level, pins):
+def parent_lengths(data, level, pins, *, products=False):
     stem = f"su3-level{level}-span"
     review = read(data / (stem + "-review.json"))
     archive = data / (stem + ".zip")
@@ -34,21 +34,24 @@ def parent_lengths(data, level, pins):
             if (packet["colours"] != 3 or packet["inputs"] != scope["inputs"]
                     or sorted(orbit) != sorted(map(tuple, entry["orbit"])) or orbit & result.keys()):
                 raise ValueError("Invalid parent charge orbit")
-            lengths = Counter()
+            lengths, proper = Counter(), Counter()
             for row in packet["nonzero_sectors"]:
                 y, h = row["length"], row["dimension"]
                 if (y in lengths or row["parity"] != (-1)**y or h <= 0
                         or h != row["products"] + row["translations"] - row["intersection"]
+                        or not 0 <= row["intersection"] <= min(row["products"], row["translations"]) <= h
                         or not 0 < row["determinant"] < scope["prime"]):
                     raise ArithmeticError("A parent sector lacks its full diagonal minor")
                 lengths[y] = h
+                proper[y] = row["products"]
             parities = [sum(h for y, h in lengths.items() if (-1)**y == sign) for sign in (-1, 1)]
             for weight in orbit:
                 if parities != parity_index(ordinary[weight], sum(weight)):
                     raise ArithmeticError("The Cartan-detected parents miss a parity index")
-                result[weight] = lengths
+                result[weight] = proper if products else lengths
+    measured = review["dimensions"]["products" if products else "dimension"]
     if (set(result) != set(ordinary)
-            or sum(sum(v.values()) for v in result.values()) != review["dimensions"]["dimension"]):
+            or sum(sum(v.values()) for v in result.values()) != measured):
         raise ArithmeticError("Incomplete translation parent level")
     return result
 

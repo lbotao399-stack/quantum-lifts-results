@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Translation ranks modulo proper products
+
+A quadratic change of the dotted and exterior coordinates determines the product intersection from the two lower physical levels. At three colours the intersections are $374325,612262,996189$ at levels 26–28. At four colours they are $174972,307117,535848$ at levels 23–25. [Native identity and rank checks](../algorithms/su_full_jet_census_20261206/README.md#translation-ranks-modulo-proper-products)
+
 ## 2026-12-07 — Both translation images at three-colour level 26
 
 The joint translation rank is $210396+210396-46236=374556$ across all 615 charges. Six native minors at the balanced mixed charge settle the intersection in all 66 mixed two-dot charges. Six further degree-twelve diagrams give exact cohomology in 579 charges. [Proof, native ranks and replay](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-26-cohomology-and-translations)

@@ -1602,3 +1602,32 @@ python -B level26_corner.py --repository "$production" --base "$scratch/su3-pare
 python -B level26_translations.py --mixed data/su3-level26-mixed-translations.json \
   --verify data/su3-level26-translations.json
 ~~~
+
+## Translation ranks modulo proper products
+
+Choose one dotted coordinate $z$. Change it to $z+\epsilon z^2$ and each of the three exterior coordinates $\theta^I$ to $(1+\epsilon z)\theta^I$, to first order in $\epsilon$. This fixes the origin. Substitution in $Q_0\Psi=\Psi^2$ commutes with the differential and preserves trace identities. On a native letter with $i$ powers of $z$ and $t$ exterior coordinates, the linear term lowers $i$ to $i-1$ with coefficient $i-1+t$ when $i>0$, and vanishes when $i=0$. Translation raises $i$ to $i+1$ with coefficient $i+1$. The commutator in lowering–raising order acts by
+
+$$
+(i+1)(i+t)-i(i-1+t)=2i+t .
+$$
+
+Both operations are derivations on invariant traces, so $i$ and $t$ add across letters. Lowering commutes with translation in the other dotted coordinate. The actions descend to classical cohomology, to the subspace of proper products and to the quotient by proper products. Every positive-degree factor lowers to a positive-degree factor or to zero. [Native commutators and differential checks](translation_ward.py)
+
+In each of these three spaces, also pass to the quotient by the other translation. If translation kills a class, translating its $r$-fold lowering gives $-r(2i+t-r+1)$ times its $(r-1)$-fold lowering. At $r=i+1$ the left side vanishes. For $i+t>0$, descending induction shows the class itself is zero. Thus any common image comes from a double translation whenever a parent has positive degree in the chosen direction or has an exterior slot. For individual injectivity on a parent supported entirely in the opposite dotted coordinate, multiply that coordinate by $1+\epsilon z$ as well. Its positive degree then adds to the commutator and the same induction applies. For the remaining pure dotted target $(1,1)$ the single-slot parent traces vanish by tracelessness. The vacuum has zero translation.
+
+Consequently, at fixed charge, length and parity the joint translation rank is the sum of the two single-parent dimensions minus the double-parent dimension. Applying the same formula in the quotient by products and subtracting gives the intersection with products. Equivalently, replace each parent dimension in the first formula by its proper-product rank. At physical level $j\ge 7$ both single-parent sums run over level $j-3$, and the common parents run over $j-6$.
+
+| Colours | Level | Classical joint translations | Intersection with products | Translations modulo products |
+|---:|---:|---:|---:|---:|
+| 3 | 26 | 374556 | 374325 | 231 |
+| 3 | 27 | 612548 | 612262 | 286 |
+| 3 | 28 | 996462 | 996189 | 273 |
+| 4 | 23 | 175422 | 174972 | 450 |
+| 4 | 24 | 307573 | 307117 | 456 |
+| 4 | 25 | 536316 | 535848 | 468 |
+
+For example, at three-colour level 26 the product intersection is $2\cdot210198-46071=374325$. Its codimension in the translation image is $2(210396-210198)-(46236-46071)=231$. All 615 intersections are recorded individually by length. The calculation reproduces the earlier native translation and intersection ranks at 2498 dominant charge/length blocks and all 35 previously resolved whole levels from level seven onward. It checks 1640 lowering–differential identities and 2460 translation commutators on the native letters through physical level 30. [Exact ranks and checks](data/su-translation-ward.json)
+
+~~~sh
+python -B translation_ward.py --repository "$production" --verify data/su-translation-ward.json
+~~~
