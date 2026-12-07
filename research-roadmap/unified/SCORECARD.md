@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**63/100**; raw earned points **63/100**; **35/67** gates met.
+**64/100**; raw earned points **64/100**; **36/67** gates met.
 
 Rubric 1.0 · 2026-12-07 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **18**. Net official change from the fixed baseline: **+18**.
+New scientific gate points after the merger: **19**. Net official change from the fixed baseline: **+19**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -16,12 +16,12 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
 | B · Algorithms and Pro discovery / 算法 | 15 | 23 |
-| C · Independent families and frontier / 发现与前沿 | 11 | 17 |
+| C · Independent families and frontier / 发现与前沿 | 12 | 17 |
 | D · Physical understanding and prediction / 物理 | 9 | 13 |
 | E · Perturbative lifts / 微扰提升 | 11 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **63** | **100** |
+| **Total** | **64** | **100** |
 
 ## High-score thresholds
 
@@ -64,7 +64,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-C06](MILESTONES.md#f-c06) | Ten independent new primitive families | 0 / 1 | open |
 | [L-B06](MILESTONES.md#l-b06) | The existing SU3 and SU4 full-jet frontiers are uniformly certified | 0 / 1 | partial |
 | [L-B07](MILESTONES.md#l-b07) | Unseeded discovery completes two gauge-family level scans | 1 / 1 | met |
-| [L-B08](MILESTONES.md#l-b08) | Autonomous discovery finds a new independent generator family | 0 / 1 | open |
+| [L-B08](MILESTONES.md#l-b08) | Autonomous discovery finds a new independent generator family | 1 / 1 | met |
 | [L-B09](MILESTONES.md#l-b09) | A new family has an exact rank/charge classification | 0 / 1 | open |
 | [L-B10](MILESTONES.md#l-b10) | The full census meets both 99-percent discovery thresholds | 0 / 1 | open |
 | [F-D01](MILESTONES.md#f-d01) | A physical sector with its complete leading inner product | 3 / 3 | met |

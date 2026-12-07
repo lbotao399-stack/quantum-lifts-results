@@ -1149,13 +1149,13 @@ Maximum: **17 points**.
 
 ### L-B08
 
-**Autonomous discovery finds a new independent generator family — 1 points — open**
+**Autonomous discovery finds a new independent generator family — 1 points — met**
 
 **Scored prerequisites:** F-A02, L-C08.
 
-**Assessment:** Known-control regeneration and a nonzero coefficient on a chosen ansatz do not meet this gate.
+**Assessment:** The candidate-free four-colour search at b9ff301 covered 87 charges and selected (6,6). Its 11758-term negative-parity trace is closed, nonexact, absent at stable rank and independent of all proper products, translations and the frozen public generator families. The colour algebra has rank three.
 
-**Next calculation:** Choose the first unresolved block in the frozen discovery manifest and record the algorithm input before inspecting candidates.
+**Next calculation:** Preserve the registration and use independent held-out ranks to test the family's classification.
 
 #### Source test L-B08
 
@@ -1175,7 +1175,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [su4_registered_pure_dotted_primitive](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e25999b7d64585d48696d4710bf41a9425d5aa71/algorithms/su_full_jet_census_20261206/README.md#preregistered-four-colour-discovery-at-dotted-charge-66).
 
 ### L-B09
 
@@ -1183,9 +1183,9 @@ Maximum: **17 points**.
 
 **Scored prerequisites:** F-C03, L-B08.
 
-**Assessment:** The seven-letter rectangle has an exact rank classification for SU(N) with N at least three. Its only nonzero member in that range has algebra rank two. The rank-three discovery prerequisite and the three held-out validations required for this gate remain open.
+**Assessment:** A prospectively registered nine-letter family now exists at algebra rank three. Its rank classification and three held-out validations remain open. The earlier seven-letter rectangle is already classified for every SU(N) with N at least three.
 
-**Next calculation:** Obtain a qualifying prospectively registered generator at algebra rank at least three and reserve three independent validation cases for its rank or charge rule.
+**Next calculation:** Freeze held-out ranks and compute the primitive nine-letter rectangle quotient across all colours.
 
 #### Source test L-B09
 
@@ -1205,7 +1205,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [rank_window](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/rank_persistence/README.md); [f1_tower](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-su3-f1-tower/ALL_ORDER_PROOF.md); [seven_letter_rectangle_colour_classification](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f21ba2ad842f7399c5361aa3732d470e933e5d43/algorithms/su_full_jet_census_20261206/README.md#disappearance-of-the-rectangle-at-four-and-all-higher-colours).
+**Pinned evidence:** [rank_window](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/rank_persistence/README.md); [f1_tower](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-su3-f1-tower/ALL_ORDER_PROOF.md); [seven_letter_rectangle_colour_classification](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f21ba2ad842f7399c5361aa3732d470e933e5d43/algorithms/su_full_jet_census_20261206/README.md#disappearance-of-the-rectangle-at-four-and-all-higher-colours); [su4_registered_pure_dotted_primitive](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e25999b7d64585d48696d4710bf41a9425d5aa71/algorithms/su_full_jet_census_20261206/README.md#preregistered-four-colour-discovery-at-dotted-charge-66).
 
 ### L-B10
 

@@ -1136,12 +1136,13 @@
     {
       "title": "Autonomous discovery finds a new independent generator family",
       "scope": "A prospectively frozen region outside the known generator list, with gauge rank at least three.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "fortuity",
-        "discussion"
+        "discussion",
+        "su4_registered_pure_dotted_primitive"
       ],
-      "next_action": "Choose the first unresolved block in the frozen discovery manifest and record the algorithm input before inspecting candidates.",
+      "next_action": "Preserve the registration and use independent held-out ranks to test the family's classification.",
       "id": "L-B08",
       "track": "C",
       "points": 1,
@@ -1152,8 +1153,16 @@
         "F-A02",
         "L-C08"
       ],
-      "receipts": [],
-      "assessment": "Known-control regeneration and a nonzero coefficient on a chosen ansatz do not meet this gate."
+      "receipts": [
+        {
+          "commit": "e25999b7d64585d48696d4710bf41a9425d5aa71",
+          "path": "algorithms/su_full_jet_census_20261206/README.md",
+          "command": "Run the five --verify commands under Preregistered four-colour discovery at dotted charge (6,6), including pure_dotted_cycle.py, review_pure_dotted_cycle.py and pure_dotted_family.py, with native revision c778cd7c3ceb72ad8082d791b2aee5f0df082164 and the two frozen inventories. All five byte comparisons passed.",
+          "exit_code": 0,
+          "independent_review": "Independent labelled matrix-unit contractions annihilate all 8016 nonzero formal terms of the derivative on rationally complete frames of dimension 4542. Direct exterior multiplication verifies all 24 nonzero Cartan coefficients. Native splitting reproduces the stable calculation on 64203 cyclic words. The inventory comparison retains all 20 mechanically generated matching slots."
+        }
+      ],
+      "assessment": "The candidate-free four-colour search at b9ff301 covered 87 charges and selected (6,6). Its 11758-term negative-parity trace is closed, nonexact, absent at stable rank and independent of all proper products, translations and the frozen public generator families. The colour algebra has rank three."
     },
     {
       "title": "A new family has an exact rank/charge classification",
@@ -1162,9 +1171,10 @@
       "evidence": [
         "rank_window",
         "f1_tower",
-        "seven_letter_rectangle_colour_classification"
+        "seven_letter_rectangle_colour_classification",
+        "su4_registered_pure_dotted_primitive"
       ],
-      "next_action": "Obtain a qualifying prospectively registered generator at algebra rank at least three and reserve three independent validation cases for its rank or charge rule.",
+      "next_action": "Freeze held-out ranks and compute the primitive nine-letter rectangle quotient across all colours.",
       "id": "L-B09",
       "track": "C",
       "points": 1,
@@ -1176,7 +1186,7 @@
         "L-B08"
       ],
       "receipts": [],
-      "assessment": "The seven-letter rectangle has an exact rank classification for SU(N) with N at least three. Its only nonzero member in that range has algebra rank two. The rank-three discovery prerequisite and the three held-out validations required for this gate remain open."
+      "assessment": "A prospectively registered nine-letter family now exists at algebra rank three. Its rank classification and three held-out validations remain open. The earlier seven-letter rectangle is already classified for every SU(N) with N at least three."
     },
     {
       "title": "The full census meets both 99-percent discovery thresholds",
