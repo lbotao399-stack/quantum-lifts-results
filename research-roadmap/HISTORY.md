@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Complete derivative-free level 30 for both gauge families
+
+At symplectic highest weight $(7,5,3)$ the remaining two cohomology dimensions are $66796-36639-30058=99$ and $60833-24194-36639=0$. The $99$ proper products have joint determinant $74$ modulo $251$. This completes all $171+170$ nonempty symplectic and exceptional blocks. The formal permanent dimensions are $169249$ and $21926$. [Rank proof and reproduction](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-final-symplectic-column)
+
 ## 2026-12-06 — Four-colour cohomology at levels 21 and 22
 
 At level 21 proper products and translations span $168708+55986-55606=169088$ classes. At level 22 the dotted and derivative-free sectors contribute $269445+25923=295368$. The cumulative dimension is $683582$. At Taylor degree eleven the 16 narrow diagrams give $835812$ classes. Including the wider hooks gives a full-window lower bound of $6128567$ permanent classes. [Native minors and character checks](../algorithms/su_full_jet_census_20261206/README.md#four-colour-levels-21-and-22)

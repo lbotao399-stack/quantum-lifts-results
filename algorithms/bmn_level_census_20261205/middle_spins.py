@@ -98,6 +98,7 @@ def replay(repository, libraries, archive):
             products_on_frame(scope["group"], tuple(scope["weight"]), 3, packet, frame,
                               setup(repository), libraries, products)
         print(scope["group"], scope["weight"], spin, actual["outgoing_lower"], actual["determinant"], flush=True)
+        del frame
     if products is not None and "incoming_rank" not in products:
         from highest_product_minor import run
         actual = run(repository, scope["group"], tuple(scope["weight"]), 3, 16)

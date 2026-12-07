@@ -18,11 +18,46 @@ The seven letters, the spin label $2J$ and the classical differential $Q_0$ are 
 | $(8,4,3)$ | $(13,123,46,1)$ | $(0,5,13,1)$ |
 | $(7,7,1)$ | $(10,17,0,0)$ | $(1,2,0,0)$ |
 | $(7,6,2)$ | $(13,82,18,0)$ | $(0,7,5,0)$ |
-| $(7,5,3)$ | open | $(0,3,17,1)$ |
+| $(7,5,3)$ | $(11,99,52,1)$ | $(0,3,17,1)$ |
 | $(7,4,4)$ | $(3,52,31,1)$ | $(0,2,10,1)$ |
 | $(6,6,3)$ | $(3,40,24,0)$ | $(0,2,9,0)$ |
 | $(6,5,4)$ | $(3,37,34,1)$ | $(0,0,14,1)$ |
 | $(5,5,5)$ | $(1,4,7,0)$ | $(0,0,4,0)$ |
+
+### The final symplectic column
+
+At flavour highest weight $(7,5,3)$ the spin-four boundary has a minor of order $36639$ with determinant $58$ modulo $251$. Literal variation reproduces all $36639\cdot36895=1351795905$ entries. The adjacent boundary minors give the upper bounds at spin labels four and three,
+
+$$
+60833-24194-36639=0,\qquad 66796-36639-30058=99.
+$$
+
+Adjoining $99$ integral closed proper products to the spin-four boundary gives a minor of order $36639+99=36738$. A left solve and a right solve both give Schur-complement determinant $209$ and joint determinant $58\cdot209\equiv74\pmod{251}$. Hence all $99$ products are independent modulo the full rational boundary. Restriction to the colour Cartan has rank $97$ on their $14181$ integral monomial coefficients. The coefficient minor has determinant $413605$ modulo $1000003$, and two independent integral relations vanish on every monomial. Those relations contribute $2\cdot27=54$ ordinary classes in the kernel. [Boundary and product witnesses](data/middle-Sp3-7-5-3.zip) · [Independent Cartan calculation](review_product_restriction.py)
+
+Across all $27$ highest weights, every symplectic kernel class lies at spin label three. In decreasing first row the contributing diagrams are $(9,3,3)$, $(8,4,3)$, $(7,5,3)$, $(7,4,4)$ and $(6,5,4)$. Their multiplicities and flavour dimensions give
+
+$$
+1\cdot28+2\cdot35+2\cdot27+1\cdot10+1\cdot8=170=86209-86039.
+$$
+
+Including every ordinary flavour weight, the total cochain dimensions, boundary ranks and cohomology dimensions satisfy
+
+$$
+45649529-2\cdot22740140=169249\quad (Sp(3)),\qquad
+12056734-2\cdot6017404=21926\quad (G_2).
+$$
+
+All $171+170$ nonempty blocks are classified. Every surviving representative is a product of universal positive-degree cycles. Its word expression lifts to stable rank, so the fortuitous quotient and the quotient by proper products vanish separately in every block. [Symplectic ranks by weight and spin](data/complete-Sp3.json) · [Exceptional ranks by weight and spin](data/complete-G2.json) · [Seven-letter character and rank check](complete_level.py) · [Independent symplectic restriction](data/restriction-Sp3.json)
+
+~~~sh
+python -B middle_spins.py --repository "$production" --libraries "$scratch/lib" data/middle-Sp3-7-5-3.zip
+python -B review_product_restriction.py --repository "$production" data/middle-Sp3-7-5-3.zip
+python -B restriction_spectrum.py --repository "$production" --group Sp3 --all-spins --verify data/restriction-Sp3.json
+for g in Sp3 G2
+do
+    python -B complete_level.py --repository "$production" --group "$g" --verify "data/complete-$g.json"
+done
+~~~
 
 ### The symplectic column at (6,5,4)
 
