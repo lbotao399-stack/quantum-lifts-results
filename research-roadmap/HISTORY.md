@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Complete four-colour level-23 dressing quotient
+
+The balanced three-dot product minors have ranks $4495$ and $4751$ in the two conjugation parities. Proper products and dotted translations together span all $512754$ dimensions at level 23. The stable image is the entire cohomology. [Both calculations and all 390 charge quotients](../algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-modulo-proper-products-and-translations)
+
 ## Complete four-colour level 23 and two first-order exclusions
 
 The last 24 charges contribute exactly $88794$ classes, giving $512754$ over all 390. At the balanced one-dot weight, six independent product minors of total rank $4625$ imply product saturation throughout its 132 charges. The resulting Cartan injections give two zero first-order maps and raise the four-colour formal bound through level 28 from $12372947$ to $12761735$. [Calculation and certificates](../algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-23-and-its-one-dot-products)

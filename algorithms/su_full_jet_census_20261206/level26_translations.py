@@ -10,19 +10,19 @@ from orbit_level import PERMUTATIONS, dimensions, rename_weight
 from schur_survivors import parity_index
 
 
-def parent_lengths(data, level, pins, *, products=False):
-    stem = f"su3-level{level}-span"
+def parent_lengths(data, level, pins, *, products=False, colours=3):
+    stem = f"su{colours}-level{level}-span"
     review = read(data / (stem + "-review.json"))
     archive = data / (stem + ".zip")
-    ordinary = dimensions(data, 3, level)
+    ordinary = dimensions(data, colours, level)
     result = {}
     with ZipFile(archive) as z:
         scope = json.loads(z.read("level.json"))
         members = [entry["member"] for entry in scope["representatives"]]
         if (review["archive_sha256"] != pins[archive.name]
-                or scope["inputs"]["character_sha256"] != pins["su3-cochains.csv.gz"]
+                or scope["inputs"]["character_sha256"] != pins[f"su{colours}-cochains.csv.gz"]
                 or scope["dimensions"] != review["dimensions"] or scope["prime"] != 1000003
-                or any((v["colours"], v["level"], v["ordinary_charges"]) != (3, level, len(ordinary))
+                or any((v["colours"], v["level"], v["ordinary_charges"]) != (colours, level, len(ordinary))
                        for v in (scope, review))
                 or len(set(members)) != len(members) or len(members) != review["dominant_charges"]
                 or sorted(z.namelist()) != sorted(["level.json", *members])):
@@ -31,7 +31,7 @@ def parent_lengths(data, level, pins, *, products=False):
             packet = json.loads(z.read(entry["member"]))
             w = tuple(packet["weight"])
             orbit = {rename_weight(w, *permutation) for permutation in PERMUTATIONS}
-            if (packet["colours"] != 3 or packet["inputs"] != scope["inputs"]
+            if (packet["colours"] != colours or packet["inputs"] != scope["inputs"]
                     or sorted(orbit) != sorted(map(tuple, entry["orbit"])) or orbit & result.keys()):
                 raise ValueError("Invalid parent charge orbit")
             lengths, proper = Counter(), Counter()

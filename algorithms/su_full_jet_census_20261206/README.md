@@ -1815,3 +1815,39 @@ python -B review_exact_window_charges.py --repository "$production" --source "$s
   --census data/su4-level23-all-charges.json --packet data/su4-exact-window-charges.json \
   --verify data/su4-exact-window-charges-review.json
 ~~~
+
+## Four-colour level 23 modulo proper products and translations
+
+At ordinary weight $(2,1,3,2,2)$, the proper-product minors in lengths $4$ through $10$ have orders $31,213,1499,3103,3089,1179,132$. Their independently reconstructed determinants modulo $1000003$ are $60355,838602,360398,617930,792600,442387,182021$. The negative and positive ranks attain the exact cohomology dimensions,
+
+$$
+213+3103+1179=4495,\qquad 31+1499+3089+132=4751.
+$$
+
+Each dotted-spin and flavour representation with three dotted slots and seven flavour slots contains this weight. The quotient by proper products therefore vanishes in all 144 ordinary three-dot charges. Every selected product has two stable lower-charge factors, so all $297894$ dimensions also lie in the stable image. [Native coefficient minors](data/su4-level23-three-dot-products.json) · [Independent signed-trace determinants](data/su4-level23-three-dot-products-review.json)
+
+| Taylor degree | Charges | Cohomology | Proper products | Dotted translations | Intersection |
+|---:|---:|---:|---:|---:|---:|
+| 8 | 24 | 414 | 354 | 330 | 270 |
+| 9 | 90 | 47730 | 47340 | 30018 | 29628 |
+| 10 | 144 | 297894 | 297894 | 120690 | 120690 |
+| 11 | 132 | 166716 | 166716 | 24384 | 24384 |
+
+The translation Ward identity gives $2\cdot96243-17064=175422$ translated dimensions. Applying the same identity to the proper-product subspaces gives an intersection of $2\cdot95874-16776=174972$. Hence $450$ translated dimensions survive modulo products. The quotient by both subspaces has dimension
+
+$$
+512754-512304-175422+174972=0.
+$$
+
+The stable image has dimension $512754$. An independent calculation reconstructs the entries at all 390 charges from signed cycle characters on the two parent levels and target level, the balanced product determinants, and derivative-free graviton saturation. [Per-charge ranks](data/su4-level23-complete.json) · [Independent replay at 810 parent and target charges](data/su4-level23-complete-review.json) · [Translation identity](#translation-ranks-modulo-proper-products)
+
+~~~sh
+python -B sampled_product_minors.py --repository "$production" --colours 4 --weight 2 1 3 2 2 \
+  --base "$scratch/su4-parent20.zip" --samples 4 --length-samples 8 1 --length-samples 9 1 \
+  --scratch "$scratch/three-dot-products" --verify data/su4-level23-three-dot-products.json
+python -B review_sampled_products.py --repository "$production" --base "$scratch/su4-parent20.zip" \
+  --packet data/su4-level23-three-dot-products.json --verify data/su4-level23-three-dot-products-review.json
+python -B su4_level23_complete.py --verify data/su4-level23-complete.json
+python -B review_su4_level23_products.py --repository "$production" --packet data/su4-level23-complete.json \
+  --verify data/su4-level23-complete-review.json
+~~~

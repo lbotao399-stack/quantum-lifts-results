@@ -169,6 +169,9 @@ def compact_span(dressings, diagonal, translation_limit=None):
     keys = [keys[i] for i in pivots]
     if not keys:
         raise ArithmeticError("Nonzero diagonal polynomials lost every coefficient modulo the prime")
+    if all(len(label) == 8 for label in labels):
+        return dict(dimension=len(keys), products=len(keys), translations=0, intersection=0,
+                    monomials=keys, basis=[labels[j] for j in basis], determinant=determinant)
     selected = matrix[pivots].tocsr()
     del matrix
     products = sum(len(label) == 8 for label in labels)
