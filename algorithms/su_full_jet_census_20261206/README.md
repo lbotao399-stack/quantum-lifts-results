@@ -2020,3 +2020,36 @@ for n in 3 4; do
     --census "$census" --charges "$prefix.json" --packet "$quotient.json" --verify "$quotient-review.json"
 done
 ~~~
+
+## Complete proper-product characters at degrees eleven and ten
+
+Restrict the scalar traces of lengths two through the number of colours, their Taylor shears, and their translations to traceless diagonal matrices. Each selected factor has positive degree and zero native classical differential. Products of at least two such factors give the following minors in classical cohomology. A boundary evaluates to zero on every diagonal. [Three-colour trace polynomials and minors](data/su3-mixed-product-faces.json) · [Four-colour trace polynomials and minors](data/su4-mixed-product-faces.json)
+
+| Group | Dotted-first weight | Dimension | Product ranks at lengths 4, 5, 6, 7, 8 | Product codimension |
+|---|---|---:|---|---:|
+| $SU(3)$ | $(5,5,1,0,0)$ | 136 | $40+15+61+11+3=130$ | 6 |
+| $SU(3)$ | $(7,2,1,1,0)$ | 281 | $87+57+107+20+4=275$ | 6 |
+| $SU(4)$ | $(5,4,1,0,0)$ | 97 | $31+12+36+9+6=94$ | 3 |
+
+At three colours the quotient contains the two previously established single-trace hooks and the two length-seven descendants $(6,5)$ and $(5,5,1)$ of the primitive rectangle. The [exterior lowering determinants](#exterior-translations-of-the-three-colour-seven-letter-rectangle) detect the latter modulo products. Their known weight multiplicities use all six available quotient dimensions on each face. Consequently every other Taylor summand there has zero product codimension. The two faces together fix the last eight of 56 diagrams. The full degree-eleven quotient has one copy each of $(10,1),(9,1,1),(6,5),(5,5,1)$. At four colours the three hook multiplicities use the full deficit $97-94=3$. This fixes the last five of 42 diagrams at degree ten. Only $(9,1),(8,1,1),(7,1,1,1)$ occur in the quotient, each once.
+
+The independent calculation uses sorted Cartan monomials, regenerates every integral coefficient in the selected minors from the native trace words, and obtains nonzero determinants at both $1000003$ and $1000033$. The upper bounds come from the signed finite cochain characters and the established Cartan injectivity in these two degrees. [Three-colour determinants](data/su3-mixed-product-faces-review.json) · [Four-colour determinants](data/su4-mixed-product-faces-review.json)
+
+Within the frozen windows, all 1260 three-colour degree-eleven charges have product rank $2070090-796=2069294$ and quotient dimension $171$ after the two dotted translations. All 960 four-colour degree-ten charges have product rank $1278321-1477=1276844$ and zero quotient after translations. Across all degrees this determines both quotients for 5256 of 7363 positive three-colour charges and 3862 of 5542 positive four-colour charges. [Three-colour weight table](data/su3-mixed-product-window.json) · [Four-colour weight table](data/su4-mixed-product-window.json)
+
+~~~sh
+for n in 3 4; do
+  case "$n" in
+    3) census=data/su3-level26-nine-edges.json; charges=data/su3-level26-formal-charges.json ;;
+    4) census=data/su4-level24-ten-edges.json; charges=data/su4-level24-formal-charges.json ;;
+  esac
+  face="data/su$n-mixed-product-faces"
+  window="data/su$n-mixed-product-window"
+  python -B mixed_product_faces.py --repository "$production" --colours "$n" --verify "$face.json"
+  python -B review_mixed_product_faces.py --repository "$production" --packet "$face.json" --verify "$face-review.json"
+  python -B product_quotient_window.py --colours "$n" --source "$scratch/su$n-bmn.json" --census "$census" \
+    --charges "$charges" --mixed "$face.json" --verify "$window.json"
+  python -B review_product_quotient_window.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --census "$census" --charges "$charges" --mixed "$face.json" --packet "$window.json" --verify "$window-review.json"
+done
+~~~

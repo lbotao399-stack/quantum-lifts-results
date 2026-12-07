@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Complete proper-product characters at three-colour degree eleven and four-colour degree ten
+
+Mixed-weight determinants of orders totaling $130,275,94$ fix the last eight and five Taylor diagrams of the two quotients. The quotients by products and by products plus translations are now determined together on 5256 three-colour and 3862 four-colour positive charges. [Exact rank calculations](../algorithms/su_full_jet_census_20261206/README.md#complete-proper-product-characters-at-degrees-eleven-and-ten)
+
 ## Complete three-colour level 26
 
 The $615$ three-colour dimensions sum to $910905$. The four-colour rotation $(4,2,5,0,0)$ isolates 124 copies of a degree-eleven Taylor diagram and settles nine additional level-24 charges. Signed-cycle arithmetic verifies the two product and translation quotient censuses. [Lengths, ranks and replays](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-26-and-product-quotients-in-both-windows)

@@ -16,12 +16,15 @@ from review_exact_window_charges import cycle_characters
 from schur_characters import transpose
 
 
-def check(repository, data, source, census, charges, packet):
+def check(repository, data, source, census, charges, packet, mixed=None):
     result = read(packet)
     n, cutoff = result["colours"], result["cutoff"]
     if cutoff != CUTOFFS[n] or result["derivative_free_blob"] != SOURCE_BLOBS[n]:
         raise ValueError("Wrong rank, cutoff or derivative-free table")
     special = {p.name: p for p in (charges, charges.with_name(charges.stem+"-review.json"), census)}
+    if mixed is not None:
+        review = mixed.with_name(mixed.stem+"-review.json")
+        special.update({p.name:p for p in (mixed,review)})
     for name, pin in result["input_sha256"].items():
         if Path(name).name != name or digest(special.get(name, data/name)) != pin:
             raise ValueError(("Changed input", name))
@@ -93,6 +96,14 @@ def check(repository, data, source, census, charges, packet):
                 raise ArithmeticError("The balanced determinants fail to span cohomology")
         for s in characters[w]:
             add(s, 0)
+    if mixed is not None:
+        measured = read(mixed)
+        receipt = read(review)
+        if (measured["colours"]!=n or receipt["packet_sha256"]!=digest(mixed)
+                or receipt["diagrams"]!=len(measured["all_diagrams"])):
+            raise ValueError("Invalid mixed-face review")
+        for s,k in measured["all_diagrams"]:
+            add(tuple(s),k)
     if result["diagram_codimensions"] != [[list(s), k] for s, k in sorted(expected.items())]:
         raise ArithmeticError("The independently reconstructed diagram inventory differs")
 
@@ -161,11 +172,12 @@ if __name__ == "__main__":
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent/"data")
     for name in ("repository", "source", "census", "charges", "packet"):
         parser.add_argument("--" + name, type=Path, required=True)
+    parser.add_argument("--mixed", type=Path, help="Include the independently reviewed mixed product faces")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out", type=Path)
     mode.add_argument("--verify", type=Path)
     args = parser.parse_args()
-    result = check(args.repository.resolve(), args.data, args.source, args.census, args.charges, args.packet)
+    result = check(args.repository.resolve(), args.data, args.source, args.census, args.charges, args.packet, args.mixed)
     raw = (json.dumps(result, indent=2) + "\n").encode()
     if args.out:
         args.out.write_bytes(raw)

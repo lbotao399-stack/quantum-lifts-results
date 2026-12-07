@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+Proper products have rank $2069294$ in all 1260 three-colour degree-eleven charges through level 30 and $1276844$ in all 960 four-colour degree-ten charges through level 28. The quotient by products and both dotted translations has dimension $171$ and $0$ in these two slices. [Trace polynomials, both-prime determinants and weight tables](algorithms/su_full_jet_census_20261206/README.md#complete-proper-product-characters-at-degrees-eleven-and-ten)
+
 All 615 ordinary charges at three-colour level 26 give $910905$ formal permanent classes. At four-colour level 24, 454 of 475 charges give $687051$ classes. Across the two frozen windows, proper-product and translation quotients are both determined at 4758 and 3549 positive charges, respectively. [Census, quotient dimensions and independent checks](algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-26-and-product-quotients-in-both-windows)
 
 The final formal page has dimension at least $15308712$ for $SU(3)$ through level 30 and $17772227$ for $SU(4)$ through level 28. The twelve-slot Ward identity separates the Taylor diagrams on which the first differential can act. Their Euler characteristics give the bounds even with all 21 and 16 possible second-order rotation pairs retained. [Calculation and independent finite-cochain check](algorithms/su_full_jet_census_20261206/README.md#final-page-indices-on-taylor-summands) · [Ward identity](algorithms/su_full_jet_census_20261206/README.md#twelve-slot-reverse-taylor-identity-and-the-first-differential)

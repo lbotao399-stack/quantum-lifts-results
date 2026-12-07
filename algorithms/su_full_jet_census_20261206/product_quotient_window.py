@@ -92,8 +92,20 @@ def diagram_quotients(data, n, source, census):
     return quotient, pins
 
 
-def calculate(data, n, source, census, charges):
+def calculate(data, n, source, census, charges, mixed=None):
     quotient, pins = diagram_quotients(data, n, source, census)
+    if mixed is not None:
+        supplement = read(mixed)
+        review = mixed.with_name(mixed.stem+"-review.json")
+        earlier = data/f"su{n}-product-quotient-window.json"
+        if (supplement["colours"] != n or supplement["input_sha256"].get(earlier.name) != digest(earlier)
+                or read(review)["packet_sha256"] != digest(mixed)
+                or read(earlier)["diagram_codimensions"] != [[list(s),k] for s,k in sorted(quotient.items())]):
+            raise ValueError("The mixed product faces require the same reviewed base quotients")
+        pins.update({p.name:digest(p) for p in (mixed,review,earlier)})
+        for s,k in supplement["all_diagrams"]:
+            if k < 0 or quotient.setdefault(tuple(s),k)!=k:
+                raise ArithmeticError("A mixed-face quotient changes a preceding determination")
     measured = read(charges)
     receipt = charges.with_name(charges.stem + "-review.json")
     pins.update({p.name: digest(p) for p in (charges, receipt)})
@@ -163,13 +175,14 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent / "data")
     parser.add_argument("--colours", type=int, choices=(3, 4), required=True)
+    parser.add_argument("--mixed", type=Path, help="Include the reviewed mixed-face product minors")
     for name in ("source", "census", "charges"):
         parser.add_argument("--" + name, type=Path, required=True)
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out", type=Path)
     mode.add_argument("--verify", type=Path)
     args = parser.parse_args()
-    result = calculate(args.data, args.colours, args.source, args.census, args.charges)
+    result = calculate(args.data, args.colours, args.source, args.census, args.charges, args.mixed)
     raw = (json.dumps(result, separators=(",", ":")) + "\n").encode()
     if args.out:
         args.out.write_bytes(raw)
