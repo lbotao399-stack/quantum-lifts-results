@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Formal survivor bounds in both unitary windows
+
+Pairing the residual even and odd cochains after reserving the proved permanent subspaces raises the final dimension bounds by $1824248$ at three colours and $4349153$ at four. Positive-character subtraction and Weyl differences reproduce the same 978 and 752 connected components. [Calculation and checks](../algorithms/su_full_jet_census_20261206/README.md#formal-survivor-bounds-from-rotation-characters)
+
 ## 2026-12-07 — Four-colour level 23
 
 Four Cartan-injective rotations at two primes certify 366 of 390 charges. The full level contains at least $423960+88794=512754$ classes. At three colours two more rotations determine the length multiplicities of $(4,4,3,1)$ and $(5,3,3,1)$. [Certificates](../algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-and-two-additional-three-colour-rotations)

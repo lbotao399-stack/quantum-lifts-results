@@ -1718,3 +1718,32 @@ python -B level26_cohomology.py --repository "$production" --source "$scratch/su
   --rotations data/su3-degree12-two-dot-extremes.zip --review data/su3-degree12-two-dot-extremes-review.json \
   --edges data/su3-degree12-edge-11433.zip data/su3-degree12-edge-20433.zip data/su3-degree12-edge-22440.zip data/su3-degree12-edge-30540.zip data/su3-degree12-edge-30630.zip data/su3-degree12-edge-42600.zip --verify data/su3-level26-reconstructed-six-edges.json
 ~~~
+
+## Formal survivor bounds from rotation characters
+
+| Window | Ordinary charges | Rotation highest weights | Connected components | Absolute Euler indices | Lower bound on the final dimension |
+|---|---:|---:|---:|---:|---:|
+| $SU(3)$ through level 30 | 7364 | 1074 | 978 | 8855900 | 10420994 |
+| $SU(4)$ through level 28 | 5543 | 830 | 752 | 9511741 | 12372947 |
+
+Here $q$ is the total Taylor degree and $Y$ the letter length. The order-$r$ differential sends $(Y,q)$ to $(Y+1-r,q-r)$, so it raises $Y-q$ by one. It preserves charge conjugation and the physical dotted-spin and flavour representation. Join two rotation highest weights when a differential can still run between them. Each connected component has a separate Euler characteristic at each conjugation parity, equal on the native cochains and the final formal page. There are 96 possible first-order and 21 second-order pairs at three colours, and 78 and 16 at four colours. These counts bound the support of the maps. [Three-colour components](data/su3-rotation-page-indices.json) · [Four-colour components](data/su4-rotation-page-indices.json)
+
+At three colours the nine four-column product spaces exhaust their classical Taylor multiplicities. The narrow degree-twelve diagrams have exactly one Cartan-null copy, at length nine. Removing that copy gives a permanent subspace because the other closed classes have independent Cartan restrictions. The nine-slot Ward identity also protects the entire narrow degree-thirteen space in this window. At both ranks the two largest Taylor degrees have at most two dotted slots. An incoming differential there requires target dotted weight $(1,1)$ and starts at $(0,0)$. Every derivative-free source has a formal completion, so this map vanishes. Forward shear gives completions of the narrow classes themselves. Thus their signed characters give separate lower bounds in even and odd $Y-q$. The previously certified hooks and Cartan-injective diagrams contribute in disjoint Taylor representations. [Four-column product ranks](data/su3-one-dot-product-diagrams.json) · [Degree-thirteen Ward calculation](data/su3-narrow-ward.json) · [Closed source and forward-shear calculation](bmn_taylor_descendants.py) · [Cartan restriction theorem](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+For example, the three-colour level-27 rotation weights $(1,0,4,4,4)$ and $(2,1,3,3,3)$ form one component of rotation dimension two. At negative conjugation parity its even-minus-odd index is $-84$ and its certified even and odd multiplicities are at least $1$ and $35$. At positive parity the index is $104$ and the two certified multiplicities are at least $42$ and $2$. After reserving the certified classes, the absolute value of the residual index bounds the remaining dimension. This component therefore contributes at least
+
+$$
+2\bigl(1+35+|-84-1+35|+42+2+|104-42+2|\bigr)
+=2(86+108)=388.
+$$
+
+The calculation takes Weyl differences of the signed ordinary cochain character. The independent replay instead subtracts positive irreducible characters length by length from all $172270+121682=293952$ native rows. It reconstructs the protected characters by Taylor strip addition and computes how many even and odd cochains can still pair. All component indices, parities and level bounds agree. The resulting lower bounds increase by $10420994-8596746=1824248$ and $12372947-8023794=4349153$. The ranks of the remaining differentials and the full regional coverage are open. [Three-colour replay](data/su3-rotation-page-indices-review.json) · [Four-colour replay](data/su4-rotation-page-indices-review.json)
+
+~~~sh
+for n in 3 4; do
+  python -B rotation_page_indices.py --repository "$production" --colours "$n" \
+    --verify "data/su${n}-rotation-page-indices.json"
+  python -B review_rotation_page_indices.py --packet "data/su${n}-rotation-page-indices.json" \
+    --verify "data/su${n}-rotation-page-indices-review.json"
+done
+~~~
