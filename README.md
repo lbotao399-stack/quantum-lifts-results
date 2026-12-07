@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+At $SU(3)$ level 25, the 174 charges with five or seven dotted slots contain 135288 permanent classes. Proper products and translations span $135054+82050-81822=135282$. The six remaining classes are the level-25 components of the seven-letter $(5,5)$ primitive. [Exact quotient and determinants](algorithms/su_full_jet_census_20261206/README.md#five-and-seven-dotted-slots-at-three-colour-level-25)
+
 At three colours the degree-eleven Taylor diagrams $(6,5)$ and $(7,4)$ contribute 2176 permanent components. Proper products account for 2048, and the remaining 128 belong to the copy containing the translation of the seven-letter primitive. [Native ranks and rational representatives](algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-eleven-diagrams-at-pure-dotted-charge)
 
 Across every letter length, the four-colour $(6,6)$ Taylor diagram contains $256$ permanent proper-product dimensions and $64$ permanent primitive dimensions. At three colours the two remaining order-two source channels into the narrow degree-twelve Cartan kernel involve just two Taylor diagrams; a hit on the level-29 sextet also hits the level-30 singlet. [Full four-colour calculation](algorithms/su_full_jet_census_20261206/README.md#all-lengths-of-the-four-colour-rectangle) · [Three-colour source spaces](algorithms/su_full_jet_census_20261206/README.md#two-source-diagrams-for-the-three-colour-second-differential)

@@ -57,17 +57,23 @@ def verify_frame(su, space):
 
 
 def block_determinant(size, coefficients):
-    """Permute a matched square matrix to block triangular form and multiply its determinants."""
-    from collections import defaultdict
-
     import numpy as np
     from scipy.sparse import csr_matrix
-    from scipy.sparse.csgraph import connected_components, maximum_bipartite_matching
 
     ii = np.fromiter((i for i,_,_ in coefficients),dtype=np.intp,count=len(coefficients))
     jj = np.fromiter((j for _,j,_ in coefficients),dtype=np.intp,count=len(coefficients))
-    graph = csr_matrix((np.ones(len(ii),dtype=np.int8),(ii,jj)),shape=(size,size))
-    matched = maximum_bipartite_matching(graph,perm_type="row")
+    values = np.fromiter((c for _,_,c in coefficients),dtype=np.int64,count=len(coefficients))
+    return sparse_block_determinant(csr_matrix((values,(ii,jj)),shape=(size,size)))
+
+
+def sparse_block_determinant(matrix):
+    """Permute to block triangular form and expand one diagonal block at a time."""
+    from collections import defaultdict
+    import numpy as np
+    from scipy.sparse.csgraph import connected_components, maximum_bipartite_matching
+
+    size = matrix.shape[0]
+    matched = maximum_bipartite_matching(matrix,perm_type="row")
     if len(matched) != size or np.any(matched < 0):
         return 0
     # Row matched[j] is put in position j. Its permutation sign is the
@@ -81,28 +87,21 @@ def block_determinant(size, coefficients):
         while not visited[i]:
             visited[i] = True
             i = matched[i]
-    inverse = np.empty(size,dtype=np.intp)
-    inverse[matched] = np.arange(size)
-    _, labels = connected_components(graph[matched],directed=True,connection="strong")
+    permuted = matrix[matched]
+    _, labels = connected_components(permuted,directed=True,connection="strong")
     vertices = defaultdict(list)
     for i,component in enumerate(labels):
         vertices[component].append(i)
-    local = np.empty(size,dtype=np.intp)
-    for group in vertices.values():
-        local[group] = np.arange(len(group))
-    blocks = defaultdict(list)
-    for row,j,value in coefficients:
-        i = inverse[row]
-        if labels[i] == labels[j]:
-            blocks[labels[i]].append((int(local[i]),int(local[j]),value))
+    diagonal = permuted.diagonal()
     determinant = (-1)**((size-cycles)%2)
-    for component,group in vertices.items():
+    for group in vertices.values():
         if len(group) == 1:
-            ((_,_,value),) = blocks[component]
+            value = int(diagonal[group[0]])
         else:
+            block = permuted[group][:,group].tocoo()
             square = nmod_mat(len(group),len(group),1000003)
-            for i,j,c in blocks[component]:
-                square[i,j] = c
+            for i,j,c in zip(block.row,block.col,block.data,strict=True):
+                square[int(i),int(j)] = int(c)
             value = int(square.det())
         determinant = determinant*value % 1000003
     return determinant

@@ -1406,3 +1406,32 @@ python -B one_dot_product_ranks.py --repository "$production" --base "$scratch/s
 python -B one_dot_product_diagrams.py --repository "$production" --source "$scratch/su3-bmn.json" \
   --verify data/su3-one-dot-product-diagrams.json
 ~~~
+
+## Five and seven dotted slots at three-colour level 25
+
+Five dotted slots give Taylor degree ten. Seven give degree nine. In both degrees the classical cohomology injects into diagonal restriction, and all its classes survive formally at level 25. The signed finite cochain characters in the two conjugation parities give $63012+68196=131208$ and $1254+2826=4080$ classes, respectively. [Degree-ten calculation](data/su3-degree10-census.json) · [Degree-nine calculation](data/su3-cartan-target-support.json) · [Page exclusions](data/su3-degree11-complete.json)
+
+| Dotted slots | Charges | Proper products | Translations | Intersection | Sum of the two images | Primitive quotient |
+|---:|---:|---:|---:|---:|---:|---:|
+| 5 | 126 | 131166 | 78924 | 78888 | 131202 | 6 |
+| 7 | 48 | 3888 | 3126 | 2934 | 4080 | 0 |
+
+At seven slots the selected diagonal coefficients separate a basis of the whole cohomology. At five slots they separate the joint dressing image in every charge. The only deficit is one negative-parity class in each of the six permutations of $(3,2,2,2,1)$, with the two dotted labels permuted separately from the three flavour labels. The seven-letter diagram $(5,5)$ supplies one class at each of these weights. Its pure dotted component is outside the stable, product and translation images together, and polarization preserves the three images. This bounds the dimension of their sum at five slots by $131208-6=131202$. The selected coefficients attain that bound. All dressing parents have stable representatives, so the fortuitous quotient has dimension six. [Primitive and independent replay](data/su3-pure-dotted-primitive-review.json) · [Parent certificate](data/su3-level22-parents-review.json)
+
+An independent calculation reconstructs the integral coefficients of each selected trace from the parent words. A matching of the nonzero entries bounds a matrix rank from above. A nonzero minor modulo $1000003$ bounds it from below. For each connected component where the bounds differ, the reviewer computes the rational rank by integer elimination. The selected joint minor makes the coefficient projection injective on the dressing space. Thus independent ranks of the proper and translation columns give the two intersections by subtraction. [Five-slot determinants](data/su3-level25-five-dot-span.zip) · [Seven-slot determinants](data/su3-level25-seven-dot-span.zip) · [Independent coefficient evaluation](review_dressing_coefficients.py) · [Charge-by-charge comparison](level25_dressings.py) · [Combined receipt](data/su3-level25-five-seven-dressings.json)
+
+~~~sh
+for dots in 5 7; do
+  word=five
+  if [ "$dots" = 7 ]; then word=seven; fi
+  python -B cartan_level_span.py --repository "$production" --colours 3 --level 25 \
+    --dotted-degree "$dots" --allow-partial --compact --base "$scratch/su3-parent22.zip" \
+    --scratch "$scratch/su3-level25" --out "$scratch/su3-level25-${word}-dot-span.zip"
+  cmp "$scratch/su3-level25-${word}-dot-span.zip" "data/su3-level25-${word}-dot-span.zip"
+  python -B review_cartan_level_span.py --repository "$production" --colours 3 --level 25 \
+    --dotted-degree "$dots" --base "$scratch/su3-parent22.zip" --archive "data/su3-level25-${word}-dot-span.zip" \
+    --out "$scratch/su3-level25-${word}-dot-span-review.json"
+  cmp "$scratch/su3-level25-${word}-dot-span-review.json" "data/su3-level25-${word}-dot-span-review.json"
+done
+python -B level25_dressings.py --verify data/su3-level25-five-seven-dressings.json
+~~~

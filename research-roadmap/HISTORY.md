@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Level-25 five- and seven-dot primitive quotients
+
+Across 174 three-colour charges, the two formal cohomology dimensions are 131208 and 4080. The quotients by proper products and translations have dimensions $131208-131166-78924+78888=6$ and $4080-3888-3126+2934=0$. All six primitive classes belong to the previously identified $(5,5)$ diagram. [Traces, determinants and replay](../algorithms/su_full_jet_census_20261206/README.md#five-and-seven-dotted-slots-at-three-colour-level-25)
+
 ## 2026-12-07 — Level-25 products and their Taylor components
 
 At three colours, the 156 charges with one dotted slot contain at least $90018+6=90024$ permanent proper products, including all 13458 translations. The balanced rotation has exactly 24 copies of $(4,3,3,2)$. Transporting the detected products in nine four-column diagrams adds $8748+16908+129546+77544=232746$ independent permanent dimensions through level 30, bringing the lower bound to $8596746$. [Trace minors, character calculation and overlap subtraction](../algorithms/su_full_jet_census_20261206/README.md#three-colour-proper-products-with-one-dotted-slot-at-level-25)

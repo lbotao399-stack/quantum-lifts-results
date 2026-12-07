@@ -1,10 +1,11 @@
 """Evaluate only the cited diagonal monomials in the independent trace coordinates."""
+from array import array
 from collections import Counter, defaultdict
 from functools import lru_cache
 
 import numpy as np
 from flint import fmpz_mat, nmod_mat
-from scipy.sparse import bmat, coo_matrix
+from scipy.sparse import bmat, csc_matrix, csr_matrix
 from scipy.sparse.csgraph import connected_components, maximum_bipartite_matching
 
 
@@ -82,9 +83,12 @@ def rational_rank(columns, height):
     columns = [column for column in columns if column]
     if not columns:
         return 0
-    rr, cc = zip(*((i,j) for j,col in enumerate(columns) for i in col))
     width = len(columns)
-    support = coo_matrix((np.ones(len(rr), dtype=np.int8), (rr, cc)), shape=(height,width)).tocsr()
+    offsets = np.zeros(width+1, dtype=np.intp)
+    np.cumsum([len(col) for col in columns], out=offsets[1:])
+    rows_nonzero = np.fromiter((i for col in columns for i in col), dtype=np.intc, count=int(offsets[-1]))
+    support = csc_matrix((np.ones(len(rows_nonzero), dtype=np.int8), rows_nonzero, offsets),
+                         shape=(height,width)).tocsr()
     graph = bmat([[None, support], [support.T, None]], format="csr")
     _, groups = connected_components(graph, directed=False)
     rows, cols = defaultdict(list), defaultdict(list)
@@ -103,6 +107,7 @@ def rational_rank(columns, height):
             for i,c in columns[j].items():
                 mod[positions[i],k] = c % 1000003
         lower = mod.rank()
+        del mod
         if lower == upper:
             rank += upper
         else:
@@ -118,13 +123,14 @@ def rational_rank(columns, height):
 
 
 def sector_ranks(check, keys, basis, labels, length, parity):
-    from review_cartan_target_ranks import block_determinant
+    from review_cartan_target_ranks import sparse_block_determinant
 
     h = len(keys)
     positions = {label:j for j,label in enumerate(basis)}
     all_proper = all(len(label) == 8 for label in basis)
     selected = set()
-    entries, proper, translations = [], [], []
+    rows, columns, values = array("i"), array("i"), array("i")
+    proper, translations = [], []
     functionals = SelectedCoefficients(check, keys)
     try:
         for label in labels:
@@ -140,13 +146,20 @@ def sector_ranks(check, keys, basis, labels, length, parity):
                 translations.append(coords)
             if j is not None:
                 selected.add(label)
-                entries.extend((i,j,c % 1000003) for i,c in coords.items() if c % 1000003)
+                for i,c in coords.items():
+                    residue = c % 1000003
+                    if residue:
+                        rows.append(i)
+                        columns.append(j)
+                        values.append(residue)
         if selected != set(basis):
             raise ValueError("A selected cycle is absent from the parent inventory")
-        determinant = block_determinant(h, entries)
-        return determinant, h if all_proper and determinant else rational_rank(proper,h), rational_rank(translations,h)
     finally:
         functionals.parent.cache_clear()
         functionals.encode.cache_clear()
         for method in (check.representative, check.vector, check.sector, check.evaluate, check.trace):
             method.cache_clear()
+    selected_coefficients = csr_matrix((values, (rows, columns)), shape=(h,h))
+    determinant = sparse_block_determinant(selected_coefficients)
+    del rows, columns, values, selected_coefficients
+    return determinant, h if all_proper and determinant else rational_rank(proper,h), rational_rank(translations,h)
