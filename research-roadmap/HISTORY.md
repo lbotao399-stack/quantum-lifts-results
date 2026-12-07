@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Three-colour index and dotted-spin survival bounds
+
+Levels 25 and 26 have at least $562152$ and $910905$ formal permanent classes. At degree twelve, removing previously counted narrow diagrams and hooks leaves $28512+204081$ additional dimensions there. Dotted spin and the nine-slot Ward identity protect at least $2960087$ further dimensions at levels 27 through 30. The registered three-colour lower bound is $5171320+232593+2960087=8364000$. [Character calculations and length bounds](../algorithms/su_full_jet_census_20261206/README.md#degree-twelve-survivors-from-the-finite-cochain-character)
+
 ## 2026-12-07 — All 56 three-colour degree-eleven Taylor diagrams
 
 The 1260 registered degree-eleven charges give $1009436+1060654=2070090$ permanent classes. The full-window lower bound is $4885425-1784195+2070090=5171320$. An order-$r$ source outside the derivative-free face with target degree at least twelve requires physical level at least $2(12+r)+1$. This excludes every third and higher differential throughout the three-colour window. [Exact character, native minors and independent replays](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-degree-eleven-character)

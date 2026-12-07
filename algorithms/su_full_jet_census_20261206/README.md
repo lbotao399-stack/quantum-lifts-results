@@ -1297,3 +1297,48 @@ python -B degree_eleven_rotations.py --repository "$production" \
   --verify data/su3-degree11-all-rotations.json
 python -B degree_eleven_complete.py --repository "$production" --verify data/su3-degree11-complete.json
 ~~~
+
+## Degree-twelve survivors from the finite cochain character
+
+At physical levels 25 and 26 every perturbative differential vanishes. At fixed ordinary charge and charge conjugation, the alternating sum of the finite cochain dimensions equals the alternating sum of the classical cohomology dimensions. Its absolute value bounds the total cohomology dimension from below. The two levels contain 510 and 615 ordinary charges respectively.
+
+| Physical level | Taylor degree 9 | Degree 10 | Degree 11 | Degree 12 | Degree 13 | Permanent lower bound |
+|---:|---:|---:|---:|---:|---:|---:|
+| 25 | 4080 | 131208 | 336840 | 90024 | 0 | 562152 |
+| 26 | 663 | 76023 | 475221 | 339906 | 19092 | 910905 |
+
+Projection on the twelve labelled Taylor slots gives the index of each diagram in both charge conjugations. Ordinary strip characters reproduce the finite native cochain indices at every degree-twelve charge in these levels. Subtract the diagrams of width at most three and the wider hooks already counted. The new diagrams contribute
+
+$$
+90024-59442-2070=28512,\qquad 339906-121902-13923=204081 .
+$$
+
+For example, $(4,2,2,1,1,1,1)$ occurs with weight multiplicities 120 and 630 at these two levels. Its two parity index bounds are 33 and 27. This single diagram contributes $120(33+27)=7200$ and $630(33+27)=37800$. [Ordinary charges, disjoint contributions and exact indices](data/su3-levels25-26-indices.json)
+
+At degree twelve all outgoing targets have degree at most eleven and inject into the Cartan. To bound incoming images, take a dotted rotation highest weight $(u,v)$ with $u\geq v$ and $u+v=j-24$. Its spin is $(u-v)/2$. An order-$r$ source has $u+v-2r$ dotted slots and hence spin at most $(u+v-2r)/2$. The differential preserves dotted spin. Thus $r>v$ excludes an incoming map on the whole multiplet of dimension $u-v+1$.
+
+For $r=1$ at target letter length $Y$, the source has thirteen Taylor slots on $Y$ letters. Two inputs occupy at most $13-(Y-2)=15-Y$ slots. For $Y\geq6$ the nine-slot reverse Ward identity makes the induced first differential a Taylor intertwiner up to its determinant weight. In the 48 remaining degree-twelve diagrams the first row exceeds three and the diagram is not a hook. For 32 of them the second row has length at most three. In the putative source the second row then has length at most two, although all three odd highest-weight entries must be positive. There is no such polynomial source. Enumeration of the degree-thirteen highest weights gives the same 32 exclusions. [Nine-slot rational identity](data/reverse-ward-nine.json) · [Native Ward equations](data/reverse-ward-nine-native.json)
+
+The length bound uses only finite cochain dimensions. In one diagram and one conjugation parity, a rank-$k$ classical differential pairs $k$ dimensions in adjacent lengths. Their incoming and outgoing ranks together are bounded by the cochain dimension at each length. To minimize the cohomology in a final interval of lengths, pair from the largest length downwards, ending with the edge entering that interval. Moving a pair from the preceding edge to an available last edge covers at least as many dimensions in the interval. A separate upper bound assigns each length price 0, 1 or 2. Require the two prices on every edge to sum to at least the number of its endpoints in the interval. The price-weighted sum of the cochain dimensions bounds all cancellations. Minimizing over the three prices gives exactly the constructed cancellation in every diagram and parity. Both calculations are applied once to all lengths and once to $Y\geq6$. [Adjacent rank and independent price calculations](degree_twelve_protected_weights.py)
+
+At levels 27 and 28 all orders above one already vanish. At levels 29 and 30 the length-six bound below uses only dotted multiplets with $v=1$, which admit no second-order source. The $v=0$ multiplets admit no incoming source at any order. Dotted highest-weight subtraction and restriction of the twelve-slot permutation character give identical full multiplet dimensions. In the permutation calculation an odd cycle of length $k$ has trace $3(-1)^{k-1}$ on the three flavour coordinates.
+
+| Level | All lengths at $v=0$ | Additional protected multiplets at $Y\geq6$ | Additional permanent lower bound |
+|---:|---:|---:|---:|
+| 27 | 389080 | 210726 | 599806 |
+| 28 | 464220 | 552567 | 1016787 |
+| 29 | 352566 | 513696 | 866262 |
+| 30 | 187747 | 289485 | 477232 |
+
+The level and diagram supports are disjoint from the previously counted narrow diagrams and hooks. The registered lower bound on formal permanent dimensions becomes
+
+$$
+5171320+28512+204081+599806+1016787+866262+477232=8364000 .
+$$
+
+The two narrow second-order targets at levels 29 and 30 remain unresolved. [Length bounds and individual dotted multiplets](data/su3-degree12-protected-weights.json)
+
+~~~sh
+python -B levels25_26_indices.py --repository "$production" --verify data/su3-levels25-26-indices.json
+python -B degree_twelve_protected_weights.py --repository "$production" --verify data/su3-degree12-protected-weights.json
+~~~
