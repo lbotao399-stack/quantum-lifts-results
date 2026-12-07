@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Complete maximal-length cohomology in both full-jet windows
+
+At maximal letter length, diagonal restriction identifies the full classical cohomology with the signed permutation invariants of the traceless first Taylor coefficients. All 51921 three-colour and 271472 four-colour classes survive. Removing the overlap with the preceding Taylor calculation raises the two permanent lower bounds to 1578393 and 4197938. [Proof, exact counts and replay](../algorithms/su_full_jet_census_20261206/README.md#all-maximal-length-classes-and-their-perturbative-fate)
+
 ## 2026-12-06 — Permanent Taylor descendants above degree ten
 
 All-order forward Taylor shears give closed representatives for 1944180 three-colour and 4693143 four-colour classes above Taylor degree ten. Bounding every incoming order in its dotted-spin and flavour representation proves that at least 1352117 and 3563848 survive. [Derivation and ordinary multiplicities](../algorithms/su_full_jet_census_20261206/README.md#closed-taylor-descendants-above-degree-ten)

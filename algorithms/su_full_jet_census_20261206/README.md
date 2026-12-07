@@ -477,3 +477,32 @@ do
     --colours "$n" --verify "data/su$n-bmn-taylor.json"
 done
 ~~~
+
+## All maximal-length classes and their perturbative fate
+
+At Taylor degree $q=a+b+i+j+k$, a relative cochain with $Y=q$ letters uses only the five first Taylor coefficients. The two dotted coefficients are odd and the three scalar coefficients are even. The classical differential $Q_0$ kills all five. A predecessor of length $q-1$ has exactly one second Taylor coefficient. Its variation gives the graded commutator of the corresponding first coefficients, up to the native sign. A repeated dotted derivative gives the odd matrix square with coefficient one. The twelve degree-two variations exhaust the three scalar commutators, six mixed commutators and three dotted anticommutators, including the two squares. Inserting the second coefficient into any trace and leaving all other first coefficients in place realizes each adjacent interchange modulo boundaries. [Native differential and checks](maximal_length.py)
+
+Temporarily retain the scalar part of each colour matrix. A trace at maximal length is now specified by its supercommuting letter monomial. A repeated odd letter in the same trace gives zero. Antisymmetrization of $N+1$ defining-colour slots vanishes at $N$ colours. Contract it with $N+1$ nonempty trace monomials. Its identity-permutation term is the product of their traces. Every other permutation joins at least two slots into a common trace. Repeating the identity reduces every product to at most $N$ nonempty traces. The graded signs follow by multiplying each odd input by its own auxiliary odd parameter and taking their ordered coefficient. [Finite-colour antisymmetrizer](trace_identities.py)
+
+On diagonal matrices a product of $m\le N$ traces has a term with $m$ distinct occupied colours. Its monomial records the unordered multiset of the $m$ site monomials. Its coefficient, up to orientation, is the product of the factorials of the multiplicities of identical even site monomials. A repeated odd trace already squares to zero. The other terms occupy fewer colours. Starting with the largest $m$ proves independence, and the same triangular expansion spans every signed permutation orbit of diagonal monomials. Splitting off the trace of each first coefficient removes three free even and two free odd central variables on both sides. The commutator relations involve only the traceless parts. Thus restriction is an isomorphism onto the permutation invariants of the traceless diagonal coefficients. Conjugation acts there by $(-1)^q$.
+
+For $2\le q\le N$, the single traces of the nonzero degree-$q$ supercommuting monomials are independent modulo proper products. Indeed all trace products of this total degree have at most $N$ factors, so the same distinct-colour test applies. For $q>N$, split a single trace into $N+1$ nonempty factors inside the antisymmetrizer identity. The full cycles give $(-1)^N N!$ times that trace after graded reordering. Every other term is a proper product. Each trace representative also defines a stable classical cycle before imposing the finite-colour relations. A translation preserves length and raises Taylor degree by one, so a translation into length $q$ would require $q$ letters of total degree $q-1$.
+
+For perturbative order $r$, the target has Taylor degree $q-r$ and length $q+1-r$. The relative alphabet makes this cochain space zero. Every incoming image has zero Cartan restriction on its page. Injectivity at $Y=q$ therefore gives zero incoming image by induction on $r$. This proves permanence at all orders of the repository's formal supercharge. [Charge and length shifts](../charge_fibre_discovery_20261205/README.md#corrections-and-boundaries) · [Pagewise Cartan theorem](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+| Group | Through level | Maximal-length parity blocks | Cochains | Classical boundaries | Permanent classes | Proper products | Generators modulo products | Unit |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| $SU(3)$ | 30 | 14728 | 7707442 | 7655521 | 51921 | 51882 | 38 | 1 |
+| $SU(4)$ | 28 | 11086 | 27496681 | 27225209 | 271472 | 271392 | 79 | 1 |
+
+The signed colour-orbit count and an independent cycle average over the Weyl group agree at every ordinary charge. For a cycle of length $k$, an even variable contributes $(1-t^k)^{-1}$ and an odd variable contributes $1-(-t)^k$ to its respective character, with $t$ recording that variable's degree. Removing the centre multiplies the even character by $1-t$ and divides the odd character by $1+t$. The classical, proper-product and translation dimensions agree with the archived trace and dressing calculations in all 1463 ordinary charges through level 20 at each rank. [Three-colour counts](data/su3-maximal-length.json) · [Four-colour counts](data/su4-maximal-length.json)
+
+Above Taylor degree ten, the earlier incoming bound at $Y=q$ used sources of length $q+r-1$ at source degree $q+r$. Repeating its rotation-character calculation at this single length gives the exact overlap with its previous lower bound. The increases are $972+1560+2357=4889$ at three colours and $13412+24138=37550$ at four. Keeping all other lengths as previously certified gives at least $1573504+4889=1578393$ and $4160388+37550=4197938$ independent permanent classes in the two frozen windows. [Previous bound](#closed-taylor-descendants-above-degree-ten)
+
+~~~sh
+for n in 3 4
+do
+  python -B maximal_length.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --colours "$n" --verify "data/su$n-maximal-length.json"
+done
+~~~
