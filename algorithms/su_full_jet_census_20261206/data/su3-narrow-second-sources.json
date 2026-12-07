@@ -1,0 +1,148 @@
+{
+  "colours": 3,
+  "input_sha256": {
+    "su3-narrow-ward.json": "6d5a3d074b01830d238722513ad40be21b02060c3e75dbc87a68faec67f9fc2a",
+    "su3-degree12-restriction.json": "96df568c41ba1338653a33b8d27869cb09e7cd0292ff81dbee0cc90c977625fe",
+    "su3-cochains.csv.gz": "d1d3f5641a155f8c17a1c3fce16036594217088689bbeafd24f009e8fa40cc37",
+    "README.md": "f31771534023573ad78ee9ed72f54ec6e2db949f3938ada3fd13e92f4f34d095"
+  },
+  "channels": [
+    {
+      "source": [
+        1,
+        0,
+        5,
+        4,
+        4
+      ],
+      "target": [
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      "rotation_dimension": 6,
+      "source_length": 10,
+      "target_length": 9,
+      "non_BMN_diagrams": [
+        [
+          4,
+          3,
+          3,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "source": [
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "target": [
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "rotation_dimension": 1,
+      "source_length": 10,
+      "target_length": 9,
+      "non_BMN_diagrams": [
+        [
+          4,
+          3,
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          4,
+          3,
+          3
+        ]
+      ]
+    }
+  ],
+  "cochains": [
+    {
+      "diagram": [
+        4,
+        3,
+        3,
+        3,
+        1
+      ],
+      "lengths": [
+        {
+          "length": 9,
+          "negative": 6267,
+          "positive": 6248
+        },
+        {
+          "length": 10,
+          "negative": 6247,
+          "positive": 6366
+        },
+        {
+          "length": 11,
+          "negative": 3887,
+          "positive": 3899
+        }
+      ]
+    },
+    {
+      "diagram": [
+        4,
+        4,
+        3,
+        3
+      ],
+      "lengths": [
+        {
+          "length": 9,
+          "negative": 5609,
+          "positive": 5710
+        },
+        {
+          "length": 10,
+          "negative": 4794,
+          "positive": 4977
+        },
+        {
+          "length": 11,
+          "negative": 2602,
+          "positive": 2537
+        }
+      ]
+    }
+  ],
+  "fifth_to_top_pairing_diagonal": [
+    1,
+    -1,
+    1,
+    -1,
+    1,
+    -1
+  ],
+  "possible_boundary_dimensions_at_levels_29_and_30": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      6,
+      1
+    ]
+  ]
+}

@@ -23,7 +23,7 @@ from review_pure_dotted_cycle import backend as matching_backend
 from trace_coefficients import backend as coefficient_backend, candidate
 
 
-def image_basis(repository, y, shape, rank, prime, review):
+def image_basis(repository, y, shape, rank, prime, review, parity=-1):
     su=native(repository)
     a,b=shape
     shapes=list(profiles(a+b,y))
@@ -36,7 +36,7 @@ def image_basis(repository, y, shape, rank, prime, review):
         return classical(word) if review else su.differential({word:1})
     images,tests,trials=[],[],[]
     for trial in range(250000):
-        trace=generator(su,shapes[trial%len(shapes)],b,rng)
+        trace=generator(su,shapes[trial%len(shapes)],b,rng,parity)
         if not trace:
             continue
         expr=Counter()

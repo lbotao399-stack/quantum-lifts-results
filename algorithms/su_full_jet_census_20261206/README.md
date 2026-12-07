@@ -1160,3 +1160,55 @@ Order $r$ subtracts $r$ from each flavour degree and adds $r$ to each dotted deg
 python -B four_colour_reverse_ward.py --repository "$production" --verify data/four-colour-five-slot-ward.json
 python -B nine_letter_survival.py --repository "$production" --verify data/nine-letter-survival.json
 ~~~
+
+## All lengths of the four-colour rectangle
+
+Subtract the ordinary $(7,5)$ cochain character from $(6,6)$ to extract the dotted rotation singlet. At lengths one and two its dimension is zero. The native adjacent maps and the independent character give the complete table.
+
+| Length | Cochains | Incoming rank | Outgoing rank | Positive cohomology | Negative cohomology |
+|---:|---:|---:|---:|---:|---:|
+| 3 | 9 | 0 | 9 | 0 | 0 |
+| 4 | 93 | 9 | 83 | 1 | 0 |
+| 5 | 391 | 83 | 308 | 0 | 0 |
+| 6 | 1064 | 308 | 755 | 1 | 0 |
+| 7 | 1882 | 755 | 1127 | 0 | 0 |
+| 8 | 2082 | 1127 | 953 | 2 | 0 |
+| 9 | 1385 | 953 | 431 | 0 | 1 |
+| 10 | 536 | 431 | 105 | 0 | 0 |
+| 11 | 124 | 105 | 19 | 0 | 0 |
+| 12 | 19 | 19 | 0 | 0 | 0 |
+
+Through length ten, the incoming rank plus the rank of the outgoing map stacked with Cartan restriction equals the middle dimension. Independently, take every product of translations of the basic two-letter trace at $(6,6)$ and $(7,5)$. Differentiate with the native divided-jet coefficients and expand on traceless diagonal entries. The exact ranks of the two exterior-monomial coefficient matrices at lengths $2,4,6,8,10,12$ are $(1,13,19,8,0,0)$ and $(1,12,18,6,0,0)$. Subtraction gives the four positive copies, all proper products. Together with the negative nine-letter primitive these attain every upper bound from the two adjacent minors. [Native minors through length ten](data/su4-pure-first-ten.zip) · [Rational product ranks](data/su4-pure-all-lengths.json)
+
+At length twelve all letters are first derivatives. The independent character gives negative and positive target dimensions $1$ and $18$. Instead of constructing the entire length-eleven frame, differentiate integral rotation singlets and evaluate their twelve-letter traces in independent matrix-unit coordinates. The two nonzero determinants in parity order are $(60,99818)$ modulo $1000003$ and $(100,610010)$ modulo $1000033$, with fresh source trials and a separate letter-splitting implementation at the second prime. This fixes the last two cohomology dimensions to $124-105-19=0$ and $19-19=0$. [Both terminal minors and their source trials](data/su4-pure-terminal.json)
+
+Polarization and Cartan restriction commute. They give four complete product copies and one primitive copy of $(6,6)$. Each proper factor has degree at least two and at most ten. Its degree and every lower target degree have Cartan-injective classical cohomology at four colours, so it has a closed perturbative completion. Quantum multiplication supplies completions of the products; their joint Cartan restriction is injective. Including the primitive copy yields $4\cdot64+64=320$ permanent dimensions. The multiplicities at levels 30 through 36 are $5,30,75,100,75,30,5$. [Four-colour degree-ten calculation](data/su4-degree10-census.json) · [Per-level receipt](data/su4-pure-all-lengths.json)
+
+~~~sh
+python -B rotation_minors.py --repository "$production" --colours 4 --weight 6 6 0 0 0 --prime 1000003 --through-length 10 --scratch "$scratch/first-ten" --out "$scratch/first-ten.zip"
+cmp "$scratch/first-ten.zip" data/su4-pure-first-ten.zip
+python -B pure_rectangle_terminal.py --repository "$production" --verify data/su4-pure-terminal.json
+python -B pure_rectangle_lengths.py --repository "$production" --verify data/su4-pure-all-lengths.json
+~~~
+
+## Two source diagrams for the three-colour second differential
+
+The only degree-twelve Cartan-kernel copy among the derivative-free Taylor summands has diagram $(3,3,3,3)$ and length nine. Its only unresolved incoming maps are at order two, from length ten. At each source take the rotation highest weight of the degree-fourteen classical cochains. Every diagram of width at most three is spanned by forward Taylor shears of completed derivative-free classes. Subtracting those summands leaves the following source types, each once in the indicated rotation character. [Earlier two-channel bound](data/su3-narrow-ward.json)
+
+| Level | Dotted-first source | Dotted-first target | Remaining source diagrams |
+|---:|---|---|---|
+| 29 | $(1,0,5,4,4)$ | $(3,2,3,2,2)$ | $(4,3,3,3,1)$ |
+| 30 | $(1,1,4,4,4)$ | $(3,3,2,2,2)$ | $(4,3,3,3,1)$ and $(4,4,3,3)$ |
+
+| Source diagram | Length 9, negative / positive | Length 10, negative / positive | Length 11, negative / positive |
+|---|---:|---:|---:|
+| $(4,3,3,3,1)$ | 6267 / 6248 | 6247 / 6366 | 3887 / 3899 |
+| $(4,4,3,3)$ | 5609 / 5710 | 4794 / 4977 | 2602 / 2537 |
+
+Weyl alternation on the finite cochain table gives each entry. A second calculation labels the fourteen Taylor slots and maps them onto the letters. For a permutation cycle of $d$ slots, an equivariant assignment to a letter cycle of length $k$ gives $k$ choices when $k$ divides $d$, and zero otherwise. Inclusion-exclusion forces every letter cycle to be occupied. Character projection on the slots, followed by the signed colour projection on letters, reproduces all twelve dimensions. [Source multiplicities and character replay](data/su3-narrow-second-sources.json)
+
+The six forward shears anticommute, commute with the full supercharge with the graded sign, and generate the 64-dimensional target copy from its derivative-free line. Their square-free monomials give its full exterior character. At level 29 the six products of five shears have distinct weights. Pairing each with its omitted shear maps to the top line at level 30 with diagonal entries $1,-1,1,-1,1,-1$ in subset order. The image of an induced second differential is closed under these shears. Its intersection with the level-29 copy has dimension zero or six by dotted and flavour rotations. A six-dimensional intersection therefore forces the top line to be a boundary. The allowed pairs of lost dimensions at levels $(29,30)$ are $(0,0),(0,1),(6,1)$. The actual second-differential ranks remain open. [Forward-shear identity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/su3_j30_classical_ranks/bmn_return/README.md) · [Reduced source calculation](narrow_second_sources.py)
+
+~~~sh
+python -B narrow_second_sources.py --repository "$production" --verify data/su3-narrow-second-sources.json
+~~~

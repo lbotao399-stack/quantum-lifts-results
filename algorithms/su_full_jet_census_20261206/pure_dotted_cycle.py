@@ -37,7 +37,7 @@ def profiles(total, length, minimum=1):
             yield (k,*rest)
 
 
-def generator(su, degrees, b, rng):
+def generator(su, degrees, b, rng, parity=-1):
     # Contract b pairs of dotted slots with the alternating invariant. The
     # unpaired slots are upper-weight directions. A self-pair vanishes.
     slots = [j for j,k in enumerate(degrees) for _ in range(k)]
@@ -74,7 +74,7 @@ def generator(su, degrees, b, rng):
         sign,word = su.canonical_multi(tuple(tuple(letters[i] for i in tr) for tr in traces))
         if sign:
             result[word] += sign*coefficient
-    return su.parity_project({w:c for w,c in result.items() if c},-1)
+    return su.parity_project({w:c for w,c in result.items() if c},parity)
 
 
 def exact_cycle(rows, expressions, actions, candidate, action):

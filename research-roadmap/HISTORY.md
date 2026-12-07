@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Complete four-colour rectangle and two three-colour source diagrams
+
+The four-colour rectangle $(6,6)$ has classical copy counts $1,1,2,1$ at lengths $4,6,8,9$ and zero at all other lengths. The first four copies are products of completed lower-degree classes. The last is the nine-letter primitive. Together they give 320 formal permanent dimensions. At three colours the unresolved level-29 and level-30 second-order sources reduce to $(4,3,3,3,1)$ and $(4,4,3,3)$. Forward shears exclude loss of the six-dimensional target without loss of the top singlet. [Four-colour maps and products](../algorithms/su_full_jet_census_20261206/README.md#all-lengths-of-the-four-colour-rectangle) · [Second-order sources](../algorithms/su_full_jet_census_20261206/README.md#two-source-diagrams-for-the-three-colour-second-differential)
+
 ## 2026-12-07 — All 64 components of the nine-letter rectangle survive
 
 The first differential commutes with the Taylor action with the graded sign. Its corrected lowering identity passes $764799$ rational equations on four-colour generators and ordered pairs through five slots. At second order only the target $(5,5,0,0,0)$ at length eight is allowed, and its Cartan kernel vanishes. The 64 classes at levels 30 through 36 survive every formal perturbative order. [Calculation and replay](../algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-of-all-64-four-colour-components)

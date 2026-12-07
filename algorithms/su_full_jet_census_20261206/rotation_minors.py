@@ -32,7 +32,7 @@ def seed_for(colours, prime, member):
     return int.from_bytes(sha256(f"{colours}/{prime}/{member}".encode()).digest()[:4], "big")+1
 
 
-def calculate(repository, colours, weights, prime, scratch, output):
+def calculate(repository, colours, weights, prime, scratch, output, through_length=None):
     root, pins = native_inputs(repository)
     weights = sorted(tuple(w) for w in weights)
     if (not weights or len(set(weights)) != len(weights)
@@ -41,6 +41,10 @@ def calculate(repository, colours, weights, prime, scratch, output):
         raise ValueError("Expected distinct dominant dotted-first weights")
     scratch.mkdir(parents=True, exist_ok=True)
     experiment = dict(colours=colours, prime=prime, weights=weights, source_sha256=pins)
+    if through_length is not None:
+        if not 1 <= through_length <= min(map(sum, weights)):
+            raise ValueError("The final length must belong to every selected weight")
+        experiment["through_length"] = through_length
     temporary = output.with_suffix(".writing")
     with TemporaryDirectory() as build, ZipFile(temporary, "w") as archive:
         binary = Path(build)/"cartan_kernel"
@@ -48,7 +52,7 @@ def calculate(repository, colours, weights, prime, scratch, output):
                         str(root/"su2_cartan_kernel.cpp"), "-o", str(binary)], check=True)
         for w in weights:
             tag = "-".join(map(str, w))
-            for y in range(1, sum(w)+1):
+            for y in range(1, (through_length or sum(w))+1):
                 member = f"{tag}/{y}.json"
                 seed = seed_for(colours,prime,member)
                 checkpoint = scratch/f"su{colours}-{prime}-{tag}-{y}.json"
@@ -82,5 +86,6 @@ if __name__ == "__main__":
     p.add_argument("--prime",type=int,choices=(1000003,1000033),required=True)
     p.add_argument("--scratch",type=Path,required=True)
     p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--through-length",type=int,help="Stop after this length in each selected weight")
     a=p.parse_args()
-    calculate(a.repository.resolve(),a.colours,a.weight,a.prime,a.scratch,a.out)
+    calculate(a.repository.resolve(),a.colours,a.weight,a.prime,a.scratch,a.out,a.through_length)
