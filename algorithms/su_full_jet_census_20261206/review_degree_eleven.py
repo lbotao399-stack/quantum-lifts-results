@@ -12,7 +12,7 @@ from flint import fmpq_mat
 from schur_characters import branching, partitions
 
 
-def check(data, result):
+def check(data, result, additional=None):
     if result["colours"] != 3 or result["degree"] != 11:
         raise ValueError("Expected the three-colour degree-eleven character")
     if any(sha256((data / f).read_bytes()).hexdigest() != pin for f, pin in result["input_sha256"].items()):
@@ -39,8 +39,15 @@ def check(data, result):
 
     shapes = partitions(11)
     support = {tuple(r["diagram"]) for r in result["detected"]}
-    with ZipFile(data / "su3-degree11-targets.zip") as z:
-        witnesses = {tuple(json.loads(z.read(f))["weight"]) for f in z.namelist() if f.endswith("/review.json")}
+    archives = [data / "su3-degree11-targets.zip"]
+    if additional is not None:
+        if result["input_sha256"].get(additional.name) != sha256(additional.read_bytes()).hexdigest():
+            raise ValueError("The additional native archive is not pinned")
+        archives.append(additional)
+    witnesses = set()
+    for path in archives:
+        with ZipFile(path) as z:
+            witnesses.update(tuple(json.loads(z.read(f))["weight"]) for f in z.namelist() if f.endswith("/review.json"))
     axis = json.loads((data / "one-direction-census.json").read_bytes())
     for record in next(r for r in axis if r["colours"] == 3)["charges"]:
         a, t = record["dotted"], record["theta"]
@@ -92,5 +99,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("certificate", type=Path)
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent / "data")
+    parser.add_argument("--additional", type=Path)
     args = parser.parse_args()
-    print(json.dumps(check(args.data, json.loads(args.certificate.read_bytes())), sort_keys=True))
+    print(json.dumps(check(args.data, json.loads(args.certificate.read_bytes()), args.additional), sort_keys=True))

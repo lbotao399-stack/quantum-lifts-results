@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Three-colour degree-eleven Cartan image
+
+Two more injective charges give $1175915$ classes in 34 Taylor diagrams. Three ordinary-weight inequalities, with nonnegative coefficients $768,384,384$, give $69504+72576=142080$ further permanent classes. Accounting for the 2220 already counted at level 23 raises the full-window lower bound from $3459148$ to $3830056$. [Native minors, weight identities and exact replay](../algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-eleven-image-through-level-30)
+
 ## 2026-12-07 — Three-colour level 23 and degree-eleven Taylor diagrams
 
 Four new charge calculations extend the certified diagrams from $22$ to $32$. Their two parity totals give $477797+467070=944867$ permanent degree-eleven classes. At physical level 23 the evaluated product and translation images have joint rank $210198+82914-82716=210396$. Native upper bounds close 366 of 390 charges. The full-window lower bound through level 30 is $3459148$. [Determinants and charge bounds](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-23)

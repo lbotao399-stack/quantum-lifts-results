@@ -90,14 +90,14 @@ class ParitySpace:
 class TraceSpace:
     def __init__(self,su,n,w,y,dims,colour_method="antisymmetrizer"):
         from fortuity.full.letters import is_ferm
-        from fortuity.full.words import multitraces_with_letters
+        from fortuity.full.wordenum import multitraces_with_content
         from g2_full_classical_screen_v1 import contents
 
         formal, finite = (sum(t[j] for t in dims) for j in (0,1))
         self.words, self.basis, self.projection, reverse = [],[],[],[]
         self.parities = {p:ParitySpace() for p in (-1,1)}
         for content in (sorted(contents(w,y)) if y else [()]) if formal else ():
-            words = sorted(multitraces_with_letters(content,y)) if content else [()]
+            words = sorted(multitraces_with_content(content,y)) if content else [()]
             if not words:
                 continue
             first, start = len(self.words),len(self.basis)

@@ -20,7 +20,7 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
-def calculate(repository, data, replay=False):
+def calculate(repository, data, replay=False, additional=None):
     ten_path = data / "su3-degree10-census.json"
     ten = read(ten_path)
     if json.loads(json.dumps(degree_ten(repository, data, 3))) != ten:
@@ -36,8 +36,15 @@ def calculate(repository, data, replay=False):
     axis_review_path = data / "one-direction-review.json"
     axes, axis_review = [next(r for r in read(f) if r["colours"] == 3)
                          for f in (axes_path, axis_review_path)]
-    archive = data / "su3-degree11-targets.zip"
-    direct = archive_weights(repository, data, archive, 3, replay, "coefficients")
+    archives = [data / "su3-degree11-targets.zip"]
+    if additional is not None:
+        archives.append(additional)
+    direct = set()
+    for archive in archives:
+        weights = archive_weights(repository, data, archive, 3, replay, "coefficients")
+        if weights & direct:
+            raise ValueError("Repeated degree-eleven charge certificate")
+        direct.update(weights)
     if any(sum(w) != 11 for w in direct):
         raise ValueError("A native witness has the wrong Taylor degree")
     axis_weights = {w for w in tested_axes(axes, axis_review) if sum(w) == 11}
@@ -89,11 +96,14 @@ def calculate(repository, data, replay=False):
     if (totals["narrow"] != old["bmn_closed"] or
             totals["axis_wide_hooks"] != hooks["by_degree"]["11"]["classes"]):
         raise ArithmeticError("Taylor multiplicities differ from the derivative-free or current-algebra calculation")
-    with ZipFile(archive) as packets:
-        for w in direct:
-            review = json.loads(packets.read("-".join(map(str, w)) + "/review.json"))
-            if w not in exact or review["cohomology"] != sum(indices[w]):
-                raise ArithmeticError("A native Cartan minor disagrees with the complete character")
+    for archive in archives:
+        with ZipFile(archive) as packets:
+            for member in packets.namelist():
+                if member.endswith("/review.json"):
+                    review = json.loads(packets.read(member))
+                    w = tuple(review["weight"])
+                    if w not in exact or review["cohomology"] != sum(indices[w]):
+                        raise ArithmeticError("A native Cartan minor disagrees with the complete character")
 
     bmn_path = data / "su3-bmn-sources.json"
     bmn = read(bmn_path)
@@ -134,7 +144,7 @@ def calculate(repository, data, replay=False):
         if any(k > ten["remaining_charge_arrows"][str(j)][str(r)] for r, k in orders.items()):
             raise ArithmeticError("Adding Cartan witnesses lost an exclusion")
     permanent = totals["negative"] + totals["positive"]
-    sources = (ten_path, axes_path, axis_review_path, archive, cochain_path, hooks_path, bmn_path)
+    sources = (ten_path, axes_path, axis_review_path, *archives, cochain_path, hooks_path, bmn_path)
     return dict(colours=3, cutoff=CUTOFFS[3], degree=11,
                 input_sha256={p.name:sha256(p.read_bytes()).hexdigest() for p in sources},
                 cartan_theorem_sha256=ten["cartan_theorem_sha256"],
@@ -152,11 +162,12 @@ if __name__ == "__main__":
     parser.add_argument("--repository", type=Path, required=True)
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent / "data")
     parser.add_argument("--replay", action="store_true", help="Rebuild the native degree-eleven minors")
+    parser.add_argument("--additional", type=Path, help="A disjoint archive of reviewed degree-eleven charges")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out", type=Path)
     mode.add_argument("--verify", type=Path)
     args = parser.parse_args()
-    record = calculate(args.repository.resolve(), args.data, args.replay)
+    record = calculate(args.repository.resolve(), args.data, args.replay, args.additional)
     payload = (json.dumps(record, separators=(",", ":")) + "\n").encode()
     if args.out:
         args.out.write_bytes(payload)

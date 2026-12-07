@@ -8,7 +8,7 @@ from pathlib import Path
 from flint import nmod_mat
 
 from cartan_dressings import Diagonal, PRIME, pivot_indices
-from graded_column import TraceSpace, derivatives
+from graded_column import TraceSpace, combine
 from low_levels import native
 from orbit_level import dimensions
 from review_low_levels import content
@@ -69,6 +69,15 @@ def column_minor(height, columns, sparse):
     return minor(matrix)
 
 
+def finite_columns(su, space, target, parity):
+    origin = space.parities[parity]
+    after = target.parities[parity]
+    for index in origin.selected:
+        source = {space.words[i]: c for i, c in origin.orbits[index].items()}
+        raw = {target.index[w]: c for w, c in su.differential(source).items()}
+        yield combine(after.project, after.eigen_coordinates(raw))
+
+
 def measure(diagonal, space, target, parity, length, columns, incoming, sparse=False):
     width = len(space.parities[parity].selected)
     height = len(target.parities[parity].selected)
@@ -113,9 +122,9 @@ def compute(repository, data, n, w, colour_method="antisymmetrizer"):
     sectors = []
     for y in range(sum(w)+1):
         target = TraceSpace(su, n, w, y+1, [dy.get((y+1,p), (0,0)) for p in (-1,1)], colour_method)
-        _, maps = derivatives(su, space, target)
         for parity in (-1,1):
-            row = measure(diagonal, space, target, parity, y, maps[parity][1], incoming[parity],
+            columns = finite_columns(su, space, target, parity)
+            row = measure(diagonal, space, target, parity, y, columns, incoming[parity],
                           sparse=colour_method=="coefficients")
             incoming[parity] = len(row["differential"]["rows"])
             sectors.append(row)

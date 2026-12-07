@@ -695,6 +695,55 @@ cmp "$scratch/su3-span23.json" data/su3-level23-span-review.json
 python -B level23_dressings.py --verify data/su3-level23-dressings.json
 ~~~
 
+## Three-colour degree-eleven image through level 30
+
+At the native charges $(5,0,5,1,0)$ and $(6,0,4,1,0)$, respectively, 29 and 30 nonzero determinants give injective Cartan restriction. The nonempty lengths contribute
+
+$$
+12+51+100+55+11=229,\qquad 7+37+69+66+15+1=195.
+$$
+
+The two new Taylor diagrams are $(6,2,1,1,1)$ and $(7,2,1,1)$. For all 34 detected diagrams the two conjugation parities contribute $599149+576766=1175915$ permanent classes at degree eleven. [Native minors](data/su3-degree11-additional-targets.zip) · [Character inversion](data/su3-degree11-extended-census.json)
+
+The image of restriction on classical cohomology is preserved by permutations of the eleven polarized Taylor slots. Its irreducible multiplicities are nonnegative. After subtracting the 34 known diagrams, only $(4,3,2,1,1)$, $(4,3,2,2)$ and $(4,3,3,1)$ occur at level 23. The table gives their three ordinary-weight multiplicities in this order. The last two columns subtract the known image from the verified dressing rank at the indicated charge. [Level-23 minors](data/su3-level23-span.zip) · [Independent rank check](data/su3-level23-span-review.json)
+
+| Charge | Multiplicities | Negative parity lower bound | Positive parity lower bound |
+|---|---|---:|---:|
+| $(1,0,5,3,2)$ | $(1,0,0)$ | 30 | 30 |
+| $(1,0,4,4,2)$ | $(1,1,0)$ | 41 | 45 |
+| $(1,0,4,3,3)$ | $(2,1,1)$ | 80 | 84 |
+
+Summing the ordinary-weight characters through level 30 gives the positive combination
+
+$$
+(1920,768,384)
+=768(1,0,0)+384(1,1,0)+384(2,1,1).
+$$
+
+Thus the three diagrams together supply at least
+
+$$
+768\cdot30+384\cdot41+384\cdot80=69504,\qquad
+768\cdot30+384\cdot45+384\cdot84=72576
+$$
+
+additional independent Cartan images. Every outgoing differential from degree eleven lands in degree at most ten, where restriction is injective. Every incoming boundary restricts to zero. The $69504+72576=142080$ images therefore survive. The 2220 level-23 classes are already included. The lower bounds at degree eleven and in the full registered window become
+
+$$
+1175915+142080=1317995,\qquad
+3459148-2220+(1175915-944867)+142080=3830056.
+$$
+
+Signed permutation characters and horizontal and vertical strip addition give the same coefficients at all 1260 ordinary weights. At levels 23 through 29 the extra lower bounds are $2220$ times $1,6,15,20,15,6,1$. [Level-by-level certificate](data/su3-degree11-image.json) · [Exact positive combinations](degree_eleven_image.py)
+
+~~~sh
+python -B degree_eleven_census.py --repository "$production" --replay \
+    --additional data/su3-degree11-additional-targets.zip --verify data/su3-degree11-extended-census.json
+python -B review_degree_eleven.py --additional data/su3-degree11-additional-targets.zip \
+    data/su3-degree11-extended-census.json
+python -B degree_eleven_image.py --repository "$production" --verify data/su3-degree11-image.json
+~~~
+
 ## Four-colour levels 21 and 22
 
 At charge $(1,0,3,3,3)$, length $Y=7$ and negative conjugation parity, the finite cochain dimension and adjacent boundary ranks give
