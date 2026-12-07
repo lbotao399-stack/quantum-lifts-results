@@ -12,7 +12,8 @@ from zipfile import ZipFile
 
 from flint import fmpz_mat, nmod_mat
 
-from cartan_dressings import Diagonal, PRIME, coefficient_rows, dressing_columns, iter_dressings, native_parents, pivot_indices
+from cartan_dressings import (Diagonal, PRIME, archived_dressings, coefficient_rows, dressing_columns,
+                              native_parents, pivot_indices, translation_upper)
 from low_levels import native, save
 from orbit_level import PERMUTATIONS, dimensions, dominant, rename_weight
 
@@ -83,10 +84,42 @@ def exact_sparse_rank(matrix, exact):
     return rank
 
 
-def compact_span(dressings, diagonal):
+def batched_profile(matrix, residues, block_size=768):
+    """Find the original lexicographic rank minor while discarding dependent columns."""
+    import numpy as np
+    from sparse_minor import compressed_minor
+
+    if block_size < 1:
+        raise ValueError("A column batch must be nonempty")
+
+    def reduce(indices):
+        block = matrix[:, indices].tocsr()
+        for start in range(0, block.nnz, 262144):
+            section = block.data[start:start+262144]
+            section[:] = residues[section]
+        block.eliminate_zeros()
+        occupied = np.flatnonzero(np.diff(block.indptr))
+        offsets = np.append(block.indptr[occupied], np.intc(block.nnz))
+        minor = compressed_minor(len(indices), offsets, block.indices, block.data)
+        return indices[minor["rows"]], occupied[minor["columns"]], minor["determinant"]
+
+    columns = np.arange(matrix.shape[1], dtype=np.intc)
+    if len(columns) > block_size:
+        bases = [reduce(columns[i:i+block_size])[0] for i in range(0, len(columns), block_size)]
+        while len(bases) > 2:
+            joined = [reduce(np.concatenate((bases[i], bases[i+1])))[0]
+                      for i in range(0, len(bases)-1, 2)]
+            if len(bases) % 2:
+                joined.append(bases[-1])
+            bases = joined
+        columns = np.concatenate(bases)
+    basis, rows, determinant = reduce(columns)
+    return basis.tolist(), rows.tolist(), determinant
+
+
+def compact_span(dressings, diagonal, translation_limit=None):
     import numpy as np
     from scipy.sparse import csc_matrix
-    from sparse_minor import compressed_minor
 
     # Permuting the first N-1 colours fixes the last traceless entry. Rows
     # in one monomial orbit differ only by the exterior reordering sign.
@@ -95,7 +128,7 @@ def compact_span(dressings, diagonal):
                     for i in range(len(diagonal.basis)))
     odd_mask = sum(1 << (colours*i) for i in range(len(diagonal.basis)))
 
-    @lru_cache(maxsize=65536)
+    @lru_cache(maxsize=8192)
     def representative(key):
         even, odd = key
         lanes = [((even >> (diagonal.width*j)) & even_mask, (odd >> j) & odd_mask)
@@ -117,38 +150,46 @@ def compact_span(dressings, diagonal):
         return None
     exact = list(coefficients)
     matrix = csc_matrix((np.frombuffer(codes, dtype=np.intc), np.frombuffer(row_ids, dtype=np.intc),
-                         np.frombuffer(offsets, dtype=np.intc)), shape=(len(monomials), len(labels))).tocsr()
+                         np.frombuffer(offsets, dtype=np.intc)), shape=(len(monomials), len(labels)))
     del row_ids, codes, offsets, coefficients
     representative.cache_clear()
     keys = list(monomials)
     random.Random(1795).shuffle(keys)
-    matrix = matrix[[monomials[key] for key in keys]]
+    permutation = np.empty(len(keys), dtype=np.intc)
+    for i, key in enumerate(keys):
+        permutation[monomials[key]] = i
+    for start in range(0, matrix.nnz, 262144):
+        section = matrix.indices[start:start+262144]
+        section[:] = permutation[section]
+    matrix.has_sorted_indices = False
+    del permutation
     del monomials
     residues = np.asarray([c % PRIME for c in exact], dtype=np.intc)
-    mod = matrix.copy()
-    mod.data = residues[mod.data]
-    mod.eliminate_zeros()
-    profile = compressed_minor(len(labels), mod.indptr, mod.indices, mod.data)
-    del mod
-    pivots = profile["columns"]
+    basis, pivots, determinant = batched_profile(matrix, residues)
     keys = [keys[i] for i in pivots]
     if not keys:
         raise ArithmeticError("Nonzero diagonal polynomials lost every coefficient modulo the prime")
-    selected = matrix[pivots]
+    selected = matrix[pivots].tocsr()
     del matrix
     products = sum(len(label) == 8 for label in labels)
-    basis = profile["rows"]
     proper = (len(keys) if all(j < products for j in basis)
               else exact_sparse_rank(selected[:, :products], exact))
-    translations = exact_sparse_rank(selected[:, products:], exact)
+    translated = selected[:, products:]
+    if translation_limit is None:
+        translations = exact_sparse_rank(translated, exact)
+    else:
+        lower = len(batched_profile(translated.tocsc(), residues)[0])
+        if lower > translation_limit:
+            raise ArithmeticError("The translation minor violates the commuting-derivative bound")
+        translations = lower if lower == translation_limit else exact_sparse_rank(translated, exact)
     return dict(dimension=len(keys), products=proper, translations=translations,
                 intersection=proper+translations-len(keys), monomials=keys,
-                basis=[labels[j] for j in basis], determinant=profile["determinant"])
+                basis=[labels[j] for j in basis], determinant=determinant)
 
 
 def column(su, base, n, w, dy, compact=False, checkpoint=None, allow_partial=False):
     diagonal = Diagonal(n, w)
-    parents = native_parents(base,n,w)
+    parents = native_parents(base,n,w,counts_only=compact)
     limit = {p:sum(p*(-1)**y*finite for (y,par),(_,finite) in dy.items() if par==p) for p in (-1,1)}
     remaining = limit.copy()
     rows = []
@@ -161,7 +202,9 @@ def column(su, base, n, w, dy, compact=False, checkpoint=None, allow_partial=Fal
             record = json.loads(path.read_bytes())
         else:
             if compact:
-                record = compact_span(iter_dressings(su, diagonal, parents, w, y, p), diagonal)
+                bound = translation_upper(base, n, w, y, p, parents, diagonal)
+                record = compact_span(archived_dressings(su, diagonal, base, n, parents, w, y, p),
+                                      diagonal, bound)
             else:
                 columns, labels, products = dressing_columns(su, diagonal, parents, w, y, p)
                 record = span(columns, labels, products, remaining[p])

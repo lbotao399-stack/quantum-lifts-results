@@ -1496,3 +1496,55 @@ python -B level25_cohomology.py --repository "$production" --verify data/su3-lev
 python -B degree_twelve_exact_charges.py --repository "$production" --source "$scratch/su3-bmn.json" \
   --verify data/su3-degree12-exact-charges.json
 ~~~
+
+## Proper products and translations at Taylor degrees nine and ten
+
+At fixed Taylor degree and letter length, distribute the labelled slots between two nonconstant factors. This makes the proper-product image a rational permutation submodule. Projecting each dotted species symmetrically and each theta species antisymmetrically recovers its ordinary weight spaces. The reviewed weight ranks therefore determine the multiplicity of every Taylor diagram by an integer linear system. At three colours the character determinants are $-1,-1$ at degrees nine and ten. At four colours the degree-nine determinant is $-1$. Reversing the order of the charges and using strip tableaux gives independent determinants $-1,-1,+1$, respectively. Reconstruction agrees at every measured weight. [Character reconstruction](taylor_dressing_characters.py) · [Independent inversion and native actions](review_taylor_dressings.py)
+
+| Colours | Taylor degree | Charges | Permanent | Proper products | Translations | Intersection | Quotient by both |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 3 | 9 | 715 | 187798 | 187122 | 93127 | 92451 | 0 |
+| 4 | 9 | 715 | 342415 | 341083 | 155778 | 154446 | 0 |
+| 3 | 10 | 1001 | 634054 | 633210 | 321506 | 320726 | 64 |
+
+At degree nine the only summands outside proper products are the length-two hook $(8,1)$ and the length-three hook $(7,1,1)$, together with the length-four hook $(6,1,1,1)$ at four colours. At three-colour degree ten they are $(9,1)$ at length two, $(8,1,1)$ at length three, and $(5,5)$ at length seven. Each occurs once. On the one-direction current-algebra face, each surviving hook has a single-graviton trace coefficient outside products. Its nonzero projection generates the corresponding irreducible quotient. For a coefficient of $\operatorname{Tr}(d\Psi)^Y$ at degree $q$ and length $Y$, the outer Taylor degree is $q-Y$. At most three outer slots are odd. In every listed hook $q-Y-3>0$, so each coefficient is a dotted translation of a graviton coefficient. Polarization preserves the span of these trace coefficients. All nonzero proper factors have Taylor degree at most eight and lift to stable rank. The previously separated rectangle lies outside the joint stable, product and translation images. Thus its 64 components exhaust degree-ten fortuity. [Current-algebra traces](#one-dotted-direction-at-every-derivative-order) · [Lower-degree stable image](data/su3-schur8.json) · [Rectangle and its translation test](#the-primitive-three-colour-class-at-level-24)
+
+For the translation ranks, let $z$ denote one dotted coordinate. On the native coefficient $[z^i]\Psi$, translation sends it to $(i+1)[z^{i+1}]\Psi$. The infinitesimal change of coordinate $z\mapsto z+\epsilon z^2$ sends the coefficient to $(i-1)[z^{i-1}]\Psi$ at first order, with zero for $i=0,1$. This change fixes the origin and preserves $Q_0\Psi=\Psi^2$, every finite-colour identity and letter length. Translation on invariant traces commutes with $Q_0$. The commutator of the lowering and raising **actions on coefficients**, in that order, multiplies a homogeneous polynomial of dotted degree $i$ by $2i$. The lowering action commutes with translation in the other direction.
+
+Pass to cohomology modulo the image of the other translation. If a class of positive dotted degree $i$ is killed by raising, applying raising to its $r$-fold lowering gives $-r(2i-r+1)$ times its $(r-1)$-fold lowering. The $(i+1)$-fold lowering is zero by degree. The coefficients are nonzero for $1\le r\le i+1$, so descending induction gives zero for the original class. Hence when one final dotted degree is at least two, an equality of the two translated classes forces the first parent to be a translation in the other direction. Individual translations are injective on the Cartan-detected parents here. Indeed, in a nonconstant diagonal polynomial a variable of maximal jet order produces its distinct raised variable with coefficient a nonzero multiple of the corresponding even or exterior partial derivative.
+
+Consequently at dotted degree $(a,b)$ the joint translation rank equals the two single-parent dimensions minus the common-parent dimension at $(a-1,b-1)$, separately at each length and fixed theta weight. A negative parent degree contributes zero. For $(1,1)$ we use the independently evaluated native minors. The resulting translation and intersection ranks agree in 6230 and 7931 measured charge/length blocks at three colours and 4150 at four colours. The independent native check also passes 802 lowering–differential identities, 1604 commutators and 802 invariant-trace translation identities. [Three-colour ranks](data/su3-dressing-characters.json) · [Four-colour ranks](data/su4-dressing-characters.json) · [Three-colour review](data/su3-dressing-characters-review.json) · [Four-colour review](data/su4-dressing-characters-review.json)
+
+~~~sh
+for n in 3 4; do
+  python -B taylor_dressing_characters.py --repository "$production" --colours "$n" \
+    --verify "data/su$n-dressing-characters.json"
+  python -B review_taylor_dressings.py --repository "$production" --packet "data/su$n-dressing-characters.json" \
+    --verify "data/su$n-dressing-characters-review.json"
+done
+~~~
+
+## Complete three-colour level-25 dressing quotient
+
+At three dotted slots the balanced weight $(2,1,3,3,2)$ has proper-product ranks $6,85,1139,2916,3124,1422,278,16$ at lengths four through eleven. Their sum is $8986$ and exhausts both parity indices. Every one of the twenty possible dotted-spin and flavour irreducibles contains this balanced weight, with multiplicity one, two or three. The quotient by products is a rotation submodule quotient. Its vanishing at the balanced weight therefore implies its vanishing at all 180 ordinary weights. Independently evaluating the basis of every dominant weight reproduces all 116 signed determinants, with total minor order 41344. [Native product and translation coefficients](data/su3-level25-three-dot-span.zip) · [Independent determinants and character proof](level25_complete.py)
+
+For the largest matrices, retain a column basis in each consecutive batch and merge adjacent bases. Every discarded column is a combination of earlier columns in its batch. Induction gives the original lexicographically first column basis, and restriction to that basis preserves every row dependence. The independently computed determinants consequently use the original monomial order. At the balanced weight the length-eight determinant is $978650$ modulo $1000003$. The translation rank there is $724+369-81=1012$.
+
+| Dotted slots | Charges | Permanent | Proper products | Translations | Intersection | Joint quotient |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 156 | 90024 | 90024 | 13458 | 13458 | 0 |
+| 3 | 180 | 336840 | 336840 | 132564 | 132564 | 0 |
+| 5 | 126 | 131208 | 131166 | 78924 | 78888 | 6 |
+| 7 | 48 | 4080 | 3888 | 3126 | 2934 | 0 |
+| **All** | **510** | **562152** | **561918** | **228072** | **227844** | **6** |
+
+The image from stable rank has dimension $562146$. The six remaining classes are exactly the level-25 weights of the seven-letter rectangle $(5,5)$. [Complete charge, length and determinant receipt](data/su3-level25-complete.json)
+
+~~~sh
+python -B cartan_level_span.py --repository "$production" --colours 3 --level 25 \
+  --dotted-degree 3 --allow-partial --compact --base "$scratch/su3-parent22.zip" \
+  --scratch "$scratch/su3-level25" --out "$scratch/su3-level25-three-dot-span.zip"
+cmp "$scratch/su3-level25-three-dot-span.zip" data/su3-level25-three-dot-span.zip
+python -B level25_complete.py --repository "$production" --base "$scratch/su3-parent22.zip" \
+  --packet data/su3-level25-three-dot-span.zip --all-minors --verify data/su3-level25-complete.json
+~~~

@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+At $SU(3)$ level 25, proper products span $561918$ classes, translations span $228072$, and their intersection has dimension $227844$. The quotient has dimension $562152-561918-228072+227844=6$. Its six weights belong to the seven-letter Taylor diagram $(5,5)$. [All 510 charges and the 116 independently evaluated product determinants](algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-25-dressing-quotient)
+
 All 510 $SU(3)$ level-25 charges give $277776+284376=562152$ formal permanent classes. This brings the cumulative dimension through level 25 to $1435110$. At level 26, 516 of 615 charges now have exact dimensions totaling $600750$. [Charge table, adjacent maps and independent rank checks](algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-25-cohomology)
 
 At $SU(3)$ level 25, the 174 charges with five or seven dotted slots contain 135288 permanent classes. Proper products and translations span $135054+82050-81822=135282$. The six remaining classes are the level-25 components of the seven-letter $(5,5)$ primitive. [Exact quotient and determinants](algorithms/su_full_jet_census_20261206/README.md#five-and-seven-dotted-slots-at-three-colour-level-25)

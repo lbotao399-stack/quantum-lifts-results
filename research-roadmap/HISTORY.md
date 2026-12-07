@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Complete three-colour level-25 dressing quotient
+
+All $336840$ three-dot classes at level 25 are proper products, and $132564$ are translations. Across all 510 charges the dimension outside products and translations is $562152-(561918+228072-227844)=6$. The stable image has dimension $562146$. [Level-25 determinants and receipts](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-25-dressing-quotient) · [Product and translation characters at Taylor degrees nine and ten](../algorithms/su_full_jet_census_20261206/README.md#proper-products-and-translations-at-taylor-degrees-nine-and-ten)
+
 ## 2026-12-07 — Exact three-colour level-25 cohomology
 
 All 510 charges at level 25 give 562152 formal permanent classes, including exactly 90024 proper products in the one-dot sector. Independent ranks at two primes saturate the signed-character bounds in all nine required four-column non-hook diagrams. They also settle 99 degree-twelve charges at level 26. Together with the other degrees, 516 level-26 charges contribute exactly 600750 classes. [Finite ranks, source pins and 409 length-resolved degree-twelve charges](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-25-cohomology)

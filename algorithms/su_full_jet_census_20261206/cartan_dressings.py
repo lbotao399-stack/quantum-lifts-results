@@ -83,7 +83,17 @@ class Diagonal:
         return {k:v for k,v in result.items() if v}
 
 
-def native_parents(base,n,w):
+def integral_classes(record):
+    result = classes(record)
+    for vectors in result.values():
+        for vector in vectors:
+            denominator = lcm(*(int(c.q) for c in vector.values()))
+            for word in vector:
+                vector[word] = int(vector[word]*denominator)
+    return result
+
+
+def native_parents(base,n,w,counts_only=False):
     result = {}
     missing = []
     with ZipFile(base) as z:
@@ -96,12 +106,11 @@ def native_parents(base,n,w):
                 record = json.loads(z.read(name(n,lower)))
                 if tuple(record['weight']) != lower or any(s['fortuitous_quotient'] for row in record['rows'] for s in row['sectors']):
                     raise ValueError('A lower charge is inconsistent or lacks a stable lift')
-                result[lower] = classes(record)
-                for vectors in result[lower].values():
-                    for vector in vectors:
-                        denominator = lcm(*(int(c.q) for c in vector.values()))
-                        for word in vector:
-                            vector[word] = int(vector[word]*denominator)
+                if counts_only:
+                    result[lower] = {(row["length"], s["parity"]): range(s["cohomology"])
+                                     for row in record["rows"] for s in row["sectors"] if s["cohomology"]}
+                else:
+                    result[lower] = integral_classes(record)
     for lower in missing:
         other = tuple(i-j for i,j in zip(w,lower,strict=True))
         if other in ((1,0,0,0,0),(0,1,0,0,0)) or other not in result or result[other]:
@@ -122,31 +131,97 @@ def weight_dims(source,n,w):
                         for j in (2,4)) for i,(y,p) in enumerate(certificate['coordinates'])}
 
 
-def iter_dressings(su, cartan, parents, w, y, p):
+def iter_dressings(su, cartan, parents, w, y, p, read_sector=None):
+    archived = read_sector is not None
+    if read_sector is None:
+        def read_sector(charge, length, parity):
+            return parents[charge][length, parity]
     @lru_cache(maxsize=None)
     def parent_diagonal(charge, length, parity, index):
-        return cartan.expression(parents[charge][length,parity][index])
+        return cartan.expression(read_sector(charge, length, parity)[index])
     for lower,left in parents.items():
         upper = tuple(a-b for a,b in zip(w,lower,strict=True))
         if lower>upper:
             continue
         for (length,parity), reps in left.items():
             other = y-length, p*parity
+            count = len(parents[upper].get(other,()))
+            if not count:
+                continue
             for i in range(len(reps)):
-                for j in range(len(parents[upper].get(other,()))):
+                value_left = cartan.expression(read_sector(lower, length, parity)[i])
+                for j in range(count):
                     if lower==upper and (length,parity,i)>(*other,j):
                         continue
-                    value = multiply(parent_diagonal(lower,length,parity,i), parent_diagonal(upper,*other,j))
+                    value = multiply(value_left, parent_diagonal(upper,*other,j))
                     if value:
                         yield [lower,length,parity,i,upper,*other,j], value
+            # A charge, length and parity have only one complementary sector.
+            parent_diagonal.cache_clear()
+        if archived:
+            cartan.word.cache_clear()
+            cartan.trace.cache_clear()
     for direction in (0,1):
         if w[direction]:
             parent = list(w)
             parent[direction] -= 1
-            for i, vector in enumerate(parents[tuple(parent)].get((y,p),())):
+            if (y,p) not in parents[tuple(parent)]:
+                continue
+            for i, vector in enumerate(read_sector(tuple(parent), y, p)):
                 value = cartan.expression(derivative(su,vector,direction))
                 if value:
                     yield [direction,i], value
+
+
+def archived_dressings(su, cartan, base, n, counts, w, y, p):
+    with ZipFile(base) as archive:
+        @lru_cache(maxsize=2)
+        def vectors(charge, length, parity):
+            record = json.loads(archive.read(name(n, charge)))
+            row, = (row for row in record["rows"] if row["length"] == length)
+            sector, = (s for s in row["sectors"] if s["parity"] == parity)
+            selected = dict(length=length, words=row["words"], sectors=[sector])
+            return integral_classes(dict(rows=[selected]))[length, parity]
+        try:
+            yield from iter_dressings(su, cartan, counts, w, y, p, vectors)
+        finally:
+            vectors.cache_clear()
+            cartan.word.cache_clear()
+            cartan.trace.cache_clear()
+
+
+def translation_upper(base, n, w, y, p, parents, diagonal):
+    """Count translation columns and subtract independent commuting-derivative relations."""
+    sizes = []
+    for direction in (0, 1):
+        if w[direction]:
+            pred = list(w)
+            pred[direction] -= 1
+            sizes.append(len(parents[tuple(pred)].get((y,p), ())))
+    if len(sizes) != 2 or not min(sizes) or y == 0:
+        return sum(sizes)
+    common = (w[0]-1, w[1]-1, *w[2:])
+    count = len(parents.get(common, {}).get((y,p), ()))
+    if not count:
+        return sum(sizes)
+
+    from sparse_minor import minor
+    with ZipFile(base) as archive:
+        record = json.loads(archive.read(name(n, common)))
+    row, = (row for row in record["rows"] if row["length"] == y)
+    sector, = (s for s in row["sectors"] if s["parity"] == p)
+    vectors = integral_classes(dict(rows=[dict(length=y, words=row["words"], sectors=[sector])]))[y,p]
+    if len(vectors) != count:
+        raise ValueError("The common translation parent has a different basis")
+    positions, columns = {}, []
+    for vector in vectors:
+        poly = diagonal.expression(vector)
+        columns.append({positions.setdefault(key, len(positions)): value % PRIME
+                        for key, value in poly.items() if value % PRIME})
+    independent = len(minor(len(positions), columns)["columns"])
+    diagonal.word.cache_clear()
+    diagonal.trace.cache_clear()
+    return sum(sizes) - independent
 
 
 def dressing_columns(su, cartan, parents, w, y, p):
