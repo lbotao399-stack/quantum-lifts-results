@@ -1139,3 +1139,24 @@ python -B nine_letter_rank_maps.py --repository "$production" --verify data/nine
 python -B nine_letter_rank_maps.py --repository "$production" --independent --verify data/nine-letter-rank-review.json
 python -B nine_letter_classification.py --verify data/nine-letter-classification.json
 ~~~
+
+## Perturbative survival of all 64 four-colour components
+
+The nine-letter primitive at pure dotted weight $(6,6,0,0,0)$ generates the classical covariant Taylor diagram $(6,6)$. Cartan restriction commutes with the linear Taylor action. Its kernel on this irreducible copy is zero because the pure dotted vector has a nonzero diagonal coefficient. The stable image, proper products and the image of all one-slot translations are also Taylor invariant. At the pure dotted weight only dotted translations can contribute. The same coefficient annihilates their sum with stable classes and products. Hence the copy also injects into the primitive quotient. [Rational detector and lower charges](data/su4-pure-rational-cycle-review.json)
+
+The six odd lowering operators each replace one of the two dotted directions by one of the three flavour directions. They anticommute and square to zero. The pure dotted highest weight has zero flavour and is a dotted rotation singlet. The lowering monomials therefore span the copy, by commuting even rotations and raising operators to the right. Their 64 weights, counted with multiplicity, give the full character by independent signed tableaux and permutation traces. At physical levels 30 through 36 the multiplicities are $1,6,15,20,15,6,1$.
+
+Write $Q_0$ for the classical differential and $Q_1$ for the first perturbative term. For each classical lowering operator $\bar P_0$, its two-input correction $\bar P_1$ satisfies the following equation on invariant traces.
+
+$$
+\{Q_1,\bar P_0\}=-\{Q_0,\bar P_1\}.
+$$
+
+The four-colour calculation substitutes the pinned rational correction into $764799$ component equations on single letters and all $15^2=225$ ordered pairs of colour coordinates. It uses off-diagonal matrix units, adjacent traceless diagonal differences and the inverse trace metric. The gauge rotation at the right of the native identity kills invariant polynomials. The remaining operator has differential order at most two. Of twelve Taylor slots on nine nonempty letters, at most $12-(9-2)=5$ lie on two inputs. The replay covers all such pairs. Signed permutations of dotted and flavour directions transport the checked shear to all six. The induced $d_1$ thus anticommutes with every lowering operator on this copy. Its value on the pure dotted vector vanishes because there is no flavour degree to remove. Consequently $d_1$ vanishes on all 64 components. [Native four-colour Ward replay](data/four-colour-five-slot-ward.json)
+
+Order $r$ subtracts $r$ from each flavour degree and adds $r$ to each dotted degree. Each flavour can occur at most twice in the two-row diagram. The only order-two source has charge $(3,3,2,2,2)$ and length nine. Its target is $(5,5,0,0,0)$ at length eight. All 42 degree-ten diagrams inject into the Cartan at four colours. The pagewise Cartan theorem kills the restriction of every differential, so this $d_2$ vanishes as well. No higher outgoing order is admissible. Every incoming image has zero restriction and every nonzero vector in the copy has nonzero restriction. Thus all 64 classes survive to the final formal perturbative page. [Degree-ten Cartan certificate](data/su4-degree10-census.json) · [Order and weight enumeration](data/nine-letter-survival.json) · [Pagewise theorem](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/perturbative_cartan_targets.md)
+
+~~~sh
+python -B four_colour_reverse_ward.py --repository "$production" --verify data/four-colour-five-slot-ward.json
+python -B nine_letter_survival.py --repository "$production" --verify data/nine-letter-survival.json
+~~~

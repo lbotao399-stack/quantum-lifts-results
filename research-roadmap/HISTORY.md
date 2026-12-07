@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — All 64 components of the nine-letter rectangle survive
+
+The first differential commutes with the Taylor action with the graded sign. Its corrected lowering identity passes $764799$ rational equations on four-colour generators and ordered pairs through five slots. At second order only the target $(5,5,0,0,0)$ at length eight is allowed, and its Cartan kernel vanishes. The 64 classes at levels 30 through 36 survive every formal perturbative order. [Calculation and replay](../algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-of-all-64-four-colour-components)
+
 ## 2026-12-07 — Complete rank classification of the nine-letter rectangle
 
 At negative parity and length nine the $(6,6)$ Taylor diagram has primitive multiplicity one at four colours and zero at every other unitary colour number $N\geq2$. Independent determinants certify all ten finite adjacent ranks. At seven colours the three cochain dimensions equal the stable dimensions. All three frozen predictions hold. [Registration, proof and replays](../algorithms/su_full_jet_census_20261206/README.md#the-nine-letter-rectangle-at-every-colour)
