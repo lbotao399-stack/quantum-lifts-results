@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+Six product calculations at Taylor degrees thirteen and fourteen give $4127$ independent diagonal trace products. Stable, proper-product and dotted-translation ranks now cover all $5938$ three-colour and $4141$ four-colour positive charges with known classical dimensions. [Trace determinants and quotient ranks](algorithms/su_full_jet_census_20261206/README.md#proper-products-at-taylor-degrees-thirteen-and-fourteen)
+
 The eleven new Taylor multiplicities fix the classical and final formal dimensions on 225 further three-colour charges and 39 four-colour charges. The new dimensions sum to $181188+57432=238620$. [Native ranks and character checks](algorithms/su_full_jet_census_20261206/README.md#eleven-further-taylor-multiplicities)
 
 Six second differentials have rank zero by Cartan restriction. This settles all 21 previously ambiguous final dimensions among the 5714 classically resolved three-colour charges and raises the full-window permanent lower bound to $15311182$. [Target rotations and independent replay](algorithms/su_full_jet_census_20261206/README.md#six-vanishing-second-differentials)

@@ -15,7 +15,7 @@ def contained(part, whole):
     return len(part) <= len(whole) and all(x <= y for x, y in zip(part, whole))
 
 
-def calculate(data, n, source, charges, faces=None):
+def calculate(data, n, source, charges, faces=None, previous_charges=()):
     pins = {}
 
     def packet(path):
@@ -41,6 +41,16 @@ def calculate(data, n, source, charges, faces=None):
     proper = {tuple(s): k for s,k in products["diagram_codimensions"]}
     graviton_faces = set()
     ordinary = {tuple(w): h for w,h,_ in dimensions["exact_ordinary_charges"]}
+    charge_reviews = {(pins[charges.name], pins[charges.stem+"-review.json"])}
+    for path in previous_charges:
+        if path.name in pins:
+            raise ValueError("Duplicate charge table")
+        previous = reviewed(path)
+        if (previous["colours"] != n or previous["cutoff"] != cutoff
+                or previous["derivative_free_blob"] != SOURCE_BLOBS[n]
+                or any(ordinary.get(tuple(w)) != h for w,h,_ in previous["exact_ordinary_charges"])):
+            raise ValueError("An earlier charge table is not included in this classical census")
+        charge_reviews.add((pins[path.name], pins[path.stem+"-review.json"]))
     face_paths = [faces] if isinstance(faces, Path) else (faces or [])
     for path in face_paths:
         if path.name in pins:
@@ -48,8 +58,8 @@ def calculate(data, n, source, charges, faces=None):
         measured = reviewed(path)
         receipt = read(path.with_name(path.stem+"-review.json"))
         if (measured["colours"] != n or measured["derivative_free_blob"] != SOURCE_BLOBS[n]
-                or receipt["colours"] != n or receipt["charges_sha256"] != pins[charges.name]
-                or receipt["charge_review_sha256"] != pins[charges.stem+"-review.json"]):
+                or receipt["colours"] != n
+                or (receipt["charges_sha256"],receipt["charge_review_sha256"]) not in charge_reviews):
             raise ValueError("The product-face review uses a different native charge calculation")
         for face, check in zip(measured["faces"],receipt["faces"],strict=True):
             w = tuple(face["weight"])
@@ -169,13 +179,15 @@ if __name__ == "__main__":
     p.add_argument("--colours",type=int,choices=(3,4),required=True)
     p.add_argument("--data",type=Path,default=Path(__file__).resolve().parent/"data")
     p.add_argument("--faces",type=Path,action="append",help="Include a reviewed graviton-product packet (repeatable)")
+    p.add_argument("--previous-charges",type=Path,action="append",default=[],
+                   help="Earlier reviewed charge table used for a supplied product packet (repeatable)")
     for name in ("source","charges"):
         p.add_argument("--"+name,type=Path,required=True)
     mode=p.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out",type=Path)
     mode.add_argument("--verify",type=Path)
     a=p.parse_args()
-    result=calculate(a.data,a.colours,a.source,a.charges,a.faces)
+    result=calculate(a.data,a.colours,a.source,a.charges,a.faces,a.previous_charges)
     raw=(json.dumps(result,separators=(",",":"))+"\n").encode()
     if a.out:
         a.out.write_bytes(raw)

@@ -2316,3 +2316,41 @@ for n in 3 4; do
   python -B review_exact_window_charges.py --repository "$production" --source "$source" --census "$census" --packet "$charges.json" --extension "$lengths.json" --cartan "$cartan" --verify "$charges-review.json"
 done
 ~~~
+
+## Proper products at Taylor degrees thirteen and fourteen
+
+Each row gives the ranks of the proper products on one ordinary charge, in order of increasing letter length. The columns are explicit products of closed trace factors. Evaluation on traceless diagonal fields gives a nonzero determinant at each of the primes $1000003$ and $1000033$. At every length its rank equals the classical cohomology dimension.
+
+| Colours | Dotted-first weight | Lengths | Ranks | Total |
+|---:|---|---|---|---:|
+| 3 | (2,0,9,3,0) | 9–14 | 3, 49, 130, 146, 63, 7 | 398 |
+| 3 | (2,0,6,5,0) | 8–13 | 10, 70, 168, 166, 68, 7 | 489 |
+| 3 | (4,0,8,1,0) | 8–12 | 35, 114, 142, 54, 5 | 350 |
+| 3 | (1,0,8,2,2) | 8–13 | 20, 140, 320, 304, 144, 27 | 955 |
+| 3 | (1,0,9,2,2) | 9–14 | 29, 187, 364, 349, 162, 30 | 1121 |
+| 4 | (2,0,9,2,0) | 9–13 | 30, 191, 331, 222, 40 | 814 |
+
+The six ranks sum to $3313+814=4127$. At three colours the stable image accounts for $4108177$ of $4108506$ dimensions at positive charge. Of the remaining $329$, proper products add zero dimensions modulo the stable image, and dotted translations account for $84$, leaving $245$. All $3020893$ four-colour dimensions in the classified positive charges lie in the stable image. The ranks of stable classes and proper products are now known on all $5938$ and $4141$ classically resolved positive charges, including respectively $23$ and $21$ zero-dimensional charges. [Three-colour product determinants](data/su3-degree-13-14-products-review.json) · [Four-colour product determinants](data/su4-degree-13-products-review.json) · [Three-colour joint quotient](data/su3-further-rotation-descendants-review.json) · [Four-colour joint quotient](data/su4-further-rotation-descendants-review.json)
+
+The charge tables in the following replay include every dimension used by the earlier determinant packets. Each earlier review is matched to both the charge file and its independent receipt.
+
+~~~sh
+for n in 3 4; do
+  case "$n" in
+    3) j=26; degree=13-14 ;;
+    4) j=24; degree=13 ;;
+  esac
+  name=data/su$n
+  faces="$name-degree-$degree-products"
+  charges="$name-further-rotations-charges.json"
+  window="$name-further-rotation-stable-products"
+  joint="$name-further-rotation-descendants"
+  source="$scratch/su$n-bmn.json"
+  python -B review_evaluated_product_faces.py --repository "$production" --source "$source" --charges "$charges" --packet "$faces.json" --verify "$faces-review.json"
+  set -- --source "$source" --charges "$charges" --previous-charges "$name-level$j-formal-charges.json" --previous-charges "$name-next-rotation-charges.json" --faces "$name-evaluated-products.json" --faces "$name-level$j-balanced-products.json" --faces "$name-higher-graviton-faces.json" --faces "$faces.json"
+  python -B stable_colour_window.py --colours "$n" "$@" --verify "$window.json"
+  python -B review_stable_colour_window.py --repository "$production" "$@" --packet "$window.json" --verify "$window-review.json"
+  python -B stable_product_descendants.py --window "$window.json" --verify "$joint.json"
+  python -B review_stable_product_descendants.py --repository "$production" --window "$window.json" --packet "$joint.json" --verify "$joint-review.json"
+done
+~~~

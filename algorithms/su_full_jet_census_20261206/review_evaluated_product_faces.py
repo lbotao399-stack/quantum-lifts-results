@@ -179,6 +179,18 @@ def check(repository,data,charges,packet,source=None):
         raise ValueError("Unexpected native cohomology or determinant input")
     expected = set(classical["input_sha256"]) - {f"su{n}-cochains.csv.gz", f"su{n}-taylor-page-indices.json",
                                                   f"su{n}-rotation-page-indices.json"}
+    if "cartan_exclusions" in classical:
+        name = classical["cartan_exclusions"]["certificate"]
+        if Path(name).name != name or Path(name).suffix != ".json":
+            raise ValueError("Invalid Cartan certificate name")
+        cartan = data/name
+        review = cartan.with_stem(cartan.stem+"-review")
+        if (classical["input_sha256"].get(name) != digest(cartan)
+                or classical["input_sha256"].get(review.name) != digest(review)
+                or read(review)["packet_sha256"] != digest(cartan)):
+            raise ValueError("The final-page certificate differs from the reviewed charge calculation")
+        # Cartan exclusions determine page survival. The classical length bounds predate them.
+        expected.difference_update((name,review.name))
     if set(result["input_sha256"]) != expected:
         raise ValueError("The determinant packet omits or changes a length input")
     for name,value in result["input_sha256"].items():

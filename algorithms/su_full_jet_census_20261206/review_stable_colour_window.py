@@ -47,7 +47,7 @@ def single_trace_check(repository, characters):
     return tests
 
 
-def check(repository,data,source,charges,packet,faces=None):
+def check(repository,data,source,charges,packet,faces=None,previous_charges=()):
     item = read(packet)
     n, end = item["colours"],item["cutoff"]
     if (n not in CUTOFFS or end != CUTOFFS[n] or item["derivative_free_blob"] != SOURCE_BLOBS[n]
@@ -56,7 +56,7 @@ def check(repository,data,source,charges,packet,faces=None):
         raise ValueError("Wrong scope or output columns")
     fixed = {charges.name:charges, charges.stem+"-review.json":charges.with_name(charges.stem+"-review.json")}
     face_paths = [faces] if isinstance(faces, Path) else (faces or [])
-    for path in face_paths:
+    for path in [*previous_charges,*face_paths]:
         if path.name in fixed:
             raise ValueError("Duplicate product certificate name")
         fixed[path.name]=path
@@ -78,11 +78,20 @@ def check(repository,data,source,charges,packet,faces=None):
     from exact_dims import partitions, character
     saturated=set()
     classical_faces={tuple(w):h for w,h,_ in read(charges)["exact_ordinary_charges"]}
+    accepted = {(digest(charges),digest(fixed[charges.stem+"-review.json"]))}
+    for path in previous_charges:
+        old = read(path)
+        review_path = fixed[path.stem+"-review.json"]
+        previous = {(tuple(w),h) for w,h,_ in old["exact_ordinary_charges"]}
+        if ((old["colours"],old["cutoff"],old["derivative_free_blob"]) != (n,end,SOURCE_BLOBS[n])
+                or read(review_path)["packet_sha256"] != digest(path)
+                or not previous <= classical_faces.items()):
+            raise ArithmeticError("An earlier reviewed dimension differs on the enlarged charge table")
+        accepted.add((digest(path),digest(review_path)))
     for path in face_paths:
         reviewed=read(fixed[path.stem+"-review.json"])
         if (reviewed["packet_sha256"]!=digest(path) or reviewed["colours"]!=n
-                or reviewed["charges_sha256"]!=digest(charges)
-                or reviewed["charge_review_sha256"]!=digest(fixed[charges.stem+"-review.json"])):
+                or (reviewed["charges_sha256"],reviewed["charge_review_sha256"]) not in accepted):
             raise ValueError("The stable product witness has a different review")
         for row in reviewed["faces"]:
             w=tuple(row["weight"])
@@ -196,11 +205,12 @@ if __name__=="__main__":
         p.add_argument("--"+name,type=Path,required=True)
     p.add_argument("--data",type=Path,default=Path(__file__).resolve().parent/"data")
     p.add_argument("--faces",type=Path,action="append")
+    p.add_argument("--previous-charges",type=Path,action="append",default=[])
     out=p.add_mutually_exclusive_group(required=True)
     out.add_argument("--out",type=Path)
     out.add_argument("--verify",type=Path)
     a=p.parse_args()
-    result=check(a.repository.resolve(),a.data,a.source,a.charges,a.packet,a.faces)
+    result=check(a.repository.resolve(),a.data,a.source,a.charges,a.packet,a.faces,a.previous_charges)
     raw=(json.dumps(result,indent=2)+"\n").encode()
     if a.out:
         a.out.write_bytes(raw)

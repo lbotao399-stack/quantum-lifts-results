@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Proper products at Taylor degrees thirteen and fourteen
+
+Independent evaluations of 34 determinants give ranks $398,489,350,955,1121$ at three colours and $814$ at four colours. Together with earlier determinants they extend the joint quotient calculation by $447+111=558$ positive charges. [Full charge tables](../algorithms/su_full_jet_census_20261206/README.md#proper-products-at-taylor-degrees-thirteen-and-fourteen)
+
 ## Eleven further Taylor multiplicities
 
 Across the two unitary windows, 145 adjacent differential ranks give 264 additional exact ordinary charges. The final dimensions on the resolved charges are $4108507$ for $SU(3)$ and $3020894$ for $SU(4)$. [Length and charge certificates](../algorithms/su_full_jet_census_20261206/README.md#eleven-further-taylor-multiplicities)
