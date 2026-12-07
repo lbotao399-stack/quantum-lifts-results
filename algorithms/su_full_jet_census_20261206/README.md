@@ -600,3 +600,31 @@ cmp "$scratch/su3-span.json" data/su3-level21-span-review.json
 python -B degree_ten_census.py --repository "$production" --colours 3 --replay \
     --verify data/su3-degree10-census.json
 ~~~
+
+## Three-colour level 22 and the degree-eleven Cartan image
+
+At charge $(4,4,1,1,0)$, length seven and negative conjugation parity, the incoming and outgoing ranks leave $7715-4898-2772=45$ classes. Adjoining the Cartan coefficients raises the outgoing minor to order $2817$, with determinant $508537$ modulo $1000003$. The kernel bound is $7715-4898-2817=0$. Across all lengths and parities the 29 determinants give 401 classes and zero kernel. The two remaining degree-ten diagrams $(5,3,2)$ and $(4,4,2)$ each occur once at this charge. Thus restriction is injective in all 42 diagrams and all 1001 ordinary charges. The parity sums give $306156+327898=634054$ permanent classes. [Minors](data/su3-degree10-targets.zip) · [Character calculation](data/su3-degree10-census.json)
+
+At physical level 22 the 282 charges with dotted degree greater than zero have Taylor degree at most ten. The other 78 charges are derivative-free. Their independently calculated dimensions give
+
+$$
+121113+6729=127842,\qquad 189897+127842=317739
+$$
+
+permanent classes at level 22 and cumulatively through that level. At levels 23 and 24 every outgoing differential from a source with a dotted degree has target degree at most ten. Every derivative-free source at those levels has a closed completion. All differentials through physical level 24 therefore vanish. The charge inventory also gives zero second differential through level 26 and zero third differential through level 28. [Derivative-free sources](data/su3-bmn-sources.json) · [Order-by-order counts](data/su3-degree10-census.json)
+
+At the degree-eleven charge $(0,0,4,4,3)$, length seven and negative conjugation parity, $1150-267-844=39$ classes remain. The joint determinant is $852853$ modulo $1000003$ and $1150-267-883=0$. The 30 determinants at this charge detect all 302 classes. Its Taylor character contains all 16 partitions of eleven with first row at most three. The one-direction Cartan minors detect the six additional hooks occurring in the registered charges. A boundary has zero Cartan image on its page. Every outgoing target has degree at most ten, where the restriction is injective. Each class in these 22 diagrams is therefore permanent. [Native certificate](data/su3-degree11-targets.zip) · [Current-algebra minors](data/one-direction-review.json)
+
+Inverting 56 ordinary characters gives $188755+188444=377199$ independent classes in these diagrams. The derivative-free Taylor calculation and the hook calculation independently give $221914+155285=377199$. The earlier degree-eleven lower bound counted $126654+(5738-4766)+2880+155285=285791$. Replacing that degree alone in the full window gives
+
+$$
+2784028+(634054-620230)+(377199-285791)=2889260 .
+$$
+
+The independent character check takes ordinary charges in reverse order and solves directly for each physical-level total, using the two parity-refined cochain indices. [Degree-eleven certificate](data/su3-degree11-census.json) · [Independent character calculation](review_degree_eleven.py)
+
+~~~sh
+python -B degree_eleven_census.py --repository "$production" --replay \
+    --verify data/su3-degree11-census.json
+python -B review_degree_eleven.py data/su3-degree11-census.json
+~~~

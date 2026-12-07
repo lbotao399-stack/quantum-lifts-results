@@ -2,7 +2,7 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
-The complete full-jet census gives $189897$ permanent classes through physical level 21 at $SU(3)$ and $219126$ through level 20 at $SU(4)$. Every fourth differential vanishes through the registered endpoints 30 and 28. [Level 21 and the last fourth-order target](algorithms/su_full_jet_census_20261206/README.md#three-colour-level-21-and-the-last-fourth-order-target) [Cohomology, products and translations](algorithms/su_full_jet_census_20261206/README.md#complete-unitary-census-through-physical-level-20)
+The $SU(3)$ full-jet calculation gives $317739$ permanent classes through physical level 22, including $127842$ at level 22. At $SU(4)$ there are $219126$ through level 20. Every fourth differential vanishes through the respective registered endpoints 30 and 28. [Level 22 and the degree-eleven calculation](algorithms/su_full_jet_census_20261206/README.md#three-colour-level-22-and-the-degree-eleven-cartan-image) · [Fourth-order targets](algorithms/su_full_jet_census_20261206/README.md#three-colour-level-21-and-the-last-fourth-order-target) · [Products and translations](algorithms/su_full_jet_census_20261206/README.md#complete-unitary-census-through-physical-level-20)
 
 The formal perturbative cohomology has at least $2784028$ independent classes at $SU(3)$ through level 30 and $4958342$ at $SU(4)$ through level 28. Wider Taylor hooks contribute $537496$ and $439948$ permanent classes. Their source ranks protect another $7060$ and $8640$ classes. [Hook multiplicities and independent rank checks](algorithms/su_full_jet_census_20261206/README.md#permanent-taylor-hook-classes)
 

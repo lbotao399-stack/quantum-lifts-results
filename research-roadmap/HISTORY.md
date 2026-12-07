@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Three-colour degree ten and physical level 22
+
+The two remaining degree-ten Taylor diagrams are detected at $(4,4,1,1,0)$. All $634054$ classes of that degree are permanent. At physical level 22 the 360 charges contribute $121113+6729=127842$ permanent classes. At degree eleven the native Cartan minors and an independent character solve give $188755+188444=377199$ permanent classes in 22 diagrams. The full-window lower bound is $2889260$. [Derivation and certificates](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-22-and-the-degree-eleven-cartan-image)
+
 ## 2026-12-06 — Three-colour level 21 and the complete fourth-order exclusion
 
 The proper products and translations span $76890+29424-29216=77098$ classes in all 290 three-colour charges at level 21. The last six level-29 fourth differentials have an 83-dimensional Cartan-injective target. All 31 possible three-colour fourth maps through level 30 vanish. The degree-ten Taylor calculation raises the full-window lower bound by $620230-184590=435640$ permanent classes. [Certificates and reproduction](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-21-and-the-last-fourth-order-target)

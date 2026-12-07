@@ -9,6 +9,7 @@ from zipfile import ZipFile
 from cartan_target_support import calculate as cartan_support
 from dressed_survivors import closed_parents
 from orbit_level import PERMUTATIONS, dimensions, rename_weight
+from schur_characters import branching
 from schur_survivors import degree_layers
 
 
@@ -112,11 +113,34 @@ def calculate(repository, data, n, replay=False):
         raise ArithmeticError("The previous physical levels are incomplete")
     lower += sum(r["permanent_lower"] for r in prior_levels)
     census["cumulative_permanent"] = lower + census["permanent"]
+    # At level 22 only a derivative-free charge can have Taylor degree eleven.
+    # Such a source has no incoming perturbative arrow. Its closed classes were
+    # independently counted in the complete derivative-free window.
+    degree22 = dimensions(data,n,22)
+    pure = {w for w in degree22 if not any(w[:2])}
+    if pure != {(0,0,i,j,11-i-j) for i in range(12) for j in range(12-i)}:
+        raise ArithmeticError("Incomplete derivative-free level-22 inventory")
+    tested = {q:{tuple(item["diagram"]) for item in terms} for q,terms in support["detected"].items()}
+    dotted = {w for w in degree22 if w not in pure and (
+        sum(w) <= 8 or set(branching(w)) <= tested.get(sum(w),set()))}
+    verified = support["by_level"][22]
+    bmn = read(data/f"su{n}-bmn-sources.json")["by_level"]["22"]
+    if (dotted & pure or any(sum(w) > 10 for w in degree22 if w not in pure)
+            or len(dotted) != verified["permanent_charges"] or len(pure) != bmn["ordinary_charges"]
+            or verified["permanent"] != verified["cohomology"]
+            or bmn["threshold"] or bmn["gravitons"] != bmn["classical"]):
+        raise ArithmeticError("The dotted and derivative-free level-22 counts disagree")
+    level22 = dict(registered_charges=len(degree22), complete_charges=len(dotted|pure),
+                   dotted_permanent=verified["permanent"], derivative_free_permanent=bmn["classical"])
+    if dotted|pure == set(degree22):
+        level22["permanent"] = verified["permanent"] + bmn["classical"]
+        level22["cumulative_permanent"] = census["cumulative_permanent"] + level22["permanent"]
     return dict(colours=n, cutoff=hooks["cutoff"], input_sha256={
                     **support["input_sha256"], prior.name:digest(prior),hooks_file.name:digest(hooks_file),
                     "dressed-survivors.json":digest(data/"dressed-survivors.json"),
                     f"su{n}-through17-review.json":digest(data/f"su{n}-through17-review.json")},
                 cartan_theorem_sha256=support["theorem_sha256"], degree_ten=new[10], level21=census,
+                level22=level22,
                 previous_full_window_lower=hooks["combined_permanent_lower"], additional_permanent=gain,
                 full_window_permanent_lower=hooks["combined_permanent_lower"]+gain,
                 eligible_charge_arrows=support["eligible_charge_arrows"],
