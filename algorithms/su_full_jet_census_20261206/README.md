@@ -651,3 +651,49 @@ python -B review_cartan_level_span.py --repository "$production" --colours 3 --l
     --base "$scratch/su3-parent19.zip" --archive data/su3-level22-span.zip --out "$scratch/su3-span22.json"
 cmp "$scratch/su3-span22.json" data/su3-level22-span-review.json
 ~~~
+
+## Four-colour levels 21 and 22
+
+At charge $(1,0,3,3,3)$, length $Y=7$ and negative conjugation parity, the finite cochain dimension and adjacent boundary ranks give
+
+$$
+9354-2886-5891=577,\qquad 9354-2886-6468=0.
+$$
+
+The second calculation includes the Cartan coefficient rows. Its minor has determinant $44939$ modulo $1000003$. Across both parities, the six nonzero length multiplicities give $6+152+577+905+556+128=2324$. The nine additional charge witnesses contain 251 independently checked determinants. Together with the earlier witnesses they detect all 42 Taylor diagrams at degree ten. The ordinary characters give $610784+667537=1278321$ permanent classes across the 960 charges in the four-colour window. [Native minors](data/su4-degree10-targets.zip) · [Degree-ten character](data/su4-degree10-census.json)
+
+At level 21 the proper products and the translations have intersection dimension $55606$. At level 22 there are 282 charges with a dotted degree and 78 derivative-free charges. The respective dimensions and cumulative counts are
+
+$$
+168708+55986-55606=169088,\qquad 219126+169088=388214,
+$$
+
+$$
+269445+25923=295368,\qquad 388214+295368=683582.
+$$
+
+The 39 level-21 orbit representatives cover all 290 ordinary charges. Their joint rank exhausts the native cohomology. At level 22 the dotted charges have Taylor degree at most ten and the derivative-free classes have closed graviton representatives. [Level-21 products and translations](data/su4-level21-span.zip) · [Independent coefficient replay](data/su4-level21-span-review.json) · [Independent parity sums](review_complete_degree_ten.py)
+
+At degree eleven the balanced derivative-free charge $(0,0,4,4,3)$ detects all sixteen Taylor diagrams of width at most three. In order of increasing length, its nonzero Cartan ranks give $6+68+278+448+338+96=1234$. The boundary and product ranks give the same dimensions. Integer character inversion has determinant one. The sixteen diagrams contribute $414380+421432=835812$ classes in the window through level 28. The wider hooks contribute $229360$ further classes. All possible outgoing targets have degree at most ten. The previous bound included $726062$ classes at degree eleven, giving
+
+$$
+5789457-726062+835812+229360=6128567
+$$
+
+permanent classes in the full four-colour window. [Cartan determinants at the balanced charge](data/su4-degree11-balanced-minors.json) · [Surviving classes](data/su4-degree11-balanced.json) · [Independent character inversion](review_balanced_bmn_cartan.py)
+
+~~~sh
+python -B degree_ten_census.py --repository "$production" --colours 4 --replay \
+    --verify data/su4-degree10-census.json
+python -B review_complete_degree_ten.py data/su4-degree10-census.json
+python -B dressed_representatives.py --repository "$production" --colours 4 --level 19 \
+    --previous "$scratch/su4-parent18.zip" --factors data/su4-through16.zip \
+    --previous-receipt data/su4-level18-parents-review.json \
+    --out "$scratch/su4-parent19.zip" --receipt "$scratch/su4-parent19.json"
+cmp "$scratch/su4-parent19.json" data/su4-level19-parents-review.json
+python -B balanced_bmn_cartan.py --repository "$production" --colours 4 \
+    --source "$scratch/su4-bmn.json" --parents "$scratch/su4-parent19.zip" \
+    --parent-receipt data/su4-level19-parents-review.json \
+    --certificate data/su4-degree11-balanced-minors.json --verify data/su4-degree11-balanced.json
+python -B review_balanced_bmn_cartan.py --repository "$production" data/su4-degree11-balanced.json
+~~~

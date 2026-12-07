@@ -56,19 +56,79 @@ def verify_frame(su, space):
             raise ArithmeticError("Parity coordinates fail in the finite trace basis")
 
 
+def block_determinant(size, coefficients):
+    """Permute a matched square matrix to block triangular form and multiply its determinants."""
+    from collections import defaultdict
+
+    import numpy as np
+    from scipy.sparse import csr_matrix
+    from scipy.sparse.csgraph import connected_components, maximum_bipartite_matching
+
+    ii = np.fromiter((i for i,_,_ in coefficients),dtype=np.intp,count=len(coefficients))
+    jj = np.fromiter((j for _,j,_ in coefficients),dtype=np.intp,count=len(coefficients))
+    graph = csr_matrix((np.ones(len(ii),dtype=np.int8),(ii,jj)),shape=(size,size))
+    matched = maximum_bipartite_matching(graph,perm_type="row")
+    if len(matched) != size or np.any(matched < 0):
+        return 0
+    # Row matched[j] is put in position j. Its permutation sign is the
+    # product of (-1)^(length-1) over its disjoint cycles.
+    visited = np.zeros(size,dtype=bool)
+    cycles = 0
+    for i in range(size):
+        if visited[i]:
+            continue
+        cycles += 1
+        while not visited[i]:
+            visited[i] = True
+            i = matched[i]
+    inverse = np.empty(size,dtype=np.intp)
+    inverse[matched] = np.arange(size)
+    _, labels = connected_components(graph[matched],directed=True,connection="strong")
+    vertices = defaultdict(list)
+    for i,component in enumerate(labels):
+        vertices[component].append(i)
+    local = np.empty(size,dtype=np.intp)
+    for group in vertices.values():
+        local[group] = np.arange(len(group))
+    blocks = defaultdict(list)
+    for row,j,value in coefficients:
+        i = inverse[row]
+        if labels[i] == labels[j]:
+            blocks[labels[i]].append((int(local[i]),int(local[j]),value))
+    determinant = (-1)**((size-cycles)%2)
+    for component,group in vertices.items():
+        if len(group) == 1:
+            ((_,_,value),) = blocks[component]
+        else:
+            square = nmod_mat(len(group),len(group),1000003)
+            for i,j,c in blocks[component]:
+                square[i,j] = c
+            value = int(square.det())
+        determinant = determinant*value % 1000003
+    return determinant
+
+
 def check_minor(witness, height, width, entries):
     rows, cols = witness["rows"], witness["columns"]
     if (len(rows) != len(cols) or len(set(rows)) != len(rows) or len(set(cols)) != len(cols)
             or any(i < 0 or i >= height for i in rows) or any(j < 0 or j >= width for j in cols)):
         raise ValueError("Invalid minor coordinates")
     size = len(rows)
-    selected = nmod_mat(size, size, 1000003)
+    coefficients = []
     where = {i:k for k,i in enumerate(rows)}
     for k,j in enumerate(cols):
         for i,v in entries[j].items():
             if i in where:
-                selected[where[i], k] = int(v.numerator)*pow(int(v.denominator), -1, 1000003) % 1000003
-    det = int(selected.det()) if size else 1
+                value = int(v.numerator)*pow(int(v.denominator), -1, 1000003) % 1000003
+                if value:
+                    coefficients.append((where[i], k, value))
+    if size >= 256:
+        det = block_determinant(size, coefficients)
+    else:
+        selected = nmod_mat(size,size,1000003)
+        for i,j,value in coefficients:
+            selected[i,j] = value
+        det = int(selected.det()) if size else 1
     if not det or det != witness["determinant"]:
         raise ArithmeticError("The independently reconstructed minor determinant differs")
     return size

@@ -58,13 +58,22 @@ def cartan_rows(diagonal, space, parity, length):
     return selected
 
 
-def measure(diagonal, space, target, parity, length, columns, incoming):
+def column_minor(height, columns, sparse):
+    if sparse:
+        from sparse_minor import minor as sparse_minor
+        return sparse_minor(height, columns)
+    matrix = nmod_mat(height,len(columns),PRIME)
+    for j,col in enumerate(columns):
+        for i,value in col.items():
+            matrix[i,j] = value
+    return minor(matrix)
+
+
+def measure(diagonal, space, target, parity, length, columns, incoming, sparse=False):
     width = len(space.parities[parity].selected)
-    out = nmod_mat(len(target.parities[parity].selected), width, PRIME)
-    for j, col in enumerate(columns):
-        for i, value in col.items():
-            out[i, j] = residue(value)
-    classical = minor(out)
+    height = len(target.parities[parity].selected)
+    reduced = [{i:residue(value) for i,value in col.items()} for col in columns]
+    classical = column_minor(height,reduced,sparse)
     gap = width - incoming - len(classical["rows"])
     if gap < 0:
         raise ArithmeticError("Adjacent classical ranks exceed the finite dimension")
@@ -73,20 +82,16 @@ def measure(diagonal, space, target, parity, length, columns, incoming):
     if gap:
         rows = cartan_rows(diagonal, space, parity, length)
         if rows:
-            joint = nmod_mat(out.nrows()+len(rows), width, PRIME)
-            for j, col in enumerate(columns):
-                for i in col:
-                    joint[i, j] = out[i, j]
-            for i, (_, entries) in enumerate(rows, start=out.nrows()):
+            for i, (_, entries) in enumerate(rows, start=height):
                 for j, c in entries:
-                    joint[i, j] = c
-            witness = minor(joint)
+                    reduced[j][i] = c
+            witness = column_minor(height+len(rows),reduced,sparse)
             # Save only the diagonal functionals used in the joint minor.
-            used = [i-out.nrows() for i in witness["rows"] if i >= out.nrows()]
+            used = [i-height for i in witness["rows"] if i >= height]
             if used:
                 record["cartan_monomials"] = [rows[i][0] for i in used]
-                witness["rows"] = ([i for i in witness["rows"] if i < out.nrows()] +
-                                   list(range(out.nrows(), out.nrows()+len(used))))
+                witness["rows"] = ([i for i in witness["rows"] if i < height] +
+                                   list(range(height, height+len(used))))
                 record["joint"] = witness
                 record["kernel_upper"] = width - incoming - len(witness["rows"])
     if record["kernel_upper"] < 0:
@@ -110,7 +115,8 @@ def compute(repository, data, n, w, colour_method="antisymmetrizer"):
         target = TraceSpace(su, n, w, y+1, [dy.get((y+1,p), (0,0)) for p in (-1,1)], colour_method)
         _, maps = derivatives(su, space, target)
         for parity in (-1,1):
-            row = measure(diagonal, space, target, parity, y, maps[parity][1], incoming[parity])
+            row = measure(diagonal, space, target, parity, y, maps[parity][1], incoming[parity],
+                          sparse=colour_method=="coefficients")
             incoming[parity] = len(row["differential"]["rows"])
             sectors.append(row)
         print(n, w, y, [(s["dimension"], s["incoming"], len(s["differential"]["rows"]),

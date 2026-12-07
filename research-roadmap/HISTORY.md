@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-06 — Four-colour cohomology at levels 21 and 22
+
+At level 21 proper products and translations span $168708+55986-55606=169088$ classes. At level 22 the dotted and derivative-free sectors contribute $269445+25923=295368$. The cumulative dimension is $683582$. At Taylor degree eleven the 16 narrow diagrams give $835812$ classes. Including the wider hooks gives a full-window lower bound of $6128567$ permanent classes. [Native minors and character checks](../algorithms/su_full_jet_census_20261206/README.md#four-colour-levels-21-and-22)
+
 ## 2026-12-06 — Three-colour level-22 product and translation quotients
 
 Across all 360 charges proper products have rank 127647, translations have rank 49614 and their intersection has dimension 49419. The joint rank equals the complete cohomology dimension 127842. [Representatives and native readback](../algorithms/su_full_jet_census_20261206/README.md#products-and-translations-at-three-colour-level-22)
