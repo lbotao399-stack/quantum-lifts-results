@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Complete three-colour level-26 product and translation ranks
+
+All 615 classical charges now have exact joint ranks. The independent calculation detects $9325$ proper products on the diagonal of the balanced charge and recovers the other two from the derivative-free graviton kernel. In the four-colour window a further $9479$ product columns close the nine outstanding product ranks among charges with known cohomology. The joint quotient by stable classes, proper products and both dotted translations has dimension $245$ across the 5491 classified positive three-colour charges and zero across 4030 four-colour charges. [Certificates and charge tables](../algorithms/su_full_jet_census_20261206/README.md#the-complete-three-colour-level-26-product-space)
+
 ## Proper products on four mixed Taylor charges
 
 Independent evaluations of the integral trace products at primes 1000003 and 1000033 give $752+2275+414+1385=4826$ independent classes. The joint stable-colour and product census covers 5452 of 7363 positive three-colour charges and 4021 of 5542 positive four-colour charges. L-B06 remains partial. [Length ranks and reproduction](../algorithms/su_full_jet_census_20261206/README.md#proper-products-on-four-mixed-taylor-charges)

@@ -2124,3 +2124,62 @@ for n in 3 4; do
     --charges "$charges" --faces "$faces.json" --packet "$window.json" --verify "$window-review.json"
 done
 ~~~
+
+## The complete three-colour level-26 product space
+
+At the dotted-first weight $(1,1,4,3,3)$ the native cohomology has dimension $9327$. At letter length nine the derivative-free flavour singlet $(4,4,4)$ has one classical class, spanned by a graviton product. The degree of a single three-colour graviton is at most five, so any degree-twelve graviton product is proper. The independent length-nine diagonal singlet count is zero. The transposed Taylor diagram $(3,3,3,3)$ has multiplicity two at $(1,1,4,3,3)$, both by strip tableaux and by the signed permutation character. Polarization commutes with restriction and preserves the stable proper-product subspace. Thus two independent proper products of that weight vanish under diagonal restriction. [Native singlet, rational Cartan rank and transport](data/su3-degree12-restriction.json) · [Independent diagonal singlet character](data/narrow-character-review.json)
+
+| Letter length | 6 | 7 | 8 | 9 | 10 | 11 | 12 | Total |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Products detected on the diagonal | 178 | 1165 | 2879 | 3003 | 1596 | 451 | 53 | 9325 |
+| Products in the transported kernel | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 2 |
+| Classical cohomology | 178 | 1165 | 2879 | 3005 | 1596 | 451 | 53 | 9327 |
+
+At length nine the selected $3003$-row determinant is $849606$ modulo $1000003$ and $178650$ modulo $1000033$. Independence after restriction and independence in its kernel add in the native cohomology. At four colours the charge $(1,1,5,2,2)$ is exhausted on the diagonal, with ranks $4+167+1066+2974+3330+1653+285=9479$. Each finite-colour upper bound is independently fixed before the product calculation. [Three-colour determinant replay](data/su3-level26-balanced-products-review.json) · [Four-colour determinant replay](data/su4-level24-balanced-products-review.json)
+
+| Group and level | Exact charges / all charges | Classical dimension | Stable image | Proper products | Quotient by products and dotted translations |
+|---|---:|---:|---:|---:|---:|
+| $SU(3)$, 26 | 615 / 615 | 910905 | 910887 | 910656 | 18 |
+| $SU(4)$, 24 | 454 / 475 | 687051 | 687051 | 686595 | 0 |
+
+The two three-colour translation images have joint rank $374556$ and meet the proper products in dimension $374325$. Hence $910905-910656-(374556-374325)=18$. The four-colour row includes only the 454 charges with certified classical dimensions. [Three-colour ranks](data/su3-level26-stable-products.json) · [Four-colour ranks](data/su4-level24-stable-products.json)
+
+To count the quotient by all three subspaces, take the stable image first. On a non-hook Taylor diagram any stable trace class is a proper product. On a hook the stable image spans the finite cohomology. Consequently the codimension of the sum of stable classes and proper products is exactly the proper-product codimension on the non-hook diagrams. The lowering and translation operations in the [native Ward calculation](#translation-ranks-modulo-proper-products) commute with colour restriction and preserve proper products. The same commutator therefore acts on this quotient. Both dotted translations are injective on their positive-degree parents there, and their intersection is the image of the double translation. At a target weight subtract the two parent dimensions and add the double-parent dimension. Every required parent is present in the classified region. The independent check reconstructs the non-hook character by signed permutation cycles and accumulates all lower dotted translations separately at each exterior weight.
+
+| Three-colour level, classified charges only | Fortuitous dimension | Dotted translations modulo stable classes and products | Remaining dimension |
+|---:|---:|---:|---:|
+| 24 | 1 | 0 | 1 |
+| 25 | 6 | 0 | 6 |
+| 26 | 18 | 0 | 18 |
+| 27 | 40 | 2 | 38 |
+| 28 | 72 | 12 | 60 |
+| 29 | 96 | 30 | 66 |
+| 30 | 96 | 40 | 56 |
+| Total | 329 | 84 | 245 |
+
+In these 5491 positive charges the full classical dimension is $3654555$ and the stable image has dimension $3654226$. Proper products add zero dimensions modulo the stable image. The $245$ count keeps the individual Taylor components. At four colours the stable image already spans all $2894245$ classes in the 4030 classified positive charges. [Three-colour quotient and individual weights](data/su3-joint-fortuitous-quotient.json) · [Independent reconstruction](data/su3-joint-fortuitous-quotient-review.json) · [Four-colour quotient](data/su4-joint-fortuitous-quotient.json) · [Independent reconstruction](data/su4-joint-fortuitous-quotient-review.json)
+
+~~~sh
+for n in 3 4; do
+  case "$n" in
+    3) j=26; edges=nine; set -- --weight 1 1 4 3 3 ;;
+    4) j=24; edges=ten; set -- --weight 1 1 5 2 2 ;;
+  esac
+  charges="data/su$n-level$j-formal-charges.json"
+  faces="data/su$n-level$j-balanced-products"
+  window="data/su$n-level$j-stable-products"
+  packet="data/su$n-joint-fortuitous-quotient"
+  python -B evaluated_product_faces.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --census "data/su$n-level$j-$edges-edges.json" --colours "$n" --lanes 8 "$@" --verify "$faces.json"
+  python -B review_evaluated_product_faces.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --charges "$charges" --packet "$faces.json" --verify "$faces-review.json"
+  python -B stable_colour_window.py --colours "$n" --source "$scratch/su$n-bmn.json" --charges "$charges" \
+    --faces "data/su$n-evaluated-products.json" --faces "$faces.json" --verify "$window.json"
+  python -B review_stable_colour_window.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --charges "$charges" --faces "data/su$n-evaluated-products.json" --faces "$faces.json" \
+    --packet "$window.json" --verify "$window-review.json"
+  python -B stable_product_descendants.py --window "$window.json" --verify "$packet.json"
+  python -B review_stable_product_descendants.py --repository "$production" --window "$window.json" \
+    --packet "$packet.json" --verify "$packet-review.json"
+done
+~~~

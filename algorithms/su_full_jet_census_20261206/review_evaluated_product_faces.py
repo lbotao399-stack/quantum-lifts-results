@@ -2,16 +2,18 @@
 import argparse
 from collections import Counter, defaultdict
 from functools import cache
-from hashlib import shake_256
+from hashlib import sha1, shake_256
 from itertools import combinations
 import json
 from pathlib import Path
 
 from flint import nmod_mat
 from bmn_sources import SOURCE_BLOBS
+from cochain_dimensions import colour_traces
 from degree_ten_census import digest, read
 from low_levels import native
 from review_cartan_dressings import CoordinateCheck
+from review_exact_window_charges import cycle_characters
 from review_mixed_product_faces import factor_table
 
 PRIMES=(1000003,1000033)
@@ -70,7 +72,36 @@ def factor_values(chart,table,sample,lanes):
     return result
 
 
-def check_face(su,n,face,dimension):
+def check_kernel(repository, data, source, n, weight, witness):
+    if n != 3 or sum(weight) != 12 or source is None:
+        raise ValueError("This kernel requires the pinned degree-twelve three-colour calculation")
+    raw = source.read_bytes()
+    if sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest() != SOURCE_BLOBS[n]:
+        raise ValueError("The derivative-free graviton source differs")
+    singlet, = [row for row in json.loads(raw)["columns"] if row["lam"] == [4,4,4]]
+    sector, = [row for row in singlet["sectors"] if row["twoJ"] == 3]
+    if not singlet["all_checks"] or not sector["check"] or (sector["h"],sector["grav"]) != (1,1):
+        raise ArithmeticError("The length-nine singlet is not certified as a graviton product")
+    path = data/"su3-degree12-restriction.json"
+    narrow = read(path)
+    if (narrow["upstream_git_blob"] != SOURCE_BLOBS[n]
+            or read(data/"narrow-character-review.json")["su3_length_nine_diagonal_singlets"] != 0):
+        raise ArithmeticError("The independent Cartan singlet exclusion differs")
+    balanced, = [row for row in narrow["native"] if row["weight"] == [0,0,4,4,4]]
+    length, = [row for row in balanced["lengths"] if row["length"] == 9]
+    if length["finite"]-length["incoming"]-length["outgoing"] != length["cartan_rank"]+1:
+        raise ArithmeticError("The native rank difference in the balanced charge differs")
+    colour_traces(repository)
+    from exact_dims import character
+    diagram = (3,3,3,3)
+    multiplicity = cycle_characters(12,[weight],character)[weight].get(diagram,0)
+    if not multiplicity or witness != dict(length=9, diagram=list(diagram), multiplicity=multiplicity,
+                                             input_sha256=digest(path)):
+        raise ArithmeticError("The transported diagonal kernel has different multiplicity")
+    return multiplicity
+
+
+def check_face(su,n,face,dimension,kernel_rank=0):
     w=tuple(face["weight"])
     lanes=face["lanes"]
     if lanes<1 or face["samples"]<1:
@@ -117,21 +148,27 @@ def check_face(su,n,face,dimension):
                 for mask,c in poly.items():
                     if mask in where:
                         i=where[mask]
-                        for p,matrix in zip(PRIMES,matrices,strict=True):
-                            matrix[i,j]=c%p
+                        for prime_index,p in enumerate(PRIMES):
+                            matrices[prime_index][i,j]=c%p
             value.cache_clear()
         det=[int(matrix.det()) for matrix in matrices]
+        del matrices
         if not all(det) or det[0]!=block["determinant"]:
             raise ArithmeticError(("A product determinant differs",w,y,det))
         receipts.append([y,rank,*det])
     ranks={y:k for y,k,*_ in receipts}
+    if kernel_rank:
+        ranks[9] = ranks.get(9,0) + kernel_rank
     if (sum(ranks.values())!=dimension or
             [ranks.get(y,0) for y in range(sum(w)+1)]!=face["cohomology_by_length"]):
         raise ArithmeticError("The explicit products do not span the certified classical dimension")
-    return dict(weight=w,dimension=dimension,length_ranks_and_determinants=receipts)
+    result = dict(weight=w,dimension=dimension,length_ranks_and_determinants=receipts)
+    if kernel_rank:
+        result["independent_kernel_products"] = {"length":9,"rank":kernel_rank}
+    return result
 
 
-def check(repository,data,charges,packet):
+def check(repository,data,charges,packet,source=None):
     result=read(packet)
     n=result["colours"]
     classical=read(charges)
@@ -153,9 +190,14 @@ def check(repository,data,charges,packet):
     if len(set(ws))!=len(ws) or not ws:
         raise ValueError("Repeated or missing product face")
     su=native(repository)
+    receipts=[]
+    for w,face in zip(ws,result["faces"],strict=True):
+        extra = face.get("proper_products_in_cartan_kernel")
+        kernel_rank = 0 if extra is None else check_kernel(repository,data,source,n,w,extra)
+        receipts.append(check_face(su,n,face,known[w],kernel_rank))
     return dict(colours=n,packet_sha256=digest(packet),charges_sha256=digest(charges),
                 charge_review_sha256=digest(detail),
-                faces=[check_face(su,n,f,known[tuple(f["weight"])]) for f in result["faces"]])
+                faces=receipts)
 
 
 if __name__=="__main__":
@@ -163,11 +205,12 @@ if __name__=="__main__":
     for key in ("repository","charges","packet"):
         p.add_argument("--"+key,type=Path,required=True)
     p.add_argument("--data",type=Path,default=Path(__file__).resolve().parent/"data")
+    p.add_argument("--source",type=Path,help="Pinned derivative-free graviton ranks for transported kernels")
     mode=p.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out",type=Path)
     mode.add_argument("--verify",type=Path)
     a=p.parse_args()
-    r=check(a.repository.resolve(),a.data,a.charges,a.packet)
+    r=check(a.repository.resolve(),a.data,a.charges,a.packet,a.source)
     raw=(json.dumps(r,indent=2)+"\n").encode()
     if a.out:
         a.out.write_bytes(raw)

@@ -40,10 +40,13 @@ def calculate(data, n, source, charges, faces=None):
         raise ValueError("The colour, Taylor window or current-algebra source differs")
     proper = {tuple(s): k for s,k in products["diagram_codimensions"]}
     graviton_faces = set()
-    if faces is not None:
-        measured = reviewed(faces)
-        receipt = read(faces.with_name(faces.stem+"-review.json"))
-        ordinary = {tuple(w): h for w,h,_ in dimensions["exact_ordinary_charges"]}
+    ordinary = {tuple(w): h for w,h,_ in dimensions["exact_ordinary_charges"]}
+    face_paths = [faces] if isinstance(faces, Path) else (faces or [])
+    for path in face_paths:
+        if path.name in pins:
+            raise ValueError("Duplicate product certificate name")
+        measured = reviewed(path)
+        receipt = read(path.with_name(path.stem+"-review.json"))
         if (measured["colours"] != n or measured["derivative_free_blob"] != SOURCE_BLOBS[n]
                 or receipt["colours"] != n or receipt["charges_sha256"] != pins[charges.name]
                 or receipt["charge_review_sha256"] != pins[charges.stem+"-review.json"]):
@@ -51,6 +54,11 @@ def calculate(data, n, source, charges, faces=None):
         for face, check in zip(measured["faces"],receipt["faces"],strict=True):
             w = tuple(face["weight"])
             rank = sum(len(block["products"]) for block in face["lengths"])
+            kernel = face.get("proper_products_in_cartan_kernel")
+            if kernel is not None:
+                if check.get("independent_kernel_products") != {"length":kernel["length"],"rank":kernel["multiplicity"]}:
+                    raise ArithmeticError("Missing independent kernel calculation")
+                rank += kernel["multiplicity"]
             if list(w)!=check["weight"] or rank!=check["dimension"] or rank!=ordinary[w]:
                 raise ArithmeticError(("The reviewed product rank does not exhaust this weight",w))
             for shape in branching(w):
@@ -160,7 +168,7 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--colours",type=int,choices=(3,4),required=True)
     p.add_argument("--data",type=Path,default=Path(__file__).resolve().parent/"data")
-    p.add_argument("--faces",type=Path,help="Include independently evaluated graviton-product faces")
+    p.add_argument("--faces",type=Path,action="append",help="Include a reviewed graviton-product packet (repeatable)")
     for name in ("source","charges"):
         p.add_argument("--"+name,type=Path,required=True)
     mode=p.add_mutually_exclusive_group(required=True)

@@ -12,8 +12,9 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from bmn_sources import SOURCE_BLOBS
+from bmn_sources import SOURCE_BLOBS, highest_columns
 from cartan_dressings import Diagonal, PRIME, odd_prefix
+from degree_ten_census import digest, read
 
 from exact_window_charges import known_lengths
 from low_levels import native
@@ -105,7 +106,23 @@ def row_backend():
     return directory,lib
 
 
-def weight_certificate(su,n,w,dimensions,lanes):
+def known_kernel_products(data, source, n, w):
+    """Transport the proper graviton in the singlet killed by diagonal restriction."""
+    shape = (3,3,3,3)
+    multiplicity = branching(w).get(shape,0) if n == 3 and sum(w) == 12 else 0
+    if not multiplicity:
+        return {}
+    restriction = data/"su3-degree12-restriction.json"
+    packet = read(restriction)
+    singlet = highest_columns(source,n)[4,4,4][3]
+    if (packet["upstream_git_blob"] != SOURCE_BLOBS[n]
+            or packet["kernel"] != [{"length":9,"diagram":list(shape),"copies":1}]
+            or singlet[4:] != (1,1)):
+        raise ArithmeticError("The derivative-free graviton in the diagonal kernel is missing")
+    return dict(length=9, diagram=shape, multiplicity=multiplicity, input_sha256=digest(restriction))
+
+
+def weight_certificate(su,n,w,dimensions,lanes,kernel=None):
     chart=Diagonal(n,w)
     generators=factors(su,n,w,chart)
     chart.word.cache_clear()
@@ -113,8 +130,13 @@ def weight_certificate(su,n,w,dimensions,lanes):
     recipes=product_recipes(w,generators)
     indices=defaultdict(list)
     columns=defaultdict(list)
-    pending={y for y,h in enumerate(dimensions) if h}
-    if any(len(recipes[y])<dimensions[y] for y in pending):
+    targets = list(dimensions)
+    if kernel:
+        targets[kernel["length"]] -= kernel["multiplicity"]
+        if min(targets)<0:
+            raise ArithmeticError("The transported kernel exceeds the cohomology")
+    pending={y for y,h in enumerate(targets) if h}
+    if any(len(recipes[y])<targets[y] for y in pending):
         raise ArithmeticError(("Insufficient candidate products",w,dimensions,{y:len(r) for y,r in recipes.items()}))
     completed={}
     used=set()
@@ -152,16 +174,17 @@ def weight_certificate(su,n,w,dimensions,lanes):
                     if pivot>=0:
                         indices[y].append((sample,mask))
                         columns[y].append(pivot)
-                if len(columns[y])>dimensions[y]:
+                if len(columns[y])>targets[y]:
                     raise ArithmeticError(("A closed product rank exceeds the cohomology",w,y))
-                if len(columns[y])==dimensions[y]:
+                if len(columns[y])==targets[y]:
                     selected=[recipes[y][j] for j in sorted(columns[y])]
                     completed[y]=dict(length=y,rows=indices[y],products=selected,determinant=determinant.value)
                     used.update(i for rec in selected for i in rec)
                     pending.remove(y)
+                    print("Length",y,"diagonal rank",targets[y],"samples",samples,flush=True)
             prefix_value.cache_clear()
     if pending:
-        raise ArithmeticError(("Unsaturated lengths",w,{y:(len(indices[y]),dimensions[y]) for y in pending}))
+        raise ArithmeticError(("Unsaturated lengths",w,{y:(len(indices[y]),targets[y]) for y in pending}))
     lengths=[completed[y] for y in sorted(completed)]
     lookup={old:new for new,old in enumerate(sorted(used))}
     factors_used=[]
@@ -172,8 +195,11 @@ def weight_certificate(su,n,w,dimensions,lanes):
         factors_used.append(dict(weight=wt,length=y,terms=[[word,c] for word,c in sorted(trace.items())]))
     for row in lengths:
         row["products"]=[[lookup[i] for i in rec] for rec in row["products"]]
-    return dict(weight=w,lanes=lanes,samples=samples,cohomology_by_length=dimensions,
+    face = dict(weight=w,lanes=lanes,samples=samples,cohomology_by_length=dimensions,
                 factors=factors_used,lengths=lengths)
+    if kernel:
+        face["proper_products_in_cartan_kernel"] = kernel
+    return face
 
 
 def calculate(repository,data,source,census,n,weights,lanes):
@@ -187,7 +213,7 @@ def calculate(repository,data,source,census,n,weights,lanes):
             raise ValueError("Expected a positive native five-component weight")
         char=branching(w)
         h=[sum(m*known[s][y] for s,m in char.items()) for y in range(sum(w)+1)]
-        faces.append(weight_certificate(su,n,w,h,lanes))
+        faces.append(weight_certificate(su,n,w,h,lanes,known_kernel_products(data,source,n,w)))
         print(w,h,flush=True)
     return dict(colours=n,prime=PRIME,derivative_free_blob=SOURCE_BLOBS[n],
                 input_sha256=pins,faces=faces)
