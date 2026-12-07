@@ -1174,5 +1174,13 @@
     "review": "Fresh native reconstructions at charges (5,0,5,1,0) and (6,0,4,1,0) reproduce 59 determinants and cohomology dimensions 229 and 195. Reverse-order character inversion over 1260 weights gives the parity totals 599149 and 576766. The positive character identity gives additional parity bounds 69504 and 72576.",
     "commit": "0336c89cb4899c43a63744b2270619f66f099c3e",
     "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0336c89cb4899c43a63744b2270619f66f099c3e/algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-eleven-image-through-level-30"
+  },
+  "unitary_full_window_hooks_and_su4_level22_quotients": {
+    "title": "All Taylor hooks in both registered windows and the four-colour level-22 quotient",
+    "path": "algorithms/su_full_jet_census_20261206/README.md",
+    "finding": "At SU4 level 22 all 360 charges have joint dressing dimension 294975+99354-98961=295368, including 393 translation classes modulo proper products. Six additional hooks per rank give 100470 and 119830 additional permanent classes at three and four colours.",
+    "review": "The separate diagonal-variable and Grassmann-sign implementation reproduces the four-colour determinant, both rational ranks, and the intersection in every nonzero block. Enumeration and Hilbert factors reproduce the face bases, 64 new Cartan determinants are nonzero, and strip and exterior-power characters agree on the fixed native inventories.",
+    "commit": "2101c465724d2d1fa101a08043cbdb5fb34ab69b",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2101c465724d2d1fa101a08043cbdb5fb34ab69b/algorithms/su_full_jet_census_20261206/README.md#all-taylor-hooks-in-the-registered-windows"
   }
 }
