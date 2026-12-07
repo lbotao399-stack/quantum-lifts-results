@@ -1,0 +1,26 @@
+{
+  "gate": "L-B08",
+  "gauge": "SU(4)",
+  "colours": 4,
+  "lie_algebra_rank": 3,
+  "total_dotted_degree": [
+    11,
+    16
+  ],
+  "theta_degrees": [
+    0,
+    0,
+    0
+  ],
+  "charge_inventory": "All nonnegative dotted pairs at each total from 11 through 16, both conjugation parities and every native length from zero to total degree. Dotted exchange transports the dominant representatives. Every admissible derivative mode is retained.",
+  "known_inventory": {
+    "baseline": "d6ac4814ca39420459faee1a7ed07fa4c5fe7871:research-roadmap/claim-ledger",
+    "current": "69a18aa6135297eaab3e8e3152b585583c0f7cde:research-roadmap/unified/evidence.json",
+    "current_blob": "6cbf1257e0a0ceb52f5bbfaeafeb71a549278663",
+    "additional": "Every public family and all its products, symmetry descendants and rank specializations in that inventory, including R-007 and the seven-letter (5,5) rectangle. The three-colour rectangle has zero multiplicity at SU(4)."
+  },
+  "ordering": "Increasing total degree, then increasing difference between the two dotted degrees.",
+  "screen": "Compute finite and stable Euler characteristics independently by two colour characters and two letter-coefficient recursions. Select the first dominant weight whose negative-conjugation Euler characteristics differ. An index selects a weight and does not decide any lift.",
+  "positive_acceptance": "Construct a finite rational closed representative, a non-exactness certificate, the stable-image quotient and complete independence from proper products, translations and the frozen known families. Independently replay the decisive result. If the window gives no candidate, retain every index and the empty selection.",
+  "scope": "Candidate-free legacy discovery trial. No representative, correction or relation matrix is supplied. The complete characteristic screen and its outcome will be retained. The focused Pro budget is a separate test."
+}
