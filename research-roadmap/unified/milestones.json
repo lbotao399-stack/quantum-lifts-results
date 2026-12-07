@@ -1167,14 +1167,15 @@
     {
       "title": "A new family has an exact rank/charge classification",
       "scope": "One family beyond the fixed omega grading, extending over unbounded rank or unbounded charge.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "rank_window",
         "f1_tower",
         "seven_letter_rectangle_colour_classification",
-        "su4_registered_pure_dotted_primitive"
+        "su4_registered_pure_dotted_primitive",
+        "nine_letter_rectangle_all_colours"
       ],
-      "next_action": "Freeze held-out ranks and compute the primitive nine-letter rectangle quotient across all colours.",
+      "next_action": "Retain the three predictions registered at 9cba454 and the exceptional four-colour primitive. Test any further diagram under a separate registration.",
       "id": "L-B09",
       "track": "C",
       "points": 1,
@@ -1185,8 +1186,16 @@
         "F-C03",
         "L-B08"
       ],
-      "receipts": [],
-      "assessment": "A prospectively registered nine-letter family now exists at algebra rank three. Its rank classification and three held-out validations remain open. The earlier seven-letter rectangle is already classified for every SU(N) with N at least three."
+      "receipts": [
+        {
+          "commit": "41f84cb97974c26c0c6fbeeefb50176c8fdee944",
+          "path": "algorithms/su_full_jet_census_20261206/README.md",
+          "command": "From algorithms/su_full_jet_census_20261206 run the three --verify commands under The nine-letter rectangle at every colour. Both rank specializations use native production c778cd7c3ceb72ad8082d791b2aee5f0df082164. The classification reuses the rational primitive pinned at e25999b7d64585d48696d4710bf41a9425d5aa71.",
+          "exit_code": 0,
+          "independent_review": "Independently split the integral highest-weight traces and evaluate their images by signed, polarized matrix-unit contractions at 1000033. All ten ranks agree with direct trace coefficients at 1000003. The independent character agrees at all six colour choices, including stable rank. The earlier rational Cartan certificate supplies the missing four-colour lower bound."
+        }
+      ],
+      "assessment": "The nine-letter (6,6) rectangle occurs only at four colours, with multiplicity 720-470-249=1, detected modulo boundaries, stable classes, products and translations. Both adjacent ranks saturate the negative middle dimension at three colours and all three held-out colours. Two colours have inner conjugation. Restriction proves stability from seven colours."
     },
     {
       "title": "The full census meets both 99-percent discovery thresholds",
