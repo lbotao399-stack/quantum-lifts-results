@@ -38,7 +38,7 @@ def highest_dimensions(ordinary, weight):
     return dimensions
 
 
-def review(repository, data, packet):
+def review(repository, data, packet, through_length=None):
     root, pins = native_inputs(repository)
     with ZipFile(packet) as archive, TemporaryDirectory() as build:
         scope = json.loads(archive.read("scope.json"))
@@ -47,6 +47,9 @@ def review(repository, data, packet):
         if (scope["source_sha256"] != pins or n not in (3,4) or prime not in (1000003,1000033)
                 or not weights or weights != sorted(set(weights))):
             raise ValueError("Unexpected native certificate scope")
+        if (scope.get("through_length") != through_length or
+                through_length is not None and not 1 <= through_length <= min(map(sum, weights))):
+            raise ValueError("The requested length range differs from the archive")
         other_prime = 1000033 if prime == 1000003 else 1000003
         cochains = data/f"su{n}-cochains.csv.gz"
         ordinary = characters(cochains,max(map(sum,weights)))
@@ -59,13 +62,14 @@ def review(repository, data, packet):
         for w in weights:
             tag = "-".join(map(str,w))
             q = sum(w)
+            last = q if through_length is None else through_length
             seed = seed_for(n,other_prime,tag+"/chain")
             native_weight = [*w[2:],*w[:2]]
-            args = ["chain",f"SU{n}",*native_weight,1,q,seed,other_prime]
+            args = ["chain",f"SU{n}",*native_weight,1,last,seed,other_prime]
             check = json.loads(subprocess.check_output([str(binary),*map(str,args)],env=environment))
             if (check["mode"] != "chain" or check["gauge"] != f"SU{n}" or check["sector"] != native_weight
                     or check["prime"] != other_prime or check["seed"] != seed or check["j"] != 2*q+sum(w[:2])
-                    or [b["Y"] for b in check["blocks"]] != list(range(1,q+1))):
+                    or [b["Y"] for b in check["blocks"]] != list(range(1,last+1))):
                 raise ValueError("The independent chain covers a different sector")
             dimensions = (highest_dimensions(ordinary, w) if w in ordinary
                           else rotation_dimensions(repository, n, w))
@@ -105,21 +109,25 @@ def review(repository, data, packet):
             print(f"SU{n} {w} checked at both primes",flush=True)
         if sorted(members) != sorted(archive.namelist()):
             raise ValueError("Missing or duplicate highest-weight certificate members")
-    return dict(colours=n,minor_prime=prime,check_prime=other_prime,
-                archive_sha256=sha256(packet.read_bytes()).hexdigest(),
-                cochains_sha256=sha256(cochains.read_bytes()).hexdigest(),weights=results)
+    receipt = dict(colours=n,minor_prime=prime,check_prime=other_prime,
+                   archive_sha256=sha256(packet.read_bytes()).hexdigest(),
+                   cochains_sha256=sha256(cochains.read_bytes()).hexdigest(),weights=results)
+    if through_length is not None:
+        receipt["through_length"] = through_length
+    return receipt
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--repository",type=Path,required=True)
     p.add_argument("--archive",type=Path,required=True)
+    p.add_argument("--through-length",type=int,help="Check exactly the stated prefix of an archived chain")
     p.add_argument("--data",type=Path,default=Path(__file__).resolve().parent/"data")
     mode = p.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out",type=Path)
     mode.add_argument("--verify",type=Path)
     a = p.parse_args()
-    payload = (json.dumps(review(a.repository.resolve(),a.data,a.archive),indent=2)+"\n").encode()
+    payload = (json.dumps(review(a.repository.resolve(),a.data,a.archive,a.through_length),indent=2)+"\n").encode()
     if a.out:
         a.out.write_bytes(payload)
     elif a.verify.read_bytes() != payload:

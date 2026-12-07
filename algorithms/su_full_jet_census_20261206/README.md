@@ -1631,3 +1631,63 @@ For example, at three-colour level 26 the product intersection is $2\cdot210198-
 ~~~sh
 python -B translation_ward.py --repository "$production" --verify data/su-translation-ward.json
 ~~~
+
+## Exterior translations of the three-colour seven-letter rectangle
+
+Start with the 229-term representative of the degree-ten Taylor diagram $(5,5)$ at pure dotted weight $(5,5,0,0,0)$. Apply the reverse shear in each of the six dotted-direction and flavour pairs. On traceless diagonal fields the successive supports have $24,86,278,726,1840,3108$ monomials. The forward shears in reverse order return exactly $7200$ times the original six-term diagonal polynomial. At the final weight $(2,2,2,2,2)$ the rectangle has multiplicity one. Its flavour representation is the square of the determinant. Undoing the shears therefore proves that this component survives the quotient by the stable image and all proper products. Every length-seven class of degree nine is a proper product, so every length-seven dotted translation into degree ten is a product as well. [Seed and stable-rank test](#the-primitive-three-colour-class-at-level-24) · [Degree-nine and degree-ten product characters](#proper-products-and-translations-at-taylor-degrees-nine-and-ten)
+
+On a native letter $(a,b,S)$ with ordered exterior support $S$, translation in flavour $I$ inserts $I$ with sign $(-1)^{\#\{J\in S:J>I\}}$ and gives zero if $I\in S$. Exterior lowering in flavour $I$ removes it with the same sign times $|S|-1$. This lowering is induced by multiplying the exterior Euler vector field by $\theta^I$. It fixes the origin and commutes with both dotted translations. The exterior translation on the relative superfield subtracts its constant term. In its anticommutator with $Q_0\Psi=\Psi^2$ this subtraction acts by a simultaneous colour commutator, which vanishes on invariant traces. Both operations preserve products and restriction in colour.
+
+On each letter the anticommutator of lowering in flavour $I$ and translation in flavour $J$ is the exterior Euler operator times $\delta^J{}_I$ minus the flavour operator replacing $I$ by $J$. For $I=J$ its eigenvalue is $|S|-\mathbf 1_{I\in S}$. The graded Leibniz rule gives the same identity on all traces. At the balanced weight each flavour occurs twice and the total exterior degree is six. After $s$ distinct exterior translations, lowering a newly inserted flavour recovers $(4+s)$ times the preceding vector modulo products. Lowering the original balanced vector lands in degree nine. An off-diagonal replacement annihilates the flavour determinant and commutes past insertions of flavours other than the one it removes. Reversing one, two or three insertions therefore recovers $4,20,120$ times the original balanced vector, respectively. The minima survive even after quotienting by dotted translations and the stable image. [Native derivations and finite-colour checks](odd_translation_rectangle.py)
+
+The translations of order $r$ insert one graded symmetric set of $r$ slots. In the polarized character this adds a horizontal strip to $(5,5)$. Among its summands only $(5,5,r)$ reaches four dotted slots for $1\le r\le3$. At that minimum the flavour subsets give $3,3,1$ distinct weights. The coefficient of the first recorded monomial is $24/5$ for each subset. Independent left superderivatives applied in reverse order reproduce all $278204$ rational coefficients of the seed, its balanced component and its seven descendants. [Polynomials and characters](data/su3-odd-translation-rectangle.json) · [Independent coefficient replay](review_odd_translation_rectangle.py)
+
+| Taylor diagram | Minimum level | Dimensions at the seven successive levels | Total | Through level 30 |
+|---|---:|---|---:|---:|
+| $(5,5,1)$ | 26 | $3,18,45,60,45,18,3$ | 192 | 171 |
+| $(5,5,2)$ | 28 | $3,18,45,60,45,18,3$ | 192 | 66 |
+| $(5,5,3)$ | 30 | $1,6,15,20,15,6,1$ | 64 | 1 |
+
+Cartan restriction is nonzero on each exhibited copy and commutes with classical polarization, hence is injective on the copy. Under the pagewise Cartan theorem every incoming image restricts to zero. Every outgoing target of degree at most eleven is Cartan-injective. Only the first differential from degree thirteen can reach degree twelve. Its two inputs occupy at most $13-(7-2)=8$ Taylor slots, within the verified nine-slot Ward identity. The first-order shift sends the highest weight $(5,5\mid1,1,1)$ to $(6,6\mid0,0,0)$. The unique target diagram is $(6,6)$ at length seven. The two native primes give
+
+$$
+819-407-412=0.
+$$
+
+All $192+192+64=448$ dimensions thus survive every formal perturbative order. [Nine-slot Ward identity](#degree-twelve-cartan-kernel-and-the-first-differential) · [First-prime target minors](data/su3-pure-six-six-through-seven.zip) · [Second-prime kernel and character check](data/su3-pure-six-six-through-seven-review.json)
+
+### The joint quotient and the dotted descendants
+
+First take the classical quotient by the sum of the stable image and proper products at length seven. Its degree-ten part consists of the single $(5,5)$ copy. The one-slot translation domain has dimension $5\cdot64=320$. Adding one box gives just $(6,5)$ and $(5,5,1)$, of dimensions $128$ and $192$. The pure dotted derivative detects the first, and exterior lowering detects the second. Since they are inequivalent summands of multiplicity one, the map is injective. The two dotted directions span $2\cdot64=128$ dimensions. Passing to the dotted translation quotient leaves $320-128=192$ independent single exterior derivatives of the seed copy. [Pure dotted derivative and product test](#three-colour-degree-eleven-diagrams-at-pure-dotted-charge) · [Ranks and input checks](data/su3-rectangle-translation-quotient.json)
+
+For $r=2,3$, fix a seed component with $t$ exterior slots. The six mutually anticommuting reverse shears applied to the pure seed identify this space with the $t$-th exterior power of the six dotted-direction and flavour pairs. Their top product is nonzero, so multiplying by the complementary shear product separates all subsets of a given size. Exterior lowering sends every seed component into degree-nine products. On $r$ external flavour slots followed by $t$ seed slots, lower once and translate again in the same flavour, summing over the three flavours. Commuting lowering through the $r$ translations gives $r(t+r-1)$ times the identity minus the sum of the $rt$ exchanges of one external and one seed flavour. The dotted label stays in its original seed slot. In the tensor basis each exchange has operator norm one. The restriction of the full sum to the exterior powers is self-adjoint, with upper bound $rt$. Thus the lowering and raising composite has least eigenvalue at least
+
+$$
+r(t+r-1)-rt=r(r-1)>0.
+$$
+
+Any relation in the joint quotient would give relations after every lowering, since exterior lowering commutes with dotted translation. Starting from the 192 independent first derivatives, the nonsingular composite excludes all relations for $r=2$ and then $r=3$. Direct graded commutation and explicit flavour exchanges give identical integer matrices in all fourteen sectors. Their orders at $r=2$ are $3,18,45,60,45,18,3$, and at $r=3$ they are $1,6,15,20,15,6,1$. Each determinant is positive. Finally the anticommutator of a forward shear and an exterior translation is a dotted translation or zero. Modulo dotted translations, forward shears therefore carry the minimum-level descendants to the exterior translations of every seed component. This proves the ranks in the displayed diagrams in the joint quotient. [Integer matrices and all fourteen determinants](rectangle_translation_quotient.py)
+
+Including the original rectangle, these descendants contribute $64+192+192+64=512$ dimensions to the classical quotient by stable classes, proper products and both dotted translations. At physical level $j=30-t+2r$ the contribution for fixed exterior degrees $t,r$ is $\binom6t\binom3r$. The totals at levels 24 through 30 are $1,6,18,38,63,84,92$, whose sum is $302$. These dimensions are generated by one primitive family.
+
+For its classical span before dividing by dotted translations, the dimension at level $j$ is
+
+$$
+\sum_{\substack{0\le t\le6,\;0\le r\le3\\
+                 \mathrm{exterior\ degrees}\\j-30+t-2r\in3\mathbb Z_{\ge0}}}
+\binom6t\binom3r\left(1+\frac{j-30+t-2r}{3}\right).
+$$
+
+Indeed the dotted lowering identities preserve both the stable image and products. At positive length each dotted translation is injective, and their intersection is the double image. The second translation is consequently injective modulo the first. Choose homogeneous lifts of a basis of the quotient by both translations. Induction on level shows that they generate the module over the two commuting translations. Successive injectivity gives one independent copy per monomial in the two directions by equality of dimensions at each finite level. The $1+(j-30+t-2r)/3$ choices distribute the dotted derivatives between these directions. [Dotted lowering proof](#translation-ranks-modulo-proper-products) · [Level counts](data/su3-rectangle-translation-quotient.json)
+
+~~~sh
+python -B rotation_minors.py --repository "$production" --colours 3 --prime 1000003 \
+  --weight 6 6 0 0 0 --through-length 7 --scratch "$scratch/six-six" --out "$scratch/six-six.zip"
+cmp "$scratch/six-six.zip" data/su3-pure-six-six-through-seven.zip
+python -B review_rotation_minors.py --repository "$production" --archive data/su3-pure-six-six-through-seven.zip \
+  --through-length 7 --verify data/su3-pure-six-six-through-seven-review.json
+python -B odd_translation_rectangle.py --repository "$production" --verify data/su3-odd-translation-rectangle.json
+python -B review_odd_translation_rectangle.py --repository "$production" \
+  --certificate data/su3-odd-translation-rectangle.json --verify data/su3-odd-translation-rectangle-review.json
+python -B rectangle_translation_quotient.py --verify data/su3-rectangle-translation-quotient.json
+~~~

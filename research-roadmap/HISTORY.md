@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Exterior translations of the three-colour seven-letter class
+
+The Taylor diagrams $(5,5,1),(5,5,2),(5,5,3)$ give $192+192+64=448$ formal permanent components. The pure length-seven first-order target has cohomology $819-407-412=0$. Fourteen integer determinants separate the iterated exterior derivatives in the classical quotient by stable classes, proper products and dotted translations. Together with the seed this gives $512$ dimensions, including $302$ through level 30. [Derivation and independent replays](../algorithms/su_full_jet_census_20261206/README.md#exterior-translations-of-the-three-colour-seven-letter-rectangle)
+
 ## 2026-12-07 — Translation ranks modulo proper products
 
 A quadratic change of the dotted and exterior coordinates determines the product intersection from the two lower physical levels. At three colours the intersections are $374325,612262,996189$ at levels 26–28. At four colours they are $174972,307117,535848$ at levels 23–25. [Native identity and rank checks](../algorithms/su_full_jet_census_20261206/README.md#translation-ranks-modulo-proper-products)
