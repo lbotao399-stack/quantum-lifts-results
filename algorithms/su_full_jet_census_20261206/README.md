@@ -652,6 +652,49 @@ python -B review_cartan_level_span.py --repository "$production" --colours 3 --l
 cmp "$scratch/su3-span22.json" data/su3-level22-span-review.json
 ~~~
 
+## Three-colour level 23
+
+Four additional degree-eleven charges have injective Cartan restriction. In the native order of the two dotted and three odd Taylor degrees, the exact counts are
+
+| Charge | Checked determinants | Classical dimension |
+|---|---:|---:|
+| $(2,0,5,4,0)$ | 30 | 275 |
+| $(3,2,6,0,0)$ | 29 | 330 |
+| $(8,0,2,1,0)$ | 29 | 48 |
+| $(8,0,1,1,1)$ | 29 | 90 |
+
+At each length the joint differential and Cartan minor, together with the incoming boundary rank, exhausts the finite cochain dimension. The kernel of restriction therefore vanishes in every Taylor diagram occurring in these charges. Adding the balanced charge and the one-direction witnesses gives $32$ supported diagrams among the $56$ partitions of eleven. The two conjugation parities give $477797+467070=944867$ permanent classes in these diagrams across the window. The one-direction witnesses account for $155285$ classes in wider hooks. The new native charges detect $155397-155285=112$ additional wider-hook classes. [Native minors and independent replays](data/su3-degree11-targets.zip) · [Degree-eleven characters](data/su3-degree11-census.json)
+
+At physical level 23 the $46$ dominant charges transport to all $390$ ordinary charges. Evaluating the closed products and the two holomorphic translations on the selected diagonal monomials gives a joint rank
+
+$$
+210198+82914-82716=210396.
+$$
+
+The first two dimensions are the two evaluated images, and the third is their intersection in these coordinates. The joint rank attains the native cohomology upper bound in $366$ charges, giving $185136$ classes there. The other $24$ charges form the orbits of $(1,0,4,3,3)$, $(1,0,4,4,2)$ and $(1,0,5,3,2)$. Their minors certify at least $25260$ classes. The degree-eleven character already counts $23040$ in these orbits. All outgoing differentials at physical level 23 vanish, and the Cartan evaluations kill incoming boundaries. Replacing only the previous contribution in the same charges gives
+
+$$
+317739+210396=528135,\qquad 3456928-23040+25260=3459148
+$$
+
+as lower bounds through physical levels 23 and 30 respectively. [Product and translation determinants](data/su3-level23-span.zip) · [Independent coordinate check](data/su3-level23-span-review.json) · [Charge-by-charge bounds](data/su3-level23-dressings.json)
+
+The level-19 representatives and level-17 archive are reconstructed above. The level-20 parent receipt checks 46236 cohomology representatives in 270 charges.
+
+~~~sh
+python -B degree_eleven_census.py --repository "$production" --replay --verify data/su3-degree11-census.json
+python -B review_degree_eleven.py data/su3-degree11-census.json
+python -B dressed_representatives.py --repository "$production" --colours 3 --level 20 \
+    --previous "$scratch/su3-parent19.zip" --factors "$scratch/su3-through17.zip" \
+    --previous-receipt data/su3-level19-parents-review.json \
+    --out "$scratch/su3-parent20.zip" --receipt "$scratch/su3-parent20.json"
+cmp "$scratch/su3-parent20.json" data/su3-level20-parents-review.json
+python -B review_cartan_level_span.py --repository "$production" --colours 3 --level 23 \
+    --base "$scratch/su3-parent20.zip" --archive data/su3-level23-span.zip --out "$scratch/su3-span23.json"
+cmp "$scratch/su3-span23.json" data/su3-level23-span-review.json
+python -B level23_dressings.py --verify data/su3-level23-dressings.json
+~~~
+
 ## Four-colour levels 21 and 22
 
 At charge $(1,0,3,3,3)$, length $Y=7$ and negative conjugation parity, the finite cochain dimension and adjacent boundary ranks give

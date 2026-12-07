@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Three-colour level 23 and degree-eleven Taylor diagrams
+
+Four new charge calculations extend the certified diagrams from $22$ to $32$. Their two parity totals give $477797+467070=944867$ permanent degree-eleven classes. At physical level 23 the evaluated product and translation images have joint rank $210198+82914-82716=210396$. Native upper bounds close 366 of 390 charges. The full-window lower bound through level 30 is $3459148$. [Determinants and charge bounds](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-23)
+
 ## 2026-12-07 — Complete derivative-free level 30 for both gauge families
 
 At symplectic highest weight $(7,5,3)$ the remaining two cohomology dimensions are $66796-36639-30058=99$ and $60833-24194-36639=0$. The $99$ proper products have joint determinant $74$ modulo $251$. This completes all $171+170$ nonempty symplectic and exceptional blocks. The formal permanent dimensions are $169249$ and $21926$. [Rank proof and reproduction](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-final-symplectic-column)

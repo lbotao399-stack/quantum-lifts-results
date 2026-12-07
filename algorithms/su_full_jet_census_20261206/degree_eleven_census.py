@@ -40,8 +40,13 @@ def calculate(repository, data, replay=False):
     direct = archive_weights(repository, data, archive, 3, replay, "coefficients")
     if any(sum(w) != 11 for w in direct):
         raise ValueError("A native witness has the wrong Taylor degree")
-    witnesses = direct | {w for w in tested_axes(axes, axis_review) if sum(w) == 11}
+    axis_weights = {w for w in tested_axes(axes, axis_review) if sum(w) == 11}
+    witnesses = direct | axis_weights
     diagrams, table = coefficients(11, repository)
+    axis_diagrams = {s for i, s in enumerate(diagrams) if s[0] >= 4
+                     and any(table[w][i] for w in axis_weights)}
+    if any(len(s) > 1 and s[1] != 1 for s in axis_diagrams):
+        raise ArithmeticError("A one-direction charge contains a non-hook diagram")
     detected = {s: next(w for w in sorted(witnesses) if table[w][i])
                 for i, s in enumerate(diagrams) if any(table[w][i] for w in witnesses)}
     cochain_path = data / "su3-cochains.csv.gz"
@@ -79,8 +84,10 @@ def calculate(repository, data, replay=False):
                                     if s in detected and s[0] <= 3)
             counts["wide_hooks"] += sum(m * sum(dimensions[s]) for s, m in multiplicities.items()
                                         if s in detected and s[0] >= 4 and (len(s) == 1 or s[1] == 1))
+            counts["axis_wide_hooks"] += sum(m * sum(dimensions[s]) for s, m in multiplicities.items()
+                                             if s in axis_diagrams)
     if (totals["narrow"] != old["bmn_closed"] or
-            totals["wide_hooks"] != hooks["by_degree"]["11"]["classes"]):
+            totals["axis_wide_hooks"] != hooks["by_degree"]["11"]["classes"]):
         raise ArithmeticError("Taylor multiplicities differ from the derivative-free or current-algebra calculation")
     with ZipFile(archive) as packets:
         for w in direct:
