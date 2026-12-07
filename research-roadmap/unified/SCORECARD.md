@@ -110,7 +110,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | F-B04 | None | Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio. |
 | F-B06 | None | After the generic engine exists, freeze an unseen SO(11) search window and run one fully logged budgeted discovery trial. |
 | F-E05 | None | Choose a complete d1-surviving source/target channel and decide its full d2 quotient. |
-| F-E06 | None | Test the SU3 level-29 one-derivative source or its Cartan target, and seek a positive fourth differential beyond the exclusion. |
+| F-E06 | None | Test the level-29 (5,4,1,0,0) Cartan target at three colours, or decide the full remaining source and move beyond the exclusion for a positive example. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
 | F-B05 | F-B04 | Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks. |
 | F-B07 | F-B06 | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
