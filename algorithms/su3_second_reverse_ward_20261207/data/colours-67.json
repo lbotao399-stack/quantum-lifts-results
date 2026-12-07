@@ -1,0 +1,34 @@
+{
+  "colours": 3,
+  "maximum_input_slots": 7,
+  "first_colours": [
+    6,
+    7
+  ],
+  "counts": {
+    "letter_multisets": 194,
+    "inputs": 22576,
+    "equations": 380800,
+    "2_letter_inputs": 288,
+    "nonzero_composite_coefficients": 846896,
+    "composite_0_coefficients": 87864,
+    "composite_1_coefficients": 70940,
+    "composite_2_coefficients": 351956,
+    "composite_3_coefficients": 336136,
+    "3_letter_inputs": 22288
+  },
+  "composite_coefficient_sha256": "9ad8008fa7bcfec96d788bd718b8521d257278e44dd39acec3bbd932ad1c0e79",
+  "native_input_sha256": {
+    "algorithms/su3_j30_classical_ranks/bmn_return/reverse_ward.py": "8dbe07ccc7c5a3da26b50e46e7cdb35af607bfde766232cd9f4ab9ac4246a390",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q2d_exact.py": "82c3e784224d31ca4b71b8d79775f1c9751b633ee3c5ec8132b598e313115af8",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/upstream/q2bmn.py": "c7cf501e540c80ac89913e60a0832d179e397901ab5e19bfac51303859ed8c69",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q1d_exact.py": "ff16e187f31f63888550ad2e2caabc81bf2b6c96a6046b093430da84c643e739",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/q1.py": "cdcb3b6cef93c8253f65ffe17b3f129a3abba320eae8d881055635c3cae05acb",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py": "779c524c1283715feb6fe03d50fa8b23d596f04d134d791daa8394524d2a5dc8"
+  },
+  "first_order_input_sha256": {
+    "algorithms/su_full_jet_census_20261206/data/reverse-ward-nine.json": "9e27d5435511762419ababb1663a20518ea8a7c9325c93f3ab11852e46fbd032",
+    "algorithms/su_full_jet_census_20261206/data/reverse-ward-nine-native.json": "3c0073c913177b63ac8f0a89a0b91e1b27733738e79efeb816309d83856f8db3"
+  }
+}
