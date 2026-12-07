@@ -1183,9 +1183,9 @@ Maximum: **17 points**.
 
 **Scored prerequisites:** F-C03, L-B08.
 
-**Assessment:** The fixed omega rank theorem is established; a general generator classification is not.
+**Assessment:** The seven-letter rectangle has an exact rank classification for SU(N) with N at least three. Its only nonzero member in that range has algebra rank two. The rank-three discovery prerequisite and the three held-out validations required for this gate remain open.
 
-**Next calculation:** Derive a relation-space recursion or representation-theoretic construction from a certified new family.
+**Next calculation:** Obtain a qualifying prospectively registered generator at algebra rank at least three and reserve three independent validation cases for its rank or charge rule.
 
 #### Source test L-B09
 
@@ -1205,7 +1205,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [rank_window](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/rank_persistence/README.md); [f1_tower](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-su3-f1-tower/ALL_ORDER_PROOF.md).
+**Pinned evidence:** [rank_window](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/rank_persistence/README.md); [f1_tower](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-su3-f1-tower/ALL_ORDER_PROOF.md); [seven_letter_rectangle_colour_classification](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f21ba2ad842f7399c5361aa3732d470e933e5d43/algorithms/su_full_jet_census_20261206/README.md#disappearance-of-the-rectangle-at-four-and-all-higher-colours).
 
 ### L-B10
 
