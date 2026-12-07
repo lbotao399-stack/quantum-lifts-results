@@ -4,44 +4,15 @@ from collections import Counter
 from functools import cache
 from itertools import product
 import json
-from math import factorial, prod
 from pathlib import Path
 
 from bmn_taylor_descendants import weyl_shifts
-from cochain_dimensions import colour_traces, cycle_subsets
+from cochain_dimensions import colour_traces
 from degree_eleven_rotations import rotation_character
 from degree_ten_census import digest, read
-from review_cochain_dimensions import permutations_by_type
+from polarized_cochains import polarized_column
 from schur_census import characters
 from schur_characters import branching, partitions, transpose
-
-
-@cache
-def equivariant_surjections(slots, letters):
-    """Count onto maps intertwining the two given permutations."""
-    return sum(coefficient * prod(sum(k for k in kept if d % k == 0) for d in slots)
-               for kept, coefficient in cycle_subsets(letters))
-
-
-def polarized_column(shape, length, colour, character):
-    degree = sum(shape)
-    slot_types = [(s, size * character(shape, s)) for s, size in permutations_by_type(degree).items()]
-    total = Counter()
-    for letters, size in permutations_by_type(length).items():
-        multiplicity, remainder = divmod(
-            sum(value * equivariant_surjections(s, letters) for s, value in slot_types if value),
-            factorial(degree))
-        if remainder:
-            raise ArithmeticError("The induced slot character is not integral")
-        trace, conjugated = colour(3, letters)
-        factor = size * (-1)**(length - len(letters)) * multiplicity
-        for parity in (-1, 1):
-            total[parity] += factor * (trace + parity * conjugated)
-    for parity in (-1, 1):
-        total[parity], remainder = divmod(total[parity], 2 * factorial(length))
-        if remainder or total[parity] < 0:
-            raise ArithmeticError("Invalid projected cochain dimension")
-    return total
 
 
 def calculate(repository, data):
@@ -94,7 +65,7 @@ def calculate(repository, data):
         if any(v < 0 for v in remaining.values()):
             raise ArithmeticError("Negative multiplicity after subtracting the known summands")
         for length in (9, 10, 11):
-            direct = polarized_column(shape, length, colour, character)
+            direct = polarized_column(3, shape, length, colour, character)
             if any(remaining[length, p] != direct[p] for p in (-1, 1)):
                 raise ArithmeticError(("The polarized and ordinary cochains disagree", shape, length))
         resolved[shape] = remaining

@@ -1212,3 +1212,34 @@ The six forward shears anticommute, commute with the full supercharge with the g
 ~~~sh
 python -B narrow_second_sources.py --repository "$production" --verify data/su3-narrow-second-sources.json
 ~~~
+
+## Three-colour degree-eleven diagrams at pure dotted charge
+
+At three colours the pure dotted rotation highest weights $(6,5)$ and $(7,4)$ occur at physical level 33. Each selects just its own two-row Taylor diagram. At every length the incoming rank plus the rank of the outgoing matrix stacked with Cartan restriction equals the middle dimension. For example, at $(6,5)$ and length seven the ranks give
+
+$$
+627-364-262=1,\qquad 627-364-263=0.
+$$
+
+The first equality counts cohomology. The second bounds its Cartan kernel. The outgoing rank equals the incoming rank at the next length. A separate nullspace computation at $1000033$ gives the same ranks and Cartan dimensions as the minors at $1000003$. The colour and slot characters of the polarized cochains supply the independent dimensions outside the registered ordinary-charge table. [Adjacent minors](data/su3-degree11-pure-rotations.zip) · [Second-prime replay](data/su3-degree11-pure-review.json)
+
+| Taylor diagram | Length four | Length six | Length seven | All other lengths |
+|---|---:|---:|---:|---:|
+| $(6,5)$ | 1 | 3 | 1 | 0 |
+| $(7,4)$ | 2 | 4 | 0 | 0 |
+
+Take every product of translated basic two-letter traces at ordinary charges $(6,5),(7,4),(8,3)$. Their respective rational diagonal ranks at length four are $10,9,7$, and at length six they are $11,8,4$. Adjacent differences give $1,2$ and $3,4$, exhausting the positive classes in the table. Each factor of a proper degree-eleven product has degree at most nine. In every possible lower pure dotted charge at $(6,5)$ the negative-parity cohomology vanishes, by the signed index and the previously proved Cartan injection.
+
+At length seven, differentiate the 229-term $(5,5)$ primitive. The two native translations contain 1347 and 1154 trace terms. Each has 30 nonzero diagonal coefficients. Independent exterior-monomial evaluation gives $24/5$ and $-48/5$ at the respective first stored monomials. Since the parent is a dotted rotation singlet, the translations form a doublet. They exhaust the negative $(6,5)$ copy.
+
+Polarization commutes with products and Cartan restriction. Each outgoing target has Taylor degree at most ten, where restriction is injective, and every incoming image restricts to zero. All components are permanent under the pagewise Cartan theorem. Signed cycles and strip tableaux give the two dimensions $128$ and $256$. The product dimension is $4\cdot128+6\cdot256=2048$. The copy containing the translated primitive contributes the remaining $128$. The level counts at 27 through 33 are $34,204,510,680,510,204,34$. The first four add $1428$ dimensions to the previous degree-eleven lower bound through level 30. [Exact product ranks, translations and weights](data/su3-degree11-pure.json)
+
+~~~sh
+python -B rotation_minors.py --repository "$production" --colours 3 \
+    --weight 6 5 0 0 0 --weight 7 4 0 0 0 --prime 1000003 \
+    --scratch "$scratch/pure-eleven" --out "$scratch/su3-degree11-pure-rotations.zip"
+cmp "$scratch/su3-degree11-pure-rotations.zip" data/su3-degree11-pure-rotations.zip
+python -B review_rotation_minors.py --repository "$production" \
+    --archive data/su3-degree11-pure-rotations.zip --verify data/su3-degree11-pure-review.json
+python -B degree_eleven_pure.py --repository "$production" --verify data/su3-degree11-pure.json
+~~~

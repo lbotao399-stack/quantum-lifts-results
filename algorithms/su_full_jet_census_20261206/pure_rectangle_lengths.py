@@ -16,9 +16,9 @@ from review_rotation_minors import checked_minor
 from rotation_minors import native_inputs, seed_for
 
 
-def product_ranks(su, weight):
+def product_ranks(su, weight, colours=4):
     a, b = weight
-    diagonal = Diagonal(4, (a, b, 0, 0, 0))
+    diagonal = Diagonal(colours, (a, b, 0, 0, 0))
     generators = [(i, j) for i in range(1, a + 1) for j in range(1, b + 1)]
     sign, word = su.canonical_multi((((1, 0, ()), (0, 1, ())),))
 

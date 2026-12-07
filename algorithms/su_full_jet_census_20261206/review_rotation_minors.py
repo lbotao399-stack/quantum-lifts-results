@@ -10,6 +10,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 from bmn_taylor_descendants import weyl_shifts
+from polarized_cochains import rotation_dimensions
 from rotation_minors import native_inputs, seed_for
 from schur_census import characters
 
@@ -66,7 +67,8 @@ def review(repository, data, packet):
                     or check["prime"] != other_prime or check["seed"] != seed or check["j"] != 2*q+sum(w[:2])
                     or [b["Y"] for b in check["blocks"]] != list(range(1,q+1))):
                 raise ValueError("The independent chain covers a different sector")
-            dimensions = highest_dimensions(ordinary,w)
+            dimensions = (highest_dimensions(ordinary, w) if w in ordinary
+                          else rotation_dimensions(repository, n, w))
             if dimensions[0]:
                 raise ArithmeticError("A positive weight cannot contain the unit")
             checked = []

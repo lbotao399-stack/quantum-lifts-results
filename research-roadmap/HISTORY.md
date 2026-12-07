@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Degree-eleven three-colour product and translation classes
+
+At three colours the degree-eleven Taylor diagrams $(6,5)$ and $(7,4)$ contribute 2176 permanent components. Proper products account for 2048, and the remaining 128 belong to the copy containing the translation of the seven-letter primitive. [Native ranks and rational representatives](../algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-eleven-diagrams-at-pure-dotted-charge)
+
 ## 2026-12-07 — Complete four-colour rectangle and two three-colour source diagrams
 
 The four-colour rectangle $(6,6)$ has classical copy counts $1,1,2,1$ at lengths $4,6,8,9$ and zero at all other lengths. The first four copies are products of completed lower-degree classes. The last is the nine-letter primitive. Together they give 320 formal permanent dimensions. At three colours the unresolved level-29 and level-30 second-order sources reduce to $(4,3,3,3,1)$ and $(4,4,3,3)$. Forward shears exclude loss of the six-dimensional target without loss of the top singlet. [Four-colour maps and products](../algorithms/su_full_jet_census_20261206/README.md#all-lengths-of-the-four-colour-rectangle) · [Second-order sources](../algorithms/su_full_jet_census_20261206/README.md#two-source-diagrams-for-the-three-colour-second-differential)
