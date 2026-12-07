@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Complete three-colour level 23
+
+The three missing rotation sectors have zero Cartan kernel at every length. The full level has $210198+82914-82716=210396$ classes across all 390 ordinary charges. The quotient by proper products has dimension $198$ and is spanned by translations. Ten rotation witnesses certify 44 Taylor diagrams at degree eleven. Their $1657731$ permanent classes raise the three-colour bound through level 30 to $4758961$. [Proof, minors and second-prime replay](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-23-from-rotation-highest-weights)
+
 ## 2026-12-07 — Degree-twelve Cartan restriction and the nine-slot Taylor identity
 
 At three colours the balanced length-nine block has classical dimension $11316-5439-5739=138$ and Cartan rank $137$. All $9674274$ native component equations of the first-order reverse Taylor identity vanish with the solved correction. The three-colour narrow degree-thirteen dimension is $703356$, with every class permanent. Two order-two channels of dimensions $6$ and $1$ remain possible at degree twelve. The full-window lower bounds are $4419225$ and $6992392$. [Ranks, proof and replay](../algorithms/su_full_jet_census_20261206/README.md#degree-twelve-cartan-kernel-and-the-first-differential)

@@ -914,3 +914,60 @@ cmp "$scratch/reverse-ward-nine-native.json" data/reverse-ward-nine-native.json
 python -B narrow_taylor_ward.py --source "$scratch/su3-bmn.json" --verify data/su3-narrow-ward.json
 python -B review_narrow_taylor.py --repository "$production" --verify data/narrow-character-review.json
 ~~~
+
+## Complete three-colour level 23 from rotation highest weights
+
+At letter number $Y$ the classical differential $Q_0$ increases length by one. Cartan restriction $\rho_C$ kills its image. The incoming image thus lies in the joint kernel of the outgoing differential and restriction. At the rotation highest weight $(1,0,5,3,2)$, in dotted-first order, the length-eight cochain dimension is $3191$. The incoming, outgoing and stacked outgoing-plus-Cartan matrices have minors of orders $1607,1544,1584$, with determinants $361685,822832,727403$ modulo $1000003$. Hence
+
+$$
+\dim\ker(\rho_C|_{H(Q_0)})\leq3191-1607-1584=0.
+$$
+
+The same saturation at the following length fixes the outgoing rank to $1544$, so the length-eight cohomology dimension is $3191-1607-1544=40$. The certificates give all lengths from one to eleven. A second calculation at $1000033$ constructs fresh highest-weight trace frames, checks the simple-root raising equations, computes the nullspace of $Q_0$, and restricts its basis to diagonal matrices. Its ranks agree at all 110 weight/length pairs. Both calculations use the pinned native letter differential. The independent finite cochain counts come from the ordinary charge table by Weyl alternation. [Level-23 minors](data/su3-level23-rotation.zip) · [Second-prime replay](data/su3-level23-rotation-review.json) · [Seven further weights](data/su3-degree11-rotation-extra.zip) · [Their replay](data/su3-degree11-rotation-extra-review.json)
+
+Classical jet splitting and Cartan restriction commute with permutation of the eleven polarized Taylor slots. Over the rationals, the kernel therefore decomposes into symmetric-group representations. If a diagram occurred in that kernel, each rotation highest weight with positive multiplicity in the diagram would contain a kernel copy. For each of the three highest weights below, precisely one diagram outside the previous list of 34 occurs, with multiplicity one. The two columns count the negative and positive charge-conjugation parities in the entire rotation highest weight.
+
+| Dotted and flavour degrees | Further diagram | Negative | Positive |
+|---|---|---:|---:|
+| $(1,0,4,3,3)$ | $(4,3,3,1)$ | 14 | 14 |
+| $(1,0,4,4,2)$ | $(4,3,2,2)$ | 20 | 25 |
+| $(1,0,5,3,2)$ | $(4,3,2,1,1)$ | 51 | 52 |
+
+Weyl alternation on strip tableaux gives each multiplicity. Restricting the symmetric-group character to permutations of the dotted and flavour slots reproduces it independently. A flavour cycle of length $k$ supplies the exterior sign $(-1)^{k-1}$. On diagonal matrices charge conjugation acts by $(-1)^Y$, so injectivity converts the two signed cochain indices to the two cohomology dimensions. At level 23 this accounts for all 132 degree-eleven charges. Together with the lower degrees this gives the entire level, including both conjugation parities and all derivatives. The product and translation subspaces were computed independently on the [390 ordinary charges](data/su3-level23-span-review.json).
+
+$$
+162606+23880+23910=210396=210198+82914-82716,\qquad
+210396-210198=198,\qquad 317739+210396=528135.
+$$
+
+Translations span the quotient by proper products. Every outgoing perturbative target of a degree-eleven class has degree at most ten, where Cartan restriction is injective. Every incoming boundary restricts to zero. The ten rotation witnesses increase the number of Cartan-injective degree-eleven diagrams from 34 to 44 out of 56. Through physical level 30 the permanent lower bound consequently increases by $339736$, with
+
+$$
+1657731-1317995=339736,\qquad 4419225+339736=4758961
+$$
+
+classes in the updated bound. The three level-23 diagrams already contributed $142080$ to the preceding bound. [Rotation characters and disjoint counts](data/su3-degree11-rotations.json) · [Character calculation](degree_eleven_rotations.py)
+
+Use a clean scratch directory and the [native source checkout](https://github.com/lbotao399-stack/quantum-lifts-results/tree/c778cd7c3ceb72ad8082d791b2aee5f0df082164).
+
+~~~sh
+for packet in su3-level23-rotation su3-degree11-rotation-extra
+do
+  case "$packet" in
+    su3-level23-rotation)
+      set -- --weight 1 0 4 3 3 --weight 1 0 4 4 2 --weight 1 0 5 3 2 ;;
+    su3-degree11-rotation-extra)
+      set -- --weight 1 1 3 3 3 --weight 2 0 3 3 3 --weight 3 0 4 4 0 \
+        --weight 3 0 5 3 0 --weight 3 3 5 0 0 --weight 4 2 5 0 0 --weight 7 0 2 2 0 ;;
+  esac
+  python -B rotation_minors.py --repository "$production" --colours 3 --prime 1000003 "$@" \
+    --scratch "$scratch/$packet" --out "$scratch/$packet.zip"
+  cmp "$scratch/$packet.zip" "data/$packet.zip"
+  python -B review_rotation_minors.py --repository "$production" --archive "data/$packet.zip" \
+    --verify "data/$packet-review.json"
+done
+python -B degree_eleven_rotations.py --repository "$production" \
+  --packet data/su3-level23-rotation.zip data/su3-level23-rotation-review.json \
+  --packet data/su3-degree11-rotation-extra.zip data/su3-degree11-rotation-extra-review.json \
+  --verify data/su3-degree11-rotations.json
+~~~
