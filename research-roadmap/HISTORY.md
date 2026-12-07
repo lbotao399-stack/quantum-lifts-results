@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Proper products on four mixed Taylor charges
+
+Independent evaluations of the integral trace products at primes 1000003 and 1000033 give $752+2275+414+1385=4826$ independent classes. The joint stable-colour and product census covers 5452 of 7363 positive three-colour charges and 4021 of 5542 positive four-colour charges. L-B06 remains partial. [Length ranks and reproduction](../algorithms/su_full_jet_census_20261206/README.md#proper-products-on-four-mixed-taylor-charges)
+
 ## Stable colour in the two unitary windows
 
 The classical stable-colour and proper-product ranks are now exact together on 5243 nonzero three-colour charges and 3841 nonzero four-colour charges. Their fortuitous quotients have dimensions 329 and zero. At three-colour degree eleven the stable image has dimension $2070090-255=2069835$ through level 30. [Stable trace proof and per-charge ranks](../algorithms/su_full_jet_census_20261206/README.md#stable-colour-and-the-proper-product-quotient)

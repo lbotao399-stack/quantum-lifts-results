@@ -2088,3 +2088,39 @@ for n in 3 4; do
     --charges "$charges" --packet "$packet.json" --verify "$packet-review.json"
 done
 ~~~
+
+## Proper products on four mixed Taylor charges
+
+Each column is a product of at least two positive-degree single traces. Applying the classical differential to each trace gives zero before imposing any finite-colour trace relation. The same traces at higher colour rank therefore lift every listed product. On diagonal matrices the entries supercommute, so every classical boundary evaluates to zero. For each evaluation, assign integral values to the even Cartan coordinates and integral multiples of exterior generators to the odd coordinates. A square evaluation minor with nonzero residue has nonzero integer determinant. At distinct letter lengths the resulting cohomology classes are independent.
+
+| Group | Dotted-first ordinary charge | Lengths | Ranks in increasing length | Total |
+|---|---|---|---|---:|
+| $SU(3)$ | $(3,0,5,4,0)$ | 6–11 | 4, 58, 207, 282, 168, 33 | 752 |
+| $SU(3)$ | $(2,0,6,2,2)$ | 6–12 | 12, 175, 571, 839, 528, 140, 10 | 2275 |
+| $SU(4)$ | $(4,0,6,1,0)$ | 6–10 | 24, 95, 173, 103, 19 | 414 |
+| $SU(4)$ | $(3,0,4,4,0)$ | 6–11 | 37, 223, 516, 452, 149, 8 | 1385 |
+
+Each total attains the dimension from the complete native cohomology calculation at that charge. The quotient by proper products is a polynomial representation of the polarized Taylor slots. Its weight multiplicities are nonnegative. A zero quotient at one weight therefore excludes every diagram occurring at that weight. The three-colour rows settle four further diagrams and the four-colour rows settle three. At length nine in the second row the independent determinants are recorded for all 839 products. The replay expands the native trace words into ordered Cartan coordinates, multiplies exterior monomials explicitly and evaluates each selected minor at both primes. [Three-colour determinants](data/su3-evaluated-products-review.json) · [Four-colour determinants](data/su4-evaluated-products-review.json)
+
+Across the two registered windows, the joint stable-colour and product classification now includes 5429 nonzero three-colour charges with dimension $3456564$ and stable image $3456235$, and 4000 nonzero four-colour charges with dimension and stable image $2836954$. The newly classified classical dimensions are $3456564-3230136=226428$ and $2836954-2461285=375669$. [Three-colour charge table](data/su3-evaluated-product-window.json) · [Four-colour charge table](data/su4-evaluated-product-window.json)
+
+~~~sh
+for n in 3 4; do
+  case "$n" in
+    3) census=data/su3-level26-nine-edges.json; charges=data/su3-level26-formal-charges.json
+       set -- --weight 3 0 5 4 0 --weight 2 0 6 2 2 ;;
+    4) census=data/su4-level24-ten-edges.json; charges=data/su4-level24-formal-charges.json
+       set -- --weight 4 0 6 1 0 --weight 3 0 4 4 0 ;;
+  esac
+  faces="data/su$n-evaluated-products"
+  window="data/su$n-evaluated-product-window"
+  python -B evaluated_product_faces.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --census "$census" --colours "$n" --lanes 7 "$@" --verify "$faces.json"
+  python -B review_evaluated_product_faces.py --repository "$production" --charges "$charges" \
+    --packet "$faces.json" --verify "$faces-review.json"
+  python -B stable_colour_window.py --colours "$n" --source "$scratch/su$n-bmn.json" \
+    --charges "$charges" --faces "$faces.json" --verify "$window.json"
+  python -B review_stable_colour_window.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --charges "$charges" --faces "$faces.json" --packet "$window.json" --verify "$window-review.json"
+done
+~~~

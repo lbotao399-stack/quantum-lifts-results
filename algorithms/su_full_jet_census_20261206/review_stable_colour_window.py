@@ -47,7 +47,7 @@ def single_trace_check(repository, characters):
     return tests
 
 
-def check(repository,data,source,charges,packet):
+def check(repository,data,source,charges,packet,faces=None):
     item = read(packet)
     n, end = item["colours"],item["cutoff"]
     if (n not in CUTOFFS or end != CUTOFFS[n] or item["derivative_free_blob"] != SOURCE_BLOBS[n]
@@ -55,6 +55,9 @@ def check(repository,data,source,charges,packet):
                                     "quotient_after_products_and_dotted_translations"]):
         raise ValueError("Wrong scope or output columns")
     fixed = {charges.name:charges, charges.stem+"-review.json":charges.with_name(charges.stem+"-review.json")}
+    if faces is not None:
+        fixed[faces.name]=faces
+        fixed[faces.stem+"-review.json"]=faces.with_name(faces.stem+"-review.json")
     for name,value in item["input_sha256"].items():
         if Path(name).name!=name or digest(fixed.get(name,data/name))!=value:
             raise ValueError(("Input changed",name))
@@ -68,6 +71,25 @@ def check(repository,data,source,charges,packet):
             or read(fixed[charges.stem+"-review.json"])["packet_sha256"]!=digest(charges)):
         raise ValueError("The reviewed product and cohomology inputs are required")
     deficits = {tuple(s):v for s,v in base["diagram_codimensions"]}
+    colour_traces(repository)
+    from exact_dims import partitions, character
+    saturated=set()
+    if faces is not None:
+        reviewed=read(fixed[faces.stem+"-review.json"])
+        if (reviewed["packet_sha256"]!=digest(faces) or reviewed["colours"]!=n
+                or reviewed["charges_sha256"]!=digest(charges)
+                or reviewed["charge_review_sha256"]!=digest(fixed[charges.stem+"-review.json"])):
+            raise ValueError("The stable product witness has a different review")
+        classical_faces={tuple(w):h for w,h,_ in read(charges)["exact_ordinary_charges"]}
+        for row in reviewed["faces"]:
+            w=tuple(row["weight"])
+            if (sum(r[1] for r in row["length_ranks_and_determinants"])!=classical_faces[w]
+                    or any(not r[2] or not r[3] for r in row["length_ranks_and_determinants"])):
+                raise ArithmeticError("The two-prime determinants do not span the measured cohomology")
+            saturated.update(cycle_characters(sum(w),[w],character)[w])
+        for s in saturated:
+            if deficits.setdefault(s,0):
+                raise ArithmeticError("An evaluated product face meets a nonzero quotient")
     raw = source.read_bytes()
     if sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()!=SOURCE_BLOBS[n]:
         raise ValueError("The derivative-free native source differs")
@@ -96,8 +118,6 @@ def check(repository,data,source,charges,packet):
     if item["diagram_product_quotients"]!=[[list(s),v] for s,v in sorted(deficits.items())]:
         raise ArithmeticError("A diagram product multiplicity differs")
 
-    colour_traces(repository)
-    from exact_dims import partitions, character
     stable, bad_after_one = {}, {():False}
     for q in range(1,end//2+1):
         for s in partitions(q):
@@ -108,7 +128,7 @@ def check(repository,data,source,charges,packet):
             # One downward Young branch for each restricted slot. A second
             # branch is required because a positive one-slot trace vanishes.
             bad_after_one[s]=any(bad_after_one[t] or (bool(t) and stable.get(t)!=0) for t in removable)
-            if len(s)==1 or s[1]==1:
+            if len(s)==1 or s[1]==1 or s in saturated:
                 stable[s]=0
             elif s in bmn or s in rectangle:
                 stable[s]=bmn[s] if s in bmn else rectangle[s]
@@ -170,11 +190,12 @@ if __name__=="__main__":
     for name in ("repository","source","charges","packet"):
         p.add_argument("--"+name,type=Path,required=True)
     p.add_argument("--data",type=Path,default=Path(__file__).resolve().parent/"data")
+    p.add_argument("--faces",type=Path)
     out=p.add_mutually_exclusive_group(required=True)
     out.add_argument("--out",type=Path)
     out.add_argument("--verify",type=Path)
     a=p.parse_args()
-    result=check(a.repository.resolve(),a.data,a.source,a.charges,a.packet)
+    result=check(a.repository.resolve(),a.data,a.source,a.charges,a.packet,a.faces)
     raw=(json.dumps(result,indent=2)+"\n").encode()
     if a.out:
         a.out.write_bytes(raw)

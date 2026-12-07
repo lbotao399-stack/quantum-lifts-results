@@ -14,42 +14,46 @@ from schur_characters import branching
 from sparse_minor import minor
 
 
-def polarize(su, expression, number):
-    """Coefficient with exactly 'number' scalar slots changed to the second flavour."""
+def polarize(su, expression, number, third=0):
+    """Coefficient with specified numbers of second- and third-flavour scalar slots."""
     result = Counter()
     for (word,), c in expression.items():
         scalar = [i for i, letter in enumerate(word) if letter[2] == (0,)]
         for sites in combinations(scalar, number):
-            changed = list(word)
-            for i in sites:
-                a, b, _ = changed[i]
-                changed[i] = a, b, (1,)
-            result[(tuple(changed),)] += c
+            for extra in combinations([i for i in scalar if i not in sites], third):
+                changed = list(word)
+                for flavour, indices in ((1, sites), (2, extra)):
+                    for i in indices:
+                        a, b, _ = changed[i]
+                        changed[i] = a, b, (flavour,)
+                result[(tuple(changed),)] += c
     return su.canonical(result)
 
 
 def factors(su, n, weight, diagonal):
     @cache
-    def seed(length, forward, second, exterior):
+    def seed(length, forward, second, third, exterior):
         expr = {(((0, 0, (0,)),) * length,): 1}
         for axis in range(2):
             if forward & (1 << axis):
                 expr = trace_action(su, expr, axis, 0, "forward")
-        expr = polarize(su, expr, second)
-        for flavour in range(2):
+        expr = polarize(su, expr, second, third)
+        for flavour in range(3):
             if exterior & (1 << flavour):
                 expr = trace_action(su, expr, 0, flavour, "translation")
         return expr
 
     traces = []
     for length in range(2, n + 1):
-        for forward, exterior in product(range(4), repeat=2):
+        for forward, exterior in product(range(4), range(8 if weight[4] else 4)):
             remaining = length - forward.bit_count()
-            for second in range(remaining + 1):
-                t = (remaining - second + (exterior & 1), second + (exterior >> 1), 0)
+            for second, third in product(range(remaining+1), range(min(weight[4],remaining)+1)):
+                if second+third > remaining:
+                    continue
+                t = (remaining-second-third+(exterior&1), second+((exterior>>1)&1), third+(exterior>>2))
                 if any(x > cap for x, cap in zip(t, weight[2:], strict=True)):
                     continue
-                expr = seed(length, forward, second, exterior)
+                expr = seed(length, forward, second, third, exterior)
                 for a in range(forward & 1, weight[0] + 1):
                     value = expr
                     for b in range(forward >> 1, weight[1] + 1):
