@@ -1822,9 +1822,10 @@
         "su4_level23_four_rotations",
         "unitary_formal_rotation_indices",
         "su4_complete_level23_and_one_dot_products",
-        "unitary_twelve_slot_reverse_ward"
+        "unitary_twelve_slot_reverse_ward",
+        "unitary_taylor_component_indices"
       ],
-      "next_action": "Evaluate the first-order multiplicity-space maps on the remaining determinant-related diagram pairs and the second-order maps with their full homogeneous corrections.",
+      "next_action": "Compute the residual ranks on the determinant-partner multiplicity spaces and the possible second-order maps with their complete homogeneous corrections.",
       "id": "L-D10",
       "track": "E",
       "points": 1,
@@ -1839,7 +1840,7 @@
         "L-D06"
       ],
       "receipts": [],
-      "assessment": "The twelve-slot Ward identity rules out 44 SU(3) and 39 SU(4) first-order rotation pairs. For SU(3) through level 30 the final dimension is at least 13474438, with 52 first- and 21 second-order pairs left. For SU(4) through level 28 it is at least 16334143, with 37 first- and 16 second-order pairs left. Exact final dimensions are available for 5456/7364 and 3959/5543 whole charges, respectively. Other gauge families and the named targets remain open."
+      "assessment": "The Taylor-component Euler bounds on the final dimensions are 15308712 for SU(3) through level 30 and 17772227 for SU(4) through level 28. The unresolved rotation pairs number 52 and 37 at order one and 21 and 16 at order two. Exact final dimensions were certified for 5456/7364 and 3959/5543 whole charges. The other gauge families and named targets remain open."
     },
     {
       "title": "Known protected sectors are rigorously removed from the instanton search",
