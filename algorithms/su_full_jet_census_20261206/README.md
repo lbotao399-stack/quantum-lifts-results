@@ -1111,3 +1111,31 @@ python -B pure_dotted_cycle.py --repository "$production" --scan data/su4-pure-d
 python -B review_pure_dotted_cycle.py --repository "$production" --scan data/su4-pure-dotted-index-scan.json --cycle data/su4-pure-rational-cycle.json --verify data/su4-pure-rational-cycle-review.json
 python -B pure_dotted_family.py --repository "$production" --ledger "$ledger" --frozen-evidence "$evidence" --linked-report "$report" --verify data/su4-pure-family.json
 ~~~
+
+## The nine-letter rectangle at every colour
+
+In the negative charge-conjugation eigenspace at length nine, the dotted Taylor diagram $(6,6)$ has one primitive copy for $SU(4)$ and zero for every other $SU(N)$ with $N\geq2$. The three predictions for five, six and seven colours were committed before either specialization. [Frozen predictions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/9cba454afc7f003704dcc0ef450828e2c0cfd58b/algorithms/su_full_jet_census_20261206/data/nine-letter-rank-registration.json)
+
+| Colours | Dimensions at lengths 8, 9, 10 | Incoming rank | Outgoing rank | Middle cohomology |
+|---:|---:|---:|---:|---:|
+| 3 | 293, 141, 36 | 108 | 33 | 0 |
+| 4 | 990, 720, 302 | 470 | 249 | 1 |
+| 5 | 1256, 1081, 554 | 649 | 432 | 0 |
+| 6 | 1275, 1131, 607 | 666 | 465 | 0 |
+| 7 | 1275, 1133, 609 | 666 | 467 | 0 |
+
+Each cochain count is the difference of the $(6,6)$ and $(7,5)$ weight multiplicities in negative parity. The traceless colour character and an independent sum over symmetric-group diagrams give the same two weight traces. Stable negative cohomology vanishes at every length. Successive subtraction of the preceding rank from each stable cochain dimension therefore gives stable incoming and outgoing ranks $666$ and $467$ at length nine.
+
+Integer products of traces with paired dotted slots supply source vectors of highest weight. The two replays split their letters independently, specialize the images to traceless matrices and select square minors of integer coefficients. One evaluates trace coefficients directly modulo $1000003$ after integer contraction. The other polarizes all occurrences and matches signed permutations, using $1000033$. The selected source trials, coefficient coordinates, column indices and nonzero determinants reproduce every rank lower bound in the table. The two adjacent images satisfy the chain condition, so the middle dimension minus these lower bounds bounds the cohomology from above. At four colours the published rational primitive supplies the matching lower bound. Its Cartan detector kills boundaries, stable classes, all proper products and both translations. The resulting primitive multiplicity is one. [First minors](data/nine-letter-rank-minors.json) · [Independent minors](data/nine-letter-rank-review.json) · [Primitive certificate](data/su4-pure-rational-cycle-review.json)
+
+For $SU(2)$, conjugation by the invariant alternating matrix sends every traceless matrix to its negative transpose. Charge conjugation is inner and every invariant trace has positive parity. For higher colours, evaluation on an upper-left block restricts every trace word to the same word. These words span the invariant cochains, so restriction is surjective at each length and commutes with the differential, dotted rotations and charge conjugation. At seven colours the three adjacent dimensions equal the stable dimensions $(1275,1133,609)$. All intervening restriction maps from higher colours are therefore isomorphisms on the three spaces. The middle cohomology vanishes for every $N\geq7$.
+
+Restricting the four-colour cycle to three colours gives the zero cohomology class. Conversely a closed lift to five colours would be exact there and would restrict to an exact four-colour class, contradicting its nonzero Cartan coefficient. The same obstruction holds at every higher colour. [Classification receipt](data/nine-letter-classification.json)
+
+From this directory, use the native production revision `c778cd7c3ceb72ad8082d791b2aee5f0df082164` in `$production`.
+
+~~~sh
+python -B nine_letter_rank_maps.py --repository "$production" --verify data/nine-letter-rank-minors.json
+python -B nine_letter_rank_maps.py --repository "$production" --independent --verify data/nine-letter-rank-review.json
+python -B nine_letter_classification.py --verify data/nine-letter-classification.json
+~~~

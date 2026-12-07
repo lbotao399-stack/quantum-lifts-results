@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Complete rank classification of the nine-letter rectangle
+
+At negative parity and length nine the $(6,6)$ Taylor diagram has primitive multiplicity one at four colours and zero at every other unitary colour number $N\geq2$. Independent determinants certify all ten finite adjacent ranks. At seven colours the three cochain dimensions equal the stable dimensions. All three frozen predictions hold. [Registration, proof and replays](../algorithms/su_full_jet_census_20261206/README.md#the-nine-letter-rectangle-at-every-colour)
+
 ## 2026-12-07 — Preregistered rank-three unitary discovery
 
 At four colours the first charge selected among 87 is $(6,6,0,0,0)$. A rational nine-letter negative-parity cycle has nonzero Cartan restriction. The stable dimension in its parity is zero, all 45 possible nontrivial lower factor charges have zero negative cohomology, and the two degree-eleven translation sources have zero length-nine diagonal restriction. An independent polarized matrix-unit calculation cancels all 8016 derivative terms on complete finite frames of total dimension 4542. The earlier four-colour threshold belongs to a different Taylor diagram. [Registration, explicit representative, inventory and replay](../algorithms/su_full_jet_census_20261206/README.md#preregistered-four-colour-discovery-at-dotted-charge-66)
