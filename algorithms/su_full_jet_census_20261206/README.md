@@ -1691,3 +1691,30 @@ python -B review_odd_translation_rectangle.py --repository "$production" \
   --certificate data/su3-odd-translation-rectangle.json --verify data/su3-odd-translation-rectangle-review.json
 python -B rectangle_translation_quotient.py --verify data/su3-rectangle-translation-quotient.json
 ~~~
+
+## Four-colour level 23 and two additional three-colour rotations
+
+For each dotted-first highest weight, adjacent differential minors at $1000003$ give the following length-by-length upper bounds. Independent frames at $1000033$ reproduce both ranks. At four colours, stacking the outgoing differential with Cartan restriction leaves kernel dimension zero modulo incoming boundaries at every length. The two charge-conjugation Euler characteristics attain the upper bound. [Four-colour minors](data/su4-level23-three-rotations.zip) · [Second-prime ranks](data/su4-level23-three-rotations-review.json) · [Fourth column](data/su4-level23-31700.zip) · [Fourth-column review](data/su4-level23-31700-review.json)
+
+| Colours | Rotation weight | Length 6 | 7 | 8 | 9 | 10 | 11 | Total |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|
+| 4 | $(1,0,6,2,2)$ | 7 | 40 | 93 | 76 | 23 | 2 | 241 |
+| 4 | $(2,0,5,4,0)$ | 2 | 21 | 60 | 69 | 32 | 4 | 188 |
+| 4 | $(2,0,6,3,0)$ | 0 | 24 | 91 | 112 | 54 | 8 | 289 |
+| 4 | $(3,1,7,0,0)$ | 0 | 10 | 69 | 102 | 51 | 4 | 236 |
+
+The four new Cartan-injective diagrams $(4,2,1,1,1,1,1)$, $(4,2,2,1,1,1)$, $(4,2,2,2,1)$ and $(4,3,1,1,1,1)$ have negative/positive multiplicities $(52,54)$, $(67,68)$, $(47,47)$ and $(53,57)$. Polarization transports each whole multiplicity space. Every outgoing differential from degree eleven has target degree at most ten and zero Cartan kernel. Every incoming image restricts to zero. These four summands are therefore permanent. [Exact reconstruction](su4_level23.py) · [Charge and diagram tables](data/su4-level23-four-rotations.json)
+
+At level 23 the exact count in 366 of the 390 charges is $414+47730+297894+77922=423960$. Every differential on this level vanishes. The remaining 24 charges contribute at least $166716-77922=88794$, giving at least $512754$ on the level and $683582+512754=1196336$ cumulatively. Subtracting the old degree-eleven summands in each level gives a full-window lower bound of $8023794$. [Page exclusions](data/su4-degree10-census.json) · [Overlap subtraction by level](data/su4-level23-four-rotations.json)
+
+At three colours and weight $(2,0,4,3,3)$, the length-eight dimension is $13344-6327-6958=59$. The rotation has $16+49+59+14=138$ classes in lengths six through nine. After subtracting the known Taylor summands the diagram $(5,3,3,1)$ contributes $(10,23,22,4)$ there. The rotation $(1,1,4,3,3)$ similarly isolates $(4,4,3,1)$ with $(7,14,12,1)$. Each of the 36 open level-26 charges still contains $(5,3,2,1,1)$. [First rotation](data/su3-degree12-edge-20433.zip) · [Second rotation](data/su3-degree12-edge-11433.zip) · [All eight rotation columns](data/su3-level26-reconstructed-six-edges.json)
+
+~~~sh
+python -B su4_level23.py --repository "$production" \
+  --rotation data/su4-level23-three-rotations.zip data/su4-level23-three-rotations-review.json \
+  --rotation data/su4-level23-31700.zip data/su4-level23-31700-review.json \
+  --verify data/su4-level23-four-rotations.json
+python -B level26_cohomology.py --repository "$production" --source "$scratch/su3-bmn.json" \
+  --rotations data/su3-degree12-two-dot-extremes.zip --review data/su3-degree12-two-dot-extremes-review.json \
+  --edges data/su3-degree12-edge-11433.zip data/su3-degree12-edge-20433.zip data/su3-degree12-edge-22440.zip data/su3-degree12-edge-30540.zip data/su3-degree12-edge-30630.zip data/su3-degree12-edge-42600.zip --verify data/su3-level26-reconstructed-six-edges.json
+~~~

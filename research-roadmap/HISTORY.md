@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-07 — Four-colour level 23
+
+Four Cartan-injective rotations at two primes certify 366 of 390 charges. The full level contains at least $423960+88794=512754$ classes. At three colours two more rotations determine the length multiplicities of $(4,4,3,1)$ and $(5,3,3,1)$. [Certificates](../algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-and-two-additional-three-colour-rotations)
+
 ## 2026-12-07 — Exterior translations of the three-colour seven-letter class
 
 The Taylor diagrams $(5,5,1),(5,5,2),(5,5,3)$ give $192+192+64=448$ formal permanent components. The pure length-seven first-order target has cohomology $819-407-412=0$. Fourteen integer determinants separate the iterated exterior derivatives in the classical quotient by stable classes, proper products and dotted translations. Together with the seed this gives $512$ dimensions, including $302$ through level 30. [Derivation and independent replays](../algorithms/su_full_jet_census_20261206/README.md#exterior-translations-of-the-three-colour-seven-letter-rectangle)

@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+At $SU(4)$ level 23, 366 of 390 charges contribute exactly $423960$ classes. The other 24 contribute at least $88794$. Four more Cartan-injective degree-eleven diagrams raise the formal permanent lower bound through level 28 to $8023794$. [Native ranks and charge census](algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-and-two-additional-three-colour-rotations)
+
 At $SU(3)$, exterior translations of the seven-letter rectangle give $192+192+64=448$ further formally permanent dimensions. Including the seed, $512$ dimensions survive the classical quotient by stable classes, proper products and dotted translations, with $302$ through level 30. [Proof, trace coefficients and target ranks](algorithms/su_full_jet_census_20261206/README.md#exterior-translations-of-the-three-colour-seven-letter-rectangle)
 
 At $SU(3)$ level 26, exactly $374325$ of the $374556$ translated dimensions are proper products. A jet-coordinate Ward identity gives the product intersections through level 28 at three colours and level 25 at four colours. [Proof and six whole-level calculations](algorithms/su_full_jet_census_20261206/README.md#translation-ranks-modulo-proper-products)

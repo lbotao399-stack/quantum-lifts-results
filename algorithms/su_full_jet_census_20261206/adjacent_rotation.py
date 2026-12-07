@@ -29,7 +29,7 @@ def native_record(directory, member, command, env=None):
 
 
 def calculate(repository, data, colours, weight, output, scratch=None, stream_review=False,
-              edge_minors=False, sparse_minors=False):
+              edge_minors=False, sparse_minors=False, stream_minors=False):
     root, pins = native_inputs(repository)
     degree = sum(weight)
     level = 2*degree + sum(weight[:2])
@@ -54,13 +54,15 @@ def calculate(repository, data, colours, weight, output, scratch=None, stream_re
     with TemporaryDirectory() as build:
         binary = Path(build)/"adjacent"
         first_sources = [source]
-        if sparse_minors:
+        if stream_minors:
+            first_sources = [source.with_name("streamed_adjacent_edge.cpp")]
+        elif sparse_minors:
             first_sources = [source.with_name(k) for k in ("sparse_adjacent_edge.cpp", "sparse_minor.cpp")]
         elif edge_minors:
             first_sources = [source.with_name("adjacent_edge_minor.cpp")]
         subprocess.run(["c++", "-std=c++17", "-O3", "-I", str(root/"native"),
                         "-I", str(root), *map(str, first_sources), "-o", str(binary)], check=True)
-        if edge_minors or sparse_minors:
+        if first_sources != [source]:
             hashes = {p.name: sha256(p.read_bytes()).hexdigest() for p in first_sources}
             first_hash = "-".join(hashes.values())
             edges = []
@@ -96,7 +98,7 @@ def calculate(repository, data, colours, weight, output, scratch=None, stream_re
         # The independent builder regenerates its own frames and rank elimination.
         # Bound the saved frames, including the two neighbouring lengths at each cut.
         chain_end = min(6, degree) if stream_review else degree
-        if sparse_minors:
+        if sparse_minors or stream_minors:
             chain_end = 0
         if chain_end:
             chain = Path(build)/"chain"
@@ -169,6 +171,8 @@ if __name__ == "__main__":
                          help="Build and checkpoint the first-prime minors in separate length frames")
     framing.add_argument("--sparse-minors", action="store_true",
                          help="Evaluate batches of target functionals and check every edge on a fresh full frame")
+    framing.add_argument("--stream-minors", action="store_true",
+                         help="Eliminate each target batch immediately and check each rank on a fresh full frame")
     args = p.parse_args()
     calculate(args.repository.resolve(), args.data, args.colours, tuple(args.weight), args.out, args.scratch,
-              args.stream_review, args.edge_minors, args.sparse_minors)
+              args.stream_review, args.edge_minors, args.sparse_minors, args.stream_minors)

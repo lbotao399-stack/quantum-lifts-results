@@ -19,38 +19,38 @@ from schur_characters import branching
 from schur_survivors import parity_index
 
 
-def cartan_bounds(repository, data, archive_path, receipt):
+def cartan_bounds(repository, data, archive_path, receipt, *, colours=3, degree=12, require_injective=False):
     _, sources = native_inputs(repository)
     checked = read(receipt)
     with ZipFile(archive_path) as z:
         scope = json.loads(z.read("scope.json"))
         weights = [r["weight"] for r in checked["weights"]]
         if (scope["weights"] != weights or scope["source_sha256"] != sources
-                or (scope["colours"], scope["prime"]) != (3, 1000003)
-                or (checked["colours"], checked["minor_prime"], checked["check_prime"]) != (3, 1000003, 1000033)
+                or (scope["colours"], scope["prime"]) != (colours, 1000003)
+                or (checked["colours"], checked["minor_prime"], checked["check_prime"]) != (colours, 1000003, 1000033)
                 or checked["archive_sha256"] != digest(archive_path)
-                or checked["cochains_sha256"] != digest(data / "su3-cochains.csv.gz")):
+                or checked["cochains_sha256"] != digest(data / f"su{colours}-cochains.csv.gz")):
             raise ValueError("The two-prime rotation receipt and its source archive differ")
         members = ["scope.json"]
         bounds = {}
         for r in checked["weights"]:
             w = tuple(r["weight"])
-            level = 24 + sum(w[:2])
+            level = 2*degree + sum(w[:2])
             tag = "-".join(map(str, w))
-            dims = highest_dimensions(dimensions(data, 3, level), w)
-            if (sum(w) != 12 or w in bounds or len(r["lengths"]) != 12
-                    or r["second_seed"] != seed_for(3, 1000033, tag + "/chain")):
-                raise ValueError("Invalid degree-twelve rotation")
+            dims = highest_dimensions(dimensions(data, colours, level), w)
+            if (sum(w) != degree or w in bounds or len(r["lengths"]) != degree
+                    or r["second_seed"] != seed_for(colours, 1000033, tag + "/chain")):
+                raise ValueError("Invalid highest-weight rotation")
             upper = [0]
             last = 0
             for y, b in enumerate(r["lengths"], 1):
                 member = f"{tag}/{y}.json"
                 members.append(member)
                 raw = json.loads(z.read(member))
-                if (raw["sector"] != list(w[2:] + w[:2]) or raw["gauge"] != "SU3"
+                if (raw["sector"] != list(w[2:] + w[:2]) or raw["gauge"] != f"SU{colours}"
                         or raw["mode"] != "classical_Cartan_kernel" or raw["length"] != y
                         or raw["j"] != level or raw["prime"] != 1000003
-                        or raw["seed"] != seed_for(3, 1000003, member) or raw["cochains"] != dims[y]):
+                        or raw["seed"] != seed_for(colours, 1000003, member) or raw["cochains"] != dims[y]):
                     raise ValueError("A rotation minor has different coordinates")
                 incoming = outgoing = joint = 0
                 if dims[y]:
@@ -63,6 +63,8 @@ def cartan_bounds(repository, data, archive_path, receipt):
                         b["kernel_upper"], last) != (y, dims[y], incoming, outgoing, joint,
                                                      dims[y]-incoming-joint, incoming):
                     raise ArithmeticError("The independent second-prime chain differs")
+                if require_injective and dims[y] != incoming + joint:
+                    raise ArithmeticError(("The Cartan minor leaves a kernel", w, y))
                 upper.append(dims[y]-incoming-outgoing)
                 last = outgoing
             bounds[w] = upper
@@ -71,7 +73,7 @@ def cartan_bounds(repository, data, archive_path, receipt):
     return bounds
 
 
-def edge_bounds(repository, data, path):
+def edge_bounds(repository, data, path, *, colours=3, degree=12):
     with ZipFile(path) as z:
         if sorted(z.namelist()) != ["minors.json", "review.json"]:
             raise ValueError("Unexpected adjacent-edge archive members")
@@ -81,27 +83,28 @@ def edge_bounds(repository, data, path):
     _, native = native_inputs(repository)
     package = Path(__file__).resolve().parent
     expected = {**native, "adjacent_rotation.cpp": digest(package/"adjacent_rotation.cpp")}
-    builds = [("adjacent_edge_minor.cpp",), ("sparse_adjacent_edge.cpp", "sparse_minor.cpp")]
+    builds = [("adjacent_edge_minor.cpp",), ("sparse_adjacent_edge.cpp", "sparse_minor.cpp"),
+              ("streamed_adjacent_edge.cpp",)]
     names = tuple(sorted(first["edge_source_sha256"]))
     if names not in builds or first["edge_source_sha256"] != {k:digest(package/k) for k in names}:
         raise ValueError("The native minor implementation differs")
-    edge_review = dict(after_length=6 if len(names) == 1 else 0,
+    edge_review = dict(after_length=6 if names == ("adjacent_edge_minor.cpp",) else 0,
                        source_sha256={"review_adjacent_edge.cpp":digest(package/"review_adjacent_edge.cpp")})
-    level = 24 + sum(w[:2])
-    if (len(w) != 5 or min(w) < 0 or sum(w) != 12 or check["level"] != level
-            or (check["colours"], check["prime"], check["check_prime"]) != (3, 1000003, 1000033)
+    level = 2*degree + sum(w[:2])
+    if (len(w) != 5 or min(w) < 0 or sum(w) != degree or check["level"] != level
+            or (check["colours"], check["prime"], check["check_prime"]) != (colours, 1000003, 1000033)
             or check["source_sha256"] != expected or check["edge_review"] != edge_review
-            or check["character_sha256"] != digest(data/"su3-cochains.csv.gz")
-            or check["check_seed"] != seed_for(3, 1000033, tag + "/chain")
+            or check["character_sha256"] != digest(data/f"su{colours}-cochains.csv.gz")
+            or check["check_seed"] != seed_for(colours, 1000033, tag + "/chain")
             or (first["mode"], first["gauge"], first["sector"], first["j"], first["prime"]) !=
-               ("adjacent_rotation_minors", "SU3", list(w[2:] + w[:2]), level, 1000003)
-            or first["seed"] != seed_for(3, 1000003, tag + "/adjacent") or len(first["edges"]) != 12):
+               ("adjacent_rotation_minors", f"SU{colours}", list(w[2:] + w[:2]), level, 1000003)
+            or first["seed"] != seed_for(colours, 1000003, tag + "/adjacent") or len(first["edges"]) != degree):
         raise ValueError("The adjacent differential and its independent review have different inputs")
-    dims = highest_dimensions(dimensions(data, 3, level), w)
+    dims = highest_dimensions(dimensions(data, colours, level), w)
     upper, incoming = [0], 0
     for y, (edge, b) in enumerate(zip(first["edges"], check["lengths"], strict=True), 1):
         if ((edge["length"], edge["source"], edge["target"]) != (y, dims[y], dims[y+1])
-                or edge["seed"] != seed_for(3, 1000003, tag + f"/minor/{y}")):
+                or edge["seed"] != seed_for(colours, 1000003, tag + f"/minor/{y}")):
             raise ValueError("A native edge has different coordinates")
         outgoing = checked_minor(edge["minor"], dims[y+1], dims[y], 1000003)
         h = dims[y]-incoming-outgoing
