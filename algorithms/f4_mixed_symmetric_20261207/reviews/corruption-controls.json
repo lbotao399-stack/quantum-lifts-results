@@ -1,0 +1,37 @@
+{
+  "schema": "f4-symmetric26-review-corruption-controls-v1",
+  "packet_sha256": "cce93940f043dde4abacd506f8f1c2602d35e2e126dd4bf7d68c6732ce795f39",
+  "reviewer_sha256": "f7009f8c77734d95c084677e56063b59a8edc4c497241c1e2414529e7b016b34",
+  "control_driver_sha256": "14d35e73cfb7dc7c5864fff25fe3e0a36f378ba35332ce3083c81a5d92edb93d",
+  "attribution": {
+    "kind": "internal AI review",
+    "agent_task": "score_audit"
+  },
+  "controls": [
+    {
+      "name": "changed_extremal_seed",
+      "rejected": true,
+      "error_type": "ArithmeticError",
+      "message": "An exported seed fails an exact extremal equation"
+    },
+    {
+      "name": "missing_required_mixed_row",
+      "rejected": true,
+      "error_type": "ArithmeticError",
+      "message": "('Independently rebuilt mixed coordinate differs', 1009, 0, [0, 0], [595, 542, 392, 159, 465, 531, 535, 618, 633], [0, 0, 0, 0, 0, 0, 0, 0, 0])"
+    },
+    {
+      "name": "changed_rational_kernel",
+      "rejected": true,
+      "error_type": "ArithmeticError",
+      "message": "The exported rational nullspace is not a valid full-row kernel"
+    },
+    {
+      "name": "wrong_longest_Weyl_cubic_sign",
+      "rejected": true,
+      "error_type": "ArithmeticError",
+      "message": "The Weyl sign is not fixed by the invariant cubic"
+    }
+  ],
+  "accepted": true
+}

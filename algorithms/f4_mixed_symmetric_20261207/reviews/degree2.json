@@ -1,0 +1,193 @@
+{
+  "schema": "independent-f4-symmetric26-dual-review-v1",
+  "degree": 2,
+  "packet_sha256": "cce93940f043dde4abacd506f8f1c2602d35e2e126dd4bf7d68c6732ce795f39",
+  "packet_uncompressed_sha256": "0e515bcac75df1e88ecd3f02e1d9685914abca4a6f3ec7b57d7c96f73cb055fe",
+  "reviewer_sha256": "f7009f8c77734d95c084677e56063b59a8edc4c497241c1e2414529e7b016b34",
+  "native_inputs": {
+    "native_commit": "c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+    "native_sha256": {
+      "algorithms/dual_singlets_20261118/f4/j36_source/first_page/inputs.json.gz": "2246b69a5339fbeccecbdbe9551dbe863b161ac347077cf0c24eafd91c6af26b"
+    },
+    "repository_sha256": {
+      "algorithms/f4_resume_20261204/native26.json.gz": "49ceb60f78e9ac681a1a7c627ebb90b14dfe17e5e773214fc4cc1dd95e6cc8e0",
+      "algorithms/f4_native_checkpoint_20261204/albert_bank/cubic.json": "03ad3705cc69c129c53b4c6b2e43891e910b2c619a7f6a9bf24070b821937221",
+      "algorithms/f4_complete_source_20261124/seventh_ward_complete_inventory.json": "d110832ca9cd8b0bac6d7bf995f095aade1af7a349bc7d6313ddb841de65e548"
+    }
+  },
+  "native_checks": {
+    "generators": 52,
+    "invariant_form_equations": 35152,
+    "weyl_intertwiner_equations": 35152,
+    "casimir_coordinates": 676,
+    "cubic_ordered_nonzero": 294
+  },
+  "seeds": {
+    "scalar_character": {
+      "highest_dynkin": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "casimir": "26",
+      "dimension": 324,
+      "distinct_weights": 169,
+      "character_sha256": "1cbe53fbac268203c79524a05a281cdc00d41b82929e8bad1a562af57296595e"
+    },
+    "blocks": [
+      {
+        "ghosts": [
+          0,
+          0
+        ],
+        "weight_slots": 15,
+        "tensor_multiplicity": 5,
+        "symmetric_multiplicity": 5,
+        "exact_equations": 240,
+        "modular_rank_checks": [
+          {
+            "prime": 1009,
+            "full_rank": 10,
+            "symmetric_rank": 10,
+            "seed_rank": 5
+          },
+          {
+            "prime": 1013,
+            "full_rank": 10,
+            "symmetric_rank": 10,
+            "seed_rank": 5
+          }
+        ]
+      },
+      {
+        "ghosts": [
+          1,
+          0
+        ],
+        "weight_slots": 1,
+        "tensor_multiplicity": 1,
+        "symmetric_multiplicity": 1,
+        "exact_equations": 0,
+        "modular_rank_checks": [
+          {
+            "prime": 1009,
+            "full_rank": 0,
+            "symmetric_rank": 0,
+            "seed_rank": 1
+          },
+          {
+            "prime": 1013,
+            "full_rank": 0,
+            "symmetric_rank": 0,
+            "seed_rank": 1
+          }
+        ]
+      },
+      {
+        "ghosts": [
+          1,
+          1
+        ],
+        "weight_slots": 15,
+        "tensor_multiplicity": 3,
+        "symmetric_multiplicity": 3,
+        "exact_equations": 162,
+        "modular_rank_checks": [
+          {
+            "prime": 1009,
+            "full_rank": 12,
+            "symmetric_rank": 12,
+            "seed_rank": 3
+          },
+          {
+            "prime": 1013,
+            "full_rank": 12,
+            "symmetric_rank": 12,
+            "seed_rank": 3
+          }
+        ]
+      }
+    ]
+  },
+  "mixed": {
+    "modular_reconstruction": [
+      {
+        "prime": 1009,
+        "rank": 8,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          15,
+          16
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "determinant": 259,
+        "complete_output_rows": 276,
+        "rebuilt_coefficients": 2484
+      },
+      {
+        "prime": 1013,
+        "rank": 8,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          15,
+          16
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "determinant": 572,
+        "complete_output_rows": 276,
+        "rebuilt_coefficients": 2484
+      }
+    ],
+    "independent_exact_kernel": [
+      {
+        "kernel": 0,
+        "complete_rational_coordinates": 276,
+        "combined_nonzero_seed_coordinates": 32
+      }
+    ],
+    "exported_rational_kernel_checks": 249,
+    "complete_coordinate_inventory": 276
+  },
+  "scalar_quotient_copies": 1,
+  "accepted_complete_mixed_block": true,
+  "attribution": {
+    "kind": "internal AI review",
+    "agent_task": "score_audit"
+  },
+  "scope": "Complete homogeneous mixed block for the stated scalar irreducible; no full seventh-power second-map decision.",
+  "shared_mathematical_inputs": [
+    "Pinned native F4 structure constants and invariant form",
+    "Pinned native 26 representation and invariant cubic",
+    "Extremal tensor characterization and harmonic Casimir recurrence"
+  ],
+  "independent_implementation": "Direct exterior signs, multiplicity differentiation, transposed scalar coordinates, full Weyl/Freudenthal character, complete extremal matrix ranks, ordered raised bracket and exact kernel contraction; no producer imports."
+}
