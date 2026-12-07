@@ -1435,3 +1435,64 @@ for dots in 5 7; do
 done
 python -B level25_dressings.py --verify data/su3-level25-five-seven-dressings.json
 ~~~
+
+## Complete three-colour level-25 cohomology
+
+The classical differential $Q_0$ preserves the Taylor diagram and the colour-conjugation parity. In each parity the absolute Euler characteristic of a diagram bounds its total cohomology from below. In each rotation highest weight, subtract the ranks of its two adjacent $Q_0$ maps from each finite cochain dimension. Replacing either rank by the size of a nonzero minor gives an upper bound over the rationals. The finite dimensions come independently from the Weyl character. At the following weights the sum of the upper bounds equals the sum of the diagram lower bounds, counted with their rotation multiplicities. Each summand therefore attains its bound. [Native calculations and signed-character comparison](level25_cohomology.py)
+
+| Dotted-first rotation weight | Total cohomology |
+|---|---:|
+| $(1,0,4,4,3)$ | 36 |
+| $(1,0,5,3,3)$ | 65 |
+| $(1,0,5,4,2)$ | 114 |
+| $(1,0,6,3,2)$ | 168 |
+| $(2,0,5,5,0)$ | 25 |
+| $(2,0,6,4,0)$ | 70 |
+| $(2,0,7,3,0)$ | 101 |
+| $(3,2,7,0,0)$ | 167 |
+
+For example, length nine gives $6434-3668-2735=31$ at $(1,0,5,4,2)$, and $5623-2973-2592=58$ at $(1,0,6,3,2)$. The minors use $1000003$. Fresh frames at $1000033$ reproduce each adjacent rank. At the two largest weights the second calculation eliminates rows as each target skeleton is evaluated. Both calculations use the pinned native letter differential. [First rotation](data/su3-level25-adjacent-533.zip) · [Second rotation](data/su3-level25-adjacent-542.zip) · [Third rotation](data/su3-level25-adjacent-632.zip) · [Independent row elimination](review_adjacent_edge.cpp)
+
+The nine four-column non-hook diagrams in the preceding product calculation are now exhausted by those products at every length. Together with the derivative-free diagrams and the hooks, they exhaust the one-dot sector. At level 25 every perturbative differential vanishes by the degree-eleven target theorem. The 510 ordinary charges have the following exact formal permanent dimensions. [All charge and diagram checks](data/su3-level25-cohomology.json) · [Perturbative orders](data/su3-degree11-complete.json)
+
+| Taylor degree | Charges | Negative conjugation parity | Positive conjugation parity | Total |
+|---:|---:|---:|---:|---:|
+| 9 | 48 | 1254 | 2826 | 4080 |
+| 10 | 126 | 63012 | 68196 | 131208 |
+| 11 | 180 | 168588 | 168252 | 336840 |
+| 12 | 156 | 44922 | 45102 | 90024 |
+| **All** | **510** | **277776** | **284376** | **562152** |
+
+Through level 25 the cumulative dimension is $872958+562152=1435110$. All $90024$ one-dot classes are proper products and exactly $13458$ are translations. The remaining dressing calculation at this level concerns the $180$ three-dot charges.
+
+At Taylor degree twelve, the derivative-free source, hook determinants and new product multiplicities fix 34 diagrams by letter length. Strip tableaux and signed permutation cycles give identical multiplicities at every weight. Exactly 409 ordinary charges in levels 24 through 30 contain only those diagrams. None overlaps the two remaining incoming channels for the narrow degree-twelve kernel. Their dimensions are therefore permanent. [Length multiplicities and all 409 charges](data/su3-degree12-exact-charges.json) · [Independent character reconstruction](degree_twelve_exact_charges.py) · [Derivative-free input for the replay](https://github.com/davidsd/fortuity-ai/blob/4256f207986029540060fb44dd494746828f65ce/data/su3/bmn_hw_cohomology_j30.json)
+
+At level 26 this resolves 99 of the 198 degree-twelve charges. The complete other Taylor degrees give
+
+$$
+663+76023+475221+29751+19092=600750
+$$
+
+across $27+105+180+99+105=516$ ordinary charges. The 99 remaining charges contribute at least $310155$, so the full-level lower bound is $910905$. [Exact charges and remaining inventory](data/su3-degree12-exact-charges.json)
+
+~~~sh
+python -B rotation_minors.py --repository "$production" --colours 3 --prime 1000003 \
+  --weight 2 0 5 5 0 --weight 2 0 6 4 0 --weight 2 0 7 3 0 --weight 3 2 7 0 0 \
+  --scratch "$scratch/su3-narrow-rotations" --out "$scratch/su3-degree12-narrow-flavour-minors.zip"
+cmp "$scratch/su3-degree12-narrow-flavour-minors.zip" data/su3-degree12-narrow-flavour-minors.zip
+python -B review_rotation_minors.py --repository "$production" --archive data/su3-degree12-narrow-flavour-minors.zip \
+  --verify data/su3-degree12-narrow-flavour-review.json
+replay_edge() {
+  label=$1
+  shift
+  python -B adjacent_rotation.py --repository "$production" --colours 3 \
+    --scratch "$scratch/su3-level25-edges" --out "$scratch/su3-level25-adjacent-$label.zip" "$@"
+  cmp "$scratch/su3-level25-adjacent-$label.zip" "data/su3-level25-adjacent-$label.zip"
+}
+replay_edge 533 --weight 1 0 5 3 3
+replay_edge 542 --weight 1 0 5 4 2 --stream-review
+replay_edge 632 --weight 1 0 6 3 2 --stream-review --edge-minors
+python -B level25_cohomology.py --repository "$production" --verify data/su3-level25-cohomology.json
+python -B degree_twelve_exact_charges.py --repository "$production" --source "$scratch/su3-bmn.json" \
+  --verify data/su3-degree12-exact-charges.json
+~~~
