@@ -1158,5 +1158,13 @@
     "path": "algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md",
     "finding": "All 171 Sp3 and 170 G2 nonempty blocks are resolved. Their rational cohomology dimensions are 169249 and 21926. Every class is a stable proper product and survives formally. The respective colour Cartan kernels have dimensions 170 and 383.",
     "review": "Literal variation reproduces all 1,351,795,905 coordinates of the last boundary. Independent left and right solves give product rank 99 and joint determinant 74 modulo 251. An independent factorwise calculation gives Cartan rank 97 and reproduces both integral kernel relations. The unsigned seven-letter character, archived parity characters, ordinary flavour multiplicities and full colour restrictions agree in both groups."
+  },
+  "su3_level23_dressings_and_taylor_minors": {
+    "title": "Three-colour degree-eleven Taylor minors and level-23 dressing bounds",
+    "path": "algorithms/su_full_jet_census_20261206/README.md",
+    "finding": "At level 23 proper products and translations detect 210396 classes. The native upper bound is attained in 366 of 390 charges. In the remaining 24 charges the lower bound rises from 23040 to 25260. The cumulative bounds are 528135 through level 23 and 3459148 through level 30.",
+    "review": "The independently rebuilt degree-eleven native minors, reverse-order character inversion and independent Cartan coefficient replay agree. The two parity sums for the 32 detected diagrams are 477797 and 467070. The separate rank identity is 210198 + 82914 - 82716 = 210396.",
+    "commit": "927b78eb9dafbaf08561c375736fe8319e16bdc4",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/927b78eb9dafbaf08561c375736fe8319e16bdc4/algorithms/su_full_jet_census_20261206/README.md#three-colour-level-23"
   }
 }
