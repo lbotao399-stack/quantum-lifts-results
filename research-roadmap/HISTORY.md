@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Twelve-slot Taylor Ward identity
+
+The three-colour solve fixes 8857 rational coefficients. A four-colour replay passes 2349916 equations. Determinant-weight selection excludes 44 three-colour and 39 four-colour first-order rotation pairs. The lower bounds on the final formal dimensions rise by $3053444$ and $3572408$. [Colour separation, exact ranks and charge inventories](../algorithms/su_full_jet_census_20261206/README.md#twelve-slot-reverse-taylor-identity-and-the-first-differential)
+
 ## Complete four-colour level-23 dressing quotient
 
 The balanced three-dot product minors have ranks $4495$ and $4751$ in the two conjugation parities. Proper products and dotted translations together span all $512754$ dimensions at level 23. The stable image is the entire cohomology. [Both calculations and all 390 charge quotients](../algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-modulo-proper-products-and-translations)

@@ -167,7 +167,7 @@ def permanent_diagrams(repository, data, n, full, one_dot_products=False):
     return protected, partial, zero_pages, pins
 
 
-def calculate(repository, data, n, one_dot_products=False):
+def calculate(repository, data, n, one_dot_products=False, first_order=None):
     cutoff = CUTOFFS[n]
     if one_dot_products and n != 4:
         raise ValueError("The additional product packet is at four colours")
@@ -218,6 +218,18 @@ def calculate(repository, data, n, one_dot_products=False):
 
     graph = {w: set() for w in highest}
     edges = []
+    screened = {}
+    if first_order is not None:
+        record = read(first_order)
+        base = data/("su4-one-dot-page-indices.json" if one_dot_products else f"su{n}-rotation-page-indices.json")
+        if (record["colours"] != n or record["cutoff"] != cutoff
+                or record["input_sha256"].get(base.name) != digest(base) or first_order.name in pins):
+            raise ValueError("The first-order certificate uses a different page or colour window")
+        screened = {(tuple(a["source"]),tuple(a["target"])):a["rank_upper"] for a in record["arrows"]}
+        original = {(tuple(u),tuple(v)) for u,v in read(base)["possible_arrows"] if v[0]-u[0]==1}
+        if len(screened) != len(record["arrows"]) or screened.keys() != original or min(screened.values())<0:
+            raise ValueError("The first-order rank bounds do not cover the original arrows")
+        pins.update({first_order.name:digest(first_order),base.name:digest(base)})
     for w in highest:
         if w in closed_sources or w[:2] == (0, 0):
             continue
@@ -227,6 +239,8 @@ def calculate(repository, data, n, one_dot_products=False):
             if t not in highest or 2*sum(t)+sum(t[:2]) != j:
                 raise ArithmeticError("An admissible order leaves its physical rotation chain")
             if r not in zero_pages.get(j, set()) and t not in closed_targets:
+                if first_order is not None and r==1 and screened[w,t]==0:
+                    continue
                 graph[w].add(t)
                 graph[t].add(w)
                 edges.append((w,t))
@@ -279,11 +293,12 @@ if __name__ == "__main__":
     parser.add_argument("--data", type=Path, default=Path(__file__).resolve().parent/"data")
     parser.add_argument("--colours", type=int, choices=(3,4), required=True)
     parser.add_argument("--one-dot-products", action="store_true")
+    parser.add_argument("--first-order",type=Path,help="Remove Taylor channels proved to have zero first differential")
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--out", type=Path)
     mode.add_argument("--verify", type=Path)
     args = parser.parse_args()
-    result = calculate(args.repository.resolve(), args.data, args.colours, args.one_dot_products)
+    result = calculate(args.repository.resolve(), args.data, args.colours, args.one_dot_products, args.first_order)
     raw = (json.dumps(result, separators=(",",":"))+"\n").encode()
     if args.out:
         args.out.write_bytes(raw)

@@ -148,6 +148,17 @@ def check(data, packet):
     spaces = highest_columns(ordinary_spaces)
     pages = get(f"su{n}-degree10-census.json")["remaining_charge_arrows"]
     last = get("su3-degree11-complete.json")["vanishing_through_level"] if n == 3 else None
+    zero = set()
+    screened = [k for k in pins if k.endswith("-first-order-taylor.json")]
+    if screened:
+        name, = screened
+        bounds = get(name)
+        base = get("su3-rotation-page-indices.json" if n==3 else "su4-one-dot-page-indices.json")
+        expected = {(tuple(s),tuple(t)) for s,t in base["possible_arrows"] if t[0]-s[0]==1}
+        actual = {(tuple(r["source"]),tuple(r["target"])) for r in bounds["arrows"]}
+        if actual != expected or len(actual) != len(bounds["arrows"]) or bounds["colours"] != n:
+            raise ValueError("The first-order certificate does not cover the earlier graph")
+        zero = {(tuple(r["source"]),tuple(r["target"])) for r in bounds["arrows"] if r["rank_upper"]==0}
     components, edges = [], set()
     for w in sorted(cochains):
         orbit = next((part for part in components if w in part), None)
@@ -158,7 +169,7 @@ def check(data, packet):
             source = w[0]-r, w[1]-r, *(i+r for i in w[2:])
             j = 2*sum(w)+sum(w[:2])
             forbidden = j <= last.get(str(r), -1) if last is not None else pages.get(str(j), {}).get(str(r)) == 0
-            if (forbidden or source[:2] == (0,0) or not spaces[source]["source"]
+            if (forbidden or (source,w) in zero or source[:2] == (0,0) or not spaces[source]["source"]
                     or not spaces[w]["target"]):
                 continue
             edges.add((source,w))

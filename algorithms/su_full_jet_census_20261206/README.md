@@ -1851,3 +1851,79 @@ python -B su4_level23_complete.py --verify data/su4-level23-complete.json
 python -B review_su4_level23_products.py --repository "$production" --packet data/su4-level23-complete.json \
   --verify data/su4-level23-complete-review.json
 ~~~
+
+## Twelve-slot reverse Taylor identity and the first differential
+
+The native reverse Taylor identity on invariant traces is $\{Q_1,\bar P_0\}+\{Q_0,\bar P_1\}=0$. Here $\bar P_0$ replaces a dotted slot by a flavour slot and $\bar P_1$ joins two letters. Before restriction to invariants the difference is the native gauge operator with the simultaneous gauge rotation on the right. All three expressions have differential order at most two. Their constant terms vanish. Subtract their actions on one letter from their actions on a pair by the graded product rule. It suffices to determine the resulting connected two-input coefficient and the one-input coefficient.
+
+In the native colour formulas, the split and join each use one Lie bracket. The one-loop pair and the gauge term each use two brackets contracted with the inverse trace metric. After identifying dual colour slots with that metric, the one-input coefficient is a multiple of the adjoint trace of two adjoint actions. The two-input coefficient has four external slots and one internal contraction of two alternating bracket tensors. The three ways of pairing slots are $12|34$, $13|24$ and $14|23$. For instance $12|34$ pairs the bracket of the first two inputs with the bracket of the last two. Invariance of the metric and Jacobi give $12|34-13|24+14|23=0$. Each Taylor coefficient, including the graded symmetrization for repeated letters, lies in this same two-dimensional span. [Pinned native split, join, pair and gauge actions](reverse_taylor_bound.py)
+
+Use the defining matrix units $E_{ij}$ with the native trace metric. Fix the first two slots to $E_{12},E_{23}$. The adjoint trace on $E_{12},E_{21}$ equals $2N$ at $N$ colours, since the two left-left and right-right multiplication traces each contribute $N$ and the mixed traces vanish. The scalar endomorphism contributes zero. Direct multiplication gives
+
+| Last two slots | $12\vert34$ | $13\vert24$ | $14\vert23$ |
+|---|---:|---:|---:|
+| $E_{32},E_{21}$ | 1 | 0 | −1 |
+| $E_{21},E_{32}$ | −1 | −1 | 0 |
+
+The determinant of the first two columns is $-1$. Thus the tested colour functionals detect the entire connected coefficient. Vanishing in these tests proves vanishing for every metric Lie algebra using the same bracket contractions. The numerical application below uses the two unitary complexes. The native coordinate functions dual to the first two slots have matrix-unit labels $E_{21},E_{32}$.
+
+Through twelve Taylor slots on the inputs there are 577 one-letter types and 23965 unordered two-letter types. At three colours the exact solution of 1418446 equations has rank 8857. Its coefficients through nine slots reproduce all 2560 previously determined rationals. Substituting the same solution at four colours satisfies 2349916 equations. Signed permutations transport the checked dotted and flavour directions to the other five. [Rational coefficients](data/ward-separation-degree12.json) · [Four-colour substitution](data/ward-separation-degree12-review.json) · [Native calculation](ward_colour_separation.py)
+
+At Taylor degree $q$ and letter length $Y$, two letters contain at most $q-Y+2$ slots. When this is at most twelve, the reverse identity and the forward Taylor symmetry make the induced first differential a Taylor intertwiner with determinant weight $(1,1\mid-1,-1,-1)$. In a covariant Taylor diagram $\lambda$, the odd highest-weight entries count the boxes below the second row in each of the first three columns. All three entries must be positive for the shift. The hook condition then gives $\lambda_3=3$. The unique possible target is
+
+$$
+(\lambda_1,\lambda_2,3,\lambda_4,\ldots)
+\longmapsto
+(\lambda_1+1,\lambda_2+1,\lambda_4,\ldots).
+$$
+
+Remove source summands with closed completions and target summands with injective Cartan restriction, keeping each remaining Cartan kernel. The first differential preserves $Y$ and conjugation parity. At each matched pair of diagrams its rank is bounded by the smaller multiplicity in the two spaces, multiplied by the rotation multiplicity. Outside the twelve-slot range the calculation keeps both complete residual rotation spaces. For example the first differential from $(1,0,5,5,2)$ to $(2,1,4,4,1)$ has rank zero at three colours. The map from $(1,0,5,4,2)$ to $(2,1,4,3,1)$ has rank zero at four. [Three-colour pairs](data/su3-first-order-taylor.json) · [Four-colour pairs](data/su4-first-order-taylor.json)
+
+| Group | Level cutoff | Previous first-order pairs | Proved zero | Remaining first-order pairs | Remaining second-order pairs | Lower bound on final dimension |
+|---|---:|---:|---:|---:|---:|---:|
+| $SU(3)$ | 30 | 96 | 44 | 52 | 21 | 13474438 |
+| $SU(4)$ | 28 | 76 | 39 | 37 | 16 | 16334143 |
+
+The independent calculation recovers the finite cochains of each diagram from its lowest dotted degree. Filling its first three columns with odd coordinates leaves the two horizontal lengths $\max(0,\lambda_1-3),\max(0,\lambda_2-3)$ for the dotted coordinates. At that dotted degree the flavour highest weight is the triple of heights of the first three columns. Subtract all diagrams already recovered at smaller dotted degree. The indicated rotation contains the new diagram once. This reconstructs 202 three-colour and 162 four-colour diagrams and reproduces every rotation column in the tested degrees. Resolving the remaining graph by conjugation and rotation gives increases of $3053444$ and $3572408$ in the respective final-dimension lower bounds. [Three-colour independent check](data/su3-first-order-taylor-review.json) · [Four-colour independent check](data/su4-first-order-taylor-review.json) · [Three-colour page check](data/su3-taylor-page-indices-review.json) · [Four-colour page check](data/su4-taylor-page-indices-review.json)
+
+Three further four-colour rotations isolate $(4,4,1,1,1)$, $(5,2,1,1,1,1)$ and $(5,2,2,2)$. Their negative and positive multiplicities are $(27,28)$, $(59,65)$ and $(32,33)$. At level 24 this settles 418 of the 475 ordinary charges, of total dimension $504009$. Across the frozen windows, 5456 of 7364 three-colour charges have exact final dimensions totaling $3469144$, and 3959 of 5543 four-colour charges have exact final dimensions totaling $2624972$. [Adjacent ranks and diagrams](data/su4-level24-rotation-census.json) · [Three-colour complete-charge check](data/su3-taylor-window-charges-review.json) · [Four-colour complete-charge check](data/su4-taylor-window-charges-review.json)
+
+~~~sh
+for tag in 41600 33500 30440; do
+  python -B adjacent_rotation.py --repository "$production" --colours 4 \
+    --weight $(printf '%s' "$tag" | sed 's/./& /g') --sparse-minors --stream-review \
+    --scratch "$scratch/edges" --out "$scratch/su4-degree11-edge-$tag.zip"
+  cmp "$scratch/su4-degree11-edge-$tag.zip" "data/su4-degree11-edge-$tag.zip"
+done
+python -B su4_level23.py --repository "$production" \
+  --rotation data/su4-level23-three-rotations.zip data/su4-level23-three-rotations-review.json \
+  --rotation data/su4-level23-31700.zip data/su4-level23-31700-review.json \
+  --edge data/su4-degree11-edge-10433.zip --edge data/su4-degree11-edge-10442.zip \
+  --edge data/su4-degree11-edge-10532.zip --edge data/su4-degree11-edge-41600.zip \
+  --edge data/su4-degree11-edge-33500.zip --edge data/su4-degree11-edge-30440.zip \
+  --verify data/su4-level24-rotation-census.json
+python -B ward_colour_separation.py --repository "$production" --colours 3 --degree 12 \
+  --verify data/ward-separation-degree12.json
+python -B ward_colour_separation.py --repository "$production" --colours 4 --degree 12 \
+  --coefficients data/ward-separation-degree12.json --verify data/ward-separation-degree12-review.json
+for n in 3 4; do
+  census=data/su3-level26-reconstructed-six-edges.json
+  set --
+  if test "$n" = 4; then census=data/su4-level24-rotation-census.json; set -- --one-dot-products; fi
+  python -B first_order_taylor_channels.py --repository "$production" --colours "$n" \
+    --source "$scratch/su$n-bmn.json" --census "$census" --identity data/ward-separation-degree12.json \
+    --receipt data/ward-separation-degree12-review.json --verify "data/su$n-first-order-taylor.json"
+  python -B review_first_order_taylor_channels.py --source "$scratch/su$n-bmn.json" --census "$census" \
+    --packet "data/su$n-first-order-taylor.json" --verify "data/su$n-first-order-taylor-review.json"
+  python -B rotation_page_indices.py --repository "$production" --colours "$n" "$@" \
+    --first-order "data/su$n-first-order-taylor.json" --verify "data/su$n-taylor-page-indices.json"
+  python -B review_rotation_page_indices.py --packet "data/su$n-taylor-page-indices.json" \
+    --verify "data/su$n-taylor-page-indices-review.json"
+  python -B exact_window_charges.py --repository "$production" --colours "$n" \
+    --source "$scratch/su$n-bmn.json" --census "$census" --indices "data/su$n-taylor-page-indices.json" \
+    --verify "data/su$n-taylor-window-charges.json"
+  python -B review_exact_window_charges.py --repository "$production" --source "$scratch/su$n-bmn.json" \
+    --census "$census" --packet "data/su$n-taylor-window-charges.json" \
+    --verify "data/su$n-taylor-window-charges-review.json"
+done
+~~~
