@@ -449,5 +449,8 @@ packet=data/seventh-mixed/minimal-sixth.json.gz
 minor=data/seventh-mixed/minimal-sixth-minor.json
 python -B seventh_mixed_dual.py --repository "$production" --minimal "$minimal" --packet "$packet" --batch-minor --out "$scratch/sixth-minor.json"
 cmp "$scratch/sixth-minor.json" "$minor"
-python -B seventh_extremal_kernel.py --repository "$production" --minimal "$minimal" --packet "$packet" --minor "$minor" --all-colours --verify data/seventh-mixed/minimal-sixth-direct.json
+c++ -std=c++17 -O3 -I"$gmp/include" seventh_ward_polynomial.cpp -L"$gmp/lib" -lgmpxx -lgmp -o "$scratch/ward-polynomial"
+python -B seventh_ward_polynomial.py --repository "$production" --minimal "$minimal" --packet "$packet" --minor "$minor" --engine "$scratch/ward-polynomial" --verify data/seventh-mixed/minimal-sixth-direct.json
 ~~~
+
+Here `gmp` is the installation prefix of GMP. The exact replay clears the rational denominator at each descent step, checks four external colours per batch and frees each polynomial after its last use. It reproduced all 228648 zero coefficients with a one-second sampled process-tree peak of 440369152 bytes on the recorded Mac run.

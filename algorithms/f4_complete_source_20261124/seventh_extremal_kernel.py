@@ -44,20 +44,12 @@ def colour_span(c):
     return {"root_stabilizer": roots, "colours": colours, "rational_span_dimensions": ranks}
 
 
-def verify(repository, minimal, packet, minor, all_colours=False):
-    page = native_paths(repository)
-    sys.path.insert(0, str(page.parent / "eight_albert_review"))
-    from colour import Colour, add
-    from first_page_tower import Harmonics, Mixed
-
+def certified_kernel(packet, minor):
     raw = packet.read_bytes()
     data = json.loads(gzip.decompress(raw) if packet.suffix == ".gz" else raw)
     checked = json.loads(minor.read_bytes())
     if checked.get("packet_sha256") != sha256(raw).hexdigest():
         raise ValueError("The lower-rank receipt belongs to a different packet")
-    c = Colour()
-    harmonic = Harmonics(c)
-    power = MinimalPower(minimal, c, CARTAN_POWERS[data["scalar"]])
     group, = data["types"]
     lower, = checked["types"]
     vectors = group["rational_kernel"]
@@ -71,6 +63,19 @@ def verify(repository, minimal, packet, minor, all_colours=False):
             or lower["rank_lower"] + len(vectors) != size
             or not (fmpz_mat([row[-1] for row in data["rows"]]) * kernel.transpose()).is_zero()):
         raise ArithmeticError("The proposed rational vectors do not exhaust the selected minor kernel")
+    return data, vectors, checked
+
+
+def verify(repository, minimal, packet, minor, all_colours=False):
+    page = native_paths(repository)
+    sys.path.insert(0, str(page.parent / "eight_albert_review"))
+    from colour import Colour, add
+    from first_page_tower import Harmonics, Mixed
+
+    data, vectors, checked = certified_kernel(packet, minor)
+    c = Colour()
+    harmonic = Harmonics(c)
+    power = MinimalPower(minimal, c, CARTAN_POWERS[data["scalar"]])
     span = colour_span(c)
 
     class Descent(Mixed):
@@ -111,8 +116,8 @@ def verify(repository, minimal, packet, minor, all_colours=False):
             direct.append(dict(vector=index, colours=len(colours), coordinates=sum(sizes), nonzero=0))
     if all_colours:
         return direct
-    return dict(packet_sha256=sha256(raw).hexdigest(), minor_sha256=sha256(minor.read_bytes()).hexdigest(),
-                scalar=data["scalar"], columns=size, rational_rank=lower["rank_lower"], nullity=len(vectors),
+    return dict(packet_sha256=checked["packet_sha256"], minor_sha256=sha256(minor.read_bytes()).hexdigest(),
+                scalar=data["scalar"], columns=len(data["columns"]), rational_rank=checked["types"][0]["rank_lower"], nullity=len(vectors),
                 external_span=span, tested_coordinates_per_vector=sum(sizes[r] for r in span["colours"]),
                 all_coordinates_per_vector=sum(sizes), nonzero_rational_residuals=0)
 
