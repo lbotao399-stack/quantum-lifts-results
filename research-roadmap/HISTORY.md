@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Complete four-colour level 24
+
+The four-colour Taylor diagram $(5,3,2,1)$ resolves the last 21 charges at level 24. An independent product calculation at $(1,1,3,3,3)$ gives seven nonzero minors of total order $16937$ at each prime. All 475 charges now have exact final dimension, stable image, proper-product rank and quotient by translations. [Full level and the three higher-degree diagrams](../algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-24)
+
 ## Seventh-power adjoint marked-scalar sector
 
 The five-spectator quotient leaves one adjoint marking. Cartan evaluations on the projected Gram split are nonzero in all three summands $1,324,1053$. The split is disjoint from the scalar-bracket image, so the prescribed Ward functional can vanish on the entire marked adjoint. An independent exact calculation reproduces the Cartan minor $-69120/91$ and the two proportional ghost rows. [Sector proof](../algorithms/f4_complete_source_20261124/D04_STATUS.md#the-adjoint-marked-scalar-sector-has-zero-second-pairing)

@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+At $SU(4)$ level 24, the 475 charges contain $885454$ permanent classes. Proper products span $884998$ dimensions. Dotted translations span the remaining $456$ modulo products. Across levels 24 through 28 the four new Taylor diagrams determine $501277$ more final dimensions. [Native determinants, ranks by charge and replay](algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-24)
+
 In the $F_4$ seventh-power calculation the marked adjoint gives zero second pairing, including arbitrary compensating matter-fermion and second-ghost terms. Its unique copy splits into three irreducible colour images that survive the scalar-bracket quotient. [Proof and exact Ward rows](algorithms/f4_complete_source_20261124/D04_STATUS.md#the-adjoint-marked-scalar-sector-has-zero-second-pairing)
 
 At four colours, the degree-eleven Taylor diagram $(6,2,1,1,1)$ fixes the final dimension on 120 additional charges. The resolved dimension through level 28 increases by $389874$ to $3410768$, including the unit. Six proper-product minors determine the remaining product ranks on these charges. [Cohomology by level and product determinants](algorithms/su_full_jet_census_20261206/README.md#four-colour-cohomology-at-high-dotted-spin)

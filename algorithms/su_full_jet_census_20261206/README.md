@@ -2388,3 +2388,43 @@ for suffix in evaluated-products level24-balanced-products higher-graviton-faces
 python -B review_stable_colour_window.py --repository "$production" "$@" --packet "$window" --verify "$base-high-spin-level28-stable-products-review.json"
 python -B review_stable_product_descendants.py --repository "$production" --window "$window" --packet "$joint" --verify "$base-high-spin-level28-descendants-review.json"
 ~~~
+
+## Complete four-colour level 24
+
+At dotted-first weight $(2,0,4,3,2)$, subtracting the known diagrams from the native length ranks leaves Taylor diagram $(5,3,2,1)$. Its multiplicities at lengths five through ten are $(3,29,52,46,15,1)$. Their odd and even sums are $3+52+15=70$ and $29+46+1=76$. The signed character saturates both bounds. This fixes the remaining 21 ordinary charges at level 24. The signed-cycle replay on the native cochains gives
+
+$$
+454+21=475,\qquad 687051+198403=885454
+$$
+
+for the number of charges and the final cohomology dimension. Two charges have dimension zero. The stable image is $885454$-dimensional. Proper products have rank $884998$. The joint quotient by proper products and dotted translations vanishes on each charge, so translations have rank $885454-884998=456$ modulo products. [Native rotation](data/su4-degree11-edge-20432.zip) · [All charge dimensions](data/su4-complete-level24-charges.json) · [Stable and product ranks by charge](data/su4-complete-level24-stable-products.json)
+
+| Native weight | New Taylor diagram | Odd multiplicity | Even multiplicity |
+|---|---|---:|---:|
+| $(4,0,7,1,0)$ | $(5,2,1,1,1,1,1)$ | 103 | 108 |
+| $(2,0,7,3,0)$ | $(4,2,2,1,1,1,1)$ | 110 | 112 |
+| $(1,0,7,2,2)$ | $(4,3,1,1,1,1,1)$ | 92 | 96 |
+
+Together the four diagrams give additional final dimensions $(198403,42660,100500,104616,55098)$ on $(21,18,36,36,30)$ charges at levels 24 through 28. Thus $4262+141=4403$ of the 5543 registered charges are decided, of total dimension $3410768+501277=3912045$ including the unit. [Length reconstruction](data/su4-complete-level24-lengths-review.json) · [Independent charge reconstruction](data/su4-complete-level24-charges-review.json)
+
+The proper-product minors at $(1,1,3,3,3)$ have orders $12,505,2474,5685,5502,2383,376$, which sum to $16937$. The two other required weights $(3,0,7,2,0)$ and $(3,0,7,1,1)$ give ranks $1160$ and $2311$. All 19 determinants are nonzero at both $1000003$ and $1000033$. Their orders exhaust the independent upper bounds at each letter length. [Both determinant residues at every length](data/su4-complete-level24-products-review.json) · [Stable rank check](data/su4-complete-level24-stable-products-review.json) · [Translation check](data/su4-complete-level24-descendants-review.json)
+
+With the production checkout and the four-colour derivative-free input used above, replay from this directory.
+
+~~~sh
+base=data/su4
+source="$scratch/su4-bmn.json"
+census="$base-level24-ten-edges.json"
+lengths="$base-complete-level24-lengths.json"
+charges="$base-complete-level24-charges.json"
+window="$base-complete-level24-stable-products.json"
+joint="$base-complete-level24-descendants.json"
+python -B review_rotation_length_extension.py --repository "$production" --source "$source" --census "$census" --packet "$lengths" --verify "$base-complete-level24-lengths-review.json"
+python -B review_exact_window_charges.py --repository "$production" --source "$source" --census "$census" --extension "$lengths" --cartan "$base-graviton-page-bounds.json" --packet "$charges" --verify "$base-complete-level24-charges-review.json"
+python -B review_evaluated_product_faces.py --repository "$production" --source "$source" --charges "$charges" --packet "$base-complete-level24-products.json" --verify "$base-complete-level24-products-review.json"
+set -- --source "$source" --charges "$charges"
+for suffix in level24-formal next-rotation further-rotations high-spin-level28; do set -- "$@" --previous-charges "$base-$suffix-charges.json"; done
+for suffix in evaluated-products level24-balanced-products higher-graviton-faces degree-13-products high-spin-products complete-level24-products; do set -- "$@" --faces "$base-$suffix.json"; done
+python -B review_stable_colour_window.py --repository "$production" "$@" --packet "$window" --verify "$base-complete-level24-stable-products-review.json"
+python -B review_stable_product_descendants.py --repository "$production" --window "$window" --packet "$joint" --verify "$base-complete-level24-descendants-review.json"
+~~~
