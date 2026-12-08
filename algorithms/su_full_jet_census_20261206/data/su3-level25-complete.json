@@ -1,0 +1,1916 @@
+{
+  "colours": 3,
+  "level": 25,
+  "input_sha256": {
+    "su3-level25-cohomology.json": "d712a33d387c5217f8fa14765f22ab1e691c7e35a758154d6d93f98e115fe669",
+    "su3-level25-five-seven-dressings.json": "5b50119fbc17e7b0a39720d623786e4563b676f37735a9613d2c5bdd68a0eb64",
+    "su3-degree11-complete.json": "40e551d2b3988daa041f63c071a52fa5b79cd04205a205333020f4c2884a5733",
+    "su3-level22-parents-review.json": "0207b14d1374b08dce696af4d0292b2fa8b9e30f9b3a201a5be7383415215c07",
+    "su3-dressing-characters.json": "c260e84dae0bed7b2e2789ccc542c663cc4fb47c60a7438c50005cacca84f21a",
+    "su3-dressing-characters-review.json": "5822b96624661605f6b1f571a4ae2cb076674dcab12bb5b536b8e75dfc0ef97c",
+    "su3-cochains.csv.gz": "d1d3f5641a155f8c17a1c3fce16036594217088689bbeafd24f009e8fa40cc37"
+  },
+  "three_dot_archive_sha256": "4787e81ed63fdbcf9a93ad2bb4f77e16b7b3ace65aeec9d316fa3ac3336f0da3",
+  "parent_sha256": "e9bb2972cad69b90617f9981ee17afc7b70c563e4144b76f7abddc999b2bd5a2",
+  "all_minors": true,
+  "balanced_weights": [
+    {
+      "highest": [
+        2,
+        1,
+        3,
+        3,
+        2
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        2,
+        1,
+        4,
+        2,
+        2
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        2,
+        1,
+        4,
+        3,
+        1
+      ],
+      "balanced_multiplicity": 2
+    },
+    {
+      "highest": [
+        2,
+        1,
+        4,
+        4,
+        0
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        2,
+        1,
+        5,
+        2,
+        1
+      ],
+      "balanced_multiplicity": 2
+    },
+    {
+      "highest": [
+        2,
+        1,
+        5,
+        3,
+        0
+      ],
+      "balanced_multiplicity": 3
+    },
+    {
+      "highest": [
+        2,
+        1,
+        6,
+        1,
+        1
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        2,
+        1,
+        6,
+        2,
+        0
+      ],
+      "balanced_multiplicity": 3
+    },
+    {
+      "highest": [
+        2,
+        1,
+        7,
+        1,
+        0
+      ],
+      "balanced_multiplicity": 2
+    },
+    {
+      "highest": [
+        2,
+        1,
+        8,
+        0,
+        0
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        3,
+        0,
+        3,
+        3,
+        2
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        3,
+        0,
+        4,
+        2,
+        2
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        3,
+        0,
+        4,
+        3,
+        1
+      ],
+      "balanced_multiplicity": 2
+    },
+    {
+      "highest": [
+        3,
+        0,
+        4,
+        4,
+        0
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        3,
+        0,
+        5,
+        2,
+        1
+      ],
+      "balanced_multiplicity": 2
+    },
+    {
+      "highest": [
+        3,
+        0,
+        5,
+        3,
+        0
+      ],
+      "balanced_multiplicity": 3
+    },
+    {
+      "highest": [
+        3,
+        0,
+        6,
+        1,
+        1
+      ],
+      "balanced_multiplicity": 1
+    },
+    {
+      "highest": [
+        3,
+        0,
+        6,
+        2,
+        0
+      ],
+      "balanced_multiplicity": 3
+    },
+    {
+      "highest": [
+        3,
+        0,
+        7,
+        1,
+        0
+      ],
+      "balanced_multiplicity": 2
+    },
+    {
+      "highest": [
+        3,
+        0,
+        8,
+        0,
+        0
+      ],
+      "balanced_multiplicity": 1
+    }
+  ],
+  "independent_product_minors": [
+    {
+      "weight": [
+        2,
+        1,
+        3,
+        3,
+        2
+      ],
+      "lengths": [
+        {
+          "length": 4,
+          "parity": 1,
+          "products": 6,
+          "determinant": 836163
+        },
+        {
+          "length": 5,
+          "parity": -1,
+          "products": 85,
+          "determinant": 341922
+        },
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 1139,
+          "determinant": 792075
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 2916,
+          "determinant": 789352
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 3124,
+          "determinant": 978650
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 1422,
+          "determinant": 261891
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 278,
+          "determinant": 752772
+        },
+        {
+          "length": 11,
+          "parity": -1,
+          "products": 16,
+          "determinant": 799934
+        }
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        2,
+        2
+      ],
+      "lengths": [
+        {
+          "length": 4,
+          "parity": 1,
+          "products": 3,
+          "determinant": 999747
+        },
+        {
+          "length": 5,
+          "parity": -1,
+          "products": 61,
+          "determinant": 774372
+        },
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 777,
+          "determinant": 508518
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 2285,
+          "determinant": 704494
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 2574,
+          "determinant": 556591
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 1268,
+          "determinant": 890828
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 255,
+          "determinant": 659635
+        },
+        {
+          "length": 11,
+          "parity": -1,
+          "products": 15,
+          "determinant": 380000
+        }
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        3,
+        1
+      ],
+      "lengths": [
+        {
+          "length": 5,
+          "parity": -1,
+          "products": 23,
+          "determinant": 597258
+        },
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 441,
+          "determinant": 425852
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 1437,
+          "determinant": 951363
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 1811,
+          "determinant": 203929
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 973,
+          "determinant": 59600
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 219,
+          "determinant": 499371
+        },
+        {
+          "length": 11,
+          "parity": -1,
+          "products": 13,
+          "determinant": 754291
+        }
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        4,
+        0
+      ],
+      "lengths": [
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 55,
+          "determinant": 644724
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 268,
+          "determinant": 479542
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 475,
+          "determinant": 118989
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 341,
+          "determinant": 936810
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 107,
+          "determinant": 18331
+        },
+        {
+          "length": 11,
+          "parity": -1,
+          "products": 8,
+          "determinant": 921636
+        }
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        5,
+        2,
+        1
+      ],
+      "lengths": [
+        {
+          "length": 5,
+          "parity": -1,
+          "products": 12,
+          "determinant": 179401
+        },
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 214,
+          "determinant": 695057
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 959,
+          "determinant": 816614
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 1310,
+          "determinant": 951598
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 808,
+          "determinant": 610879
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 189,
+          "determinant": 712563
+        },
+        {
+          "length": 11,
+          "parity": -1,
+          "products": 12,
+          "determinant": 873470
+        }
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        5,
+        3,
+        0
+      ],
+      "lengths": [
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 37,
+          "determinant": 186930
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 232,
+          "determinant": 613714
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 415,
+          "determinant": 679594
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 320,
+          "determinant": 332322
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 100,
+          "determinant": 313916
+        },
+        {
+          "length": 11,
+          "parity": -1,
+          "products": 8,
+          "determinant": 423003
+        }
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        6,
+        1,
+        1
+      ],
+      "lengths": [
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 40,
+          "determinant": 544465
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 326,
+          "determinant": 64555
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 610,
+          "determinant": 301089
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 471,
+          "determinant": 573714
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 137,
+          "determinant": 225831
+        },
+        {
+          "length": 11,
+          "parity": -1,
+          "products": 9,
+          "determinant": 608168
+        }
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        6,
+        2,
+        0
+      ],
+      "lengths": [
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 11,
+          "determinant": 510076
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 126,
+          "determinant": 495289
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 273,
+          "determinant": 110505
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 246,
+          "determinant": 261881
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 84,
+          "determinant": 729007
+        },
+        {
+          "length": 11,
+          "parity": -1,
+          "products": 7,
+          "determinant": 35521
+        }
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        7,
+        1,
+        0
+      ],
+      "lengths": [
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 28,
+          "determinant": 169303
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 113,
+          "determinant": 115337
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 129,
+          "determinant": 232177
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 59,
+          "determinant": 580890
+        },
+        {
+          "length": 11,
+          "parity": -1,
+          "products": 5,
+          "determinant": 634763
+        }
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        8,
+        0,
+        0
+      ],
+      "lengths": [
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 14,
+          "determinant": 874598
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 31,
+          "determinant": 955329
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 23,
+          "determinant": 951086
+        },
+        {
+          "length": 11,
+          "parity": -1,
+          "products": 3,
+          "determinant": 832001
+        }
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        3,
+        3,
+        2
+      ],
+      "lengths": [
+        {
+          "length": 4,
+          "parity": 1,
+          "products": 4,
+          "determinant": 4096
+        },
+        {
+          "length": 5,
+          "parity": -1,
+          "products": 51,
+          "determinant": 884664
+        },
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 528,
+          "determinant": 655665
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 1195,
+          "determinant": 661528
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 1153,
+          "determinant": 91885
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 456,
+          "determinant": 191915
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 63,
+          "determinant": 189103
+        }
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        4,
+        2,
+        2
+      ],
+      "lengths": [
+        {
+          "length": 4,
+          "parity": 1,
+          "products": 2,
+          "determinant": 999939
+        },
+        {
+          "length": 5,
+          "parity": -1,
+          "products": 37,
+          "determinant": 198090
+        },
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 366,
+          "determinant": 255543
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 953,
+          "determinant": 641193
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 959,
+          "determinant": 339890
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 410,
+          "determinant": 606010
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 58,
+          "determinant": 479263
+        }
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        4,
+        3,
+        1
+      ],
+      "lengths": [
+        {
+          "length": 5,
+          "parity": -1,
+          "products": 15,
+          "determinant": 704076
+        },
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 216,
+          "determinant": 310651
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 618,
+          "determinant": 172935
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 699,
+          "determinant": 720668
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 321,
+          "determinant": 706658
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 51,
+          "determinant": 296166
+        }
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        4,
+        4,
+        0
+      ],
+      "lengths": [
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 28,
+          "determinant": 389034
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 123,
+          "determinant": 296044
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 203,
+          "determinant": 932065
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 125,
+          "determinant": 882628
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 28,
+          "determinant": 813774
+        }
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        5,
+        2,
+        1
+      ],
+      "lengths": [
+        {
+          "length": 5,
+          "parity": -1,
+          "products": 8,
+          "determinant": 502756
+        },
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 109,
+          "determinant": 960725
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 427,
+          "determinant": 684577
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 513,
+          "determinant": 428499
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 270,
+          "determinant": 737036
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 44,
+          "determinant": 598255
+        }
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        5,
+        3,
+        0
+      ],
+      "lengths": [
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 19,
+          "determinant": 781127
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 109,
+          "determinant": 262367
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 178,
+          "determinant": 257904
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 118,
+          "determinant": 395363
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 26,
+          "determinant": 612821
+        }
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        6,
+        1,
+        1
+      ],
+      "lengths": [
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 24,
+          "determinant": 261769
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 158,
+          "determinant": 681726
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 256,
+          "determinant": 190754
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 162,
+          "determinant": 599840
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 33,
+          "determinant": 381279
+        }
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        6,
+        2,
+        0
+      ],
+      "lengths": [
+        {
+          "length": 6,
+          "parity": 1,
+          "products": 6,
+          "determinant": 303953
+        },
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 62,
+          "determinant": 352312
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 121,
+          "determinant": 591276
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 92,
+          "determinant": 132033
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 22,
+          "determinant": 383118
+        }
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        7,
+        1,
+        0
+      ],
+      "lengths": [
+        {
+          "length": 7,
+          "parity": -1,
+          "products": 16,
+          "determinant": 59117
+        },
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 56,
+          "determinant": 980206
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 50,
+          "determinant": 578104
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 16,
+          "determinant": 186948
+        }
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        8,
+        0,
+        0
+      ],
+      "lengths": [
+        {
+          "length": 8,
+          "parity": 1,
+          "products": 9,
+          "determinant": 413832
+        },
+        {
+          "length": 9,
+          "parity": -1,
+          "products": 15,
+          "determinant": 90064
+        },
+        {
+          "length": 10,
+          "parity": 1,
+          "products": 7,
+          "determinant": 160787
+        }
+      ]
+    }
+  ],
+  "dominant_charges": [
+    {
+      "weight": [
+        2,
+        1,
+        3,
+        3,
+        2
+      ],
+      "orbit": 6,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        6,
+        85,
+        1139,
+        2916,
+        3124,
+        1422,
+        278,
+        16
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        68,
+        664,
+        1321,
+        1012,
+        332,
+        40,
+        0
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        2,
+        2
+      ],
+      "orbit": 6,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        61,
+        777,
+        2285,
+        2574,
+        1268,
+        255,
+        15
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        49,
+        462,
+        1075,
+        875,
+        305,
+        37,
+        0
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        3,
+        1
+      ],
+      "orbit": 12,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        23,
+        441,
+        1437,
+        1811,
+        973,
+        219,
+        13
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        270,
+        695,
+        651,
+        250,
+        34,
+        0
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        4,
+        0
+      ],
+      "orbit": 6,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        55,
+        268,
+        475,
+        341,
+        107,
+        8
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        34,
+        138,
+        196,
+        105,
+        21,
+        0
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        5,
+        2,
+        1
+      ],
+      "orbit": 12,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        214,
+        959,
+        1310,
+        808,
+        189,
+        12
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        138,
+        497,
+        506,
+        219,
+        30,
+        0
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        5,
+        3,
+        0
+      ],
+      "orbit": 12,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        37,
+        232,
+        415,
+        320,
+        100,
+        8
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        124,
+        174,
+        101,
+        20,
+        0
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        6,
+        1,
+        1
+      ],
+      "orbit": 6,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        40,
+        326,
+        610,
+        471,
+        137,
+        9
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        29,
+        190,
+        276,
+        146,
+        24,
+        0
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        6,
+        2,
+        0
+      ],
+      "orbit": 12,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        126,
+        273,
+        246,
+        84,
+        7
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        74,
+        128,
+        83,
+        17,
+        0
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        7,
+        1,
+        0
+      ],
+      "orbit": 12,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        28,
+        113,
+        129,
+        59,
+        5
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        63,
+        51,
+        14,
+        0
+      ]
+    },
+    {
+      "weight": [
+        2,
+        1,
+        8,
+        0,
+        0
+      ],
+      "orbit": 6,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        31,
+        23,
+        3
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        16,
+        7,
+        0
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        3,
+        3,
+        2
+      ],
+      "orbit": 6,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        4,
+        51,
+        528,
+        1195,
+        1153,
+        456,
+        63,
+        0
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        3,
+        37,
+        289,
+        523,
+        369,
+        104,
+        8,
+        0
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        4,
+        2,
+        2
+      ],
+      "orbit": 6,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        37,
+        366,
+        953,
+        959,
+        410,
+        58,
+        0
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        27,
+        202,
+        431,
+        323,
+        96,
+        7,
+        0
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        4,
+        3,
+        1
+      ],
+      "orbit": 12,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        216,
+        618,
+        699,
+        321,
+        51,
+        0
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        123,
+        286,
+        245,
+        79,
+        7,
+        0
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        4,
+        4,
+        0
+      ],
+      "orbit": 6,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        28,
+        123,
+        203,
+        125,
+        28,
+        0
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        15,
+        60,
+        82,
+        36,
+        4,
+        0
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        5,
+        2,
+        1
+      ],
+      "orbit": 12,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        109,
+        427,
+        513,
+        270,
+        44,
+        0
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        65,
+        210,
+        192,
+        70,
+        6,
+        0
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        5,
+        3,
+        0
+      ],
+      "orbit": 12,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        109,
+        178,
+        118,
+        26,
+        0
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        11,
+        55,
+        72,
+        35,
+        4,
+        0
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        6,
+        1,
+        1
+      ],
+      "orbit": 6,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        158,
+        256,
+        162,
+        33,
+        0
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        86,
+        110,
+        47,
+        5,
+        0
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        6,
+        2,
+        0
+      ],
+      "orbit": 12,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        62,
+        121,
+        92,
+        22,
+        0
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        34,
+        55,
+        29,
+        3,
+        0
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        7,
+        1,
+        0
+      ],
+      "orbit": 12,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        56,
+        50,
+        16,
+        0
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        29,
+        18,
+        3,
+        0
+      ]
+    },
+    {
+      "weight": [
+        3,
+        0,
+        8,
+        0,
+        0
+      ],
+      "orbit": 6,
+      "cohomology_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        15,
+        7,
+        0
+      ],
+      "translations_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        7,
+        1,
+        0
+      ]
+    }
+  ],
+  "three_dot": {
+    "charges": 180,
+    "registered_blocks": 4320,
+    "nonzero": 1038,
+    "dimension": 336840,
+    "products": 336840,
+    "translations": 132564,
+    "intersection": 132564
+  },
+  "full": {
+    "charges": 510,
+    "permanent": 562152,
+    "products": 561918,
+    "translations": 228072,
+    "intersection": 227844,
+    "joint_quotient": 6,
+    "stable_image": 562146
+  }
+}

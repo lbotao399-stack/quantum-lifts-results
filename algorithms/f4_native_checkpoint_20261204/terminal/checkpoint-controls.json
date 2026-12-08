@@ -1,0 +1,21 @@
+{
+  "controls": [
+    {
+      "before_scientific_import": true,
+      "case": "scientific_coefficient",
+      "checkpoint_unchanged": true,
+      "exit_code": 1,
+      "rejected_for": "checkpoint checksum mismatch"
+    },
+    {
+      "before_scientific_import": true,
+      "case": "schedule_prefix",
+      "checkpoint_unchanged": true,
+      "exit_code": 1,
+      "rejected_for": "exact registered schedule prefix"
+    }
+  ],
+  "passed": true,
+  "points_claimed": 0,
+  "scope": "Accidental coefficient corruption and a rechecksummed invalid schedule are rejected; checksum files are not cryptographic signatures."
+}

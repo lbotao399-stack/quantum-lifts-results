@@ -1,0 +1,47 @@
+{
+  "schema": "sp4-full-identity-image-registration-v1",
+  "date": "2026-12-04",
+  "parent_registration_commit": "b73db9668a1b2de1265515cd405586bc67da81b0",
+  "prime": 1000003,
+  "weight_dotted_first": [
+    0,
+    0,
+    8,
+    3,
+    3
+  ],
+  "group": "Sp4",
+  "exact_character_identity_dimensions": {
+    "10": 16,
+    "11": 132,
+    "12": 311
+  },
+  "tasks": [
+    {
+      "length": 11,
+      "required_image_rank_lower_bound": 116,
+      "seed": 202612046511
+    },
+    {
+      "length": 12,
+      "required_image_rank_lower_bound": 195,
+      "seed": 202612046512
+    }
+  ],
+  "construction": "The entire native Pfaffian relation is projected by the original rational flavour highest projector. All terms of its entire Q0 image enter the fixed signed linear functionals. Nonzero modular minors certify rational lower bounds only.",
+  "conditional_conclusion": "116+195=311 and exact Q0^2=0 imply zero H12 in the complete identity complex. Universal H11=0 then forces zero finite H11. No assumption about universal H12 is needed.",
+  "budget_per_process": {
+    "workers": 1,
+    "cpu_limit_seconds": 600,
+    "soft_checkpoint_seconds": 525,
+    "address_space_bytes": 3221225472
+  },
+  "restart": "Identical source/dependency/coordinate hashes and exact random state; all selected recipes and full functional rows saved atomically.",
+  "controls": {
+    "old_recipe_full_compared_coordinates": 332115,
+    "receipt": "packed-controls.json"
+  },
+  "scope": "The only allowed incoming source of the published parent. No outgoing protection, new discovery, physical energy or score claim.",
+  "source_sha256": "37a3229c1d99f91faf870a0713930646171e5b486a93b6164b403df4b679e594",
+  "score_points_claimed": 0
+}

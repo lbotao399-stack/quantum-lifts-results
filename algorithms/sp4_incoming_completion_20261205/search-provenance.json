@@ -1,0 +1,14 @@
+{
+  "schema": "Sp4-search-checkpoint-extension-provenance-v1",
+  "passed": true,
+  "selected_images_checked": 116,
+  "selected_recipe_and_feature_equality": true,
+  "final_retained_source_rank": 125,
+  "final_retained_image_rank_lower_bound": 116,
+  "initial_candidate_source_checkpoint_sha256": "a0447950c281c8287a522738659122344f6f06aa393b8476b488ea1ad3c3d159",
+  "initial_candidate_raw_separately_retained": false,
+  "retained_checkpoint_sha256": "5db0021dc4ddc7d10e3ac15f99267e0cb7d774183d84f21c2e7f0efeb5d795a1",
+  "retained_compressed_checkpoint_sha256": "a50eb95661ff0763f1872d3c5c8139b932cfd2437e297f569f984eae95587772",
+  "independently_reviewed_rank_packet_sha256": "ba5cc622105069d7a02c3bc80049251f64ad3cc40f5ae1d8b755d69f27993d43",
+  "explanation": "The initial candidate packet was frozen at a120-source checkpoint. The final125-source search checkpoint is retained and contains every selected recipe and full image functional unchanged. The initial raw checkpoint was overwritten by atomic continuation; it is not needed as a mathematical input because all selected recipes and image functionals are present in the independently reconstructed rank packet."
+}

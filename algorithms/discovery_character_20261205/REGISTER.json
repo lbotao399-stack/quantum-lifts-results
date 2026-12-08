@@ -1,0 +1,66 @@
+{
+  "schema": "full-jet-relation-screen-registration-v1",
+  "date": "2026-12-05",
+  "purpose": "Exact no-fortuity screening before trace-word construction; no positive discovery or score claim.",
+  "group": "Sp(N)=USp(2N)",
+  "ranks": [
+    3,
+    4
+  ],
+  "dotted_weights": [
+    [
+      3,
+      3
+    ]
+  ],
+  "flavour_totals": [
+    5,
+    7
+  ],
+  "flavour_domain": "Every dominant triple theta1>=theta2>=theta3>=0 with the specified total.",
+  "length_domain": "Every integer Y from 0 through sum of the five native weight coordinates; outgoing length Y+1 is included.",
+  "native_weight_order": [
+    "n_plus",
+    "n_minus",
+    "theta_1",
+    "theta_2",
+    "theta_3"
+  ],
+  "alphabet": "All native divided-Taylor letters (a,b,theta), nonempty total degree; theta is a subset of {0,1,2}; parity=(1+len(theta)) mod2.",
+  "exclusion": "Only exact stable-to-finite specialization and long-exact-sequence bounds; no alternating-index zero is treated as cohomology zero.",
+  "positive_controls": [
+    {
+      "rank": 3,
+      "weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ],
+      "length": 9
+    },
+    {
+      "rank": 4,
+      "weight": [
+        3,
+        3,
+        7,
+        0,
+        0
+      ],
+      "length": 11
+    }
+  ],
+  "input_policy": "Source definitions and characters only. Archived cochains, map ranks, identities and detectors are not construction inputs. Existing positive controls are used only after the screen.",
+  "scope": "Highest weights under the existing even dotted SL2 and flavour SL3. All weight/length blocks in this window and all their native derivative distributions are included. This is not a full level census or primitive-class classifier.",
+  "intended_artifacts": [
+    "screen.py",
+    "PROOF.md",
+    "screen.json",
+    "independent_check.py",
+    "independent_check.json",
+    "RUN.json"
+  ],
+  "stability": "Use rank=Y for a Y-letter comparison: all Sp-invariant fundamental Schur shapes of size 2Y occur, so no guessed stability threshold."
+}

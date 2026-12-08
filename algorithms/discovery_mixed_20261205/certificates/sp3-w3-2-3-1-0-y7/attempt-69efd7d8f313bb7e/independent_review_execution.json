@@ -1,0 +1,28 @@
+{
+  "child_cpu_seconds": 19.222611,
+  "child_peak_rss_kib": 383360,
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "/workspace/scratch/ebd19a6a278c/quantum-lifts-results/algorithms/discovery_mixed_20261205/independent_review.py",
+    "--workdir",
+    "/workspace/scratch/ebd19a6a278c/mixed-runs/supplement/sp3-w3-2-3-1-0-y7",
+    "--output",
+    "/workspace/scratch/ebd19a6a278c/mixed-runs/supplement/sp3-w3-2-3-1-0-y7/independent_review.json"
+  ],
+  "exit_code": 0,
+  "log_sha256": "1210f9fbcbd8dc094ce5763930720ca5a2fbc87f31883d1bf989090d9457de4b",
+  "passed": true,
+  "process_group_termination_grace_seconds": 5,
+  "review_sha256": "0ae523e1036b8516034f5a03a6c69ff2113312f9e56256d9e8a898aac2f02266",
+  "schema": "bounded-independent-mixed-review-v1",
+  "source_pins": {
+    "/workspace/scratch/ebd19a6a278c/quantum-lifts-results/algorithms/discovery_mixed_20261205/independent_review.py": "d73810f1091de2a9ac67a2dd16a3741590eb6750becc24cef5e1cdb34a89980b",
+    "/workspace/scratch/ebd19a6a278c/quantum-lifts-results/algorithms/discovery_mixed_20261205/run_panel.py": "f6586552a08578297a8975f2d5827ea96e074e55da1bc99a148f8323b7b412a4",
+    "/workspace/scratch/ebd19a6a278c/quantum-lifts-results/algorithms/discovery_mixed_20261205/run_review.py": "b8222a614712da6a614968d08cf7ab6928f01ae6c25bf525f82b745c9e9b6ff6"
+  },
+  "source_pins_unchanged": true,
+  "timed_out": false,
+  "timeout_seconds": 600.0,
+  "wall_ns": 19245478077
+}

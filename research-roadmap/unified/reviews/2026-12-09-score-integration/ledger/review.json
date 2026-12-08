@@ -1,0 +1,757 @@
+{
+  "schema": "six-gate-public-proof-receipt-audit-v1",
+  "passed": true,
+  "reviewed_gates": [
+    "L-C06",
+    "L-C08",
+    "L-B07",
+    "L-B08",
+    "L-B09",
+    "L-D06"
+  ],
+  "scope": "Independent published-proof and exact-receipt audit. The executed script authenticates source bytes and recomputes arithmetic, coverage and ledger constraints. No fresh native billion-entry replay, fresh CPU experiment or independent reconstruction of all published minor entries is claimed.",
+  "candidate_ledger_historical_total": {
+    "points": 66,
+    "met": 38,
+    "total_gates": 67
+  },
+  "all_newly_met_candidate_gates": [
+    "L-B07",
+    "L-B08",
+    "L-B09",
+    "L-C04",
+    "L-C05",
+    "L-C06",
+    "L-C08",
+    "L-D06",
+    "L-F07",
+    "L-G01",
+    "L-G02"
+  ],
+  "no_changed_scientific_gate_fields": true,
+  "unchanged_fields": [
+    "title",
+    "scope",
+    "points",
+    "source_tests",
+    "dependencies",
+    "tracks",
+    "protocols",
+    "caps",
+    "baseline_score",
+    "baseline_commit",
+    "source_mapping",
+    "source_tests_file",
+    "baseline_file"
+  ],
+  "all_candidate_dependencies_met": true,
+  "G02_is_not_accepted_by_this_review": true,
+  "parent_reported_G02_issue": "The separate calibration review found a false-positive threshold of 1/20 against the immutable required 1/100. This six-gate audit supplies no waiver or G02 acceptance.",
+  "arithmetic_if_only_G02_revoked": {
+    "points": 65,
+    "met": 37
+  },
+  "CPU_and_memory_checks": [
+    {
+      "group": "G2",
+      "baseline": "direct",
+      "reference_median_cpu_us": 251755,
+      "new_median_cpu_us": 3993,
+      "reference_min_peak_bytes": 63520768,
+      "new_max_peak_bytes": 2359296
+    },
+    {
+      "group": "G2",
+      "baseline": "python-check",
+      "reference_median_cpu_us": 74716,
+      "new_median_cpu_us": 4079,
+      "reference_min_peak_bytes": 30457856,
+      "new_max_peak_bytes": 2310144
+    },
+    {
+      "group": "Sp3",
+      "baseline": "direct",
+      "reference_median_cpu_us": 274232,
+      "new_median_cpu_us": 6074,
+      "reference_min_peak_bytes": 70664192,
+      "new_max_peak_bytes": 2703360
+    },
+    {
+      "group": "Sp3",
+      "baseline": "python-check",
+      "reference_median_cpu_us": 103512,
+      "new_median_cpu_us": 6010,
+      "reference_min_peak_bytes": 30523392,
+      "new_max_peak_bytes": 2686976
+    }
+  ],
+  "candidate_free_discovery": [
+    {
+      "group": "SU(3)",
+      "complete_page_dimensions": [
+        60,
+        60,
+        60
+      ],
+      "native_formal_entries": 23006,
+      "independent_pairings": 5691,
+      "interruption_and_restart_receipts_consistent": true,
+      "rejected_corruptions": [
+        "digest",
+        "fortuity",
+        "missing_space",
+        "native_quantum_coefficient"
+      ]
+    },
+    {
+      "group": "SU(4)",
+      "complete_page_dimensions": [
+        9,
+        9
+      ],
+      "native_formal_entries": 57,
+      "independent_pairings": 56,
+      "interruption_and_restart_receipts_consistent": true,
+      "rejected_corruptions": [
+        "digest",
+        "fortuity",
+        "missing_space",
+        "native_quantum_coefficient"
+      ]
+    }
+  ],
+  "complete_level30_arithmetic": [
+    {
+      "group": "Sp3",
+      "weight_spin_entries": 297,
+      "nonempty_blocks": 171,
+      "weighted_totals": {
+        "cochains": 45649529,
+        "incoming": 22740140,
+        "outgoing": 22740140,
+        "cohomology": 169249,
+        "proper_products": 169249,
+        "cartan_rank": 169079,
+        "cokernel": 102067,
+        "kernel": 170
+      }
+    },
+    {
+      "group": "G2",
+      "weight_spin_entries": 297,
+      "nonempty_blocks": 170,
+      "weighted_totals": {
+        "cochains": 12056734,
+        "incoming": 6017404,
+        "outgoing": 6017404,
+        "cohomology": 21926,
+        "proper_products": 21926,
+        "cartan_rank": 21543,
+        "cokernel": 6572,
+        "kernel": 383
+      }
+    }
+  ],
+  "new_family_receipt": {
+    "trace_terms": 11758,
+    "finite_target_dimensions": 4542,
+    "nonzero_diagonal_coefficients": 24,
+    "multiplet_dimension": 64,
+    "matching_auxiliary_slots_retained": 20
+  },
+  "rank_classification": [
+    {
+      "colours": 3,
+      "dimensions": [
+        293,
+        141,
+        36
+      ],
+      "ranks": [
+        108,
+        33
+      ],
+      "primitive_multiplicity": 0
+    },
+    {
+      "colours": 4,
+      "dimensions": [
+        990,
+        720,
+        302
+      ],
+      "ranks": [
+        470,
+        249
+      ],
+      "primitive_multiplicity": 1
+    },
+    {
+      "colours": 5,
+      "dimensions": [
+        1256,
+        1081,
+        554
+      ],
+      "ranks": [
+        649,
+        432
+      ],
+      "primitive_multiplicity": 0
+    },
+    {
+      "colours": 6,
+      "dimensions": [
+        1275,
+        1131,
+        607
+      ],
+      "ranks": [
+        666,
+        465
+      ],
+      "primitive_multiplicity": 0
+    },
+    {
+      "colours": 7,
+      "dimensions": [
+        1275,
+        1133,
+        609
+      ],
+      "ranks": [
+        666,
+        467
+      ],
+      "primitive_multiplicity": 0
+    }
+  ],
+  "fifth_order_receipt": {
+    "variables": 3936,
+    "equations": 100524,
+    "rank": 3906,
+    "full_kernel": 30,
+    "all_six_suffix_checks": true,
+    "independently_reported_native_coefficients": 2024838
+  },
+  "authenticated_public_score_history": {
+    "repository": "lbotao399-stack/quantum-lifts-results",
+    "head": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+    "history_api": "https://api.github.com/repos/lbotao399-stack/quantum-lifts-results/commits?sha=5d25d68cb6f429dbe7dd91bab70d427ce432848e&path=research-roadmap/unified/SCORECARD.md&per_page=100",
+    "scope": "All 29 scorecard-changing commits returned in the candidate's public ancestry; dates use Asia/Shanghai. Earlier totals are historical records, not renewed scientific acceptance.",
+    "scorecard_changes": [
+      {
+        "commit": "b1c2cc5ceea949b32e15297b224f79d366bc04d5",
+        "date_utc": "2026-12-08T02:05:00Z",
+        "title": "Register the exact fifth Ward rank and marked-row reductions",
+        "parents": [
+          "5134a13bc4bd0697d3eabcd3c3162f497a763b27"
+        ]
+      },
+      {
+        "commit": "230f22f71158fcf921f1e95fa0e06ef05bca5bb7",
+        "date_utc": "2026-12-08T01:23:47Z",
+        "title": "Pin the duality predictions and keep the full-window score prerequisite open",
+        "parents": [
+          "a309da562738e01520e8d59db836f5c97da75530"
+        ]
+      },
+      {
+        "commit": "9c6cb5f6fed5a8cdce8caab1549c0ce94e4cf6d3",
+        "date_utc": "2026-12-08T00:52:07Z",
+        "title": "Pin the excluded adjoint sector and refine the remaining F4 Ward problem",
+        "parents": [
+          "52a3cf5abfe0decd9d88fd12784b05582e18f82a"
+        ]
+      },
+      {
+        "commit": "951013b58e36237557afcdd043669dcecedc1c2a",
+        "date_utc": "2026-12-07T20:48:38Z",
+        "title": "Credit the independent wrapped-D3 operator prediction and raise the unified score to 66",
+        "parents": [
+          "502c34e56e8fe3408307414a3ff2b1c27ffa4b93"
+        ]
+      },
+      {
+        "commit": "b7cbc025d78c0f24d8cbd66197a78c8e6aaef37d",
+        "date_utc": "2026-12-07T10:25:28Z",
+        "title": "Credit the proven unitary rank classification and raise the score to 65",
+        "parents": [
+          "41f84cb97974c26c0c6fbeeefb50176c8fdee944"
+        ]
+      },
+      {
+        "commit": "580e41541691126afbdfa8841796a8b2fa3db1fe",
+        "date_utc": "2026-12-07T10:00:58Z",
+        "title": "Credit the preregistered SU4 discovery and raise the verified score to 64",
+        "parents": [
+          "e25999b7d64585d48696d4710bf41a9425d5aa71"
+        ]
+      },
+      {
+        "commit": "ff28e72f65338b990ddd67b69daf9d7b5350e2ff",
+        "date_utc": "2026-12-07T04:19:15Z",
+        "title": "Award the two-family level-30 census gate and verify the unified score of 63",
+        "parents": [
+          "0872887c084d54c90a8d8cc6b5fc73decd67c2e8"
+        ]
+      },
+      {
+        "commit": "5e1c716aa7c879c1ce73df52c9787ebde1460f31",
+        "date_utc": "2026-12-07T02:39:31Z",
+        "title": "Pin the three-colour level-22 and degree-eleven certificates to the research ledger",
+        "parents": [
+          "8f894f35818ab08fe7ab8c848cb5c2db089a1da0"
+        ]
+      },
+      {
+        "commit": "b0c6b47fc9ca64aef81b98733b44069d86509fc5",
+        "date_utc": "2026-12-07T01:58:06Z",
+        "title": "Pin the level-21 three-colour census and the exact fourth-order exclusion",
+        "parents": [
+          "0f8671f0509d619deb49c926757dff63c23416c7"
+        ]
+      },
+      {
+        "commit": "517465d6379d170a699f433185874ea1edf6d505",
+        "date_utc": "2026-12-07T01:10:35Z",
+        "title": "Pin the level-20 unitary censuses and level-30 fourth-order exclusion under the frozen tests",
+        "parents": [
+          "c013c166771aac0408c7dc36fcafcda5fe888bb9"
+        ]
+      },
+      {
+        "commit": "7eccb6b9aac838fe3c3fa4ff86595717087f1d89",
+        "date_utc": "2026-12-06T23:52:05Z",
+        "title": "Pin the complete derivative-free source calculation and the level-28 fourth-order exclusion",
+        "parents": [
+          "a15a8db9f6bc4eb70b47b05b4708f2f9e83f5109"
+        ]
+      },
+      {
+        "commit": "a4a39dffb04a8def479db4f2cfd6dcdae44086c2",
+        "date_utc": "2026-12-06T22:45:46Z",
+        "title": "Pin the full fourth-order exclusion through level 27 under the unchanged positive-discovery test",
+        "parents": [
+          "eb1c905177e5f6f1c315b0ccf92b048f4a2a4d05"
+        ]
+      },
+      {
+        "commit": "b923334240bee05472737849b256f3104130af25",
+        "date_utc": "2026-12-06T20:24:00Z",
+        "title": "Register 33860 permanent full-jet classes and exclude the second differential through level 16",
+        "parents": [
+          "adf40a011700032c8851d17f0ca5ae403c66898c"
+        ]
+      },
+      {
+        "commit": "4fa872a3a3410c8e68fb8a7b14c88a4252e8133a",
+        "date_utc": "2026-12-06T10:28:36Z",
+        "title": "Award the verified two-family processor-time gate and record complete exceptional spin-six coverage",
+        "parents": [
+          "04ab496f850ca933408bafb5d440bee4ad90d7b8"
+        ]
+      },
+      {
+        "commit": "07e749c1a2a6ec144d88361aad2e98ffc8db8c79",
+        "date_utc": "2026-12-06T06:55:16Z",
+        "title": "Register the two streamed solves, charge-only discovery and unrestricted order recursion at 61",
+        "parents": [
+          "1a1622607ef16393f8ae8a42e6a8798845bfaddf"
+        ]
+      },
+      {
+        "commit": "1b7776b89b4a7b06535ab311cc302c86d122c431",
+        "date_utc": "2026-12-06T04:17:06Z",
+        "title": "Record the independently replayed native fifth-order decision and streamed progress",
+        "parents": [
+          "e0c871ae47cb531ce93c91d1448b3077a0568786"
+        ]
+      },
+      {
+        "commit": "a672e2abc6f05e07dcdc406c9a49635bacc51b9b",
+        "date_utc": "2026-12-06T03:15:18Z",
+        "title": "Pin the complete discovery receipts pending the streamed-solver prerequisite",
+        "parents": [
+          "3bc2749e95ae9d510ce84c7fd802a363a40bb99c"
+        ]
+      },
+      {
+        "commit": "08394baaf867eb8367051d9d9d9a44a3a1427b98",
+        "date_utc": "2026-12-06T01:34:01Z",
+        "title": "Register native SU3 stage and quantum-image certificates under the existing partial gate",
+        "parents": [
+          "38fc15f973baa1b313f10a38ba6f382970590106"
+        ]
+      },
+      {
+        "commit": "c3e0a534798bd1c892623ea443262cb83c36df80",
+        "date_utc": "2026-12-06T00:50:25Z",
+        "title": "Register the rational SU3 extension and keep L-C05 partial under the unchanged rubric",
+        "parents": [
+          "4b62d039a7ed16e30ef90d505684dbb5f6db8449"
+        ]
+      },
+      {
+        "commit": "94e442aca6d6e2e3ac20d4e1ee3b060e98ca5949",
+        "date_utc": "2026-12-05T21:21:40Z",
+        "title": "Award L-C04 for the complete rational F4 source and raise the unified score to 58",
+        "parents": [
+          "606949b818f286b64617efbab4aa8658e0abc095"
+        ]
+      },
+      {
+        "commit": "9d4186eb4bdc8b4c25f8c280da0204b9a42b2b1d",
+        "date_utc": "2026-12-05T20:43:33Z",
+        "title": "Pin the complete modular action and the rational coefficient test for L-C04",
+        "parents": [
+          "841e82f7579aca3820081a3f5fb37c6c0f9857b5"
+        ]
+      },
+      {
+        "commit": "8d04925af1c86d2f095980b97ba43960fbb1889d",
+        "date_utc": "2026-12-05T20:01:07Z",
+        "title": "Update L-C04 to the verified complete native bases without awarding its open rank point",
+        "parents": [
+          "3244c4363c67b574e44a3496214007845ac91659"
+        ]
+      },
+      {
+        "commit": "7dcab8f7589866767d5157ed77a69fef36147a18",
+        "date_utc": "2026-12-04T09:15:36Z",
+        "title": "Accept unchanged L-G02 calibration and advance the unified score to 57",
+        "parents": [
+          "d33c2a61c216dff0e78dd19babb09f831da67356"
+        ]
+      },
+      {
+        "commit": "ca9c8da2b3fcf6fe7a8b4adaaa67a030c34d1c6d",
+        "date_utc": "2026-12-04T08:54:37Z",
+        "title": "Accept unchanged L-G01 and advance the sole research score to56",
+        "parents": [
+          "1da5e01ef388ce83d764e129f1f2ace0d72a8568"
+        ]
+      },
+      {
+        "commit": "69ef46a7cfc787723a84c9de6b02b921dd3ddb5b",
+        "date_utc": "2026-12-04T05:25:36Z",
+        "title": "Accept F-C04 and reach the unchanged unified research score of 55/100",
+        "parents": [
+          "cf3672d1722a11c2aba671464ed5c0c3a888da2b"
+        ]
+      },
+      {
+        "commit": "a96757769302dc5eb09327d843393248a01b8175",
+        "date_utc": "2026-12-04T00:08:29Z",
+        "title": "Accept unchanged F-B08 and L-F04 from independent evidence; unified score 51 to 54",
+        "parents": [
+          "3703288eee3dd89115afc82b88cb18c4e2551d65"
+        ]
+      },
+      {
+        "commit": "2a7be65b0a6a6984c15b8f62ede9a0196fb81e9a",
+        "date_utc": "2026-12-03T18:55:05Z",
+        "title": "Record unified research score 51 after six verified gates",
+        "parents": [
+          "19519fee406112ca3246a97870cba817db5cb463"
+        ]
+      },
+      {
+        "commit": "782752ea3ce1e2cf55dbe8d511853670eefb87ef",
+        "date_utc": "2026-12-03T17:34:18Z",
+        "title": "Record five accepted scientific points: unified score 45 to 50",
+        "parents": [
+          "827a3fa4d339b3bc63e823c6ad34e3fa59b211cd"
+        ]
+      },
+      {
+        "commit": "ae0b6e5dad68d84df171d93af43ca415e302dba2",
+        "date_utc": "2026-12-03T16:37:31Z",
+        "title": "Merge the research rubrics into one frozen 45-point score",
+        "parents": [
+          "cde4e5b59cc3a3af8224fe38805447a410c0d26a"
+        ]
+      }
+    ],
+    "records": [
+      {
+        "key": "first62",
+        "commit": "4fa872a3a3410c8e68fb8a7b14c88a4252e8133a",
+        "score": 62,
+        "date_utc": "2026-12-06T10:28:36Z",
+        "date_shanghai": "2026-12-06 18:28:36 Asia/Shanghai",
+        "github_blob": "a018ff384f205556cd92ee224bd864521b332b36",
+        "path": "research-roadmap/unified/SCORECARD.md",
+        "snapshot": "history/first62-SCORECARD.md",
+        "sha256": "f0c0ec0c3b4fd199b16fe367424185b8a1a98337afb1738133e222fd4a81c7ac",
+        "bytes": 9804
+      },
+      {
+        "key": "before62",
+        "commit": "04ab496f850ca933408bafb5d440bee4ad90d7b8",
+        "score": 61,
+        "date_utc": null,
+        "date_shanghai": null,
+        "github_blob": "e69877c27850a1d5c36f7494e857e455c1b448f4",
+        "path": "research-roadmap/unified/SCORECARD.md",
+        "snapshot": "history/before62-SCORECARD.md",
+        "sha256": "c64020dc6c3ef2f04f0c21e569ab6631c422776dee5c32c8dfba4399f6d420ee",
+        "bytes": 9805
+      },
+      {
+        "key": "first63",
+        "commit": "ff28e72f65338b990ddd67b69daf9d7b5350e2ff",
+        "score": 63,
+        "date_utc": "2026-12-07T04:19:15Z",
+        "date_shanghai": "2026-12-07 12:19:15 Asia/Shanghai",
+        "github_blob": "8b0ef11c850cf6273ee292925213aee6c018f265",
+        "path": "research-roadmap/unified/SCORECARD.md",
+        "snapshot": "history/first63-SCORECARD.md",
+        "sha256": "07a45ae2b440a426a4ea4977add1d0fb192719b35ad2d8f922f5def1172ff344",
+        "bytes": 9910
+      },
+      {
+        "key": "first65",
+        "commit": "b7cbc025d78c0f24d8cbd66197a78c8e6aaef37d",
+        "score": 65,
+        "date_utc": "2026-12-07T10:25:28Z",
+        "date_shanghai": "2026-12-07 18:25:28 Asia/Shanghai",
+        "github_blob": "7475b8425b4ef50b9a46b2f5cb1a9fcaeebce037",
+        "path": "research-roadmap/unified/SCORECARD.md",
+        "snapshot": "history/first65-SCORECARD.md",
+        "sha256": "0457b8b1f010e9b638c3a271c1fba79f4efd801de514e599789717730490353f",
+        "bytes": 9908
+      }
+    ]
+  },
+  "authenticated_sources": [
+    {
+      "name": "main-ledger.json",
+      "commit": "254b238d0ce2b09ae67d0528589caca4405675a7",
+      "path": "research-roadmap/unified/milestones.json",
+      "github_blob": "48270a28b66ea8ee935be43ab2d4ccf8b5c687fa",
+      "sha256": "d8f769e3d27a69d134dc3b5b99465d8cde3174ecbb776c8af011f211a2d0492e",
+      "bytes": 83697
+    },
+    {
+      "name": "candidate-ledger.json",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "research-roadmap/unified/milestones.json",
+      "github_blob": "f44e69bb982313138f3bbd3af0f835088f9fc56e",
+      "sha256": "7da15b31428a78d0377b864b6a4e02d7abf93f1f8900edb04fb2e25236ae07ae",
+      "bytes": 105444
+    },
+    {
+      "name": "main-source-tests.json",
+      "commit": "254b238d0ce2b09ae67d0528589caca4405675a7",
+      "path": "research-roadmap/unified/source-tests.json",
+      "github_blob": "cc2b8327ba7f08cf37a514330470b0a19cc3f784",
+      "sha256": "de8e218b594962a11060e4aa543a55b1d908ceb48165859a01c7df93c1afcb38",
+      "bytes": 103468
+    },
+    {
+      "name": "candidate-source-tests.json",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "research-roadmap/unified/source-tests.json",
+      "github_blob": "cc2b8327ba7f08cf37a514330470b0a19cc3f784",
+      "sha256": "de8e218b594962a11060e4aa543a55b1d908ceb48165859a01c7df93c1afcb38",
+      "bytes": 103468
+    },
+    {
+      "name": "main-source-mapping.json",
+      "commit": "254b238d0ce2b09ae67d0528589caca4405675a7",
+      "path": "research-roadmap/unified/source-mapping.json",
+      "github_blob": "9983608c2bcb7297f65d454ddf15a7ee94c53a9b",
+      "sha256": "0ce35d5623acc754833b803f8d3053a2cda56f1cf0bc5d1ed59e6153fac3dade",
+      "bytes": 1803
+    },
+    {
+      "name": "candidate-source-mapping.json",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "research-roadmap/unified/source-mapping.json",
+      "github_blob": "9983608c2bcb7297f65d454ddf15a7ee94c53a9b",
+      "sha256": "0ce35d5623acc754833b803f8d3053a2cda56f1cf0bc5d1ed59e6153fac3dade",
+      "bytes": 1803
+    },
+    {
+      "name": "main-baseline-2026-12-04.json",
+      "commit": "254b238d0ce2b09ae67d0528589caca4405675a7",
+      "path": "research-roadmap/unified/baseline-2026-12-04.json",
+      "github_blob": "20f50239dc954d8da6b5f74c7c4152464cc9cc09",
+      "sha256": "56405f403b4f84da50a2b006b5fbdf83345b3d4be77fbc4c061bc11b9ae61e4a",
+      "bytes": 1285
+    },
+    {
+      "name": "candidate-baseline-2026-12-04.json",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "research-roadmap/unified/baseline-2026-12-04.json",
+      "github_blob": "20f50239dc954d8da6b5f74c7c4152464cc9cc09",
+      "sha256": "56405f403b4f84da50a2b006b5fbdf83345b3d4be77fbc4c061bc11b9ae61e4a",
+      "bytes": 1285
+    },
+    {
+      "name": "speed-trials.json",
+      "commit": "7ea4af6b5b5eb9c03697defd141163959522082e",
+      "path": "algorithms/bmn_level_census_20261205/data/two-impurity-trials.json",
+      "github_blob": "c1dd40fa189109c1aebca794d18e732820bef311",
+      "sha256": "4ff32ca15c680b284f5b107887b270057f996e7d55563de56594a3de129c2bfb",
+      "bytes": 29773
+    },
+    {
+      "name": "speed-review.json",
+      "commit": "7ea4af6b5b5eb9c03697defd141163959522082e",
+      "path": "algorithms/bmn_level_census_20261205/data/two-impurity-review.json",
+      "github_blob": "2688abf5f808526da7878cd02ab415ff945c4faf",
+      "sha256": "621401866e34f18fcbe1f5772c00df35005a613c0525866b47bb10edcc3ccdd1",
+      "bytes": 1708
+    },
+    {
+      "name": "discovery-su3.json",
+      "commit": "3bc2749e95ae9d510ce84c7fd802a363a40bb99c",
+      "path": "algorithms/charge_fibre_discovery_20261205/data/su3-review.json",
+      "github_blob": "34d59a8f52e4043a2a9170f1f3836a846f9f403b",
+      "sha256": "89ee22c6a9320cc1c8f46a655784ba6a147c61ce7eedea0d845312afe42ec2eb",
+      "bytes": 2235
+    },
+    {
+      "name": "discovery-su4.json",
+      "commit": "3bc2749e95ae9d510ce84c7fd802a363a40bb99c",
+      "path": "algorithms/charge_fibre_discovery_20261205/data/su4-review.json",
+      "github_blob": "fb29559829002a0566d80c893090b5493abedfd7",
+      "sha256": "827fd555467cf66abf46239986b5b721adba3a1debbc968fefa87627eb67c0b7",
+      "bytes": 1649
+    },
+    {
+      "name": "census-Sp3.json",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "algorithms/bmn_level_census_20261205/data/complete-Sp3.json",
+      "github_blob": "c25166642474d397f2e9ed99f8ed77a9652343ec",
+      "sha256": "036d5a8ced78cfff390c0742852e4130d782e0a4f8560e2ce139735d14b6b2dd",
+      "bytes": 42063
+    },
+    {
+      "name": "census-G2.json",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "algorithms/bmn_level_census_20261205/data/complete-G2.json",
+      "github_blob": "edf671ae041902867711d7b93579e5524463bd6f",
+      "sha256": "4b98916467745a89e787f9e65b1e5f1e0816fb9a1762003bf86a7c3a496f058e",
+      "bytes": 41630
+    },
+    {
+      "name": "new-family-review.json",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "algorithms/su_full_jet_census_20261206/data/su4-pure-rational-cycle-review.json",
+      "github_blob": "56f2d91f153aacc4a7a91560cf32876fb851c0dd",
+      "sha256": "2bf8e4cd9d1c8e31b87092c40c5de95913aa95001a0285efcb86cd6c31100fcd",
+      "bytes": 2745
+    },
+    {
+      "name": "new-family-comparison.json",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "algorithms/su_full_jet_census_20261206/data/su4-pure-family.json",
+      "github_blob": "6285e6bc6b86d312ad612e7e796efbabdaae6cd6",
+      "sha256": "5fd9d55233b977c89c974a6c467f03336fca20695dffe98b76580c6e1dd9ae77",
+      "bytes": 9066
+    },
+    {
+      "name": "rank-classification.json",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "algorithms/su_full_jet_census_20261206/data/nine-letter-classification.json",
+      "github_blob": "e23662b4685cbc17894b32551cf0fff748b987d9",
+      "sha256": "517615a1719d2fcefcc1f3ea77e440d82c50154c651a5358c5e6c8469d2277ce",
+      "bytes": 1830
+    },
+    {
+      "name": "order-five-review.json",
+      "commit": "bb3ac76a76bfc36c66e8b5c25fe1131e17b01fcf",
+      "path": "algorithms/pure_jet_orders_20261205/data/pure-terminal/order-5-review.json",
+      "github_blob": "97246f61b15f6ae66a6ad3864d04b187c1e13f60",
+      "sha256": "433b07df1617cf655597c382697b57ca749e69f340282a6188d9958462230de0",
+      "bytes": 20561
+    },
+    {
+      "name": "speed",
+      "commit": "7ea4af6b5b5eb9c03697defd141163959522082e",
+      "path": "algorithms/bmn_level_census_20261205/TWO_IMPURITY.md",
+      "github_blob": "7c320a07d574d7ff3a3550bee7c727001efb1172",
+      "sha256": "25df01a2bf9c0f31af55b67d362c52db13c228f5dfac8772f111eff0e0620fef",
+      "bytes": 7789
+    },
+    {
+      "name": "speed-registration",
+      "commit": "7fedd82bf641a777ef03d26c585f242dc50cb5e2",
+      "path": "algorithms/bmn_level_census_20261205/TWO_IMPURITY_TRIAL.md",
+      "github_blob": "8412c10260a78fd05fb103325298b83458d417db",
+      "sha256": "8091f3c0f293fd752effbfa4c986d6c66da88dee98652f719f5f75f4de345f0f",
+      "bytes": 2886
+    },
+    {
+      "name": "discovery",
+      "commit": "3bc2749e95ae9d510ce84c7fd802a363a40bb99c",
+      "path": "algorithms/charge_fibre_discovery_20261205/README.md",
+      "github_blob": "fdbe9e2e8603f209fbd4de2f34821aaf268dc094",
+      "sha256": "cc68a6722f2a54e2d137d81c2610595d1a8bf0da0e7d48c268ed6ab8a89f4123",
+      "bytes": 5661
+    },
+    {
+      "name": "discovery-registration",
+      "commit": "3bc2749e95ae9d510ce84c7fd802a363a40bb99c",
+      "path": "algorithms/charge_fibre_discovery_20261205/REGISTER.json",
+      "github_blob": "5706a6856a195a49737ee088aa0a75d54660c847",
+      "sha256": "6acf83ca141ae3ac76e3502c87cbb7e79ffc23f16f736eb99e1126e8ed17e13a",
+      "bytes": 1937
+    },
+    {
+      "name": "census",
+      "commit": "0872887c084d54c90a8d8cc6b5fc73decd67c2e8",
+      "path": "algorithms/bmn_level_census_20261205/README.md",
+      "github_blob": "03b3f42f953afb752ca77382a602742b30be90c4",
+      "sha256": "eeafc77a3b9e4f2c01c02640586b28788b9391eaf7327e284356ceee472f2669",
+      "bytes": 11881
+    },
+    {
+      "name": "rectangle",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "algorithms/su_full_jet_census_20261206/README.md",
+      "github_blob": "3bc82b7ed7a5bbba7374364f97829f5fa25e3bf8",
+      "sha256": "37421e034e2326140352cbfc0cdab4152c63dd863cda8196280921dbcd2ff4ad",
+      "bytes": 273924
+    },
+    {
+      "name": "new-family-registration",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "algorithms/su_full_jet_census_20261206/data/su4-pure-dotted-registration.json",
+      "github_blob": "2f6a03af4d8e2e6df668a49280def00afad43b05",
+      "sha256": "38723378dc9f4eeae111efb6a13fc6bec7b76ba9f797acba9e8d0ed878dbd3bf",
+      "bytes": 1925
+    },
+    {
+      "name": "rank-registration",
+      "commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+      "path": "algorithms/su_full_jet_census_20261206/data/nine-letter-rank-registration.json",
+      "github_blob": "eba931fdf1a61ba39f7571b4bf8651c85debef80",
+      "sha256": "6366b37e2f54db5784caee1a26ea5e54359df351411292d88781164fcc1c04f2",
+      "bytes": 1241
+    },
+    {
+      "name": "orders",
+      "commit": "70d3bcf9f60e05b2aeba2776a5f4a2133cc50b45",
+      "path": "algorithms/pure_jet_orders_20261205/ORDERS.md",
+      "github_blob": "ed12a32108891a105cf9b6368b5fd1c1a7e35960",
+      "sha256": "10c297e22d4c8f449a91b5f895e40177962b8a443e477cd690d8100b01ba8c0a",
+      "bytes": 8954
+    },
+    {
+      "name": "terminal",
+      "commit": "bb3ac76a76bfc36c66e8b5c25fe1131e17b01fcf",
+      "path": "algorithms/pure_jet_orders_20261205/TERMINAL_JETS.md",
+      "github_blob": "b3a678a5597fe1bfa11ec813d5da79e62b157974",
+      "sha256": "c186c1dd02e0b90c529ee1b4b84383fe170d4af5b14630662f41ed4dbac157e2",
+      "bytes": 8180
+    }
+  ],
+  "verifier_sha256": "34c18aa1ef7953ad25a7b44b2221ff4c09f12a0d0b144e369403e25f0b539cda",
+  "source_manifest_sha256": "b2d098b81ef87c4ff88cba6ffc32195b43d90419530a0b202ef4f5a9116fca98",
+  "executed_command": "python3 verify_arithmetic.py --out review.json",
+  "replay_from_git_command": "python3 verify_arithmetic.py --repository /path/to/full/public/clone --out /tmp/six-gate-review.json"
+}

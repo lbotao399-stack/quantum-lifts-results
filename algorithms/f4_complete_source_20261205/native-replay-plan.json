@@ -1,0 +1,26 @@
+{
+  "schema": "f4-independent-native-minor-replay-plan-v1",
+  "status": "prospective; no execution of this verifier yet",
+  "purpose": "Reconstruct every selected original minor entry with the separately published native C++ opening kernel and recompute its exact determinant.",
+  "cases": {
+    "prefix225": {
+      "certificate_directory": "certificates/prefix-0256",
+      "certificate_sha256": "77099bfbb159e755ad8df8ab357d4fdf836d0e18433ae2d51642b6fea11ec75f",
+      "rank": 225,
+      "total_cpu_seconds": 600
+    },
+    "prefix2989": {
+      "certificate_directory": "certificates/native-prefix-20261205-02",
+      "certificate_sha256": "cb23394fc5db4034e71083713614ba9fc3c2be5379d8ab63ffa2ece213403346",
+      "rank": 2989,
+      "total_cpu_seconds": 6000
+    }
+  },
+  "tile_rows": 64,
+  "maximum_cache_entries": 96000,
+  "stage_cpu_seconds": 500,
+  "address_space_bytes": 2147483648,
+  "numerical_workers": 1,
+  "acceptance": "All registered native entries match the frozen original minor; a fresh exact FLINT determinant equals its nonzero certificate determinant.",
+  "score_points": 0
+}

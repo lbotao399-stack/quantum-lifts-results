@@ -1,0 +1,12 @@
+{
+  "status": "checker-receipt-serialization-error",
+  "checker_sha256": "5b65fccee8c971952ab3d470086306e8178963c445690e2b67f6629beed1d41d",
+  "freeze_commit": "131e192b274a58831a2792e6a5e3da4dbc795e08",
+  "stage": "all mathematical assertions passed; output receipt path serialization",
+  "reason": "Relative command-line packet paths were compared with absolute ROOT by Path.relative_to. Normalize CLI paths before reading. No scientific assertion, dimension, or expected value is changed.",
+  "last_progress": {
+    "initial_upper": 1,
+    "wall_ns": 15253943094
+  },
+  "control": "registered filtered-positive, trace-at-least-2"
+}

@@ -1,0 +1,7 @@
+# The two-second-jet source of the level-36 classical differential
+
+Construct the native coefficient of two independent marked colour variables in each of the eight first-jet multiplicity spaces in the [complete character inventory](../f4_third_jet_injection_20261205/SOURCE_TYPES.md). The four symmetric-colour dimensions are 2456, 656, 714 and 604. The alternating-colour dimensions are 2417, 858, 749 and 649. The sum is 9103.
+
+At each integral assignment of the four first jets choose independent full native directions for the first test variable. Retain all 52 colour coefficients of the other. Use actual ordered trace words and literal native Albert networks in both marked placements. Exchange of the marked arguments gives their symmetric or alternating coefficient. Couple the two original odd second jets by the flavour raising equations. In the differential replace each in turn by its native commutator with the sign fixed by the other odd slot. Retain the 904 third-jet directions in the common image calculation.
+
+First test the alternating-colour determinant flavour, whose ordinary first-jet weight is $(3,3,3,1)$ and whose target dimension is 649. A new native frame or partial rank alone carries no rubric points. Each completed basis needs a numerical minor in original coordinates and an independent reconstruction. Preserve unsuccessful search directions and all homogeneous freedom in the eventual full differential.

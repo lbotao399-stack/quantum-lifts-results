@@ -1,0 +1,431 @@
+# A proper product class with zero Cartan restriction in $G_2$
+
+At level 30, ordinary flavour weight $(9,3,3)$ and spin label $2J=3$, the rational classical cohomology has dimension 150. Restriction to the Cartan subalgebra has rank 149. The one-dimensional kernel is spanned by an explicit integral combination of universal proper products. [Boundary and product witnesses](data/column-G2-9-3-3.zip) · [Integral combination and coefficient minor](data/cartan-kernel-933.json)
+
+## Full charge column
+
+The native classical differential $Q_0$ lowers the spin label by one. The two ranks in each row come from nonzero minors of the incoming and outgoing maps. The proper-product lower bound at spin three uses noncommuting fields.
+
+| $2J$ | Cochains | Incoming | Outgoing | Proper products modulo boundaries |
+|---:|---:|---:|---:|---:|
+| 0 | 1442 | 1442 | 0 | 0 |
+| 1 | 8108 | 6566 | 1442 | 100 |
+| 2 | 16591 | 10025 | 6566 | 0 |
+| 3 | 18307 | 8132 | 10025 | 150 |
+| 4 | 11191 | 3059 | 8132 | 0 |
+| 5 | 3459 | 383 | 3059 | 17 |
+| 6 | 383 | 0 | 383 | 0 |
+
+At spin four, $11191-3059=8132$ proves that the 8132 independent images span the full incoming boundary space at spin three. Adjoin the closed products evaluated in the same noncommuting fields and the same exterior coordinates. The combined minor has order 8282 and determinant 209 modulo 251. Independent expansion of the native products into literal graded multitraces reproduces all 1534500 product coordinates in the minor's evaluation frame. Thus
+
+$$
+8282-8132=150=18307-8132-10025 .
+$$
+
+The same dimension identity holds in each row. The ordinary weight has zero fortuitous quotient and zero quotient by proper products at every spin. Weyl alternation with the previously certified more dominant weights gives multiplicities $0,0,0,6,0,6,0$ at highest weight $(9,3,3)$. [Column assembly](compact_column.py) · [Weyl alternation](three_flavour_inventory.py)
+
+## Restriction
+
+In the seven-dimensional representation, the three positive Cartan weights have coordinates $(1,0),(0,1),(-1,-1)$. The other four weights are their negatives and zero. Substitute two independent commuting coordinates for each even letter and two exterior coordinates for each odd letter. Each of the 150 product witnesses becomes a polynomial with integer coefficients. The coefficient matrix has 1108 columns. A minor of order 149 has determinant 420095 modulo 1000003. [Exact polynomial calculation](cartan_kernel.py)
+
+The `relations` entry of the integral certificate gives the coefficients of a primitive integer relation, indexed by positions in the native `witnesses` list starting at zero. Every one of its 1108 Cartan coefficients vanishes. Its first coefficient is 15. Replacing that product by the relation in the noncommuting minor gives
+
+$$
+15\cdot209=3135=12\cdot251+123 .
+$$
+
+The resulting class survives modulo all incoming boundaries. Rank 149 and nullity one exhaust the 150-dimensional cohomology. [Joint noncommuting evaluation](product_quotient.py) · [All coefficients and the two determinants](data/cartan-kernel-933.json)
+
+## Flavour orbit at spin three
+
+The matrix unit $E_{ij}$ in flavour row $i$ and column $j$, with $i\ne j$, sends the $j$th scalar to the $i$th scalar and the $i$th matter fermion to minus the $j$th matter fermion. Its action on the field strength is zero. On each of the seven native letters, the commutator of $Q_0$ with each of the six root operators vanishes. The derivation rule extends the equality to products. Restriction to a common colour Cartan commutes with these flavour operations.
+
+The two simple raising operators send the integral kernel class to weights $(10,2,3)$ and $(9,4,2)$. Permuting the last two flavours identifies the first target with $(10,3,2)$. Their spin-three cohomology dimensions and Cartan product ranks are
+
+$$
+3944-2470-1397=77,\qquad 12949-7270-5566=113 .
+$$
+
+The Cartan minors have determinants $497320$ and $259976$ modulo $1000003$. Restriction is injective on both targets. Hence the two raised classes vanish in cohomology. The original one-dimensional kernel at $(9,3,3)$ is a highest-weight line.
+
+Over the rationals the finite-dimensional polynomial flavour representation is completely reducible. The highest weight $(9,3,3)$ generates the third power of the determinant representation tensored with the sixth symmetric power of the defining representation. This copy has multiplicity one in the restriction kernel because its highest-weight space already exhausts the kernel at $(9,3,3)$. Every descendant is a proper-product class. For $i,j\geq0$ and $i+j\leq6$, the lowering operators $E_{21}^i E_{31}^j$ give weight $(9-i-j,3+i,3+j)$. On the sixth symmetric power the reverse operations $E_{12}^i E_{13}^j$ restore the highest vector with coefficient
+
+$$
+\frac{6!}{(6-i-j)!}\,i!\,j!\ne0 .
+$$
+
+The weights are distinct. Their seven permutation orbits have sizes $3,6,6,3,3,6,1$, giving $28$ independent classes in the kernel. This determines the representation generated by the integral cycle. Other highest weights can contribute additional kernel classes. [Native commutators, adjacent minors and weight check](cartan_flavour.py) · [All 28 weights and inverse coefficients](data/cartan-kernel-flavour.json)
+
+## The level-22 source of the level-30 kernel
+
+At derivative-free level 22 the sixteen dominant ordinary flavour weights exhaust degree eleven. The complete $G_2$ cohomology has dimensions $1908,1086,48$ at $2J=1,3,5$ and vanishes at every other spin. Closed proper products attain all three dimensions. At spin three the following are the only dominant ordinary weights with a restriction kernel. The joint minor adjoins closed products to the entire incoming boundary image.
+
+| Weight | Incoming rank | Joint minor order | Cohomology | Cartan rank | Kernel |
+|---|---:|---:|---:|---:|---:|
+| $(5,4,2)$ | 500 | 545 | 45 | 44 | 1 |
+| $(5,3,3)$ | 777 | 839 | 62 | 58 | 4 |
+| $(4,4,3)$ | 1122 | 1200 | 78 | 70 | 8 |
+
+The joint determinants are $845749,909438,810756$ modulo $1000003$. Each Cartan rank follows from a nonzero coefficient minor and enough integral relations to exhaust its nullity. The three ordinary weights have permutation orbits of sizes $6,3,3$. Flavour Weyl alternation gives one copy of highest weight $(5,4,2)$, three of $(5,3,3)$ and three of $(4,4,3)$. Their respective dimensions are $15,6,3$, so
+
+$$
+6\cdot1+3\cdot4+3\cdot8=42=15+3\cdot6+3\cdot3 .
+$$
+
+Independent literal variation reproduced $17759387$ boundary entries. Reconstructing the ordinary character from the highest weights checks every ordered weight at every spin. [Complete level-22 archive](data/level22-restriction.zip) · [Reconstruction](level22_restriction.py)
+
+Let $u_2$ here denote the native quadratic scalar trace with both flavour labels equal to the first scalar. Multiplication by $u_2^2$ sends the restriction kernel at $(5,3,3)$ to the one at $(9,3,3)$. The stored source is a twelve-term integral combination of closed products. All 192 of its Cartan coefficients vanish. At level 30 the stored functional annihilates every one of the 8132 independent incoming rows modulo 251. Evaluating the twelve multiplied products by literal traces gives the first two pairings $158,93$ and ten zeros. Their coefficients start with $1,-1$, giving
+
+$$
+158-93=65\pmod{251},\qquad
+\operatorname{rank}(u_2^2)=1,\qquad
+\dim\ker(u_2^2)=4-1=3 .
+$$
+
+The 8132 rows already attain the rational incoming rank. Adjoining the multiplied cycle increases their modular rank, hence their rational rank. In particular the intermediate product by a single $u_2$ at level 26 also survives. [Twelve products and the functional](data/cartan-multiplication.zip) · [Multiplication check](cartan_multiplication.py)
+
+The flavour orbit of $u_2^2$ spans the fourth symmetric power of the defining representation. It is a nonzero highest vector of weight $(4,0,0)$, as seen directly on the Cartan. In its tensor product with the level-22 kernel, the multiplicity of $(9,3,3)$ is three. Adding four boxes in distinct columns takes $(5,3,3)$ to $(9,3,3)$. Both other source shapes already have four boxes in the second row. Weyl alternation of each tensor-product character independently gives the three contributions $0,3,0$. The target kernel contains one copy of dimension 28. On the sum of all source copies of this target representation the nonzero pairing gives
+
+$$
+\dim(\text{domain})=3\cdot28=84,\qquad
+\operatorname{rank}=28,\qquad \dim(\text{kernel})=56 .
+$$
+
+[Exact multiplicities and native pairings](data/cartan-multiplication.json)
+
+## The four spin-five flavour singlets
+
+At $G_2$ level 30, highest weight $(5,5,5)$ and spin label $2J=5$, the classical cohomology has dimension $3030-1960-1066=4$. Multiplication by the quadratic closed graviton $w_2$, followed by projection to the flavour singlet, reaches exactly three of these classes. Its source at level 22 and spin three is the $(4,4,3)$ multiplicity space. This is the only source shape that yields $(5,5,5)$ on tensoring with the flavour representation $(2,1,1)$ of $w_2$. The level-22 character gives source dimension four and Cartan kernel dimension three. [Source character and 78 ordinary-weight representatives](data/level22-restriction.zip)
+
+Project each of the 78 representatives to highest weight and couple it to $w_2$. Direct singlet projection of the unprojected product gives the same cycle after the three flavour components in the contraction are averaged. Rational elimination of the resulting trace coefficients gives image dimension at most three. On the eight ordinary Cartan relations the same elimination gives dimension at most two. Adjoin the selected cycles in order to the 1066 independent incoming boundaries. The last row is the flavour trace of the fifth power of the native odd traceless graviton matrix $v_2$.
+
+| Rows added | Minor order | Determinant modulo 251 |
+|---|---:|---:|
+| Two products from the source Cartan kernel | 1068 | 51 |
+| One further product from the full source | 1069 | 196 |
+| $\operatorname{tr}_{\mathrm{flavour}}(v_2^5)$ | 1070 | 118 |
+
+The determinants use the primitive integral representatives specified in the certificate. The native fifth trace equals 1215 times its integral row, giving $1215\cdot118=49\pmod{251}$ in the native normalization. Thus the multiplication ranks on the restricted and full source are $2$ and $3$. Their respective nullities are $3-2=1$ and $4-3=1$. The fifth trace spans the one-dimensional quotient by the image of $w_2$. [Integral coefficients, rank checks and native trace counts](data/singlet-multiplication.json)
+
+All four classes vanish on restriction to the colour Cartan. Before taking colour Weyl invariants, the two Cartan coordinates of each letter give the following flavour-singlet multiplicities. The six terms in each row are the signed weights of the three-flavour Weyl denominator.
+
+$$
+\begin{aligned}
+5\text{ matter fermions}:&\quad 108-92-92+48+72-44=0,\\
+3\text{ matter fermions}:&\quad 1008-888-888+568+728-528=0,\\
+1\text{ matter fermion}:&\quad 648-588-588+432+504-408=0.
+\end{aligned}
+$$
+
+The reconstruction also checks every integral Cartan coefficient of the selected products and all four flavour-root equations. [Multiplication and independent flavour projection](singlet_multiplication.py)
+
+## Spin-five restriction on four flavour representations
+
+At level 30, the following proper products are independent modulo the full incoming differential at $2J=5$. The penultimate column gives the rank of Cartan restriction on the displayed products. The last column is the determinant of their Cartan coefficient minor modulo $1000003$.
+
+| Highest weight | Flavour dimension | Incoming rank | Independent products | Joint determinant modulo 251 | Cartan rank | Coefficient determinant |
+|---|---:|---:|---:|---:|---:|---:|
+| $(6,6,3)$ | 10 | 2017 | 9 | 144 | 7 | 577199 |
+| $(7,4,4)$ | 10 | 2299 | 10 | 245 | 3 | 972870 |
+| $(7,5,3)$ | 27 | 3177 | 17 | 76 | 15 | 342045 |
+| $(6,5,4)$ | 8 | 3929 | 14 | 53 | 4 | 542735 |
+
+The outgoing spin-six minor in each weight spans the incoming boundary at spin five. Extend it on the same noncommuting fields by integral highest-weight products. Every product passes the two raising equations and the native closure equation. Multiplying individual evaluated factors gives the same coordinates as expanding the complete graded multitrace. The exact Cartan coefficient matrices give $2,7,2,10$ independent integral kernel vectors. Including flavour multiplicities, the four certified product spaces and their restriction kernels have dimensions
+
+$$
+10\cdot9+10\cdot10+27\cdot17+8\cdot14=761,\qquad
+10\cdot2+10\cdot7+27\cdot2+8\cdot10=224 .
+$$
+
+The four spin-five singlets above are independent of these four flavour representations. Together they give at least $224+4=228$ spin-five classes with zero Cartan restriction. [Native and factorwise calculation](native_highest_products.py) · [$(6,6,3)$](data/native-products-G2-6-6-3.json) · [$(7,4,4)$](data/native-products-G2-7-4-4.json) · [$(7,5,3)$](data/native-products-G2-7-5-3.json) · [$(6,5,4)$](data/native-products-G2-6-5-4.json)
+
+## Multiplication onto the two spin-three classes at $(6,6,3)$
+
+Write $X,Y$ for the first two native scalars. Their quadratic generators are twice their colour traces. The highest scalar multiplier of weight $(2,2,0)$ is
+
+$$
+4\left(\operatorname{Tr}(X^2)\operatorname{Tr}(Y^2)-\operatorname{Tr}(XY)^2\right).
+$$
+
+Dividing the two level-30 product representatives by this polynomial in the native generators gives integral level-22 highest-weight cycles at $(4,4,3)$ with $60$ and $41$ trace words. Multiplication in the graded trace algebra recovers the $110$ and $82$ target words coefficient by coefficient. The two source restrictions have a $2$-by-$66$ integer coefficient matrix of rank one. The combination with coefficients $(9,4)$ vanishes in every column. Appending the two multiplied cycles to the full incoming boundary gives determinant $60$ modulo $251$. Replacing the first cycle by the multiplied relation gives $9\cdot60=38\bmod 251$. Thus on the highest-weight multiplicity spaces,
+
+$$
+\begin{aligned}
+\text{full source}&\quad 4\longrightarrow 2,\qquad \text{rank }2,\quad \text{nullity }2,\\
+\text{source Cartan kernel}&\quad 3\longrightarrow 1,\qquad \text{rank }1,\quad \text{nullity }2 .
+\end{aligned}
+$$
+
+The two simple flavour lowering operators generate six nonzero scalar weights, each with a nonzero Cartan polynomial. They form the representation $(2,2,0)$, the dual symmetric square times the determinant squared. In its tensor product with the level-22 spin-three cohomology, the sources contributing to $(6,6,3)$ are $(6,4,1),(5,4,2),(4,4,3)$, each with tensor multiplicity one. Indeed, adding $(2,2,2)$ to the source shape must give $(6,6,3)$ with a horizontal strip of two additional boxes. Weyl alternation gives the same three contributions. The source copy counts are $4,8,4$ and their Cartan kernel counts are $0,1,3$.
+
+The target flavour representation has dimension $1\cdot4\cdot5/2=10$. Equivariance extends each independent highest-weight image to a full copy. On the $(6,6,3)$ isotypic component of the tensor product, the dimensions are
+
+| Source | Domain dimension | Image dimension | Nullity |
+|---|---:|---:|---:|
+| Full spin-three source | $10(4+8+4)=160$ | $20$ | $140$ |
+| Source Cartan kernel | $10(0+1+3)=40$ | $10$ | $30$ |
+
+[Integral source products and scalar orbit](data/quadratic-trace-multiplication.json) · [Native trace multiplication and character checks](quadratic_trace_multiplication.py)
+
+~~~sh
+python -B quadratic_trace_multiplication.py --repository "$production" --verify data/quadratic-trace-multiplication.json
+~~~
+
+## Complete exceptional spin-five restriction
+
+At $2J=5$ the last three $G_2$ highest-weight multiplicities follow by subtracting the incoming and outgoing boundary ranks from the cochain dimension.
+
+$$
+\begin{aligned}
+(7,5,3)&:\quad 10955-3177-7761=17,\\
+(7,4,4)&:\quad 7123-2299-4814=10,\\
+(6,5,4)&:\quad 11430-3929-7487=14 .
+\end{aligned}
+$$
+
+The outgoing minors have determinants $225,173,174$ modulo $251$. The independently evaluated proper products attain each upper bound. [$(7,5,3)$](data/highest-G2-7-5-3.zip) · [$(7,4,4)$](data/highest-G2-7-4-4.zip) · [$(6,5,4)$](data/highest-G2-6-5-4.zip)
+
+The eleven nonzero highest weights, in decreasing lexicographic order, have cohomology multiplicities $3,5,6,7,13,5,17,10,9,14,4$. Their flavour dimensions give
+
+$$
+3\cdot80+5\cdot81+6\cdot28+7\cdot64+13\cdot35+5\cdot35
++17\cdot27+10\cdot10+9\cdot10+14\cdot8+4=2656 .
+$$
+
+In the same order the restriction ranks are $3,5,6,7,13,5,15,3,7,4,0$. The five nonzero kernel multiplicities give
+
+$$
+2\cdot27+7\cdot10+2\cdot10+10\cdot8+4=228,\qquad
+2656-228=2428,\qquad 5706-2428=3278 .
+$$
+
+The Cartan target has dimension $5706$. The coefficient minors and integral relations give image rank $2428$ and cokernel dimension $3278$. [All highest weights and determinants](data/restriction-G2.json) · [Restriction calculation](restriction_spectrum.py)
+
+## The complete colour Cartan target at level 30
+
+Write $\mathfrak h$ for the colour Cartan subalgebra. For a Weyl element $g$ acting on $\mathfrak h$, the scalar and field-strength multiplicities use $[t^n]\det(I-tg)^{-1}$, the trace on the $n$th symmetric power. Each fermion species uses $[t^n]\det(I+tg)$, the trace on the $n$th exterior power. Here $[t^n]$ extracts the coefficient of degree $n$. Multiply the seven letter contributions at each native flavour weight and spin, then average over the $12$ exceptional or $48$ symplectic Weyl elements. Weyl inversion acts by $(-1)^{15-2J}$ because the total number of letters is $15-2J$. Every even-spin Cartan space vanishes.
+
+| Spin $2J$ | $G_2$ Cartan dimension | $Sp(3)$ Cartan dimension |
+|---:|---:|---:|
+| 1 | 8613 | 78174 |
+| 3 | 12640 | 133788 |
+| 5 | 5706 | 53040 |
+| 7 | 1118 | 6051 |
+| 9 | 38 | 93 |
+
+The second calculation uses the symmetric and exterior Cauchy decompositions of the scalar and fermion flavours, the principal minors of the integral Weyl matrices, and explicit flavour weight multiplicities. It reproduces all $136$ ordinary flavour weights at each spin. The native spin-seven product minors have rank $80$ for each group, giving cokernels of dimensions $1118-80=1038$ and $6051-80=5971$. [Both Cartan calculations](cartan_character.py) · [Exceptional character](data/cartan-character-G2.json) · [Symplectic character](data/cartan-character-Sp3.json) · [Spin-seven product minors](SPIN_SEVEN.md)
+
+At $G_2$ highest weights $(7,4,4)$ and $(8,4,3)$ the spin-three Cartan target has dimensions $0$ and $3$. Both exceptional classes at $(7,4,4)$ therefore have zero restriction. The five classes at $(8,4,3)$ map onto their target with a two-dimensional kernel. At $Sp(3)$ weights $(9,3,3)$ and $(9,4,2)$ the target dimensions are $123,263$. The native products give ranks $78,162$, kernel dimensions $1,0$ and cokernel dimensions $45,101$. [Native boundaries and products](THREE_FLAVOURS.md#three-complete-columns-at-spins-two-through-four) · [Exceptional $(7,4,4)$](data/middle-G2-7-4-4.zip)
+
+## The complete exceptional restriction map
+
+All $170$ nonempty $G_2$ blocks have exact cohomology and proper-product certificates. Summing the multiplicities with their flavour dimensions gives the following restriction to the colour Cartan.
+
+| $2J$ | Cohomology | Cartan target | Image | Kernel | Cokernel |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 8431 | 8613 | 8431 | 0 | 182 |
+| 3 | 10759 | 12640 | 10604 | 155 | 2036 |
+| 5 | 2656 | 5706 | 2428 | 228 | 3278 |
+| 7 | 80 | 1118 | 80 | 0 | 1038 |
+| 9 | 0 | 38 | 0 | 0 | 38 |
+| **All spins** | **21926** | **28115** | **21543** | **383** | **6572** |
+
+At spin label three, the highest weights $(9,3,3),(8,4,3),(7,5,3),(7,4,4),(6,6,3)$ have kernel multiplicities $1,2,1,2,1$. Thus $28+2\cdot35+27+2\cdot10+10=155$. At $(7,5,3)$ the $440$ integral Cartan coefficients have rank two on three native classes. The relation with coefficients $9,4$ has replacement determinant $9\cdot75=173\bmod 251$. Both classes at $(7,4,4)$ vanish on the Cartan and give a joint noncommuting determinant $46\bmod 251$. [Integral product and boundary records](data/middle-G2-7-5-3.zip) · [Two classes at $(7,4,4)$](data/middle-G2-7-4-4.zip)
+
+All $21926$ classes have even letter length. In each of the twelve highest weights with an archived parity bound, the measured Cartan rank attains the published product lower bound. The exact kernel therefore attains the archived index difference separately in every one of those twelve weights. [Full restriction and all twelve comparisons](data/restriction-G2.json) · [Native flavour spectrum](data/flavour-spectrum-G2.json)
+
+## Symplectic spin-one restriction
+
+At level 30 and $2J=1$, the $Sp(3)$ Cartan restriction has rank $73589$ in a target of dimension $78174$. Each word contains thirteen scalars and one matter fermion. In a Cartan monomial, mark the colour of that fermion. Its scalar degree is odd. The scalar degrees of the two unmarked colours are even. Signed colour permutations identify the two orders of the unmarked scalar exponent triples. Counting these orbits at each of the 136 ordinary weights reproduces the Weyl character of the Cartan target. [Signed-permutation character](data/cartan-character-Sp3.json) · [Orbit count](symplectic_first_spin.py)
+
+The 556 highest-weight proper products give nonzero integral coefficient minors modulo $1000003$. For each weight they attain the Cartan dimension or the certified source dimension. Direct expansion on the six diagonal entries reproduces every named minor. A trace with odd length vanishes there. A trace with even length contributes twice its value on each of the three positive entries. The cokernel has the following flavour multiplicities. [All product witnesses and determinants](data/first-spin-Sp3-image.json)
+
+| Highest weight | Restriction rank | Cartan dimension | Cokernel multiplicity | Flavour dimension |
+|---|---:|---:|---:|---:|
+| $(13,1,1)$ | 27 | 37 | 10 | 91 |
+| $(12,2,1)$ | 46 | 53 | 7 | 143 |
+| $(11,3,1)$ | 55 | 63 | 8 | 162 |
+| $(10,4,1)$ | 53 | 57 | 4 | 154 |
+| $(9,5,1)$ | 44 | 49 | 5 | 125 |
+| $(8,6,1)$ | 28 | 29 | 1 | 81 |
+| $(7,7,1)$ | 10 | 12 | 2 | 28 |
+
+$$
+10(91)+7(143)+8(162)+4(154)+5(125)+81+2(28)=4585,
+\qquad 78174-4585=73589.
+$$
+
+The dimension of the spin-one kernel still requires the remaining native boundary ranks. [Cohomology census](data/level-coverage.json)
+
+## Specialization to the exceptional Cartan plane
+
+For each of the seven letters, impose $x_3=-x_1-x_2$ on its three positive symplectic diagonal entries. The six entries of the defining $Sp(3)$ representation then give the six nonzero weights of the defining $G_2$ representation. Its seventh entry is zero. Every positive-length trace specializes to the exceptional trace, including traces of exterior-valued entries. Independent integral expansion gives equality for all $49+102+34=185$ factors of types $u,v,w$. Since these proper products span the exceptional cohomology, their symplectic Cartan values specialize onto its entire Cartan image. [Factor check and native weight matrices](cartan_plane.py) · [Exceptional cohomology](data/restriction-G2.json)
+
+In every tensor degree the specialization also maps the full symplectic Weyl-invariant Cartan tensors onto the exceptional ones. On the plane the exceptional Weyl group is generated by a colour three-cycle, simultaneous sign reversal and the transposition of colours two and three. For a primitive cube root of unity $\omega$, the vectors $(1,\omega,\omega^2)$ and $(1,\omega^2,\omega)$ form a basis. The negative three-cycle has mutually inverse primitive sixth roots as eigenvalues. The transposition exchanges the two vectors. Consequently, an invariant multilinear form is specified by its components on sign strings whose excess of plus over minus signs is divisible by six. A string and its simultaneous reversal have equal components.
+
+For degree two the defining quadratic trace pairs the two opposite signs with value $6$, and vanishes on equal signs. In any higher degree, fix an admissible string containing both signs. Multiplying the quadratic trace in two opposite slots by the reversal-invariant component tensor on the other slots gives the sum of the two reversal-orbit tensors related by swapping those slots, up to the scalar $6$. Choose one minus slot and two plus slots, exchanging all signs first if necessary. Moving the chosen minus among the three slots gives three pair sums. Adding the two containing the original orbit and subtracting the third gives twice the original orbit. This constructs every mixed orbit inductively from degree two and lower-degree lifts.
+
+A pure string first occurs in positive degree six. On either eigenvector the defining sixth trace has value $2(1+\omega^6+\omega^{12})=6$. Subtracting its already constructed mixed components gives the pure orbit. In degree $6k$ with $k\geq2$, multiply pure orbits of degrees $6$ and $6k-6$. Subtract the mixed orbit in their product to obtain the pure orbit of degree $6k$. Degree zero consists of constants. All restriction matrices have rational entries, so the ranks over the rationals equal the ranks in this eigenbasis. Permuting tensor slots commutes with specialization. Symmetrizing the even letters and antisymmetrizing the odd ones proves surjectivity in each native charge and spin.
+
+The finite check separately enumerates signed-permutation orbits on two commuting vectors through tensor degree fifteen. It expands $x_3=-x_1-x_2$ and $y_3=-y_1-y_2$ by the binomial theorem. At all 72 bidegrees the nonzero coefficient minors attain the exceptional Weyl-average dimension. Direct evaluation on an integer grid and interpolation reproduce every selected coefficient modulo $1000003$. For degree $n$, differences of adjacent bidegree ranks give the multiplicities at the two-row partitions $(n-b,b)$. Multiplying by $\binom nb-\binom n{b-1}$ reconstructs the full invariant tensor dimension, with $\binom n{-1}=0$. [Orbit, minor and interpolation witnesses](data/cartan-plane.json)
+
+| $2J$ | Symplectic Cartan dimension | Plane rank | Plane kernel | Proper-product rank on the plane |
+|---:|---:|---:|---:|---:|
+| 1 | 78174 | 8613 | 69561 | 8431 |
+| 3 | 133788 | 12640 | 121148 | 10604 |
+| 5 | 53040 | 5706 | 47334 | 2428 |
+| 7 | 6051 | 1118 | 4933 | 80 |
+| 9 | 93 | 38 | 55 | 0 |
+| **Total** | **271146** | **28115** | **243031** | **21543** |
+
+At spin one the kernel on the symplectic native Cartan image has dimension $73589-8431=65158$. On the two Cartan cokernels the specialization is surjective with kernel dimension $4585-182=4403$. Both exceptional missing highest vectors at $(13,1,1)$ lift explicitly. In the first Weyl sum the contracted scalar and fermion occupy the same colour, and each other colour has even degree. In the second sum fix the colour of the twelve scalars and the fermion. On the plane the sum of the contracted scalar over the other two colours equals minus its value at that fixed colour. The resulting polynomial also has even degree in each symplectic colour. The two lifts reproduce the exceptional nine-row determinant $316432$ modulo $1000003$. At spin seven the map on the two 80-dimensional native Cartan images is an isomorphism. These are maps of Cartan polynomials and their indicated subspaces and quotients. [Explicit lifts and coefficient checks](cartan_plane.py)
+
+## Symplectic proper products at spin five
+
+Restrict every proper product of the native $u_n,v_n,w_n$ with $n=2,4,6$ to the $Sp(3)$ Cartan at level 30 and $2J=5$. At the 27 dominant ordinary weights there are $3373$ products. Nonzero coefficient minors select $2444$ independent rows across those weights. The other $929$ rows have integral relations, each with its own nonzero leading coefficient and only selected rows in the remaining terms. At ordinary weight $(5,5,5)$ the rank is $927-295=632$. [Weights, minors and integral relations](data/product-character-Sp3-5.json)
+
+The coefficient calculation keeps one monomial per signed-permutation orbit. The independent check instead expands each trace on all six diagonal entries, preserves exterior signs, and verifies every relation on every integer coefficient. Flavour permutations recover all 136 ordinary weights. Their ranks give
+
+$$
+\dim(\text{symplectic Cartan product image})=9371,\qquad
+53040-9371=43669 .
+$$
+
+On the exceptional Cartan plane the universal factors specialize to their exceptional counterparts. The restriction on the product images is surjective, with kernel dimension $9371-2428=6943$. On the quotients of the Cartan spaces by their product images the kernel dimension is $43669-(5706-2428)=40391$. These two dimensions add to the full plane kernel $47334$. [Independent coefficient check](review_symplectic_product_character.py) · [Specialization](data/cartan-plane.json)
+
+## Symplectic proper products and the native index
+
+At level 30 and spin label $2J=3$, there are $47063$ proper products across the 27 dominant ordinary flavour weights. Integer row elimination on signed-permutation orbits gives $20179$ independent rows and $26884$ dependent rows. A second elimination expands the traces on all six diagonal entries and chooses a different representative of each colour orbit. It reproduces every selected determinant and expresses every remaining row in the rational span. At ordinary weight $(5,5,5)$ the rank is $8785-5462=3323$. Restoring the multiplicities of the 136 ordinary weights gives dimension $86039$. [Product ranks and coefficient minors](data/product-character-Sp3-3.json) · [Independent integer elimination](review_symplectic_product_character.py)
+
+The product images on the symplectic and exceptional Cartans at $2J=3$ have dimensions $86039$ and $10604$. The trace-zero plane map is surjective on products because it specializes each generating trace. Its kernel on products has dimension $86039-10604=75435$. On the quotients of the full Cartan spaces by products the kernel has dimension $(133788-86039)-(12640-10604)=45713$. Their sum is the full plane kernel $121148$. [Specialization by spin](data/cartan-plane.json)
+
+The native index counts odd-spin multiplicity minus even-spin multiplicity, where spin means the integer $2J$. Subtract the dimensions of the restrictions of universal proper products at spins $1,3,5,7$. At level 30 all other Cartan product images vanish. Across all flavour weights the difference is
+
+$$
+169249-(73589+86039+9371+80)=170.
+$$
+
+| Flavour highest weight | Index minus Cartan product multiplicity | Flavour dimension |
+|---|---:|---:|
+| $(9,3,3)$ | 1 | 28 |
+| $(8,4,3)$ | 2 | 35 |
+| $(7,5,3)$ | 2 | 27 |
+| $(7,4,4)$ | 1 | 10 |
+| $(6,5,4)$ | 1 | 8 |
+
+Every other highest weight gives zero. Choosing independent native product lifts of each Cartan product basis leaves $170$ more odd-spin than even-spin classes in the quotient, since $28+2\cdot35+2\cdot27+10+8=170$. At $(9,3,3)$ the extra highest vector is already identified as a proper product with zero Cartan restriction. The index alone leaves the native representatives and cancelling pairs at open weights undetermined. For the completed exceptional census the same difference is $21926-21543=383=155+228$, and the independent native calculation identifies the two kernel dimensions at spins three and five. [All 27 highest weights in both groups](data/product-index.json) · [Index and character checks](product_index.py)
+
+## Specialization on native cohomology at spins one and seven
+
+At level 30 and spin labels $2J=1,7$, the native classes of both groups are spanned by universal proper products and restrict injectively to their colour Cartans. The exceptional Cartan is the trace-zero plane of the three positive symplectic diagonal entries, with their three negative partners. The additional zero entry in the seven-dimensional exceptional trace contributes zero to every positive-degree word. Restricting each symplectic product polynomial to this plane gives its exceptional product polynomial. A relation between symplectic classes vanishes on the plane, and injectivity on the exceptional side makes the induced map on these two cohomology rows well defined. [Cartan substitution](data/cartan-plane.json) · [Complete symplectic spin-one restriction](data/restriction-Sp3-1.json)
+
+| $2J$ | Symplectic dimension | Exceptional dimension | Rank | Kernel dimension |
+|---:|---:|---:|---:|---:|
+| 1 | 73589 | 8431 | 8431 | $73589-8431=65158$ |
+| 7 | 80 | 80 | 80 | $80-80=0$ |
+
+At $2J=7$ the four nonzero highest weights are $(8,4,3),(7,5,3),(7,4,4),(6,5,4)$. In the recorded product bases the coefficient is $1$ on each. Their flavour dimensions sum to $35+27+10+8=80$. At $2J=1$ the coefficient comparison constructs a preimage of every exceptional highest-weight class and gives integer vectors spanning the rational kernel. A second calculation evaluates all 556 spin-one and four spin-seven source vectors on twelve integer Cartan assignments with six independent exterior generators. The target evaluations have full column-space dimension, and each recorded kernel vector evaluates to zero. [Rational matrices, preimages and kernels](data/native-specialization-1-7.json) · [Independent integer evaluation](review_native_specialization.py)
+
+## Quadratic scalar multiplication into symplectic level 30
+
+Let $u_2=2\operatorname{Tr}(X^2)$ be the native quadratic generator of the first scalar $X$. Multiplication by $u_2$ raises the level by four and preserves the spin label $2J$. The source calculation on the seven derivative-free letters gives the following rational ranks. Each row includes every flavour weight of the indicated level.
+
+| Source level | Nonempty highest-weight and spin blocks | Multiplier to level 30 | Rank at $2J=1$ | Rank at $2J=3$ | Rank at $2J=5$ | Total rank |
+|---:|---:|---|---:|---:|---:|---:|
+| 18 | 45 | $u_2^3$ | 2301 | 352 | 0 | 2653 |
+| 22 | 75 | $u_2^2$ | 8679 | 3255 | 48 | 11982 |
+| 26 | 115 | $u_2$ | 27138 | 19662 | 840 | 47640 |
+
+At each source weight, the outgoing boundary rank, incoming boundary rank and number of independent Cartan products add to the cochain dimension. For example, at level 26 and highest weight $(5,4,4)$, spin five has $1580-1174-401=5$ classes. The adjacent determinants are $243$ and $235$ modulo $251$. Direct multiplication of the six diagonal trace entries verifies a nonzero Cartan minor for every highest-weight multiplicity space. Equivariance of Cartan restriction under flavour then gives injectivity on every source. [Level 18](data/sp3-level18-native.zip) · [Level 22](data/sp3-level22-native.zip) · [Level 26](data/sp3-level26-native.zip)
+
+For the three positive symplectic diagonal entries $x_1,x_2,x_3$ of $X$, the negative partners give
+
+$$
+u_2\big|_{\mathrm{Cartan}}=4(x_1^2+x_2^2+x_3^2).
+$$
+
+The Cartan algebra is free over the polynomial ring in the even coordinates, with a basis of exterior monomials in the odd coordinates. Multiplication by this nonzero polynomial is injective on each coefficient. Since a boundary restricts to zero, any native source class whose product is a boundary already restricts to zero and hence vanishes. All three maps in the table have zero kernel. At $(5,4,4)$ the order-five coefficient determinant changes from $81399$ to $4^5\cdot81399=352327\pmod{1000003}$ after multiplication by $u_2$. [Source and image minors](data/sp3-scalar-images.json) · [Independent diagonal expansion](scalar_product_images.py)
+
+The three images are nested because their multipliers are successive powers of the same closed trace. Inside the $169079$-dimensional Cartan image of level-30 proper products, the successive quotient dimensions are
+
+$$
+11982-2653=9329,\qquad
+47640-11982=35658,\qquad
+169079-47640=121439 .
+$$
+
+The last quotient has dimensions $46451,66377,8531,80$ at $2J=1,3,5,7$. The certificate also gives the dimensions at each ordinary flavour weight after the shift by the first scalar. [Level-30 product character](data/product-index.json) · [Weight-by-weight inclusions](data/sp3-scalar-images.json)
+
+## All scalar factors at symplectic spin five
+
+The native scalar generators $u_2,u_4,u_6$ have $6,15,28$ independent flavour polarizations. Their spin-five source dimensions at levels $26,22,18$ are $840,48,0$. Multiplication by all six quadratics from level 22 to level 26 has rank $6\cdot48=288$. The independent six-diagonal coefficient minors attain the source dimension at every ordinary flavour weight. [Multiplication minors and flavour characters](data/sp3-scalar-ideal-five.json)
+
+| Scalar factors | Tensor-product domain | Native image at level 30 | Kernel |
+|---|---:|---:|---:|
+| All $u_2$ | $6\cdot840=5040$ | 4320 | 720 |
+| All $u_4$ | $15\cdot48=720$ | 720 | 0 |
+| All $u_6$ | $28\cdot0=0$ | 0 | 0 |
+| Combined | 5760 | 5040 | 720 |
+
+For each unordered pair of distinct quadratic traces, the two orders of multiplication give the same native class. Their differences, applied to every level-22 spin-five class, give $\binom{6}{2}\cdot48=720$ independent relations. Indeed, the ordered products with one quadratic and one level-22 source form an independent set of $288$ classes at level 26. In the tensor product with the outer quadratic, exchanging the two distinct traces pairs disjoint ordered basis elements.
+
+Independently, project the complete rational product relations to the recipe coordinates containing no quadratic factor. The number of those coordinates minus the projected relation rank is the dimension of the Cartan product space modulo quadratic products. Repeating this calculation for the quartic factors and for all scalar factors, and evaluating the selected dressed traces on the six diagonal entries, gives Cartan image ranks $4320,720,5040$. The quadratic upper bound $5040-720=4320$ is attained. The quartic map is injective, and the two native images have zero intersection. The quotient of the full spin-five Cartan product image by scalar products has dimension $9371-5040=4331$. [Exact rational projections and independent coefficient minors](scalar_ideal_five.py)
+
+At spin one each proper-product recipe contains exactly one $v_n$ and at least one scalar trace, so the scalar image is the whole $73589$-dimensional native cohomology. At spin seven all three source levels have zero cohomology. None of the 80 spin-seven classes belongs to the scalar image. [Native spin-one basis](data/first-spin-Sp3-image.json) · [Spin-seven products](SPIN_SEVEN.md)
+
+## Scalar preimages of the symplectic spin-three Cartan kernel at (9,3,3)
+
+The $79$ native product classes at highest weight $(9,3,3)$ have Cartan rank $78$. Expand their single integral Cartan relation in the original trace recipes. Of its $613$ nonzero summands, $595$ contain a quadratic scalar. Removing one such scalar gives closed sources at level 26. Removing a sextic scalar from each of the other $18$ summands gives closed sources at level 18. Grouping by the extracted polarization gives six quadratic terms and six sextic terms. Each of these twelve source polynomials restricts nontrivially to the Cartan.
+
+Multiplying the twelve sources back by their scalar factors reproduces all $3014$ native multitrace coefficients. Their sum has zero Cartan polynomial. Replacing the indicated product row by this sum in the native boundary and product minor gives determinant $67$ modulo $251$. Thus the scalar products contain the entire $(9,3,3)$ Cartan-kernel representation, of dimension $(9-3+1)(3-3+1)(9-3+2)/2=28$. [Twelve scalar preimages](data/sp3-933-scalar-preimage.json) · [Literal reassembly and integral Cartan cancellation](scalar_kernel_preimage.py) · [Native quotient minor](data/middle-Sp3-9-3-3.zip)
+
+## Reproduction
+
+Use the production checkout and prime-251 library from [the spin-seven calculation](SPIN_SEVEN.md#reproduction). The first command reconstructs the charge column, all native minors and the product certificates. The second computes the integral relation from the regenerated products.
+
+~~~sh
+python -B cartan_character.py --group G2 --verify data/cartan-character-G2.json
+python -B cartan_character.py --group Sp3 --verify data/cartan-character-Sp3.json
+python -B symplectic_first_spin.py --repository "$production" --verify data/first-spin-Sp3-image.json
+python -B symplectic_product_character.py --repository "$production" --spin 5 --out "$scratch/Sp3-products-5.json"
+cmp "$scratch/Sp3-products-5.json" data/product-character-Sp3-5.json
+python -B review_symplectic_product_character.py --repository "$production" data/product-character-Sp3-5.json
+python -B symplectic_product_character.py --repository "$production" --spin 3 --out "$scratch/Sp3-products-3.json"
+cmp "$scratch/Sp3-products-3.json" data/product-character-Sp3-3.json
+python -B review_symplectic_product_character.py --repository "$production" data/product-character-Sp3-3.json
+python -B product_index.py --repository "$production" --verify data/product-index.json
+python -B cartan_plane.py --repository "$production" --verify data/cartan-plane.json
+python -B flavour_spectrum.py --repository "$production" --group G2 --verify data/flavour-spectrum-G2.json
+python -B restriction_spectrum.py --repository "$production" --group G2 --all-spins --verify data/restriction-G2.json
+python -B restriction_spectrum.py --repository "$production" --group Sp3 --spin 7 --verify data/restriction-Sp3-7.json
+python -B restriction_spectrum.py --repository "$production" --group Sp3 --spin 1 --verify data/restriction-Sp3-1.json
+python -B native_product_specialization.py --repository "$production" --verify data/native-specialization-1-7.json
+python -B review_native_specialization.py --repository "$production" data/native-specialization-1-7.json
+for j in 18 22 26
+do
+    python -B lower_level_columns.py --repository "$production" --libraries "$scratch/lib" \
+        --level "$j" --verify "data/sp3-level${j}-native.zip"
+done
+python -B scalar_product_images.py --repository "$production" --verify data/sp3-scalar-images.json \
+    data/sp3-level18-native.zip data/sp3-level22-native.zip data/sp3-level26-native.zip
+python -B scalar_ideal_five.py --repository "$production" --verify data/sp3-scalar-ideal-five.json
+python -B scalar_kernel_preimage.py --repository "$production" --verify data/sp3-933-scalar-preimage.json
+python -B replay_column.py --repository "$production" --libraries "$scratch/lib" \
+    --archive data/column-G2-9-3-3.zip --scratch "$scratch/933"
+python -B cartan_kernel.py --repository "$production" --products "$scratch/933/products-at-3.json" \
+    --review "$scratch/933/products-at-3-review.json" --out "$scratch/933/cartan-kernel.json"
+cmp "$scratch/933/cartan-kernel.json" data/cartan-kernel-933.json
+python -B cartan_flavour.py --repository "$production" --out "$scratch/cartan-flavour.json"
+cmp "$scratch/cartan-flavour.json" data/cartan-kernel-flavour.json
+python -B level22_restriction.py --repository "$production" --libraries "$scratch/lib" \
+    --scratch "$scratch/level22" --archive data/level22-restriction.zip
+python -B cartan_multiplication.py --repository "$production" --libraries "$scratch/lib" \
+    --level30-replay "$scratch/933" --out "$scratch/cartan-multiplication.json"
+cmp "$scratch/cartan-multiplication.json" data/cartan-multiplication.json
+python -B singlet_multiplication.py --repository "$production" --libraries "$scratch/lib" \
+    --out "$scratch/singlet-multiplication.json"
+cmp "$scratch/singlet-multiplication.json" data/singlet-multiplication.json
+python -B native_highest_products.py --repository "$production" --libraries "$scratch/lib" \
+    --group G2 --weight 6 6 3 --verify data/native-products-G2-6-6-3.json
+python -B review_product_restriction.py --repository "$production" data/native-products-G2-*.json
+~~~

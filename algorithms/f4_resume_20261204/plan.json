@@ -1,0 +1,34 @@
+{
+  "schema": "f4-opened-colour-recovery-control-v1",
+  "status": "prospective_before_control_execution",
+  "principal_gate": "L-C04",
+  "points_claimed": 0,
+  "purpose": "Recover the missing executable native opened-colour calculation with a complete 312-coordinate oracle and atomic restart receipts. This bounded control does not assert a complete 3720 basis.",
+  "input_commit": "c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+  "input_path": "algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/representation26.json.gz",
+  "input_sha256": "49ceb60f78e9ac681a1a7c627ebb90b14dfe17e5e773214fc4cc1dd95e6cc8e0",
+  "recipe_source": "algorithms/f4_complete_action_20261204/pilot-receipt.json",
+  "jet_content": "one_second",
+  "recipe_indices": [0, 1],
+  "first_jet_seeds": [202612042, 202612043],
+  "primes": [1009, 1013],
+  "coordinate_order": "Six lexicographic second-jet pairs, then all 52 pinned native full26 generators; no coordinate is removed.",
+  "gradient_count": 8,
+  "native_coefficient_count": 2496,
+  "independent_controls": {
+    "generic_source_and_full_Q0": "All eight gradients reproduce the unchanged scalar evaluator at its original generic odd assignment and full classical derivation.",
+    "all_coordinates": "For recipe index0, prime1009 and seed202612042, independently evaluate all312 coordinate unit assignments with the original scalar contraction.",
+    "additional_coordinates": "For each of the other seven gradients, independently evaluate the eight coordinates (53*k+17) mod312 for k=0,...,7.",
+    "restart": "Stop after two completed gradients, atomically save the receipt, then resume through every registered unit. A scientific digest excludes timing and checkpoint bookkeeping.",
+    "rational_scope": "The derivative identity is proved as an exact finite polynomial contraction in PROOF.md. Finite-field controls verify the executable implementation; modular zero tests are not promoted to rational polynomial relations."
+  },
+  "limits": {
+    "maximum_total_process_cpu_seconds": 240,
+    "maximum_resident_memory_bytes": 2147483648,
+    "maximum_workers": 1,
+    "checkpoint_units": 1
+  },
+  "accounting": "Record input authentication, construction, every gradient, every scalar check and each checkpoint. Sum all restarted process CPU stages. Input materialization is separately timed and identified. No performance gate or Pro-budget discovery is claimed.",
+  "stop_rule": "Stop below the CPU cap, preserving every attempted and completed unit. Failed or capped runs remain published and earn zero points.",
+  "remaining_L_C04_requirements": "Complete3720 middle, complete10007 predecessor and704 terminal native bases, injective common frames, exact full action, all finite-colour relations and every homogeneous direction."
+}

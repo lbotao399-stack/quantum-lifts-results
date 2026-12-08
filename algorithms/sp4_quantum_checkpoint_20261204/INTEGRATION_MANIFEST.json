@@ -1,0 +1,332 @@
+{
+  "schema": "complete-Sp4-formal-survival-integration-v1",
+  "group": "Sp4",
+  "flavour_first_parent_weight": [
+    7,
+    2,
+    2,
+    1,
+    1
+  ],
+  "parent_native_length": 11,
+  "complete_independent_augmented_rank": 195,
+  "complete_identity_boundary_rank": 116,
+  "complete_identity_basis_dimension": 311,
+  "finite_incoming_rank": 3751,
+  "finite_outgoing_rank": 5638,
+  "finite_source_cohomology_dimension": 0,
+  "formal_all_order_survival": true,
+  "Laurent_nonexactness": true,
+  "retained_hypotheses": "Manuscript full-kernel/formal-comparison and pagewise Cartan-image theorem, as pinned in closure-verification.json and detailed in SURVIVAL_PROOF.md.",
+  "physical_protection_claim": false,
+  "quantum_product_independence_claim": false,
+  "explicit_O1_O2_arrays_supplied": false,
+  "original_augmented_goal196_achieved": false,
+  "original_augmented_goal196_proved_impossible": true,
+  "files": [
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/INDEPENDENT_REPLAY_MANIFEST.json",
+      "bytes": 20171,
+      "sha256": "b65e5fd90cece3378a625cf3f0a38b3e00d90c33034e6b4b57678da41a3b53be"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/PUBLICATION_ALLOWLIST.txt",
+      "bytes": 4020,
+      "sha256": "7e21e5f4c59d5843a675adf00c4918301c4989e0341d5224a546e9f4462d69a8"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/identity-basis-311.json.gz",
+      "bytes": 18987,
+      "sha256": "2c52f83c0695253fc059165794b845d0cb9f9497b7f8d299c98c493518bd39a7"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/independent-extended-partitioned.json",
+      "bytes": 90550,
+      "sha256": "47175528a1bc6030f1341c55e43d71d60a75517c64dea8cf3b223888fd64f8bb"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/BOUNDARY116_REVIEW.md",
+      "bytes": 4501,
+      "sha256": "bd6b2698f592f2c3829d9f4c1e7b6933bd9e457de85ae33df06446316cb0763a"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/DIMENSION_PLAN.json",
+      "bytes": 1080,
+      "sha256": "aa5d74b167903fd57334598c8d217edff4b4395780ef8b67a2d8a91d6987ba24"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/EXPORTER_REVIEW.md",
+      "bytes": 2299,
+      "sha256": "08137e57a8e993685d5e456369b25367557fa0af0f4fc9e8e1014abc73dc94b6"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/FINAL_REVIEW.md",
+      "bytes": 4415,
+      "sha256": "a2454ec17f0fab871b1ec8a316be8c117e994353d273c96f57cdcd1ca78c284a"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/INDEPENDENT_REVIEW.md",
+      "bytes": 2102,
+      "sha256": "87d86b1299a3c87d47ff714918fe4126c48e81048a0449547ae7c36e4ab52ce0"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/PLAN.json",
+      "bytes": 2247,
+      "sha256": "aa45d47967e2d05b383eb73f31d8e0f7de090c66e0f21765769342506622602a"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/README.md",
+      "bytes": 3820,
+      "sha256": "339422df7c91b64194de6fc6686d598589cd1595ea13065d7aa054a750eb73b2"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/archive_manifest.py",
+      "bytes": 4266,
+      "sha256": "053d8fb9c35f89a2accd93e731cf8f18e970702846e9895bde8cae8d187afa02"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/boundary116-replay-audit.json",
+      "bytes": 5023,
+      "sha256": "6c5278b32f6354526969af9c6f4aec74690842ef70c213a454afec39a6ef8847"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/checkpoint-part0-stage01.json",
+      "bytes": 13425,
+      "sha256": "6835a09bc66fe40c950b933b687dfcd62768fd260d58af77eac58b1ec46bae5e"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/checkpoint-part0-stage02.json",
+      "bytes": 28140,
+      "sha256": "ab6d0ed102080ccc52b71241c2a8f4333e8a07915bdbdc2488e8c32939914b53"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/checkpoint-part0-stage03.json",
+      "bytes": 34703,
+      "sha256": "f7f29e155c6f403c6b8e825597ada7231cf932c93b0a9b53818c3b2ec92d5f45"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/checkpoint-part1-stage01.json",
+      "bytes": 13037,
+      "sha256": "1a895220fde1858be01801b3d034b0b47bf51d1984137f45da6cb0a74374da09"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/INDEPENDENT_REVIEW.md",
+      "bytes": 1698,
+      "sha256": "f87a80855953f1d24fd5ec13fef6dfffca0a9117177d694e8b66a66876dde6f9"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/PLAN.json",
+      "bytes": 3227,
+      "sha256": "7111b2fbe61950ef82746a34cee5d4f24c3111a51a0ed32a89f59ab6ea98d1af"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/README.md",
+      "bytes": 1951,
+      "sha256": "5220eea6a7455c775ccbcc76890b04b96e4d8e058dea15b8c961e12e3c9409bd"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/checkpoint-part0-stage01.json",
+      "bytes": 13892,
+      "sha256": "8b7ee514b36d9b784795fcf6f7ac55f92a1e2fb79ea23c0c8bbeae639b3e5a51"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/checkpoint-part1-stage01.json",
+      "bytes": 13872,
+      "sha256": "220a2f9fc5c09b321e61802177314ec5e36fc5456f778ef3f29daaf212731ccc"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/join.py",
+      "bytes": 14452,
+      "sha256": "b296c857593130838d11151d4e55ee92766c602bc45fe3ba78875994c46309dc"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/part-0.json",
+      "bytes": 13892,
+      "sha256": "8b7ee514b36d9b784795fcf6f7ac55f92a1e2fb79ea23c0c8bbeae639b3e5a51"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/part-1.json",
+      "bytes": 13872,
+      "sha256": "220a2f9fc5c09b321e61802177314ec5e36fc5456f778ef3f29daaf212731ccc"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/partition-0-stage-01.json",
+      "bytes": 1440,
+      "sha256": "425634d422b2c4fc170dd288047cb8e6ddf234b93c23702376da1292e7158cdf"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/partition-0-stage-01.txt",
+      "bytes": 877,
+      "sha256": "db24fb5ad24191013111cf4b51ac9258fbea9d1bf32d0e1b110fc51bac64fba7"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/partition-1-stage-01.json",
+      "bytes": 1430,
+      "sha256": "ad265fbae5979da99ed096e50853fbeda4ecec78ab2d92159f6fa78898a52414"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/partition-1-stage-01.txt",
+      "bytes": 876,
+      "sha256": "c6c18136264ac3c1f4bf568aed0ee8a9e4792a0494064fda8c07223905cef2c9"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/run_stage.py",
+      "bytes": 3223,
+      "sha256": "36ab7cef20f41e04decc51f427b6feaecee070abbae5301859b98d47900e843c"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/worker.py",
+      "bytes": 11466,
+      "sha256": "94acd6872db39cb6665d3bd5e8c58db7ab522bb66a6534f1288d0094d3420334"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/dimension-receipt.json",
+      "bytes": 2684,
+      "sha256": "4c4d77b2d2fe8460864eef55dc1e6cfa65b4ca44341d475c95fc5203e69f4a53"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/dimension_receipt.py",
+      "bytes": 4729,
+      "sha256": "4a63b0085acfb3fdb51b60f92a709853cbae042198b6da41c4ba3849848b88b5"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/export_complete_basis.py",
+      "bytes": 14643,
+      "sha256": "289400d56eedb70c6619b2c62789dc265b09840996daf506e68cded216968614"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/join.py",
+      "bytes": 11028,
+      "sha256": "3cdd6de030ac590c6223c63099bb41cfdb054d396e85e785e3986401f508ad7c"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/part-0.json",
+      "bytes": 34703,
+      "sha256": "f7f29e155c6f403c6b8e825597ada7231cf932c93b0a9b53818c3b2ec92d5f45"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/part-1.json",
+      "bytes": 13037,
+      "sha256": "1a895220fde1858be01801b3d034b0b47bf51d1984137f45da6cb0a74374da09"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/partition-0-stage-01.json",
+      "bytes": 1415,
+      "sha256": "6773535af3b5eddd0c7b943fe9f9c23a3205ef833c6379220f5db3c32fa6950f"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/partition-0-stage-01.txt",
+      "bytes": 870,
+      "sha256": "871d158cadb3e900254906c4771c1ef79ed2ec02588d72dad40cc521bf4a08cd"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/partition-0-stage-02.json",
+      "bytes": 1478,
+      "sha256": "f0d3726775d7d71c440f8ee24452cc8501b8cb64ebac3be76109da06bcec6e5e"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/partition-0-stage-02.txt",
+      "bytes": 1207,
+      "sha256": "4705b1cd8053120b5a81fd6efd750c8a2a5d47c56ee326fc400a9b2005685562"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/partition-0-stage-03.json",
+      "bytes": 1486,
+      "sha256": "21168b6472d39c8ff01fdf84fa5df9fc7b91fc62a4d6e58d7fe715f8ab370de3"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/partition-0-stage-03.txt",
+      "bytes": 708,
+      "sha256": "93f00eaa60437752a335bb8d2d0eba5e69b1af22ce0fca62660dec744a4747b8"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/partition-1-stage-01.json",
+      "bytes": 1416,
+      "sha256": "b078e6a7185cb568e083fc2ea207f96b8e70f25d4a96a09f8d9ac61824f867ca"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/partition-1-stage-01.txt",
+      "bytes": 876,
+      "sha256": "0bfac0f8696f20c98c2a0584938479909b76fff923ccac1d9bf5b06c551c028a"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/prefix.json",
+      "bytes": 23798,
+      "sha256": "8daaacfe4b95b0fd5c85b300012168a237f5e294d6e7b8764b0fa6f064076d92"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/run_stage.py",
+      "bytes": 3223,
+      "sha256": "77ee2d05e0d931d0d6f793f661c305c2e5e3309271ee95c4ea8b9fffbce5dd34"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/worker.py",
+      "bytes": 11466,
+      "sha256": "dc58afbef2ba0885677387396240d156cf3dbe7f714f5ffa7731f897bebd2b5d"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/FINAL_RESULTS.md",
+      "bytes": 6394,
+      "sha256": "20fc0ab3ff9ff51d0feb3d58a8cb2d271fe7c070fc20dd05fa569d85488bc76f"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/SURVIVAL_PROOF.md",
+      "bytes": 12182,
+      "sha256": "c0a869f665bcc0a8a032f1bff2d9e5e73fec6050a2becd79f21866b08e8b4162"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/verify_closure.py",
+      "bytes": 23673,
+      "sha256": "3e58511f86183faec62149c83992980aebacaaeb46552eb0bcb22537d01228b8"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/closure-verification.json",
+      "bytes": 5899,
+      "sha256": "af0efae72a0f6662413411be2a6337590d84cc3c3003a8a1f29c46d057eecc1f"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/FINAL_REVIEW.md",
+      "bytes": 7296,
+      "sha256": "b17881dd5232af673bb25cbd00d1bfdf5199612a876c12d3eb7ed75bc075167b"
+    },
+    {
+      "path": "algorithms/sp4_quantum_checkpoint_20261204/final-peer-replay.json",
+      "bytes": 1582,
+      "sha256": "aaf92e3110d75644f47df97a564e7109b8a6ab9024b20bc4cb99da4c271c171d"
+    }
+  ],
+  "inherited_proof_inputs": {
+    "algorithms/sp4_quantum_checkpoint_20261204/cartan_extension.py": "e36d21c90c5844b5cfaaa8e4999b0f214f80e2cc23a5a9de42f37852b1b447e7",
+    "algorithms/sp4_quantum_checkpoint_20261204/cartan-extension-plan.json": "6f5772421cd042e19b59950591d46a4a40298a0b1c03148990b9129fa9523f46",
+    "algorithms/sp4_quantum_checkpoint_20261204/extended-rank.json": "ab8de404a3630dd73018ce59cc57d170f1fa78cd34b5f5e11325bd1699b68938",
+    "algorithms/sp4_quantum_checkpoint_20261204/independent-extended-partitioned.json": "47175528a1bc6030f1341c55e43d71d60a75517c64dea8cf3b223888fd64f8bb",
+    "algorithms/sp4_quantum_checkpoint_20261204/verify_closure.py": "3e58511f86183faec62149c83992980aebacaaeb46552eb0bcb22537d01228b8",
+    "algorithms/sp4_quantum_checkpoint_20261204/I10_AND_METHOD_MANIFEST.json": "73c5f7e1d580bf3c17be075435d5039831a645ccebcb9da8d63af65c9056d050",
+    "algorithms/sp4_quantum_checkpoint_20261204/i10-independent.json": "a1809ebb820f8fe4dfae7e82bf85791ec6df51e2327b263a8bc0d4ec52334333",
+    "algorithms/sp4_incoming_completion_20261205/BOUNDARY_MANIFEST.json": "41c104dc34f8371454c886a70d8ed295e69ee13769b563095f3b7ddc3f25498b",
+    "algorithms/sp4_incoming_completion_20261205/boundary-rank116.json": "ba5cc622105069d7a02c3bc80049251f64ad3cc40f5ae1d8b755d69f27993d43",
+    "algorithms/sp4_incoming_completion_20261205/independent/boundary-rank116-review.json": "dacfd90c7a7bb30d53c5ce889e2d6f079f7d0798f6752df3bffc3d80038141fa",
+    "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/boundary116-replay-audit.json": "6c5278b32f6354526969af9c6f4aec74690842ef70c213a454afec39a6ef8847",
+    "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/DIMENSION_PLAN.json": "aa5d74b167903fd57334598c8d217edff4b4395780ef8b67a2d8a91d6987ba24",
+    "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/dimension-receipt.json": "4c4d77b2d2fe8460864eef55dc1e6cfa65b4ca44341d475c95fc5203e69f4a53",
+    "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/dimension_receipt.py": "4a63b0085acfb3fdb51b60f92a709853cbae042198b6da41c4ba3849848b88b5",
+    "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/join.py": "b296c857593130838d11151d4e55ee92766c602bc45fe3ba78875994c46309dc",
+    "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/continuation3/PLAN.json": "7111b2fbe61950ef82746a34cee5d4f24c3111a51a0ed32a89f59ab6ea98d1af",
+    "algorithms/sp4_quantum_checkpoint_20261204/identity-basis-311.json.gz": "2c52f83c0695253fc059165794b845d0cb9f9497b7f8d299c98c493518bd39a7",
+    "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/export_complete_basis.py": "289400d56eedb70c6619b2c62789dc265b09840996daf506e68cded216968614",
+    "algorithms/sp4_quantum_checkpoint_20261204/SURVIVAL_PROOF.md": "c0a869f665bcc0a8a032f1bff2d9e5e73fec6050a2becd79f21866b08e8b4162",
+    "algorithms/symplectic_family_20261204/charge_manifest.py": "94ab7793e5754e23d62de242d0d2626584d47b00f72d1802b5aaac0b2d1fe3f1",
+    "algorithms/quantum_ring_strict_audit_20261204/THEOREM_AUDIT.md": "ea9f838e0ea383bdd98bca685f06336cdab8e8f0e99522a7cfeb3021f44ad2b9",
+    "algorithms/sp4_incoming_20261204/FROZEN_INPUTS_ARCHIVE.json": "488b1ed1f847bfad15a4a07f122f0fa1d0cde8d45f51c621e79b9476512fe54f",
+    "algorithms/sp4_discovery_20261204/PRIMITIVE_CERTIFICATE.json": "74521c0164b3193fc3b1beebf4e6ea98bdf6823efae686b38c67cf0910b32996",
+    "algorithms/sp4_outgoing_20261204/FIRST_TARGET_MANIFEST.json": "0d2c4dcd2ec519c8c37c04341376b51ae8ba2c152c542c1adc1c692e198a4c66",
+    "algorithms/sp4_outgoing_20261204/LAST_TARGET_MANIFEST.json": "a0a4b33c46d9893d3c42df001a8a585bc879715cf4255ea2506627c1520bc8d5",
+    "algorithms/sp4_outgoing_20261204/last_target_work/independent.json": "6d7acbbcd6e40a8d55f93ac89c9a29c74414338af129de10588db3d107bac8c6",
+    "algorithms/sp4_incoming_20261204/receipts/independent-characters.json": "6a51de6ce160fd15bada37f57956e5fd9cdc6560a643926a531a0e820ae087e9",
+    "algorithms/sp4_incoming_20261204/receipts/independent-formal.json": "cf57f89063d693a239a914c8439ac4ce87cfec06b309d0f67d844f7c848de950",
+    "algorithms/sp4_incoming_20261204/receipts/formal-rank-Y10.json": "03e86c230089ed7e5a2eff8f90acf501c243fd3eee9c5468e65026efeff94a93",
+    "algorithms/sp4_incoming_20261204/receipts/formal-rank-Y11.json": "67a4809f6ef95eedc40d376bcc13dad5def31532585c14483942da599d2af998"
+  },
+  "score_points": 0,
+  "accepted_unified_score": 57
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "bounded-sp4-first-target-attempt-v1",
+  "command": "python -B algorithms/sp4_outgoing_20261204/first_target_formal.py --length 10 --work algorithms/sp4_outgoing_20261204/first_target_work",
+  "source_sha256": "9e930a0fad69284347fd9016c168257d5a88a60f4732c05c0480619728173a99",
+  "weight_dotted_first": [
+    2,
+    2,
+    6,
+    1,
+    1
+  ],
+  "source_length": 10,
+  "exit_code": 1,
+  "status": "failed after complete highest-basis checkpoint; no formal-rank result",
+  "completed_source_rows": 25890,
+  "highest_stage_cpu_seconds": 42.693728589,
+  "total_cpu_seconds": null,
+  "memory_limit_bytes": 3221225472,
+  "cpu_limit_seconds": 600,
+  "failure_type": "numpy._core._exceptions._ArrayMemoryError",
+  "failure_message": "Unable to allocate 2.15 GiB for an array with shape (287938560,) and data type int64",
+  "failure_location": "native.formal_rank: matrix[np.ix_(source, columns)].toarray(), SciPy sparse arrayXarray indexing",
+  "checkpoint": "first_target_work/highest-Y10.pkl.gz",
+  "checkpoint_sha256": "19a9002697f142e85c7885854b30c92789bd9f008b33a6228ab6158284adb443",
+  "recovery": "Separate first_target_coordinates.py uses complete exact private-word coordinates, verified full polynomial reconstruction, and direct FLINT allocation of each complete trace-total signature block. No field, finite relations, homogeneous directions or rank criteria changed."
+}

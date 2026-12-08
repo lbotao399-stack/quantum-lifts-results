@@ -1,0 +1,18 @@
+{
+  "schema": "prospective-filtered-identity-quotient-controls-v1",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "purpose": "Validate the optional adaptive trace-count projection and candidate-only full expansion against the completed full-polynomial positive and negative oracle controls, before any Sp5 task.",
+  "prior_registrations": ["POSITIVE_ENGINE_CONTROL_REGISTER.json", "POSITIVE_FULL_FALLBACK_REGISTER.json"],
+  "producer": "filtered_quotient.py",
+  "proof": "FILTERED_PROOF.md, together with IDENTITY_PROOF.md and REVIEW_STABLE_REVERSAL.md",
+  "algorithm": "Try one common source/target cutoff, starting at N+1 and lowering to zero. At every cutoff require complete raw character saturation and complete highest raising rank saturation. Generate no additional random-port recipes at positive cutoffs; at cutoff zero permit the declared1024-recipe budget. Preserve every incomplete attempt. Once saturated, test the projected modular zero bound. If positive, solve the complete exact projected quotient, expand only its candidate relations, solve their full Q0/Cartan residual kernel, and construct exact separating functionals against every projected source identity boundary.",
+  "controls": [
+    {"name": "filtered-known-positive", "rank": 3, "weight": [3, 3, 5, 0, 0], "source_length": 9, "known_source_highest_identity_dimension": 181, "known_target_highest_identity_dimension": 174, "known_source_identity_image_rank": 116, "known_full_joint_target_rank": 57, "known_fortuitous_dimension": 1, "full_oracle_directory": "controls/positive-quotient", "require_full_candidate_Q0_Cartan_raising_checks": true, "require_exact_separating_detector": true},
+    {"name": "filtered-known-negative", "rank": 3, "weight": [3, 2, 3, 1, 0], "source_length": 8, "known_source_highest_identity_dimension": 20, "known_target_highest_identity_dimension": 15, "known_source_identity_image_rank": 15, "known_full_joint_target_rank": 0, "known_fortuitous_dimension": 0, "full_oracle_directory": "controls/negative-quotient"}
+  ],
+  "parameters": {"prime": 1000003, "seed": 41611, "maximum_cutoff": 4, "extra_port_recipes_at_zero_cutoff": 1024, "wall_limit_seconds_per_complete_control": 600, "one_heavy_process_at_a_time": true},
+  "required_records": ["Public source freeze before execution", "UTC start and source hashes", "Wall time, child CPU and peak RSS", "All incomplete projection attempts", "Exact complete quotient dimensions and native-coordinate checks", "No complete formal cochain basis or finite evaluation frame"],
+  "performance_claim": "Measure all source/target/quotient work including unsuccessful projection attempts; no speed ratio is claimed before controls finish.",
+  "excluded": "No new Sp5 answer, no low-rank rediscovery, and no score change from known regression controls."
+}

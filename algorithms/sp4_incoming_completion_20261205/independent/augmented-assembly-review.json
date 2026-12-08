@@ -1,0 +1,58 @@
+{
+  "aggregated_receipt_sha256": "4bbc9d2e407bad1e9e4b2e1e6ccdaf3da030d124ad4967071f97fed1944f5123",
+  "all_rows_sha256": "67f47650e33090bd30fdc867f66033e99c1e574cdc99da4781d2a573c01a3386",
+  "boundary_rank116_review_sha256": "dacfd90c7a7bb30d53c5ce889e2d6f079f7d0798f6752df3bffc3d80038141fa",
+  "combined_map_rank_lower_bound": 195,
+  "cpu_ns": 890005934,
+  "determinant_algorithm": "Separate fraction-free modular elimination; no producer or aggregator imports.",
+  "exact_sequence_conclusion": "With the separately pinned complete dimensions and universal exactness:116+195=311, finite incoming3751, outgoing5638,9389-3751-5638=0.",
+  "full_Cartan_functionals": 3120,
+  "full_Q0_functionals": 74880,
+  "full_image_coefficients_reconstructed_by_bound_replays": 3941062,
+  "full_source_coefficients_reconstructed_by_bound_replays": 4614471,
+  "literal_permutation_determinant_controls": 4,
+  "minor_determinant": 919103,
+  "minor_order": 195,
+  "not_Q0_only_rank": true,
+  "parallel_plan_sha256": "8d2e2c6b3e59767f868c9688a782d7bc5633f61493e88bfda076790408020cc3",
+  "passed": true,
+  "peak_rss_kib": 16376,
+  "prime": 1000003,
+  "range_receipts": [
+    {
+      "indices": [
+        42,
+        93
+      ],
+      "path": "range-0.json",
+      "sha256": "07757c031aa8d126c49f08d021ccb3f79fa26d6fbcbd38076d004e0d7f74f62e"
+    },
+    {
+      "indices": [
+        93,
+        144
+      ],
+      "path": "range-1.json",
+      "sha256": "5dcc9353769345e814e759e8f0cd1cef52e8d25191e6ec781872c39c4e9a1ad8"
+    },
+    {
+      "indices": [
+        144,
+        195
+      ],
+      "path": "range-2.json",
+      "sha256": "7603a29b63fe05993651f65182394f78085c2964e23c99bd6c2c30e5f5b54006"
+    }
+  ],
+  "reference_overlap_polynomial_digests": [
+    32,
+    33,
+    34
+  ],
+  "reviewer_sha256": "ec5885af2c45dce8339c42963533ef7f0df70a7666e83aac4d8f80056e9ccd0f",
+  "rows_authenticated": 195,
+  "schema": "Sp4-independent-complete-assembly-Bareiss-review-v1",
+  "scope": "Authenticates full independent replay coverage and an independently recomputed nonzero minor; shared native conventions and Cartan annihilation proof remain explicit.",
+  "score_points": 0,
+  "source_sha256": "ab8de404a3630dd73018ce59cc57d170f1fa78cd34b5f5e11325bd1699b68938"
+}

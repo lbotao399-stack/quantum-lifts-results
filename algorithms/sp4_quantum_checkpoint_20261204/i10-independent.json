@@ -1,0 +1,176 @@
+{
+  "bound_on_Q0_I11_rank": 116,
+  "complete_image_terms_compared": 274429,
+  "complete_source_terms": 54659,
+  "cpu_ns": 50017179577,
+  "exact_Gram_entries_compared": 256,
+  "exact_rational_rank": 16,
+  "full_native_nilpotence_rows": 16,
+  "independent_minor_determinant": 372995,
+  "native_source_pins": {
+    "algorithms/native_solver_20261204/sp3_blocks.py": "faa1a54949b4f3af4c3940561378be9858d8f50c75b16f04e09cbcbf758fd13e",
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/primitive_search_continuation_20261204/general_highest_projector.py": "ca4f301f9b585d5768ae6e618c5256c467cb098fac91be0431d223ac21bfa0f0",
+    "algorithms/primitive_search_continuation_20261204/project_parent_highest_weight.py": "8ec2b308f8ab5a0bc02514a2f97edc358d8f723869f2602edadadf05d5f8a8ac",
+    "algorithms/sp4_incoming_20261204/PLAN.json": "f40c68a39c240e86b8375f344a177bb1f79a0d04062e0a7f8d2dc62f25daeae6",
+    "algorithms/sp4_incoming_20261204/relations.py": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a",
+    "algorithms/symplectic_relations_20261204/generate.py": "b1cd3b52d36f9b627ecc3b4e8377fdc53ea232e2f636b148d6943f9a57cedc1a",
+    "algorithms/symplectic_relations_20261204/pfaffian.py": "99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb"
+  },
+  "passed": true,
+  "peak_resident_memory_bytes": 538152960,
+  "points_claimed": 0,
+  "prime": 1000003,
+  "producer_sha256": "102b7c598f62d18dc631906f8e6fbf8fd97e9cc3ceb9f19b37db23d01e238706",
+  "rows": [
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "78198539b062418d2201403ec2e8cb09f4cfc3997e5493ab49452d71f03b4406",
+      "image_terms": 21628,
+      "index": 0,
+      "source_sha256": "8e4fa453051cf60e25f907e84060ae700c8acf7463be218735228d45363dbdf3",
+      "source_terms": 4918
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "083ffd4116aea9adfe0998ef79ae561d144b22fe7f8e9dd153db4ae156801db7",
+      "image_terms": 19001,
+      "index": 1,
+      "source_sha256": "9bef9340f81079f01d108eae2f111525aaecf84a3157c8e8c076ff0401e56a50",
+      "source_terms": 3662
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "3fd0db051a9b41b0d04aaf1433543e215404344df583fca25fb3c600c2650ed1",
+      "image_terms": 21409,
+      "index": 2,
+      "source_sha256": "b658c78e782ec0fdd4c4d89f5c783b1249168b909cc03775f34bd8d01ecb0baa",
+      "source_terms": 3283
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "d7bf45b396133431b9da58d11b4b133dc57372612558e2163f3592790946a980",
+      "image_terms": 21391,
+      "index": 3,
+      "source_sha256": "47b3be83d1310a2fc6347361766f46e9f1b8a4b2c8f4689a7decf2b811e5ed07",
+      "source_terms": 3279
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "f402837864356ec9603f79769895d66ab7078574891e362bed049d44effd218d",
+      "image_terms": 21412,
+      "index": 4,
+      "source_sha256": "0c175ed680a5cbf4ef0abcaf7629a5b39ce821b6e2464efe2e809ffaa7223fcd",
+      "source_terms": 3265
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "ab1d0601d82c996fd2c772b6f112e111e97af2dc6090d2a83ee18bc698db7601",
+      "image_terms": 16469,
+      "index": 5,
+      "source_sha256": "50a6af97963490d4140cca5afdca33ab47573575fd9a1488c5e28e8c538521fa",
+      "source_terms": 3536
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "b76ff30fed6c1f8d942f67e952df6dd05dd8eb0105bf987dc321e81e30bb32a2",
+      "image_terms": 20587,
+      "index": 6,
+      "source_sha256": "0268033a80c0d89dba762938c4b38295ff31fbb9409080bfda80dbcbfa9a91cf",
+      "source_terms": 4456
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "fe2889a8b4a56a4218f5ab7489bc2f9b2412472d9cf2bcad852eb1e8e4ba478c",
+      "image_terms": 14956,
+      "index": 7,
+      "source_sha256": "b3b99da6947b03f0532a4dd1d74456a0cc48ade461c5403a22f221f815da1bb9",
+      "source_terms": 2838
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "3cbd8928c075ef701e539695d1a60945b1fcb4da9bf95c0a15685e653e279839",
+      "image_terms": 5364,
+      "index": 8,
+      "source_sha256": "bf0e50438979c4b33dc58562dfc2c5a3700291c84e5ebcec3b7baaac5aa19742",
+      "source_terms": 708
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "c969caf80a3dadf424cfacb1f48d01ff5d26dbde65d4b3edf6640c5b560f5450",
+      "image_terms": 20991,
+      "index": 9,
+      "source_sha256": "7ca0ee71c57cc9c9af39f553a3ffabd7b762eb8ca609c452f27d16e25100a079",
+      "source_terms": 3171
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "2358b2b685cb417cdbed024674c6651b5bbb969dca882a0dd6cfc91edc6d9f49",
+      "image_terms": 17650,
+      "index": 10,
+      "source_sha256": "df88cfebfe74d0b1c8c2e76abb5d9d49a955ecef7aaaf0f628a99ea594dfe7c2",
+      "source_terms": 4107
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "c48f144e4d4aed643757840632cb956dbf6b29335ae98274b2bee22c5722692c",
+      "image_terms": 4184,
+      "index": 11,
+      "source_sha256": "05bf624e1c5732298e782bddb32b0dd8a766f64df9be42f638670889813d6119",
+      "source_terms": 946
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "977ea9c50320b2f64f147b9069c9acaed0a23a3bba89c997aaac3324111623f6",
+      "image_terms": 20967,
+      "index": 12,
+      "source_sha256": "dd2708e76ab5fe34fc0b9f42a7503667f052349d8df6d42ad85608a8dd71445f",
+      "source_terms": 5170
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "fa58d9d5a2829cda96a1407defb162fb23c1104d4e3a9eb565e8a80947573c0d",
+      "image_terms": 11953,
+      "index": 13,
+      "source_sha256": "fdc47d91ff86da15d8be2c23255b6794a2e1cf91344e66a0fa72ee47d6ca9730",
+      "source_terms": 2575
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "66c128e10e0b73944d63c7f2ed3032d6aec751c5932f49b6527e0693ae6a5a3d",
+      "image_terms": 19124,
+      "index": 14,
+      "source_sha256": "a3861598cf9da3e327bb0aa2b19e0963d4a93250042357b438f30e9d70427786",
+      "source_terms": 4799
+    },
+    {
+      "every_native_coefficient_matches_literal": true,
+      "full_native_nilpotence": true,
+      "image_sha256": "f6f9ed5238d17e98e298cdaa778a880556fb09a65a85aabc3af72c9762929a91",
+      "image_terms": 17343,
+      "index": 15,
+      "source_sha256": "66be175731ed01a12bcd7b8a4383072cb7896461293042acba9cda470394c96b",
+      "source_terms": 3946
+    }
+  ],
+  "schema": "independent-complete-Sp4-I10-differential-v1",
+  "scope": "Complete native I10 differential; Q0(I11) still has only a115 lower bound unless independently strengthened. No finite incoming vanishing or survival is inferred.",
+  "source_sha256": "f4bafe8e88814a37a2660c39eb46ec963bb838921890e4546b7c07f0352a56b0",
+  "verifier_sha256": "8eee6b755822aa77c435a5dcc9f2c07c743051cc880c27cb0c14b5f8a95a82c8"
+}

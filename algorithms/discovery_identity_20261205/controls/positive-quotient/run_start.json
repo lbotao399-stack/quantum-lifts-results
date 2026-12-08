@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "algorithms/discovery_identity_20261205/identity_quotient.py",
+    "--source",
+    "algorithms/discovery_identity_20261205/controls/positive-source-full/identity_packet.json.gz",
+    "--target",
+    "algorithms/discovery_identity_20261205/controls/positive-target-full/identity_packet.json.gz",
+    "--output",
+    "algorithms/discovery_identity_20261205/controls/positive-quotient"
+  ],
+  "registration_commit": "e3b884388cc69112ab08088cc09ae4bdfb445090",
+  "source_pins": {
+    "algorithms/discovery_identity_20261205/decorated_pfaffian.py": "8ad4a6ddd15f436eac4e8f40665f0c773015fcd9ded19e6cf40d0622c0bd590a",
+    "algorithms/discovery_identity_20261205/identity_quotient.py": "3041d1e2586da1218682112fbcb0983ad8b77d455b1ba928cbe305a42758a347",
+    "algorithms/discovery_identity_20261205/identity_source.py": "d114c5981810d246a61a2b1d84b6c6d3ed9407d10c4839d2b3dedb150fa54f7e",
+    "algorithms/discovery_identity_20261205/pfaffian.py": "2cf90c93c5c73d2bb44755f8077dbb30fcd9086a7d4214e1085d24563ababccb",
+    "algorithms/discovery_identity_20261205/universal_cartan.py": "03fba2b5054a010a4e7a5bc07326eeaf49f967b12deddd3e14dbe1abe4ffd156"
+  },
+  "utc_started": "2026-12-05T02:52:37.428757+00:00"
+}

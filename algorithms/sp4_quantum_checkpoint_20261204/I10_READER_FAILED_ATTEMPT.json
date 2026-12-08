@@ -1,0 +1,36 @@
+{
+  "schema": "Sp4-I10-inherited-reader-failure-receipt-v1",
+  "date": "2026-12-04",
+  "argv": [
+    "python3",
+    "algorithms/sp4_incoming_20261204/relations.py",
+    "--work",
+    "algorithms/sp4_quantum_checkpoint_20261204/work/i10",
+    "--length",
+    "10",
+    "--action",
+    "differential",
+    "--soft-cpu",
+    "120"
+  ],
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "python_flint_version": "0.9.0"
+  },
+  "original_observed_exit_code": 1,
+  "logged_replay_exit_code": 1,
+  "stderr_file": "I10_READER_FAILURE.txt",
+  "stderr_sha256": "1609b200bca9c978e25aaa199291c922786a7c88e6a6e34cd0944891af28be83",
+  "stdout_bytes": 0,
+  "frozen_reader_sha256": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a",
+  "source_input_sha256": "f4bafe8e88814a37a2660c39eb46ec963bb838921890e4546b7c07f0352a56b0",
+  "observation_source": "A bounded reproduction of the earlier observed failure, captured verbatim to retain an exact stderr artifact. The frozen reader and complete identity input are unchanged.",
+  "wall_ns": 1351883159,
+  "child_user_seconds": 1.102584,
+  "child_system_seconds": 0.246353,
+  "child_peak_rss_kib": 188512,
+  "mathematical_outputs_accepted": false,
+  "failure": "The producer writes [coefficient, word] entries; the frozen CLI reader reverses that order and fails while decoding the first source.",
+  "recovery": "The separately pinned i10_rank_diagnostic.py reads the existing schema correctly; independent full native-coordinate agreement is recorded in i10-independent.json."
+}

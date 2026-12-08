@@ -1,0 +1,7 @@
+{
+  "prior_lower_bounds": {"4331": 66, "3332": 35},
+  "prior_trial": "The six-cubic extensions with a pair from the height-four column and the initial bank add zero pivots. These numerical ranks are lower bounds.",
+  "new_mark_locations": "Change the column supplying the commutator to height three; also use a commutator between the singleton and an entry of a larger column in (4,3,3,1). Keep the other columns, the native field order and the same point seeds. Test expanded banks as needed.",
+  "actual_product": "Compute the ordinary (4,3,3,1) highest scalar by contracting one omitted index of the symmetric nine-scalar with the scalar bilinear, leaving the dual labels 3,3 and the vector label 0 in zero-based order. Compare with the complete formal raising equations and with the 87-term native middle polynomial. Test its rank against the 66-dimensional image packet. Numerical membership alone is not a rational boundary identity.",
+  "additional_boundary": "Test native insertions of [Y_ij,X_k] into the exceptional scalar, or the full transpose differential on a scalar target with the supplied invariant form, if needed. Any additional native boundary independent of the existing 66 is sufficient for surjectivity in the coupled sector."
+}

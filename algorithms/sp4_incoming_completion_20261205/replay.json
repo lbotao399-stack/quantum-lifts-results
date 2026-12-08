@@ -1,0 +1,38 @@
+{
+  "cpu_ns": 2469182578,
+  "determinant": 877617,
+  "inherited_rank115_certificate_sha256": "b4ff02103ade2e424bb71b79c54ba9c86f992d53fd9ec710c008e59cff7dd3e4",
+  "inherited_rank115_review_sha256": "00d38581cf40856f47b73911bade843cb4bd211271b319dbd333342daf975ffe",
+  "inherited_replayed_rows": 115,
+  "input_archive_sha256": "94aabf0a4588a985b18337d83b31b3232e88f9c973de85d1cbaab0746077bc1d",
+  "integer_nilpotence": true,
+  "integer_to_modular_scalar": 999859,
+  "native_pins": {
+    "algorithms/native_solver_20261204/sp3_blocks.py": "faa1a54949b4f3af4c3940561378be9858d8f50c75b16f04e09cbcbf758fd13e",
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/primitive_search_continuation_20261204/general_highest_projector.py": "ca4f301f9b585d5768ae6e618c5256c467cb098fac91be0431d223ac21bfa0f0",
+    "algorithms/primitive_search_continuation_20261204/project_parent_highest_weight.py": "8ec2b308f8ab5a0bc02514a2f97edc358d8f723869f2602edadadf05d5f8a8ac",
+    "algorithms/sp4_incoming_20261204/PLAN.json": "f40c68a39c240e86b8375f344a177bb1f79a0d04062e0a7f8d2dc62f25daeae6",
+    "algorithms/sp4_incoming_20261204/relations.py": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a",
+    "algorithms/symplectic_relations_20261204/generate.py": "b1cd3b52d36f9b627ecc3b4e8377fdc53ea232e2f636b148d6943f9a57cedc1a",
+    "algorithms/symplectic_relations_20261204/pfaffian.py": "99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb"
+  },
+  "new_full_image_terms": 28582,
+  "new_image_digest": "c847a9425bfd7d6413caaf2a0baf0830ef862218a46218109865d726443a7b01",
+  "new_rank116_packet_sha256": "ba5cc622105069d7a02c3bc80049251f64ad3cc40f5ae1d8b755d69f27993d43",
+  "new_rebuilt_rows": 1,
+  "new_source_digest": "8f5a69e2d39446ce7a4f6f8b552b6757b258792f6eff9aadc1b865e11370a45a",
+  "new_source_terms": 9159,
+  "passed": true,
+  "peak_rss_kib": 192196,
+  "prime": 1000003,
+  "rank_lower_bound": 116,
+  "schema": "Sp4-boundary116-public-replay-v1",
+  "scope": "This reuses the accepted independent 115-row replay. The additional row is fully reconstructed; the determinant contains all 116 rows. No full 132-dimensional source basis is claimed.",
+  "source_sha256": {
+    "algorithms/sp4_incoming_completion_20261205/exact_identity_action.py": "c7407d8ca24100c996c6304e74bb98a846183bf8b3bf98da2497811873224d40",
+    "algorithms/sp4_incoming_completion_20261205/replay_boundary_extension.py": "0543b7b642509b71828190b26aaa17590bce3fb359461f50860eeeb186db0573"
+  },
+  "wall_ns": 2469345649
+}

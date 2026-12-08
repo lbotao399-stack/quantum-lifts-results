@@ -1,0 +1,96 @@
+{
+  "charge_length_bound": {
+    "length12_impossible": true,
+    "minimum_nonzero_letter_charge": 1,
+    "sum_native_charges": 11
+  },
+  "complete_length12_character_dimensions": {
+    "finite": {},
+    "stable": {}
+  },
+  "connecting_image_dimension": 1,
+  "exact_cohomology_dimensions": {
+    "finite10": {
+      "calculation": "1281 - 1081 - 186 = 14",
+      "dimension": 14
+    },
+    "finite9": {
+      "calculation": "2689 - 1607 - 1081 = 1",
+      "dimension": 1
+    },
+    "identity10": {
+      "calculation": "174 - 116 - 42 = 16",
+      "dimension": 16
+    },
+    "identity11": {
+      "calculation": "(228 - 186) - 42 - 0 = 0",
+      "dimension": 0
+    },
+    "stable10": {
+      "calculation": "1455 - 1198 - 228 = 29",
+      "dimension": 29
+    },
+    "stable9": {
+      "calculation": "2870 - 1672 - 1198 = 0",
+      "dimension": 0
+    }
+  },
+  "exact_sequence_dimensions": [
+    0,
+    1,
+    16,
+    29,
+    14,
+    0
+  ],
+  "fortuitous_quotient_dimension_at10": 0,
+  "fortuitous_quotient_dimension_at9": 1,
+  "literal_Q0_zero_length11_full_basis_rows": 228,
+  "overlapping_full_basis_equality": {
+    "length10": true,
+    "length9": true
+  },
+  "packet_sha256": {
+    "10": {
+      "finite_certificate.json": "6cad031a0a5f0cb4916defc7d8c221700723785daf27e3a40004af5e51e9988e",
+      "formal_complex.json.gz": "be8b0d630fe2655f598f95b5d81c87f94aacc933c8aaa346fc67b4667ab4086b",
+      "verification.json": "68bee315e7522fd11f51fdbd3a69f4de2187a1424681859b1f39032772d0f797"
+    },
+    "8": {
+      "finite_certificate.json": "3dbce3ae15301e6b40d9d2a860ed84e9eddaf1dc1367e10b75482902cba05b10",
+      "formal_complex.json.gz": "1fcb36872daaae7ec475298c8347b3b74964de84654db9170fca0e463ff0b2fc",
+      "verification.json": "ca0a63dff2f72a26accac569797566507b86b1e76a6cb04c786f620764157123"
+    },
+    "9": {
+      "finite_certificate.json": "83ce52916b2255e7051b536f163602c42750d17a136560e31a434e61030b6351",
+      "formal_complex.json.gz": "f079797d622c127c16fd8c2bafaef24812c6d88dbab15c7a48d86d8becb0233e",
+      "verification.json": "3ef0071d330fbf96d0a4ecf9d85e25d496f03fda7f131552fe71f76e65fc7db4"
+    }
+  },
+  "passed": true,
+  "primitive_quotient_claim": null,
+  "quantum_lift_claim": null,
+  "rank": 3,
+  "reviewer_source_sha256": {
+    "independent_review.py": "35ed57ad1e43c5a62c661bc10887d859cfa39cb89ca752b350c3b5a1135775ea",
+    "review_overlap.py": "0f479713e394aa5f6d0a02518be059ccd605505271fc151c87c364db5c50c724"
+  },
+  "schema": "independent-overlapping-quotient-panel-LES-v1",
+  "score_claim": null,
+  "stable_acyclicity_assumed": false,
+  "stable_specialization_kernel_dimension": 15,
+  "successive_map_ranks": [
+    0,
+    1,
+    15,
+    14,
+    0
+  ],
+  "weight": [
+    3,
+    3,
+    5,
+    0,
+    0
+  ]
+}

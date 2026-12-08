@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "verification_kind": "complete_formal_complex",
+  "group": "Sp(4)",
+  "centre_length": 11,
+  "weight": [
+    3,
+    3,
+    7,
+    0,
+    0
+  ],
+  "verifier_sha256": "65623c4f473e0175a99a4d12ccc3ee25fcaebfbae974b66a024eed673613c7d0",
+  "all_input_sha256": {
+    "formal/formal-Y10.pkl.gz": "67047ad4d0a7c6acbdf4c997dca596a2d41fbd8844a378cca12d84d31490db3f",
+    "formal/formal-Y11.pkl.gz": "990eee2b13189b0820e732c2d8bd98be6c6becea7141fb4b217bb663ed60ee43",
+    "formal/formal-Y12.pkl.gz": "8af24b67b3970b4a21adda1cb80cabd574f89937cd8a30ac2cb804643f20c489"
+  },
+  "independent_support_code_sha256": {
+    "verify.py": "65083cca5c6618e1e760041ece72083f092dec2a0d33c3f3b1cef2b1415602ee",
+    "characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876",
+    "verify_quotient.py": "7d9c86d5ed7488cec0f4fe6343d33066a18c05550a603e06af6e5ca6e65b18c1"
+  },
+  "all_formal_basis_rows_independently_complete": {
+    "10": {
+      "stable": 11419,
+      "finite": 11352
+    },
+    "11": {
+      "stable": 11627,
+      "finite": 11439
+    },
+    "12": {
+      "stable": 5699,
+      "finite": 5516
+    }
+  },
+  "stable_middle_cohomology_dimension": 0,
+  "stable_incoming_rank_over_Q": 6940,
+  "stable_outgoing_rank_over_Q": 4687,
+  "complete_native_differential_rows": {
+    "10": 11419,
+    "11": 11627
+  },
+  "scope": "Complete formal complex only; no finite quotient conclusion in this checkpoint.",
+  "upstream_independent_formal_receipt": "algorithms/symplectic_independent_20261204/results/sp4-formal-completed-augmented.json",
+  "upstream_independent_formal_receipt_sha256": "82e8638538f1f68dbeac51422fcfbc11a2b8a653845abbfb8ffcada003642792",
+  "upstream_formal_verifier_sha256": "09173a30919f68ca9ea17a9a48b353455324d4c4451eff142597915b158ded70"
+}

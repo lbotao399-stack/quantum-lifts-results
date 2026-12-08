@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "review_symmetric26.py", line 620, in <module>
+    main()
+  File "review_symmetric26.py", line 602, in main
+    seeds = review_seeds(native,packet,by_weight)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "review_symmetric26.py", line 392, in review_seeds
+    if not (equations_exact * vectors).is_zero():
+            ~~~~~~~~~~~~~~~~^~~~~~~~~
+  File "flint/types/fmpz_mat.pyx", line 274, in flint.types.fmpz_mat.fmpz_mat.__mul__
+ValueError: incompatible shapes for matrix multiplication

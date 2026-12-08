@@ -1,0 +1,508 @@
+{
+  "colours": 3,
+  "cutoff": 30,
+  "input_sha256": {
+    "su3-degree11-complete.json": "40e551d2b3988daa041f63c071a52fa5b79cd04205a205333020f4c2884a5733",
+    "su3-degree11-all-rotations.json": "325dedaf1b5480733ae3fa6c08aa92a5d626ec69ad2d3aa086e7f13c4a2737a1",
+    "su3-narrow-ward.json": "6d5a3d074b01830d238722513ad40be21b02060c3e75dbc87a68faec67f9fc2a",
+    "su3-bmn-taylor.json": "114611c90629bf9c6718c33ae741897deb0065aea3e5363ecc93c418f511ad07",
+    "su3-taylor-hooks.json": "52b80e9c76ef282ec828ee3e0bfe67fe361dbf976935e9061a3d49828fcb516a",
+    "su3-full-window-hooks.json": "605ecb4cdb7fc3edc0e6aa4ddc28ca60bdc3eb0b731eb4a570ab0c43fb4defd6",
+    "su3-cochains.csv.gz": "d1d3f5641a155f8c17a1c3fce16036594217088689bbeafd24f009e8fa40cc37"
+  },
+  "levels": {
+    "25": {
+      "charges": 510,
+      "by_degree": {
+        "9": {
+          "charges": 48,
+          "negative_index_bound": 1254,
+          "positive_index_bound": 2826
+        },
+        "10": {
+          "charges": 126,
+          "negative_index_bound": 63012,
+          "positive_index_bound": 68196
+        },
+        "11": {
+          "charges": 180,
+          "negative_index_bound": 168588,
+          "positive_index_bound": 168252
+        },
+        "12": {
+          "charges": 156,
+          "negative_index_bound": 44922,
+          "positive_index_bound": 45102,
+          "narrow": 59442,
+          "wide_hooks": 2070,
+          "additional": 28512
+        }
+      },
+      "additional_diagrams": [
+        {
+          "diagram": [
+            4,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 126,
+          "signed_indices": [
+            25,
+            28
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 120,
+          "signed_indices": [
+            33,
+            27
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "weight_multiplicity": 84,
+          "signed_indices": [
+            22,
+            22
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            2,
+            2,
+            2,
+            2
+          ],
+          "weight_multiplicity": 30,
+          "signed_indices": [
+            5,
+            11
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 42,
+          "signed_indices": [
+            35,
+            34
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            3,
+            2,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 48,
+          "signed_indices": [
+            51,
+            49
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            3,
+            2,
+            2,
+            1
+          ],
+          "weight_multiplicity": 30,
+          "signed_indices": [
+            32,
+            38
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            3,
+            3,
+            1,
+            1
+          ],
+          "weight_multiplicity": 12,
+          "signed_indices": [
+            20,
+            23
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            3,
+            3,
+            2
+          ],
+          "weight_multiplicity": 6,
+          "signed_indices": [
+            11,
+            13
+          ]
+        }
+      ],
+      "permanent_lower": 562152
+    },
+    "26": {
+      "charges": 615,
+      "by_degree": {
+        "9": {
+          "charges": 27,
+          "negative_index_bound": 120,
+          "positive_index_bound": 543
+        },
+        "10": {
+          "charges": 105,
+          "negative_index_bound": 34134,
+          "positive_index_bound": 41889
+        },
+        "11": {
+          "charges": 180,
+          "negative_index_bound": 237165,
+          "positive_index_bound": 238056
+        },
+        "12": {
+          "charges": 198,
+          "negative_index_bound": 169710,
+          "positive_index_bound": 170196,
+          "narrow": 121902,
+          "wide_hooks": 13923,
+          "additional": 204081
+        },
+        "13": {
+          "charges": 105,
+          "negative_index_bound": 9561,
+          "positive_index_bound": 9531
+        }
+      },
+      "additional_diagrams": [
+        {
+          "diagram": [
+            4,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 651,
+          "signed_indices": [
+            25,
+            28
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 630,
+          "signed_indices": [
+            33,
+            27
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "weight_multiplicity": 444,
+          "signed_indices": [
+            22,
+            22
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            2,
+            2,
+            2,
+            2
+          ],
+          "weight_multiplicity": 159,
+          "signed_indices": [
+            5,
+            11
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 252,
+          "signed_indices": [
+            35,
+            34
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            3,
+            2,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 288,
+          "signed_indices": [
+            51,
+            49
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            3,
+            2,
+            2,
+            1
+          ],
+          "weight_multiplicity": 180,
+          "signed_indices": [
+            32,
+            38
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            3,
+            3,
+            1,
+            1
+          ],
+          "weight_multiplicity": 72,
+          "signed_indices": [
+            20,
+            23
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            3,
+            3,
+            2
+          ],
+          "weight_multiplicity": 36,
+          "signed_indices": [
+            11,
+            13
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            4,
+            1,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 15,
+          "signed_indices": [
+            29,
+            26
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            4,
+            2,
+            1,
+            1
+          ],
+          "weight_multiplicity": 15,
+          "signed_indices": [
+            38,
+            40
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            4,
+            2,
+            2
+          ],
+          "weight_multiplicity": 6,
+          "signed_indices": [
+            14,
+            23
+          ]
+        },
+        {
+          "diagram": [
+            4,
+            4,
+            3,
+            1
+          ],
+          "weight_multiplicity": 3,
+          "signed_indices": [
+            15,
+            19
+          ]
+        },
+        {
+          "diagram": [
+            5,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 144,
+          "signed_indices": [
+            44,
+            43
+          ]
+        },
+        {
+          "diagram": [
+            5,
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 126,
+          "signed_indices": [
+            56,
+            49
+          ]
+        },
+        {
+          "diagram": [
+            5,
+            2,
+            2,
+            2,
+            1
+          ],
+          "weight_multiplicity": 72,
+          "signed_indices": [
+            29,
+            39
+          ]
+        },
+        {
+          "diagram": [
+            5,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "weight_multiplicity": 45,
+          "signed_indices": [
+            59,
+            53
+          ]
+        },
+        {
+          "diagram": [
+            5,
+            3,
+            2,
+            1,
+            1
+          ],
+          "weight_multiplicity": 45,
+          "signed_indices": [
+            77,
+            81
+          ]
+        },
+        {
+          "diagram": [
+            5,
+            3,
+            2,
+            2
+          ],
+          "weight_multiplicity": 18,
+          "signed_indices": [
+            31,
+            41
+          ]
+        },
+        {
+          "diagram": [
+            5,
+            3,
+            3,
+            1
+          ],
+          "weight_multiplicity": 9,
+          "signed_indices": [
+            27,
+            32
+          ]
+        }
+      ],
+      "permanent_lower": 910905
+    }
+  },
+  "previous_full_window_lower": 5171320,
+  "additional_permanent_lower": 232593,
+  "full_window_permanent_lower": 5403913
+}

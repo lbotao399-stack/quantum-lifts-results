@@ -1,0 +1,207 @@
+{
+  "checker_source_sha256": {
+    "algorithms/discovery_character_20261205/independent_check.py": "5232d79ded1ad1f0ce0ef15c78be01ed400c4f592667221f0870602536a42fa7",
+    "algorithms/discovery_mixed_20261205/independent_review.py": "d73810f1091de2a9ac67a2dd16a3741590eb6750becc24cef5e1cdb34a89980b",
+    "algorithms/discovery_quotient_20261205/independent_review.py": "35ed57ad1e43c5a62c661bc10887d859cfa39cb89ca752b350c3b5a1135775ea",
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/symplectic_independent_20261204/characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876"
+  },
+  "complete_bounded_CRT_zero_coordinates": 0,
+  "complete_frame_checks": {
+    "7": {
+      "blocks": 3,
+      "degree_dimensions": {
+        "3": 128,
+        "5": 38
+      },
+      "degrees": [
+        3,
+        5
+      ]
+    },
+    "8": {
+      "blocks": 1,
+      "degree_dimensions": {
+        "4": 64
+      },
+      "degrees": [
+        4
+      ]
+    }
+  },
+  "complete_modular_identity_rows": 0,
+  "complete_native_frame_coordinates": 31844,
+  "complete_weight_word_checks": 2495,
+  "executed_source_authentication": {
+    "archive_sha256": "1ac6d73ad3b56a489e5832dbb0918c7acd284723593b4b9e3b15a3eb39de7dad",
+    "archived_source_matches": [
+      {
+        "path": "algorithms/discovery_mixed_20261205/modular_zero.py",
+        "sha256": "79bff1e09065dc68bddd05946fcdbd8d64aced4e23c70089a636c2a21b141cab"
+      }
+    ],
+    "live_source_matches": 23,
+    "manifest_sha256": "7e210cc19922c27639433c2ffdec2b3aa451bf2d4232d55d7328f8ca525840f0"
+  },
+  "exterior_degree_couplings": [
+    {
+      "nonzero_source_rows": 124,
+      "source_degree": 3,
+      "target_degree": 4
+    },
+    {
+      "nonzero_source_rows": 38,
+      "source_degree": 5,
+      "target_degree": 4
+    }
+  ],
+  "finite_image_native_coordinates": 3904,
+  "finite_image_rank_over_Q": 61,
+  "fortuitous_quotient_dimension": 0,
+  "identity_image_rank_over_Q": 0,
+  "independence": "Literal Q0/raising and rim-strip characters; independent skeleton assembly and exact FLINT ranks; one global modular identity kernel solve. Shared historical native evaluator with separate NumPy controls.",
+  "independent_literal_Q0_rows": 166,
+  "mode": "modular-zero",
+  "modular_identity_image_coordinates": 0,
+  "modular_kernel_method": "One global complete source-frame kernel solve, not producer skeleton-local solves",
+  "ordinary_finite_cohomology_claim": null,
+  "packet_sha256": {
+    "finite_certificate.json": "b59073d43e256a96f0e4ca812dd0a143399acd31b4fcc0ddde6cda5c182ac7f1",
+    "formal_complex.json.gz": "352d2ea6a62b3c2a6a3a80686b9445e5be1a7459d5f15d587a53d854f2f06c58",
+    "modular_zero.json": "116207b743f61ab6575b9d29a1a24cc4eba947451da1fbb7486d71328e36ad2b",
+    "native_frames.json.gz": "f699d24328e885162cad8e51dbaf754cf39d0eaa6fa4a1cd4262cc464f67e7c8",
+    "receipt.json": "c59199e8d31de276a092f1dbc32a8d0115262ec00d9e0c642280f3b9d601041d",
+    "stable_image_rank.json": "414b9b56114c42fb2f7e4d869fda45ad91497a30fd0c7795ec168e0881bf901d"
+  },
+  "parent_cpu_ns": 812805993,
+  "passed": true,
+  "peak_rss_kib": 76664,
+  "primitive_quotient_claim": null,
+  "quantum_lift_claim": null,
+  "rank": 3,
+  "ranks_saturated_by_zero_bound": true,
+  "rational_identities_reconstructed": 0,
+  "schema": "independent-mixed-quotient-review-v1",
+  "score_claim": null,
+  "source_length": 7,
+  "stable_image_exact_rank_components": [
+    {
+      "columns": 2,
+      "exact_rank": 1,
+      "original_minor_determinant": "3",
+      "rows": 1
+    },
+    {
+      "columns": 32,
+      "exact_rank": 5,
+      "original_minor_determinant": "24",
+      "rows": 8
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "3",
+      "rows": 2
+    },
+    {
+      "columns": 7,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 2
+    },
+    {
+      "columns": 7,
+      "exact_rank": 1,
+      "original_minor_determinant": "-2",
+      "rows": 1
+    },
+    {
+      "columns": 2,
+      "exact_rank": 1,
+      "original_minor_determinant": "3",
+      "rows": 2
+    },
+    {
+      "columns": 160,
+      "exact_rank": 25,
+      "original_minor_determinant": "-147456",
+      "rows": 75
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "3",
+      "rows": 4
+    },
+    {
+      "columns": 28,
+      "exact_rank": 2,
+      "original_minor_determinant": "4",
+      "rows": 9
+    },
+    {
+      "columns": 16,
+      "exact_rank": 5,
+      "original_minor_determinant": "-16",
+      "rows": 8
+    },
+    {
+      "columns": 56,
+      "exact_rank": 7,
+      "original_minor_determinant": "9",
+      "rows": 20
+    },
+    {
+      "columns": 8,
+      "exact_rank": 2,
+      "original_minor_determinant": "-3",
+      "rows": 11
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 5
+    },
+    {
+      "columns": 1,
+      "exact_rank": 1,
+      "original_minor_determinant": "8",
+      "rows": 2
+    },
+    {
+      "columns": 11,
+      "exact_rank": 3,
+      "original_minor_determinant": "-128",
+      "rows": 5
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "1",
+      "rows": 2
+    },
+    {
+      "columns": 12,
+      "exact_rank": 2,
+      "original_minor_determinant": "-8",
+      "rows": 4
+    },
+    {
+      "columns": 2,
+      "exact_rank": 1,
+      "original_minor_determinant": "1",
+      "rows": 1
+    }
+  ],
+  "stable_image_rank_over_Q": 61,
+  "wall_ns": 812889804,
+  "weight": [
+    2,
+    2,
+    2,
+    2,
+    0
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "f4-native-two-odd-exterior-matrix-control-v1",
+  "status": "fixed_before_full_matrix_execution",
+  "principal_gate": "L-C04",
+  "scope": "A new bounded correctness control of the two-second-jet predecessor contraction. It is separate from the old deferred sixteen-matrix experiment, whose file and condition are unchanged.",
+  "input": "Existing public two_second pilot recipes 0 and 9: one connected trace and a product of two odd traces. All14 labelled Taylor slots and all312 native odd coordinates are retained.",
+  "recipe_indices": [0, 9],
+  "first_jet_seed": 202612042,
+  "primes": [1009, 1013],
+  "cases": 4,
+  "matrix_shape": [312, 312],
+  "full_exterior_coefficients": 389376,
+  "action_coordinates": 1248,
+  "checks": "For each full matrix compare every entry against the separate one-native-coordinate row implementation. Compare64 entries per matrix with the original literal scalar trace oracle using (53*k+17) mod312 and (97*k+29) mod312. Check all312 diagonal and all48672 pairwise skew equations per matrix; check the original generic scalar source and Q0 action. For the first case check all312 action coordinates with the original scalar differentiated recipe; check8 action coordinates in each remaining case. Verify literal polynomial nilpotence before evaluation.",
+  "direct_scalar_exterior_checks": 256,
+  "direct_scalar_action_checks": 336,
+  "limits": {"maximum_total_process_cpu_seconds": 600, "maximum_resident_memory_bytes": 2147483648, "workers": 1},
+  "checkpoint": "Atomic receipt after each completed52-row batch and each subsequent check; each batch is saved separately as deterministic gzip of unsigned16 little-endian residues with a SHA256. Resume authenticates every saved file and schedule unit before evaluation. Deliberately stop after2 completed batches, then resume.",
+  "development_disclosure": "Before this full verification, rows0,1,53,157 of both recipes were checked at prime1009 against7 scalar coordinates each. Batched pair blocks0 and3 were compared in complete rows for native colours0,17,51. This is post-development validation, not an unseen prediction or performance gate.",
+  "normalization": "The matrix is exactly the coefficient of epsilon1*epsilon2 with one fixed native input in each parameter. No factor1/2 is introduced.",
+  "not_claimed": "No complete9103-dimensional predecessor basis, injective frame, full incoming rank, C04 gate, Pro discovery, or end-to-end speedup.",
+  "points_claimed": 0
+}

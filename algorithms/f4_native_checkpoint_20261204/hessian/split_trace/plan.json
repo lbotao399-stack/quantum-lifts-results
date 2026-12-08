@@ -1,0 +1,18 @@
+{
+  "schema": "f4-separated-odd-traces-exact-contraction-control-v1",
+  "purpose": "Validate the exact sum-of-exterior-outer-products contraction on complete native matrices, including even spectator traces.",
+  "cases": [
+    {"case": 0, "prime": 1009, "first_jet_seed": 202612042, "recipe": "pilot9", "reference": "preceding frozen full matrix, case1"},
+    {"case": 1, "prime": 1013, "first_jet_seed": 202612042, "recipe": "pilot9", "reference": "preceding frozen full matrix, case3"},
+    {"case": 2, "prime": 1009, "first_jet_seed": 202612043, "recipe": "pilot13", "reference": "fresh all312 scalar-row openings"},
+    {"case": 3, "prime": 1013, "first_jet_seed": 202612043, "recipe": "pilot9 with the singletons at original first-trace positions0 and2 moved into a separate even spectator trace; preserve the remaining orders", "reference": "fresh all312 scalar-row openings"}
+  ],
+  "native_matrix_shape": [312, 312],
+  "full_entry_comparisons": 389376,
+  "scalar_checks_per_case": "64 original scalar entries at ((53*k+17) mod312,(97*k+29) mod312), for k=0,...,63. Also complete diagonal/skew checks and full generic source reconstruction.",
+  "development": "The first case matched all97344 preceding coefficients during development. The three-trace case matched complete rows0,53,157 and two scalar entries in each of those rows. An earlier even spectator made from original positions0,1 was a zero control because those slots share an epsilon column; that exploratory control is not substituted for the nonzero positions0,2 case here.",
+  "limits": {"maximum_total_process_cpu_seconds": 600, "maximum_resident_memory_bytes": 2147483648, "workers": 1},
+  "checkpoint": "Atomic receipt and complete matrix after every case; deliberately stop after the first case and resume. Complete raw matrices are kept in deterministic gzip.",
+  "interpretation": "Post-development algebraic correctness and stage-cost control. No new invariant-basis completeness, discovery, end-to-end performance ratio, or score gate is claimed.",
+  "points_claimed": 0
+}

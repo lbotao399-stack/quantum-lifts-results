@@ -1,0 +1,5321 @@
+{
+  "colours": 4,
+  "level": 23,
+  "input_sha256": {
+    "su4-cochains.csv.gz": "10836e69ecedd30bd51a9aae4df5cb2a32263794b681ee5221ba75258738e8ed",
+    "su4-degree10-census.json": "3faf075d80ecf8dbb68eb13ebc112f05fe6e17d3a84ea8ac1bf6f95953603c98",
+    "su4-degree11-balanced.json": "f3f347f76bb165f00a244ad117d83cd661451c3fafae4766be077669dc640675",
+    "su4-degree11-edge-10433.zip": "8070e25cca8b359bb67fc38945dcbe5403b8c0e1e4e6ec2c93031f39727328e2",
+    "su4-degree11-edge-10442.zip": "ea4ac59e03e668f470504ca1601f3856581581efba3b522c183462e3342b3519",
+    "su4-degree11-edge-10532.zip": "e94fbf10fc2c302788e7d1ccd04e884eaa52494f744bab617983eab02b69ff45",
+    "su4-degree12-restriction.json": "38d79198969198e68915c8b9f9eca289fa00522d149d4eb935f04c80be9afe8d",
+    "su4-full-window-hooks.json": "6b8e86e2288dc5b651efe33b27ccfaeff81a34f782eac72a51be48664bf49cb4",
+    "su4-level23-31700-review.json": "73ef162e6d76c43598054a365749c3cb7924445bae11dfa4ca2c96f7b396057f",
+    "su4-level23-31700.zip": "db26e28ea0a9e878e170b3e2d427e417a9369034a81135d47f3b0c840b299561",
+    "su4-level23-three-rotations-review.json": "30bdc5ae20e56b60b3a3833aa423d862c9ea99169b021750857174f03b6a0e28",
+    "su4-level23-three-rotations.zip": "9c7837df7cae4d87feea7085953501bb64f0f81e8aef704be2618b22604c74c1",
+    "su4-schur-survivors.json": "fe324e502b9398bebd13093095ecbeab3d26ee8a7d9eb64c51b056223158b8c3",
+    "su4-taylor-hooks.json": "e8cc0c1bd56a09c3190b9f6e68465bd8ef30aa33bec1852c5454d2578c9daaaf"
+  },
+  "rotation_bounds": [
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        3,
+        3
+      ],
+      "by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        27,
+        48,
+        25,
+        5,
+        0
+      ],
+      "cartan_injective": false,
+      "diagrams": [
+        {
+          "shape": [
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            3,
+            3,
+            3,
+            2
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            4,
+            3,
+            3,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        4,
+        2
+      ],
+      "by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        37,
+        63,
+        38,
+        9,
+        1
+      ],
+      "cartan_injective": false,
+      "diagrams": [
+        {
+          "shape": [
+            3,
+            3,
+            2,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            3,
+            3,
+            3,
+            2
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            4,
+            3,
+            2,
+            2
+          ],
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "weight": [
+        1,
+        0,
+        5,
+        3,
+        2
+      ],
+      "by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        68,
+        131,
+        96,
+        22,
+        2
+      ],
+      "cartan_injective": false,
+      "diagrams": [
+        {
+          "shape": [
+            3,
+            3,
+            2,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            3,
+            3,
+            2,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            3,
+            3,
+            3,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            4,
+            3,
+            2,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "weight": [
+        1,
+        0,
+        6,
+        2,
+        2
+      ],
+      "by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        40,
+        93,
+        76,
+        23,
+        2
+      ],
+      "cartan_injective": true,
+      "diagrams": [
+        {
+          "shape": [
+            3,
+            3,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            3,
+            3,
+            2,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            4,
+            3,
+            1,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "weight": [
+        2,
+        0,
+        5,
+        4,
+        0
+      ],
+      "by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        21,
+        60,
+        69,
+        32,
+        4
+      ],
+      "cartan_injective": true,
+      "diagrams": [
+        {
+          "shape": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            3,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            4,
+            2,
+            2,
+            2,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "weight": [
+        2,
+        0,
+        6,
+        3,
+        0
+      ],
+      "by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        91,
+        112,
+        54,
+        8
+      ],
+      "cartan_injective": true,
+      "diagrams": [
+        {
+          "shape": [
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            3,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            3,
+            2,
+            2,
+            2,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            4,
+            2,
+            2,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ]
+    },
+    {
+      "weight": [
+        3,
+        1,
+        7,
+        0,
+        0
+      ],
+      "by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        10,
+        69,
+        102,
+        51,
+        4
+      ],
+      "cartan_injective": true,
+      "diagrams": [
+        {
+          "shape": [
+            3,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            3,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            4,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        },
+        {
+          "shape": [
+            4,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "multiplicity": 1
+        }
+      ]
+    }
+  ],
+  "additional_diagrams": [
+    {
+      "diagram": [
+        4,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "negative": 52,
+      "positive": 54,
+      "cartan_injective": true
+    },
+    {
+      "diagram": [
+        4,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "negative": 67,
+      "positive": 68,
+      "cartan_injective": true
+    },
+    {
+      "diagram": [
+        4,
+        2,
+        2,
+        2,
+        1
+      ],
+      "negative": 47,
+      "positive": 47,
+      "cartan_injective": true
+    },
+    {
+      "diagram": [
+        4,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "negative": 53,
+      "positive": 57,
+      "cartan_injective": true
+    },
+    {
+      "diagram": [
+        4,
+        3,
+        2,
+        1,
+        1
+      ],
+      "negative": 80,
+      "positive": 80,
+      "cartan_injective": false
+    },
+    {
+      "diagram": [
+        4,
+        3,
+        2,
+        2
+      ],
+      "negative": 37,
+      "positive": 40,
+      "cartan_injective": false
+    },
+    {
+      "diagram": [
+        4,
+        3,
+        3,
+        1
+      ],
+      "negative": 27,
+      "positive": 32,
+      "cartan_injective": false
+    }
+  ],
+  "by_degree": {
+    "8": {
+      "charges": 24,
+      "exact_charges": 24,
+      "exact_dimension": 414,
+      "permanent_lower": 414
+    },
+    "9": {
+      "charges": 90,
+      "exact_charges": 90,
+      "exact_dimension": 47730,
+      "permanent_lower": 47730
+    },
+    "10": {
+      "charges": 144,
+      "exact_charges": 144,
+      "exact_dimension": 297894,
+      "permanent_lower": 297894
+    },
+    "11": {
+      "charges": 132,
+      "exact_charges": 132,
+      "exact_dimension": 166716,
+      "permanent_lower": 166716
+    }
+  },
+  "charges": [
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        0,
+        10
+      ],
+      "negative": 9,
+      "positive": 9,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        1,
+        9
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        2,
+        8
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        3,
+        7
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        4,
+        6
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        5,
+        5
+      ],
+      "negative": 206,
+      "positive": 212,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        6,
+        4
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        7,
+        3
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        8,
+        2
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        9,
+        1
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        10,
+        0
+      ],
+      "negative": 9,
+      "positive": 9,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        0,
+        9
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        1,
+        8
+      ],
+      "negative": 180,
+      "positive": 192,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        2,
+        7
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        3,
+        6
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        4,
+        5
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        5,
+        4
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        6,
+        3
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        7,
+        2
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        8,
+        1
+      ],
+      "negative": 180,
+      "positive": 192,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        9,
+        0
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        0,
+        8
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        1,
+        7
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        2,
+        6
+      ],
+      "negative": 1022,
+      "positive": 1049,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        4,
+        4
+      ],
+      "negative": 1840,
+      "positive": 1874,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        5,
+        3
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        6,
+        2
+      ],
+      "negative": 1022,
+      "positive": 1049,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        7,
+        1
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        8,
+        0
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        0,
+        7
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        1,
+        6
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        2,
+        5
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        3,
+        4
+      ],
+      "negative": 2290,
+      "positive": 2335,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        4,
+        3
+      ],
+      "negative": 2290,
+      "positive": 2335,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        5,
+        2
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        6,
+        1
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        7,
+        0
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        4,
+        0,
+        6
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        4,
+        1,
+        5
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        4,
+        2,
+        4
+      ],
+      "negative": 1840,
+      "positive": 1874,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        4,
+        3,
+        3
+      ],
+      "negative": 2290,
+      "positive": 2335,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        4,
+        4,
+        2
+      ],
+      "negative": 1840,
+      "positive": 1874,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        4,
+        5,
+        1
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        4,
+        6,
+        0
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        5,
+        0,
+        5
+      ],
+      "negative": 206,
+      "positive": 212,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        5,
+        1,
+        4
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        5,
+        2,
+        3
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        5,
+        3,
+        2
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        5,
+        4,
+        1
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        5,
+        5,
+        0
+      ],
+      "negative": 206,
+      "positive": 212,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        6,
+        0,
+        4
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        6,
+        1,
+        3
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        6,
+        2,
+        2
+      ],
+      "negative": 1022,
+      "positive": 1049,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        6,
+        3,
+        1
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        6,
+        4,
+        0
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        7,
+        0,
+        3
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        7,
+        1,
+        2
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        7,
+        2,
+        1
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        7,
+        3,
+        0
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        8,
+        0,
+        2
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        8,
+        1,
+        1
+      ],
+      "negative": 180,
+      "positive": 192,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        8,
+        2,
+        0
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        9,
+        0,
+        1
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        9,
+        1,
+        0
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        1,
+        10,
+        0,
+        0
+      ],
+      "negative": 9,
+      "positive": 9,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        0,
+        7
+      ],
+      "negative": 24,
+      "positive": 27,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        1,
+        6
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        2,
+        5
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        3,
+        4
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        4,
+        3
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        5,
+        2
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        6,
+        1
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        7,
+        0
+      ],
+      "negative": 24,
+      "positive": 27,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        1,
+        0,
+        6
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        1,
+        1,
+        5
+      ],
+      "negative": 438,
+      "positive": 476,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        1,
+        2,
+        4
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        1,
+        3,
+        3
+      ],
+      "negative": 1086,
+      "positive": 1150,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        1,
+        4,
+        2
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        1,
+        5,
+        1
+      ],
+      "negative": 438,
+      "positive": 476,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        1,
+        6,
+        0
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        2,
+        0,
+        5
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        2,
+        1,
+        4
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        2,
+        2,
+        3
+      ],
+      "negative": 1522,
+      "positive": 1621,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        2,
+        3,
+        2
+      ],
+      "negative": 1522,
+      "positive": 1621,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        2,
+        4,
+        1
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        2,
+        5,
+        0
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        3,
+        0,
+        4
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        3,
+        1,
+        3
+      ],
+      "negative": 1086,
+      "positive": 1150,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        3,
+        2,
+        2
+      ],
+      "negative": 1522,
+      "positive": 1621,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        3,
+        3,
+        1
+      ],
+      "negative": 1086,
+      "positive": 1150,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        3,
+        4,
+        0
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        4,
+        0,
+        3
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        4,
+        1,
+        2
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        4,
+        2,
+        1
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        4,
+        3,
+        0
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        5,
+        0,
+        2
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        5,
+        1,
+        1
+      ],
+      "negative": 438,
+      "positive": 476,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        5,
+        2,
+        0
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        6,
+        0,
+        1
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        6,
+        1,
+        0
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        3,
+        7,
+        0,
+        0
+      ],
+      "negative": 24,
+      "positive": 27,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        0,
+        0,
+        4
+      ],
+      "negative": 12,
+      "positive": 14,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        0,
+        1,
+        3
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        0,
+        2,
+        2
+      ],
+      "negative": 48,
+      "positive": 65,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        0,
+        3,
+        1
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        0,
+        4,
+        0
+      ],
+      "negative": 12,
+      "positive": 14,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        1,
+        0,
+        3
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        1,
+        1,
+        2
+      ],
+      "negative": 85,
+      "positive": 126,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        1,
+        2,
+        1
+      ],
+      "negative": 85,
+      "positive": 126,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        1,
+        3,
+        0
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        2,
+        0,
+        2
+      ],
+      "negative": 48,
+      "positive": 65,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        2,
+        1,
+        1
+      ],
+      "negative": 85,
+      "positive": 126,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        2,
+        2,
+        0
+      ],
+      "negative": 48,
+      "positive": 65,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        3,
+        0,
+        1
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        3,
+        1,
+        0
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        5,
+        4,
+        0,
+        0
+      ],
+      "negative": 12,
+      "positive": 14,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        7,
+        0,
+        0,
+        1
+      ],
+      "negative": 0,
+      "positive": 1,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        7,
+        0,
+        1,
+        0
+      ],
+      "negative": 0,
+      "positive": 1,
+      "exact": true
+    },
+    {
+      "weight": [
+        0,
+        7,
+        1,
+        0,
+        0
+      ],
+      "negative": 0,
+      "positive": 1,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        0,
+        10
+      ],
+      "negative": 9,
+      "positive": 9,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        1,
+        9
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        2,
+        8
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        3,
+        7
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        4,
+        6
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        5,
+        5
+      ],
+      "negative": 206,
+      "positive": 212,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        6,
+        4
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        7,
+        3
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        8,
+        2
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        9,
+        1
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        10,
+        0
+      ],
+      "negative": 9,
+      "positive": 9,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        0,
+        9
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        1,
+        8
+      ],
+      "negative": 180,
+      "positive": 192,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        2,
+        7
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        3,
+        6
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        4,
+        5
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        5,
+        4
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        6,
+        3
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        7,
+        2
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        8,
+        1
+      ],
+      "negative": 180,
+      "positive": 192,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        9,
+        0
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        0,
+        8
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        1,
+        7
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        2,
+        6
+      ],
+      "negative": 1022,
+      "positive": 1049,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        3,
+        5
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        4,
+        4
+      ],
+      "negative": 1840,
+      "positive": 1874,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        5,
+        3
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        6,
+        2
+      ],
+      "negative": 1022,
+      "positive": 1049,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        7,
+        1
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        8,
+        0
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        0,
+        7
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        1,
+        6
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        2,
+        5
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        3,
+        4
+      ],
+      "negative": 2290,
+      "positive": 2335,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        4,
+        3
+      ],
+      "negative": 2290,
+      "positive": 2335,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        5,
+        2
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        6,
+        1
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        7,
+        0
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        0,
+        6
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        1,
+        5
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        2,
+        4
+      ],
+      "negative": 1840,
+      "positive": 1874,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        3,
+        3
+      ],
+      "negative": 2290,
+      "positive": 2335,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        4,
+        2
+      ],
+      "negative": 1840,
+      "positive": 1874,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        5,
+        1
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        6,
+        0
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        5,
+        0,
+        5
+      ],
+      "negative": 206,
+      "positive": 212,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        5,
+        1,
+        4
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        5,
+        2,
+        3
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        5,
+        3,
+        2
+      ],
+      "negative": 1600,
+      "positive": 1630,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        5,
+        4,
+        1
+      ],
+      "negative": 889,
+      "positive": 907,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        5,
+        5,
+        0
+      ],
+      "negative": 206,
+      "positive": 212,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        6,
+        0,
+        4
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        6,
+        1,
+        3
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        6,
+        2,
+        2
+      ],
+      "negative": 1022,
+      "positive": 1049,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        6,
+        3,
+        1
+      ],
+      "negative": 709,
+      "positive": 727,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        6,
+        4,
+        0
+      ],
+      "negative": 190,
+      "positive": 195,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        7,
+        0,
+        3
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        7,
+        1,
+        2
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        7,
+        2,
+        1
+      ],
+      "negative": 432,
+      "positive": 449,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        7,
+        3,
+        0
+      ],
+      "negative": 145,
+      "positive": 151,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        8,
+        0,
+        2
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        8,
+        1,
+        1
+      ],
+      "negative": 180,
+      "positive": 192,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        8,
+        2,
+        0
+      ],
+      "negative": 88,
+      "positive": 93,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        9,
+        0,
+        1
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        9,
+        1,
+        0
+      ],
+      "negative": 37,
+      "positive": 42,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        0,
+        10,
+        0,
+        0
+      ],
+      "negative": 9,
+      "positive": 9,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        0,
+        7
+      ],
+      "negative": 69,
+      "positive": 73,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        1,
+        6
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        2,
+        5
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        3,
+        4
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        4,
+        3
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        5,
+        2
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        6,
+        1
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        7,
+        0
+      ],
+      "negative": 69,
+      "positive": 73,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        0,
+        6
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        1,
+        5
+      ],
+      "negative": 1286,
+      "positive": 1375,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        2,
+        4
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        3,
+        3
+      ],
+      "negative": 3189,
+      "positive": 3355,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        4,
+        2
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        5,
+        1
+      ],
+      "negative": 1286,
+      "positive": 1375,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        6,
+        0
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        2,
+        0,
+        5
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        2,
+        1,
+        4
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      "negative": 4495,
+      "positive": 4751,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      "negative": 4495,
+      "positive": 4751,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        2,
+        4,
+        1
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        2,
+        5,
+        0
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        3,
+        0,
+        4
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        3,
+        1,
+        3
+      ],
+      "negative": 3189,
+      "positive": 3355,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        3,
+        2,
+        2
+      ],
+      "negative": 4495,
+      "positive": 4751,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        3,
+        3,
+        1
+      ],
+      "negative": 3189,
+      "positive": 3355,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        4,
+        0,
+        3
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        4,
+        1,
+        2
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        4,
+        2,
+        1
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        4,
+        3,
+        0
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        5,
+        0,
+        2
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        5,
+        1,
+        1
+      ],
+      "negative": 1286,
+      "positive": 1375,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        5,
+        2,
+        0
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        6,
+        0,
+        1
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        6,
+        1,
+        0
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        2,
+        7,
+        0,
+        0
+      ],
+      "negative": 69,
+      "positive": 73,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        0,
+        0,
+        4
+      ],
+      "negative": 61,
+      "positive": 68,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        0,
+        1,
+        3
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        0,
+        2,
+        2
+      ],
+      "negative": 255,
+      "positive": 310,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        0,
+        3,
+        1
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        0,
+        4,
+        0
+      ],
+      "negative": 61,
+      "positive": 68,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        1,
+        0,
+        3
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        1,
+        1,
+        2
+      ],
+      "negative": 465,
+      "positive": 594,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        1,
+        2,
+        1
+      ],
+      "negative": 465,
+      "positive": 594,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        1,
+        3,
+        0
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        2,
+        0,
+        2
+      ],
+      "negative": 255,
+      "positive": 310,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        2,
+        1,
+        1
+      ],
+      "negative": 465,
+      "positive": 594,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        2,
+        2,
+        0
+      ],
+      "negative": 255,
+      "positive": 310,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        3,
+        0,
+        1
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        3,
+        1,
+        0
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        4,
+        4,
+        0,
+        0
+      ],
+      "negative": 61,
+      "positive": 68,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        6,
+        0,
+        0,
+        1
+      ],
+      "negative": 1,
+      "positive": 7,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        6,
+        0,
+        1,
+        0
+      ],
+      "negative": 1,
+      "positive": 7,
+      "exact": true
+    },
+    {
+      "weight": [
+        1,
+        6,
+        1,
+        0,
+        0
+      ],
+      "negative": 1,
+      "positive": 7,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        0,
+        7
+      ],
+      "negative": 69,
+      "positive": 73,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        1,
+        6
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        2,
+        5
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        3,
+        4
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        4,
+        3
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        5,
+        2
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        6,
+        1
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        7,
+        0
+      ],
+      "negative": 69,
+      "positive": 73,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        0,
+        6
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        1,
+        5
+      ],
+      "negative": 1286,
+      "positive": 1375,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        2,
+        4
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        3,
+        3
+      ],
+      "negative": 3189,
+      "positive": 3355,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        4,
+        2
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        5,
+        1
+      ],
+      "negative": 1286,
+      "positive": 1375,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        6,
+        0
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        0,
+        5
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        1,
+        4
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        2,
+        3
+      ],
+      "negative": 4495,
+      "positive": 4751,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        3,
+        2
+      ],
+      "negative": 4495,
+      "positive": 4751,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        4,
+        1
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        5,
+        0
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        3,
+        0,
+        4
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        3,
+        1,
+        3
+      ],
+      "negative": 3189,
+      "positive": 3355,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        3,
+        2,
+        2
+      ],
+      "negative": 4495,
+      "positive": 4751,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        3,
+        3,
+        1
+      ],
+      "negative": 3189,
+      "positive": 3355,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        3,
+        4,
+        0
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        0,
+        3
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        1,
+        2
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        2,
+        1
+      ],
+      "negative": 2584,
+      "positive": 2717,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        3,
+        0
+      ],
+      "negative": 931,
+      "positive": 973,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        5,
+        0,
+        2
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        5,
+        1,
+        1
+      ],
+      "negative": 1286,
+      "positive": 1375,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        5,
+        2,
+        0
+      ],
+      "negative": 656,
+      "positive": 695,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        6,
+        0,
+        1
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        6,
+        1,
+        0
+      ],
+      "negative": 301,
+      "positive": 326,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        1,
+        7,
+        0,
+        0
+      ],
+      "negative": 69,
+      "positive": 73,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        0,
+        0,
+        4
+      ],
+      "negative": 114,
+      "positive": 124,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        0,
+        1,
+        3
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        0,
+        2,
+        2
+      ],
+      "negative": 493,
+      "positive": 575,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        0,
+        3,
+        1
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        0,
+        4,
+        0
+      ],
+      "negative": 114,
+      "positive": 124,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        1,
+        0,
+        3
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        1,
+        1,
+        2
+      ],
+      "negative": 916,
+      "positive": 1112,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        1,
+        2,
+        1
+      ],
+      "negative": 916,
+      "positive": 1112,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        1,
+        3,
+        0
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        2,
+        0,
+        2
+      ],
+      "negative": 493,
+      "positive": 575,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        2,
+        1,
+        1
+      ],
+      "negative": 916,
+      "positive": 1112,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        2,
+        2,
+        0
+      ],
+      "negative": 493,
+      "positive": 575,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        3,
+        0,
+        1
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        3,
+        1,
+        0
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        3,
+        4,
+        0,
+        0
+      ],
+      "negative": 114,
+      "positive": 124,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        5,
+        0,
+        0,
+        1
+      ],
+      "negative": 5,
+      "positive": 19,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        5,
+        0,
+        1,
+        0
+      ],
+      "negative": 5,
+      "positive": 19,
+      "exact": true
+    },
+    {
+      "weight": [
+        2,
+        5,
+        1,
+        0,
+        0
+      ],
+      "negative": 5,
+      "positive": 19,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        0,
+        7
+      ],
+      "negative": 24,
+      "positive": 27,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        1,
+        6
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        2,
+        5
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        3,
+        4
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        4,
+        3
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        5,
+        2
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        6,
+        1
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        7,
+        0
+      ],
+      "negative": 24,
+      "positive": 27,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        0,
+        6
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        1,
+        5
+      ],
+      "negative": 438,
+      "positive": 476,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        2,
+        4
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        3,
+        3
+      ],
+      "negative": 1086,
+      "positive": 1150,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        4,
+        2
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        5,
+        1
+      ],
+      "negative": 438,
+      "positive": 476,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        6,
+        0
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        0,
+        5
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        1,
+        4
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        2,
+        3
+      ],
+      "negative": 1522,
+      "positive": 1621,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        3,
+        2
+      ],
+      "negative": 1522,
+      "positive": 1621,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        4,
+        1
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        5,
+        0
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        3,
+        0,
+        4
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        3,
+        1,
+        3
+      ],
+      "negative": 1086,
+      "positive": 1150,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        3,
+        2,
+        2
+      ],
+      "negative": 1522,
+      "positive": 1621,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        3,
+        3,
+        1
+      ],
+      "negative": 1086,
+      "positive": 1150,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        3,
+        4,
+        0
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        4,
+        0,
+        3
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        4,
+        1,
+        2
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        4,
+        2,
+        1
+      ],
+      "negative": 881,
+      "positive": 932,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        4,
+        3,
+        0
+      ],
+      "negative": 325,
+      "positive": 342,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        5,
+        0,
+        2
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        5,
+        1,
+        1
+      ],
+      "negative": 438,
+      "positive": 476,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        5,
+        2,
+        0
+      ],
+      "negative": 228,
+      "positive": 245,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        6,
+        0,
+        1
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        6,
+        1,
+        0
+      ],
+      "negative": 104,
+      "positive": 116,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        0,
+        7,
+        0,
+        0
+      ],
+      "negative": 24,
+      "positive": 27,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        0,
+        0,
+        4
+      ],
+      "negative": 114,
+      "positive": 124,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        0,
+        1,
+        3
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        0,
+        2,
+        2
+      ],
+      "negative": 493,
+      "positive": 575,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        0,
+        3,
+        1
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        0,
+        4,
+        0
+      ],
+      "negative": 114,
+      "positive": 124,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        1,
+        0,
+        3
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        1,
+        1,
+        2
+      ],
+      "negative": 916,
+      "positive": 1112,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        1,
+        2,
+        1
+      ],
+      "negative": 916,
+      "positive": 1112,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        1,
+        3,
+        0
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        2,
+        0,
+        2
+      ],
+      "negative": 493,
+      "positive": 575,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      "negative": 916,
+      "positive": 1112,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        2,
+        2,
+        0
+      ],
+      "negative": 493,
+      "positive": 575,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        3,
+        0,
+        1
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "negative": 364,
+      "positive": 405,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        2,
+        4,
+        0,
+        0
+      ],
+      "negative": 114,
+      "positive": 124,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        4,
+        0,
+        0,
+        1
+      ],
+      "negative": 8,
+      "positive": 28,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        4,
+        0,
+        1,
+        0
+      ],
+      "negative": 8,
+      "positive": 28,
+      "exact": true
+    },
+    {
+      "weight": [
+        3,
+        4,
+        1,
+        0,
+        0
+      ],
+      "negative": 8,
+      "positive": 28,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        0,
+        0,
+        4
+      ],
+      "negative": 61,
+      "positive": 68,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        0,
+        1,
+        3
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        0,
+        2,
+        2
+      ],
+      "negative": 255,
+      "positive": 310,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        0,
+        3,
+        1
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        0,
+        4,
+        0
+      ],
+      "negative": 61,
+      "positive": 68,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        1,
+        0,
+        3
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        1,
+        1,
+        2
+      ],
+      "negative": 465,
+      "positive": 594,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        1,
+        2,
+        1
+      ],
+      "negative": 465,
+      "positive": 594,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        1,
+        3,
+        0
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        2,
+        0,
+        2
+      ],
+      "negative": 255,
+      "positive": 310,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        2,
+        1,
+        1
+      ],
+      "negative": 465,
+      "positive": 594,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        2,
+        2,
+        0
+      ],
+      "negative": 255,
+      "positive": 310,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        3,
+        0,
+        1
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        3,
+        1,
+        0
+      ],
+      "negative": 190,
+      "positive": 218,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        1,
+        4,
+        0,
+        0
+      ],
+      "negative": 61,
+      "positive": 68,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        3,
+        0,
+        0,
+        1
+      ],
+      "negative": 8,
+      "positive": 28,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        3,
+        0,
+        1,
+        0
+      ],
+      "negative": 8,
+      "positive": 28,
+      "exact": true
+    },
+    {
+      "weight": [
+        4,
+        3,
+        1,
+        0,
+        0
+      ],
+      "negative": 8,
+      "positive": 28,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        0,
+        0,
+        4
+      ],
+      "negative": 12,
+      "positive": 14,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        0,
+        1,
+        3
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        0,
+        2,
+        2
+      ],
+      "negative": 48,
+      "positive": 65,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        0,
+        3,
+        1
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        0,
+        4,
+        0
+      ],
+      "negative": 12,
+      "positive": 14,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        1,
+        0,
+        3
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        1,
+        1,
+        2
+      ],
+      "negative": 85,
+      "positive": 126,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        1,
+        2,
+        1
+      ],
+      "negative": 85,
+      "positive": 126,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        1,
+        3,
+        0
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        2,
+        0,
+        2
+      ],
+      "negative": 48,
+      "positive": 65,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        2,
+        1,
+        1
+      ],
+      "negative": 85,
+      "positive": 126,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        2,
+        2,
+        0
+      ],
+      "negative": 48,
+      "positive": 65,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        3,
+        0,
+        1
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        3,
+        1,
+        0
+      ],
+      "negative": 37,
+      "positive": 45,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        0,
+        4,
+        0,
+        0
+      ],
+      "negative": 12,
+      "positive": 14,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        2,
+        0,
+        0,
+        1
+      ],
+      "negative": 5,
+      "positive": 19,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        2,
+        0,
+        1,
+        0
+      ],
+      "negative": 5,
+      "positive": 19,
+      "exact": true
+    },
+    {
+      "weight": [
+        5,
+        2,
+        1,
+        0,
+        0
+      ],
+      "negative": 5,
+      "positive": 19,
+      "exact": true
+    },
+    {
+      "weight": [
+        6,
+        1,
+        0,
+        0,
+        1
+      ],
+      "negative": 1,
+      "positive": 7,
+      "exact": true
+    },
+    {
+      "weight": [
+        6,
+        1,
+        0,
+        1,
+        0
+      ],
+      "negative": 1,
+      "positive": 7,
+      "exact": true
+    },
+    {
+      "weight": [
+        6,
+        1,
+        1,
+        0,
+        0
+      ],
+      "negative": 1,
+      "positive": 7,
+      "exact": true
+    },
+    {
+      "weight": [
+        7,
+        0,
+        0,
+        0,
+        1
+      ],
+      "negative": 0,
+      "positive": 1,
+      "exact": true
+    },
+    {
+      "weight": [
+        7,
+        0,
+        0,
+        1,
+        0
+      ],
+      "negative": 0,
+      "positive": 1,
+      "exact": true
+    },
+    {
+      "weight": [
+        7,
+        0,
+        1,
+        0,
+        0
+      ],
+      "negative": 0,
+      "positive": 1,
+      "exact": true
+    }
+  ],
+  "permanent_lower": 512754,
+  "exact_charges": 390,
+  "exact_dimension": 512754,
+  "cumulative_through_23_lower": 1196336,
+  "degree_eleven_by_level": {
+    "22": {
+      "charges": 78,
+      "exact_charges": 78,
+      "prior": 25923,
+      "detected": 25923
+    },
+    "23": {
+      "charges": 132,
+      "exact_charges": 132,
+      "prior": 131310,
+      "detected": 160638
+    },
+    "24": {
+      "charges": 165,
+      "exact_charges": 90,
+      "prior": 271515,
+      "detected": 426967
+    },
+    "25": {
+      "charges": 180,
+      "exact_charges": 36,
+      "prior": 300366,
+      "detected": 617190
+    },
+    "26": {
+      "charges": 180,
+      "exact_charges": 15,
+      "prior": 201645,
+      "detected": 520077
+    },
+    "27": {
+      "charges": 168,
+      "exact_charges": 6,
+      "prior": 96478,
+      "detected": 261338
+    },
+    "28": {
+      "charges": 147,
+      "exact_charges": 6,
+      "prior": 42345,
+      "detected": 82773
+    }
+  },
+  "previous_full_window_lower": 6992392,
+  "full_window_permanent_lower": 8023794
+}

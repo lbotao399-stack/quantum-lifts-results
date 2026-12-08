@@ -1,0 +1,579 @@
+{
+  "finite_threshold": {
+    "colours": 3,
+    "power": 3,
+    "primitive": [
+      [
+        [
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              0,
+              2,
+              []
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ]
+        ],
+        "4/3"
+      ],
+      [
+        [
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              0,
+              2,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ]
+        ],
+        "-6"
+      ],
+      [
+        [
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ],
+          [
+            [
+              0,
+              2,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ]
+        ],
+        "-4"
+      ],
+      [
+        [
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ],
+          [
+            [
+              0,
+              2,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ]
+        ],
+        "2"
+      ]
+    ],
+    "stable_residual": [
+      [
+        [
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              0,
+              1,
+              []
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ]
+        ],
+        "-4/3"
+      ],
+      [
+        [
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ]
+        ],
+        "6"
+      ],
+      [
+        [
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ]
+        ],
+        "2"
+      ],
+      [
+        [
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ]
+        ],
+        "-4"
+      ],
+      [
+        [
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ]
+        ],
+        "1"
+      ]
+    ],
+    "residual_vanishes_at_three": true,
+    "residual_vanishes_at_four": false
+  },
+  "six_colour_freedom": {
+    "order_of_insertion": 2,
+    "leading": [
+      [
+        [
+          [
+            [
+              0,
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              0,
+              0,
+              [
+                0,
+                2
+              ]
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              [
+                0
+              ]
+            ],
+            [
+              0,
+              0,
+              [
+                1
+              ]
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              [
+                1
+              ]
+            ],
+            [
+              0,
+              0,
+              [
+                1
+              ]
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              [
+                2
+              ]
+            ],
+            [
+              0,
+              0,
+              [
+                2
+              ]
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              []
+            ],
+            [
+              1,
+              0,
+              []
+            ]
+          ]
+        ],
+        "-1"
+      ]
+    ],
+    "trace_monomials_by_order": [
+      1,
+      6,
+      0,
+      0
+    ],
+    "independent_residuals": [
+      {
+        "colours": 6,
+        "weight": [
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "order": 0,
+        "maximum_order": 3,
+        "Q0": {
+          "source_terms": 1,
+          "literal_contributions": 0,
+          "collected_terms": 0,
+          "higher_fan_maximum_flavour_slots": {
+            "2": 4,
+            "3": 5
+          },
+          "polynomial_sha256": "d9ac69b164a23f2ae232fa1aaf2af024bcdc5b3df801c2a29cfdd90c77e010b4"
+        },
+        "cancelled_trace_coordinates": 0
+      },
+      {
+        "colours": 6,
+        "weight": [
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "order": 1,
+        "maximum_order": 3,
+        "Q0": {
+          "source_terms": 6,
+          "literal_contributions": 12,
+          "collected_terms": 9,
+          "higher_fan_maximum_flavour_slots": {
+            "2": 3
+          },
+          "polynomial_sha256": "a56fce2db45c2a930208d5efeb81db3bee8f2d7dc59309a2f7509d1b429887d2"
+        },
+        "Q1": {
+          "source_terms": 1,
+          "literal_contributions": 9,
+          "collected_terms": 9,
+          "higher_fan_maximum_flavour_slots": {
+            "2": 4,
+            "3": 5
+          },
+          "polynomial_sha256": "d9ac69b164a23f2ae232fa1aaf2af024bcdc5b3df801c2a29cfdd90c77e010b4"
+        },
+        "cancelled_trace_coordinates": 9
+      },
+      {
+        "colours": 6,
+        "weight": [
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "order": 2,
+        "maximum_order": 3,
+        "Q0": {
+          "source_terms": 0,
+          "literal_contributions": 0,
+          "collected_terms": 0,
+          "higher_fan_maximum_flavour_slots": {},
+          "polynomial_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "Q1": {
+          "source_terms": 6,
+          "literal_contributions": 0,
+          "collected_terms": 0,
+          "higher_fan_maximum_flavour_slots": {
+            "2": 3
+          },
+          "polynomial_sha256": "a56fce2db45c2a930208d5efeb81db3bee8f2d7dc59309a2f7509d1b429887d2"
+        },
+        "cancelled_trace_coordinates": 0
+      },
+      {
+        "colours": 6,
+        "weight": [
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "order": 3,
+        "maximum_order": 3,
+        "Q0": {
+          "source_terms": 0,
+          "literal_contributions": 0,
+          "collected_terms": 0,
+          "higher_fan_maximum_flavour_slots": {},
+          "polynomial_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "Q1": {
+          "source_terms": 0,
+          "literal_contributions": 0,
+          "collected_terms": 0,
+          "higher_fan_maximum_flavour_slots": {},
+          "polynomial_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "cancelled_trace_coordinates": 0
+      },
+      {
+        "colours": 6,
+        "weight": [
+          2,
+          2,
+          3,
+          3,
+          3
+        ],
+        "order": 4,
+        "maximum_order": 3,
+        "Q1": {
+          "source_terms": 0,
+          "literal_contributions": 0,
+          "collected_terms": 0,
+          "higher_fan_maximum_flavour_slots": {},
+          "polynomial_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "cancelled_trace_coordinates": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "physical-product-mixing-registration-v1",
+  "date": "2026-12-05",
+  "repository_base": "e780f3ec3c6c0e138f02eac5aaf068c4adb1e885",
+  "task": "Exhibit and independently verify a specific protected physical mixing direction in each SO7/8/9 glueball product target, to decide whether the adopted leading Ward comparison fixes the all-order product dictionary.",
+  "formula": "S^(p-2) det(Tr(gamma^I gamma^J)) with I,J=1,2,3, unchanged defining trace.",
+  "targets": [
+    {
+      "N": 7,
+      "p": 4
+    },
+    {
+      "N": 8,
+      "p": 5
+    },
+    {
+      "N": 9,
+      "p": 5
+    },
+    {
+      "N": 9,
+      "p": 6
+    }
+  ],
+  "predictions": {
+    "Cartan_coefficient": "(-2)^(p+1)*(p-2)!",
+    "scalar_Gram_free_norm": "144*binomial(dim_g,3)",
+    "whole_free_norm": "144*binomial(dim_g,3)*factorial(p-2)^2*binomial(dim_g,p-2)",
+    "flavour_raising_images": 0,
+    "dotted_spin_raising_image": 0,
+    "free_cross_pairing_with_S_power": 0
+  },
+  "verification": [
+    "Complete six-term determinant expansion and exact flavour raising images.",
+    "Cartan scalar polynomial and Grassmann polynomial expansion.",
+    "Every one of 36*8=288 scalar Wick contraction graphs.",
+    "Independent squared determinant polynomial monomial norm and Cauchy-Binet proof.",
+    "All signed pairs of fermion Wick permutations for p-2=2,3,4."
+  ],
+  "scope": "A new exact mixing-direction and free-form calculation. Not a new unknown fortuitous class, full physical product table, physical comparison theorem, or scoring claim.",
+  "resource_bounds": {
+    "cpu_seconds": 300,
+    "wall_seconds": 600,
+    "memory_bytes": 536870912,
+    "workers": 1
+  },
+  "manuscript": {
+    "repository": "lbotao399-stack/All-loop-holomorphic-kernels",
+    "commit": "dce551d92bb68944579064e256fbc07a797deca6",
+    "path": "main.tex",
+    "git_blob": "ffa0f071313c32d7dd05d53165c4a2b81ee61b29",
+    "labels": [
+      "product-uniqueness-ch9-p01",
+      "eq-product-finite-redefinition",
+      "prop-twist-cohomology-quantum",
+      "eq-2-63",
+      "local-ch8-finite-product-bound"
+    ]
+  },
+  "pins": {
+    "algorithms/glueball_products_20261204/PROOF_PROPOSAL.md": "c6677f8d9781cf9f248a59d9a9b384bed452388be915832e35a0d7f87b5180d4",
+    "algorithms/glueball_independent_completion_20261204/PHYSICAL_BRIDGE_AUDIT.md": "99fa4867c23e62afd20cf855c27e78cb2b8b453ea67aff7ba8cba086e9de4e93",
+    "algorithms/physical_block_20261124/f03/README.md": "8ea583fa15b63670dbc536192d292ee6c736da1b89a418a5a5eaaf817ecd18d2",
+    "algorithms/physical_block_20261124/README.md": "affd6d10cd1a616bdabd05df6d9ae4f9cfabafc821237377b3adac67db7a7618",
+    "algorithms/quantum_completion_freedom_20261204/J24_REVIEW.md": "63d0f2d09383e1b731ebb70392c62a9652343b55fae79249daf653002c8ef540",
+    "research-roadmap/unified/source-tests.json": "de8e218b594962a11060e4aa543a55b1d908ceb48165859a01c7df93c1afcb38"
+  },
+  "score_change": 0
+}

@@ -1,0 +1,105 @@
+[
+  {
+    "name": "formal",
+    "exit_code": 0,
+    "elapsed_ns": 14820516480,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/scratch/c0d48564d12b/quantum-lifts-results/algorithms/primitive_search_continuation_20261204/build_formal.py",
+      "--weight",
+      "3",
+      "3",
+      "5",
+      "0",
+      "0",
+      "--rank",
+      "3",
+      "--lengths",
+      "8",
+      "9",
+      "10",
+      "--output",
+      "/workspace/scratch/c0d48564d12b/runlogs/sp3-direct-complete/formal"
+    ]
+  },
+  {
+    "name": "formal-ranks",
+    "exit_code": 0,
+    "elapsed_ns": 7875123151,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/scratch/c0d48564d12b/quantum-lifts-results/algorithms/primitive_search_continuation_20261204/formal_ranks.py",
+      "--lengths",
+      "8",
+      "9",
+      "--work",
+      "/workspace/scratch/c0d48564d12b/runlogs/sp3-direct-complete/formal"
+    ]
+  },
+  {
+    "name": "identities-8",
+    "exit_code": 0,
+    "elapsed_ns": 13483804785,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/scratch/c0d48564d12b/quantum-lifts-results/algorithms/symplectic_relations_20261204/generate_blocks.py",
+      "--length",
+      "8",
+      "--out",
+      "/workspace/scratch/c0d48564d12b/runlogs/sp3-direct-complete/identities-8.json.gz"
+    ]
+  },
+  {
+    "name": "identities-9",
+    "exit_code": 0,
+    "elapsed_ns": 67275533232,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/scratch/c0d48564d12b/quantum-lifts-results/algorithms/symplectic_relations_20261204/generate_blocks.py",
+      "--length",
+      "9",
+      "--out",
+      "/workspace/scratch/c0d48564d12b/runlogs/sp3-direct-complete/identities-9.json.gz"
+    ]
+  },
+  {
+    "name": "identities-10",
+    "exit_code": 0,
+    "elapsed_ns": 29815063039,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/scratch/c0d48564d12b/quantum-lifts-results/algorithms/symplectic_relations_20261204/generate_blocks.py",
+      "--length",
+      "10",
+      "--out",
+      "/workspace/scratch/c0d48564d12b/runlogs/sp3-direct-complete/identities-10.json.gz"
+    ]
+  },
+  {
+    "name": "complete-quotient",
+    "exit_code": 0,
+    "elapsed_ns": 104624564960,
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-B",
+      "/workspace/scratch/c0d48564d12b/quantum-lifts-results/algorithms/primitive_search_continuation_20261204/identity_quotient.py",
+      "--work",
+      "/workspace/scratch/c0d48564d12b/runlogs/sp3-direct-complete/formal",
+      "--centre",
+      "9",
+      "--rank",
+      "3",
+      "--middle-pfaffian",
+      "/workspace/scratch/c0d48564d12b/runlogs/sp3-direct-complete/identities-9.json.gz",
+      "--target-pfaffian",
+      "/workspace/scratch/c0d48564d12b/runlogs/sp3-direct-complete/identities-10.json.gz",
+      "--output",
+      "/workspace/scratch/c0d48564d12b/runlogs/sp3-direct-complete/quotient"
+    ]
+  }
+]

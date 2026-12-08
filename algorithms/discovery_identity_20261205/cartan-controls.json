@@ -1,0 +1,53 @@
+{
+  "counts": {
+    "Cartan_boundaries_exactly_zero": 5827,
+    "literal_diagonal_checks": 11654,
+    "multitrace_inputs": 625,
+    "single_trace_inputs": 5202,
+    "symbolic_nonzero": 786
+  },
+  "literal_evaluation_sha256": "8c4111d8c983646ac1067b8d64505f1993be14063775880c9417c69d4cb0dc8e",
+  "passed": true,
+  "registration_sha256": "55b8a1968043493975f0b0f4b497abbc1414061f2e3238d8f22614f755f9f3f2",
+  "resources": {
+    "CPU_ns": 825217451,
+    "peak_RSS_bytes": 17301504,
+    "wall_ns": 825893371
+  },
+  "scope": "Exact normal-form implementation controls only. No finite-rank injectivity or new cohomology/quantum result is inferred.",
+  "score_claim": 0,
+  "source_files": [
+    {
+      "path": "algorithms/discovery_identity_20261205/CARTAN_CONTROL_REGISTER.json",
+      "sha256": "55b8a1968043493975f0b0f4b497abbc1414061f2e3238d8f22614f755f9f3f2"
+    },
+    {
+      "path": "algorithms/discovery_identity_20261205/universal_cartan.py",
+      "sha256": "03fba2b5054a010a4e7a5bc07326eeaf49f967b12deddd3e14dbe1abe4ffd156"
+    },
+    {
+      "path": "algorithms/discovery_identity_20261205/verify_universal_cartan.py",
+      "sha256": "ef05501cf5a21827d1fc3abda2fbc42a7c87d1c9797bd0ce0f033d97134cb595"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+      "sha256": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py",
+      "sha256": "779c524c1283715feb6fe03d50fa8b23d596f04d134d791daa8394524d2a5dc8"
+    },
+    {
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_environment.py",
+      "sha256": "89d4fca7f8f82a073b0cf7ea53d8f5c1aed308eaf3bad8a1fdd3570809165c09"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "gate": "L-B09",
+  "starting_evidence": "e25999b7d64585d48696d4710bf41a9425d5aa71",
+  "group": "SU(N), N >= 2",
+  "ordinary_dotted_highest_weight": [6, 6, 0, 0, 0],
+  "taylor_diagram": [6, 6],
+  "length": 9,
+  "conjugation_parity": -1,
+  "question": "Determine the primitive classical quotient in this diagram at every colour rank. Distinguish a specialised trace which becomes exact from one which becomes a product or a translation.",
+  "discovery_data": "Four colours have at least one primitive class and stable negative cohomology is zero. The lower-rank result for a different seven-letter diagram is not a validation case.",
+  "held_out_predictions": [
+    {"colours": 5, "negative_middle_cohomology": 0},
+    {"colours": 6, "negative_middle_cohomology": 0},
+    {"colours": 7, "negative_middle_cohomology": 0}
+  ],
+  "validation": "For each held-out rank compute both adjacent maps on a complete or provably sufficient trace frame. Use characteristic-zero rank bounds with independently replayable determinant witnesses. Record contrary outcomes. Prove the stable tail and decide the exceptional low ranks, with all products and translations included where cohomology is positive. At two colours use innerness of conjugation."
+}

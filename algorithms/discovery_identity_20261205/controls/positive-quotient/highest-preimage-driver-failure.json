@@ -1,0 +1,12 @@
+{
+  "status": "failed-control-driver",
+  "date": "2026-12-05",
+  "producer_changed": false,
+  "observed_stages": {"generic_projector_controls": 12, "positive_projected_primitive_terms": 4656, "producer_full_Q0_equality": true},
+  "error": "The inline independent-review driver mistakenly passed a single trace-word tuple to sp3_verify.q_literal, whose documented input is a complete polynomial dictionary. AttributeError: tuple object has no attribute items.",
+  "independent_acceptance_completed": false,
+  "CPU_ns": null,
+  "wall_ns": null,
+  "resource_note": "This inline driver did not save its exception timing. No timing from this failed attempt is used as a benchmark.",
+  "repair": "The persisted highest_preimage_controls.py calls q_literal(projected) and raising_literal(projected,operator) on the complete polynomial. The frozen producer and scientific expectation are unchanged."
+}

@@ -1,0 +1,352 @@
+{
+  "code_sha256": "72f72d88672e2a4eed5bd2235d6aed3a1626bea012d9f5dc0cc493300d4b3e2f",
+  "parent_cpu_ns": 182111029,
+  "passed": true,
+  "peak_parent_rss_kib": 71168,
+  "records": [
+    {
+      "explicit_literal_cancellation": [
+        {
+          "full_literal_Q0_is_zero": true,
+          "parts": [
+            {
+              "partial_Q0_literal_terms": 4,
+              "partial_Q0_nonzero": true,
+              "source_coefficients": [
+                [
+                  61,
+                  1
+                ],
+                [
+                  62,
+                  -1
+                ]
+              ],
+              "source_degree": 3
+            },
+            {
+              "partial_Q0_literal_terms": 4,
+              "partial_Q0_nonzero": true,
+              "source_coefficients": [
+                [
+                  187,
+                  -1
+                ]
+              ],
+              "source_degree": 5
+            }
+          ]
+        }
+      ],
+      "finite_degree_image_ranks_equal_stable_ranks": true,
+      "finite_specialization_injective_on_complete_stable_image": true,
+      "finite_two_degree_intersection_dimension": 24,
+      "group": "Sp",
+      "input_sha256": {
+        "finite_certificate.json": "63caafa234b7dbdb26100b9b7d43e06520f412bbf02b4363a635938ee0bfcc97",
+        "formal_complex.json.gz": "7c26082129f4ce3a9bb577d81d58d75a124784b2935ed943d62b3ff5c5b75634",
+        "receipt.json": "7984e90474941c1b72dfb6e8e180ebad93125e504a4e74939ce741b132f6d3ef",
+        "stable_image_rank.json": "4e7339e12d02632bb06fee3ddfe9c7f8109645790adc6dce79d16a7690c39936"
+      },
+      "joint_image_rank_over_Q": 59,
+      "new_fortuitous_or_primitive_claim": null,
+      "proof": "Independent exact rational row reductions find bases for each degree image. Exact rank of their joint image gives the full relation-space dimension. The displayed integer combination has zero complete literal Q0 but at least two nonzero degree contributions. A finite-image minor saturating the full rational stable-image rank proves specialization injective on that image, so all stated finite degree/intersection ranks agree.",
+      "rank": 3,
+      "rank_implementation": "FLINT exact fmpq row reductions and fmpz ranks/nullspace; sparse GMP constructor not used",
+      "relations_between_independent_degree_images": 24,
+      "separate_image_rank_sum": 83,
+      "source_degree_blocks": [
+        {
+          "image_rank_over_Q": 59,
+          "independent_source_rows": [
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            11,
+            14,
+            21,
+            24,
+            28,
+            30,
+            31,
+            32,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            46,
+            48,
+            55,
+            59,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            69,
+            70,
+            73,
+            78,
+            79,
+            80,
+            81,
+            82,
+            86,
+            87,
+            88,
+            91,
+            92,
+            95,
+            97,
+            99,
+            110,
+            111,
+            112,
+            115,
+            139,
+            141,
+            143,
+            151,
+            154,
+            156,
+            171
+          ],
+          "outgoing_degrees": [
+            4
+          ],
+          "source_degree": 3,
+          "source_dimension": 187
+        },
+        {
+          "image_rank_over_Q": 24,
+          "independent_source_rows": [
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            198,
+            199,
+            200,
+            201,
+            202,
+            203,
+            204,
+            205,
+            206,
+            207,
+            208,
+            209,
+            210
+          ],
+          "outgoing_degrees": [
+            4
+          ],
+          "source_degree": 5,
+          "source_dimension": 24
+        }
+      ],
+      "source_length": 7,
+      "task": "sp3-w2-2-3-1-0-y7",
+      "two_degree_intersection_dimension": 24,
+      "weight": [
+        2,
+        2,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "explicit_literal_cancellation": [
+        {
+          "full_literal_Q0_is_zero": true,
+          "parts": [
+            {
+              "partial_Q0_literal_terms": 2,
+              "partial_Q0_nonzero": true,
+              "source_coefficients": [
+                [
+                  14,
+                  1
+                ]
+              ],
+              "source_degree": 3
+            },
+            {
+              "partial_Q0_literal_terms": 2,
+              "partial_Q0_nonzero": true,
+              "source_coefficients": [
+                [
+                  129,
+                  -3
+                ]
+              ],
+              "source_degree": 5
+            }
+          ]
+        }
+      ],
+      "finite_degree_image_ranks_equal_stable_ranks": true,
+      "finite_specialization_injective_on_complete_stable_image": true,
+      "finite_two_degree_intersection_dimension": 34,
+      "group": "Sp",
+      "input_sha256": {
+        "finite_certificate.json": "b59073d43e256a96f0e4ca812dd0a143399acd31b4fcc0ddde6cda5c182ac7f1",
+        "formal_complex.json.gz": "352d2ea6a62b3c2a6a3a80686b9445e5be1a7459d5f15d587a53d854f2f06c58",
+        "receipt.json": "c59199e8d31de276a092f1dbc32a8d0115262ec00d9e0c642280f3b9d601041d",
+        "stable_image_rank.json": "414b9b56114c42fb2f7e4d869fda45ad91497a30fd0c7795ec168e0881bf901d"
+      },
+      "joint_image_rank_over_Q": 61,
+      "new_fortuitous_or_primitive_claim": null,
+      "proof": "Independent exact rational row reductions find bases for each degree image. Exact rank of their joint image gives the full relation-space dimension. The displayed integer combination has zero complete literal Q0 but at least two nonzero degree contributions. A finite-image minor saturating the full rational stable-image rank proves specialization injective on that image, so all stated finite degree/intersection ranks agree.",
+      "rank": 3,
+      "rank_implementation": "FLINT exact fmpq row reductions and fmpz ranks/nullspace; sparse GMP constructor not used",
+      "relations_between_independent_degree_images": 34,
+      "separate_image_rank_sum": 95,
+      "source_degree_blocks": [
+        {
+          "image_rank_over_Q": 59,
+          "independent_source_rows": [
+            0,
+            1,
+            2,
+            3,
+            5,
+            6,
+            8,
+            11,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            21,
+            22,
+            23,
+            24,
+            25,
+            29,
+            36,
+            38,
+            39,
+            40,
+            41,
+            43,
+            44,
+            47,
+            50,
+            51,
+            52,
+            53,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            64,
+            66,
+            67,
+            72,
+            73,
+            76,
+            78,
+            79,
+            80,
+            85,
+            87,
+            95,
+            97,
+            103,
+            105,
+            106,
+            110,
+            116,
+            118
+          ],
+          "outgoing_degrees": [
+            4
+          ],
+          "source_degree": 3,
+          "source_dimension": 128
+        },
+        {
+          "image_rank_over_Q": 36,
+          "independent_source_rows": [
+            128,
+            129,
+            130,
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            138,
+            139,
+            140,
+            142,
+            143,
+            144,
+            145,
+            146,
+            147,
+            148,
+            149,
+            150,
+            151,
+            152,
+            153,
+            154,
+            155,
+            156,
+            157,
+            158,
+            159,
+            160,
+            161,
+            162,
+            163,
+            164,
+            165
+          ],
+          "outgoing_degrees": [
+            4
+          ],
+          "source_degree": 5,
+          "source_dimension": 38
+        }
+      ],
+      "source_length": 7,
+      "task": "sp3-w2-2-2-2-0-y7",
+      "two_degree_intersection_dimension": 34,
+      "weight": [
+        2,
+        2,
+        2,
+        2,
+        0
+      ]
+    }
+  ],
+  "schema": "complete-native-degree-coupling-audit-v1",
+  "wall_ns": 182490048
+}

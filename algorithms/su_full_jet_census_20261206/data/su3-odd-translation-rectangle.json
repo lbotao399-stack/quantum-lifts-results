@@ -1,0 +1,859 @@
+{
+  "colours": 3,
+  "length": 7,
+  "input_sha256": {
+    "su3-pure-dotted-primitive.json": "9d3ac1f69bd434c4aff34db85f94cfb44fe241de75e8a9cec251129b65a9b40f",
+    "su3-pure-dotted-primitive-review.json": "26725c4657974d3cc9e2fd1bcfcdf503e2b5ec1b014e891db08777db4f4ff0c8",
+    "su3-dressing-characters.json": "c260e84dae0bed7b2e2789ccc542c663cc4fb47c60a7438c50005cacca84f21a",
+    "su3-dressing-characters-review.json": "5822b96624661605f6b1f571a4ae2cb076674dcab12bb5b536b8e75dfc0ef97c",
+    "su3-degree11-complete.json": "40e551d2b3988daa041f63c071a52fa5b79cd04205a205333020f4c2884a5733",
+    "su3-degree11-all-rotations.json": "325dedaf1b5480733ae3fa6c08aa92a5d626ec69ad2d3aa086e7f13c4a2737a1",
+    "su3-level25-complete.json": "e1146a50e3737c528c7929d69bc42737530e3895511c0910a57936194adf4032",
+    "su-translation-ward.json": "4bae6b52f249a281082628e1f10005c951d881100fc44217b4593f1a9ef974ef",
+    "su3-level26-translations.json": "30bf2804e2de9ae9a9293d2da2dfcee076cf7533c4322754f0f9e1bf07e90a4a",
+    "reverse-ward-nine.json": "9e27d5435511762419ababb1663a20518ea8a7c9325c93f3ab11852e46fbd032",
+    "reverse-ward-nine-native.json": "3c0073c913177b63ac8f0a89a0b91e1b27733738e79efeb816309d83856f8db3",
+    "su3-pure-six-six-through-seven-review.json": "cdba9f56d19a7e3910d5ba1c2d00782215f61a08b7f6b4e87a6da627db0f09bc",
+    "su3-pure-six-six-through-seven.zip": "d97cf3debf86171ad506703ae09901a9d8025efc4cd88d1ac58fbe18ba0b3a54"
+  },
+  "native_checks": {
+    "invariant_differential_and_conjugation": 2289,
+    "letter_anticommutators": 981,
+    "exterior_anticommutators": 981,
+    "exterior_dotted_commutators": 654
+  },
+  "cartan_theorem_sha256": "b107a66d00c105379771911fab6f8dea82a04398b2898ee5eadecebff4b08ecd",
+  "first_order_target": {
+    "length": 7,
+    "cochains": 819,
+    "incoming": 407,
+    "outgoing": 412,
+    "joint": 412,
+    "kernel_upper": 0
+  },
+  "pure": {
+    "terms": 6,
+    "sha256": "76b75f997b459a003b8a42ffa202acf7c9a371b9be0e74163566e6008825ffa8",
+    "monomial": [
+      [
+        [
+          0,
+          1,
+          []
+        ],
+        0
+      ],
+      [
+        [
+          0,
+          1,
+          []
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          2,
+          []
+        ],
+        0
+      ],
+      [
+        [
+          1,
+          0,
+          []
+        ],
+        0
+      ],
+      [
+        [
+          1,
+          0,
+          []
+        ],
+        1
+      ],
+      [
+        [
+          1,
+          1,
+          []
+        ],
+        0
+      ],
+      [
+        [
+          2,
+          0,
+          []
+        ],
+        1
+      ]
+    ],
+    "coefficient": "24/5"
+  },
+  "reverse_shear_terms": [
+    24,
+    86,
+    278,
+    726,
+    1840,
+    3108
+  ],
+  "balanced": {
+    "terms": 3108,
+    "sha256": "9596553bfa8a694e788026af09c4fe403cfd5e59d5692460f8b67a4c06730a17",
+    "monomial": [
+      [
+        [
+          0,
+          0,
+          [
+            0
+          ]
+        ],
+        0
+      ],
+      [
+        [
+          0,
+          0,
+          [
+            0
+          ]
+        ],
+        0
+      ],
+      [
+        [
+          0,
+          0,
+          [
+            1
+          ]
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          0,
+          [
+            1
+          ]
+        ],
+        1
+      ],
+      [
+        [
+          0,
+          1,
+          [
+            2
+          ]
+        ],
+        0
+      ],
+      [
+        [
+          0,
+          1,
+          [
+            2
+          ]
+        ],
+        0
+      ],
+      [
+        [
+          2,
+          0,
+          []
+        ],
+        1
+      ]
+    ],
+    "coefficient": "24/5"
+  },
+  "inverse_shear_coefficient": "7200",
+  "balanced_anticommutators": [
+    [
+      0,
+      0,
+      3108
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      2,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      3108
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      2,
+      2,
+      3108
+    ]
+  ],
+  "descendants": [
+    {
+      "flavours": [
+        0
+      ],
+      "terms": 12520,
+      "sha256": "bcca286f8f2469cd16d5dbf48ba20b45eb04f4b7963baf6fc2a40b020eebd95c",
+      "monomial": [
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            [
+              0
+            ]
+          ],
+          1
+        ]
+      ],
+      "coefficient": "24/5"
+    },
+    {
+      "flavours": [
+        1
+      ],
+      "terms": 12520,
+      "sha256": "a353c498bbb1f0b7f8ac8a73ac76a843d63eafadfe601f0a51898ac044802862",
+      "monomial": [
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ]
+      ],
+      "coefficient": "24/5"
+    },
+    {
+      "flavours": [
+        2
+      ],
+      "terms": 12520,
+      "sha256": "0291a45184befcda767141b9fdd673f15066a0b605df66f44ba49da040fce72e",
+      "monomial": [
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            [
+              2
+            ]
+          ],
+          1
+        ]
+      ],
+      "coefficient": "24/5"
+    },
+    {
+      "flavours": [
+        0,
+        1
+      ],
+      "terms": 41936,
+      "sha256": "7f5c21ddb5f450ea91fdb34ee322dee10f198f17e43ce2a417afec3d981b6513",
+      "monomial": [
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            [
+              0,
+              1
+            ]
+          ],
+          1
+        ]
+      ],
+      "coefficient": "24/5"
+    },
+    {
+      "flavours": [
+        0,
+        2
+      ],
+      "terms": 41936,
+      "sha256": "612f0605bc29ec81834bfd91049831f24c3bca754ecb6102dd19e78e0bfff365",
+      "monomial": [
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            [
+              0,
+              2
+            ]
+          ],
+          1
+        ]
+      ],
+      "coefficient": "24/5"
+    },
+    {
+      "flavours": [
+        1,
+        2
+      ],
+      "terms": 41936,
+      "sha256": "89f57ce52147b8d19286b1d15ecda54fa7ffb325d4401113519d21db282d7d6b",
+      "monomial": [
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          1
+        ]
+      ],
+      "coefficient": "24/5"
+    },
+    {
+      "flavours": [
+        0,
+        1,
+        2
+      ],
+      "terms": 111722,
+      "sha256": "be383c5ab6744e9c2e4fb8a575db0bee229b75870db4200b0e44486a45eb690c",
+      "monomial": [
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          1
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          1
+        ]
+      ],
+      "coefficient": "24/5"
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram": [
+        5,
+        5,
+        1
+      ],
+      "minimum_level": 26,
+      "dimension": 192,
+      "through_30": 171,
+      "by_level": {
+        "26": 3,
+        "27": 18,
+        "28": 45,
+        "29": 60,
+        "30": 45,
+        "31": 18,
+        "32": 3
+      }
+    },
+    {
+      "diagram": [
+        5,
+        5,
+        2
+      ],
+      "minimum_level": 28,
+      "dimension": 192,
+      "through_30": 66,
+      "by_level": {
+        "28": 3,
+        "29": 18,
+        "30": 45,
+        "31": 60,
+        "32": 45,
+        "33": 18,
+        "34": 3
+      }
+    },
+    {
+      "diagram": [
+        5,
+        5,
+        3
+      ],
+      "minimum_level": 30,
+      "dimension": 64,
+      "through_30": 1,
+      "by_level": {
+        "30": 1,
+        "31": 6,
+        "32": 15,
+        "33": 20,
+        "34": 15,
+        "35": 6,
+        "36": 1
+      }
+    }
+  ]
+}

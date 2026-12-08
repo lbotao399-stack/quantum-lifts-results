@@ -1,0 +1,524 @@
+{
+  "checker_source_sha256": {
+    "algorithms/discovery_character_20261205/independent_check.py": "5232d79ded1ad1f0ce0ef15c78be01ed400c4f592667221f0870602536a42fa7",
+    "algorithms/discovery_mixed_20261205/independent_review.py": "d73810f1091de2a9ac67a2dd16a3741590eb6750becc24cef5e1cdb34a89980b",
+    "algorithms/discovery_quotient_20261205/independent_review.py": "35ed57ad1e43c5a62c661bc10887d859cfa39cb89ca752b350c3b5a1135775ea",
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/symplectic_independent_20261204/characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876"
+  },
+  "complete_bounded_CRT_zero_coordinates": 0,
+  "complete_frame_checks": {
+    "10": {
+      "blocks": 3,
+      "degree_dimensions": {
+        "5": 4956,
+        "7": 564
+      },
+      "degrees": [
+        5,
+        7
+      ]
+    },
+    "11": {
+      "blocks": 1,
+      "degree_dimensions": {
+        "6": 941
+      },
+      "degrees": [
+        6
+      ]
+    }
+  },
+  "complete_modular_identity_rows": 730,
+  "complete_native_frame_coordinates": 35601911,
+  "complete_weight_word_checks": 108273,
+  "executed_source_authentication": {
+    "archived_source_matches": [],
+    "live_source_matches": 24
+  },
+  "exterior_degree_couplings": [
+    {
+      "nonzero_source_rows": 5343,
+      "source_degree": 5,
+      "target_degree": 6
+    },
+    {
+      "nonzero_source_rows": 599,
+      "source_degree": 7,
+      "target_degree": 6
+    }
+  ],
+  "finite_image_native_coordinates": 1101911,
+  "finite_image_rank_over_Q": 941,
+  "fortuitous_quotient_dimension": 0,
+  "identity_image_rank_over_Q": 230,
+  "independence": "Literal Q0/raising and rim-strip characters; independent skeleton assembly and exact FLINT ranks; one global modular identity kernel solve. Shared historical native evaluator with separate NumPy controls.",
+  "independent_literal_Q0_rows": 6250,
+  "mode": "modular-zero",
+  "modular_identity_image_coordinates": 854830,
+  "modular_kernel_method": "One global complete source-frame kernel solve, not producer skeleton-local solves",
+  "ordinary_finite_cohomology_claim": null,
+  "packet_sha256": {
+    "finite_certificate.json": "3d4d86c67de1286626d9fb8ce727df7293793de265e3c16b8fb96fa5aeca3186",
+    "formal_complex.json.gz": "1c8532b21e4b95f22efca3e8adaf1e52680d5786d084cb7969fd9259787e767c",
+    "modular_zero.json": "a124d4cda2f11cbcbfbc320beb9b5cf28e40d01b0fe4282512d188c68055b85f",
+    "native_frames.json.gz": "ed6c5ddd9fc59e2251c49c24b1d259bff62e20f8808845b385e92f20f8e079fd",
+    "receipt.json": "e5cccf3f5cd033e57fd75199b7b6138f4b5ee543bb3b2df6adc030bbfc4c3fe3",
+    "stable_image_rank.json": "be66c7ded5598baf5cfc057b2b74e2d88420ce3b573077229a6016d431087e82"
+  },
+  "parent_cpu_ns": 285357147264,
+  "passed": true,
+  "peak_rss_kib": 2293048,
+  "primitive_quotient_claim": null,
+  "quantum_lift_claim": null,
+  "rank": 3,
+  "ranks_saturated_by_zero_bound": true,
+  "rational_identities_reconstructed": 0,
+  "schema": "independent-mixed-quotient-review-v1",
+  "score_claim": null,
+  "source_length": 10,
+  "stable_image_exact_rank_components": [
+    {
+      "columns": 12,
+      "exact_rank": 1,
+      "original_minor_determinant": "1",
+      "rows": 7
+    },
+    {
+      "columns": 4,
+      "exact_rank": 2,
+      "original_minor_determinant": "9",
+      "rows": 12
+    },
+    {
+      "columns": 40,
+      "exact_rank": 4,
+      "original_minor_determinant": "-16",
+      "rows": 22
+    },
+    {
+      "columns": 342,
+      "exact_rank": 64,
+      "original_minor_determinant": "6291456",
+      "rows": 330
+    },
+    {
+      "columns": 42,
+      "exact_rank": 12,
+      "original_minor_determinant": "96",
+      "rows": 49
+    },
+    {
+      "columns": 2,
+      "exact_rank": 1,
+      "original_minor_determinant": "3",
+      "rows": 6
+    },
+    {
+      "columns": 6,
+      "exact_rank": 1,
+      "original_minor_determinant": "1",
+      "rows": 7
+    },
+    {
+      "columns": 12,
+      "exact_rank": 3,
+      "original_minor_determinant": "-3",
+      "rows": 20
+    },
+    {
+      "columns": 2,
+      "exact_rank": 1,
+      "original_minor_determinant": "3",
+      "rows": 6
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "-2",
+      "rows": 6
+    },
+    {
+      "columns": 8,
+      "exact_rank": 2,
+      "original_minor_determinant": "6",
+      "rows": 14
+    },
+    {
+      "columns": 4,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 7
+    },
+    {
+      "columns": 28,
+      "exact_rank": 6,
+      "original_minor_determinant": "-162",
+      "rows": 35
+    },
+    {
+      "columns": 54,
+      "exact_rank": 9,
+      "original_minor_determinant": "-128",
+      "rows": 56
+    },
+    {
+      "columns": 108,
+      "exact_rank": 21,
+      "original_minor_determinant": "-192",
+      "rows": 85
+    },
+    {
+      "columns": 4,
+      "exact_rank": 2,
+      "original_minor_determinant": "-1",
+      "rows": 7
+    },
+    {
+      "columns": 28,
+      "exact_rank": 6,
+      "original_minor_determinant": "4",
+      "rows": 15
+    },
+    {
+      "columns": 8,
+      "exact_rank": 2,
+      "original_minor_determinant": "2",
+      "rows": 5
+    },
+    {
+      "columns": 4,
+      "exact_rank": 1,
+      "original_minor_determinant": "-2",
+      "rows": 2
+    },
+    {
+      "columns": 16,
+      "exact_rank": 3,
+      "original_minor_determinant": "-12",
+      "rows": 18
+    },
+    {
+      "columns": 2,
+      "exact_rank": 1,
+      "original_minor_determinant": "4",
+      "rows": 4
+    },
+    {
+      "columns": 12,
+      "exact_rank": 1,
+      "original_minor_determinant": "1",
+      "rows": 7
+    },
+    {
+      "columns": 12,
+      "exact_rank": 6,
+      "original_minor_determinant": "729",
+      "rows": 28
+    },
+    {
+      "columns": 128,
+      "exact_rank": 14,
+      "original_minor_determinant": "-65536",
+      "rows": 66
+    },
+    {
+      "columns": 2060,
+      "exact_rank": 420,
+      "original_minor_determinant": "-486777830487640090174734030864384",
+      "rows": 2232
+    },
+    {
+      "columns": 192,
+      "exact_rank": 56,
+      "original_minor_determinant": "65536",
+      "rows": 220
+    },
+    {
+      "columns": 4,
+      "exact_rank": 2,
+      "original_minor_determinant": "9",
+      "rows": 9
+    },
+    {
+      "columns": 12,
+      "exact_rank": 2,
+      "original_minor_determinant": "1",
+      "rows": 11
+    },
+    {
+      "columns": 24,
+      "exact_rank": 6,
+      "original_minor_determinant": "9",
+      "rows": 31
+    },
+    {
+      "columns": 4,
+      "exact_rank": 2,
+      "original_minor_determinant": "9",
+      "rows": 9
+    },
+    {
+      "columns": 32,
+      "exact_rank": 4,
+      "original_minor_determinant": "16",
+      "rows": 18
+    },
+    {
+      "columns": 32,
+      "exact_rank": 8,
+      "original_minor_determinant": "1296",
+      "rows": 44
+    },
+    {
+      "columns": 16,
+      "exact_rank": 4,
+      "original_minor_determinant": "16",
+      "rows": 22
+    },
+    {
+      "columns": 78,
+      "exact_rank": 20,
+      "original_minor_determinant": "387420489",
+      "rows": 120
+    },
+    {
+      "columns": 292,
+      "exact_rank": 51,
+      "original_minor_determinant": "562949953421312",
+      "rows": 306
+    },
+    {
+      "columns": 688,
+      "exact_rank": 140,
+      "original_minor_determinant": "2147483648",
+      "rows": 617
+    },
+    {
+      "columns": 12,
+      "exact_rank": 6,
+      "original_minor_determinant": "2",
+      "rows": 16
+    },
+    {
+      "columns": 78,
+      "exact_rank": 20,
+      "original_minor_determinant": "-8",
+      "rows": 60
+    },
+    {
+      "columns": 2,
+      "exact_rank": 1,
+      "original_minor_determinant": "3",
+      "rows": 6
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 6
+    },
+    {
+      "columns": 108,
+      "exact_rank": 21,
+      "original_minor_determinant": "128",
+      "rows": 98
+    },
+    {
+      "columns": 28,
+      "exact_rank": 6,
+      "original_minor_determinant": "12",
+      "rows": 19
+    },
+    {
+      "columns": 8,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 1
+    },
+    {
+      "columns": 32,
+      "exact_rank": 6,
+      "original_minor_determinant": "54",
+      "rows": 16
+    },
+    {
+      "columns": 16,
+      "exact_rank": 3,
+      "original_minor_determinant": "8",
+      "rows": 8
+    },
+    {
+      "columns": 16,
+      "exact_rank": 3,
+      "original_minor_determinant": "-1",
+      "rows": 20
+    },
+    {
+      "columns": 2,
+      "exact_rank": 1,
+      "original_minor_determinant": "4",
+      "rows": 4
+    },
+    {
+      "columns": 12,
+      "exact_rank": 2,
+      "original_minor_determinant": "4",
+      "rows": 13
+    },
+    {
+      "columns": 136,
+      "exact_rank": 28,
+      "original_minor_determinant": "-5184",
+      "rows": 159
+    },
+    {
+      "columns": 16,
+      "exact_rank": 6,
+      "original_minor_determinant": "-8",
+      "rows": 29
+    },
+    {
+      "columns": 36,
+      "exact_rank": 8,
+      "original_minor_determinant": "6561",
+      "rows": 47
+    },
+    {
+      "columns": 20,
+      "exact_rank": 4,
+      "original_minor_determinant": "64",
+      "rows": 26
+    },
+    {
+      "columns": 180,
+      "exact_rank": 34,
+      "original_minor_determinant": "-1179648",
+      "rows": 187
+    },
+    {
+      "columns": 100,
+      "exact_rank": 18,
+      "original_minor_determinant": "-65536",
+      "rows": 96
+    },
+    {
+      "columns": 8,
+      "exact_rank": 3,
+      "original_minor_determinant": "4",
+      "rows": 23
+    },
+    {
+      "columns": 122,
+      "exact_rank": 33,
+      "original_minor_determinant": "4718592",
+      "rows": 183
+    },
+    {
+      "columns": 76,
+      "exact_rank": 19,
+      "original_minor_determinant": "4096",
+      "rows": 157
+    },
+    {
+      "columns": 80,
+      "exact_rank": 21,
+      "original_minor_determinant": "-98304",
+      "rows": 72
+    },
+    {
+      "columns": 4,
+      "exact_rank": 2,
+      "original_minor_determinant": "2",
+      "rows": 5
+    },
+    {
+      "columns": 12,
+      "exact_rank": 4,
+      "original_minor_determinant": "16",
+      "rows": 10
+    },
+    {
+      "columns": 4,
+      "exact_rank": 2,
+      "original_minor_determinant": "9",
+      "rows": 15
+    },
+    {
+      "columns": 20,
+      "exact_rank": 4,
+      "original_minor_determinant": "-4",
+      "rows": 33
+    },
+    {
+      "columns": 24,
+      "exact_rank": 7,
+      "original_minor_determinant": "36",
+      "rows": 54
+    },
+    {
+      "columns": 2,
+      "exact_rank": 1,
+      "original_minor_determinant": "-3",
+      "rows": 7
+    },
+    {
+      "columns": 4,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 9
+    },
+    {
+      "columns": 4,
+      "exact_rank": 2,
+      "original_minor_determinant": "-8",
+      "rows": 11
+    },
+    {
+      "columns": 4,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 7
+    },
+    {
+      "columns": 76,
+      "exact_rank": 16,
+      "original_minor_determinant": "128",
+      "rows": 66
+    },
+    {
+      "columns": 12,
+      "exact_rank": 3,
+      "original_minor_determinant": "8",
+      "rows": 12
+    },
+    {
+      "columns": 4,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 9
+    },
+    {
+      "columns": 4,
+      "exact_rank": 1,
+      "original_minor_determinant": "1",
+      "rows": 2
+    },
+    {
+      "columns": 4,
+      "exact_rank": 1,
+      "original_minor_determinant": "2",
+      "rows": 3
+    }
+  ],
+  "stable_image_rank_over_Q": 1171,
+  "wall_ns": 285553436235,
+  "weight": [
+    3,
+    3,
+    4,
+    1,
+    0
+  ]
+}

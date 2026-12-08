@@ -21,6 +21,16 @@ jobs:
           cache-dependency-path: research-roadmap/verification/requirements.txt
       - name: Install declared dependencies
         run: python -m pip install -r research-roadmap/verification/requirements.txt
+      - name: Fetch the fixed public publication history
+        run: |
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git fetch --no-tags --depth=1 --filter=blob:none origin \
+            52a3cf5abfe0decd9d88fd12784b05582e18f82a \
+            2f268a0fb47a7b17119cda86a95f2fac574648cf \
+            3b30b8ff242977debd90581c12f4a767d7875c6c \
+            c778cd7c3ceb72ad8082d791b2aee5f0df082164 \
+            d7f5f88bc17ba457654cc00d00fc412c778e4064
       - name: Verify exact certificates and reject corrupted input
         run: python -B research-roadmap/verification/run.py --output "$RUNNER_TEMP/public-verification"
       - name: Preserve receipts

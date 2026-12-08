@@ -1,0 +1,39 @@
+{
+  "accounting": "wait4 includes worker startup and final serialization. Controller has a separate whole-process hard cap. The controller sets its lower CPU cap only after spawning, so the child does not inherit that lower cap.",
+  "address_space_bytes_per_process": 1073741824,
+  "aggregate_CPU_hard_seconds": 2400,
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/2fea0a6406f5/quantum-lifts-results/algorithms/f4_tensor_independent_20261205/replay_right.py",
+    "--receipt",
+    "/workspace/scratch/2fea0a6406f5/quantum-lifts-results/algorithms/f4_terminal_followup_20261205/checkpoints/prefix-0121/receipt.json",
+    "--plan",
+    "/workspace/scratch/2fea0a6406f5/quantum-lifts-results/algorithms/f4_terminal_followup_20261205/plan.json",
+    "--out",
+    "/workspace/scratch/2fea0a6406f5/quantum-lifts-results/algorithms/f4_tensor_independent_20261205/full-replay-followup701.json",
+    "--stop",
+    "121",
+    "--cpu-seconds",
+    "2390"
+  ],
+  "elapsed_hard_seconds": 3600,
+  "points_per_row": 5,
+  "prior_stages": "Original591 and separately registered right controls are reused; this is the distinct future-followup allowance in RIGHT_REPLAY_PLAN.json.",
+  "registered_before_worker": true,
+  "schema": "f4-whole-worker-701-registration-v1",
+  "score_points": 0,
+  "selected_new_rows": 110,
+  "sha256": {
+    "algorithms/f4_tensor_independent_20261205/RIGHT_CONTROLS.json": "01b3acdfd8c9b6d8b625b7bee31feb5d931382d2157d8f364895556b6a4c855d",
+    "algorithms/f4_tensor_independent_20261205/RIGHT_REPLAY_PLAN.json": "c803164b619fdb098fa3d6c930d95a778eda14378822365df42972ba23b5b7d9",
+    "algorithms/f4_tensor_independent_20261205/full-replay-first48-registration.json": "aca075adc10422e236ceafdb63760127c9139fad4b936feb5dcffd20f6615f6a",
+    "algorithms/f4_tensor_independent_20261205/full-replay-first48.json": "06e125856daca71273664f1396d496ad2e636f5178cb8b3454e50a972cb86005",
+    "algorithms/f4_tensor_independent_20261205/launch_right_replay.py": "8a14dc6983a13ea091c9b1a118694acbc90e7d02b763576614994265c5e8318d",
+    "algorithms/f4_tensor_independent_20261205/replay_right.py": "2017b64b3739181b6c4a80657788cf974951376e3e913209e560b805dd210a50",
+    "algorithms/f4_terminal_followup_20261205/checkpoints/prefix-0121/receipt.json": "dc72b22a083a1872fa3bc1dae07054dec69196ccfed250d2c1c5143d124f1f05",
+    "algorithms/f4_terminal_followup_20261205/plan.json": "900f59361f2fec24777c0c7fabbdb1838be11545d971fb0cd11cc24bd83d56f7"
+  },
+  "whole_controller_CPU_hard_seconds": 10,
+  "whole_worker_CPU_hard_seconds": 2390,
+  "workers": 1
+}

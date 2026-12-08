@@ -1,0 +1,229 @@
+{
+  "schema": "pr8-c04-c05-integration-review-v1",
+  "reviewed_commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+  "scientific_decisions": {
+    "L-C04": "accept",
+    "L-C05": "accept"
+  },
+  "score_modified": false,
+  "original_tracked_files_modified": false,
+  "fresh_replays": [
+    {
+      "id": "rational-product-and-complete-incoming-pairings",
+      "command": "python -B algorithms/f4_exterior_covariants_20261205/review_rational.py --replay-product",
+      "exit_code": 0,
+      "result": {
+        "product_pairing": "243/2",
+        "annihilated_native_rows": 10007,
+        "integer_incoming_entries": 15180051,
+        "middle_entries": 3426201,
+        "middle_minor_mod_1009": 756
+      }
+    },
+    {
+      "id": "all-homogeneous-relations",
+      "command": "python -B algorithms/f4_exterior_covariants_20261205/homogeneous.py",
+      "exit_code": 0,
+      "result": {
+        "prime": 1009,
+        "minor": 207,
+        "pivot_rows": 3016,
+        "free_predecessor_rows": 6991,
+        "tested_middle_coordinates": 3720,
+        "zero_residual_entries": 26006520,
+        "coefficient_entries": 21084856,
+        "coefficient_sha256": "2e2a87c3c916357f71783a3d914699ed93d1411cfea67c1f73d15ab480244f00",
+        "zero_image_rows": 0,
+        "single_pivot_rows": 1,
+        "maximum_pivot_support": 3012
+      }
+    },
+    {
+      "id": "first-native-reconstruction-coverage",
+      "command": "python -B algorithms/f4_exterior_covariants_20261205/review_receipts.py",
+      "exit_code": 0,
+      "result": {
+        "independent_middle_coordinates": 3426201,
+        "independent_predecessor_coordinates": 15180051,
+        "sample_homogeneous_rows": [
+          3152,
+          2533
+        ],
+        "sample_homogeneous_coefficients": [
+          1,
+          1
+        ],
+        "sample_zero_coordinates": 1851
+      }
+    },
+    {
+      "id": "second-native-reconstruction-coverage",
+      "command": "python -B algorithms/f4_exterior_covariants_20261205/review_integral.py",
+      "exit_code": 0,
+      "result": {
+        "middle_coordinates": 4179084,
+        "reconstructed_predecessor_coordinates": 19350344,
+        "rows_zero_by_flavour": 1353
+      }
+    },
+    {
+      "id": "rational-image-frame",
+      "command": "python -B algorithms/f4_exterior_covariants_20261205/integral_solutions.py frame --second algorithms/f4_exterior_covariants_20261205/data/integral --points 43 --out WORK/frame",
+      "exit_code": 0,
+      "result": {
+        "first_evaluations": 1845,
+        "second_evaluations": 1171,
+        "minor_mod_1009": 121
+      }
+    },
+    {
+      "id": "full-rational-fibre",
+      "command": "python -B algorithms/f4_exterior_covariants_20261205/solve_fibre.py --frame WORK/frame --free algorithms/f4_exterior_covariants_20261205/data/integral/all-free.json --out WORK/solved",
+      "exit_code": 0,
+      "result": {
+        "free_coordinates": 6991,
+        "nonzero_free_coordinates": 6991,
+        "pivot_coordinates": 3016,
+        "nonzero_pivot_coordinates": 3016,
+        "denominator_bits": 2090,
+        "zero_pivot_residuals": 3016
+      }
+    },
+    {
+      "id": "original-coordinate-fibre-check",
+      "command": "python -B algorithms/f4_exterior_covariants_20261205/check_fibre.py --free algorithms/f4_exterior_covariants_20261205/data/integral/all-free.json --solved WORK/solved --second algorithms/f4_exterior_covariants_20261205/data/integral --second-record algorithms/f4_exterior_covariants_20261205/data/integral/transport-4332.json",
+      "exit_code": 0,
+      "result": {
+        "source_coefficients": 10007,
+        "nonzero_coefficients": 10007,
+        "integer_relation_content_bits": 2090,
+        "original_mod_1009_zero_coordinates": 3720,
+        "first_integral_zero_coordinates": 1851,
+        "second_integral_zero_coordinates": 2236,
+        "middle_rational_dimensions": [
+          1851,
+          1869
+        ],
+        "solution_sha256": "ef7fc0548adae35f024e40b736057ec6aee512b969c03a523bd6ff7be03bce4c"
+      }
+    },
+    {
+      "id": "closed-product-decomposition",
+      "command": "python -B algorithms/f4_exterior_covariants_20261205/middle_coordinates.py decompose --frame WORK/frame --middle algorithms/f4_exterior_covariants_20261205/data/integral/product-coordinates.json.gz --out WORK/product-decomposition.json.gz",
+      "exit_code": 0,
+      "result": {
+        "closed": true,
+        "boundary": false,
+        "product_coefficient": "1",
+        "zero_evaluations": [
+          1851,
+          2236
+        ],
+        "nonzero_remainder": null,
+        "pivot_predecessor_coordinates": [],
+        "free_predecessor_coordinates": 6991
+      }
+    },
+    {
+      "id": "su3-original-rank-profile",
+      "command": "python -B algorithms/su3_coupled_rank_20261205/verify.py --repository REPOSITORY",
+      "exit_code": 0,
+      "result": {
+        "source_commit": "c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+        "source_sha256": "103c9e6ffec0fc8bb6a0da4e02594d58c5e701f552a8baf7f24fc5a155427472",
+        "native_coordinates": [
+          28311,
+          49328
+        ],
+        "first_Q0_rank": 18003,
+        "second_Q0_rank": 32144,
+        "second_outgoing_and_Cartan_rank": 31838,
+        "second_Cartan_kernel_on_cohomology": 1,
+        "BMN_augmented_determinants": [
+          563838,
+          242547
+        ],
+        "reverse_Taylor_coefficient": 240,
+        "Ward_equations": 7144616,
+        "joint_rank_over_Q": 50147,
+        "affine_dimension_over_Q": 27492,
+        "first_free": 10308,
+        "second_free_at_fixed_first": 17184,
+        "baseline_pivot_intersection": 40132,
+        "baseline_joint_free_by_order": [
+          293,
+          27199
+        ],
+        "split_first_pivot_sha256": "fd7de952dc9a68539b885299b727aaad53745845164147209ab975d0371976f1",
+        "split_second_pivot_sha256": "7232c46854a3d621c1a2208203a4c254844c673f3effbd163a9773ac66167f01",
+        "split_first_free_sha256": "4cfef0abc6df1af0a027f1ceee077adfc5cfae9d1c09e35ad7cf43bbfb2dbe95",
+        "split_second_free_sha256": "d3d38e4a7b5ad58b0eacd4136ccfaa19fc75fde2f8c3e0cf7f66fd28b57774fa"
+      }
+    },
+    {
+      "id": "su3-complete-50-stage-inventory",
+      "command": "python -B algorithms/pr8_c04_c05_audit_20261208/audit_su3_50.py",
+      "exit_code": 0,
+      "result": {
+        "stages_per_solver": 50,
+        "native_variables": 77639,
+        "rank": 50147,
+        "free_coordinates": 27492,
+        "matrix_count": 378,
+        "matrix_entries": 1739328032
+      }
+    },
+    {
+      "id": "f4-historical-costs",
+      "command": "python -B algorithms/f4_exterior_covariants_20261205/resource_costs.py verify algorithms/f4_exterior_covariants_20261205/data/integral/resource-costs.json.gz",
+      "exit_code": 0,
+      "result": {
+        "successful_serial": 106,
+        "additional_parallel": 16,
+        "failed_attempts": 1,
+        "charged_cpu_seconds": "29625.73",
+        "child_cpu_microseconds": 29621540841,
+        "largest_process_rss_bytes": 1627586560,
+        "independent_projection_passes": 34,
+        "original_variables": 10007,
+        "native_zero_residuals": [
+          1851,
+          2236,
+          3720
+        ]
+      }
+    },
+    {
+      "id": "su3-historical-costs",
+      "command": "python -B algorithms/su3_coupled_rank_20261205/native_costs.py --repository PRODUCTION --packet algorithms/su3_coupled_rank_20261205/data/native-stages/full-costs.json.gz",
+      "exit_code": 0,
+      "result": {
+        "timed_invocations": 123,
+        "sources_and_targets": 378,
+        "original_coefficients": 1739328032,
+        "cpu_seconds_by_phase": {
+          "compilation": "6.91",
+          "source": "643.11",
+          "native maps": "114704.11",
+          "independent verification": "100.04",
+          "native prefix replay": "707.46",
+          "elimination": "5400.77",
+          "source response": "1080.94",
+          "dual certificates": "89.72"
+        },
+        "charged_cpu_seconds": "122733.06",
+        "largest_process_rss_bytes": 7782006784
+      }
+    }
+  ],
+  "fresh_native_incoming_table_reconstruction": false,
+  "fresh_native_su3_matrix_construction": false,
+  "fresh_native_su3_full_elimination": false,
+  "fresh_f4_fibre_receipt_equals_archived_bytes": true,
+  "fresh_f4_product_plaintext_equals_archived_bytes": true,
+  "new_projection_operation": false,
+  "complete_source_and_homogeneous_variables_retained": true,
+  "publication_job_at_reviewed_commit": "fails: 24 unlisted files and four stale file digests",
+  "gzip_compatibility": "explicit OS-byte adapter; original writer and timing pins unchanged",
+  "new_performance_claim": false
+}

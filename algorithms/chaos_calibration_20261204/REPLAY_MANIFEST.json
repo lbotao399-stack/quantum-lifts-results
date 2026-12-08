@@ -1,0 +1,44 @@
+{
+  "schema": "registered-calibration-independent-replay-v1",
+  "registration_commit": "d3ebe5f92d9f894bef66c04be552cb4787c9cba7",
+  "original_results_sha256": "65ebaf5ec977853c5e1dace3cb2669bda2e11f562eb0a650857d5eb7347aef6d",
+  "replay_results_sha256": "85ac9ba27c137d47198211c29faf0600518871c72eaad61bbac68ec87951072c",
+  "identical_scientific_components": {
+    "raw_spectra": true,
+    "exact_binomial_tests": true,
+    "controls": true,
+    "symmetry_controls": true,
+    "independent_statistics_receipt": true,
+    "registration_files_sha256": true
+  },
+  "replay_cpu_seconds": 3.656051487,
+  "replay_max_rss_kib": 54912,
+  "files": [
+    {
+      "path": "replay/RESULTS.json",
+      "bytes": 4763476,
+      "sha256": "85ac9ba27c137d47198211c29faf0600518871c72eaad61bbac68ec87951072c"
+    },
+    {
+      "path": "replay/current_attempt.json",
+      "bytes": 12595,
+      "sha256": "996bbfacbfc3b942de004ff41db202d1fc7ecfa526597de1a6f9969265e4b868"
+    },
+    {
+      "path": "replay/independent.json",
+      "bytes": 436,
+      "sha256": "4fb9b348a26384a7e9bb4d601ded924bd7804540e8bc4d6d1ed62f76ff861ed2"
+    },
+    {
+      "path": "replay/progress.json",
+      "bytes": 450,
+      "sha256": "93d7b7a4338da4e9fb12478e2e70ec172589951cc8deb69e53debf0d77659ca7"
+    },
+    {
+      "path": "replay/records.jsonl",
+      "bytes": 2593776,
+      "sha256": "4ce9daae1cd7e6257ce4ee68de3f0b470ff93a7e16baa47e3e26d4a7ea7f5707"
+    }
+  ],
+  "exit_code": 0
+}

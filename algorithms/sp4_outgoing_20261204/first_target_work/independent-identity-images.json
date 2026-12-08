@@ -1,0 +1,5061 @@
+{
+  "complete": false,
+  "full_image_coordinates": 372902,
+  "full_source_coordinates": 499254,
+  "pins": {
+    "checker": "8d870194c1c417753bd48fdd603c672f0af237801d889936484301e0e882d009",
+    "literal": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "native": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "rational_projector": "ca4f301f9b585d5768ae6e618c5256c467cb098fac91be0431d223ac21bfa0f0"
+  },
+  "production_pins": {
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/primitive_search_continuation_20261204/project_parent_highest_weight.py": "8ec2b308f8ab5a0bc02514a2f97edc358d8f723869f2602edadadf05d5f8a8ac",
+    "algorithms/sp4_incoming_20261204/integer_projector.py": "411461a089cc9747f54a31545d14a1a719db4a432dbb2c0096701561a154532d",
+    "algorithms/sp4_outgoing_20261204/first_target_identities.py": "db6570e5f3ac96a37802aee9af0ae8deec086f6d595af33934fee0f8254ef3b2",
+    "algorithms/symplectic_relations_20261204/pfaffian.py": "99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb"
+  },
+  "rows": [
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 0.743977697,
+      "image_sha256": "c1c13a0faac738623b42b70e17d2d56ab22078ef89c349b399ac60ec8d6f49aa",
+      "image_terms": 1276,
+      "index": 0,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 1,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            1,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "e3a3c6fa83547156dd4f003ba8370ce783e95f372e77dc5291d37252280a9532",
+      "source_terms": 2092
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.411943157,
+      "image_sha256": "64dee7ff0b9af811d6c86f593a829b76766f290a241fafab681f27ca60c01c23",
+      "image_terms": 5758,
+      "index": 1,
+      "raw_pfaffian_terms": 885,
+      "recipe": {
+        "attempt": 6,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "38d7a41d6e07a8c22a555653bcfc9680d2154ba54e082e5ba215829b7d273839",
+      "source_terms": 10736
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.107933929,
+      "image_sha256": "76acba8841b000049f23cfd9831cab4df689de7b0016e98f844d3af121a9b991",
+      "image_terms": 7158,
+      "index": 2,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 7,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "d1a41604029ed2bcc3cd23be53120e850fc6d53ca20f91a5dfee810c18f72cd6",
+      "source_terms": 10228
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.767928282,
+      "image_sha256": "9f1994944631b5207c0309aa4132127b8d8675117bd119c8bcf8b2becaeff463",
+      "image_terms": 8638,
+      "index": 3,
+      "raw_pfaffian_terms": 754,
+      "recipe": {
+        "attempt": 9,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "10b396c7a3d5e27ffc59eca18302341f2d33850db1adcc6c7546dd05710c74a9",
+      "source_terms": 7284
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.26396315,
+      "image_sha256": "96c8c993567343ff71aa49f5ffec02c4c3a2668fa01990f779a6103552b0a9e1",
+      "image_terms": 4922,
+      "index": 4,
+      "raw_pfaffian_terms": 505,
+      "recipe": {
+        "attempt": 10,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "a9319a5988f9dc38938242ec1a23f33824fe8a67cea56f5a433586c63cdc9a79",
+      "source_terms": 3054
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.427830743,
+      "image_sha256": "0da830631b999998ae58c5814af5e45778c7c01e3d40c0928019a183b268bf75",
+      "image_terms": 6764,
+      "index": 5,
+      "raw_pfaffian_terms": 154,
+      "recipe": {
+        "attempt": 11,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "99e5b9f0f8f430ae3a437a38fb18d29fb3cfe53eb209eed9ad8f15f5f03ddab0",
+      "source_terms": 4684
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.739939686,
+      "image_sha256": "dcd42ca1b1d5700ca946c1602ad30d31ac9e64d8d9a5459223f2205980cff01c",
+      "image_terms": 10168,
+      "index": 6,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 13,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "97a1d791344db744a5008985af840c613157494cd423260e0b35445585b5998b",
+      "source_terms": 8382
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 5.099083523,
+      "image_sha256": "fdfd011b1ac0e79c324b9b34ac1f2c7fb3e57a840c5f57b9527d115d0377f347",
+      "image_terms": 9404,
+      "index": 7,
+      "raw_pfaffian_terms": 161,
+      "recipe": {
+        "attempt": 15,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "00f013ab139412b0e2d263967d69c5dedfaf75a795d8787726ffcbde0de04c6e",
+      "source_terms": 15264
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.754599268,
+      "image_sha256": "0b0b4011d50dd28105ba916b2859a83d9bfc5abadacfcc895e6ad0bf63d1f197",
+      "image_terms": 8872,
+      "index": 8,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 16,
+        "letters": [
+          [
+            1,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "716882b20f21b6eec23ffa96805e4be1c8e9d694c7af8c23cf410a4b5d870db4",
+      "source_terms": 11574
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.171844835,
+      "image_sha256": "f7240808d24e10c7a0e279c724fc0d747ec03ca6612123c56d33a0deb355b3cc",
+      "image_terms": 2376,
+      "index": 9,
+      "raw_pfaffian_terms": 161,
+      "recipe": {
+        "attempt": 17,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            2,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "992daa0f5adc9a96b409486728d63c942af9b21b15bbdc900a023e7d05be6542",
+      "source_terms": 2832
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.011351856,
+      "image_sha256": "90b16623af2b930ca6da795da7b4b1598baea7b6d1be6745f104b83a60153d76",
+      "image_terms": 8058,
+      "index": 10,
+      "raw_pfaffian_terms": 505,
+      "recipe": {
+        "attempt": 18,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "e5f33a2a4fd0a786e849d62aa814a257a3c4b3c111c6e4acd1d0e921f5d2e6c0",
+      "source_terms": 9180
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.77971376,
+      "image_sha256": "b964ab60b49176a040573f0c80a6a694ae4a65a9fc2c47a69563424adc36efb0",
+      "image_terms": 6146,
+      "index": 11,
+      "raw_pfaffian_terms": 158,
+      "recipe": {
+        "attempt": 19,
+        "letters": [
+          [
+            0,
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "d5b1fcb25059274ab20d8190cbfea7218cfcfcb709a9628fe57193a5d08a8709",
+      "source_terms": 9458
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.735758978,
+      "image_sha256": "b0c03ad7b8a08a2318b4c94a948f831f53ac9df3aa747a797091845fe3bcc026",
+      "image_terms": 10122,
+      "index": 12,
+      "raw_pfaffian_terms": 508,
+      "recipe": {
+        "attempt": 20,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "3961c49842541aafd48137b02e6ecf1d9051c8cf19814bea187f5880318fd4df",
+      "source_terms": 9740
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.459882939,
+      "image_sha256": "1f042a40b183eb0b987ed9dfff223859a90b867bbaf3eb6c2c22441f2e356dc8",
+      "image_terms": 5276,
+      "index": 13,
+      "raw_pfaffian_terms": 806,
+      "recipe": {
+        "attempt": 21,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "15f4061c56267a02805bd004c11591f1d5ff37678c7b9f2ef4b2a9229c0ea107",
+      "source_terms": 4658
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.31163748,
+      "image_sha256": "37b6c1904abd63091b0913945693ebb351684d18b58cd08bbee495bfc7a802ac",
+      "image_terms": 10848,
+      "index": 14,
+      "raw_pfaffian_terms": 358,
+      "recipe": {
+        "attempt": 25,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            1,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "8fb91d16d1458e2db206b7824cf29ee4e226bf3294b53d37088346162682b1b4",
+      "source_terms": 9742
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 0.707944877,
+      "image_sha256": "0c100eee2b4c271eb2335c8b8a88b8177c78eaa2c795b8c0f29a507872c44825",
+      "image_terms": 1160,
+      "index": 15,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 27,
+        "letters": [
+          [
+            1,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "83c8cfa106db78c88a456e1be63277949565b31bb505461fa00dbb11a1887653",
+      "source_terms": 1488
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 7.803417604,
+      "image_sha256": "80652e457cffab68d4ebc9658bed8611ffd0ace6543ba5fd4b34c892f4b665b5",
+      "image_terms": 8166,
+      "index": 16,
+      "raw_pfaffian_terms": 522,
+      "recipe": {
+        "attempt": 30,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "351b18d405eead5289167e2256bcd5bfe6c2c569e03fe4c2e7ba988ff94d89aa",
+      "source_terms": 25312
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 5.687517486,
+      "image_sha256": "cc6c61796402329afa17551ab2a2e6ba1c2d5af1633c16e551516b2555006b8d",
+      "image_terms": 3874,
+      "index": 17,
+      "raw_pfaffian_terms": 352,
+      "recipe": {
+        "attempt": 31,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "937a5259afa7a757ea4eb4373fa04ae2f08ce5ae3b9df4590efbb5f56c2af20a",
+      "source_terms": 19176
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.103809642,
+      "image_sha256": "0664aac80e6cd83c22716e99effb587d26903d8044d735cba39adb911f9b191b",
+      "image_terms": 5222,
+      "index": 18,
+      "raw_pfaffian_terms": 862,
+      "recipe": {
+        "attempt": 33,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "658de0d50baf01ef939d70435a83f8cbd41400d85b104643350a6f6e6eb7f8eb",
+      "source_terms": 6198
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.299884795,
+      "image_sha256": "925660f1ad60698457918b180dc09bd63bcaa30802131029ea3a81add71dde3b",
+      "image_terms": 6736,
+      "index": 19,
+      "raw_pfaffian_terms": 484,
+      "recipe": {
+        "attempt": 36,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            2,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "2fdeea97e1b2290c1d6f0d616bc857fc5c7928020bc7eaa0b913c0cb5f6cc052",
+      "source_terms": 5260
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.855824678,
+      "image_sha256": "2f926a8cd48e84a316edbd4d4512d8b2069f546ae33eb229f979a69ba7ff54c0",
+      "image_terms": 8860,
+      "index": 20,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 37,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "9a29a037ef961a40990b5afde0ee1280b092a12f29797a7f6accb85927795125",
+      "source_terms": 8684
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.427827011,
+      "image_sha256": "25ee85cd14c6154584252ac0046a81e439f56d504f09b931c0d6c52d25488e78",
+      "image_terms": 7234,
+      "index": 21,
+      "raw_pfaffian_terms": 356,
+      "recipe": {
+        "attempt": 38,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "71abae92dce3ffb7c1e06bc790fe6449ad4381533bfc6a25ef44a79449801a55",
+      "source_terms": 9270
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.539848437,
+      "image_sha256": "19c0e406a69c2d4087f90033dd1095acf1af9157a5f201072065156c7afdee65",
+      "image_terms": 7704,
+      "index": 22,
+      "raw_pfaffian_terms": 484,
+      "recipe": {
+        "attempt": 39,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "eca7248fb50d1b7c2ff6a038bdace8b8906ff9b664c9169c410a5daa8fbb6486",
+      "source_terms": 9200
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 9.083859761,
+      "image_sha256": "93bd298c605c30263efa4a62b0093bab89de93a48029231959eb1e7bd5801a22",
+      "image_terms": 7588,
+      "index": 23,
+      "raw_pfaffian_terms": 838,
+      "recipe": {
+        "attempt": 42,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "7468ce52d9969b7470219730ec491d30665222d5e2f8c1c39a7b40e562279099",
+      "source_terms": 27204
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 4.411336811,
+      "image_sha256": "d649bb9afcd34fad38f7914f93e418341bdbcf85e96183b9f9b063af5da8ba3b",
+      "image_terms": 11300,
+      "index": 24,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 43,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              1
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "52d053501ad4dfc9a62c2d150a84697825c75c0e8679dbf3728de7a7da4bc7e4",
+      "source_terms": 12982
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 4.963342279,
+      "image_sha256": "9bef60cb0e9a0ff7aae31c3e4d9158f24b43e0f83f51272b24adb6674a242402",
+      "image_terms": 12448,
+      "index": 25,
+      "raw_pfaffian_terms": 158,
+      "recipe": {
+        "attempt": 44,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "8cf02c8200ce1aa1f819aa2b596adeebdee1951de7a868af5a769534012c06d1",
+      "source_terms": 13070
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.307912926,
+      "image_sha256": "1ce13b0df6304dc3c400334e2bb611643b51b6c911f4ef8ae03f7e04e6e5f405",
+      "image_terms": 5176,
+      "index": 26,
+      "raw_pfaffian_terms": 346,
+      "recipe": {
+        "attempt": 47,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "e77de855996e18db600f61428bb5b630b3438232152695c5ad75566ac13f900f",
+      "source_terms": 4262
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 4.802127709,
+      "image_sha256": "ecb6d6017b45d9942380baceab3882a28239dd593e0064004eb082c7058014d4",
+      "image_terms": 11774,
+      "index": 27,
+      "raw_pfaffian_terms": 484,
+      "recipe": {
+        "attempt": 48,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            2,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "0906a92ff8b0c5ce38dc7d1e55419a46626834aa238cef7241185192f737f901",
+      "source_terms": 10834
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 5.467794325,
+      "image_sha256": "6e9ee0f354065e02c8f529ba5da7fd5404937ca0a1f60b4180e8613bae48fb9b",
+      "image_terms": 11000,
+      "index": 28,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 50,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "c0daef81119e6797a5b33b71e98f17f6070bf1c37f6a774fb8705736d4dab5a2",
+      "source_terms": 15104
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 7.655782118,
+      "image_sha256": "29c3a119f7a79f27866a33e3fa9664c8d542d5aed4da48ac865b70bfd06a7782",
+      "image_terms": 12278,
+      "index": 29,
+      "raw_pfaffian_terms": 508,
+      "recipe": {
+        "attempt": 51,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "0685d17d4c47373ae6dee563b5c44c91173468c2ed362fb52add712ab05a1889",
+      "source_terms": 19868
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.875727031,
+      "image_sha256": "135b849696887b8ce9095ab183c3a1fccae0151a60406ccbb5e569f2751b61bf",
+      "image_terms": 7922,
+      "index": 30,
+      "raw_pfaffian_terms": 484,
+      "recipe": {
+        "attempt": 52,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "5fecf737957fb7188a8418e26ac51d790dcba20dae1a86e50aa37b6a61ef487f",
+      "source_terms": 9200
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.091930676,
+      "image_sha256": "3d6a4afac3159be08e4fdbc0f1f58bf64aa31d603fafdb2f3ce425c8f4d6172e",
+      "image_terms": 3130,
+      "index": 31,
+      "raw_pfaffian_terms": 95,
+      "recipe": {
+        "attempt": 55,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              1
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "e64b69efeafa224363a7da360ad53ddc24de646bb59df670cdfa77bae2d3f020",
+      "source_terms": 2248
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.651875748,
+      "image_sha256": "5e4765a85b6740219b2dbfd436ed77f6bcc1cbc4fb583a1849bf41a5e186619e",
+      "image_terms": 1980,
+      "index": 32,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 56,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "b2fa3a59b1ac5ef87980ab4ce610446bdcc81fb7be4eb116bfb3b73c6f18a13a",
+      "source_terms": 4004
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.824386282,
+      "image_sha256": "ea38d60e7223b5a42e20a755c108b13570c23233775ae148d8794e2ee8237093",
+      "image_terms": 6440,
+      "index": 33,
+      "raw_pfaffian_terms": 522,
+      "recipe": {
+        "attempt": 57,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "ed566abef05f3222d94d6e97ad1318d4293ee302e0b42456c5bce51cd28dc9da",
+      "source_terms": 8138
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.087638121,
+      "image_sha256": "23978d3ca9e04bd2f264b131dfee5f91e3bed6d8531d045a687f8cd8c95b5e2c",
+      "image_terms": 2342,
+      "index": 34,
+      "raw_pfaffian_terms": 144,
+      "recipe": {
+        "attempt": 59,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "ac3cb2c87503fc49e04d922f8c501adf1177d07c60e59783bcd89858acfc650a",
+      "source_terms": 3750
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.127942315,
+      "image_sha256": "a8e9f0a363d928688257f2514f82d7d316ef82b9b1ee953d2a00d586c559e05c",
+      "image_terms": 2376,
+      "index": 35,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 61,
+        "letters": [
+          [
+            1,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "09a4dfd8b1f7a6ace594102a39950bdf19b937ef1e2a77e7a0333254b4bcf2e4",
+      "source_terms": 2440
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.947964391,
+      "image_sha256": "7540f641fdf4a4789977781ab9de248c9de1b6a018d1655c3305ecf5a619e7eb",
+      "image_terms": 4796,
+      "index": 36,
+      "raw_pfaffian_terms": 161,
+      "recipe": {
+        "attempt": 64,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "173908d022764e957616e6f550877fa91b37c47d41ccef62a9da4b382db44651",
+      "source_terms": 4096
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 5.127967901,
+      "image_sha256": "5efb70e7b08d2403c26999439c57fe0a644f4a6f8fdd6b1cbd418170c425bf63",
+      "image_terms": 9020,
+      "index": 37,
+      "raw_pfaffian_terms": 522,
+      "recipe": {
+        "attempt": 66,
+        "letters": [
+          [
+            0,
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "08d9155235e0c6060dea871874f36486c0661d153c261f63a38a3dcbeab3d7bc",
+      "source_terms": 12548
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.039994311,
+      "image_sha256": "b4a99aac1290e61e3dd2c668a6c25f3b943b01cc3558b3c93d673e16a350b411",
+      "image_terms": 4946,
+      "index": 38,
+      "raw_pfaffian_terms": 158,
+      "recipe": {
+        "attempt": 71,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "ba85d5ba9cb4e1ee86d65ff0bb5d0140a157cdc50f9798489f3d51e4086513b4",
+      "source_terms": 3090
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.959994376,
+      "image_sha256": "f230253f841430addfe8d304d358773a34dcdb492f8ee92e857265ccb9f001dc",
+      "image_terms": 5226,
+      "index": 39,
+      "raw_pfaffian_terms": 505,
+      "recipe": {
+        "attempt": 78,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "e633c82bdc78fed260f3a6068486c37f7c132328dcb40e5d5bebdbe37c42a3fd",
+      "source_terms": 9452
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.084021789,
+      "image_sha256": "19300d5bd70513591c54166a7f4ef5b90162325f887b785729b099f36d38fadb",
+      "image_terms": 6908,
+      "index": 40,
+      "raw_pfaffian_terms": 158,
+      "recipe": {
+        "attempt": 79,
+        "letters": [
+          [
+            0,
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "025363cbe66fd00652531e3bc73ccb87b37412c9ec9ccd742d4e1e007ea90a12",
+      "source_terms": 5308
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.087995728,
+      "image_sha256": "db445755d8c2dae8cd571cebae1830e753f2ad68434e25521f734c7c1eb5554a",
+      "image_terms": 4310,
+      "index": 41,
+      "raw_pfaffian_terms": 345,
+      "recipe": {
+        "attempt": 82,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "cd2b9474c1396203eaa1d755e49a0b436cd5354e5d6a33bd2b036dc894bc0dd9",
+      "source_terms": 5810
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.363936488,
+      "image_sha256": "70f261e85ad1401c54e7298b5dfedb1d49d8d6537794db19c69e65aaaf41f3ce",
+      "image_terms": 2328,
+      "index": 42,
+      "raw_pfaffian_terms": 352,
+      "recipe": {
+        "attempt": 84,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            2,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "fdf582298aba7521b5663818d01519bd8bf07fad3b11573dbf2ea960d7954f91",
+      "source_terms": 3492
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.011993322,
+      "image_sha256": "9aaeeab9a8d6bc5275eab792fcc4ea15260cafb5e288c229a6df01b3ff17e63a",
+      "image_terms": 5106,
+      "index": 43,
+      "raw_pfaffian_terms": 352,
+      "recipe": {
+        "attempt": 88,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "0a998718dc23ff9d209e9aa7c77a0a3e0a1d29b60336c1638ed55b3b110abc7d",
+      "source_terms": 7808
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.555941722,
+      "image_sha256": "984f556a48740c9ca6bb108aa861a1f97aecc588ef0a2184652b4da361ed2d93",
+      "image_terms": 3364,
+      "index": 44,
+      "raw_pfaffian_terms": 352,
+      "recipe": {
+        "attempt": 92,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "f20a87cc65076ae1dea1220450ff2bd0f5dc4b469dec427daf211ce5bcfd9ae1",
+      "source_terms": 6692
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.383987916,
+      "image_sha256": "3930b39be227cbc2c679ac434e6dc9bb4266125e6d92ed96845e28ac633ec8dc",
+      "image_terms": 5012,
+      "index": 45,
+      "raw_pfaffian_terms": 508,
+      "recipe": {
+        "attempt": 94,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "1141fa77879bb2498a9ee21ab78207b8d53c2c8b8026cfe8c8a2f168682344fe",
+      "source_terms": 3082
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.415981801,
+      "image_sha256": "4beeff88c17fa2c8a06702a4352738f597fd87b63e7af6aa1150d513c2c24f40",
+      "image_terms": 8322,
+      "index": 46,
+      "raw_pfaffian_terms": 312,
+      "recipe": {
+        "attempt": 95,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              1,
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "4d4ae8bbc9717be267ecaabf980f7c2e70032f614eacea3f76e574bfbab562f1",
+      "source_terms": 6604
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 5.952038626,
+      "image_sha256": "b12ac3d519c0615df77a02bb741fc0774e6fe4c61bfdbe42a449476128f4326d",
+      "image_terms": 12904,
+      "index": 47,
+      "raw_pfaffian_terms": 352,
+      "recipe": {
+        "attempt": 99,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "f74041c695b451f0ea643baaf7edc3b1d7b9ed37c29782138a9066464297de6d",
+      "source_terms": 15604
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.595878231,
+      "image_sha256": "3dfa6e314bb88eb1aa0a54f7f162906855f649d3c48711e23e70801eef7c831b",
+      "image_terms": 1820,
+      "index": 48,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 104,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "862420dae1dc1669c335d9418ff615923b3d88dfc1f4b78ba97ce85f8b471c3d",
+      "source_terms": 5282
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 0.547898155,
+      "image_sha256": "326a306786090e78658e4e492ad54f72da350b5c81ce8bb327193f719f54903e",
+      "image_terms": 1748,
+      "index": 49,
+      "raw_pfaffian_terms": 345,
+      "recipe": {
+        "attempt": 105,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "2df0640bea0419cb5e5dbe7448e27a94fe8386edeac2bf1ecf1c571dcc294bda",
+      "source_terms": 1620
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 2.391858269,
+      "image_sha256": "c8ae407452fd5d1dd91b1409dd7d3d1126329fe85bb7f83020448fdaff8dffc6",
+      "image_terms": 8554,
+      "index": 50,
+      "raw_pfaffian_terms": 481,
+      "recipe": {
+        "attempt": 106,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "2aa1b17ddfe47a18b9fee3678389f87b43576a306d5f37324c74298af11b7ab5",
+      "source_terms": 7232
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 3.347956006,
+      "image_sha256": "c6ca78fd7378becb695d93e7bc8578f74b84b2100f2f43776e8ea9d55bf909d2",
+      "image_terms": 9494,
+      "index": 51,
+      "raw_pfaffian_terms": 165,
+      "recipe": {
+        "attempt": 111,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "326b0e25ef14e6b128740b24090b279c1cd8d9a3e4f6564205867ce9b060e257",
+      "source_terms": 9482
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.151975354,
+      "image_sha256": "08c6146b61ef0301f0ebdb729e3105de6fcd66eb24a805c07ed57e5c0f0243ec",
+      "image_terms": 2880,
+      "index": 52,
+      "raw_pfaffian_terms": 81,
+      "recipe": {
+        "attempt": 115,
+        "letters": [
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            1,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "650d8eda03494557e49b90b527604c6a151b8ee6c9f62f811572336707bf9157",
+      "source_terms": 3308
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 0.567989574,
+      "image_sha256": "a1946ed171f42b8da1f414a79648d620c59d8692631d1aec78087ec586383395",
+      "image_terms": 1176,
+      "index": 53,
+      "raw_pfaffian_terms": 505,
+      "recipe": {
+        "attempt": 118,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0,
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "25d32b11d7920048efcc5ffe3733912da1a225f594a24f57e1853d9668075a9a",
+      "source_terms": 1780
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 5.815846246,
+      "image_sha256": "de81f9a76aac49f63ea2a3609f112d9b2d7b21ab7fe80fc72c3be19f1d478e38",
+      "image_terms": 4776,
+      "index": 54,
+      "raw_pfaffian_terms": 354,
+      "recipe": {
+        "attempt": 126,
+        "letters": [
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "dd9db459447c3a8c02b1b0588ae5da163836b941fe32760bd6abe1a7656ed727",
+      "source_terms": 19252
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 0.795917879,
+      "image_sha256": "0c2f3a446ef2e468d3c747ebb066d7a6bf0727763c48edb939d5d420533073f6",
+      "image_terms": 3238,
+      "index": 55,
+      "raw_pfaffian_terms": 505,
+      "recipe": {
+        "attempt": 130,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0,
+              2
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "65d1266be8a2455bd2b04e9f501b6fc38afbd2acec18567ecc16413d456e38a7",
+      "source_terms": 2020
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 1.987819619,
+      "image_sha256": "d2c6dabb5198c756f34c614b94c7de814ca11020bbb6cd59c9084e0536a43b65",
+      "image_terms": 6846,
+      "index": 56,
+      "raw_pfaffian_terms": 161,
+      "recipe": {
+        "attempt": 134,
+        "letters": [
+          [
+            1,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "ac7d4879dcaf1a8108add549feaf20a1d993ba331621a9262e9828ec736283b8",
+      "source_terms": 5328
+    },
+    {
+      "all_coefficients_match": true,
+      "cpu_seconds": 7.343477757,
+      "image_sha256": "03532a9750016aae4e40b1d4212b2d816ffd479fca60d0df23b3d7eb00ac9f30",
+      "image_terms": 9632,
+      "index": 57,
+      "raw_pfaffian_terms": 324,
+      "recipe": {
+        "attempt": 135,
+        "letters": [
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            1,
+            0,
+            [
+              1
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            0,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              2
+            ]
+          ],
+          [
+            0,
+            1,
+            []
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ],
+          [
+            0,
+            0,
+            [
+              0
+            ]
+          ]
+        ],
+        "pattern": 0
+      },
+      "source_sha256": "6ac45daecb844eee43cfbb734e89d0fbcd851cfc566623fcc0649fd03ad5e6a2",
+      "source_terms": 23764
+    }
+  ],
+  "runs": [
+    {
+      "cpu_seconds": 179.237843146,
+      "max_rss_kib": 420508,
+      "rows_at_end": 58
+    }
+  ],
+  "schema": "independent-sp4-first-identity-images-v1",
+  "shared_inputs": "Native representation conventions and the rational compact-projector mathematical formula. Pfaffian enumeration, raw trace canonicalization, projector arithmetic, differential, and determinant arithmetic are separate implementations.",
+  "verified_rows": 58
+}

@@ -1,0 +1,77 @@
+{
+  "all_six_flavour_word_actions_checked": true,
+  "all_source_and_image_canonical_words_checked": true,
+  "cache_counts": {
+    "canonical": {
+      "currsize": 100000,
+      "hits": 100918,
+      "maxsize": 100000,
+      "misses": 157693
+    },
+    "flavour_word": {
+      "currsize": 49142,
+      "hits": 31478,
+      "maxsize": 80000,
+      "misses": 49142
+    },
+    "one_trace": {
+      "currsize": 40222,
+      "hits": 405074,
+      "maxsize": 80000,
+      "misses": 40222
+    },
+    "q_word": {
+      "currsize": 11702,
+      "hits": 2001,
+      "maxsize": 80000,
+      "misses": 11702
+    }
+  },
+  "checks": [
+    {
+      "cached_arithmetic_cpu_ns": 3136261986,
+      "complete_coefficients_identical": true,
+      "image_polynomial_sha256": "020b7c6dfcee75c095a0517e7932f5486dbbcf880c9f115c42b98f98d7f53d67",
+      "image_terms": 13006,
+      "index": 0,
+      "pattern": 0,
+      "source_polynomial_sha256": "4755b8cd0baac3883d8ef3f23d603b1a52bdf65e458e3f890733701f55d17b79",
+      "source_terms": 2825,
+      "unchanged_arithmetic_cpu_ns": 3548657464
+    },
+    {
+      "cached_arithmetic_cpu_ns": 784628005,
+      "complete_coefficients_identical": true,
+      "image_polynomial_sha256": "123a3b9ea35a6d712856a4ef11f21efb244f39a844af233f633b6f14f0484b1d",
+      "image_terms": 11594,
+      "index": 6,
+      "pattern": 1,
+      "source_polynomial_sha256": "8f8a964cb02cff4e4ad57394a749ebac5ad49dc646d617c28630af5bedad175f",
+      "source_terms": 2343,
+      "unchanged_arithmetic_cpu_ns": 581162432
+    },
+    {
+      "cached_arithmetic_cpu_ns": 5307315479,
+      "complete_coefficients_identical": true,
+      "image_polynomial_sha256": "98896a2fbdea4ba8ec3683dca1f4d4fbf4991d830375efb5274aa4a714783092",
+      "image_terms": 1500,
+      "index": 11,
+      "pattern": 2,
+      "source_polynomial_sha256": "a2aff4252f1fd478c08dd54ea54a9eb2ee7e08d018ae7e588e00eeb6455fc37b",
+      "source_terms": 8535,
+      "unchanged_arithmetic_cpu_ns": 10179318780
+    }
+  ],
+  "code_sha256": {
+    "check_arithmetic.py": "ede170002340bcd98cb454a2f958225a584d9a8125b2b990de37ce6bd3dbde16",
+    "native_cached.py": "327ee0bd2d1770503b858ef59f13e190f8ce89d6a89f587975e1798698530060"
+  },
+  "complete_coefficient_comparisons": 39803,
+  "cpu_ns": 30708365264,
+  "passed": true,
+  "peak_rss_kib": 289872,
+  "schema": "Sp4-independent-native-cache-controls-v1",
+  "score_or_benchmark_speedup_claim": false,
+  "source_sha256": "ab8de404a3630dd73018ce59cc57d170f1fa78cd34b5f5e11325bd1699b68938",
+  "unchanged_literal_Q0_also_checked": true
+}

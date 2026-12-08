@@ -1,0 +1,253 @@
+{
+  "schema": "independent-f4-symmetric26-dual-review-v1",
+  "degree": 4,
+  "packet_sha256": "563537cc649f6fd4e89f6be0c67ee3ff6e4611030c30f2d4569fb6060c526e6a",
+  "packet_uncompressed_sha256": "a946f867ce48e2c92ed3f38bde015473dfa90ef5e246efd2b20f268b8529da1b",
+  "reviewer_sha256": "f7009f8c77734d95c084677e56063b59a8edc4c497241c1e2414529e7b016b34",
+  "native_inputs": {
+    "native_commit": "c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+    "native_sha256": {
+      "algorithms/dual_singlets_20261118/f4/j36_source/first_page/inputs.json.gz": "2246b69a5339fbeccecbdbe9551dbe863b161ac347077cf0c24eafd91c6af26b"
+    },
+    "repository_sha256": {
+      "algorithms/f4_resume_20261204/native26.json.gz": "49ceb60f78e9ac681a1a7c627ebb90b14dfe17e5e773214fc4cc1dd95e6cc8e0",
+      "algorithms/f4_native_checkpoint_20261204/albert_bank/cubic.json": "03ad3705cc69c129c53b4c6b2e43891e910b2c619a7f6a9bf24070b821937221",
+      "algorithms/f4_complete_source_20261124/seventh_ward_complete_inventory.json": "d110832ca9cd8b0bac6d7bf995f095aade1af7a349bc7d6313ddb841de65e548"
+    }
+  },
+  "native_checks": {
+    "generators": 52,
+    "invariant_form_equations": 35152,
+    "weyl_intertwiner_equations": 35152,
+    "casimir_coordinates": 676,
+    "cubic_ordered_nonzero": 294
+  },
+  "seeds": {
+    "scalar_character": {
+      "highest_dynkin": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "casimir": "60",
+      "dimension": 16302,
+      "distinct_weights": 1681,
+      "character_sha256": "2792eb101bd31f2f2f49aa9f60fbfc4a0ed7eebb6c04213c8c2a30392d201b99"
+    },
+    "blocks": [
+      {
+        "ghosts": [
+          0,
+          0
+        ],
+        "weight_slots": 255,
+        "tensor_multiplicity": 14,
+        "symmetric_multiplicity": 12,
+        "exact_equations": 12648,
+        "modular_rank_checks": [
+          {
+            "prime": 1009,
+            "full_rank": 241,
+            "symmetric_rank": 243,
+            "seed_rank": 12
+          },
+          {
+            "prime": 1013,
+            "full_rank": 241,
+            "symmetric_rank": 243,
+            "seed_rank": 12
+          }
+        ]
+      },
+      {
+        "ghosts": [
+          1,
+          0
+        ],
+        "weight_slots": 66,
+        "tensor_multiplicity": 6,
+        "symmetric_multiplicity": 6,
+        "exact_equations": 1104,
+        "modular_rank_checks": [
+          {
+            "prime": 1009,
+            "full_rank": 60,
+            "symmetric_rank": 60,
+            "seed_rank": 6
+          },
+          {
+            "prime": 1013,
+            "full_rank": 60,
+            "symmetric_rank": 60,
+            "seed_rank": 6
+          }
+        ]
+      },
+      {
+        "ghosts": [
+          1,
+          1
+        ],
+        "weight_slots": 255,
+        "tensor_multiplicity": 6,
+        "symmetric_multiplicity": 6,
+        "exact_equations": 7512,
+        "modular_rank_checks": [
+          {
+            "prime": 1009,
+            "full_rank": 249,
+            "symmetric_rank": 249,
+            "seed_rank": 6
+          },
+          {
+            "prime": 1013,
+            "full_rank": 249,
+            "symmetric_rank": 249,
+            "seed_rank": 6
+          }
+        ]
+      }
+    ]
+  },
+  "mixed": {
+    "modular_reconstruction": [
+      {
+        "prime": 1009,
+        "rank": 23,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          15,
+          17,
+          18,
+          28,
+          60,
+          61,
+          62,
+          73,
+          129,
+          255,
+          256,
+          257,
+          259,
+          260,
+          270,
+          272,
+          273
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "determinant": 51,
+        "complete_output_rows": 7380,
+        "rebuilt_coefficients": 177120
+      },
+      {
+        "prime": 1013,
+        "rank": 23,
+        "rows": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          15,
+          17,
+          18,
+          28,
+          60,
+          61,
+          62,
+          73,
+          129,
+          255,
+          256,
+          257,
+          259,
+          260,
+          270,
+          272,
+          273
+        ],
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22
+        ],
+        "determinant": 732,
+        "complete_output_rows": 7380,
+        "rebuilt_coefficients": 177120
+      }
+    ],
+    "independent_exact_kernel": [
+      {
+        "kernel": 0,
+        "complete_rational_coordinates": 7380,
+        "combined_nonzero_seed_coordinates": 578
+      }
+    ],
+    "exported_rational_kernel_checks": 6579,
+    "complete_coordinate_inventory": 7380
+  },
+  "scalar_quotient_copies": 1,
+  "accepted_complete_mixed_block": true,
+  "attribution": {
+    "kind": "internal AI review",
+    "agent_task": "score_audit"
+  },
+  "scope": "Complete homogeneous mixed block for the stated scalar irreducible; no full seventh-power second-map decision.",
+  "shared_mathematical_inputs": [
+    "Pinned native F4 structure constants and invariant form",
+    "Pinned native 26 representation and invariant cubic",
+    "Extremal tensor characterization and harmonic Casimir recurrence"
+  ],
+  "independent_implementation": "Direct exterior signs, multiplicity differentiation, transposed scalar coordinates, full Weyl/Freudenthal character, complete extremal matrix ranks, ordered raised bracket and exact kernel contraction; no producer imports."
+}

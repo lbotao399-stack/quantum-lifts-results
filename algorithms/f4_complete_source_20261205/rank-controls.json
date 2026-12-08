@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "seed": 202612051,
+  "prime": 1009,
+  "cases": [
+    {
+      "rows": 32,
+      "columns": 82,
+      "rank": 32,
+      "determinant": 441
+    },
+    {
+      "rows": 64,
+      "columns": 82,
+      "rank": 64,
+      "determinant": 80
+    },
+    {
+      "rows": 90,
+      "columns": 82,
+      "rank": 65,
+      "determinant": 912
+    }
+  ],
+  "restart_exact": true,
+  "implementation": "independent python-flint rank, determinant and full RREF",
+  "retained_test_attempt": "First test invocation used unsupported flint slicing, raised TypeError before any scientific run; repeated with tolist yielded full checks."
+}

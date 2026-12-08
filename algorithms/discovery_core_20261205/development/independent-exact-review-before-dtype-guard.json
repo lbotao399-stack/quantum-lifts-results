@@ -1,0 +1,18 @@
+{
+  "complete_runs": 98,
+  "correctly_unfinished_runs": 76,
+  "exact_rank_or_minor_comparisons": 181,
+  "independent_oracle": "Python Fraction left-to-right dense Gaussian elimination and exact original-minor determinant",
+  "invalid_input_rejections": 5,
+  "passed": true,
+  "prime_divisible_minor_is_not_rejected_as_Q_zero": true,
+  "schema": "independent-exact-sparse-review-v1",
+  "selected_minor_order_and_sign_verified": true,
+  "source_pins": {
+    "exact_rank.py": "dbf707cf1cfe30fc51b61f3cae711e1fef76b8b2cd5ac81b7579be618585420d",
+    "exact_schur.cpp": "277365032cedf0b7598a9a4307e4b4a6be04a4d5229d6c0c3d27d3ed5acfd6c7",
+    "independent_exact_review.py": "620373a42dc2d4cf7f260762f691d164550423f7a59fca7495a64b113c80aedd",
+    "sparse_rank.py": "2063726e2b1d7e785acdb28743d3fe3f3e8c8bbef21536d4274e78a06be98fa7"
+  },
+  "wall_ns": 2567239392
+}

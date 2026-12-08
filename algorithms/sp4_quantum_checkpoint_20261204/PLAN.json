@@ -1,0 +1,18 @@
+{
+  "schema": "sp4-incoming-continued-augmented-rank-v1",
+  "date": "2026-12-04",
+  "base_commit": "d90f8520d4e4c8cf2b22d7e35a000015288166fd",
+  "status": "calculation_in_progress",
+  "existing_plan": "algorithms/sp4_incoming_20261204/AUGMENTED_RANK_PLAN.json",
+  "input_archive_sha256": "94aabf0a4588a985b18337d83b31b3232e88f9c973de85d1cbaab0746077bc1d",
+  "construction": "Run the unchanged registered augmented_identity_rank.py in bounded resumable chunks.",
+  "acceptance": "Independent rank115 and rank196 lower-bound checks plus published exact dimensions. A partial lower bound does not decide incoming cohomology.",
+  "resource_policy": {
+    "workers": 1,
+    "frozen_cpu_hard_seconds": 600,
+    "frozen_address_space_hard_bytes": 3221225472,
+    "observed_initial_peak_rss_kib": 492796,
+    "initial_requested_soft_cpu_seconds": 100
+  },
+  "score_points_claimed": 0
+}

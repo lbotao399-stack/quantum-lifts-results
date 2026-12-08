@@ -1,0 +1,134 @@
+{
+  "cases": [
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 4,
+      "degree": 0,
+      "output_mutation_safe": true,
+      "points": 1,
+      "prime_independent_cache_hit": true,
+      "words": 4
+    },
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 8,
+      "degree": 0,
+      "output_mutation_safe": true,
+      "points": 2,
+      "prime_independent_cache_hit": true,
+      "words": 4
+    },
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 8,
+      "degree": 1,
+      "output_mutation_safe": true,
+      "points": 1,
+      "prime_independent_cache_hit": true,
+      "words": 4
+    },
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 16,
+      "degree": 1,
+      "output_mutation_safe": true,
+      "points": 2,
+      "prime_independent_cache_hit": true,
+      "words": 4
+    },
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 15,
+      "degree": 2,
+      "output_mutation_safe": true,
+      "points": 1,
+      "prime_independent_cache_hit": true,
+      "words": 5
+    },
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 30,
+      "degree": 2,
+      "output_mutation_safe": true,
+      "points": 2,
+      "prime_independent_cache_hit": true,
+      "words": 5
+    },
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 20,
+      "degree": 3,
+      "output_mutation_safe": true,
+      "points": 1,
+      "prime_independent_cache_hit": true,
+      "words": 5
+    },
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 40,
+      "degree": 3,
+      "output_mutation_safe": true,
+      "points": 2,
+      "prime_independent_cache_hit": true,
+      "words": 5
+    },
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 25,
+      "degree": 4,
+      "output_mutation_safe": true,
+      "points": 1,
+      "prime_independent_cache_hit": true,
+      "words": 5
+    },
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 50,
+      "degree": 4,
+      "output_mutation_safe": true,
+      "points": 2,
+      "prime_independent_cache_hit": true,
+      "words": 5
+    },
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 30,
+      "degree": 5,
+      "output_mutation_safe": true,
+      "points": 1,
+      "prime_independent_cache_hit": true,
+      "words": 5
+    },
+    {
+      "changed_integer_matrix_forces_recomputation": true,
+      "coordinates_per_comparison": 60,
+      "degree": 5,
+      "output_mutation_safe": true,
+      "points": 2,
+      "prime_independent_cache_hit": true,
+      "words": 5
+    }
+  ],
+  "exact_coordinate_comparisons": 1224,
+  "integer_oracle": "Independent Python arbitrary-precision matrix and exterior products",
+  "invalid_input_rejections": 12,
+  "passed": true,
+  "schema": "independent-bounded-integer-trace-review-v1",
+  "scope": "Arithmetic word evaluation and complete integer frame coordinates; no new cohomology or score claim",
+  "source_sha256": {
+    "exact_trace.py": "15fce4a5c823a7474006d4ff725283b58af758a549899876b0ee86c02a41b581",
+    "independent_exact.py": "71c6afccc1c048719a67ddd95063f2998e04b67773d3bf9caa1ab6e76c84714b",
+    "independent_review.py": "84709da454436e94d7496ff2140de3645df1f6d8f3a8055aa5cf3af2a778312f",
+    "integer_trace.cpp": "59ca42b5676ea34df208431227216723192d9125ca4bbf109e4484411c94fc3d"
+  },
+  "statistics": {
+    "cache_accounted_peak_bytes": 266040,
+    "cache_hits": 168,
+    "computed_words": 112,
+    "evicted_words": 0,
+    "maximum_word_bound": 4299816960,
+    "native_batches": 24,
+    "word_requests": 280
+  },
+  "wall_ns": 3270255551
+}

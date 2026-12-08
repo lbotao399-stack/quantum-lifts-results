@@ -1,0 +1,76 @@
+{
+  "schema": "f4-versioned-publication-engineering-review-v1",
+  "source_packet_commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+  "checker_sha256": "46bc8968741373ee850942f3b1cfea3a25c4174eda818b4a62eba9cf1aa0ce6e",
+  "fixture_supplement_sha256": "08173950d8fda3004dfacfea601f0ab39b2498f2bf1cba062d27b2948dea840e",
+  "baseline_current_inventory_passed": true,
+  "cache_exception_verified": true,
+  "counterexamples": [
+    {
+      "case": "unlisted file",
+      "rejected": true,
+      "reason": "Current packet inventory mismatch: {\"missing_files\": [], \"unlisted_files\": [\"unlisted.json\"]}"
+    },
+    {
+      "case": "missing reviewed addition",
+      "rejected": true,
+      "reason": "Current packet inventory mismatch: {\"missing_files\": [\"seventh_dotted_spin.py\"], \"unlisted_files\": []}"
+    },
+    {
+      "case": "modified original checker",
+      "rejected": true,
+      "reason": "Byte count or SHA-256 differs from the explicit pin: algorithms/f4_complete_source_20261124/publication.py"
+    },
+    {
+      "case": "modified reviewed addition",
+      "rejected": true,
+      "reason": "Byte count or SHA-256 differs from the explicit pin: algorithms/f4_complete_source_20261124/seventh_dotted_spin.py"
+    },
+    {
+      "case": "silently refreshed inherited pin",
+      "rejected": true,
+      "reason": "The complete current inventory differs from the frozen packet plus explicit changes"
+    },
+    {
+      "case": "omitted inherited inventory entry",
+      "rejected": true,
+      "reason": "The complete current inventory differs from the frozen packet plus explicit changes"
+    },
+    {
+      "case": "bytecode outside __pycache__",
+      "rejected": true,
+      "reason": "Current packet inventory mismatch: {\"missing_files\": [], \"unlisted_files\": [\"unlisted.pyc\"]}"
+    }
+  ],
+  "counterexample_count": 7,
+  "complete_historical_input_check": "passed",
+  "scope": "Mechanical byte-integrity tests only; the final merged D04_STATUS.md remains for the integration owner to pin.",
+  "complete_standalone_verifier_result": {
+    "baseline_commit": "52a3cf5abfe0decd9d88fd12784b05582e18f82a",
+    "checker_sha256": "46bc8968741373ee850942f3b1cfea3a25c4174eda818b4a62eba9cf1aa0ce6e",
+    "complete_current_files_authenticated": 87,
+    "explicit_additions": 24,
+    "explicit_revisions": 4,
+    "frozen_payload_files_authenticated": 62,
+    "ignored_path_components": [
+      "__pycache__"
+    ],
+    "original_manifest_sha256": "befd9f71110af0fefe67dc665e6660ef7e50d85b0a82b2c401632b86ffd24d60",
+    "original_public_input_bytes_authenticated": 2724659,
+    "original_public_input_files_authenticated": 100,
+    "passed": true,
+    "schema": "f4-versioned-publication-verification-v1",
+    "scientific_gate_award": false,
+    "scope": "mechanical-publication-integrity-only",
+    "separate_seventh_minimal_input_authenticated": {
+      "bytes": 1406,
+      "commit": "d7f5f88bc17ba457654cc00d00fc412c778e4064",
+      "path": "algorithms/f4_resume_20261204/native26.json.gz",
+      "sha256": "49ceb60f78e9ac681a1a7c627ebb90b14dfe17e5e773214fc4cc1dd95e6cc8e0"
+    },
+    "supplement_sha256": "08173950d8fda3004dfacfea601f0ab39b2498f2bf1cba062d27b2948dea840e"
+  },
+  "complete_standalone_wall_seconds": 0.776630032999492,
+  "fixture_pass_receipt_sha256": "e8301fb6713a4d674c5bf7691816ef4ba008fb7c0b2e6b2e2045f66b91fa7bf1",
+  "passed": true
+}

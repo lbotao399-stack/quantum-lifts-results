@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "source": "algorithms/symplectic_independent_20261204/inputs/sp3-final/identities-9.json.gz",
+  "source_sha256": "5b7fe58a0339f7d055973a407724758dd86605c1b7962e33daf844a963a89f73",
+  "verifier_sha256": "65083cca5c6618e1e760041ece72083f092dec2a0d33c3f3b1cef2b1415602ee",
+  "character_verifier_sha256": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876",
+  "rank": 3,
+  "length": 9,
+  "weight": [
+    3,
+    3,
+    5,
+    0,
+    0
+  ],
+  "complete_relations_independently_reconstructed": 181,
+  "exact_projected_coordinate_terms": 75068,
+  "all_exact_polynomials_match": true,
+  "all_recipe_charges_and_native_letters_verified": true,
+  "all_raising_residuals_zero": true,
+  "independent_minor": {
+    "prime": 1000003,
+    "determinant": 944495
+  },
+  "independent_character": {
+    "finite_dimension": 2689,
+    "stable_dimension": 2870,
+    "finite_weight_multiplicities": [
+      11857,
+      9168
+    ],
+    "stable_weight_multiplicities": [
+      12626,
+      9756
+    ],
+    "relation_dimension": 181,
+    "literal_young_diagram_controls": 918
+  },
+  "native_imports": [],
+  "wall_seconds": 6.149351,
+  "cpu_seconds": 6.19737,
+  "peak_rss_kib": 202308
+}

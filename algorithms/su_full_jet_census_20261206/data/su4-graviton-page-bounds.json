@@ -1,0 +1,818 @@
+{
+  "colours": 4,
+  "cutoff": 28,
+  "input_sha256": {
+    "su4-taylor-hooks.json": "e8cc0c1bd56a09c3190b9f6e68465bd8ef30aa33bec1852c5454d2578c9daaaf",
+    "su4-full-window-hooks.json": "6b8e86e2288dc5b651efe33b27ccfaeff81a34f782eac72a51be48664bf49cb4",
+    "su4-level24-ten-edges.json": "be00fc70aa51b2a54426e7b29257316208116c08315027755b5c59a902dc63ec",
+    "su4-pure-all-lengths.json": "421d365fd088f0189c862ddd87f5fa5320ab272bc34cc80aff07d58da168d9bc",
+    "su4-next-rotation-lengths.json": "00088c60a17a67b352934b2ce2fd7c3ca1b1c88c1d3305a1a7b2d3ec7a9a1061",
+    "su4-next-rotation-lengths-review.json": "96406f5ede951432e62c5289a222b21510f8c570dd372706f975a53a085e466a",
+    "su4-next-rotation-charges.json": "3e90582f8e5e6cc3c54eeab4e16be778bbb7af6ccd4413f7a6cb2a5d21979fac",
+    "su4-next-rotation-charges-review.json": "d0344779e8493fc6375bf8ae68e0483a0bf381a9c5fc4371308102cdd1d51ea5",
+    "su4-level24-formal-charges.json": "76fa4c40b890d101847d2e1cf94e1f574a6ef9fd8540de1dc508e81df5d1d072",
+    "su4-level24-formal-charges-review.json": "5d8166770ae3dbcca8ffb123468f36787db032b09e1aaac40852704a33138499",
+    "su4-evaluated-products.json": "85bac2e133cbcb42877fea817517bd7f33ae5c85e8ac1b5521910d14ce8af19c",
+    "su4-evaluated-products-review.json": "eb2c9ff7f2422a139567e7076e67bd0429ce6dcecbea6fb602c74cecccdc7e35",
+    "su4-level24-balanced-products.json": "48963b786266946847a9d316685ab47b04483f29f5065a3565dd2224f8f17aff",
+    "su4-level24-balanced-products-review.json": "7a60c844a4a7eaa126a4053bebd97593fe8a9dfd7de2ab1d6e9ce81d7727765b",
+    "su4-higher-graviton-faces.json": "21ba0b2dfe0adc77c71abdaf34b56228329ae40e4f40e2251359c95d67301179",
+    "su4-higher-graviton-faces-review.json": "52a9b562f1dd05cc3430b839024ff08044e66fc518656403de5007df71676f0a",
+    "su4-taylor-component-indices.json": "9c9678f6b6b8b1b9866041801da4c0857c42816d69e9b52fc36aed56d7953d1e",
+    "su4-taylor-component-indices-review.json": "a9945aa67ef9757c2811075c3e6ce9bcc338643db525a2a9ba4e8854b3940ce9",
+    "su4-taylor-page-indices.json": "b151765a98695a4481b3b8d7f80822f4a23f3ed092712f1a31567b130345096a",
+    "su4-taylor-page-indices-review.json": "24228f9fcde510563288042c6a3a0bd08bc1bc1254e2250316f88baae15a949a"
+  },
+  "product_diagrams": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    [
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      3,
+      2,
+      2,
+      1
+    ],
+    [
+      3,
+      3,
+      3,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      2,
+      2,
+      1
+    ],
+    [
+      4,
+      3,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      3,
+      2,
+      1,
+      1
+    ],
+    [
+      4,
+      4,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      2,
+      2
+    ],
+    [
+      5,
+      3,
+      1,
+      1,
+      1
+    ],
+    [
+      6,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "cartan_injective_product_diagrams": [
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      2,
+      1
+    ],
+    [
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      2,
+      2,
+      2
+    ],
+    [
+      3,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      3,
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      3,
+      3,
+      2,
+      2,
+      1
+    ],
+    [
+      3,
+      3,
+      3,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      2,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      2,
+      2,
+      2,
+      1
+    ],
+    [
+      4,
+      3,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      4,
+      3,
+      2,
+      1,
+      1
+    ],
+    [
+      4,
+      4,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      2,
+      1,
+      1
+    ],
+    [
+      5,
+      2,
+      2,
+      2
+    ],
+    [
+      5,
+      3,
+      1,
+      1,
+      1
+    ],
+    [
+      6,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  ],
+  "excluded_arrows": [
+    {
+      "source": [
+        1,
+        0,
+        7,
+        3,
+        2
+      ],
+      "target": [
+        3,
+        2,
+        5,
+        1,
+        0
+      ],
+      "source_closed": false,
+      "target_injective": true
+    },
+    {
+      "source": [
+        1,
+        1,
+        7,
+        2,
+        2
+      ],
+      "target": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ],
+      "source_closed": false,
+      "target_injective": true
+    },
+    {
+      "source": [
+        2,
+        0,
+        7,
+        2,
+        2
+      ],
+      "target": [
+        4,
+        2,
+        5,
+        0,
+        0
+      ],
+      "source_closed": false,
+      "target_injective": true
+    }
+  ],
+  "newly_exact_final_charges": [],
+  "levels": {
+    "0": {
+      "previous": 1,
+      "gain": 0,
+      "lower": 1
+    },
+    "2": {
+      "previous": 0,
+      "gain": 0,
+      "lower": 0
+    },
+    "3": {
+      "previous": 0,
+      "gain": 0,
+      "lower": 0
+    },
+    "4": {
+      "previous": 6,
+      "gain": 0,
+      "lower": 6
+    },
+    "5": {
+      "previous": 6,
+      "gain": 0,
+      "lower": 6
+    },
+    "6": {
+      "previous": 19,
+      "gain": 0,
+      "lower": 19
+    },
+    "7": {
+      "previous": 30,
+      "gain": 0,
+      "lower": 30
+    },
+    "8": {
+      "previous": 69,
+      "gain": 0,
+      "lower": 69
+    },
+    "9": {
+      "previous": 112,
+      "gain": 0,
+      "lower": 112
+    },
+    "10": {
+      "previous": 222,
+      "gain": 0,
+      "lower": 222
+    },
+    "11": {
+      "previous": 420,
+      "gain": 0,
+      "lower": 420
+    },
+    "12": {
+      "previous": 831,
+      "gain": 0,
+      "lower": 831
+    },
+    "13": {
+      "previous": 1530,
+      "gain": 0,
+      "lower": 1530
+    },
+    "14": {
+      "previous": 2844,
+      "gain": 0,
+      "lower": 2844
+    },
+    "15": {
+      "previous": 5220,
+      "gain": 0,
+      "lower": 5220
+    },
+    "16": {
+      "previous": 9486,
+      "gain": 0,
+      "lower": 9486
+    },
+    "17": {
+      "previous": 17064,
+      "gain": 0,
+      "lower": 17064
+    },
+    "18": {
+      "previous": 30603,
+      "gain": 0,
+      "lower": 30603
+    },
+    "19": {
+      "previous": 54420,
+      "gain": 0,
+      "lower": 54420
+    },
+    "20": {
+      "previous": 96243,
+      "gain": 0,
+      "lower": 96243
+    },
+    "21": {
+      "previous": 169088,
+      "gain": 0,
+      "lower": 169088
+    },
+    "22": {
+      "previous": 295368,
+      "gain": 0,
+      "lower": 295368
+    },
+    "23": {
+      "previous": 512754,
+      "gain": 0,
+      "lower": 512754
+    },
+    "24": {
+      "previous": 885454,
+      "gain": 0,
+      "lower": 885454
+    },
+    "25": {
+      "previous": 1518630,
+      "gain": 0,
+      "lower": 1518630
+    },
+    "26": {
+      "previous": 2585430,
+      "gain": 0,
+      "lower": 2585430
+    },
+    "27": {
+      "previous": 4335524,
+      "gain": 0,
+      "lower": 4335524
+    },
+    "28": {
+      "previous": 7250853,
+      "gain": 0,
+      "lower": 7250853
+    }
+  },
+  "window_lower": 17772227
+}

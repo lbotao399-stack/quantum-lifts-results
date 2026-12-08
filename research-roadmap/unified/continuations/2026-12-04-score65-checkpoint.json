@@ -1,0 +1,312 @@
+{
+  "schema": "research-continuation-v1",
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "goal": "Reach 65 under the unchanged unified rubric; publish verified intermediate results promptly.",
+  "start_main_commit": "f211a54107d2d44128538bf445f293837640762a",
+  "start_research_commit": "d90f8520d4e4c8cf2b22d7e35a000015288166fd",
+  "main_score_at_start": 55,
+  "accepted_research_score": 57,
+  "new_points_this_continuation": 0,
+  "score_policy_changed": false,
+  "verified_checkpoint": {
+    "result": "Independent resumed scientific review retains the two previously accepted physical diagnostic and calibration gates.",
+    "review": "research-roadmap/unified/reviews/2026-12-04-score57-resume-independent.md",
+    "gates": [
+      "L-G01",
+      "L-G02"
+    ],
+    "scope": "Existing accepted evidence, not a new target spectrum or new research score."
+  },
+  "active_calculations": [
+    {
+      "task": "F4 native predecessor source/action recovery",
+      "directory": "algorithms/f4_native_checkpoint_20261204",
+      "status": "native_terminal_lower_bound543_verified_complete3720_source_and_full_actions_open",
+      "required_result": "Exact native opened jet evaluation with complete coordinate controls; the full 10007 -> 3720 -> 704 obligation remains.",
+      "score_claim": "None until the complete unchanged L-C04 test passes.",
+      "completed_result": {
+        "source_coordinates_per_recipe": 208,
+        "action_coordinates_per_recipe": 312,
+        "complete_control_coefficients": 4160,
+        "independent_scalar_coordinate_checks": 632,
+        "scientific_sha256": "2354193b3582757833ca2c14b897d63c695ec9c179fa6b27fa708f2875aec2d3",
+        "producer_peak_rss_bytes": 46059520,
+        "independent_peak_rss_bytes": 46534656,
+        "independent_review": "algorithms/f4_native_checkpoint_20261204/INDEPENDENT_REVIEW.md"
+      },
+      "exterior_result": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/hessian",
+        "complete_exterior_coefficients": 389376,
+        "complete_action_coefficients": 1248,
+        "batch_vs_row_entry_comparisons": 389376,
+        "literal_scalar_controls": 592,
+        "fresh_reviewer_scalar_checks": 32,
+        "scientific_sha256": "6095c4050ceace7ee5cd7264c632948ffde7493b37da0981852bca245c1048a5",
+        "producer_cpu_ns": 187208277631,
+        "producer_peak_rss_bytes": 175562752,
+        "independent_review": "algorithms/f4_native_checkpoint_20261204/hessian/INDEPENDENT_REVIEW.md",
+        "frozen_reporting_erratum": "312*311/2=48516 distinct off-diagonal pairs plus312 diagonals; the producer checked all97344 ordered skew entries."
+      },
+      "split_trace_result": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/hessian/split_trace",
+        "proof": "Exact exterior outer product of the two partial native gradients, including all even spectator factors.",
+        "complete_entry_comparisons": 389376,
+        "literal_scalar_controls": 256,
+        "fresh_reviewer_controls": 24,
+        "scientific_sha256": "026030cd3395cd7fb7decb3627bcd851ea1287eacd5ee3b78fb41b9a29c0614d",
+        "producer_cpu_seconds": "68.492448787",
+        "producer_peak_rss_bytes": 46444544,
+        "score_points": 0
+      },
+      "terminal_result": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/terminal",
+        "complete_derivatives_per_recipe": 208,
+        "literal_derivative_comparisons": 832,
+        "independent_commutator_entries": 562432,
+        "fresh_reviewer_scalar_checks": 16,
+        "scientific_sha256": "7194e55d2c2d64d6bf66fb80607ed1ae36fc2ca89c31ceb574ee55475a78404e",
+        "peak_rss_bytes": 59293696,
+        "native_relation_rank": 64,
+        "generic_point_functional_upper_bound": 144,
+        "score_points": 0
+      },
+      "compiled_native_result": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/middle_native",
+        "complete_coordinate_comparisons": 41600,
+        "literal_scalar_controls": 288,
+        "independent_commutator_entries": 578656,
+        "fresh_review_vectors": 6,
+        "fresh_review_scalar_checks": 26,
+        "scientific_sha256": "2b1496e34fcf93ad17fa23634201f3f8502471aa23818701ff600f360745431d",
+        "producer_cpu_seconds": "56.262025134",
+        "producer_peak_rss_bytes": 140009472,
+        "score_points": 0
+      },
+      "active_terminal_basis_trial": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/basis_saturation",
+        "candidate_count": 4990,
+        "points": 5,
+        "raw_coordinates_per_candidate": 1040,
+        "target_dimension": 704,
+        "native_basis_complete": false,
+        "producer_CPU_cap_seconds": 1800,
+        "independent_replay_CPU_cap_seconds": 1200,
+        "status": "completed_bounded_primary_and_complete_selected_native_verification",
+        "scope": "Finite candidate lower bound until a character-sized native minor is independently certified; trace spanning is not assumed.",
+        "attempted_candidates": 4605,
+        "unattempted_candidates": 385,
+        "sampled_frame_rank": 543,
+        "retained_gradient_coordinates": 4789200,
+        "primary_CPU_seconds": "1775.4898193769998",
+        "primary_peak_RSS_bytes": 440987648,
+        "primary_scientific_sha256": "ceec18ffafe10008f8f695ee0f4139736a03506a0f94e569da91091cdec0bd6a",
+        "primary_archive_files": 513,
+        "primary_archive_sha256": "0f1623d2fe801420de6faad0bdd622363da873e43940a0fc7ff65f1ca7d5df85",
+        "complete_independent_native543_replay": true,
+        "independently_certified_native_lower_bound": 543,
+        "remaining_terminal_directions": 161,
+        "independent_coordinate_comparisons": 564720,
+        "independent_scalar_comparisons": 2715,
+        "exact_native_duality_entries": 294849,
+        "selected_basis_second_prime_rank": 543,
+        "selected_basis_second_prime": 1013,
+        "original_1200_trial_complete": false,
+        "original_native_replay_rows": 433,
+        "distinct_supplement_rows": 110,
+        "distinct_supplement_CPU_bound_seconds": 180,
+        "combined_conservative_validation_CPU_bound_seconds": 1380,
+        "additional_evaluator_and_checker_CPU_seconds": "87.05174991",
+        "combined_conservative_validation_CPU_charge_seconds": "1272.078168216",
+        "native_verification_sha256": "ef69f2167d7eeb8fda08ff898fe52313446204fee0295eb94f701a8dc1d12edb",
+        "final_review": "algorithms/f4_native_checkpoint_20261204/basis_saturation/FINAL_RESULT_REVIEW.md",
+        "next_calculation": "Register and execute a separately validated full-cubic native network evaluator; establish actual new directions before any completeness claim. Complete3720-source and fullincoming/outgoing action remain required."
+      },
+      "full_adjoint_input": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/adjoint_native",
+        "matrices": 52,
+        "nonzero_integral_entries": 1196,
+        "common_denominator": 1,
+        "independent_native26_bracket_entries": 1827904,
+        "independent_adjoint_bracket_entries": 7311616,
+        "invariant_form_checks": 140608,
+        "scientific_sha256": "6f4239cfd07749013640aa0281d5f2fee55060cc06df8dae31dbef8aac07b544",
+        "candidate_bank_evaluated": false,
+        "score_points": 0
+      },
+      "literal_cubic_handoff": {
+        "directory": "algorithms/f4_native_checkpoint_20261204/albert_bank",
+        "recipes": 4096,
+        "finite_colour_evaluations": 0,
+        "production_registered": false,
+        "score_points": 0
+      }
+    }
+  ],
+  "resource_and_recovery_policy": {
+    "scientific_source_pins_preserved": true,
+    "bounded_worker_stages": true,
+    "persist_actual_partial_ranks": true,
+    "publish_only_verified_claims": true,
+    "record_failed_and_interrupted_attempts": true,
+    "unmet_gates_earn_zero": true
+  },
+  "resume": [
+    "Read this file, the current unified SCORECARD.md and the active calculation directories.",
+    "Authenticate every inherited checkpoint and continue from its last complete recipe; do not repeat successful mathematical stages.",
+    "Independently reconstruct each decisive certificate before upgrading its status or publishing a scientific conclusion.",
+    "Commit each accepted result separately, update this checkpoint, and keep all 67 gate tests and prerequisites unchanged."
+  ],
+  "published_checkpoints": [
+    {
+      "commit": "25f896c8d9a7a45dc9deee19a2bb864465fddff1",
+      "result": "Rechecked accepted score57 and persisted continuation state."
+    },
+    {
+      "commit": "4720a05cf8c3667c46370c978bfb5eb3dac8524c",
+      "result": "Complete F4 third-jet recipe source/action oracle, independent replay and review; no score change."
+    },
+    {
+      "commit": "6d28d540af23c7993c0b3379194adf7496de044b",
+      "result": "Complete native F4 exterior matrices, literal controls, independent review and explicit reporting erratum; no score change."
+    },
+    {
+      "commit": "6f43999799ef80b2dc680ea8784ab4bf2a55e865",
+      "result": "Exact separated odd-trace exterior contraction and complete implementation controls; no score change."
+    },
+    {
+      "commit": "c77b13c9a11dac62ff7ec8ea9d54711a569a1e82",
+      "result": "Complete native F4 terminal derivatives and exact generic frame constraints; no score change."
+    },
+    {
+      "commit": "0d2d6f200b3770e6fdf99155acb521e09a3cda25",
+      "result": "Independent completeSp4I10rank16, preserved188/195 attempts and exact Cartan aggregation method; complete195replay remains pending."
+    },
+    {
+      "commit": "caf1aa5f81dfdff0cfd5f4c3d1d51089470ea3c6",
+      "result": "Compiled full native F4 opening with41600 complete coordinate comparisons and578656 independent commutator entries; no score change."
+    },
+    {
+      "commit": "bac412ed3920cc7895ecb3d63d7d110f12f77ab7",
+      "result": "Fresh independentSp4boundaryrank116 andcompleteidentitydimension311; stopped123/132sourceattempts preserved;195replay stillpending."
+    },
+    {
+      "commit": "f1370abd7261494712a4f592463cc36b13bfb70f",
+      "result": "Full native52 adjoint F4 representation in unchangedbasis; allnative26andadjointbracketentries independentlychecked; no scorechange."
+    },
+    {
+      "commit": "55340f45e29ff6af5198796337e19b5f2efb19a6",
+      "result": "CompleteSp4incomingvanishing,311rationalbasis andformalallordersurvival withindependentfinalreview; scoreunchanged."
+    },
+    {
+      "commit": "af7b72ca4e395561fb065a6bbae0ee11c956179b",
+      "result": "FullF4primaryarchive513files/4789200derivatives, sampledrank543, explicitresourcecapand385unattemptedcandidates; permittedfullcubicdefinitionswithzeronativeevaluations."
+    }
+  ],
+  "observed_parallel_commits": [
+    {
+      "commit": "5e2d84562218f0aed5ab65b06e5d2099dfd0fd7c",
+      "scope": "PublicSp4incoming-frame recovery registration; preserved without claiming its completion."
+    },
+    {
+      "commit": "2f013c93bfc2599870dba8efbe30c0d549f3c035",
+      "scope": "PublicF4middle-basis trial and batched-native registration; preserved without claiming its completion."
+    },
+    {
+      "commit": "d3c1c39eceb8038341d160661d42740128a7714e",
+      "scope": "Public F4 middle-source trial sources preserved without completion claim."
+    },
+    {
+      "commit": "f117083b149e5e24d629a4ec91c788bb70f0fdf6",
+      "scope": "Public Sp4 boundaryrank116 witness preserved unchanged and freshly independently audited."
+    },
+    {
+      "commit": "05719df3e17c57afab9ee03e8e39bfcfdf3c0726",
+      "scope": "Superseded Sp4 recovery attempt and parallel continuation preserved."
+    },
+    {
+      "commit": "02a595b564dfb9b63959c0424dfb0e3e18f0f6bd",
+      "scope": "Separate public Sp4 cached-native replay registration preserved."
+    },
+    {
+      "commit": "f1fae4d2ad703afcdec2810b4fdde99c4b7bc339",
+      "scope": "Public F4 third-jet andterminalcandidate registrations preserved withoutcompletionclaim."
+    },
+    {
+      "commit": "2e65286a5c7ac39a0c2a49443b40159c9e527616",
+      "scope": "Separate completeSp4incoming/non-torsion certificate retained unchanged."
+    }
+  ],
+  "completed_calculations": [
+    {
+      "task": "Sp4 parent complete incoming-channel decision",
+      "directory": "algorithms/sp4_quantum_checkpoint_20261204",
+      "status": "complete_independently_verified_incoming_vanishing_and_formal_survival",
+      "required_result": "Completed:195 full independent native rows and the116-boundary witness saturate the311-dimensional identity space.",
+      "score_claim": "None. This is a continuation of a known class, not a retrospectively registered new Pro-budget discovery.",
+      "current_method": "Complete disjoint independent native reconstruction, full195+116 stdlib determinant checks, exact311-dimensional recipe basis and authenticated outgoing/charge proof.",
+      "retained_lower_bound_candidate": {
+        "combined_rank": 195,
+        "minor_determinant": 919103,
+        "prime": 1000003,
+        "original_goal": 196,
+        "goal_achieved": false,
+        "independent_replay_complete": true,
+        "prospective_bound_after_replay": "Accepted equality:dim H11(C/I)=311-195-116=0.",
+        "exact_combined_rational_rank": 195,
+        "original_goal_impossible": "Every combinedQ0/Cartan map kills116 independent boundaries in dimension311, so its rank is at most195."
+      },
+      "accepted_I10_result": {
+        "source_identity_dimension": 16,
+        "exact_rational_image_rank": 16,
+        "native_word_minor_determinant": 372995,
+        "prime": 1000003,
+        "independent_full_image_coefficients": 274429,
+        "independent_Gram_entries": 256,
+        "resulting_I11_rank_upper_bound": 116,
+        "independent_review": "algorithms/sp4_quantum_checkpoint_20261204/I10_INDEPENDENT_REVIEW.md"
+      },
+      "accepted_I11_result": {
+        "exact_rational_image_rank": 116,
+        "lower_bound_minor": 877617,
+        "prime": 1000003,
+        "fresh_exact_source_terms": 9159,
+        "fresh_exact_image_terms": 28582,
+        "source_basis_complete_claim": false,
+        "external_commit": "f117083b149e5e24d629a4ec91c788bb70f0fdf6",
+        "fresh_review": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/BOUNDARY116_REVIEW.md"
+      },
+      "accepted_I12_dimension": {
+        "universal": 9466,
+        "finite": 9155,
+        "identity": 311,
+        "independent_character_receipt": "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/dimension-receipt.json"
+      },
+      "stopped_I11_source_search": {
+        "directory": "algorithms/sp4_quantum_checkpoint_20261204/i11_diagnostic",
+        "retained_recipes": 123,
+        "required_dimension": 132,
+        "complete": false,
+        "reason": "Independently verified boundary lower116 supplies the required premise without fullsource saturation.",
+        "missing_resource_data": "Stage2 final outer session unavailable; cause unknown.",
+        "image_rank_evaluated": false
+      },
+      "accepted_conclusion": "Complete finite incoming source cohomology9389-3751-5638=0; the inherited complete outgoing certificate supplies all-order formal survival under pinned manuscript hypotheses.",
+      "final_artifacts": {
+        "result": "algorithms/sp4_quantum_checkpoint_20261204/FINAL_RESULTS.md",
+        "proof": "algorithms/sp4_quantum_checkpoint_20261204/SURVIVAL_PROOF.md",
+        "aggregate_sha256": "47175528a1bc6030f1341c55e43d71d60a75517c64dea8cf3b223888fd64f8bb",
+        "complete_basis_sha256": "2c52f83c0695253fc059165794b845d0cb9f9497b7f8d299c98c493518bd39a7",
+        "closure_sha256": "af0efae72a0f6662413411be2a6337590d84cc3c3003a8a1f29c46d057eecc1f",
+        "independent_native_replay_CPU_seconds": "2967.240926717",
+        "maximum_individual_process_RSS_KiB": 429864,
+        "source_coefficients_reconstructed": 4614471,
+        "image_coefficients_reconstructed": 3941062,
+        "functionals_compared": 78000,
+        "explicit_O1_O2_arrays": false,
+        "quantum_product_independence": false,
+        "physical_protection_claim": false
+      }
+    }
+  ]
+}

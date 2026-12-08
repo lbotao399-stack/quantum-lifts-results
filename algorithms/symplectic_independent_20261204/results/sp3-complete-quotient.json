@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "directory": "algorithms/symplectic_independent_20261204/inputs/sp3-final",
+  "verifier_sha256": "7d9c86d5ed7488cec0f4fe6343d33066a18c05550a603e06af6e5ca6e65b18c1",
+  "source_identity_sha256": "5b7fe58a0339f7d055973a407724758dd86605c1b7962e33daf844a963a89f73",
+  "target_identity_sha256": "17d5150c7e47b33c9277e9ab78d6c8b5724ae534a162828467a2d333a8ff433a",
+  "cohomology_certificate_sha256": "98a79b8e5557257f97fd586c651265e72d94ebea0fa525d1c4102f72d642c64e",
+  "all_formal_basis_rows_independently_complete": {
+    "8": {
+      "stable": 2624,
+      "finite": 2559
+    },
+    "9": {
+      "stable": 2870,
+      "finite": 2689
+    },
+    "10": {
+      "stable": 1455,
+      "finite": 1281
+    }
+  },
+  "complete_native_coordinate_inventories": {
+    "8": 12497,
+    "9": 12552,
+    "10": 6062
+  },
+  "all_coordinate_charges_and_canonical_signs_verified": true,
+  "literal_free_letter_nilpotence_checks": 19,
+  "complete_native_differential_rows": {
+    "8": 2624,
+    "9": 2870
+  },
+  "stable_incoming_rank_over_Q": 1672,
+  "stable_outgoing_rank_over_Q": 1198,
+  "stable_middle_cohomology_dimension": 0,
+  "independent_augmented_outgoing_rank_mod_1000003": 1255,
+  "exact_target_identity_intersection_dimension": 117,
+  "exact_source_identity_image_rank": 116,
+  "exact_projection_rank": 57,
+  "complete_finite_cohomology_dimension": 1,
+  "cycle_terms": 3361,
+  "exact_dual_pairing": "1",
+  "all_source_identity_dual_pairings_zero": true,
+  "all_exact_intersection_preimages_verified": 117,
+  "all_exact_projection_identities_verified": 174,
+  "native_imports": [],
+  "rank_arithmetic": "Independent support components with FLINT finite-field arithmetic; characteristic-zero upper bounds from exact nilpotence, exact preimages and exact dual.",
+  "scope": "Complete classical finite cohomology and its fortuitous quotient; no primitive-family or quantum-lift claim.",
+  "wall_seconds": 55.452896,
+  "cpu_seconds": 55.198683,
+  "peak_rss_kib": 939272,
+  "all_input_sha256": {
+    "identities-9.json.gz": "5b7fe58a0339f7d055973a407724758dd86605c1b7962e33daf844a963a89f73",
+    "identities-10.json.gz": "17d5150c7e47b33c9277e9ab78d6c8b5724ae534a162828467a2d333a8ff433a",
+    "formal/formal-Y8.pkl.gz": "836d7db8d7db9d67c37fc1e5cecdc246648c28765c9ed142958f7bfe72b7ea5d",
+    "formal/formal-Y9.pkl.gz": "6ae7c80d5c57c0440905f6ac8abcc0543a39d756597294f7a33f40a52f78cf80",
+    "formal/formal-Y10.pkl.gz": "cf5fff0b82b5de975dc5c1989a0686c5982f73af63bab61c21c32102a8545b70",
+    "quotient/cohomology-certificate.pkl.gz": "98a79b8e5557257f97fd586c651265e72d94ebea0fa525d1c4102f72d642c64e",
+    "quotient/identity-intersection.pkl.gz": "53b995748041e7ad5ef19416e09e6b6657e6fcac3a493797e3f13b03bbcfb155",
+    "quotient/identity-projection.pkl.gz": "64d88cfe580fa573c0553d5428515ffff95938296d958234513ae5f3323f31ec"
+  },
+  "independent_support_code_sha256": {
+    "verify.py": "65083cca5c6618e1e760041ece72083f092dec2a0d33c3f3b1cef2b1415602ee",
+    "characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876"
+  }
+}

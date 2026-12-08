@@ -1,6 +1,6 @@
 # Unified quantum-lift research programme
 
-**One active score: [45/100](unified/SCORECARD.md).**
+The [unified scorecard](unified/SCORECARD.md) gives the current research score.
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 

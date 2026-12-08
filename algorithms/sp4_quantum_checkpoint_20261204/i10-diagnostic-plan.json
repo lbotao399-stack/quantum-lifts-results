@@ -1,0 +1,36 @@
+{
+  "schema": "sp4-I10-complete-differential-diagnostic-plan-v1",
+  "date": "2026-12-04",
+  "question": "Determine the exact rank of the complete differential on the16 length10 finite-colour identities, to bound the admissible rank on I11.",
+  "group": "Sp4",
+  "weight_dotted_first": [
+    0,
+    0,
+    8,
+    3,
+    3
+  ],
+  "length": 10,
+  "source_identity_dimension": 16,
+  "source_pins": {
+    "algorithms/sp4_incoming_20261204/relations.py": "522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a",
+    "algorithms/sp4_incoming_20261204/PLAN.json": "f40c68a39c240e86b8375f344a177bb1f79a0d04062e0a7f8d2dc62f25daeae6",
+    "algorithms/sp4_incoming_20261204/receipts/independent-characters.json": "6a51de6ce160fd15bada37f57956e5fd9cdc6560a643926a531a0e820ae087e9"
+  },
+  "construction": "Use the unchanged public relations.py generation and full literal differential on every native-coordinate source.",
+  "exact_rank_method": "A nonzero native-word minor supplies a rational lower bound. Exact integer Gram elimination of all full image rows, or exact rational dependency reconstruction, supplies an upper bound if needed. The coordinate Gram calculation is arithmetic only and does not assert a physical inner product.",
+  "execution": {
+    "workers": 1,
+    "soft_cpu_seconds": 120,
+    "original_hard_cpu_seconds": 600,
+    "original_address_space_bytes": 3221225472
+  },
+  "scope": "Bounded diagnostic for the existing incoming-channel continuation. No new class or score is claimed.",
+  "diagnostic_sha256": "43867d58b8d97300dababce6e968ef9f5d9e4434fe628b562138e239e90f8d3a",
+  "failed_inherited_cli": {
+    "action": "relations.py --action differential --length10",
+    "exit_code": 1,
+    "failure": "ValueError in native.decoded before any mathematical result: native.export_rows serializes coefficient first, but old differential CLI reads word first.",
+    "recovery": "New versioned adapter reads the unchanged [coefficient, word] schema. No old source file is modified."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "universal-native-Cartan-control-registration-v1",
+  "registered_at_utc": "2026-12-05T02:46:15Z",
+  "purpose": "Validate exact symbolic native Sp Cartan normal form independently of any new target or finite-rank injectivity assertion.",
+  "implementation": "algorithms/discovery_identity_20261205/universal_cartan.py",
+  "verifier": "algorithms/discovery_identity_20261205/verify_universal_cartan.py",
+  "source_pin": "b53ba0259fe795481ed40c8c46ebc3ec53b5b7df",
+  "single_trace_domain": {
+    "alphabet": "All17 native letters of coordinate degree1 or2, with unchanged divided Taylor labels and parity.",
+    "lengths": [2,3],
+    "all_ordered_inputs": 5202
+  },
+  "multitrace_domain": {
+    "alphabet": "All5 coordinate-degree1 native letters.",
+    "trace_lengths": [2,2],
+    "all_ordered_inputs": 625
+  },
+  "literal_diagonal_colour_ranks": [3,4],
+  "checks": [
+    "Every symbolic normal form equals literal paired-diagonal matrix/exterior evaluation, including factor2 per native even trace.",
+    "The normal form is invariant under the complete existing graded cyclic/reversal/multitrace canonicalization.",
+    "Cartan(Q0(word))=0 coefficientwise in symbolic universal power sums on every declared input.",
+    "The combined-map helper uses disjoint Q0 and Cartan coordinate tags."
+  ],
+  "resources": {"CPU_seconds": 600, "address_space_bytes": 3221225472, "workers": 1},
+  "score_claim": 0,
+  "excluded_claims": ["No new class or target computation", "No Sp5 calculation", "No finite-rank Cartan injectivity inferred from controls", "No performance threshold", "No SU2, Sp1 or SO3 scan", "No private or HIGHLY_INNOVATIVE input"]
+}

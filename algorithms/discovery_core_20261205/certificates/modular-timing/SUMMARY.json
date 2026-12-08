@@ -1,0 +1,159 @@
+{
+  "schema": "complete-native-map-paired-summary-v1",
+  "scope": "Known-control matrix stage; no whole-discovery or score claim.",
+  "rounding": "RUSAGE values are represented in integer microseconds; all five source values are retained.",
+  "tasks": [
+    {
+      "group": "Sp3",
+      "length": 8,
+      "modes": {
+        "baseline": {
+          "process_tree_cpu_us": [
+            9255866,
+            9599431,
+            7943702,
+            9892875,
+            8030174
+          ],
+          "median_process_tree_cpu_us": 9255866,
+          "rank_stage_cpu_ns": [
+            4932218668,
+            4853538436,
+            4030992749,
+            4564526234,
+            3471771107
+          ],
+          "median_rank_stage_cpu_ns": 4564526234,
+          "parent_peak_rss_kib": [
+            499828,
+            499852,
+            499804,
+            499808,
+            499788
+          ],
+          "dense_map_entries_initialized": [
+            5201663,
+            5201663,
+            5201663,
+            5201663,
+            5201663
+          ],
+          "rank": 1672,
+          "all_complete_original_minor_checks_passed": true
+        },
+        "sparse": {
+          "process_tree_cpu_us": [
+            5888075,
+            6525723,
+            4942516,
+            6555204,
+            5531915
+          ],
+          "median_process_tree_cpu_us": 5888075,
+          "rank_stage_cpu_ns": [
+            1226429666,
+            1378643263,
+            1051340853,
+            1055388939,
+            1082620083
+          ],
+          "median_rank_stage_cpu_ns": 1082620083,
+          "parent_peak_rss_kib": [
+            499820,
+            499884,
+            499844,
+            499816,
+            499744
+          ],
+          "dense_map_entries_initialized": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rank": 1672,
+          "all_complete_original_minor_checks_passed": true
+        }
+      },
+      "total_speedup_exact_ratio": "9255866/5888075",
+      "rank_stage_speedup_exact_ratio": "4564526234/1082620083"
+    },
+    {
+      "group": "Sp4",
+      "length": 10,
+      "modes": {
+        "baseline": {
+          "process_tree_cpu_us": [
+            129797395,
+            140908324,
+            144931662,
+            134275767,
+            99627706
+          ],
+          "median_process_tree_cpu_us": 134275767,
+          "rank_stage_cpu_ns": [
+            117653546101,
+            114990707956,
+            120659676186,
+            120086309844,
+            89634839903
+          ],
+          "median_rank_stage_cpu_ns": 117653546101,
+          "parent_peak_rss_kib": [
+            1946368,
+            1946472,
+            1947996,
+            1948344,
+            1946644
+          ],
+          "dense_map_entries_initialized": [
+            65591494,
+            65591494,
+            65591494,
+            65591494,
+            65591494
+          ],
+          "rank": 6940,
+          "all_complete_original_minor_checks_passed": true
+        },
+        "sparse": {
+          "process_tree_cpu_us": [
+            29047567,
+            27995757,
+            41186246,
+            31315059,
+            16196304
+          ],
+          "median_process_tree_cpu_us": 29047567,
+          "rank_stage_cpu_ns": [
+            12032953581,
+            11428119963,
+            15320911909,
+            14335436122,
+            6771652403
+          ],
+          "median_rank_stage_cpu_ns": 12032953581,
+          "parent_peak_rss_kib": [
+            1320988,
+            1319868,
+            1320004,
+            1319696,
+            1319772
+          ],
+          "dense_map_entries_initialized": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "rank": 6940,
+          "all_complete_original_minor_checks_passed": true
+        }
+      },
+      "total_speedup_exact_ratio": "134275767/29047567",
+      "rank_stage_speedup_exact_ratio": "117653546101/12032953581"
+    }
+  ]
+}

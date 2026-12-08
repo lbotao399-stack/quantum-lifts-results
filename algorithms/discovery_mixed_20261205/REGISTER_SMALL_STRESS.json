@@ -1,0 +1,214 @@
+{
+  "schema": "mixed-flavour-small-stress-registration-v1",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "supplements": "algorithms/discovery_mixed_20261205/REGISTER.json",
+  "original_registration_commit": "e3624bf25419cba5b96a8ada305ac5ca98da3c99",
+  "purpose": "A separate, smaller complete mixed-flavour column exercises nontrivial finite source identities and full rational reconstruction, supplementing rather than replacing the initial 29 tasks.",
+  "group": "Sp(3)=USp(6)",
+  "weight": [
+    3,
+    2,
+    3,
+    1,
+    0
+  ],
+  "native_weight_order": [
+    "n_plus",
+    "n_minus",
+    "theta_1",
+    "theta_2",
+    "theta_3"
+  ],
+  "complete_length_window": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "prospective_validation_tasks": [
+    {
+      "name": "sp3-w3-2-3-1-0-y0",
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 0,
+      "role": "complete-small-mixed-source-identity-stress-column",
+      "timeout_seconds": 600,
+      "disable_modular_zero": false
+    },
+    {
+      "name": "sp3-w3-2-3-1-0-y1",
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 1,
+      "role": "complete-small-mixed-source-identity-stress-column",
+      "timeout_seconds": 600,
+      "disable_modular_zero": false
+    },
+    {
+      "name": "sp3-w3-2-3-1-0-y2",
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 2,
+      "role": "complete-small-mixed-source-identity-stress-column",
+      "timeout_seconds": 600,
+      "disable_modular_zero": false
+    },
+    {
+      "name": "sp3-w3-2-3-1-0-y3",
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 3,
+      "role": "complete-small-mixed-source-identity-stress-column",
+      "timeout_seconds": 600,
+      "disable_modular_zero": false
+    },
+    {
+      "name": "sp3-w3-2-3-1-0-y4",
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 4,
+      "role": "complete-small-mixed-source-identity-stress-column",
+      "timeout_seconds": 600,
+      "disable_modular_zero": false
+    },
+    {
+      "name": "sp3-w3-2-3-1-0-y5",
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 5,
+      "role": "complete-small-mixed-source-identity-stress-column",
+      "timeout_seconds": 600,
+      "disable_modular_zero": false
+    },
+    {
+      "name": "sp3-w3-2-3-1-0-y6",
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 6,
+      "role": "complete-small-mixed-source-identity-stress-column",
+      "timeout_seconds": 600,
+      "disable_modular_zero": false
+    },
+    {
+      "name": "sp3-w3-2-3-1-0-y7",
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 7,
+      "role": "complete-small-mixed-source-identity-stress-column",
+      "timeout_seconds": 600,
+      "disable_modular_zero": false
+    },
+    {
+      "name": "sp3-w3-2-3-1-0-y8",
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 8,
+      "role": "complete-small-mixed-source-identity-stress-column",
+      "timeout_seconds": 600,
+      "disable_modular_zero": true
+    },
+    {
+      "name": "sp3-w3-2-3-1-0-y9",
+      "rank": 3,
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ],
+      "length": 9,
+      "role": "complete-small-mixed-source-identity-stress-column",
+      "timeout_seconds": 600,
+      "disable_modular_zero": false
+    }
+  ],
+  "prior_information": "The original published character windows did not contain this dotted weight. No dimensions, native cochains, ranks, relations, representatives or detector data for this new column were computed before this registration. The lower total native charge than the large registered stress task is the selection criterion, not a predicted cohomology answer.",
+  "prediction": "No positive or zero quotient prediction. No assumption that the source-identity space is nonzero; the complete calculation determines it.",
+  "scope": "Every native divided-Taylor letter, derivative distribution, flavour type and fermion-degree summand at each exact weight/length. All finite-rank identities and all coupled Q0 image directions are retained. Existing conventions and normalization are unchanged.",
+  "requested_output": "Complete rational classical fortuitous quotient at every source length0 through9; any nonzero quotient includes explicit finite-closed representatives and rational separating functionals.",
+  "execution_policy": {
+    "source_length8": "Pass --disable-modular-zero to force full rational relation reconstruction whenever the exact character prefilter does not already decide the task.",
+    "other_lengths": "Use the independently checked default zero-only shortcut, falling through to the complete rational constructor when its bound is positive.",
+    "time_limit_seconds_per_task": 600,
+    "heavy_processes_at_once": 1,
+    "publication_before_target_computation": true,
+    "source_pins": "Capture actual producer files and this registration at start and end.",
+    "failure_and_resume": "Retain failed or partial attempts as unknown; use a fresh workroot for a retry. Authenticate successful output/source hashes for resume."
+  },
+  "proof_requirements": [
+    "Complete stable/finite dimensions and all native highest-weight cochains.",
+    "Literal complete native Q0 and its nilpotence; coupled degree images share target coordinates.",
+    "Full rational source identities with characteristic-zero zero proofs for the forced full path.",
+    "Exact rational ranks or rigorous lower bounds used solely for a zero upper certificate.",
+    "Independent native frame, differential, identity and quotient replay."
+  ],
+  "nonclaims": [
+    "No Pro-budget trial.",
+    "No primitive novelty without complete proper-product and descendant exclusion.",
+    "No quantum-lift or ordinary cohomology conclusion from classical fortuity alone.",
+    "No score points for partial work or supplementary registration."
+  ],
+  "score_claim": 0
+}

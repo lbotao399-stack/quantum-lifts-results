@@ -1,0 +1,70 @@
+{
+  "schema": "prospective-identity-Cartan-quotient-controls-v1",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "purpose": "Validate the complete identity-Cartan quotient and decorated Pfaffian generators on publicly known positive and negative Sp3 controls, before any Sp5 computation.",
+  "prior_result_commit": "b53ba0259fe795481ed40c8c46ebc3ec53b5b7df",
+  "producer": "identity_source.py --decorated --leading, then identity_quotient.py",
+  "controls": [
+    {
+      "name": "known-sp3-positive-identity-quotient",
+      "rank": 3,
+      "weight": [3, 3, 5, 0, 0],
+      "source_length": 9,
+      "target_length": 10,
+      "known_source_highest_identity_dimension": 181,
+      "known_target_highest_identity_dimension": 174,
+      "known_source_identity_image_rank": 116,
+      "known_intersection_with_stable_boundaries_dimension": 117,
+      "known_fortuitous_dimension": 1,
+      "known_joint_target_Q0_and_universal_Cartan_rank": 57,
+      "required_exact_positive_artifacts": [
+        "Complete rational source and target highest identity bases with exact full raising checks",
+        "Complete exact kernel of target joint Q0 and universal Cartan, checked on every literal coordinate",
+        "Complete exact source identity image rank",
+        "One exact target identity relation with Q0=0 and universal Cartan=0",
+        "Exact native-coordinate functional annihilating every source identity boundary and pairing to one with that relation"
+      ],
+      "additional_primitive_step": "Root exact_preimage.py may find an exact literal primitive of the quotient relation. Failure is unknown; no unsupported highest-weight-primitive claim is made.",
+      "wall_limit_seconds_per_basis_or_quotient": 600
+    },
+    {
+      "name": "known-sp3-small-negative-identity-quotient",
+      "rank": 3,
+      "weight": [3, 2, 3, 1, 0],
+      "source_length": 8,
+      "target_length": 9,
+      "known_source_highest_identity_dimension": 20,
+      "known_target_highest_identity_dimension": 15,
+      "known_source_identity_image_rank": 15,
+      "known_joint_target_Q0_and_universal_Cartan_rank": 0,
+      "known_fortuitous_dimension": 0,
+      "reuse": "The authenticated complete source packet controls/small-leading may be reused; generate the complete target identity packet prospectively.",
+      "wall_limit_seconds_per_basis_or_quotient": 600
+    },
+    {
+      "name": "known-sp3-large-decorated-source-control",
+      "rank": 3,
+      "weight": [3, 3, 4, 1, 0],
+      "source_length": 10,
+      "known_source_highest_identity_dimension": 730,
+      "known_source_identity_image_rank": 230,
+      "known_outgoing_identity_dimension": 230,
+      "known_fortuitous_dimension": 0,
+      "qualification": "The original public random-port-only control stopped at rank264 of389 on its first nonzero content. Preserve that unknown result. This separately registered retry uses the new generic decorated recipes and leading projection; no success is assumed.",
+      "wall_limit_seconds": 600
+    }
+  ],
+  "shared_parameters": {
+    "prime": 1000003,
+    "seed": 41611,
+    "extra_port_recipes_per_content": 1024,
+    "one_heavy_process_at_a_time": true,
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1
+  },
+  "scope": "All exact native contents, skeletons, native fermion degrees, three bosonic highest equations and full coupled Q0. Cubic/product/two-commutator identities are exact generators; completeness is always established by full character saturation, never assumed from their form.",
+  "proof_basis": "IDENTITY_PROOF.md and REVIEW_STABLE_REVERSAL.md. Universal stable Cartan injection identifies the exact joint kernel with identities that are full formal boundaries.",
+  "failure_policy": "Keep all partial or failed attempts as unknown. Low modular rank is not a positive dimension. Rational nullspaces are accepted only after every full literal equation is checked. No rank-five data are computed under this control registration.",
+  "score_claim": 0
+}
