@@ -1,0 +1,352 @@
+{
+  "schema": "so19-independent-inventory-review-v1",
+  "passed": true,
+  "independent_ordered_series_results": [
+    {
+      "weight": [
+        4,
+        4,
+        2,
+        2,
+        2
+      ],
+      "dimension": 257,
+      "generator_count": 53
+    },
+    {
+      "weight": [
+        6,
+        6,
+        4,
+        4,
+        4
+      ],
+      "dimension": 59169,
+      "generator_count": 249
+    }
+  ],
+  "complete_LR_character_identity": {
+    "conjugacy_classes": 1575,
+    "all_characters_equal": true,
+    "number_of_distinct_summands": 10,
+    "all_multiplicities": 1,
+    "independent_character_algorithm": "Literal partition-containment enumeration of every connected border strip with no 2-by-2 square, followed by Murnaghan-Nakayama recursion; hook-length formula for identity cycles. No pinned character function is imported."
+  },
+  "complete_relation_counts": [
+    {
+      "length": 24,
+      "cycle_types_checked": 1575,
+      "total_relations": 81,
+      "dimensions": [
+        {
+          "Taylor_diagram": [
+            9,
+            6,
+            3,
+            3,
+            3
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            9,
+            7,
+            3,
+            3,
+            2
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            8,
+            6,
+            3,
+            3,
+            3,
+            1
+          ],
+          "dimension": 6
+        },
+        {
+          "Taylor_diagram": [
+            9,
+            8,
+            3,
+            3,
+            1
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            8,
+            7,
+            3,
+            3,
+            2,
+            1
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            7,
+            6,
+            3,
+            3,
+            3,
+            2
+          ],
+          "dimension": 25
+        },
+        {
+          "Taylor_diagram": [
+            9,
+            9,
+            3,
+            3
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            8,
+            8,
+            3,
+            3,
+            1,
+            1
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            7,
+            7,
+            3,
+            3,
+            2,
+            2
+          ],
+          "dimension": 8
+        },
+        {
+          "Taylor_diagram": [
+            6,
+            6,
+            3,
+            3,
+            3,
+            3
+          ],
+          "dimension": 42
+        }
+      ],
+      "shared_missing_adjoint_character_sha256": "2c8ee27a517ada579c72cbb09abfe3db95dceb4fb6e8c21abf13c67c3ab55439"
+    },
+    {
+      "length": 23,
+      "cycle_types_checked": 1255,
+      "total_relations": 195,
+      "dimensions": [
+        {
+          "Taylor_diagram": [
+            9,
+            6,
+            3,
+            3,
+            3
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            9,
+            7,
+            3,
+            3,
+            2
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            8,
+            6,
+            3,
+            3,
+            3,
+            1
+          ],
+          "dimension": 13
+        },
+        {
+          "Taylor_diagram": [
+            9,
+            8,
+            3,
+            3,
+            1
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            8,
+            7,
+            3,
+            3,
+            2,
+            1
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            7,
+            6,
+            3,
+            3,
+            3,
+            2
+          ],
+          "dimension": 82
+        },
+        {
+          "Taylor_diagram": [
+            9,
+            9,
+            3,
+            3
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            8,
+            8,
+            3,
+            3,
+            1,
+            1
+          ],
+          "dimension": 0
+        },
+        {
+          "Taylor_diagram": [
+            7,
+            7,
+            3,
+            3,
+            2,
+            2
+          ],
+          "dimension": 10
+        },
+        {
+          "Taylor_diagram": [
+            6,
+            6,
+            3,
+            3,
+            3,
+            3
+          ],
+          "dimension": 90
+        }
+      ],
+      "shared_missing_adjoint_character_sha256": "18e407d08ce109f7bc8b1176c31a1c620db68a8050bc718fc7588c50226c0749"
+    }
+  ],
+  "source_pins": [
+    {
+      "source_commit": "f211a54107d2d44128538bf445f293837640762a",
+      "source_path": "algorithms/orthogonal_extremal_first_20261203/native_inputs/b2_schur_complex.py",
+      "local_path": "native_inputs/b2_schur_complex.py",
+      "sha256": "24adfafd5d6d3354aa278ec82e23be19e680bc271439be17a24ad279da64343c",
+      "bytes": 5611,
+      "exact_git_blob_match": true
+    },
+    {
+      "source_commit": "f211a54107d2d44128538bf445f293837640762a",
+      "source_path": "algorithms/orthogonal_extremal_first_20261203/native_inputs/orthogonal_glueball_sources.py",
+      "local_path": "native_inputs/orthogonal_glueball_sources.py",
+      "sha256": "f9c8ab38ee328c4ac9b52eda7ec9024bc5fd63378aa7378e6818dde14adf1996",
+      "bytes": 5077,
+      "exact_git_blob_match": true
+    }
+  ],
+  "independently_checked": "Trace-generator coefficient recurrence, complete ten-term LR character identity, literal independent symmetric-group characters, every scalar-product summand at lengths23/24, exact jet-excess-one cycle substitution, complete cycle coverage, complete archived table hashes and immutable source files.",
+  "shared_inputs_not_independently_regenerated": "The stable ordered trace-generator presentation is the inherited mathematical input, while its coefficient recurrence is independently evaluated. The missing-adjoint relation characters on 1575/1255 cycle types are the archived production tables generated by the pinned orthogonal finite-invariant character primitive. The physical identification of that character as the finite-specialization kernel uses its public second-fundamental-theorem derivation. This review does not construct native finite-colour relations or evaluate Q0/Q1.",
+  "sealed_registration": {
+    "commit": "9e34a8844efccbfb967e6f2f689fef9368caf2ad",
+    "exact_git_blob_match": true
+  },
+  "production_run_manifest_hashes_all_match": true,
+  "selected_coordinate_sanity": {
+    "exact_value": "-18900",
+    "scope": "Substitution into the inherited formula only; no native first-image replay or quotient decision."
+  },
+  "source_support_proof_review": {
+    "charge_only_cutoffs": {
+      "SO19_S10": 10,
+      "SO25_S13": 13,
+      "SO26_S14": 14
+    },
+    "conditional_Taylor_Ward_cutoffs": {
+      "SO19_S10": 7,
+      "SO25_S13": 10,
+      "SO26_S14": 11
+    },
+    "conditional_exclusions_require": "The full all-order Taylor Ward selected-highest-weight rule; no new proof is supplied in this package.",
+    "bare_higher_operation_support": "Every homogeneous coefficient has Taylor degree minus length equal to one. The pinned bare Q_k consumes k+1 letters, hence at most k+2 scalar slots, while its flavour shift requires 3k. The strict deficit 3k-(k+2)=2k-2 is positive for every k>=2. This includes cross-trace inputs.",
+    "formal_scope": "The pinned relative holomorphic jet complex and its complete fan operation; inherited support argument, not a new microscopic or physical theorem.",
+    "proof_sources": [
+      {
+        "source_commit": "f211a54107d2d44128538bf445f293837640762a",
+        "source_path": "nonperturbative-lift/sources/all-loop/main.tex",
+        "sha256": "6be4980a75ef4af7985f67a8663e4c1cfd008336175e4e156a8a0285d4c8f697",
+        "bytes": 355412
+      },
+      {
+        "source_commit": "f211a54107d2d44128538bf445f293837640762a",
+        "source_path": "algorithms/f4_complete_source_20261124/character_inventory.py",
+        "sha256": "cbf069d374134adbf3a051f74f43b594ec06773538fa5aa4e3a7de52753d2dbe",
+        "bytes": 5749
+      },
+      {
+        "source_commit": "f211a54107d2d44128538bf445f293837640762a",
+        "source_path": "algorithms/structural_uniform_20261204/UNIFORM_PROOF.md",
+        "sha256": "8dd84eb776df2473ef4b13c05aca03fde0c9705234adcf7fe5a2c3c376a63980",
+        "bytes": 10866
+      }
+    ]
+  },
+  "unverified_additional_production_results": "The selected fifth-ancestor dimensions 4322 and 1241 are production-native results; this reviewer does not independently regenerate them.",
+  "complete_first_image_decision": false,
+  "positive_d5_claim": false,
+  "score_change": 0,
+  "verifier": {
+    "path": "algorithms/so19_first_image_20261208/verify_inventory.py",
+    "sha256": "29f809c3e4dc8cf14b623b530075de561a7f73a6bb624156bd658890f36792f0",
+    "dependencies": "Python standard library and git; baseline and registration git objects must be available.",
+    "command": "python -B algorithms/so19_first_image_20261208/verify_inventory.py --out /tmp/so19-independent-review.json"
+  },
+  "cpu_seconds": 1.64123092,
+  "inputs": {
+    "REGISTER.json": "4a31d00211d038da396453078e666c9b6971a92c9d053dd28c59f638063e7bc0",
+    "SOURCE_MANIFEST.json": "21b3524328a4dafa4f4ac1408ee3332c0cea67d6724dd2708ab27dbb6bc00682",
+    "character_pilot.py": "f1eba854f573ec1dc38eb795bcf9db337901acd758951bae8196beaf2a2394a3",
+    "character-pilot-receipt.json": "314570938234f0a9435411c8c34f950f14b573ff9819676793916dafe0d168c1",
+    "full_singlet_relation_pilot.py": "606251693b9b6c20a0cb627ca15b5eed2148c9ad7722d87b0d9f629326c55c90",
+    "full-singlet-relation-receipt.json": "d1a25819d21d8fb3d9d9283cecb9820168a4837832eb830c67a4b3f7bcd7da27",
+    "complete_taylor_inventory.py": "e39de8af5631313489e73896437bb0ed8df654008acfbcddfbdc9a1e8b5614c9",
+    "complete-taylor-inventory.json": "b307f6c1c7394014c9eacac6bcc3a9df229c792c687cb09b48e7a643111bc797",
+    "RUN_MANIFEST.json": "820ac2c62f1a8d5a5b5f562159d2b1c71f7680f01bc9d5f968e1c03c20ea1a26",
+    "SOURCE_ORDER_SUPPORT.md": "474fe08f5b21652f24d547a437fbc8a77a362196aafe1ac7b0c253504b8286f2",
+    "README.md": "7f9d756a7a31c6cd7aa9aba9d32375e8e01f41723169ef666f98f6cac074b248",
+    "INDEPENDENT_REVIEW.md": "c3eb13dd9c596f430195983d7e8f5c96e06f491a3a4d915518dfe7944f73ebb9"
+  }
+}

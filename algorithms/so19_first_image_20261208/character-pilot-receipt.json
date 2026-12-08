@@ -1,0 +1,114 @@
+{
+  "registration_commit": "9e34a8844efccbfb967e6f2f689fef9368caf2ad",
+  "registration_sha256": "4a31d00211d038da396453078e666c9b6971a92c9d053dd28c59f638063e7bc0",
+  "status": "complete_registered_size_pilot",
+  "complete_first_image_decision": false,
+  "limits": {
+    "cpu_soft_seconds": 180,
+    "cpu_hard_seconds": 185,
+    "address_space_bytes": 2147483648
+  },
+  "calculations": [
+    {
+      "kind": "full_stable_ordered_first_jet_quotient_dimension",
+      "weight_dotted_first": [
+        4,
+        4,
+        2,
+        2,
+        2
+      ],
+      "dimension": 257,
+      "complete_trace_generator_count": 53,
+      "generator_order_sha256": "40943c5364e800debb670c6e7be601f390903603e63ba458bd281009579e8fd6",
+      "scope": "Entire balanced weight; no singlet restriction and no finite-colour relation is removed."
+    },
+    {
+      "kind": "full_stable_ordered_first_jet_quotient_dimension",
+      "weight_dotted_first": [
+        6,
+        6,
+        4,
+        4,
+        4
+      ],
+      "dimension": 59169,
+      "complete_trace_generator_count": 249,
+      "generator_order_sha256": "699c90d61ef462fc1e56763de2525a932b356e664ae5a784808904c5e5794d9f",
+      "scope": "Entire balanced weight; no singlet restriction and no finite-colour relation is removed."
+    },
+    {
+      "kind": "full_native_Taylor_type_finite_relation_dimension",
+      "group": "SO(19)",
+      "power": 10,
+      "source_order": 4,
+      "Taylor_diagram": [
+        6,
+        6,
+        3,
+        3,
+        3,
+        3
+      ],
+      "length": 24,
+      "dimension": 42,
+      "scope": "Exact characteristic-zero multiplicity of the complete finite-specialization kernel in this entire Taylor type; not its differential rank."
+    },
+    {
+      "kind": "full_native_Taylor_type_finite_relation_dimension",
+      "group": "SO(19)",
+      "power": 10,
+      "source_order": 4,
+      "Taylor_diagram": [
+        6,
+        6,
+        3,
+        3,
+        3,
+        3
+      ],
+      "length": 23,
+      "dimension": 90,
+      "scope": "Exact characteristic-zero multiplicity of the complete finite-specialization kernel in this entire Taylor type; not its differential rank."
+    },
+    {
+      "kind": "full_native_Taylor_type_finite_relation_dimension",
+      "group": "SO(19)",
+      "power": 10,
+      "source_order": 5,
+      "Taylor_diagram": [
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "length": 25,
+      "dimension": 1241,
+      "scope": "Exact characteristic-zero multiplicity of the complete finite-specialization kernel in this entire Taylor type; not its differential rank."
+    },
+    {
+      "kind": "full_native_Taylor_type_finite_relation_dimension",
+      "group": "SO(19)",
+      "power": 10,
+      "source_order": 5,
+      "Taylor_diagram": [
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "length": 24,
+      "dimension": 4322,
+      "scope": "Exact characteristic-zero multiplicity of the complete finite-specialization kernel in this entire Taylor type; not its differential rank."
+    }
+  ],
+  "cpu_seconds": 32.319046670000006,
+  "wall_seconds": 32.37608036400002,
+  "peak_rss_kib": 1340168
+}

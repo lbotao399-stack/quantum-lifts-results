@@ -1,0 +1,67 @@
+{
+  "schema": "so19-exact-support-run-v1",
+  "registration_commit": "9e34a8844efccbfb967e6f2f689fef9368caf2ad",
+  "baseline_commit": "f211a54107d2d44128538bf445f293837640762a",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "records": [
+    {
+      "path": "REGISTER.json",
+      "bytes": 4815,
+      "sha256": "4a31d00211d038da396453078e666c9b6971a92c9d053dd28c59f638063e7bc0"
+    },
+    {
+      "path": "SOURCE_MANIFEST.json",
+      "bytes": 900,
+      "sha256": "21b3524328a4dafa4f4ac1408ee3332c0cea67d6724dd2708ab27dbb6bc00682"
+    },
+    {
+      "path": "character_pilot.py",
+      "bytes": 5054,
+      "sha256": "f1eba854f573ec1dc38eb795bcf9db337901acd758951bae8196beaf2a2394a3"
+    },
+    {
+      "path": "full_singlet_relation_pilot.py",
+      "bytes": 2514,
+      "sha256": "606251693b9b6c20a0cb627ca15b5eed2148c9ad7722d87b0d9f629326c55c90"
+    },
+    {
+      "path": "complete_taylor_inventory.py",
+      "bytes": 6180,
+      "sha256": "e39de8af5631313489e73896437bb0ed8df654008acfbcddfbdc9a1e8b5614c9"
+    },
+    {
+      "path": "character-pilot-receipt.json",
+      "bytes": 3208,
+      "sha256": "314570938234f0a9435411c8c34f950f14b573ff9819676793916dafe0d168c1"
+    },
+    {
+      "path": "full-singlet-relation-receipt.json",
+      "bytes": 793,
+      "sha256": "d1a25819d21d8fb3d9d9283cecb9820168a4837832eb830c67a4b3f7bcd7da27"
+    },
+    {
+      "path": "complete-taylor-inventory.json",
+      "bytes": 525810,
+      "sha256": "b307f6c1c7394014c9eacac6bcc3a9df229c792c687cb09b48e7a643111bc797"
+    }
+  ],
+  "commands": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -B algorithms/so19_first_image_20261208/character_pilot.py --out algorithms/so19_first_image_20261208/character-pilot-receipt.json",
+      "exit_status": 0
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -B algorithms/so19_first_image_20261208/full_singlet_relation_pilot.py --out algorithms/so19_first_image_20261208/full-singlet-relation-receipt.json",
+      "exit_status": 0
+    },
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -B algorithms/so19_first_image_20261208/complete_taylor_inventory.py --out algorithms/so19_first_image_20261208/complete-taylor-inventory.json",
+      "exit_status": 0
+    }
+  ],
+  "scientific_scope": "Exact invariant dimensions and complete support inventories only. No classical map rank, complete first-image result, positive induced differential, final-page decision, physical energy or score increase."
+}
