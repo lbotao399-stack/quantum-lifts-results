@@ -1910,13 +1910,13 @@ Maximum: **20 points**.
 
 ### L-D05
 
-**The three high-order orthogonal targets reach their final page — 1 points — open**
+**The three high-order orthogonal targets reach their final page — 1 points — partial**
 
 **Scored prerequisites:** F-A02, F-A03, F-E02.
 
-**Assessment:** SO19 reaches the fifth page; SO25 and SO26 reach the sixth. No positive fifth-order result follows from that survival.
+**Assessment:** The inherited SO19 fifth-page and SO25/SO26 sixth-page survival statements remain scoped inputs. New exact SO19 first-image inventories give 59169 stable ordered coordinates and all ten Taylor types, with four nonzero finite-relation blocks totaling 195->81. The native action and complete first image remain undecided; no fifth differential or final-page result is established.
 
-**Next calculation:** Start with SO19 at the first unresolved order and keep a complete source inventory.
+**Next calculation:** Construct the complete native actions in 13->6, 82->25, 10->8 and 90->42, compare the full SO19 first image with their relation span, and retain all homogeneous corrections; prove every final order cutoff before closing the three-target gate.
 
 #### Source test L-D05
 
@@ -1936,7 +1936,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [so19_first_image_inventory_20261208](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b0c12cf2cb885e9a8868c970e6e58b5885ae561/algorithms/so19_first_image_20261208/README.md).
 
 ### L-D06
 
@@ -2278,13 +2278,13 @@ Maximum: **6 points**.
 
 ### L-G01
 
-**A permitted physical chaos diagnostic is defined — 1 points — open**
+**A permitted physical chaos diagnostic is defined — 1 points — partial**
 
 **Scored prerequisites:** F-D01, F-D02.
 
-**Assessment:** No public observable specification was found. The degenerate BPS Hamiltonian and an arbitrary coefficient matrix do not supply it.
+**Assessment:** The complete leading physical Konishi correlator now supplies all 529 multiplicity and 4761 flavour entries, an exact degree-21 irreducibility certificate and full basis/mixing covariance on the supplied one-loop harmonic block. The complete conserved-charge-line index is 3, not a saturation certificate for all 23 states. Full interacting-survivor identification remains unproved; no point or chaos claim.
 
-**Next calculation:** Derive an admissible correlator-based diagnostic; if its assumptions fail, expose the obstruction and revise the question explicitly.
+**Next calculation:** Identify the complete interacting physical survivors and their mixing on the conserved charge line, then evaluate the fixed normalized correlator on that actual block; retain every allowed partner.
 
 #### Source test L-G01
 
@@ -2304,7 +2304,7 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md).
+**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [physical_konishi_probe_20261208](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b0c12cf2cb885e9a8868c970e6e58b5885ae561/algorithms/chaos_observable_20261208/README.md).
 
 ### L-G02
 

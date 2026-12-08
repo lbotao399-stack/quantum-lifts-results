@@ -519,5 +519,23 @@
     "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md",
     "assessment_basis": "Independent complete mathematical and computational review, immutable before score maintenance.",
     "accepted_date": "2026-12-04"
+  },
+  "physical_konishi_probe_20261208": {
+    "title": "Complete leading physical Konishi correlator and conserved-line index",
+    "path": "algorithms/chaos_observable_20261208/README.md",
+    "finding": "All 529 multiplicity and 4761 flavour probe entries are exactly computed from the complete supplied physical harmonic states. Independent rational reconstruction verifies all 69 flavour polynomials, 371 finite relations, both harmonic equations, normalization, characteristic polynomial and basis covariance. The scaled degree-21 factor is independently irreducible modulo 163; the two other scaled values are rational. A separate complete two-method index calculation gives 3. Full interacting-survivor/mixing identification remains unproved, so L-G01 is partial and earns zero.",
+    "review": "algorithms/chaos_observable_20261208/INDEPENDENT_REVIEW.md; complete standard-library independent-probe.json and index-independent.json. Shared inherited physical Gram inputs are explicit; no newly rebuilt gauge-colour Wick matrices or physical-chaos conclusion is claimed.",
+    "commit": "7b0c12cf2cb885e9a8868c970e6e58b5885ae561",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b0c12cf2cb885e9a8868c970e6e58b5885ae561/algorithms/chaos_observable_20261208/README.md",
+    "assessment_basis": "Fresh exact supporting calculations and independent reviews; all gate conditions and weights unchanged, zero new points."
+  },
+  "so19_first_image_inventory_20261208": {
+    "title": "Complete SO19 first-image relation inventory with all ten Taylor types",
+    "path": "algorithms/so19_first_image_20261208/README.md",
+    "finding": "The whole stable ordered first-image weight has dimension 59169. Ten exact Taylor types have four nonzero relation blocks 13->6, 82->25, 10->8, 90->42, totaling 195->81. Independent border-strip characters check every conjugacy class and complete type. The native action ranks and full first image are not computed. Charge-only incoming cutoffs 10,13,14 are distinguished from Ward-conditional 7,10,11. L-D05 remains incomplete and earns zero.",
+    "review": "algorithms/so19_first_image_20261208/INDEPENDENT_REVIEW.md and independent-review.json; separately implemented integer recurrence and all 1575 Littlewood-Richardson character identities. Archived finite-rank character tables remain explicit shared inputs; no differential or final-page claim.",
+    "commit": "7b0c12cf2cb885e9a8868c970e6e58b5885ae561",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b0c12cf2cb885e9a8868c970e6e58b5885ae561/algorithms/so19_first_image_20261208/README.md",
+    "assessment_basis": "Fresh exact supporting calculations and independent reviews; all gate conditions and weights unchanged, zero new points."
   }
 }

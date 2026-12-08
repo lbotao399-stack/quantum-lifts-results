@@ -1,0 +1,433 @@
+{
+  "base_commit": "f211a54107d2d44128538bf445f293837640762a",
+  "method": "Exact symmetric/exterior cycle index and full C2 Weyl denominator.",
+  "source_snapshot_sha256": {
+    "published_native.py.txt": "070455060bd4c56341d34784878bd70181315669293d24bc6c17168e751793fe",
+    "published_character_check.py.txt": "0c098e4f9447185742ca63b4b6e98780cce74dac0684a970bfab2913f661db59"
+  },
+  "code_sha256": "e13d506a703da80ba82bc5b0860742eb6f8ba91eda9634e5b68153023af9cebe",
+  "gauge_group": "USp(4)",
+  "adjoint_dimension": 10,
+  "adjoint_root_weights": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      -1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      -1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      -2,
+      0
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      -2
+    ]
+  ],
+  "adjoint_zero_weight_multiplicity": 2,
+  "Weyl_group_order": 8,
+  "conserved_physical_charges": {
+    "R_i_plus_J_L": [
+      4,
+      3,
+      3
+    ],
+    "J_R": 0,
+    "flavour_Dynkin": [
+      1,
+      0
+    ],
+    "dotted_spin": 0
+  },
+  "native_fermion_parity": "1 minus the number of flavour indices, modulo two.",
+  "records": [
+    {
+      "t": 0,
+      "native_weight": [
+        0,
+        0,
+        4,
+        3,
+        3
+      ],
+      "all_native_lengths": [
+        {
+          "native_length": 0,
+          "dimension_by_fermion_number": {},
+          "dimension": 0,
+          "signed_dimension": 0
+        },
+        {
+          "native_length": 1,
+          "dimension_by_fermion_number": {},
+          "dimension": 0,
+          "signed_dimension": 0
+        },
+        {
+          "native_length": 2,
+          "dimension_by_fermion_number": {},
+          "dimension": 0,
+          "signed_dimension": 0
+        },
+        {
+          "native_length": 3,
+          "dimension_by_fermion_number": {},
+          "dimension": 0,
+          "signed_dimension": 0
+        },
+        {
+          "native_length": 4,
+          "dimension_by_fermion_number": {
+            "0": 2,
+            "2": 4
+          },
+          "dimension": 6,
+          "signed_dimension": 6
+        },
+        {
+          "native_length": 5,
+          "dimension_by_fermion_number": {
+            "1": 10,
+            "3": 10
+          },
+          "dimension": 20,
+          "signed_dimension": -20
+        },
+        {
+          "native_length": 6,
+          "dimension_by_fermion_number": {
+            "0": 3,
+            "2": 52,
+            "4": 19
+          },
+          "dimension": 74,
+          "signed_dimension": 74
+        },
+        {
+          "native_length": 7,
+          "dimension_by_fermion_number": {
+            "1": 57,
+            "3": 105
+          },
+          "dimension": 162,
+          "signed_dimension": -162
+        },
+        {
+          "native_length": 8,
+          "dimension_by_fermion_number": {
+            "0": 19,
+            "2": 130
+          },
+          "dimension": 149,
+          "signed_dimension": 149
+        },
+        {
+          "native_length": 9,
+          "dimension_by_fermion_number": {
+            "1": 48
+          },
+          "dimension": 48,
+          "signed_dimension": -48
+        },
+        {
+          "native_length": 10,
+          "dimension_by_fermion_number": {
+            "0": 3
+          },
+          "dimension": 3,
+          "signed_dimension": 3
+        }
+      ],
+      "signed_sum": 2,
+      "E9_native_length": 8
+    },
+    {
+      "t": 1,
+      "native_weight": [
+        1,
+        1,
+        3,
+        2,
+        2
+      ],
+      "all_native_lengths": [
+        {
+          "native_length": 0,
+          "dimension_by_fermion_number": {},
+          "dimension": 0,
+          "signed_dimension": 0
+        },
+        {
+          "native_length": 1,
+          "dimension_by_fermion_number": {},
+          "dimension": 0,
+          "signed_dimension": 0
+        },
+        {
+          "native_length": 2,
+          "dimension_by_fermion_number": {},
+          "dimension": 0,
+          "signed_dimension": 0
+        },
+        {
+          "native_length": 3,
+          "dimension_by_fermion_number": {
+            "0": 2,
+            "2": 2
+          },
+          "dimension": 4,
+          "signed_dimension": 4
+        },
+        {
+          "native_length": 4,
+          "dimension_by_fermion_number": {
+            "1": 46,
+            "3": 28
+          },
+          "dimension": 74,
+          "signed_dimension": -74
+        },
+        {
+          "native_length": 5,
+          "dimension_by_fermion_number": {
+            "0": 27,
+            "2": 195,
+            "4": 45
+          },
+          "dimension": 267,
+          "signed_dimension": 267
+        },
+        {
+          "native_length": 6,
+          "dimension_by_fermion_number": {
+            "1": 224,
+            "3": 342,
+            "5": 34
+          },
+          "dimension": 600,
+          "signed_dimension": -600
+        },
+        {
+          "native_length": 7,
+          "dimension_by_fermion_number": {
+            "0": 59,
+            "2": 380,
+            "4": 166
+          },
+          "dimension": 605,
+          "signed_dimension": 605
+        },
+        {
+          "native_length": 8,
+          "dimension_by_fermion_number": {
+            "1": 107,
+            "3": 156
+          },
+          "dimension": 263,
+          "signed_dimension": -263
+        },
+        {
+          "native_length": 9,
+          "dimension_by_fermion_number": {
+            "2": 33
+          },
+          "dimension": 33,
+          "signed_dimension": 33
+        }
+      ],
+      "signed_sum": -28,
+      "E9_native_length": 7
+    },
+    {
+      "t": 2,
+      "native_weight": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "all_native_lengths": [
+        {
+          "native_length": 0,
+          "dimension_by_fermion_number": {},
+          "dimension": 0,
+          "signed_dimension": 0
+        },
+        {
+          "native_length": 1,
+          "dimension_by_fermion_number": {},
+          "dimension": 0,
+          "signed_dimension": 0
+        },
+        {
+          "native_length": 2,
+          "dimension_by_fermion_number": {
+            "0": 1,
+            "2": 1
+          },
+          "dimension": 2,
+          "signed_dimension": 2
+        },
+        {
+          "native_length": 3,
+          "dimension_by_fermion_number": {
+            "1": 11,
+            "3": 2
+          },
+          "dimension": 13,
+          "signed_dimension": -13
+        },
+        {
+          "native_length": 4,
+          "dimension_by_fermion_number": {
+            "0": 10,
+            "2": 108,
+            "4": 8
+          },
+          "dimension": 126,
+          "signed_dimension": 126
+        },
+        {
+          "native_length": 5,
+          "dimension_by_fermion_number": {
+            "1": 87,
+            "3": 206,
+            "5": 14
+          },
+          "dimension": 307,
+          "signed_dimension": -307
+        },
+        {
+          "native_length": 6,
+          "dimension_by_fermion_number": {
+            "2": 188,
+            "4": 181,
+            "6": 10
+          },
+          "dimension": 379,
+          "signed_dimension": 379
+        },
+        {
+          "native_length": 7,
+          "dimension_by_fermion_number": {
+            "3": 136,
+            "5": 46
+          },
+          "dimension": 182,
+          "signed_dimension": -182
+        },
+        {
+          "native_length": 8,
+          "dimension_by_fermion_number": {
+            "4": 26
+          },
+          "dimension": 26,
+          "signed_dimension": 26
+        }
+      ],
+      "signed_sum": 31,
+      "E9_native_length": 6
+    },
+    {
+      "t": 3,
+      "native_weight": [
+        3,
+        3,
+        1,
+        0,
+        0
+      ],
+      "all_native_lengths": [
+        {
+          "native_length": 0,
+          "dimension_by_fermion_number": {},
+          "dimension": 0,
+          "signed_dimension": 0
+        },
+        {
+          "native_length": 1,
+          "dimension_by_fermion_number": {},
+          "dimension": 0,
+          "signed_dimension": 0
+        },
+        {
+          "native_length": 2,
+          "dimension_by_fermion_number": {
+            "1": 1
+          },
+          "dimension": 1,
+          "signed_dimension": -1
+        },
+        {
+          "native_length": 3,
+          "dimension_by_fermion_number": {
+            "2": 3
+          },
+          "dimension": 3,
+          "signed_dimension": 3
+        },
+        {
+          "native_length": 4,
+          "dimension_by_fermion_number": {
+            "3": 22
+          },
+          "dimension": 22,
+          "signed_dimension": -22
+        },
+        {
+          "native_length": 5,
+          "dimension_by_fermion_number": {
+            "4": 35
+          },
+          "dimension": 35,
+          "signed_dimension": 35
+        },
+        {
+          "native_length": 6,
+          "dimension_by_fermion_number": {
+            "5": 18
+          },
+          "dimension": 18,
+          "signed_dimension": -18
+        },
+        {
+          "native_length": 7,
+          "dimension_by_fermion_number": {
+            "6": 1
+          },
+          "dimension": 1,
+          "signed_dimension": 1
+        }
+      ],
+      "signed_sum": -2,
+      "E9_native_length": 5
+    }
+  ],
+  "length_sectors_checked_including_zeros": 38,
+  "nonzero_length_sectors": 27,
+  "nonzero_fermion_refined_character_values": 51,
+  "total_signed_index": 3,
+  "physical_survival_of_all_23_states_proved": false,
+  "scope": "Complete cochain characters and conserved-charge-line Euler coefficient; no new differential rank, cohomology dimension, or lifting decision.",
+  "naive_index_saturation_conclusion": "The full index coefficient is 3, so absolute-index-equals-23 saturation cannot prove survival of the entire E9 harmonic block. This does not prove any of its states lifts.",
+  "score_change": 0
+}

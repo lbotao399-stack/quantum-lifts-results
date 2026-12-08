@@ -1,0 +1,80 @@
+{
+  "passed": true,
+  "implementation": "Independent Python standard-library fractions.Fraction calculation; no production package import. The Y8 pairing is rebuilt from the three immutable prior physical inputs before reading the new probe output.",
+  "input_base_commit": "f211a54107d2d44128538bf445f293837640762a",
+  "input_sha256": {
+    "algorithms/physical_block_20261124/frames_Y8_offset0.json.gz": "c2ceb12faec107fbaa5bf8b5497bb213c3a389a5747a85e8338f2251a90a0c40",
+    "algorithms/physical_block_20261124/finite_metric_Y8.json.gz": "ea5257db3a18881f3bd340a260d883b2ff0dccd90c4dfe1d708bd3ce99bd2912",
+    "algorithms/physical_block_20261124/harmonic_Y8.json.gz": "74536ecc7500af8e2cc1ea604586502ffe0b85ed008ea84e1350d7edbf683e5a"
+  },
+  "native_length": 8,
+  "complete_formal_basis_rows": 261,
+  "complete_finite_basis_dimension": 149,
+  "gram_entries_used": 22201,
+  "all_formal_rows_have_one_scalar_weight": true,
+  "all_nonzero_gram_entries_join_equal_weights": true,
+  "rational_scalar_weights": [
+    "6",
+    "7"
+  ],
+  "raw_weighted_pairing": "7281966296705523820360647835946103182373398121701613441487104000",
+  "raw_physical_norm": "1210668214956478925280385267177499383024406541829920363133440000",
+  "ratio_before_unit_probe_factor": "1858069164968708107863595310547028908233463087915404501/308914541424896845115716568679345938006341893920120610",
+  "physical_unit_probe_factor": "1/sqrt(30)",
+  "strict_y8_interval": {
+    "scaled_variable": "sqrt(30) times the normalized physical probe eigenvalue",
+    "lower_endpoint": 6,
+    "upper_endpoint": 7,
+    "numerator_minus_six_times_denominator": "4581916419327037169295898470953280195411724394680841",
+    "seven_times_denominator_minus_numerator": "304332625005569807946420670208392657810930169525439769"
+  },
+  "independent_spherical_moment_controls": [
+    {
+      "scalar_derivative_degree": 0,
+      "sphere_average_integral": "int_0^1 u^0 du",
+      "exact_integral": "1",
+      "normalized_probe_factor": "1/sqrt(30)"
+    },
+    {
+      "scalar_derivative_degree": 1,
+      "sphere_average_integral": "int_0^1 u^1 du",
+      "exact_integral": "1/2",
+      "normalized_probe_factor": "1/2/sqrt(30)"
+    },
+    {
+      "scalar_derivative_degree": 2,
+      "sphere_average_integral": "int_0^1 u^2 du",
+      "exact_integral": "1/3",
+      "normalized_probe_factor": "1/3/sqrt(30)"
+    }
+  ],
+  "additional_interval_review": {
+    "source": "Published characteristic coefficients in probe.json, checked separately from the independent native Y8 contraction.",
+    "probe_sha256_at_review": "52a8cae969fb89389f468b68ced9f7b036bb704671374af9381b5f2068bb1ada",
+    "length6": {
+      "closed_interval_from_positive_free_oscillator_form": [
+        0,
+        4
+      ],
+      "primitive_characteristic_at_zero": "-37036112378485141856536288052583063517759580363780901039573707129966168602068546566379801076392405035008036424964548482389719101227724949371102171583720405977924627054893",
+      "primitive_characteristic_at_four": "62908763949308735809634206849391418135536583158991152772533124810643302556138930876535860698896323968457708296184470174990075119745598256470410293960381246964895786707",
+      "strict_interval": [
+        0,
+        4
+      ],
+      "proof": "Positive physical metric gives real generalized roots; the mode-weight bounds put every root in [0,4]; both endpoint determinants are nonzero, so every root lies strictly between 0 and 4."
+    },
+    "length7": {
+      "exact_scaled_value": "3659145884344300544022785950243631/845744049261688538061010855631610",
+      "numerator_minus_four_times_denominator": "276169687297546391778742527717191",
+      "six_times_denominator_minus_numerator": "1415318411225830684343279183546029",
+      "strict_interval": [
+        4,
+        6
+      ]
+    },
+    "length8_production_value_matches_independent_pairing": true,
+    "degree21_irreducibility": "Not independently rechecked in this receipt; the separate agent verifies the prime-163 witness. If that witness passes, characteristic-zero separability gives 21 distinct degree-21 algebraic scaled roots."
+  },
+  "scope": "Exact leading physical correlator on the complete one-loop harmonic input space. No higher-order survivor, finite-coupling, or chaos conclusion."
+}

@@ -4,7 +4,7 @@
 
 **55/100**; raw earned points **55/100**; **27/67** gates met.
 
-Rubric 1.0 · 2026-12-04 · Asia/Shanghai
+Rubric 1.0 · 2026-12-08 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
@@ -84,7 +84,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-E05](MILESTONES.md#f-e05) | First positive undeformed-N4 d2 certificate in the stated complex | 0 / 2 | open |
 | [F-E06](MILESTONES.md#f-e06) | First positive undeformed-N4 d4 certificate in the stated complex | 0 / 3 | open |
 | [L-D04](MILESTONES.md#l-d04) | The F4 seventh-power second differential is decided | 0 / 1 | open |
-| [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 0 / 1 | open |
+| [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 0 / 1 | partial |
 | [L-D06](MILESTONES.md#l-d06) | The higher-page engine has no hard-coded order ceiling | 0 / 1 | open |
 | [L-D09](MILESTONES.md#l-d09) | The first incoming order is predicted uniformly for orthogonal powers | 0 / 1 | open |
 | [L-D10](MILESTONES.md#l-d10) | Almost all perturbative lifts in the frozen region are decided | 0 / 1 | open |
@@ -96,7 +96,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-E06](MILESTONES.md#l-e06) | A second method independently checks the instanton decision | 0 / 1 | open |
 | [L-E07](MILESTONES.md#l-e07) | The complete charge-one matrix is known in the instanton window | 0 / 1 | open |
 | [L-E08](MILESTONES.md#l-e08) | Higher instanton orders are controlled by a theorem | 0 / 1 | open |
-| [L-G01](MILESTONES.md#l-g01) | A permitted physical chaos diagnostic is defined | 0 / 1 | open |
+| [L-G01](MILESTONES.md#l-g01) | A permitted physical chaos diagnostic is defined | 0 / 1 | partial |
 | [L-G02](MILESTONES.md#l-g02) | The chaos-analysis pipeline passes matched controls | 0 / 1 | open |
 | [L-G03](MILESTONES.md#l-g03) | Two physical probes are fully computed on usable survivor blocks | 0 / 1 | open |
 | [L-G04](MILESTONES.md#l-g04) | A finite-block chaos test has reproducible statistical conclusions | 0 / 1 | open |
@@ -118,6 +118,6 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | L-D04 | None | Generate the exact second-source inventory before testing further special ansatzes. |
 | L-C04 | None | Rebuild the 3720-cochain basis and test frame injectivity before solving the residual quotient. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
-| L-G01 | None | Derive an admissible correlator-based diagnostic; if its assumptions fail, expose the obstruction and revise the question explicitly. |
+| L-G01 | None | Identify the complete interacting physical survivors and their mixing on the conserved charge line, then evaluate the fixed normalized correlator on that actual block; retain every allowed partner. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).
