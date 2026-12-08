@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Sixth Cartan-power Ward rank
+
+The seventh-power $F_4$ mixed Ward equation removes 25 of the 27 coefficients of scalar type $(0,0,0,6)$. Two independent rational null vectors give zero in all 228648 tested coordinates. The homogeneous upper bound is $3462$. [Rational kernel and transposed minor](../algorithms/f4_complete_source_20261124/D04_STATUS.md#sixth-cartan-power-in-the-mixed-ward-equation)
+
 ## Ten nested-bracket derivative types
 
 Ten additional irreducible colour types remove another $181+277=458$ marked Ward rows. Their dimension sum is $1154906$. Two native modular replays reproduce all ten rational projection witnesses. [Nested-bracket calculation](../algorithms/f4_complete_source_20261124/D04_STATUS.md#ten-further-marked-derivative-types)

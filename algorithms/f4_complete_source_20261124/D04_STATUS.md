@@ -431,3 +431,23 @@ packet=data/seventh-spectators/nested-derivatives.json
 python -B seventh_nested_derivatives.py --repository "$production" --verify "$packet"
 python -B review_seventh_nested_derivatives.py --repository "$production" --packet "$packet" --verify data/seventh-spectators/nested-derivatives-review.json
 ~~~
+
+## Sixth Cartan power in the mixed Ward equation
+
+The six-scalar quotient contains one copy of the $342056$-dimensional colour module of Dynkin label $(0,0,0,6)$. Its quadratic Casimir is $6(6+11)=102$. The exact simple-root string, Casimir and Weyl-exchange equations on the extremal seeds give $13+7+7=27$ independent columns, equal to the three ghost-channel multiplicities. On native adjoint colour 26 alone, 25 monomial rows and the first 25 columns have determinant $485$ modulo $1009$. The transposed calculation reconstructs the bracket with the inverse metric and reproduces all $25\cdot27=675$ rational entries modulo the prime. [Extremal seeds, selected rows and two integer null vectors](data/seventh-mixed/minimal-sixth.json.gz) · [Independent minor](data/seventh-mixed/minimal-sixth-minor.json)
+
+Both integer null vectors solve the complete mixed bracket equation. For the highest and lowest four-ghost words, the 52 external colours contain
+
+$$
+24\cdot1812+24\cdot2410+4\cdot3249=114324
+$$
+
+scalar monomial coordinates per vector. Direct substitution gives zero on all $2\cdot114324=228648$ coordinates. The extremal four-ghost pair generates the full tensor product under the diagonal colour action, as in the fifth-power calculation above. The two vectors are independent, so the rational rank and nullity are $27-2=25$ and $2$. The homogeneous upper bound decreases to $3487-25=3462$. The inhomogeneous marked-scalar equations still enter the second differential at the seventh glueball power. [Full rational substitution](data/seventh-mixed/minimal-sixth-direct.json)
+
+~~~sh
+packet=data/seventh-mixed/minimal-sixth.json.gz
+minor=data/seventh-mixed/minimal-sixth-minor.json
+python -B seventh_mixed_dual.py --repository "$production" --minimal "$minimal" --packet "$packet" --batch-minor --out "$scratch/sixth-minor.json"
+cmp "$scratch/sixth-minor.json" "$minor"
+python -B seventh_extremal_kernel.py --repository "$production" --minimal "$minimal" --packet "$packet" --minor "$minor" --all-colours --verify data/seventh-mixed/minimal-sixth-direct.json
+~~~

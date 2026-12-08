@@ -149,7 +149,7 @@ def check_minimal_seeds(c, degree, packet, weights, mirror, actions, prime):
     return spaces
 
 
-def check(repository, packet, minimal=None, minor_only=False):
+def check(repository, packet, minimal=None, minor_only=False, batch_minor=False):
     native_paths(repository)
     from colour import Colour
 
@@ -159,6 +159,8 @@ def check(repository, packet, minimal=None, minor_only=False):
     degree = {"minimal-cube":3,"minimal-fourth":4,"minimal-fifth":5,"minimal-sixth":6}.get(packet["scalar"])
     if not degree and packet["scalar"] not in ("square","harmonic-three"):
         raise ValueError("Unknown scalar module")
+    if batch_minor and not (degree and minor_only):
+        raise ValueError("Batched transposition requires a Cartan-power coordinate minor")
     columns = packet["columns"]
     size = len(columns)
     zero = np.zeros(size,dtype=np.int64)
@@ -317,13 +319,22 @@ def check(repository, packet, minimal=None, minor_only=False):
             terms.append((high|(1<<a),low|(1<<b),sign*x))
         bracket.append(terms)
         modular_terms = [(u,v,mod(z)) for u,v,z in terms]
+        if batch_minor:
+            selected = [t for t in by_weight[c.weights[r]] if (r,*t) in lookup]
+            if not selected:
+                continue
+            from seventh_transpose_rows import transpose_rows
+            batched = transpose_rows(c,prime,degree,scalar_weights,scalar_actions,base,mod,terms,selected)
         for t in by_weight[c.weights[r]]:
             if compact and (r,*t) not in lookup:
                 continue
-            row = zero.copy()
-            for u,v,z in modular_terms:
-                row += z*evaluate(u,v,t)
-            row %= prime
+            if batch_minor:
+                row = batched[t]
+            else:
+                row = zero.copy()
+                for u,v,z in modular_terms:
+                    row += z*evaluate(u,v,t)
+                row %= prime
             den,values = lookup.pop((r,*t),(1,[0]*size))
             if not np.array_equal(row,np.array([(x%prime)*pow(den,-1,prime)%prime for x in values])):
                 raise ArithmeticError(("Incorrect mixed coefficient",r,t))
@@ -392,11 +403,14 @@ if __name__ == "__main__":
     p.add_argument("--minimal",type=Path,help="Pinned minimal-representation matrices")
     p.add_argument("--minor-only",action="store_true",
                    help="Check selected coordinate rows and report only rank lower bounds")
+    p.add_argument("--batch-minor",action="store_true",
+                   help="Pull selected Cartan-power coordinate rows back in batches")
     a = p.parse_args()
     data = a.packet.read_bytes()
+    minor_only = a.minor_only or a.batch_minor
     result = check(a.repository.resolve(),json.loads(gzip.decompress(data) if a.packet.suffix==".gz" else data),
-                   a.minimal,a.minor_only)
-    if a.minor_only:
+                   a.minimal,minor_only,a.batch_minor)
+    if minor_only:
         result["packet_sha256"] = sha256(data).hexdigest()
     a.out.write_text(json.dumps(result,indent=2)+"\n")
     print(json.dumps(result),flush=True)
