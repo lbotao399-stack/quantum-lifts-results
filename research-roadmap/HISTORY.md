@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Ten nested-bracket derivative types
+
+Ten additional irreducible colour types remove another $181+277=458$ marked Ward rows. Their dimension sum is $1154906$. Two native modular replays reproduce all ten rational projection witnesses. [Nested-bracket calculation](../algorithms/f4_complete_source_20261124/D04_STATUS.md#ten-further-marked-derivative-types)
+
 ## Seventh-power mixed Ward rank and bracket derivatives
 
 On the fifth Cartan power, a nonzero order-23 minor and 60960 vanishing rational coefficients leave two kernel vectors among 25 columns. The homogeneous bound is $3487$. Seven additional total-derivative copies remove $48+73=121$ marked rows, giving upper bounds $10020$ and $15181$ before the remaining Ward equations. [Rational rank and null vectors](../algorithms/f4_complete_source_20261124/D04_STATUS.md#the-fifth-cartan-power-in-the-mixed-ghost-equation) · [Native derivatives and Casimir replay](../algorithms/f4_complete_source_20261124/D04_STATUS.md#total-derivatives-of-six-scalar-brackets)

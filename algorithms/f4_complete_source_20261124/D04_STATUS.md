@@ -392,3 +392,42 @@ packet=data/seventh-spectators/bracket-derivatives.json
 python -B seventh_bracket_derivatives.py --repository "$production" --verify "$packet"
 python -B review_seventh_bracket_derivatives.py --repository "$production" --packet "$packet" --verify data/seventh-spectators/bracket-derivatives-review.json
 ~~~
+
+## Ten further marked derivative types
+
+In the preceding flavour antisymmetrization, use the nested bracket and two exterior projections
+
+$$
+\sum_{\substack{\pi,\sigma\in S_3\\\mathrm{flavour\ permutations}}}
+\operatorname{sgn}(\pi)\operatorname{sgn}(\sigma)
+\bigl([\gamma^{\sigma(1)},[\gamma^{\pi(1)},\gamma^{\pi(2)}]]
+       \wedge\gamma^{\pi(3)}\bigr)\otimes
+\bigl(\gamma^{\sigma(2)}\wedge\gamma^{\sigma(3)}\bigr).
+$$
+
+On the same Cartan triple and variation the derivative is $-4(e_1\wedge e_5)\otimes(e_0\wedge e_1)$. Both exterior factors have zero native bracket. Each therefore belongs to the 1274-dimensional kernel of the bracket on the adjoint exterior square. All coefficients of the original polynomial lie in the six-scalar bracket ideal, and evaluation of their derivatives on this triple descends through spectator brackets.
+
+The allowed scalar types occur both in the tensor square of the 1274 and in the six-scalar flavour shape $(2,2,2)$. For each distinct Casimir eigenvalue in that intersection, project the derivative by solving the moment equations for consecutive powers of the diagonal Casimir. At eigenvalue 60 there are two possible highest weights. To isolate $(0,0,0,4)$, act with the native positive-root exponentials in the order recorded in the certificate. The factor for colour $r$ is $\exp((r+1)\operatorname{ad}e_r)$. The resulting coefficient on $(e_{19}\wedge e_{20})\otimes(e_{46}\wedge e_{47})$ is $-988758349492262877216/7$. This coordinate has weight $(0,0,0,4)$. A different dominant weight of equal Casimir cannot lie above it in the dominance order, since the Casimir strictly increases along a nonzero dominant-weight difference in the positive-root cone.
+
+The ten nonzero summands below are distinct from the preceding seven. Each contributes at least one more copy of the indicated scalar colour type.
+
+| Dynkin label | Dimension | Casimir | First ghost channel | Second ghost channel |
+|---|---:|---:|---:|---:|
+| $(0,0,0,3)$ | 2652 | 42 | 4 | 5 |
+| $(1,0,1,0)$ | 8424 | 46 | 9 | 13 |
+| $(0,1,0,1)$ | 19278 | 52 | 13 | 20 |
+| $(0,0,1,2)$ | 34749 | 56 | 17 | 27 |
+| $(0,0,0,4)$ | 16302 | 60 | 6 | 9 |
+| $(1,0,1,1)$ | 106496 | 63 | 32 | 49 |
+| $(0,1,0,2)$ | 160056 | 70 | 28 | 46 |
+| $(2,0,0,2)$ | 160056 | 74 | 22 | 33 |
+| $(1,0,2,0)$ | 420147 | 80 | 36 | 54 |
+| $(0,2,0,0)$ | 226746 | 84 | 14 | 21 |
+
+The additional derivative rank is at least $1154906$. Erasure again kills their image in the unmarked scalar quotient. The two independent marked-row bounds become $10020-181=9839$ and $15181-277=14904$. The independent calculation takes the finite difference of the original six-scalar expression and uses the six pair interactions among four ordered adjoint slots. Its 21 Casimir moments verify all ten projected coefficients at each of the primes $1009$ and $1013$. [Rational projections](data/seventh-spectators/nested-derivatives.json) · [Independent native checks](data/seventh-spectators/nested-derivatives-review.json)
+
+~~~sh
+packet=data/seventh-spectators/nested-derivatives.json
+python -B seventh_nested_derivatives.py --repository "$production" --verify "$packet"
+python -B review_seventh_nested_derivatives.py --repository "$production" --packet "$packet" --verify data/seventh-spectators/nested-derivatives-review.json
+~~~
