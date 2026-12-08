@@ -10,11 +10,11 @@ import sys
 
 from flint import fmpq, fmpz_mat
 
-from seventh_minimal_scalar import CARTAN_POWERS, MinimalPower, integer_kernel
+from seventh_minimal_scalar import CARTAN_POWERS, MinimalPower, integer_kernel, isolated_casimir
 from seventh_spectators import native_paths
 
 
-def run(repository, scalar, minimal=None, compact_certificate=False):
+def run(repository, scalar, minimal=None, compact_certificate=False, weight=None, seeds_only=False):
     page = native_paths(repository)
     sys.path.insert(0, str(page.parent / "eight_albert_review"))
     from colour import Colour, add, apply, compact, items, wedge
@@ -116,7 +116,12 @@ def run(repository, scalar, minimal=None, compact_certificate=False):
 
     columns, types = [], []
     seed_vectors = {(i,j):{} for i in range(2) for j in range(2)}
-    if power is not None:
+    if weight is not None:
+        if power is None:
+            raise ValueError("Selecting a constituent requires a symmetric power of the minimal module")
+        weight = tuple(weight)
+        sectors = [(weight, isolated_casimir(colour, power.weights, power.degree, weight))]
+    elif power is not None:
         highest = max(power.weights,key=lambda w:colour.scalar_product(w,colour.rho2))
         highest = tuple(power.degree*x for x in highest)
         eigen = colour.scalar_product(highest,tuple(x+y for x,y in zip(highest,colour.rho2)))
@@ -150,6 +155,8 @@ def run(repository, scalar, minimal=None, compact_certificate=False):
                             dest,s = reverse(p)
                             seed_vectors[j,i][col,dest] = phase*s*x
         types.append(dict(weight=weight,eigenvalue=eigenvalue,start=start,stop=len(columns)))
+    if seeds_only:
+        return dict(scalar=scalar, columns=columns, types=types)
     model = SymmetricDescent()
     if compact_certificate:
         if power is None or len(types) != 1:
@@ -193,9 +200,12 @@ if __name__ == "__main__":
     parser.add_argument("--repository",type=Path,required=True)
     parser.add_argument("--scalar",choices=("square","harmonic-three",*CARTAN_POWERS),default="square")
     parser.add_argument("--minimal",type=Path,help="Pinned native 26-dimensional representation for its Cartan powers")
-    parser.add_argument("--compact",action="store_true",help="Save a rank minor and substitute every rational kernel vector on all colours")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--compact",action="store_true",help="Save a rank minor and substitute every rational kernel vector on all colours")
+    mode.add_argument("--seeds-only",action="store_true",help="Compute and count all exact extremal columns")
+    parser.add_argument("--weight",nargs=4,type=int,help="Dynkin label of an isolated symmetric-power constituent")
     parser.add_argument("--out",type=Path,required=True)
     a = parser.parse_args()
-    result = run(a.repository.resolve(),a.scalar,a.minimal,a.compact)
+    result = run(a.repository.resolve(),a.scalar,a.minimal,a.compact,a.weight,a.seeds_only)
     a.out.write_text(json.dumps(result,separators=(",",":"))+"\n")
     print(json.dumps(result["types"]),flush=True)

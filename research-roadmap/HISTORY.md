@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Rank of the sextic scalar at Casimir 75
+
+The mixed Ward equation on $(0,0,1,3)$ has rational rank $64$ and nullity one. All $114324$ coefficients of the remaining relation vanish. The homogeneous upper bound is $3398$. [Seeds, minor and direct substitution](../algorithms/f4_complete_source_20261124/D04_STATUS.md#the-sextic-scalar-at-casimir-75)
+
 ## Sixth Cartan-power Ward rank
 
 The seventh-power $F_4$ mixed Ward equation removes 25 of the 27 coefficients of scalar type $(0,0,0,6)$. Two independent rational null vectors give zero in all 228648 tested coordinates. The homogeneous upper bound is $3462$. [Rational kernel and transposed minor](../algorithms/f4_complete_source_20261124/D04_STATUS.md#sixth-cartan-power-in-the-mixed-ward-equation)

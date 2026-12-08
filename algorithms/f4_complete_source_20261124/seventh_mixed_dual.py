@@ -88,9 +88,13 @@ def check_minimal_seeds(c, degree, packet, weights, mirror, actions, prime):
 
     highest = [c.weight(h) for h in c.high[5]]
     labels = sorted(pure_current(5,0), reverse=True)
-    target = (0,0,0,degree)
-    eigenvalue = degree*(degree+11)
     group, = packet["types"]
+    target = tuple(group["weight"])
+    if target == (0,0,0,degree):
+        eigenvalue = degree*(degree+11)
+    else:
+        from seventh_minimal_scalar import isolated_casimir
+        eigenvalue = isolated_casimir(c,weights,degree,target)
     columns = packet["columns"]
     if (tuple(group["weight"]),group["eigenvalue"],group["start"],group["stop"]) != (
             target,eigenvalue,0,len(columns)):

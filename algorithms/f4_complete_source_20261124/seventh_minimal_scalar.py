@@ -1,5 +1,5 @@
 """Highest Cartan powers of the native 26-dimensional representation of F4."""
-from collections import defaultdict
+from collections import Counter, defaultdict
 from fractions import Fraction
 from functools import lru_cache
 import gzip
@@ -13,6 +13,43 @@ from flint import fmpq, fmpz_mat
 
 
 CARTAN_POWERS = {"minimal-cube": 3, "minimal-fourth": 4, "minimal-fifth": 5, "minimal-sixth": 6}
+
+
+def isolated_casimir(colour, weights, degree, target):
+    """Certify that the requested irreducible summand is the whole Casimir eigenspace."""
+    from dotted_filtration import casimir2
+    from intermediate_rank import RHO, orbit
+
+    if len(target) != 4 or any(type(x) is not int or x < 0 for x in target):
+        raise ValueError("Expected four nonnegative Dynkin labels")
+    coroots = []
+    for e, f in zip(colour.data["raising"], colour.data["lowering"], strict=True):
+        h = colour.br[e][f]
+        alpha = sum(colour.weights[e][k]*x for k, x in h.items())
+        coroots.append([Fraction(2*h.get(k, 0), alpha) for k in range(4)])
+    characters = [Counter({(0, 0, 0, 0): 1})] + [Counter() for _ in range(degree)]
+    for w in weights:
+        label = [sum(x*y for x, y in zip(w, h)) for h in coroots]
+        if any(x.denominator != 1 for x in label):
+            raise ArithmeticError("Fractional Dynkin coordinate of the minimal representation")
+        label = tuple(map(int, label))
+        for n in range(1, degree+1):
+            for previous, multiplicity in characters[n-1].items():
+                combined = tuple(x+y for x, y in zip(previous, label))
+                characters[n][combined] += multiplicity
+    character = characters[degree]
+    eigen = casimir2(target)
+    types = {}
+    for highest in character:
+        if min(highest) < 0 or casimir2(highest) != eigen:
+            continue
+        multiplicity = sum(sign*character[tuple(x+1-y for x, y in zip(highest, wrho))]
+                           for wrho, sign in orbit(RHO).items())
+        if multiplicity:
+            types[highest] = multiplicity
+    if types != {target: 1} or eigen % 2:
+        raise ValueError(f"Expected one copy of {target} at an integral Casimir, found {types}")
+    return int(eigen//2)
 
 
 def integer_kernel(equations, columns):

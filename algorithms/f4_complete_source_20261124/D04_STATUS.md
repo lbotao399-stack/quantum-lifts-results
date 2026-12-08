@@ -454,3 +454,18 @@ python -B seventh_ward_polynomial.py --repository "$production" --minimal "$mini
 ~~~
 
 Here `gmp` is the installation prefix of GMP. The exact replay clears the rational denominator at each descent step, checks four external colours per batch and frees each polynomial after its last use. It reproduced all 228648 zero coefficients with a one-second sampled process-tree peak of 440369152 bytes on the recorded Mac run.
+
+## The sextic scalar at Casimir 75
+
+The same sixth symmetric power of the 26-dimensional module contains the $212992$-dimensional colour type $(0,0,1,3)$. The six-scalar Ward quotient contains one copy. To isolate this type, multiply the symmetric-power weight character by the Weyl denominator. Among dominant weights of native Casimir $75$, the only nonzero highest-weight multiplicity is one at $(0,0,1,3)$. Thus imposing Casimir $75$ on the scalar monomials selects precisely this copy.
+
+The extremal equations give $25$ columns in the first identical-ghost channel, $30$ in the mixed channel and $10$ in the other identical-ghost channel. On adjoint colour 26, the selected $64\times64$ minor has determinant $8$ modulo $1009$. Transposition reproduces all $64\cdot65=4160$ selected coefficients. A primitive integer null vector of the selected rational rows gives zero at every one of the $114324$ scalar coordinates across all 52 colours. Its span is the full rational kernel, of dimension $65-64=1$. The homogeneous upper bound becomes $3462-64=3398$. [Selected rows and kernel](data/seventh-mixed/sextic-0013.json.gz) · [Transposed minor](data/seventh-mixed/sextic-0013-minor.json) · [All-colour substitution](data/seventh-mixed/sextic-0013-direct.json)
+
+~~~sh
+packet=data/seventh-mixed/sextic-0013.json.gz
+minor=data/seventh-mixed/sextic-0013-minor.json
+python -B seventh_mixed_square.py --repository "$production" --minimal "$minimal" --scalar minimal-sixth --weight 0 0 1 3 --seeds-only --out "$scratch/sextic-seeds.json"
+python -B seventh_mixed_dual.py --repository "$production" --minimal "$minimal" --packet "$packet" --batch-minor --out "$scratch/sextic-minor.json"
+cmp "$scratch/sextic-minor.json" "$minor"
+python -B seventh_ward_polynomial.py --repository "$production" --minimal "$minimal" --packet "$packet" --minor "$minor" --engine "$scratch/ward-polynomial" --verify data/seventh-mixed/sextic-0013-direct.json
+~~~
