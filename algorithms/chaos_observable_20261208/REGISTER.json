@@ -1,0 +1,56 @@
+{
+  "registered_at": "2026-12-09T00:02:29.271654+08:00",
+  "gate": "L-G01",
+  "baseline_commit": "f211a54107d2d44128538bf445f293837640762a",
+  "status": "Prospective physical-observable calculation; no new spectrum has been computed or inspected. The genuine interacting-survivor prerequisite remains an independent obligation.",
+  "domain": {
+    "group": "USp(4)",
+    "classical_energy": 9,
+    "left_spin": 1,
+    "dotted_spin": 0,
+    "flavour_dynkin": [
+      1,
+      0
+    ],
+    "highest_weight_R": [
+      3,
+      2,
+      2
+    ],
+    "complete_multiplicity": 23,
+    "full_flavour_representation_dimension": 69,
+    "native_lengths": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "state_input": "algorithms/physical_block_20261124/physical_representatives.json.gz",
+    "scope": "Complete leading-interacting-supercharge harmonic space and exact free radial form. No all-order survivor or chaos claim follows from this input."
+  },
+  "probe": {
+    "definition": "Sphere average on the unit radial cylinder of the local Konishi scalar :Tr(sum_i bar(phi)_i phi^i):, with positive normalization making the vacuum flat-space two-point function equal to |x|^-4.",
+    "normalization": "64*pi^2/(sqrt(30)*g_YM^2) times the physical normal product; sphere average is (2*pi^2)^-1 times the S^3 integral.",
+    "native_contraction_rule": "For every scalar Taylor letter (a,b,{i}), insert 1/(sqrt(30)*(a+b+1)) times the ordinary radial contraction and sum over all scalar occurrences. Include all permitted derivatives and every cross-state pairing.",
+    "finite_coupling": "The Konishi composite at nonzero coupling needs its own normalization and counterterms. This run evaluates exactly the coefficient at g_YM^0 using the frozen complete one-loop harmonic states."
+  },
+  "mathematical_outputs": [
+    "Complete rational metric and all 529 matrix entries of sqrt(30) times the normalized physical probe in the 23-dimensional multiplicity basis.",
+    "All 4761 entries in the complete 69-dimensional flavour representation, including zeros justified by symmetry.",
+    "Exact generalized characteristic polynomial, multiplicities, and invariant moments; no floating-point spectrum is required.",
+    "Exact covariance under an invertible rational change of the complete multiplicity basis, including mixing native lengths and stable/fortuitous directions.",
+    "Separate complete refined-index calculation on the supercharge-invariant charge line, with independent direct symmetric/exterior character verification."
+  ],
+  "hypotheses_before_spectra": {
+    "structured": "After resolving actual continuous, discrete and antiunitary symmetries, simple-probe spectra may retain exact invariant subspaces or degeneracies inconsistent with an irreducible random-matrix model.",
+    "chaotic": "On a certified complete interacting survivor block and after all exact symmetries are resolved, a simple neutral Hermitian probe may have the corresponding Wigner-Dyson correlations.",
+    "scope_rule": "No spacing or chaos inference will be drawn from an uncertified survivor block, unresolved symmetries, a single one-dimensional sector, or the degenerate BPS Hamiltonian. A failed physical prerequisite is retained as a failed prerequisite."
+  },
+  "verification": [
+    "Derive the normalization and scalar-mode weight from physical free radial correlators.",
+    "Independently verify the normalized single-mode rule, Hermiticity, all native-sector inclusion, and full basis covariance.",
+    "Do not use a projection operator to construct states or probes.",
+    "Do not alter the scoring policy or award points for a one-loop-only result."
+  ],
+  "prospective_boundary": "The index investigation has already found a failure of naive index saturation; it is a separate supporting result, not an unseen prediction. New probe matrices and their spectra remain unseen at registration."
+}

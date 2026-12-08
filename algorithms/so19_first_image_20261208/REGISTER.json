@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Shanghai",
+  "baseline_commit": "f211a54107d2d44128538bf445f293837640762a",
+  "purpose": "Prospective complete first-image decision for the original SO19 determinant-power-five ancestor of S^10; bounded source-order fallback for the three L-D05 targets.",
+  "principal_gate": "L-D05",
+  "scoring_scope": "This first-image calculation alone does not complete L-D05. No score change is licensed until the unchanged three-target final-page test is fully satisfied.",
+  "task": {
+    "group": "SO(19)",
+    "target": "S^10 with S=Tr_19(lambda_plus lambda_minus)",
+    "target_native_weight_dotted_first": [10, 10, 0, 0, 0],
+    "target_length": 20,
+    "target_level": 60,
+    "source_recipe": "The original determinant-power-five Pfaffian coefficient with six ordered single odd markers and two unmarked mixed double paths, followed by the literal stable odd-trace primitive.",
+    "source_marker_order": 5,
+    "source_native_weight_dotted_first": [5, 5, 5, 5, 5],
+    "source_length": 24,
+    "relation_first_jet_length": 25,
+    "relation_pfaffian_degree": 23,
+    "first_image_native_weight_dotted_first": [6, 6, 4, 4, 4],
+    "first_image_length": 24,
+    "question": "Does the entire literal Q1 image vanish in the complete finite-colour classical target quotient? No selected-coordinate result decides this question.",
+    "outcome_prediction": "Unspecified before calculation. Both a complete zero and a complete nonzero answer are retained with their actual meaning."
+  },
+  "required_complete_decision": [
+    "Prove Q0 closure at finite colour from the exact Pfaffian relation and the literal odd-trace primitive.",
+    "Construct the entire first image in a character-complete native target presentation, or give an equivalent exact complete-action identity.",
+    "Retain every finite-colour relation in the target and every allowed classical correction; a restricted ansatz cannot certify a negative answer.",
+    "For zero, give an exact native primitive or an exact complete finite-relation membership certificate with a proof covering every image coordinate.",
+    "For nonzero, give an exact functional annihilating the complete classical image and every finite relation, with a nonzero pairing on the actual source image.",
+    "Preserve the original trace, marker, quantum-kernel and source normalization."
+  ],
+  "method_constraints": [
+    "No colour, Taylor, flavour, dotted or cohomology projection is performed, including a renamed or expanded idempotent.",
+    "Literal invariant contraction recipes and simultaneous highest-weight equations are permitted; no component truncation substitutes for the full native domain.",
+    "No quarantined isolated/HIGHLY_INNOVATIVE/private input is read or executed.",
+    "No new SU2, Sp1 or SO3 scan is performed.",
+    "Historical lower-page survival is an attributed input and is not relabelled as fresh validation.",
+    "A modular nonzero minor certifies a rational lower bound only. Required zero identities need exact rational arithmetic or a rigorous integer bound and sufficient reconstruction modulus."
+  ],
+  "permitted_public_source_families": [
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/orthogonal_glueball_sources.py",
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/orthogonal_glueball_first_pair.py",
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/orthogonal_odd_trace_primitive.py",
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/b2_schur_complex.py",
+    "Public literal trace, differential, invariant-character and graded-sign dependencies of those modules at the baseline commit; individual executed files must be recorded in an exact source manifest."
+  ],
+  "resource_scope": {
+    "type": "Development and feasibility calculation, not a Pro-budget or performance gate",
+    "parallel_workers_maximum": 2,
+    "initial_character_pilot_cpu_seconds": 180,
+    "initial_character_pilot_address_space_bytes": 2147483648,
+    "reporting": "Retain attempted commands, exit status, CPU time, resident memory and any stopped incomplete stage. A resource stop does not establish a mathematical zero."
+  },
+  "bounded_fallback": {
+    "targets": [
+      {"group": "SO(19)", "power": 10},
+      {"group": "SO(25)", "power": 13},
+      {"group": "SO(26)", "power": 14}
+    ],
+    "required_result": "Derive the complete admissible incoming-order support from the actual native charges and Taylor Ward selection, give explicit source weights/lengths and exact cutoff exclusions for every target, and state which allowed orders remain undecided.",
+    "limitation": "A finite order support theorem or incomplete first-image computation is supporting progress only; it does not decide any final page or earn a point."
+  }
+}
