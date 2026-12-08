@@ -2,7 +2,7 @@
   "schema_version": 1,
   "benchmark": "lbt-unified-research",
   "rubric_version": "1.0",
-  "assessment_date": "2026-12-04",
+  "assessment_date": "2026-12-08",
   "timezone": "Asia/Shanghai",
   "owner": "lbt",
   "purpose": "lbt 试图测试利用 GPT 的刷题能力进行一些探索。 One active score for the combined research programme.",
@@ -1511,11 +1511,12 @@
     {
       "title": "The three high-order orthogonal targets reach their final page",
       "scope": "SO19 tenth power, SO25 thirteenth power and SO26 fourteenth power.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
-        "discussion"
+        "discussion",
+        "so19_first_image_inventory_20261208"
       ],
-      "next_action": "Start with SO19 at the first unresolved order and keep a complete source inventory.",
+      "next_action": "Construct the complete native actions in 13->6, 82->25, 10->8 and 90->42, compare the full SO19 first image with their relation span, and retain all homogeneous corrections; prove every final order cutoff before closing the three-target gate.",
       "id": "L-D05",
       "track": "E",
       "points": 1,
@@ -1527,8 +1528,17 @@
         "F-A03",
         "F-E02"
       ],
-      "receipts": [],
-      "assessment": "SO19 reaches the fifth page; SO25 and SO26 reach the sixth. No positive fifth-order result follows from that survival."
+      "receipts": [
+        {
+          "command": "python -B algorithms/so19_first_image_20261208/verify_inventory.py --out /tmp/so19-independent-review.json",
+          "commit": "7b0c12cf2cb885e9a8868c970e6e58b5885ae561",
+          "path": "algorithms/so19_first_image_20261208/independent-review.json",
+          "independent_review": "algorithms/so19_first_image_20261208/INDEPENDENT_REVIEW.md",
+          "exit_code": 0,
+          "scope": "Complete dimension and type inventories; no native differential rank or final-page decision."
+        }
+      ],
+      "assessment": "The inherited SO19 fifth-page and SO25/SO26 sixth-page survival statements remain scoped inputs. New exact SO19 first-image inventories give 59169 stable ordered coordinates and all ten Taylor types, with four nonzero finite-relation blocks totaling 195->81. The native action and complete first image remain undecided; no fifth differential or final-page result is established."
     },
     {
       "title": "The higher-page engine has no hard-coded order ceiling",
@@ -1778,12 +1788,13 @@
     {
       "title": "A permitted physical chaos diagnostic is defined",
       "scope": "A complete genuine non-Abelian one-sixteenth-BPS state block at fixed charges.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "chaos_paper",
-        "fortuity"
+        "fortuity",
+        "physical_konishi_probe_20261208"
       ],
-      "next_action": "Derive an admissible correlator-based diagnostic; if its assumptions fail, expose the obstruction and revise the question explicitly.",
+      "next_action": "Identify the complete interacting physical survivors and their mixing on the conserved charge line, then evaluate the fixed normalized correlator on that actual block; retain every allowed partner.",
       "id": "L-G01",
       "track": "G",
       "points": 1,
@@ -1794,8 +1805,17 @@
         "F-D01",
         "F-D02"
       ],
-      "receipts": [],
-      "assessment": "No public observable specification was found. The degenerate BPS Hamiltonian and an arbitrary coefficient matrix do not supply it."
+      "receipts": [
+        {
+          "command": "python -B algorithms/chaos_observable_20261208/verify_probe.py; python -B algorithms/chaos_observable_20261208/index_independent.py",
+          "commit": "7b0c12cf2cb885e9a8868c970e6e58b5885ae561",
+          "path": "algorithms/chaos_observable_20261208/independent-probe.json",
+          "independent_review": "algorithms/chaos_observable_20261208/INDEPENDENT_REVIEW.md",
+          "exit_code": 0,
+          "scope": "Complete leading correlator and exact index only; interacting survivors remain unresolved."
+        }
+      ],
+      "assessment": "The complete leading physical Konishi correlator now supplies all 529 multiplicity and 4761 flavour entries, an exact degree-21 irreducibility certificate and full basis/mixing covariance on the supplied one-loop harmonic block. The complete conserved-charge-line index is 3, not a saturation certificate for all 23 states. Full interacting-survivor identification remains unproved; no point or chaos claim."
     },
     {
       "title": "The chaos-analysis pipeline passes matched controls",
