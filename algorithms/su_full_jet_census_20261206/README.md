@@ -2428,3 +2428,36 @@ for suffix in evaluated-products level24-balanced-products higher-graviton-faces
 python -B review_stable_colour_window.py --repository "$production" "$@" --packet "$window" --verify "$base-complete-level24-stable-products-review.json"
 python -B review_stable_product_descendants.py --repository "$production" --window "$window" --packet "$joint" --verify "$base-complete-level24-descendants-review.json"
 ~~~
+
+## Three-colour degree-fourteen product ranks
+
+At dotted-first weights $(2,0,8,4,0)$ and $(2,0,7,5,0)$, subtraction of the known Taylor diagrams isolates $(4,2,2,2,1,1,1,1)$ and $(4,2,2,2,2,1,1)$ respectively. Their nonzero length multiplicities run from nine to thirteen.
+
+| Weight | Lengths 9, 10, 11, 12, 13 | Negative | Positive |
+|---|---|---:|---:|
+| $(2,0,8,4,0)$ | $8,22,33,15,2$ | 43 | 37 |
+| $(2,0,7,5,0)$ | $5,18,20,8,1$ | 26 | 26 |
+
+The native cochain bounds and signed characters agree. Branching resolves 30 more charges at level 29 and 45 at level 30. Their final cohomology dimensions sum to $30648$ and $32520$, respectively. With the unit, the exact coverage is $5939+75=6014$ of 7364 charges and $4108507+63168=4171675$ permanent dimensions. [First native rotation](data/su3-q14-edge-2-0-8-4-0.zip) · [Second native rotation](data/su3-q14-edge-2-0-7-5-0.zip) · [Independent character and rank checks](data/su3-two-degree14-rotations-lengths-review.json) · [Ordinary-charge check](data/su3-two-degree14-rotations-charges-review.json)
+
+Direct evaluated trace products at the two displayed weights and at $(2,0,6,6,0)$ have ranks $521$, $599$ and $626$. Nineteen nonzero minors at each of two primes attain the independent cohomology bounds by length. Their stable trace representatives exhaust the 75 new blocks. Across all 6013 classified positive charges the stable image has dimension $4171345$ in dimension $4171674$. The 329-dimensional quotient has zero additional proper-product image and an 84-dimensional translation image, leaving 245 dimensions. [Product determinants](data/su3-two-degree14-rotations-products-review.json) · [Stable ranks](data/su3-two-degree14-rotations-stable-products-review.json) · [Joint quotient](data/su3-two-degree14-rotations-descendants-review.json)
+
+Using the three-colour input above, replay from this directory.
+
+~~~sh
+base=data/su3
+source="$scratch/su3-bmn.json"
+census="$base-level26-nine-edges.json"
+lengths="$base-two-degree14-rotations-lengths.json"
+charges="$base-two-degree14-rotations-charges.json"
+window="$base-two-degree14-rotations-stable-products.json"
+joint="$base-two-degree14-rotations-descendants.json"
+python -B review_rotation_length_extension.py --repository "$production" --source "$source" --census "$census" --packet "$lengths" --verify "$base-two-degree14-rotations-lengths-review.json"
+python -B review_exact_window_charges.py --repository "$production" --source "$source" --census "$census" --extension "$lengths" --cartan "$base-graviton-page-bounds.json" --packet "$charges" --verify "$base-two-degree14-rotations-charges-review.json"
+python -B review_evaluated_product_faces.py --repository "$production" --source "$source" --charges "$charges" --packet "$base-two-degree14-rotations-products.json" --verify "$base-two-degree14-rotations-products-review.json"
+set -- --source "$source" --charges "$charges"
+for suffix in level26-formal next-rotation further-rotations; do set -- "$@" --previous-charges "$base-$suffix-charges.json"; done
+for suffix in evaluated-products level26-balanced-products higher-graviton-faces degree-13-14-products two-degree14-rotations-products; do set -- "$@" --faces "$base-$suffix.json"; done
+python -B review_stable_colour_window.py --repository "$production" "$@" --packet "$window" --verify "$base-two-degree14-rotations-stable-products-review.json"
+python -B review_stable_product_descendants.py --repository "$production" --window "$window" --packet "$joint" --verify "$base-two-degree14-rotations-descendants-review.json"
+~~~

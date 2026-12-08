@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Three-colour degree-fourteen product ranks
+
+Two new Taylor diagrams have negative and positive multiplicities $(43,37)$ and $(26,26)$. Three direct product ranks $521,599,626$ classify all 75 additional ordinary charge blocks at levels 29 and 30. The joint quotient by stable classes, proper products and translations on the 6013 resolved positive charges has dimension $329-84=245$. [Native ranks and independent replays](../algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-fourteen-product-ranks)
+
 ## Protected scalar pairings under orthogonal-symplectic duality
 
 The common rank-three Weyl measure predicts the two-point forms of the entire single-scalar charge window through degree eight. Direct defining-matrix Wick contractions for $SO(7)$ and $Sp(3)$ reproduce the three registered off-diagonal ratios and the full Gram matrices of ranks $1,2,3,4$. The broader perturbative census required by L-F06 is open. [Predictions, operator dictionary and physical coefficients](../algorithms/so7_sp3_protected_pairings/README.md)
