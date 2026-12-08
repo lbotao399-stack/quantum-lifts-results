@@ -39,6 +39,21 @@ def extremal_vectors(packet, vectors, harmonic, power):
 def write_graph(path, colour, power, seeds, colours):
     from colour import items, prepend
 
+    observations = []
+    for r in colours:
+        pairs = []
+        for pair, coefficient in colour.delta[r].items():
+            a, b = items(pair)
+            for first, second, x in ((a, b, coefficient), (b, a, -coefficient)):
+                u, left_sign = prepend(first, colour.high[4][0])
+                v, right_sign = prepend(second, colour.low[4, 0])
+                if left_sign and right_sign:
+                    pairs.append((u, v, left_sign*right_sign*x))
+        observations.append((r, colour.weights[r], pairs))
+    write_operators(path, colour, power, seeds, observations)
+
+
+def write_operators(path, colour, power, seeds, observations):
     high = {colour.weight(h): (i, h) for i, h in enumerate(colour.high[5])}
     low = {colour.weight(colour.low[5, j]): (j, colour.low[5, j]) for j in range(2)}
     nodes, denominators = [], []
@@ -89,17 +104,12 @@ def write_graph(path, colour, power, seeds, colours):
         edges = [(j, r, x) for (j, r), x in terms.items() if j is not None and x]
         return append(weight, -1, -1, edges) if edges else None
 
-    for r in colours:
+    for label, weight, pairs in observations:
         terms = defaultdict(fmpq)
-        for pair, coefficient in colour.delta[r].items():
-            a, b = items(pair)
-            for first, second, x in ((a, b, coefficient), (b, a, -coefficient)):
-                u, left_sign = prepend(first, colour.high[4][0])
-                v, right_sign = prepend(second, colour.low[4, 0])
-                if left_sign and right_sign:
-                    terms[descend(u, v)] += left_sign*right_sign*x
+        for u, v, x in pairs:
+            terms[descend(u, v)] += x
         edges = [(j, -1, x) for j, x in terms.items() if j is not None and x]
-        append(colour.weights[r], -1, r, edges)
+        append(weight, -1, label, edges)
     descend.cache_clear()
 
     weights = sorted({row[0] for row in nodes})

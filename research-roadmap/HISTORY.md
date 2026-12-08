@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Dotted spin on three mixed Ward kernels
+
+The fifth Cartan-power kernel contains one dotted-spin singlet. Both sixth Cartan-power vectors and the Casimir-75 vector are singlets. The surviving combinations satisfy all $435+3\cdot1920=6195$ rational coordinate equations. The homogeneous upper bound is $3397$. [Spin action and certificate](../algorithms/f4_complete_source_20261124/D04_STATUS.md#dotted-spin-projection-of-three-mixed-kernels)
+
 ## Rank of the sextic scalar at Casimir 75
 
 The mixed Ward equation on $(0,0,1,3)$ has rational rank $64$ and nullity one. All $114324$ coefficients of the remaining relation vanish. The homogeneous upper bound is $3398$. [Seeds, minor and direct substitution](../algorithms/f4_complete_source_20261124/D04_STATUS.md#the-sextic-scalar-at-casimir-75)

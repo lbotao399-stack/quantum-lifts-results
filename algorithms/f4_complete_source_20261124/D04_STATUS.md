@@ -469,3 +469,25 @@ python -B seventh_mixed_dual.py --repository "$production" --minimal "$minimal" 
 cmp "$scratch/sextic-minor.json" "$minor"
 python -B seventh_ward_polynomial.py --repository "$production" --minimal "$minimal" --packet "$packet" --minor "$minor" --engine "$scratch/ward-polynomial" --verify data/seventh-mixed/sextic-0013-direct.json
 ~~~
+
+## Dotted-spin projection of three mixed kernels
+
+The mixed covectors on five ghosts of each dotted species have dotted weight zero. A weight-zero vector in a finite-dimensional spin representation is a singlet exactly when one root operator kills it. Test the dual action by changing one minus ghost to a plus ghost in each four-plus, six-minus exterior word. The three ghost brackets form a spin triplet, so the resulting covector still annihilates both same-species bracket ideals. The four-ghost quotient is irreducible. The six-ghost quotient has highest weights $(0,1,1,2)$ and $(1,0,0,5)$. For each of these two factors, the highest four-ghost word tensored with the lowest six-ghost word generates the tensor product under the diagonal colour action. Testing both pairs on every allowed scalar monomial is therefore sufficient.
+
+| Scalar Dynkin label | Mixed nullity | Spin rank | Singlets | Scalar coordinates on the two tests |
+|---|---:|---:|---:|---:|
+| $(0,0,0,5)$ | 2 | 1 | 1 | $327+108$ |
+| $(0,0,0,6)$ | 2 | 0 | 2 | $1352+568$ |
+| $(0,0,1,3)$ | 1 | 0 | 1 | $1352+568$ |
+
+In the ordered fifth-power kernel basis, the first six-ghost test at scalar monomial $(0,5,7,8,18)$ gives the row
+
+$$
+66616626945556227456\,(38548285,45867484).
+$$
+
+Its independent transposed residues are $(427,960)$ modulo $1009$. The primitive combination $(45867484,-38548285)$ vanishes on all 435 coordinates of the two spin tests. Both sixth-power kernel vectors and the Casimir-75 kernel vector vanish on all 1920 coordinates per vector. The previously constrained scalar-singlet line is itself a dotted-spin singlet, so its marked-scalar constraint stays independent. The homogeneous upper bound is $3398-1=3397$. [Rational spin rows, kernel combinations and independent residues](data/seventh-mixed/dotted-spin.json)
+
+~~~sh
+python -B seventh_dotted_spin.py --repository "$production" --minimal "$minimal" --engine "$scratch/ward-polynomial" --verify data/seventh-mixed/dotted-spin.json
+~~~

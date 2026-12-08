@@ -66,17 +66,9 @@ def certified_kernel(packet, minor):
     return data, vectors, checked
 
 
-def verify(repository, minimal, packet, minor, all_colours=False):
-    page = native_paths(repository)
-    sys.path.insert(0, str(page.parent / "eight_albert_review"))
-    from colour import Colour, add
-    from first_page_tower import Harmonics, Mixed
-
-    data, vectors, checked = certified_kernel(packet, minor)
-    c = Colour()
-    harmonic = Harmonics(c)
-    power = MinimalPower(minimal, c, CARTAN_POWERS[data["scalar"]])
-    span = colour_span(c)
+def native_descent(c, harmonic, power, columns, vector):
+    from colour import add
+    from first_page_tower import Mixed
 
     class Descent(Mixed):
         def __init__(self):
@@ -90,23 +82,38 @@ def verify(repository, minimal, packet, minor, all_colours=False):
                 for dest, y in power.act(root, word).items():
                     add(out, dest, factor*x*y)
 
+    model = Descent()
+    for coeff, column in zip(vector, columns, strict=True):
+        if not coeff:
+            continue
+        i, j = column["ghosts"]
+        phase = harmonic.phase[5, j] / harmonic.phase[5, i]
+        for *indices, value in column["seed"]:
+            word = tuple(indices)
+            model.vectors[i, j][word] += coeff * value
+            if i != j:
+                target, sign = power.reverse(word)
+                model.vectors[j, i][target] += coeff * value * phase * sign
+    model.vectors = {ij: {k: x for k, x in v.items() if x} for ij, v in model.vectors.items()}
+    return model
+
+
+def verify(repository, minimal, packet, minor, all_colours=False):
+    page = native_paths(repository)
+    sys.path.insert(0, str(page.parent / "eight_albert_review"))
+    from colour import Colour
+    from first_page_tower import Harmonics
+
+    data, vectors, checked = certified_kernel(packet, minor)
+    c = Colour()
+    harmonic = Harmonics(c)
+    power = MinimalPower(minimal, c, CARTAN_POWERS[data["scalar"]])
+    span = colour_span(c)
     colours = list(range(52)) if all_colours else span["colours"]
     sizes = [len(power.words(weight)) for weight in c.weights]
     direct = []
     for index, vector in enumerate(vectors):
-        model = Descent()
-        for coeff, column in zip(vector, data["columns"], strict=True):
-            if not coeff:
-                continue
-            i, j = column["ghosts"]
-            phase = harmonic.phase[5, j] / harmonic.phase[5, i]
-            for *indices, value in column["seed"]:
-                word = tuple(indices)
-                model.vectors[i, j][word] += coeff * value
-                if i != j:
-                    target, sign = power.reverse(word)
-                    model.vectors[j, i][target] += coeff * value * phase * sign
-        model.vectors = {ij: {k: x for k, x in v.items() if x} for ij, v in model.vectors.items()}
+        model = native_descent(c, harmonic, power, data["columns"], vector)
         for r in colours:
             if model.test(0, 0, r):
                 raise ArithmeticError(f"Nonzero rational Ward polynomial on external colour {r}")
