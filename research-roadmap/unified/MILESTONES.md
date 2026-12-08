@@ -1888,7 +1888,7 @@ Maximum: **20 points**.
 
 **Scored prerequisites:** F-A02, F-A03.
 
-**Assessment:** The full first-page and intermediate inventories are certified. Five-scalar spectator brackets and six scalar colour types in the mixed-ghost equation are resolved. At most 3511 homogeneous coefficients remain. The differentiated-scalar equations and the full second differential are open.
+**Assessment:** The full first-page and intermediate inventories are certified. Six scalar colour types in the mixed-ghost equation are resolved. The differentiated-scalar split has rank one on the surviving scalar-singlet line. At most 3510 homogeneous directions remain after both kinds of constraints. The inhomogeneous intersection deciding the second differential is open.
 
 **Next calculation:** Impose the remaining mixed-ghost and differentiated-scalar equations on the scalar-bracket image and decide the actual intersection pairing.
 
@@ -1910,7 +1910,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_seventh_scalar_equations_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/680cbbf09db7226ffdf9291e4ae92a2036ff98e3/algorithms/f4_complete_source_20261124/D04_STATUS.md); [f4_seventh_cubic_quartic_ward](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7632bc393ff58e9719839158bca10cafe31d7a79/algorithms/f4_complete_source_20261124/D04_STATUS.md#symmetric-powers-of-the-26-dimensional-colour-representation).
+**Pinned evidence:** [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_seventh_scalar_equations_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/680cbbf09db7226ffdf9291e4ae92a2036ff98e3/algorithms/f4_complete_source_20261124/D04_STATUS.md); [f4_seventh_cubic_quartic_ward](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7632bc393ff58e9719839158bca10cafe31d7a79/algorithms/f4_complete_source_20261124/D04_STATUS.md#symmetric-powers-of-the-26-dimensional-colour-representation); [f4_seventh_marked_scalar_singlet](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6c111e6d2b0f512a8f50d09c4a03953c5122bed0/algorithms/f4_complete_source_20261124/D04_STATUS.md#a-differentiated-scalar-constraint-on-the-singlet).
 
 ### L-D05
 
