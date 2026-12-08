@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Seventh-power mixed Ward rank and bracket derivatives
+
+On the fifth Cartan power, a nonzero order-23 minor and 60960 vanishing rational coefficients leave two kernel vectors among 25 columns. The homogeneous bound is $3487$. Seven additional total-derivative copies remove $48+73=121$ marked rows, giving upper bounds $10020$ and $15181$ before the remaining Ward equations. [Rational rank and null vectors](../algorithms/f4_complete_source_20261124/D04_STATUS.md#the-fifth-cartan-power-in-the-mixed-ghost-equation) · [Native derivatives and Casimir replay](../algorithms/f4_complete_source_20261124/D04_STATUS.md#total-derivatives-of-six-scalar-brackets)
+
 ## Three-colour degree-fourteen product ranks
 
 Two new Taylor diagrams have negative and positive multiplicities $(43,37)$ and $(26,26)$. Three direct product ranks $521,599,626$ classify all 75 additional ordinary charge blocks at levels 29 and 30. The joint quotient by stable classes, proper products and translations on the 6013 resolved positive charges has dimension $329-84=245$. [Native ranks and independent replays](../algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-fourteen-product-ranks)

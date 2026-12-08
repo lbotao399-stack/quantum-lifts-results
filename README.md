@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+At the seventh $F_4$ glueball power, the fifth Cartan-power Ward block has rational rank $23$ and nullity $2$. Seven further colour types give $66196$ independent total derivatives modulo spectator brackets. The two marked-row bounds are $10020$ and $15181$. [Fifth-power kernel](algorithms/f4_complete_source_20261124/D04_STATUS.md#the-fifth-cartan-power-in-the-mixed-ghost-equation) · [Scalar-bracket derivatives](algorithms/f4_complete_source_20261124/D04_STATUS.md#total-derivatives-of-six-scalar-brackets)
+
 At $SU(3)$ levels 29 and 30, two degree-fourteen Taylor diagrams resolve another $30+45=75$ charges. Their $30648+32520=63168$ permanent dimensions all come from stable proper products. [Rotation and product determinants](algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-fourteen-product-ranks)
 
 For $SO(7)$ and $Sp(3)$, three protected off-diagonal two-point ratios at scalar degrees $4,6,8$ are $13/21$, $325/588$ and $645/686$. Contraction on all 21 colour coordinates in each algebra reproduces all 20 independent matrix entries per group. [Registered predictions and native contractions](algorithms/so7_sp3_protected_pairings/README.md)

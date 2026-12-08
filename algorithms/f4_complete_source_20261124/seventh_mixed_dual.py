@@ -4,6 +4,7 @@ from collections import defaultdict
 from fractions import Fraction
 from functools import cache, lru_cache
 import gzip
+from hashlib import sha256
 from itertools import combinations, combinations_with_replacement
 import json
 from math import lcm, prod
@@ -148,7 +149,7 @@ def check_minimal_seeds(c, degree, packet, weights, mirror, actions, prime):
     return spaces
 
 
-def check(repository, packet, minimal=None):
+def check(repository, packet, minimal=None, minor_only=False):
     native_paths(repository)
     from colour import Colour
 
@@ -305,7 +306,7 @@ def check(repository, packet, minimal=None):
             by_weight[weight].append(t)
     high, low = c.high[4][0],c.low[4,0]
     all_rows = []
-    compact = "rational_substitution" in packet
+    compact = "rational_substitution" in packet or minor_only
     bracket = []
     for r in range(52):
         terms = []
@@ -343,6 +344,12 @@ def check(repository, packet, minimal=None):
             raise ArithmeticError("Independent coefficient columns changed rank")
         rows = [next(k for k in range(len(all_rows)) if transposed[i,k]) for i in range(lower)]
         determinant = int(nmod_mat([[all_rows[r][lo+k] for k in cols] for r in rows],prime).det())
+        if minor_only:
+            if not determinant:
+                raise ArithmeticError("The selected coordinate minor vanishes")
+            results.append(dict(weight=group["weight"],rank_lower=lower,rows=rows,
+                                columns=cols,determinant_mod_prime=determinant))
+            continue
         exact = fmpz_mat([r[-1][lo:hi] for r in packet["rows"]])
         kernel = fmpz_mat(group["rational_kernel"]).transpose()
         dim = kernel.rank()
@@ -355,7 +362,7 @@ def check(repository, packet, minimal=None):
                   checked_coefficients=len(all_rows)*size,types=results)
     if degree:
         result["verified_seed_spaces"] = seed_spaces
-    if compact:
+    if compact and not minor_only:
         group, = packet["types"]
         vectors = group["rational_kernel"]
         identity = lambda x:x
@@ -383,8 +390,13 @@ if __name__ == "__main__":
     for key in ("repository","packet","out"):
         p.add_argument("--"+key,type=Path,required=True)
     p.add_argument("--minimal",type=Path,help="Pinned minimal-representation matrices")
+    p.add_argument("--minor-only",action="store_true",
+                   help="Check selected coordinate rows and report only rank lower bounds")
     a = p.parse_args()
     data = a.packet.read_bytes()
-    result = check(a.repository.resolve(),json.loads(gzip.decompress(data) if a.packet.suffix==".gz" else data),a.minimal)
+    result = check(a.repository.resolve(),json.loads(gzip.decompress(data) if a.packet.suffix==".gz" else data),
+                   a.minimal,a.minor_only)
+    if a.minor_only:
+        result["packet_sha256"] = sha256(data).hexdigest()
     a.out.write_text(json.dumps(result,indent=2)+"\n")
     print(json.dumps(result),flush=True)

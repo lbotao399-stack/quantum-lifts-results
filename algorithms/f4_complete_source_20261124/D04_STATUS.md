@@ -325,3 +325,70 @@ Raising the lowest ghost while fixing the highest, then lowering the first facto
 python -B seventh_marked_adjoint.py --repository "$production" --verify data/seventh-mixed/marked-adjoint.json
 python -B review_seventh_marked_adjoint.py --repository "$production" --verify data/seventh-mixed/marked-adjoint-review.json
 ~~~
+
+## The fifth Cartan power in the mixed-ghost equation
+
+The six-scalar quotient contains one copy of the highest summand of the fifth symmetric power of the 26-dimensional module. Its Dynkin label is $(0,0,0,5)$ and its Casimir is $5(5+11)=80$. The two identical-ghost channels and their mixed channel have $12+6+7=25$ independent extremal columns. The transposed bracket calculation reconstructs the native Weyl action, checks the seed spaces, and gives an order-23 minor with determinant $479$ modulo $1009$. The rational Ward matrix therefore has rank at least 23.
+
+The 23 selected rational rows have two independent primitive integer null vectors. Substitute both in the native Casimir descent on the highest four-plus and lowest four-minus ghosts. For each vector the 52 external adjoint colours admit 30,480 scalar monomial coordinates, and every coefficient vanishes. Equivariance gives the full ghost tensor test. Indeed, raising the lowest four-minus vector while fixing the highest four-plus vector generates the second factor. Lowering the first factor and subtracting the action on the already generated second factor gives the whole tensor product. Thus the rational rank and nullity are $25-2=23$ and $2$. The homogeneous bound becomes $3510-23=3487$. [Selected rows and integer vectors](data/seventh-mixed/minimal-fifth.json.gz) · [Independent native minor](data/seventh-mixed/minimal-fifth-minor.json) · [All 60,960 residuals](data/seventh-mixed/minimal-fifth-direct.json)
+
+A shorter replay uses the four Cartan actions and the six root colours $4,5,27,28,50,51$ that kill both extremal four-ghost words. The longest Weyl element exchanges those words up to scalars. Exchange of the two ghost species preserves the vanishing of the Ward polynomial. Its kernel in the external adjoint is therefore stable under all these operations. Starting from twelve native colours gives successive rational span dimensions $12,37,52$. Substitution on the initial colours tests 7,638 coordinates per vector. [Generators and rational closure](data/seventh-mixed/minimal-fifth-kernel.json)
+
+~~~sh
+packet=data/seventh-mixed/minimal-fifth.json.gz
+minor=data/seventh-mixed/minimal-fifth-minor.json
+python -B seventh_mixed_dual.py --repository "$production" --minimal "$minimal" --packet "$packet" --minor-only --out "$scratch/fifth-minor.json"
+cmp "$scratch/fifth-minor.json" "$minor"
+python -B seventh_extremal_kernel.py --repository "$production" --minimal "$minimal" --packet "$packet" --minor "$minor" --verify data/seventh-mixed/minimal-fifth-kernel.json
+python -B seventh_extremal_kernel.py --repository "$production" --minimal "$minimal" --packet "$packet" --minor "$minor" --all-colours --verify data/seventh-mixed/minimal-fifth-direct.json
+~~~
+
+## Total derivatives of six-scalar brackets
+
+Use the three scalar flavours $\gamma^1,\gamma^2,\gamma^3$ and the native adjoint metric $\kappa$. Antisymmetrize the two triples of flavour labels independently. For permutations $\pi,\sigma$ of the three flavours, the signed tensor polynomial is
+
+$$
+\sum_{\substack{\pi,\sigma\in S_3\\\mathrm{flavour\ permutations}}}
+\operatorname{sgn}(\pi)\operatorname{sgn}(\sigma)
+[\gamma^{\pi(1)},\gamma^{\pi(2)}]\otimes
+(\gamma^{\sigma(2)}\wedge\gamma^{\sigma(3)})
+\,\kappa(\gamma^{\pi(3)},\gamma^{\sigma(1)}).
+$$
+
+Its coefficients are six-scalar brackets of flavour shape $(2,2,2)$. Restrict the external coefficients to the adjoint tensored with the 1274-dimensional kernel of the bracket on the exterior square. Mark one scalar by taking the total derivative. Evaluation on a commuting triple annihilates every bracket among the five unmarked spectators. Take the first three native Cartan basis vectors $(e_0,e_1,e_2)$ and vary the first scalar by $e_5$. Here the subscripts enumerate native colour basis vectors. Only the displayed bracket differentiates to a nonzero value. The full result is
+
+$$
+e_5\otimes(8e_0\wedge e_1+16e_0\wedge e_2+8e_1\wedge e_2).
+$$
+
+Each Cartan wedge belongs to the 1274-dimensional module. Its tensor product with the adjoint is multiplicity-free. Project the displayed tensor using the native diagonal Casimir. The coefficient in the table is on $e_0\otimes(e_0\wedge e_5)$, except at Casimir 54, where it is on $e_0\otimes(e_1\wedge e_5)$. The last two columns pair each differentiated scalar type with the four-ghost harmonic and the five-ghost harmonic of Dynkin label $(0,0,3,0)$ or $(0,1,0,3)$, respectively.
+
+| Dynkin label | Dimension | Casimir | Projected coefficient | First ghost channel | Second ghost channel |
+|---|---:|---:|---:|---:|---:|
+| $(1,0,0,0)$ | 52 | 18 | 0 | 1 | 1 |
+| $(0,0,0,2)$ | 324 | 26 | $-16/91$ | 2 | 2 |
+| $(0,1,0,0)$ | 1274 | 36 | $-4/9$ | 3 | 5 |
+| $(0,0,1,1)$ | 4096 | 39 | $-1024/2457$ | 8 | 11 |
+| $(2,0,0,0)$ | 1053 | 40 | $-2/7$ | 2 | 3 |
+| $(1,0,0,2)$ | 10829 | 48 | $-2/27$ | 10 | 16 |
+| $(0,0,2,0)$ | 19448 | 54 | $764/441$ | 11 | 18 |
+| $(1,1,0,0)$ | 29172 | 60 | $88/63$ | 12 | 18 |
+
+The coefficient map is equivariant. Each nonzero projection of its evaluated derivative detects an entire irreducible summand in the image modulo spectator brackets. The adjoint has multiplicity zero in the unmarked six-scalar representation of shape $(2,2,2)$, so the original coefficient map already kills it. The derivative rank on this family is exactly $52\cdot1274-52=66196$.
+
+Erasing a mark after differentiating a six-scalar polynomial multiplies that polynomial by six. Erasure to the unmarked quotient thus kills all seven new images, whose original polynomials are scalar brackets. On a lifted basis of the unmarked quotient the same erasure is six times the identity. This proves independence from the total derivatives counted by the unmarked character. The seven nonzero rows of the table add 48 and 73 to the two derivative lower bounds. The remaining marked-row upper bounds are
+
+$$
+11270-(1202+48)=10020,\qquad
+17057-(1803+73)=15181.
+$$
+
+The marked quotient and the unmarked quotient each contain exactly one copy at $(0,0,4,0)$ and $(0,0,0,6)$. Erasure therefore makes their entire marked multiplicity spaces total derivatives. Their ghost multiplicities $(13,19)$ and $(6,9)$ were already included in the original subtraction. The same equality of colour multiplicities at the trivial representation contributes zero in both ghost channels. The other marked types still enter the inhomogeneous Ward intersection.
+
+The independent replay takes the exact central difference in the varied scalar, which occurs twice in each monomial. It acts on all three ordered tensor slots with the native brackets. Nine Casimir powers on 602 ordered coordinates recover all eight projections and verify their annihilating polynomial. [Derivative and character calculation](data/seventh-spectators/bracket-derivatives.json) · [Independent moment reconstruction](data/seventh-spectators/bracket-derivatives-review.json)
+
+~~~sh
+packet=data/seventh-spectators/bracket-derivatives.json
+python -B seventh_bracket_derivatives.py --repository "$production" --verify "$packet"
+python -B review_seventh_bracket_derivatives.py --repository "$production" --packet "$packet" --verify data/seventh-spectators/bracket-derivatives-review.json
+~~~
