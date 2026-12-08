@@ -1,0 +1,62 @@
+{
+  "status": "passed",
+  "scope": "generic primitive verifier controls only",
+  "target_sector_computations": 0,
+  "known_control": {
+    "rank": 3,
+    "weight": [
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    "length": 4,
+    "packet_sha256": "6aab5f27b4f10040dcd377fe2db967526a095076d7ab042907ed51103200ac09",
+    "verification_sha256": "7d9022754859d6e8d9c27054846f18821312d6b0c352d1f1ba86646241b6c821"
+  },
+  "corruptions": [
+    {
+      "name": "missing proper-factor channel",
+      "rejected": true,
+      "exception": "AssertionError"
+    },
+    {
+      "name": "missing positive ancestor",
+      "rejected": true,
+      "exception": "AssertionError"
+    },
+    {
+      "name": "changed joint column",
+      "rejected": true,
+      "exception": "AssertionError"
+    },
+    {
+      "name": "changed highest-weight inclusion",
+      "rejected": true,
+      "exception": "AssertionError"
+    },
+    {
+      "name": "false primitive dimension",
+      "rejected": true,
+      "exception": "AssertionError"
+    },
+    {
+      "name": "unauthenticated native verifier",
+      "rejected": true,
+      "exception": "AssertionError"
+    },
+    {
+      "name": "unreviewed family coverage",
+      "rejected": true,
+      "exception": "AssertionError"
+    }
+  ],
+  "independent_rational_quotient_cases": 6,
+  "positive_quotient_cases": 4,
+  "source_sha256": {
+    "primitive.py": "998f7dd2f384484e07aee1babc27b679c754b1b495743d9b7de56d79fcbfb811",
+    "primitive_verify.py": "ddc3488116f2d163dec311179b5aa7ab45da08cf7b9d118d569b9d1c10572746",
+    "descendants.py": "6e6e0584346da86fd48397c715d0b04b8dc70676f1b33204889b61c56d150728"
+  }
+}

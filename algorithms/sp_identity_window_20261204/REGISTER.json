@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "timezone": "Asia/Shanghai",
+  "principal_gate": "F-B08",
+  "status": "prospective scope; larger-instance execution blocked until the final implementation/reference/verifier manifest is committed",
+  "base_main_commit": "8ac5769be648107b95f1fa5c2628c31fe35c6bd1",
+  "score_at_scope_registration": 51,
+  "points_claimed": 0,
+  "family": {
+    "group": "Sp(N)",
+    "existing_parameter": "N",
+    "domain": "integer N >= 3",
+    "native_weight_order": [
+      "z_plus",
+      "z_minus",
+      "theta1",
+      "theta2",
+      "theta3"
+    ],
+    "weight": [
+      "3",
+      "3",
+      "2*N-1",
+      "0",
+      "0"
+    ],
+    "centre_length": "2*N+3",
+    "identity_lengths": [
+      "2*N+3",
+      "2*N+4"
+    ],
+    "physical_level": "4*N+16",
+    "full_jet_space": true
+  },
+  "fixed_tasks": [
+    {
+      "rank": 3,
+      "weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ],
+      "length": 9,
+      "level": 28,
+      "role": "accepted fixed-panel control"
+    },
+    {
+      "rank": 4,
+      "weight": [
+        3,
+        3,
+        7,
+        0,
+        0
+      ],
+      "length": 11,
+      "level": 32,
+      "role": "new larger-instance certificate"
+    },
+    {
+      "rank": 5,
+      "weight": [
+        3,
+        3,
+        9,
+        0,
+        0
+      ],
+      "length": 13,
+      "level": 36,
+      "role": "new larger-instance certificate"
+    }
+  ],
+  "exact_output": "Complete finite/formal fortuity quotient, an exact native closed representative for every quotient basis vector, a full separating detector, and independent complete verification. An exact finite straight-line trace/Pfaffian circuit and terminating arbitrary-word coefficient oracle are allowed; no answer-only oracle or selected subspace is allowed.",
+  "complete_reduction": "Every first-window symplectic SFT identity is retained. Formal Q0 is a direct sum over pure-scalar Casimir monomials, so its image intersection with the complete identity space is computed on every supported block. The next identity image intersection is divided by Q0 of every centre identity.",
+  "proposed_reference_inventory": [
+    {
+      "path": "algorithms/fortuitous_duals_20261123/positive_sector/reproduce.py",
+      "reason": "Inspect complete driver and all valid native-generation adapters before the final freeze."
+    },
+    {
+      "path": "algorithms/fortuitous_duals_20261123/enumeration/sp3_intrinsic_dual.py",
+      "reason": "Inspect complete driver and all valid native-generation adapters before the final freeze."
+    },
+    {
+      "path": "algorithms/fortuitous_duals_20261123/rank_persistence/sp4_outgoing_rank.py",
+      "reason": "Inspect complete driver and all valid native-generation adapters before the final freeze."
+    },
+    {
+      "path": "algorithms/native_solver_20261204/sp3.py",
+      "reason": "Inspect complete driver and all valid native-generation adapters before the final freeze."
+    },
+    {
+      "path": "algorithms/reusable_solver_20261204/solve.py",
+      "reason": "Inspect complete driver and all valid native-generation adapters before the final freeze."
+    },
+    {
+      "path": "algorithms/common_native_matrix_engine_20261204/README.md",
+      "reason": "Inspect complete driver and all valid native-generation adapters before the final freeze."
+    }
+  ],
+  "reference_rule": "Freeze all applicable original references, permitted source-only inputs and adapters before larger-instance execution; use the strongest applicable reference bound. Inherited answer tables and a deliberately slow reference are inadmissible. The old fixed-weight Sp4-zero theorem is preserved but does not answer the growing-level family.",
+  "comparison": "Prove a polynomial total bit-operation upper bound for construction and complete verification, and divide it by a justified lower bound for every applicable fixed reference. No measured speedup or memory-improvement award is implied.",
+  "development_controls": {
+    "ranks_executed": [
+      3
+    ],
+    "known_relation_dimensions": [
+      65,
+      181,
+      174
+    ],
+    "known_fortuity_dimension": 1,
+    "literal_oracle_checks": 411753,
+    "scope": "Only already accepted Sp3 controls; complete cold construction and independent structural verification are still required."
+  },
+  "overlap_policy": "A separately registered Sp4 lower-primary discovery trial may run in the same campaign. Record any resulting overlap explicitly; import none of its dimensions, relations, candidates, kernels or duals into these fresh complete omega constructions. The lower-primary and omega blocks are distinct. No primitive-family novelty or quantum decision follows from this structural gate.",
+  "activation_requirements": [
+    "Immutable exact source and dependency manifest for the new complete constructor.",
+    "Complete independent verifier, with all omitted directions and all rational ranks certified.",
+    "Every original reference and adapter, with exact scope/exclusions.",
+    "Explicit arithmetic/bit/output/verification bounds and independent proof review.",
+    "Empty-workspace commands, resource/logging plan, and a retained failure history."
+  ],
+  "no_new_target_outputs_before_scope_registration": true,
+  "nonclaims": [
+    "No F-B08 acceptance before all four clauses pass.",
+    "No new primitive family or quantum lift from a fortuity dimension alone.",
+    "No new SU2/Sp1/SO3 scan.",
+    "No private or HIGHLY_INNOVATIVE material is used.",
+    "No score weight, test, resource or baseline is changed."
+  ]
+}

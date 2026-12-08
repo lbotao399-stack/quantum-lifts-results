@@ -1,0 +1,99 @@
+{
+  "admissible_letters": 79,
+  "complete_descendant_quotient_claim": false,
+  "distinct_canonical_trace_controls": 1142,
+  "explicit_inner_derivation_defects": 395,
+  "finite_colour_evaluations": 0,
+  "free_letter_chain_identities": 1343,
+  "invariant_trace_checks": 19414,
+  "positive_generators": 11,
+  "positive_odd_anticommutators": 6399,
+  "quantum_Ward_identity_claim": false,
+  "reverse_odd_generators": 6,
+  "scope": "generic native symmetry algebra only",
+  "shared_native_definitions": [
+    {
+      "bytes": 20799,
+      "path": "algorithms/native_solver_20261204/sp3_native.py",
+      "sha256": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd"
+    },
+    {
+      "bytes": 4408,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/src/exact_dims.py",
+      "sha256": "8dd059e835f67ee1886744f06fa5bdf5d3fe74bae525b53731c347853ab8528c"
+    },
+    {
+      "bytes": 1,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "bytes": 1,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "bytes": 4621,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/modp.py",
+      "sha256": "e4b78c87b0f47360b9c346d12f83ffdda200c921af1b3d9fb0793891a8e3b860"
+    },
+    {
+      "bytes": 0,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 5559,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/evalg.py",
+      "sha256": "1498c453a2723f60887897d966f4e0ee0bc429980532d01898e5a3a3904f0036"
+    },
+    {
+      "bytes": 3734,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+      "sha256": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5"
+    },
+    {
+      "bytes": 3590,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/wordenum.py",
+      "sha256": "e003ac53a33b1685ca85616d06a1e42a0aeb407d205b0f6a1560c1f398e8bc95"
+    },
+    {
+      "bytes": 9829,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py",
+      "sha256": "779c524c1283715feb6fe03d50fa8b23d596f04d134d791daa8394524d2a5dc8"
+    },
+    {
+      "bytes": 1,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "bytes": 11060,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/evalg.py",
+      "sha256": "5c8b404f878c25dbf40e7bcc7aa2b88cad444a5923da139bcb8b82b312db6933"
+    },
+    {
+      "bytes": 2224,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_dimensions.py",
+      "sha256": "c5d24a42fe466892dbee9f58b25b9e0f6309d4f440d6888fb520041c08f54fc4"
+    },
+    {
+      "bytes": 1531,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_environment.py",
+      "sha256": "89d4fca7f8f82a073b0cf7ea53d8f5c1aed308eaf3bad8a1fdd3570809165c09"
+    },
+    {
+      "bytes": 8273,
+      "path": "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/trace_frame_bmn_rank_threadsafe_v1.cpp",
+      "sha256": "bc336c052883d45233dcb32caba8b1a05218a93884c350cb9e421ee57c9279b9"
+    }
+  ],
+  "source_sha256": {
+    "descendants.py": "6e6e0584346da86fd48397c715d0b04b8dc70676f1b33204889b61c56d150728",
+    "sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "verify_descendants.py": "4996dcdd884055c0f753c42a7016b158862f7b12a27455cdf570836326daf089"
+  },
+  "status": "passed",
+  "target_sector_computations": 0,
+  "wall_ns": 2116631595
+}
