@@ -1,5 +1,9 @@
 # Roadmap history
 
+## A differentiated-scalar constraint at the seventh power
+
+In the $F_4$ scalar-singlet channel the native marked split gives $24624^2=606341376$. This imposes one independent constraint after the mixed-ghost equations, giving the combined homogeneous upper bound $3511-1=3510$. The full inhomogeneous intersection remains open. [Marked cochain, invariant projection and receipt](../algorithms/f4_complete_source_20261124/D04_STATUS.md#a-differentiated-scalar-constraint-on-the-singlet)
+
 ## Two further colour types in the seventh-power Ward equation
 
 For the highest summands of the cubic and quartic symmetric powers of the 26-dimensional $F_4$ module, the mixed-ghost Ward matrices have rational ranks $13$ and $23$ and nullities $1$ and $1$. Independent bracket evaluations reproduce $21168+177120=198288$ coefficients modulo 1009. The homogeneous-dimension bound falls from $3547$ to $3511$. The differentiated-scalar equations and the full second differential remain open. [Matrices, kernels and replay](../algorithms/f4_complete_source_20261124/D04_STATUS.md#symmetric-powers-of-the-26-dimensional-colour-representation)

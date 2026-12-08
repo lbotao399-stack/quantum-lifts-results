@@ -245,3 +245,32 @@ do
   cmp "data/seventh-mixed/$scalar-review.json" "$scratch/$scalar-review.json"
 done
 ~~~
+
+## A differentiated-scalar constraint on the singlet
+
+The six-scalar quotient has $4-3=1$ gauge singlet. Evaluate a scalar polynomial on three commuting native Cartan colours $0,1,2$ after projecting it to gauge invariants. This functional kills every scalar bracket. On the flavour singlet $\det(\kappa(\gamma^I,\gamma^J))_{I,J=1}^3$, where $\kappa$ is the native colour metric and $I,J$ label scalar flavours, its value is
+
+$$
+\det\begin{pmatrix}4&-2&0\\-2&4&-2\\0&-2&2\end{pmatrix}=8 .
+$$
+
+The mixed-ghost equations leave the invariant five-plus, five-minus ghost pairing with weights $(741,748)$. Its value on the spin singlet $S^5$ is $5!(741\cdot952952+748\cdot629356)=141227486400$. The three ghost-bracket relations are closed under dotted spin rotations. Spin-singlet projection therefore lands on the same one-dimensional mixed-kernel line and preserves its nonzero value on $S^5$. The product of these scalar and ghost functionals solves the homogeneous scalar, pure-ghost, mixed-ghost and spin equations.
+
+In the first five-ghost harmonic the native highest exterior word is $(19,29,45,46,47)$ and the lowest is $(9,11,12,18,42)$. Use the four-plus word $(29,45,46,47)$ and the full lowest five-minus word. Weight conservation admits only colour 19 in the ghost produced by the differentiated-scalar split. Inserting it gives the extremal pairing $(-2)741=-1482$. Its metric dual is minus colour 42.
+
+Differentiate the Gram determinant once in the plus direction. Act by colour 19 on its marked scalar alone. The classical split brackets that marked occurrence with the new plus ghost, so the scalar calculation applies adjoint actions 42 and 19 to the same occurrence. There are six choices of the mark. After projection to scalar gauge invariants, the two open adjoint colours give a multiple of the invariant metric. Contracting them with the inverse metric gives the native Casimir 18 on one marked adjoint. Since the adjoint dimension is 52 and the metric on $(42,19)$ equals $-1$, the scalar evaluation and squared Ward component are
+
+$$
+6\cdot8\cdot\frac{18}{52}(-1)=-\frac{216}{13},
+\qquad
+\left((-1482)(-1)\left(-\frac{216}{13}\right)\right)^2
+=24624^2=606341376 .
+$$
+
+The test has one marked scalar, five undifferentiated scalars and nine first ghost jets. Projection of this test to the simultaneous gauge, flavour and dotted-spin singlets preserves the displayed Ward evaluation because the functional and $Q_0$ are equivariant. The nonzero component has rank one on this homogeneous line. Other colour types may cancel it in a linear combination. Thus imposing the differentiated-scalar equations reduces the mixed-kernel upper bound by at least one.
+
+The independent contraction starts with the ordered native colour pair $(42,19)$. On its tensor product, let $C$ be the diagonal quadratic Casimir. Apply $(1-C/18)(1-C/26)(1-C/36)(1-C/40)$. The discarded part lies in the image of $C$, which every invariant functional kills. All 52 diagonal bracket actions annihilate the resulting tensor. Inserting it into each of the six occurrences in each signed determinant monomial gives $-216/13$ directly. [Exact receipt](data/seventh-mixed/marked-scalar-singlet.json)
+
+~~~sh
+python -B seventh_marked_singlet.py --repository "$production" --verify data/seventh-mixed/marked-scalar-singlet.json
+~~~
