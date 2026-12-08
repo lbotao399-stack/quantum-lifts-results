@@ -1,0 +1,50 @@
+{
+  "audited_stack_commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+  "gate_decisions": {
+    "L-G01": {
+      "status": "met",
+      "earned_points": 1,
+      "basis": "Unchanged intrinsic-endomorphism definition-and-well-definedness alternative; target survivor dimensions and spectrum not claimed."
+    },
+    "L-G02": {
+      "status": "revoked",
+      "earned_points": 0,
+      "basis": "Frozen false-positive probability1/100 is not certified by the existing1/20 binomial test; even zero errors in128 trials cannot pass the declared alpha1/40 test at1/100."
+    }
+  },
+  "source_sha256": {
+    "research-roadmap/scope.json": "dc7050e1dfafaab86c1dd5ed994434e86dc75fcc951303e7b2ac42fa2b02e4a5",
+    "algorithms/physical_diagnostic_20261204/README.md": "82be0083cf2a09bd7425003d6dd00fcb8a25cd9b8e0a6f7776fcabec0a919d3d",
+    "algorithms/physical_diagnostic_20261204/REGISTER.json": "77a902a394da34d9b4987a04257cc236cf7f79b9b386fff973060a42190ca1be",
+    "algorithms/physical_diagnostic_20261204/CONTROL_PROOF.md": "2b16d59cf47f62b2f115ec65e733dfca9b997c3b5774068a5d29d5f5c1df2ab8",
+    "algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md": "12d0863e3f57a4aa95f83689026804149dbff122259d8f484ba12c014ea3bb58",
+    "algorithms/physical_diagnostic_20261204/check_radial_algebra.py": "0893713bd82eb0a41f6932234f1c359fba1638fe13a44d0bb2dab43f9166396c",
+    "algorithms/physical_diagnostic_20261204/check_flavour.py": "0f293685f13b72bae31f0b3d4feeef00e9b44b8ffa995ef3968b7c70d42cbc14",
+    "algorithms/chaos_calibration_20261204/README.md": "279b53fe77d2e7c695effa6af6f54f37d823670fdeffcc97c4c4d39cf6dd3895",
+    "algorithms/chaos_calibration_20261204/PLAN.json": "de746d8824221a71d36a903db7fa42beaffd4eff02a84b890677435dd8d1d486",
+    "algorithms/chaos_calibration_20261204/NUMERICAL_PROOF.md": "6973ed413650e10189062bf3c4d21b2a8d778e5721083d316e74cfd338f564d2",
+    "algorithms/chaos_calibration_20261204/RESULTS.md": "26255d5ef025396fcce1cf9a12be6e7a33e901128bae2e8316480ad02b3f8d1e",
+    "algorithms/chaos_calibration_20261204/independent_statistics.py": "720625e23d969219ede72d1654b2d8f58214d8eaaba3feddba18cbcf5d4cb740",
+    "algorithms/chaos_calibration_20261204/exact_residual_audit.py": "ed1fc4e3fb4766a07b7d2dce72cec6916e09f4bb2b04e01c55d225003e82d796",
+    "algorithms/chaos_calibration_20261204/results-complete.tar.gz": "79b725d4f4fc5414d5bf2c6ae769079ea109c8d44a6d0a48148c75d30a48fa66"
+  },
+  "fresh_receipt_sha256": {
+    "g01-radial.json": "f61ee9b22db0c24c18f2ba147769e8445ac583db3dc5be4df1d31cc444114b84",
+    "g01-flavour.json": "43afbd156341ad4503034dc3592ad2256c31f78a899cc1afde1dcf54004f8aa9",
+    "g02-statistics.json": "4fb9b348a26384a7e9bb4d601ded924bd7804540e8bc4d6d1ed62f76ff861ed2",
+    "g02-residual.json": "c8f39fb7fec512323a960a4c1ac29399f5659f4c590d305f8930d8cf5519bdc7",
+    "binomial.json": "0b27e90c1107a89396cdd42e8881fc108b75dd6781f9a8b3108372dfaba5af34"
+  },
+  "new_audit_source_sha256": {
+    "check_binomial.py": "947be713d784a929bb91ae77a62573cf8c5b788b16d6855180030aeecf71f1dc",
+    "independent_audit.md": "489630298b16eb345882b5212f8a8437f3432a18fb00c91817b07c9534cd7768"
+  },
+  "complete_original_archive_authenticated": true,
+  "new_statistical_trials_generated": 0,
+  "prior_total_if_all_other_gates_valid": 66,
+  "corrected_total_if_all_other_gates_valid": 65,
+  "other_gates_independently_accepted_by_this_review": false,
+  "numerical_layer_status": "All fresh requested controls passed; statistical scientific acceptance fails the unchanged false-positive threshold.",
+  "later_Konishi_probe_scope": "Compatible distinct leading-order direct-correlator calculation; no exact-survivor proof or target chaos claim.",
+  "ledger_modified": false
+}

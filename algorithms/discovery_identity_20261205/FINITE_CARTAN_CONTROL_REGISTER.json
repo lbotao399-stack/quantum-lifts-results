@@ -1,0 +1,31 @@
+{
+  "schema": "known-sector-finite-Cartan-registration-v1",
+  "date": "2026-12-05",
+  "purpose": "Validate generic native stable-cycle generation and exact finite Cartan orbit coordinates on the already published Sp4 second-residual target only.",
+  "target": {"rank":4,"weight":[3,3,5,0,0],"length":10},
+  "prime":1000003,
+  "expected": {"stable_weight_dimension":60,"stable_highest_dimension":29,"finite_Cartan_rank":26},
+  "baseline": {
+    "scientific_commit":"b53ba0259fe795481ed40c8c46ebc3ec53b5b7df",
+    "finite_target":"algorithms/sp4_outgoing_20261204/LAST_TARGET_PROOF.md",
+    "stable_dimension_correction":"QUANTUM_CORRECTED_CONTROL_REGISTER.json",
+    "stable_independent_receipt":"quantum-independent.json",
+    "finite_cohomology_dimension":"1451-1198-227=26",
+    "stable_cohomology_dimension":"1455-1198-228=29"
+  },
+  "construction": [
+    "Generate all permitted even-length native first-jet traces followed by all CY external supertranslations in the bounded componentwise target domain.",
+    "Select connected stable bases by complete stable character bounds and nonzero exact modular minors.",
+    "Generate the complete stable product weight space and solve every even raising equation in exact universal Cartan coordinates.",
+    "Convert power-sum products to exact finite-colour orbit coefficients using every set partition of trace factors, retaining original trace factors2 and every Koszul sign.",
+    "Construct an exact nonzero finite Cartan minor on the resulting stable cohomology classes."
+  ],
+  "independent_check": [
+    "Reconstruct selected native cycles by literal first-jet traces and native supertranslations, preserving full coefficients; check exact Q0 closure and Cartan agreement.",
+    "Reconstruct every selected minor entry by direct colour assignment and exterior signs, without the producer's set-partition algorithm.",
+    "Replay the exact determinant."
+  ],
+  "resources":{"CPU_seconds":600,"address_space_bytes":3221225472,"workers":1,"maximum_product_recipes":1000000},
+  "scope":"Existing-control mathematical construction only. No new target, class, quantum survival or performance claim; no Sp5 calculation; no private/HIGHLY_INNOVATIVE or SU2/Sp1/SO3 scan.",
+  "score_claim":0
+}

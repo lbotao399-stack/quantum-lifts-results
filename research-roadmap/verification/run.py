@@ -174,14 +174,25 @@ def main():
         'Every finite null and physical harmonic equation, all 4761 metric entries, independent normalization/Wick checks and the full 3-to-2 quantum channel. Stored large Wick evaluations are reused.',
         required_text=('"passed": true', '"complete_physical_metric_entries": 4761'))
     f4 = ROOT / 'algorithms/f4_complete_source_20261124'
-    run('f4-publication-manifest', [python, '-B', str(f4 / 'publication.py')],
-        'Authenticate the exact permitted F4 packet allowlist; stopped-route source is excluded.')
+    run('f4-publication-manifest', [python, '-B', str(HERE / 'check_f4_publication_versioned.py')],
+        'Authenticate the unchanged frozen F4 release and public inputs, then the explicitly reviewed additions and revisions; unknown files remain excluded.',
+        required_text=('"passed": true', '"complete_current_files_authenticated": 87'))
     inputs = output / 'f4-inputs'
     run('f4-public-inputs', [python, '-B', str(f4 / 'survival_inputs.py'), '--download', '--destination', str(inputs)],
         'Fetch only 100 explicitly pinned public input blobs and authenticate every byte.')
     run('f4-complete-small-identities', [python, '-B', str(f4 / 'verify_packet.py'), '--inputs', str(inputs), '--out', str(output / 'f4-packet.json')],
         'Recompute the full rational direct-product and 60-column bilinear identities; authenticate the 150850-entry extension. The historical complete 3017 minor remains attributed.',
         required_text=('"complete_second_map_rank": 0', '"fresh_native_complete_kernel_minor_rebuild": false'))
+    integration = ROOT / 'research-roadmap/unified/reviews/2026-12-09-score-integration'
+    run('integration-published-evidence', [python, '-B', str(integration / 'ledger/verify_arithmetic.py'),
+                                         '--out', str(output / 'integration-published-evidence.json')],
+        'Authenticate the fixed score history, immutable policy and complete arithmetic of the six reviewed gate receipts; the historical native experiments are not repeated.')
+    run('integration-calibration-threshold', [python, '-B', str(integration / 'chaos/check_binomial.py'),
+                                            '--scope', str(ROOT / 'research-roadmap/scope.json'),
+                                            '--results-archive', str(ROOT / 'algorithms/chaos_calibration_20261204/results-complete.tar.gz'),
+                                            '--out', str(output / 'integration-calibration-threshold.json')],
+        'Independently verify that the archived experiment fails the unchanged one-percent false-positive requirement, retaining its original observations and significance.',
+        required_text=('"exact_audit_passed": true', '"frozen_false_positive_test_passes": false'))
     final_status = git('status', '--porcelain', '--untracked-files=all')
     require(final_status == initial_status, 'The verification job modified the checkout.')
     receipt.update(clean_at_end=not bool(final_status), passed=True, status='complete',

@@ -1,0 +1,23 @@
+{
+  "schema": "sp4-incoming-preserved-attempts-v1",
+  "date": "2026-12-04",
+  "attempts": [
+    {
+      "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B algorithms/sp4_incoming_20261204/relations_integer.py --work WORK --validate",
+      "outcome": "enforced_CPU_limit",
+      "exit_status": 152,
+      "cpu_limit_seconds": 600,
+      "address_space_limit_bytes": 3221225472,
+      "completion_receipt_created": false,
+      "meaning": "Full inherited integer-projector replay did not finish within its cap. No mathematical output accepted from this attempt. Prior checkpoints retained unchanged.",
+      "recovery": "Separate compact-coordinate implementation; independent exact projector proof plus332115 old-control coordinates verified, then prospective full image-rank registration."
+    },
+    {
+      "command": "verify_packed_ranks.py packed-rank-Y11.json --out independent-packed-Y11.json",
+      "outcome": "verification_scope_guard_rejected_partial_search",
+      "exit_status": 1,
+      "mathematical_error": false,
+      "description": "A residual complete_goal guard rejected an independently checkable115-rank minor because the search target116 was not reached. It was replaced by an explicit consistency check preserving original goal status. No success receipt existed."
+    }
+  ]
+}

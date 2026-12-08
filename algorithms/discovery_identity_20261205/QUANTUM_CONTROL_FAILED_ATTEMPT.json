@@ -1,0 +1,17 @@
+{
+  "actual": 29,
+  "cause": "The registration author incorrectly used finite Sp4 terminal dimension227 as the formal outgoing rank. Complete stable terminal dimension is228; full stable odd-length acyclicity makes that terminal outgoing map surjective. Thus1455-1198-228=29. Finite1451-1198-227=26 is unchanged.",
+  "complete_process_CPU_ns": null,
+  "complete_process_wall_ns": null,
+  "diagnostic": "quantum-control-diagnostic.json",
+  "exit_code": 1,
+  "expected": 30,
+  "failed_control": "published-Sp4-last-residual-stable",
+  "independent_original_registration": "quantum-independent-original.json",
+  "observed_error": "ArithmeticError: {'control': {'name': 'published-Sp4-last-residual-stable', 'weight': [3, 3, 5, 0, 0], 'length': 10, 'expected': 30}, 'actual': 29}",
+  "original_public_commit": "494c5b92254ab0d159036f154ecd3ff0256ecb82",
+  "producer_sha256": "8d4966bcf69e5a97bbf120860f9457bba98075bb47f4eca9359469b0bf5fdfa4",
+  "registration_sha256": "e1bc904b1b0c5e8821b0de009d32d60a4390235f839994b6a7e888a0c67a1923",
+  "resource_note": "The unsuccessful original command did not produce a final self-resource receipt. These quantities are not reconstructed from later timings.",
+  "status": "failed_original_control_expectation"
+}

@@ -1,0 +1,104 @@
+{
+  "schema": "Sp4-independent-parallel-preexecution-manifest-v1",
+  "date": "2026-12-05",
+  "range_workers_launched": false,
+  "scientific_input": "Frozen joint-rank195 candidate, complete native rows mandatory",
+  "files": [
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/CACHED_NATIVE_REVIEW.md",
+      "bytes": 5803,
+      "sha256": "c0ab52ef4cd8a48f1dc56adf3fe0dc0a73e42249bd7a0fd450997ddfa355a391"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/CACHE_PROOF.md",
+      "bytes": 3694,
+      "sha256": "7845b66e5a9ca9479a78665b2e81b00a12058fd85a87de1dc2dc77b3c293c49a"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/PARALLEL_PLAN.json",
+      "bytes": 2424,
+      "sha256": "8d2e2c6b3e59767f868c9688a782d7bc5633f61493e88bfda076790408020cc3"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/PARALLEL_REVIEW.md",
+      "bytes": 2980,
+      "sha256": "5879373187a8c5a3214c41679542e144dc4db9ef748ddfb3f1c570c1efa7e58e"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/PLAN.json",
+      "bytes": 1395,
+      "sha256": "8e95d64fd06d5a0a223f3398281dc9fcd3264b408c3d26edc4b56364b77dc8d8"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/aggregate.py",
+      "bytes": 4792,
+      "sha256": "09f8d4216f35dd82bc9fbb9ed114f45985510477bf78f6c1ca8ecd08eaf96ea3"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/aggregate_parallel.py",
+      "bytes": 6123,
+      "sha256": "a4065d50cd30a18c195b160db09f22b30c4a750fc45e83ed388b3c0f1ce1d7d9"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/arithmetic-controls.json",
+      "bytes": 2534,
+      "sha256": "1231a8bd0ba517026056f04ee1846821049691af3f13ed8753066bec23b79f2d"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/check_arithmetic.py",
+      "bytes": 3093,
+      "sha256": "ede170002340bcd98cb454a2f958225a584d9a8125b2b990de37ce6bd3dbde16"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/native_cached.py",
+      "bytes": 4261,
+      "sha256": "327ee0bd2d1770503b858ef59f13e190f8ce89d6a89f587975e1798698530060"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/overlap-check.json",
+      "bytes": 365,
+      "sha256": "b46638fff391b132acba5a33f768e4c5add7a6f8fec4eacf4efbab3d24f1b659"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/reference-prefix.json",
+      "bytes": 17566,
+      "sha256": "a5e2cb0ac5593449fac90cb7f9ba065500c10fb1301ece749386e14bbcc1ba3f"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/serial-suffix-interrupted.log",
+      "bytes": 270,
+      "sha256": "473fd551f313c9a6963f4d0e5f2fd65b4d4bd2a37de665f6891c202b963dd11e"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/serial-suffix-interruption.json",
+      "bytes": 725,
+      "sha256": "ae688a0168965a0462042bf8c2564b0b522ac4b03ea7af988075333ec32e7b67"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/suffix-review.json",
+      "bytes": 11382,
+      "sha256": "7a6361ec0c47ec13aeda8eb9c72619919e24674c4c61781b61c978f8add88ca0"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/verify_range.py",
+      "bytes": 4916,
+      "sha256": "d637ad5c7fcdb7b1e5e00b301bcc05bf01bae141c9aff322ae3951d4999ffa3d"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/verify_suffix.py",
+      "bytes": 8072,
+      "sha256": "b4725f1ded45d722c96d709f4660ff965ff116475ce3853e3b419a10b073022c"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/reference-run-interruption.json",
+      "bytes": 3080,
+      "sha256": "c3e5af270f1f5c05a1f0339a8bc17f1fc2bea4386490a5ce131fd1ae3eae846c"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/reference-run-interrupted.log",
+      "bytes": 810,
+      "sha256": "297e12675bf720f5a6870f33b23ed559a94bc7e3002fbb5e81758f68c2c20d76"
+    }
+  ],
+  "claims": "Registration, accepted arithmetic controls and independent preexecution review only. No new range computation or complete195 independent pass is claimed yet."
+}

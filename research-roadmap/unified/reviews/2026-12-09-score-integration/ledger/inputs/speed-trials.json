@@ -1,0 +1,902 @@
+{
+  "source_commit": "ae346eb4a24fba9eb35ad193c67580d78b3f87b7",
+  "registration_commit": "7fedd82bf641a777ef03d26c585f242dc50cb5e2",
+  "production_commit": "c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+  "machine": [
+    "Darwin",
+    "25.5.0",
+    "arm64"
+  ],
+  "python": "3.13.2 (v3.13.2:4f8bb3947cf, Feb  4 2025, 11:51:10) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "binary_sha256": "841fe9fb17070a91ff10a03d5964c128a4fcb3e07e8f8d842bd42b00509784f3",
+  "scientific_sources": {
+    "two_impurity_reference.py": "dde423d19dc518852ec547359a2082a843ae63e0432e97ce5c51572adad20bef",
+    "two_impurity.py": "6cd3e6b84a4904570b38e050ca742e86b2898e96342abe309f66380f7ea00454",
+    "two_impurity_native.cpp": "c00f8b015eba101c343d2623e922932661d8b8d4a365cb214cb5459acfdf2ecc",
+    "two_impurity_trials.py": "92764863003610d78e997b293b84f1a661a25182c41b60413d813813f8170003",
+    "two_impurity_timing.py": "17a9527d76450ddbdf1cf4352fb14513a404ad743a4635f1e6fe74274d74f76e",
+    "cartan_products.py": "3a0724c99041c28907cfd712e5414daed22a3f8fef19db287968c8670bc778c2",
+    "characters.py": "c702b40ab20fb1a13b5215435f2e3c8e61ace90a2a722336ecbf2253c93d9877",
+    "two_flavours.py": "397347b6c25d91ed638a774c65999e64bc14a89c5de1d9c78b74cea12c6d1783",
+    "review.py": "53f0c73578c2bb6b831403662bb72b68fc59aaac228e0db4a82a03ee7fdec312",
+    "review_compressed.py": "58e60c3f38dd43ced13d9c72c2471c2644e2fa0ce7d840e717e74cd9eae79ef2"
+  },
+  "single_thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "native_reference_libraries": {
+    "bmn_derivation_rank_v1_d6_p1000003.dylib": "80b0675766ce64e52abd5c8227484bcef22e0e3173b4e06f410c027ff7a33648",
+    "bmn_derivation_rank_v1_d7_p1000003.dylib": "3398aa59f54c3e937390cf497b46d1f41a02aa0d4f93e8e3d2e48760a9834d6b"
+  },
+  "pilot": false,
+  "trials": [
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 337603917,
+      "user_us": 233872,
+      "system_us": 60867,
+      "cpu_us": 294739,
+      "peak_rss_bytes": 63520768,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "16196a237bb3561c0898bf51c40d71b8cc4e65fd08d04eccf2fd9a742f3210a3",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 128640000,
+        "characters": 2095000,
+        "products_and_checks": 24821000,
+        "serialization": 564000,
+        "startup_assembly_and_exit": 138619000
+      },
+      "group": "G2",
+      "pair": 1
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 2985184958,
+      "user_us": 2762,
+      "system_us": 1231,
+      "cpu_us": 3993,
+      "peak_rss_bytes": 2277376,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "characters": 223000,
+        "input_frames": 83000,
+        "products_and_checks": 547000,
+        "boundaries_and_checks": 1173000,
+        "serialization": 252000,
+        "startup_assembly_and_exit": 1715000
+      },
+      "group": "G2",
+      "pair": 1
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 76549292,
+      "user_us": 60810,
+      "system_us": 13906,
+      "cpu_us": 74716,
+      "peak_rss_bytes": 30638080,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 3691000,
+        "characters": 1722000,
+        "input_frames": 1296000,
+        "products_and_checks": 5202000,
+        "serialization": 507000,
+        "startup_assembly_and_exit": 62298000
+      },
+      "group": "G2",
+      "pair": 1
+    },
+    {
+      "implementation": "native-control",
+      "exit": 0,
+      "wall_ns": 4609875,
+      "user_us": 2776,
+      "system_us": 1167,
+      "cpu_us": 3943,
+      "peak_rss_bytes": 2293760,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "characters": 241000,
+        "input_frames": 90000,
+        "products_and_checks": 548000,
+        "boundaries_and_checks": 1155000,
+        "serialization": 317000,
+        "startup_assembly_and_exit": 1592000
+      },
+      "group": "G2",
+      "pair": 1
+    },
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 268178334,
+      "user_us": 224269,
+      "system_us": 41066,
+      "cpu_us": 265335,
+      "peak_rss_bytes": 70811648,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "615c4a22b2cd534c51c45096b0939c84ff01f19fdf70f668423d8f30a49d49de",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 99982000,
+        "characters": 17885000,
+        "products_and_checks": 37532000,
+        "serialization": 602000,
+        "startup_assembly_and_exit": 109334000
+      },
+      "group": "Sp3",
+      "pair": 1
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 6671084,
+      "user_us": 4788,
+      "system_us": 1249,
+      "cpu_us": 6037,
+      "peak_rss_bytes": 2703360,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "characters": 699000,
+        "input_frames": 97000,
+        "products_and_checks": 1454000,
+        "boundaries_and_checks": 1784000,
+        "serialization": 362000,
+        "startup_assembly_and_exit": 1641000
+      },
+      "group": "Sp3",
+      "pair": 1
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 105725916,
+      "user_us": 89801,
+      "system_us": 13847,
+      "cpu_us": 103648,
+      "peak_rss_bytes": 30572544,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 8500000,
+        "characters": 5624000,
+        "input_frames": 1385000,
+        "products_and_checks": 26065000,
+        "serialization": 665000,
+        "startup_assembly_and_exit": 61409000
+      },
+      "group": "Sp3",
+      "pair": 1
+    },
+    {
+      "implementation": "native-control",
+      "exit": 0,
+      "wall_ns": 6700084,
+      "user_us": 4755,
+      "system_us": 1255,
+      "cpu_us": 6010,
+      "peak_rss_bytes": 2686976,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "characters": 685000,
+        "input_frames": 89000,
+        "products_and_checks": 1508000,
+        "boundaries_and_checks": 1824000,
+        "serialization": 401000,
+        "startup_assembly_and_exit": 1503000
+      },
+      "group": "Sp3",
+      "pair": 1
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 4493542,
+      "user_us": 2771,
+      "system_us": 1116,
+      "cpu_us": 3887,
+      "peak_rss_bytes": 2293760,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "characters": 232000,
+        "input_frames": 79000,
+        "products_and_checks": 535000,
+        "boundaries_and_checks": 1166000,
+        "serialization": 283000,
+        "startup_assembly_and_exit": 1592000
+      },
+      "group": "G2",
+      "pair": 2
+    },
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 250991833,
+      "user_us": 207198,
+      "system_us": 41082,
+      "cpu_us": 248280,
+      "peak_rss_bytes": 63619072,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "16196a237bb3561c0898bf51c40d71b8cc4e65fd08d04eccf2fd9a742f3210a3",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 106826000,
+        "characters": 1927000,
+        "products_and_checks": 23021000,
+        "serialization": 482000,
+        "startup_assembly_and_exit": 116024000
+      },
+      "group": "G2",
+      "pair": 2
+    },
+    {
+      "implementation": "native-control",
+      "exit": 0,
+      "wall_ns": 4721334,
+      "user_us": 2857,
+      "system_us": 1222,
+      "cpu_us": 4079,
+      "peak_rss_bytes": 2293760,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "characters": 226000,
+        "input_frames": 82000,
+        "products_and_checks": 585000,
+        "boundaries_and_checks": 1205000,
+        "serialization": 336000,
+        "startup_assembly_and_exit": 1645000
+      },
+      "group": "G2",
+      "pair": 2
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 74802334,
+      "user_us": 59134,
+      "system_us": 13834,
+      "cpu_us": 72968,
+      "peak_rss_bytes": 30523392,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 3697000,
+        "characters": 1741000,
+        "input_frames": 1162000,
+        "products_and_checks": 5226000,
+        "serialization": 472000,
+        "startup_assembly_and_exit": 60670000
+      },
+      "group": "G2",
+      "pair": 2
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 6733834,
+      "user_us": 4809,
+      "system_us": 1285,
+      "cpu_us": 6094,
+      "peak_rss_bytes": 2654208,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "characters": 693000,
+        "input_frames": 89000,
+        "products_and_checks": 1496000,
+        "boundaries_and_checks": 1834000,
+        "serialization": 467000,
+        "startup_assembly_and_exit": 1515000
+      },
+      "group": "Sp3",
+      "pair": 2
+    },
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 278373250,
+      "user_us": 232561,
+      "system_us": 42818,
+      "cpu_us": 275379,
+      "peak_rss_bytes": 71745536,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "615c4a22b2cd534c51c45096b0939c84ff01f19fdf70f668423d8f30a49d49de",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 103046000,
+        "characters": 18918000,
+        "products_and_checks": 38031000,
+        "serialization": 605000,
+        "startup_assembly_and_exit": 114779000
+      },
+      "group": "Sp3",
+      "pair": 2
+    },
+    {
+      "implementation": "native-control",
+      "exit": 0,
+      "wall_ns": 6673125,
+      "user_us": 4748,
+      "system_us": 1282,
+      "cpu_us": 6030,
+      "peak_rss_bytes": 2637824,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "characters": 653000,
+        "input_frames": 94000,
+        "products_and_checks": 1455000,
+        "boundaries_and_checks": 1769000,
+        "serialization": 331000,
+        "startup_assembly_and_exit": 1728000
+      },
+      "group": "Sp3",
+      "pair": 2
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 105620791,
+      "user_us": 89568,
+      "system_us": 13944,
+      "cpu_us": 103512,
+      "peak_rss_bytes": 30654464,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 8578000,
+        "characters": 5669000,
+        "input_frames": 1436000,
+        "products_and_checks": 25895000,
+        "serialization": 639000,
+        "startup_assembly_and_exit": 61295000
+      },
+      "group": "Sp3",
+      "pair": 2
+    },
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 249388791,
+      "user_us": 205291,
+      "system_us": 42749,
+      "cpu_us": 248040,
+      "peak_rss_bytes": 63651840,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "16196a237bb3561c0898bf51c40d71b8cc4e65fd08d04eccf2fd9a742f3210a3",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 106769000,
+        "characters": 2138000,
+        "products_and_checks": 23430000,
+        "serialization": 530000,
+        "startup_assembly_and_exit": 115173000
+      },
+      "group": "G2",
+      "pair": 3
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 4692458,
+      "user_us": 2839,
+      "system_us": 1207,
+      "cpu_us": 4046,
+      "peak_rss_bytes": 2293760,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "characters": 234000,
+        "input_frames": 81000,
+        "products_and_checks": 564000,
+        "boundaries_and_checks": 1164000,
+        "serialization": 293000,
+        "startup_assembly_and_exit": 1710000
+      },
+      "group": "G2",
+      "pair": 3
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 76184667,
+      "user_us": 60526,
+      "system_us": 14605,
+      "cpu_us": 75131,
+      "peak_rss_bytes": 30588928,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 3708000,
+        "characters": 1752000,
+        "input_frames": 1156000,
+        "products_and_checks": 5183000,
+        "serialization": 519000,
+        "startup_assembly_and_exit": 62813000
+      },
+      "group": "G2",
+      "pair": 3
+    },
+    {
+      "implementation": "native-control",
+      "exit": 0,
+      "wall_ns": 4699083,
+      "user_us": 2901,
+      "system_us": 1182,
+      "cpu_us": 4083,
+      "peak_rss_bytes": 2310144,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "characters": 239000,
+        "input_frames": 82000,
+        "products_and_checks": 561000,
+        "boundaries_and_checks": 1174000,
+        "serialization": 287000,
+        "startup_assembly_and_exit": 1740000
+      },
+      "group": "G2",
+      "pair": 3
+    },
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 276459291,
+      "user_us": 230456,
+      "system_us": 43776,
+      "cpu_us": 274232,
+      "peak_rss_bytes": 70664192,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "615c4a22b2cd534c51c45096b0939c84ff01f19fdf70f668423d8f30a49d49de",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 102152000,
+        "characters": 18928000,
+        "products_and_checks": 38326000,
+        "serialization": 718000,
+        "startup_assembly_and_exit": 114108000
+      },
+      "group": "Sp3",
+      "pair": 3
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 6616291,
+      "user_us": 4703,
+      "system_us": 1266,
+      "cpu_us": 5969,
+      "peak_rss_bytes": 2654208,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "characters": 660000,
+        "input_frames": 85000,
+        "products_and_checks": 1449000,
+        "boundaries_and_checks": 1790000,
+        "serialization": 322000,
+        "startup_assembly_and_exit": 1663000
+      },
+      "group": "Sp3",
+      "pair": 3
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 106263292,
+      "user_us": 89920,
+      "system_us": 14417,
+      "cpu_us": 104337,
+      "peak_rss_bytes": 30654464,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 8341000,
+        "characters": 5656000,
+        "input_frames": 1392000,
+        "products_and_checks": 26052000,
+        "serialization": 736000,
+        "startup_assembly_and_exit": 62160000
+      },
+      "group": "Sp3",
+      "pair": 3
+    },
+    {
+      "implementation": "native-control",
+      "exit": 0,
+      "wall_ns": 6780667,
+      "user_us": 4793,
+      "system_us": 1349,
+      "cpu_us": 6142,
+      "peak_rss_bytes": 2621440,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "characters": 659000,
+        "input_frames": 95000,
+        "products_and_checks": 1481000,
+        "boundaries_and_checks": 1769000,
+        "serialization": 330000,
+        "startup_assembly_and_exit": 1808000
+      },
+      "group": "Sp3",
+      "pair": 3
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 4562583,
+      "user_us": 2833,
+      "system_us": 1160,
+      "cpu_us": 3993,
+      "peak_rss_bytes": 2359296,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "characters": 238000,
+        "input_frames": 82000,
+        "products_and_checks": 567000,
+        "boundaries_and_checks": 1161000,
+        "serialization": 222000,
+        "startup_assembly_and_exit": 1723000
+      },
+      "group": "G2",
+      "pair": 4
+    },
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 257805584,
+      "user_us": 206904,
+      "system_us": 45702,
+      "cpu_us": 252606,
+      "peak_rss_bytes": 63602688,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "16196a237bb3561c0898bf51c40d71b8cc4e65fd08d04eccf2fd9a742f3210a3",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 111975000,
+        "characters": 1922000,
+        "products_and_checks": 22681000,
+        "serialization": 490000,
+        "startup_assembly_and_exit": 115538000
+      },
+      "group": "G2",
+      "pair": 4
+    },
+    {
+      "implementation": "native-control",
+      "exit": 0,
+      "wall_ns": 5195625,
+      "user_us": 2786,
+      "system_us": 1390,
+      "cpu_us": 4176,
+      "peak_rss_bytes": 2260992,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "characters": 231000,
+        "input_frames": 78000,
+        "products_and_checks": 536000,
+        "boundaries_and_checks": 1183000,
+        "serialization": 399000,
+        "startup_assembly_and_exit": 1749000
+      },
+      "group": "G2",
+      "pair": 4
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 79570000,
+      "user_us": 59814,
+      "system_us": 15296,
+      "cpu_us": 75110,
+      "peak_rss_bytes": 30457856,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 3723000,
+        "characters": 1760000,
+        "input_frames": 1198000,
+        "products_and_checks": 5231000,
+        "serialization": 497000,
+        "startup_assembly_and_exit": 62701000
+      },
+      "group": "G2",
+      "pair": 4
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 6812750,
+      "user_us": 4850,
+      "system_us": 1243,
+      "cpu_us": 6093,
+      "peak_rss_bytes": 2686976,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "characters": 672000,
+        "input_frames": 91000,
+        "products_and_checks": 1514000,
+        "boundaries_and_checks": 1802000,
+        "serialization": 349000,
+        "startup_assembly_and_exit": 1665000
+      },
+      "group": "Sp3",
+      "pair": 4
+    },
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 286135417,
+      "user_us": 234415,
+      "system_us": 47284,
+      "cpu_us": 281699,
+      "peak_rss_bytes": 70975488,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "615c4a22b2cd534c51c45096b0939c84ff01f19fdf70f668423d8f30a49d49de",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 105381000,
+        "characters": 19603000,
+        "products_and_checks": 36605000,
+        "serialization": 562000,
+        "startup_assembly_and_exit": 119548000
+      },
+      "group": "Sp3",
+      "pair": 4
+    },
+    {
+      "implementation": "native-control",
+      "exit": 0,
+      "wall_ns": 6641417,
+      "user_us": 4770,
+      "system_us": 1167,
+      "cpu_us": 5937,
+      "peak_rss_bytes": 2654208,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "characters": 696000,
+        "input_frames": 89000,
+        "products_and_checks": 1442000,
+        "boundaries_and_checks": 1801000,
+        "serialization": 327000,
+        "startup_assembly_and_exit": 1582000
+      },
+      "group": "Sp3",
+      "pair": 4
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 104912833,
+      "user_us": 89060,
+      "system_us": 13840,
+      "cpu_us": 102900,
+      "peak_rss_bytes": 30588928,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 8445000,
+        "characters": 5642000,
+        "input_frames": 1417000,
+        "products_and_checks": 25874000,
+        "serialization": 643000,
+        "startup_assembly_and_exit": 60879000
+      },
+      "group": "Sp3",
+      "pair": 4
+    },
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 254750792,
+      "user_us": 208821,
+      "system_us": 42934,
+      "cpu_us": 251755,
+      "peak_rss_bytes": 63684608,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "16196a237bb3561c0898bf51c40d71b8cc4e65fd08d04eccf2fd9a742f3210a3",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 109994000,
+        "characters": 1904000,
+        "products_and_checks": 23788000,
+        "serialization": 502000,
+        "startup_assembly_and_exit": 115567000
+      },
+      "group": "G2",
+      "pair": 5
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 4269833,
+      "user_us": 2692,
+      "system_us": 1011,
+      "cpu_us": 3703,
+      "peak_rss_bytes": 2293760,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "characters": 228000,
+        "input_frames": 81000,
+        "products_and_checks": 521000,
+        "boundaries_and_checks": 1150000,
+        "serialization": 258000,
+        "startup_assembly_and_exit": 1465000
+      },
+      "group": "G2",
+      "pair": 5
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 73001917,
+      "user_us": 58476,
+      "system_us": 12477,
+      "cpu_us": 70953,
+      "peak_rss_bytes": 30605312,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 3861000,
+        "characters": 1877000,
+        "input_frames": 1191000,
+        "products_and_checks": 5207000,
+        "serialization": 541000,
+        "startup_assembly_and_exit": 58276000
+      },
+      "group": "G2",
+      "pair": 5
+    },
+    {
+      "implementation": "native-control",
+      "exit": 0,
+      "wall_ns": 4640041,
+      "user_us": 2795,
+      "system_us": 1267,
+      "cpu_us": 4062,
+      "peak_rss_bytes": 2310144,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "characters": 234000,
+        "input_frames": 87000,
+        "products_and_checks": 620000,
+        "boundaries_and_checks": 1123000,
+        "serialization": 327000,
+        "startup_assembly_and_exit": 1671000
+      },
+      "group": "G2",
+      "pair": 5
+    },
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 272097750,
+      "user_us": 227667,
+      "system_us": 42066,
+      "cpu_us": 269733,
+      "peak_rss_bytes": 70860800,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "615c4a22b2cd534c51c45096b0939c84ff01f19fdf70f668423d8f30a49d49de",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 99651000,
+        "characters": 18600000,
+        "products_and_checks": 37172000,
+        "serialization": 578000,
+        "startup_assembly_and_exit": 113732000
+      },
+      "group": "Sp3",
+      "pair": 5
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 6747041,
+      "user_us": 4876,
+      "system_us": 1198,
+      "cpu_us": 6074,
+      "peak_rss_bytes": 2686976,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "characters": 731000,
+        "input_frames": 102000,
+        "products_and_checks": 1503000,
+        "boundaries_and_checks": 1833000,
+        "serialization": 407000,
+        "startup_assembly_and_exit": 1498000
+      },
+      "group": "Sp3",
+      "pair": 5
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 105213750,
+      "user_us": 89217,
+      "system_us": 13952,
+      "cpu_us": 103169,
+      "peak_rss_bytes": 30523392,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 8562000,
+        "characters": 5766000,
+        "input_frames": 1412000,
+        "products_and_checks": 26257000,
+        "serialization": 724000,
+        "startup_assembly_and_exit": 60448000
+      },
+      "group": "Sp3",
+      "pair": 5
+    },
+    {
+      "implementation": "native-control",
+      "exit": 0,
+      "wall_ns": 6562959,
+      "user_us": 4737,
+      "system_us": 1194,
+      "cpu_us": 5931,
+      "peak_rss_bytes": 2654208,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "characters": 665000,
+        "input_frames": 87000,
+        "products_and_checks": 1444000,
+        "boundaries_and_checks": 1820000,
+        "serialization": 390000,
+        "startup_assembly_and_exit": 1525000
+      },
+      "group": "Sp3",
+      "pair": 5
+    }
+  ],
+  "comparisons": {
+    "G2": {
+      "direct": {
+        "reference_median_cpu_us": 251755,
+        "new_median_cpu_us": 3993,
+        "reference_min_peak_bytes": 63520768,
+        "new_max_peak_bytes": 2359296,
+        "passed": true
+      },
+      "python-check": {
+        "reference_median_cpu_us": 74716,
+        "new_median_cpu_us": 4079,
+        "reference_min_peak_bytes": 30457856,
+        "new_max_peak_bytes": 2310144,
+        "passed": true
+      }
+    },
+    "Sp3": {
+      "direct": {
+        "reference_median_cpu_us": 274232,
+        "new_median_cpu_us": 6074,
+        "reference_min_peak_bytes": 70664192,
+        "new_max_peak_bytes": 2703360,
+        "passed": true
+      },
+      "python-check": {
+        "reference_median_cpu_us": 103512,
+        "new_median_cpu_us": 6010,
+        "reference_min_peak_bytes": 30523392,
+        "new_max_peak_bytes": 2686976,
+        "passed": true
+      }
+    }
+  }
+}

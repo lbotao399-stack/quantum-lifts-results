@@ -1,0 +1,21 @@
+{
+  "power": 4,
+  "source_path": "algorithms/glueball_products_20261204/results/source_p4.json.gz",
+  "source_sha256": "e3321b98198ca7f978559105e87cbf515cf86c7cad1ed391c16a3cefcd65ea68",
+  "verifier_sha256": "1d53dbd4f63dc99646302d86043f5253a9da21a343544d14de4e329640e5bd32",
+  "complete_independent_trace_coordinates": 1403,
+  "nonzero_independent_marker_coefficients": 1219,
+  "zero_independent_marker_coefficients": 184,
+  "all_coordinates_match": true,
+  "comparison_relation_sha256": "df9b37e5d6892e091c608dca8796e5a05a8e9dc75cb1f426b1e7ac06d89b80e4",
+  "corruption_controls": {
+    "changed_nonzero_coefficient": "rejected",
+    "deleted_nonzero_coefficient": "rejected",
+    "inserted_coefficient_on_zero_coordinate": "rejected"
+  },
+  "native_imports": [],
+  "wall_seconds": 1.310499,
+  "cpu_seconds": 1.378611,
+  "peak_rss_kib": 32420,
+  "scope": "Complete first-family Pfaffian relation coefficients only; no physical normal-product bridge or score claim."
+}

@@ -1,0 +1,77 @@
+{
+  "adopted_hypotheses": {
+    "bounded_native_Taylor_filtration": true,
+    "equivariance_under_even_highest_weight_projection": true,
+    "full_native_kernel_and_formal_comparison": true,
+    "manuscript_commit": "dce551d92bb68944579064e256fbc07a797deca6",
+    "pagewise_Cartan_image_label": "prop-cartan-image-vanishing",
+    "same_native_differential_and_normalization": true
+  },
+  "proofs": {
+    "first_identity_module": {
+      "path": "algorithms/discovery_identity_20261205/REVIEW_PRIMITIVE_ROUTE.md",
+      "sha256": "2829f39d94b3083cd6031754e3106a4f70cfebb42ace8213158332b1529e4ab2"
+    },
+    "manuscript_audit": {
+      "path": "algorithms/quantum_ring_strict_audit_20261204/THEOREM_AUDIT.md",
+      "sha256": "ea9f838e0ea383bdd98bca685f06336cdab8e8f0e99522a7cfeb3021f44ad2b9"
+    },
+    "quantum_scope": {
+      "path": "algorithms/discovery_identity_20261205/REVIEW_QUANTUM_AND_TRIAL.md",
+      "sha256": "ff6c43993437d31177b9416e01e14af5de485d4eaca31aa05cc9bdd11a8996bd"
+    },
+    "stable_reversal_and_Cartan": {
+      "path": "algorithms/discovery_identity_20261205/REVIEW_STABLE_REVERSAL.md",
+      "sha256": "83ae58920b6d3dfb7078544743bcadea4b7b5f852e467551a9d09576ac70bd72"
+    }
+  },
+  "rank": 4,
+  "schema": "two-order-symplectic-quantum-survival-input-v1",
+  "scope": "Existing accepted Sp4 control only; no new classical existence, new rank calculation, or score claim.",
+  "second_target": {
+    "dimension": {
+      "path": "algorithms/discovery_identity_20261205/second-target-dimension-control.json",
+      "sha256": "bdcc06de0eb1cf2b0af6296ae7618e169d6228a065a84dd5fc87c6c43e3ee0ee"
+    },
+    "finite_Cartan": {
+      "path": "algorithms/discovery_identity_20261205/finite-cartan-control.json",
+      "sha256": "e7c31d459e1348dc680fce4f9e2cf9a1420ef74ff57fd2f2c23c80769e20b184"
+    },
+    "independent_review": {
+      "path": "algorithms/discovery_identity_20261205/finite-cartan-independent.json",
+      "sha256": "7f7030eb28a645caabde2a23df2a977d9ff484de9ec7305756017920275f49f5"
+    }
+  },
+  "zero_channels": {
+    "first_outgoing": {
+      "independent_review": {
+        "path": "algorithms/sp4_quantum_checkpoint_20261204/final-peer-replay.json",
+        "sha256": "aaf92e3110d75644f47df97a564e7109b8a6ab9024b20bc4cb99da4c271c171d"
+      },
+      "kind": "accepted-Sp4-final-composition",
+      "proof": {
+        "path": "algorithms/sp4_quantum_checkpoint_20261204/SURVIVAL_PROOF.md",
+        "sha256": "c0a869f665bcc0a8a032f1bff2d9e5e73fec6050a2becd79f21866b08e8b4162"
+      },
+      "receipt": {
+        "path": "algorithms/sp4_quantum_checkpoint_20261204/closure-verification.json",
+        "sha256": "af0efae72a0f6662413411be2a6337590d84cc3c3003a8a1f29c46d057eecc1f"
+      }
+    },
+    "incoming": {
+      "independent_review": {
+        "path": "algorithms/sp4_quantum_checkpoint_20261204/final-peer-replay.json",
+        "sha256": "aaf92e3110d75644f47df97a564e7109b8a6ab9024b20bc4cb99da4c271c171d"
+      },
+      "kind": "accepted-Sp4-final-composition",
+      "proof": {
+        "path": "algorithms/sp4_quantum_checkpoint_20261204/SURVIVAL_PROOF.md",
+        "sha256": "c0a869f665bcc0a8a032f1bff2d9e5e73fec6050a2becd79f21866b08e8b4162"
+      },
+      "receipt": {
+        "path": "algorithms/sp4_quantum_checkpoint_20261204/closure-verification.json",
+        "sha256": "af0efae72a0f6662413411be2a6337590d84cc3c3003a8a1f29c46d057eecc1f"
+      }
+    }
+  }
+}

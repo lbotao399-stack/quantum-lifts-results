@@ -1,0 +1,49 @@
+{
+  "schema": "sparse-native-formal-rank-development-registration-v1",
+  "created_utc": "2026-12-04T16:39:07.013820+00:00",
+  "source_commit": "e5df321df50f73c616b971527d7d2abc007b7717",
+  "purpose": "Develop a support-preserving sparse rank/minor engine for the existing complete formal native discovery maps. These are known-control matrix-stage tasks, not full discovery trials or score claims.",
+  "tasks": [
+    {
+      "group": "Sp3",
+      "native_weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ],
+      "lengths": [
+        8,
+        9,
+        10
+      ],
+      "input": "algorithms/native_solver_20261204/certificates/sp3/complete_certificate.tar.gz"
+    },
+    {
+      "group": "Sp4",
+      "native_weight": [
+        3,
+        3,
+        7,
+        0,
+        0
+      ],
+      "lengths": [
+        10,
+        11,
+        12
+      ],
+      "input": "algorithms/primitive_search_continuation_20261204/data/complete-formal-complex.json.gz"
+    }
+  ],
+  "baseline": "native_solver_20261204.sp3_native.formal_rank, optimized mode, including sparse assembly, support decomposition, two pivot extractions and minor determinant",
+  "planned_improvement": "Sparse support peeling and Schur elimination before a bounded dense core, retaining complete map and original row/column ordering in certificates. Use exact modular arithmetic. All successful and failed performance attempts retained.",
+  "timing_scope": "Input decoding, each full formal_rank call and certificate output. Timed matrix core also reported separately. Five alternating fresh-process pairs when feasible; no claim about a whole discovery run.",
+  "rational_boundary": "A nonzero prime minor is only a rational rank lower bound. Existing complete stable nilpotence and dimension upper certificates must be cited separately for exact-rank conclusions.",
+  "sources": {
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/certificates/sp3/complete_certificate.tar.gz": "a8237b0f8757e9d57dd155e28af322a31540b1aa411900b45fec998665420c3d",
+    "algorithms/primitive_search_continuation_20261204/data/complete-formal-complex.json.gz": "3fe1b37377dfa2eb0aa9c6fbc898f496183ecd5f7cafbe11c4ddb962d4f47da7"
+  }
+}

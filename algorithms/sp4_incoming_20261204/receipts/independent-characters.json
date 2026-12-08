@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "method": "Independent seven-letter occupation inventory, GL3 Weyl alternation and literal rim-strip Sp characters",
+  "records": [
+    {
+      "length": 10,
+      "fermion_dimensions": {
+        "0": 110,
+        "2": 2244,
+        "4": 2669
+      },
+      "total": 5023,
+      "weyl_inventory_terms": {
+        "4": 20,
+        "2": 15,
+        "0": 4
+      }
+    },
+    {
+      "length": 11,
+      "fermion_dimensions": {
+        "1": 2176,
+        "3": 7213
+      },
+      "total": 9389,
+      "weyl_inventory_terms": {
+        "3": 31,
+        "1": 14
+      }
+    },
+    {
+      "length": 12,
+      "fermion_dimensions": {
+        "0": 739,
+        "2": 8416
+      },
+      "total": 9155,
+      "weyl_inventory_terms": {
+        "2": 30,
+        "0": 6
+      }
+    }
+  ],
+  "source_sha256": {
+    "algorithms/sp4_incoming_20261204/verify_characters.py": "cb61a91e3b020cce60233aa0107281d67e194d2d5f51b7fc4859bc15e9ee0563",
+    "algorithms/symplectic_independent_20261204/characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876"
+  },
+  "wall_ns": 920839992,
+  "cpu_ns": 918443003,
+  "peak_rss_kib": 30756
+}

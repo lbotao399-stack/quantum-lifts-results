@@ -1,0 +1,170 @@
+{
+  "amends": {
+    "diagnostic": "quantum-control-diagnostic.json",
+    "exact_dimension_calculation": "1455-1198-228=29",
+    "failure_receipt": "QUANTUM_CONTROL_FAILED_ATTEMPT.json",
+    "independent_original_registration": "quantum-independent-original.json",
+    "only_change": "Expected stable dimension30 becomes29 at existing weight(3,3,5,0,0),Y10. No domain, algorithm, resource limit, finite-rank dimension, score, or success criterion changes.",
+    "original_public_commit": "494c5b92254ab0d159036f154ecd3ff0256ecb82",
+    "original_registration": "QUANTUM_CONTROL_REGISTER.json",
+    "original_registration_sha256": "e1bc904b1b0c5e8821b0de009d32d60a4390235f839994b6a7e888a0c67a1923",
+    "unchanged_finite_Sp4_calculation": "1451-1198-227=26"
+  },
+  "charge_controls": [
+    3,
+    4
+  ],
+  "comparison_policy": "Construct character outputs from formulas before comparing to these published expected values. Mismatches are failures; expected values and scope cannot be silently changed.",
+  "construction_inputs": [
+    "Native divided Taylor letters, parities, Q0, graded cyclicity and Sp reversal definitions.",
+    "Chang-Yin arXiv:1305.6314, Section 4, equations (4.5)-(4.7), for complete stable single-trace cohomology.",
+    "Exact supercommutative Kunneth and exact projection onto graded trace-reversal invariants in characteristic zero.",
+    "Existing signed-permutation terminal Cartan orbit character and Murnaghan-Nakayama formulas."
+  ],
+  "conventions": "All five machine weights are dotted-first. Letter count Y and parity (Y+sum(theta)) mod 2 are unchanged. No finite-rank Cartan injectivity is assumed by the stable-character computation.",
+  "exclusions": [
+    "No Sp5 task-dependent computation",
+    "No new discovery trial",
+    "No performance threshold claim",
+    "No SU2, Sp1 or SO3 scan",
+    "No private or HIGHLY_INNOVATIVE input",
+    "No finite-rank cohomology claim from a character alone"
+  ],
+  "implementation": "algorithms/discovery_identity_20261205/quantum_inventory.py",
+  "literal_reversal_control": {
+    "alphabet": "Every native letter of total coordinate degree one or two.",
+    "checks": "Verify the graded trace-reversal involution commutes with the full native Q0 coefficientwise over the integers on every ordered input word. No finite-rank matrix evaluation is used.",
+    "single_trace_lengths": [
+      2,
+      3
+    ]
+  },
+  "registered_at_utc": "2026-12-05T02:46:15Z",
+  "resource_limits": {
+    "CPU_seconds": 600,
+    "address_space_bytes": 3221225472,
+    "workers": 1
+  },
+  "schema": "native-quantum-inventory-control-registration-v1",
+  "scientific_baseline_commit": "b53ba0259fe795481ed40c8c46ebc3ec53b5b7df",
+  "score_claim": 0,
+  "stable_cohomology_controls": [
+    {
+      "expected": 0,
+      "length": 9,
+      "name": "published-Sp3-omega",
+      "weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "expected": 0,
+      "length": 11,
+      "name": "published-Sp4-omega",
+      "weight": [
+        3,
+        3,
+        7,
+        0,
+        0
+      ]
+    },
+    {
+      "expected": 0,
+      "length": 11,
+      "name": "published-Sp4-first-residual",
+      "weight": [
+        2,
+        2,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "expected": 0,
+      "length": 11,
+      "name": "published-Sp4-incoming",
+      "weight": [
+        0,
+        0,
+        8,
+        3,
+        3
+      ]
+    },
+    {
+      "expected": 18,
+      "length": 12,
+      "name": "published-Sp4-first-terminal",
+      "weight": [
+        2,
+        2,
+        6,
+        1,
+        1
+      ]
+    },
+    {
+      "expected": 29,
+      "length": 10,
+      "name": "published-Sp4-last-residual-stable",
+      "weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "expected": 33,
+      "length": 8,
+      "name": "published-Sp3-mixed-overlap",
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ]
+    }
+  ],
+  "status": "prospective_corrected_existing_control_after_preserved_failure",
+  "task": "Validate generic quantum charge inventory, stable Sp trace character, and terminal Cartan character formulas on previously published controls only.",
+  "terminal_Cartan_controls": [
+    {
+      "coordinate_diagram": [
+        4,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected_finite": 2,
+      "expected_kernel": 1,
+      "expected_stable": 3,
+      "rank": 4
+    },
+    {
+      "coordinate_diagram": [
+        4,
+        4,
+        1,
+        1,
+        1,
+        1
+      ],
+      "expected_finite": 2,
+      "expected_kernel": 3,
+      "expected_stable": 5,
+      "rank": 4
+    }
+  ]
+}

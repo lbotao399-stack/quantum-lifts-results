@@ -1,0 +1,16 @@
+{
+  "schema": "bounded-complete-I11-generation-attempt-v1",
+  "status": "scientific_soft_cpu_checkpoint_retained_final_tool_session_unavailable",
+  "observed_exit_code": null,
+  "retained_independent_identities": 120,
+  "complete_required_dimension": 132,
+  "blocks": {
+    "0": 34,
+    "1": 86
+  },
+  "reported_cpu_ns": 506108488207,
+  "checkpoint_sha256": "597d94a7af6279fced928ea124fd7f5090e6b695a67119a61e7b731256cc24a4",
+  "final_process_resources_available": false,
+  "observation": "The scientific log records a clean bounded_stop and an atomic checkpoint. The outer session became unavailable before a final wrapper receipt could be recovered; its cause is not inferred.",
+  "continuation": "Resume from the authenticated120-vector checkpoint with a smaller250-CPU-second soft stage."
+}

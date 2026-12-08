@@ -1,0 +1,221 @@
+{
+  "schema": "f4-publication-drift-audit-v1",
+  "frozen_release_commit": "52a3cf5abfe0decd9d88fd12784b05582e18f82a",
+  "reviewed_head": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+  "frozen_manifest_sha256": "befd9f71110af0fefe67dc665e6660ef7e50d85b0a82b2c401632b86ffd24d60",
+  "frozen_release_exactly_authenticated": true,
+  "frozen_files": 62,
+  "public_inputs": 100,
+  "public_input_bytes": 2724659,
+  "missing_allowed_files": [],
+  "unlisted_public_files": [
+    {
+      "path": "data/seventh-mixed/dotted-spin.json",
+      "bytes": 2110,
+      "sha256": "2b92bb17a097cc10bb9c80766cc3205eea7c8e749fba2570e9a98206e3030de7",
+      "source_revision_commit": "bf7f357fbe32a6b7abec13afc0dea696bed933c0"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-fifth-direct.json",
+      "bytes": 179,
+      "sha256": "7de7855c2647ca1c8971f4a7e99b3c049a97d0ba88aa5a04919d5af88f8a64fb",
+      "source_revision_commit": "5134a13bc4bd0697d3eabcd3c3162f497a763b27"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-fifth-kernel.json",
+      "bytes": 701,
+      "sha256": "f6175823c69528a9cc43601cbcbd59e7b0e8506ed5b1bc4248babdac825742da",
+      "source_revision_commit": "5134a13bc4bd0697d3eabcd3c3162f497a763b27"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-fifth-minor.json",
+      "bytes": 1279,
+      "sha256": "0cf1d5b6f9ae73624997dfe598e49420e9cb7c24600561ff25f2503afbd51754",
+      "source_revision_commit": "5134a13bc4bd0697d3eabcd3c3162f497a763b27"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-fifth.json.gz",
+      "bytes": 78274,
+      "sha256": "c2954f12d8ff3175acd9f63ce8aeddfc5ef5294a2853655f2a044c9e713398e4",
+      "source_revision_commit": "5134a13bc4bd0697d3eabcd3c3162f497a763b27"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-sixth-direct.json",
+      "bytes": 181,
+      "sha256": "97ccb141787bdbc37a08c53a574f3214f391f47ca204fbfcbd1544e12fe6bb17",
+      "source_revision_commit": "80fc50fd040f0fc062256c13ecc3039305b3f1d3"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-sixth-minor.json",
+      "bytes": 1328,
+      "sha256": "17dae788e35dc951ab34aa9f56792e5210ab4f020ab00d59f7bb5128296fc0c1",
+      "source_revision_commit": "80fc50fd040f0fc062256c13ecc3039305b3f1d3"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-sixth.json.gz",
+      "bytes": 478615,
+      "sha256": "7a79dbc22d8bb236c8cda893604bb9be52a8fbbc12ca4854113ddd99bf79c575",
+      "source_revision_commit": "80fc50fd040f0fc062256c13ecc3039305b3f1d3"
+    },
+    {
+      "path": "data/seventh-mixed/sextic-0013-direct.json",
+      "bytes": 92,
+      "sha256": "4e7f547062aae75bee15f383089e2083ca7beef5b2acd60fb33089de2293085f",
+      "source_revision_commit": "b8607dc153c0b323edf8b05303941cbc4cda903e"
+    },
+    {
+      "path": "data/seventh-mixed/sextic-0013-minor.json",
+      "bytes": 2267,
+      "sha256": "6c64fd5d8ab5908be9b2e19675f36441f2a39f4f95ae716eaeeb0dad37e1123c",
+      "source_revision_commit": "b8607dc153c0b323edf8b05303941cbc4cda903e"
+    },
+    {
+      "path": "data/seventh-mixed/sextic-0013.json.gz",
+      "bytes": 813277,
+      "sha256": "cf375dfeae9e2aa7a52b2e061fbaab8b2bdf07e3c6c6bfd0846fc885eece0691",
+      "source_revision_commit": "b8607dc153c0b323edf8b05303941cbc4cda903e"
+    },
+    {
+      "path": "data/seventh-spectators/bracket-derivatives-review.json",
+      "bytes": 279,
+      "sha256": "dec4badba06ef3f10d9adfc2dc3bf0373cc725b54fddbf3c29866f34b9a07459",
+      "source_revision_commit": "5134a13bc4bd0697d3eabcd3c3162f497a763b27"
+    },
+    {
+      "path": "data/seventh-spectators/bracket-derivatives.json",
+      "bytes": 4275,
+      "sha256": "c56bd08fc6155a42a97491e4aa67f9f2d5841fad4a4b311f37f781880fad78dd",
+      "source_revision_commit": "5134a13bc4bd0697d3eabcd3c3162f497a763b27"
+    },
+    {
+      "path": "data/seventh-spectators/nested-derivatives-review.json",
+      "bytes": 610,
+      "sha256": "c072fd860b622bf654666a39308742139611832bf3874087d8c9ba638f00d664",
+      "source_revision_commit": "dd6db25d31f6470823320d5b665512a1878ba0d5"
+    },
+    {
+      "path": "data/seventh-spectators/nested-derivatives.json",
+      "bytes": 5243,
+      "sha256": "171cb9598c4e6b312ce3f7f080a02d7df8d288cd7b9440f236a27a9ddb960aff",
+      "source_revision_commit": "dd6db25d31f6470823320d5b665512a1878ba0d5"
+    },
+    {
+      "path": "review_seventh_bracket_derivatives.py",
+      "bytes": 6762,
+      "sha256": "0a3a520573b94e675b9e77db4e474f0bbff81bc9d73760b1fa9d7467f8860047",
+      "source_revision_commit": "5134a13bc4bd0697d3eabcd3c3162f497a763b27"
+    },
+    {
+      "path": "review_seventh_nested_derivatives.py",
+      "bytes": 7356,
+      "sha256": "14cc7c4a8625893c15bd1c1f055c5e631c35b9e0bf9be3f8ff4a933b02c08e00",
+      "source_revision_commit": "dd6db25d31f6470823320d5b665512a1878ba0d5"
+    },
+    {
+      "path": "seventh_bracket_derivatives.py",
+      "bytes": 8646,
+      "sha256": "8b1d0491fb27e3017235caf0fd0e8c66852022ae4fd0fda94109ca9876b01635",
+      "source_revision_commit": "5134a13bc4bd0697d3eabcd3c3162f497a763b27"
+    },
+    {
+      "path": "seventh_dotted_spin.py",
+      "bytes": 7821,
+      "sha256": "10861e347ffd5414baf26a8645f8e275a1da1e8a1318d297b30551e897aa2687",
+      "source_revision_commit": "bf7f357fbe32a6b7abec13afc0dea696bed933c0"
+    },
+    {
+      "path": "seventh_extremal_kernel.py",
+      "bytes": 7194,
+      "sha256": "36bd99e26c2a857ec13ad7affae47e5cfec822ef751f033b909666014046a402",
+      "source_revision_commit": "bf7f357fbe32a6b7abec13afc0dea696bed933c0"
+    },
+    {
+      "path": "seventh_nested_derivatives.py",
+      "bytes": 7883,
+      "sha256": "b907f9b2418265dd156d1de33296833bec8a59f11c7e6d0bb73bd6eed6516b17",
+      "source_revision_commit": "dd6db25d31f6470823320d5b665512a1878ba0d5"
+    },
+    {
+      "path": "seventh_transpose_rows.py",
+      "bytes": 7207,
+      "sha256": "d61b06f857cc7c01322e81515cc15665d1c915d3e11e7029b1db8448b7bbc33d",
+      "source_revision_commit": "80fc50fd040f0fc062256c13ecc3039305b3f1d3"
+    },
+    {
+      "path": "seventh_ward_polynomial.cpp",
+      "bytes": 8886,
+      "sha256": "37c7e928fad42ae627b085ec95790c60c4f5ba432306d1ce2d607ab66de80c52",
+      "source_revision_commit": "ff6e9a0d3105b7bfe9d36f24209cfa5f77df4031"
+    },
+    {
+      "path": "seventh_ward_polynomial.py",
+      "bytes": 7848,
+      "sha256": "4eb345f810fc741e927da4605b975de9e97404ebe0e7daf60e62fc2127b6f945",
+      "source_revision_commit": "bf7f357fbe32a6b7abec13afc0dea696bed933c0"
+    }
+  ],
+  "changed_frozen_entries": [
+    {
+      "path": "D04_STATUS.md",
+      "frozen_commit": "52a3cf5abfe0decd9d88fd12784b05582e18f82a",
+      "source_revision_commit": "bf7f357fbe32a6b7abec13afc0dea696bed933c0",
+      "frozen": {
+        "path": "D04_STATUS.md",
+        "bytes": 20624,
+        "sha256": "67823705e92e1e73a162f005431cee0bcdf37c47d5dc063e1c5e9ca29c195904"
+      },
+      "reviewed_head": {
+        "path": "D04_STATUS.md",
+        "bytes": 37579,
+        "sha256": "c8cbc524733d679a81cdfd226905a1e4480d65bebeee089d0cd916d385f54b03"
+      }
+    },
+    {
+      "path": "seventh_minimal_scalar.py",
+      "frozen_commit": "52a3cf5abfe0decd9d88fd12784b05582e18f82a",
+      "source_revision_commit": "b8607dc153c0b323edf8b05303941cbc4cda903e",
+      "frozen": {
+        "path": "seventh_minimal_scalar.py",
+        "bytes": 7843,
+        "sha256": "3be5d287525f16525a10adf48d5dc3ca8e38ba91751f79bb7e2c2c6021c76079"
+      },
+      "reviewed_head": {
+        "path": "seventh_minimal_scalar.py",
+        "bytes": 9662,
+        "sha256": "0b5a3bc7f3aebaef43af2097734cfe11fe65fca8b960d6b4204f7682df6962f4"
+      }
+    },
+    {
+      "path": "seventh_mixed_dual.py",
+      "frozen_commit": "52a3cf5abfe0decd9d88fd12784b05582e18f82a",
+      "source_revision_commit": "b8607dc153c0b323edf8b05303941cbc4cda903e",
+      "frozen": {
+        "path": "seventh_mixed_dual.py",
+        "bytes": 18018,
+        "sha256": "3630477710bccddc0c3e96bcc60449671cbde7bdb0f2b084cafd1ba372ae7c15"
+      },
+      "reviewed_head": {
+        "path": "seventh_mixed_dual.py",
+        "bytes": 19637,
+        "sha256": "89a8806de300e45bf137654dbe0b76304e037968ce31bc1e59545034474d68f2"
+      }
+    },
+    {
+      "path": "seventh_mixed_square.py",
+      "frozen_commit": "52a3cf5abfe0decd9d88fd12784b05582e18f82a",
+      "source_revision_commit": "b8607dc153c0b323edf8b05303941cbc4cda903e",
+      "frozen": {
+        "path": "seventh_mixed_square.py",
+        "bytes": 9840,
+        "sha256": "79407b2d5bfa5492a1d8cd68709d1c249abbda1ea4dfef05db9578f623f80588"
+      },
+      "reviewed_head": {
+        "path": "seventh_mixed_square.py",
+        "bytes": 10551,
+        "sha256": "0e5fc68b304df4dc7b458a5a0d8d8b4af90ea76e1dc1f9c0e5ba40d50d56d6b5"
+      }
+    }
+  ],
+  "full_checkout_manifest_would_pass": false,
+  "published_data_modified_by_this_audit": false
+}

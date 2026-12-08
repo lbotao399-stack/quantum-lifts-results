@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "group": "Sp(3)",
+  "weight": [
+    3,
+    3,
+    5,
+    0,
+    0
+  ],
+  "centre_length": 9,
+  "verifier_sha256": "65623c4f473e0175a99a4d12ccc3ee25fcaebfbae974b66a024eed673613c7d0",
+  "support_sha256": {
+    "verify.py": "65083cca5c6618e1e760041ece72083f092dec2a0d33c3f3b1cef2b1415602ee",
+    "characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876",
+    "verify_quotient.py": "7d9c86d5ed7488cec0f4fe6343d33066a18c05550a603e06af6e5ca6e65b18c1"
+  },
+  "input_sha256": {
+    "algorithms/symplectic_independent_20261204/inputs/sp3-final/identities-9.json.gz": "5b7fe58a0339f7d055973a407724758dd86605c1b7962e33daf844a963a89f73",
+    "algorithms/symplectic_independent_20261204/inputs/sp3-final/identities-10.json.gz": "17d5150c7e47b33c9277e9ab78d6c8b5724ae534a162828467a2d333a8ff433a",
+    "algorithms/symplectic_independent_20261204/inputs/sp3-final/formal/formal-Y9.pkl.gz": "6ae7c80d5c57c0440905f6ac8abcc0543a39d756597294f7a33f40a52f78cf80",
+    "algorithms/symplectic_independent_20261204/inputs/sp3-final/formal/formal-Y8.pkl.gz": "836d7db8d7db9d67c37fc1e5cecdc246648c28765c9ed142958f7bfe72b7ea5d",
+    "algorithms/symplectic_independent_20261204/inputs/sp3-final/formal/formal-Y10.pkl.gz": "cf5fff0b82b5de975dc5c1989a0686c5982f73af63bab61c21c32102a8545b70",
+    "algorithms/symplectic_independent_20261204/inputs/sp3-final/quotient/identity-projection.pkl.gz": "64d88cfe580fa573c0553d5428515ffff95938296d958234513ae5f3323f31ec",
+    "algorithms/symplectic_independent_20261204/inputs/sp3-compressed/compressed-certificate.pkl.gz": "c973b743e1be54d20762a235c1ac87f5097f026b6ed0004477ce93376d5fe70b",
+    "algorithms/symplectic_independent_20261204/inputs/sp3-final/formal/formal-rank-Y9.json": "a824099d852ec70c297f09a6f6c4ca36bdeb66530dcdbed063c0f9ba65cfbf06",
+    "algorithms/symplectic_independent_20261204/results/sp3-complete-quotient.json": "32d08c63d6d5965085fdab484bf600ab471d7cf90421828f0ba0f70cd1bb4c13",
+    "algorithms/symplectic_independent_20261204/inputs/sp3-final/quotient/identity-intersection.pkl.gz": "53b995748041e7ad5ef19416e09e6b6657e6fcac3a493797e3f13b03bbcfb155",
+    "algorithms/symplectic_independent_20261204/inputs/sp3-final/quotient/cohomology-certificate.pkl.gz": "98a79b8e5557257f97fd586c651265e72d94ebea0fa525d1c4102f72d642c64e"
+  },
+  "all_formal_dimensions": {
+    "8": {
+      "stable": 2624,
+      "finite": 2559
+    },
+    "9": {
+      "stable": 2870,
+      "finite": 2689
+    },
+    "10": {
+      "stable": 1455,
+      "finite": 1281
+    }
+  },
+  "stable_incoming_rank_over_Q": 1672,
+  "stable_outgoing_rank_over_Q": 1198,
+  "stable_middle_cohomology": 0,
+  "reused_hash_pinned_independent_formal_receipt": true,
+  "all_exact_projection_identities_verified": 174,
+  "independent_augmented_outgoing_rank_mod_1000003": 1255,
+  "augmented_rank_method": "Independently ranked outgoing pivot coordinates and residuals with exact disjointness.",
+  "outgoing_pivot_coordinate_rank_mod_1000003": 1198,
+  "projection_residual_rank_mod_1000003": 57,
+  "all_residual_pivot_coordinates_exactly_zero": true,
+  "complete_intersection_dimension_over_Q": 117,
+  "all_kernel_coordinate_rows_verified": 117,
+  "all_homogeneous_identity_image_rows_verified": 181,
+  "exact_identity_image_rank_over_Q": 116,
+  "complete_finite_cohomology_dimension_over_Q": 1,
+  "cycle_terms": [
+    3361
+  ],
+  "defect_terms": [
+    2572
+  ],
+  "both_dual_forms_verified_on_every_identity_and_class": true,
+  "identical_to_full_expanded_kernel_and_class": true,
+  "scope": "Complete classical quotient. No primitive-family, quantum-lift or performance-gate claim.",
+  "native_imports": [],
+  "wall_seconds": 56.440685,
+  "cpu_seconds": 56.576963,
+  "peak_rss_kib": 269968
+}

@@ -1,0 +1,54 @@
+{
+  "schema": "sp4-incoming-continuation-registration-v1",
+  "date": "2026-12-04",
+  "base_commit": "d3ebe5f92d9f894bef66c04be552cb4787c9cba7",
+  "inherited_public_plan": "algorithms/sp4_incoming_20261204/PLAN.json",
+  "scope": "Complete finite-colour identity complex for the sole possible incoming source of the published Sp4 parent. No new discovery or automatic score claim.",
+  "prior_checkpoints": [
+    {
+      "length": 10,
+      "checkpoint_file": "pfaffian-identities-Y10-checkpoint.pkl.gz",
+      "sha256": "386f176b26810b464a6c0e812105bbc1956fd3761c10c6e572c7e68b8a0c30ec",
+      "complete_identity_dimension": 16,
+      "retained_identities": 16,
+      "prior_attempt_cpu_ns": [
+        10843750015
+      ]
+    },
+    {
+      "length": 11,
+      "checkpoint_file": "pfaffian-identities-Y11-checkpoint.pkl.gz",
+      "sha256": "54140311782dc58894e962123eb9129f19a1c6ed321fe025b7fbce0c79bf3f2b",
+      "complete_identity_dimension": 132,
+      "retained_identities": 124,
+      "prior_attempt_cpu_ns": [
+        548812667782,
+        542511564921
+      ]
+    },
+    {
+      "length": 12,
+      "checkpoint_file": "pfaffian-identities-Y12-checkpoint.pkl.gz",
+      "sha256": "15c8f130b78ee51f22fa608d23eac029c929581b71cfe93a266de781c3630804",
+      "complete_identity_dimension": 311,
+      "retained_identities": 69,
+      "prior_attempt_cpu_ns": [
+        550386394750
+      ]
+    }
+  ],
+  "next_operations": [
+    "Authenticate every inherited source and checkpoint.",
+    "Compare every saved Pfaffian recipe through the integer highest projector, with independent rational-projector controls.",
+    "Continue the unchanged seeded identity generation and exact full-image rank calculation.",
+    "Use full character dimensions, exact nilpotence and nonzero minors to decide finite incoming-source cohomology only if complete rank bounds close."
+  ],
+  "per_stage_limits": {
+    "worker_processes": 1,
+    "cpu_seconds": 600,
+    "address_space_bytes": 3221225472,
+    "soft_checkpoint_cpu_seconds": 535
+  },
+  "acceptance": "No partial identity bank, finite-field zero, or sum of ranks of separate image components can imply finite cohomology. Parent outgoing closure remains independent.",
+  "score_points_claimed": 0
+}

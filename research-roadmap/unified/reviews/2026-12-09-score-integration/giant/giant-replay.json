@@ -1,0 +1,17 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "algorithms/so6_wrapped_giant/verify.py",
+    "--production",
+    "/workspace/scratch/6c128887cbfa/giant-production-c778"
+  ],
+  "scientific_commit": "5d25d68cb6f429dbe7dd91bab70d427ce432848e",
+  "native_commit": "c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+  "exit_code": 0,
+  "wall_seconds": 2.1307236919992647,
+  "cpu_seconds": 2.1150979999999997,
+  "peak_rss_kib": 86548,
+  "log_sha256": "42a72462680964fe7694be403b661a41d74b62a5036426e60fb7e6e6699d4b60",
+  "output": "{\"colour_monomials\": 104625, \"complete_scalar_dimension\": 4, \"descendant_multiplier\": 1210, \"protected_descendant_rank\": 4, \"symmetric_pairings\": 15}"
+}

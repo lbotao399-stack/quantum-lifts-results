@@ -1,0 +1,54 @@
+{
+  "scientific_columns": 24,
+  "fresh_processes": 40,
+  "groups": {
+    "G2": {
+      "columns": 12,
+      "sha256": {
+        "answer": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+        "reference": "16196a237bb3561c0898bf51c40d71b8cc4e65fd08d04eccf2fd9a742f3210a3",
+        "native": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e"
+      },
+      "comparisons": {
+        "direct": {
+          "reference_median_cpu_us": 251755,
+          "new_median_cpu_us": 3993,
+          "reference_min_peak_bytes": 63520768,
+          "new_max_peak_bytes": 2359296,
+          "passed": true
+        },
+        "python-check": {
+          "reference_median_cpu_us": 74716,
+          "new_median_cpu_us": 4079,
+          "reference_min_peak_bytes": 30457856,
+          "new_max_peak_bytes": 2310144,
+          "passed": true
+        }
+      }
+    },
+    "Sp3": {
+      "columns": 12,
+      "sha256": {
+        "answer": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+        "reference": "615c4a22b2cd534c51c45096b0939c84ff01f19fdf70f668423d8f30a49d49de",
+        "native": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077"
+      },
+      "comparisons": {
+        "direct": {
+          "reference_median_cpu_us": 274232,
+          "new_median_cpu_us": 6074,
+          "reference_min_peak_bytes": 70664192,
+          "new_max_peak_bytes": 2703360,
+          "passed": true
+        },
+        "python-check": {
+          "reference_median_cpu_us": 103512,
+          "new_median_cpu_us": 6010,
+          "reference_min_peak_bytes": 30523392,
+          "new_max_peak_bytes": 2686976,
+          "passed": true
+        }
+      }
+    }
+  }
+}

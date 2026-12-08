@@ -1,0 +1,74 @@
+{
+  "schema": "physical-intrinsic-diagnostic-v1",
+  "created_at_utc": "2026-12-04T08:34:05Z",
+  "client_timezone": "Asia/Shanghai",
+  "principal_gate": "L-G01",
+  "base_commit_at_registration": "4afb3e59af10450b7485bd0f45741346d540dec9",
+  "target_spectrum_computed_or_read_before_registration": false,
+  "control_status": "The separate two-dimensional SU3 half-BPS Gaussian control was derived before this registration; it is not a held-out target.",
+  "theory": "Exact undeformed four-dimensional N=4 USp(4) SYM",
+  "source": {
+    "E": 9,
+    "J_L": 1,
+    "m_L": 1,
+    "J_R": 0,
+    "R_highest_weight": [
+      3,
+      2,
+      2
+    ],
+    "flavour_SU3_Dynkin": [
+      1,
+      0
+    ],
+    "space": "The entire exact physical Q-cohomology isotypic block, including every native length, derivative, physical mixing direction and the full flavour triplet",
+    "exact_dimension": "uncomputed; not inferred from the known leading 69-state block"
+  },
+  "probes": {
+    "fields": "The unchanged physically calibrated canonical native scalar letters",
+    "operators": "Tr(gamma^i gamma^j) for all ordered i,j=1,2,3",
+    "prescription": "A radially separated uniform scalar sphere insertion, with sphere measure of integral one; the nonsingular extremal OPE coefficient defines the physical cohomology product",
+    "normalization": "No scalar-field, trace, supercharge or probe rescaling; ordered-index contraction gives one copy of diagonal probes and two copies of off-diagonal probes",
+    "observable": "Sum over ordered i,j of physical cohomology multiplication-adjoint times multiplication"
+  },
+  "targets": {
+    "E": 11,
+    "Lorentz": "Same spin labels as source, with m_L=J_L=1; no assertion that other left magnetic weights lie in the chosen Q-cohomology",
+    "R": "source R plus the actual R charges of the selected quadratic probe",
+    "flavour_SU3_Dynkin": [
+      [
+        3,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "space": "Every exact physical cohomology class in every target; no selected intermediate state or formal completion"
+  },
+  "coupling_regime": "Fixed rank and fixed nonzero weak coupling. The exact physical cohomology is taken before any weak-coupling limit. No large-rank, strong-coupling or black-hole claim.",
+  "competing_hypotheses": [
+    "The symmetry-resolved product-amplitude spectrum retains structured or integrable correlations and does not pass the predeclared random-matrix controls.",
+    "The symmetry-resolved product-amplitude spectrum passes both a local adjacent-gap and a long-range random-matrix diagnostic in the correctly established antiunitary class."
+  ],
+  "inconclusive_conditions": [
+    "Too few distinct exact levels for the later preregistered power threshold",
+    "Unresolved exact symmetry or protected degeneracy",
+    "Omitted physical corrections not bounded below the spacing scale",
+    "Uncertified exact source or target dimension",
+    "Insufficient numerical or statistical accuracy"
+  ],
+  "prohibited_substitutions": [
+    "The degenerate BPS Hamiltonian as the probe",
+    "An arbitrary coefficient matrix or coefficient Euclidean metric",
+    "An ambient BPS projection construction",
+    "The known 69 leading-order states as the exact finite-coupling block",
+    "Tree multiplication in place of the specified physical separated product",
+    "A fortuitous-only or selected-native-length subspace",
+    "A guessed GOE/GUE class before checking actual symmetries"
+  ],
+  "scope_of_current_claim": "Physical observable definition and mathematical well-definedness; target matrices and all statistical claims remain uncomputed",
+  "public_equivalent_source_commit": "81b249bbcc477751be7819625f191ec9460471d0",
+  "public_equivalence_note": "The original local registration base 4afb3e59af10450b7485bd0f45741346d540dec9 and this published commit have identical Git tree content; the local provenance is preserved."
+}

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "benchmark": "lbt-unified-research",
   "rubric_version": "1.0",
-  "assessment_date": "2026-12-08",
+  "assessment_date": "2026-12-09",
   "timezone": "Asia/Shanghai",
   "owner": "lbt",
   "purpose": "lbt 试图测试利用 GPT 的刷题能力进行一些探索。 One active score for the combined research programme.",
@@ -605,13 +605,18 @@
     {
       "title": "The complete F4 sixth-power source is usable natively",
       "scope": "All 3720 selected source cochains and the complete classical incoming/outgoing maps for the F4 sixth-power second-source sector.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "f4_bound",
         "f4_withdrawal",
-        "f4_sixth_second_map"
+        "f4_sixth_second_map",
+        "f4_native_middle_20261205",
+        "f4_native_predecessor_20261205",
+        "f4_native_intersection_20261205",
+        "f4_full_native_incoming_20261205",
+        "f4_exact_native_cohomology_20261205"
       ],
-      "next_action": "Rebuild the 3720-cochain basis and test frame injectivity before solving the residual quotient.",
+      "next_action": "Use the full native action and homogeneous solution family in the separately scored streamed solver.",
       "id": "L-C04",
       "track": "B",
       "points": 1,
@@ -622,19 +627,53 @@
         "F-A02",
         "L-C03"
       ],
-      "receipts": [],
-      "assessment": "D03 now uses the published complete-source rank theorem (kernel 3017, boundaries 3016, one product class) and fresh direct-factor identities. A complete freshly reconstructed native basis and classical action oracle for all 3720 source cochains remain absent."
+      "receipts": [
+        {
+          "command": "python -B algorithms/f4_exterior_covariants_20261205/review_rational.py --replay-product",
+          "path": "algorithms/f4_exterior_covariants_20261205/data/rational/pairings.json",
+          "commit": "606949b818f286b64617efbab4aa8658e0abc095",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/606949b818f286b64617efbab4aa8658e0abc095/algorithms/f4_exterior_covariants_20261205/data/rational/native-review.json"
+        },
+        {
+          "command": "python -B algorithms/f4_exterior_covariants_20261205/review_receipts.py",
+          "path": "algorithms/f4_exterior_covariants_20261205/data/rational/native-review.json",
+          "commit": "606949b818f286b64617efbab4aa8658e0abc095",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/606949b818f286b64617efbab4aa8658e0abc095/algorithms/f4_exterior_covariants_20261205/review_integer_graphs.py"
+        },
+        {
+          "command": "python -B algorithms/f4_exterior_covariants_20261205/homogeneous.py",
+          "path": "algorithms/f4_exterior_covariants_20261205/data/rational/homogeneous-modular.json",
+          "commit": "606949b818f286b64617efbab4aa8658e0abc095",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/606949b818f286b64617efbab4aa8658e0abc095/algorithms/f4_exterior_covariants_20261205/RATIONAL.md"
+        }
+      ],
+      "assessment": "Complete native bases have dimensions 10007, 3720 and 704. The rational incoming and outgoing ranks are 3016 and 703. The closed product generates the middle cohomology and all 6991 predecessor relations are determined on a nonsingular native minor with an exact entry oracle.",
+      "accepted_date": "2026-12-06",
+      "integration_review": "algorithms/pr8_c04_c05_audit_20261208/README.md"
     },
     {
       "title": "A solver avoids storing the full dense maps",
       "scope": "The SU3 second-correction task and the F4 source task, with all original variables retained.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "distributed_maps",
         "coupled_solver",
-        "f4_bound"
+        "f4_bound",
+        "f4_native_predecessor_solver_20261205",
+        "su3_native_coefficients_20261205",
+        "su3_native_shared_solve_20261205",
+        "su3_sixteen_native_extensions_20261205",
+        "su3_original_native_stages_20261205",
+        "su3_joint_quantum_cokernel_20261205",
+        "su3_native_fortyfour_20261205",
+        "su3_original_stage45_20261205",
+        "su3_complete_native_fibre_20261205",
+        "f4_complete_native_costs_20261205"
       ],
-      "next_action": "Prototype one complete matrix-action solve on a frozen production task with exact output comparison.",
+      "next_action": "Use the two published complete workloads for prospectively frozen CPU and memory comparisons.",
       "id": "L-C05",
       "track": "B",
       "points": 1,
@@ -646,18 +685,36 @@
         "L-C03",
         "L-C04"
       ],
-      "receipts": [],
-      "assessment": "Large dense payloads and repeated small-file reads are documented bottlenecks. Packing is an input improvement, not this solver."
+      "receipts": [
+        {
+          "commit": "65b036868ae6519dc291f2a1d9dd02ee98650314",
+          "path": "algorithms/su3_coupled_rank_20261205/data/native-stages/full-costs.json.gz",
+          "command": "From the SU3 directory run python -B native_costs.py --repository \"$production\" --packet data/native-stages/full-costs.json.gz. The complete native construction, both eliminations and the direct substitutions are specified in NATIVE_STAGES.md.",
+          "exit_code": 0,
+          "independent_review": "The 50-stage direct native check validates all 378 matrices, the two affine digests and 401228 residuals. Direct source duals give rank two. A separate sum of the time transcripts reproduces 122733.06 CPU seconds."
+        },
+        {
+          "commit": "e7a09ad2d08ac0ee50cf76cbb9d92588af9087e9",
+          "path": "algorithms/f4_exterior_covariants_20261205/data/integral/resource-costs.json.gz",
+          "command": "From the F4 directory run python -B replay_fibre.py run \"$scratch\", then python -B resource_costs.py verify data/integral/resource-costs.json.gz.",
+          "exit_code": 0,
+          "independent_review": "The native frame and full affine solver reproduce both integral projections, the original modular reduction and the closed-product decomposition. Independent construction of every projected coordinate and separate summation of the three parent transcripts agree."
+        }
+      ],
+      "assessment": "Complete native solutions are available for both production workloads. The SU3 prime-1000033 solver retains 27492 free coefficients and matches every archived chart. The F4 characteristic-zero computation retains 6991 free coefficients on 10007 predecessors. Both measured constructions include certificate generation and independent verification.",
+      "accepted_date": "2026-12-06",
+      "integration_review": "algorithms/pr8_c04_c05_audit_20261208/README.md"
     },
     {
       "title": "Total processor time improves by a factor of at least ten",
       "scope": "Two predeclared production tasks from different gauge families.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "optimization",
-        "distributed_maps"
+        "distributed_maps",
+        "two_impurity_paired_cpu"
       ],
-      "next_action": "Freeze workloads, exact output hashes and baseline commands before optimizing.",
+      "next_action": "Retain the pinned raw paired trials, full certificates and independent replay.",
       "id": "L-C06",
       "track": "B",
       "points": 1,
@@ -668,8 +725,17 @@
         "F-A04",
         "L-C03"
       ],
-      "receipts": [],
-      "assessment": "Enumeration is faster, but full recipe regeneration does not show a reliable total-stage gain. No end-to-end factor-ten result is established."
+      "receipts": [
+        {
+          "commit": "7ea4af6b5b5eb9c03697defd141163959522082e",
+          "path": "algorithms/bmn_level_census_20261205/data/two-impurity-trials.json",
+          "command": "Use the five-pair and review_two_impurity.py commands in TWO_IMPURITY.md with native colour revision c778cd7c3ceb72ad8082d791b2aee5f0df082164.",
+          "exit_code": 0,
+          "independent_review": "Published cycle characters and unrestricted native trace variations regenerate the reference certificate. Rational colour-basis construction and literal FLINT matrices regenerate the new certificate. All 40 matched outputs and all four CPU and memory comparisons passed."
+        }
+      ],
+      "assessment": "The preregistered four-level windows for G2 and Sp3 agree in all 24 complete columns. The five-pair reference/native median CPU times are 251755/3993 and 274232/6074 microseconds. Worst new RSS is below best reference RSS in both groups. The independent faster Python/FLINT control also passes the tenfold bound.",
+      "integration_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/ledger/review.md"
     },
     {
       "title": "Peak memory improves by a factor of at least ten",
@@ -697,12 +763,13 @@
     {
       "title": "Group and charges alone drive a complete discovery run",
       "scope": "At least one full-jet block and one derivative-free block, with no hand-supplied state.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "fortuity",
-        "coupled_solver"
+        "coupled_solver",
+        "candidate_free_charge_fibres_20261205"
       ],
-      "next_action": "Connect the independent input, relation-image and coupled-solver stages on one complete block.",
+      "next_action": "Extend candidate-free discovery beyond the two certified charge blocks.",
       "id": "L-C08",
       "track": "B",
       "points": 1,
@@ -714,8 +781,18 @@
         "L-C03",
         "L-C05"
       ],
-      "receipts": [],
-      "assessment": "Existing engines perform substantial stages; a generic candidate-free pipeline with complete certificates is not demonstrated."
+      "receipts": [
+        {
+          "commit": "3bc2749e95ae9d510ce84c7fd802a363a40bb99c",
+          "path": "algorithms/charge_fibre_discovery_20261205/README.md",
+          "command": "From algorithms/charge_fibre_discovery_20261205 run python -B replay.py --repository \"$production\" --scratch \"$scratch/registered\" after building the pinned native kernels.",
+          "exit_code": 0,
+          "independent_review": "data/su3-review.json and data/su4-review.json. Independent character counts and trace operations reproduce both complete calculations. Four corruptions are rejected per group."
+        }
+      ],
+      "assessment": "Both registered charge blocks run from group and native degrees alone. All relations, classical and permanent classes, corrections and boundaries are checked through the charge cutoff. Fresh forced interruptions and restarts, independent substitution and corrupt-packet rejection pass at both ranks.",
+      "accepted_date": "2026-12-06",
+      "integration_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/ledger/review.md"
     },
     {
       "title": "The same engine runs across three gauge families",
@@ -957,9 +1034,56 @@
       "status": "partial",
       "evidence": [
         "conventions",
-        "discussion"
+        "discussion",
+        "su3_su4_full_jet_scalar_axes",
+        "su3_su4_full_jet_colour_identity_characters",
+        "su3_su4_full_jet_through_16",
+        "unitary_one_direction_current_algebra",
+        "unitary_full_jet_level17",
+        "unitary_classical_taylor_degree_eight",
+        "unitary_complete_level18_cartan",
+        "unitary_level19_20_dressed_survivors",
+        "unitary_taylor_summands_and_level19",
+        "unitary_maximal_length",
+        "unitary_permanent_taylor_hooks",
+        "unitary_complete_level20",
+        "su3_degree_ten_level21",
+        "su3_degree_eleven_level22",
+        "su3_level22_product_translation_quotients",
+        "su4_level22_degree_ten_balanced_eleven",
+        "su3_level23_dressings_and_taylor_minors",
+        "su3_degree_eleven_cartan_transport",
+        "unitary_full_window_hooks_and_su4_level22_quotients",
+        "nine_slot_ward_and_narrow_unitary_targets",
+        "su3_complete_level23_rotation_characters",
+        "su3_level24_primitive_rectangle",
+        "su3_complete_degree_eleven_and_third_order_window",
+        "su3_wide_degree_twelve_survival_bounds",
+        "su3_one_dot_product_diagrams",
+        "su3_level25_five_seven_dressings",
+        "su3_complete_level25_cohomology",
+        "su3_complete_level25_dressing_quotient",
+        "su3_level26_translation_images",
+        "unitary_translation_product_ward",
+        "su3_seven_letter_exterior_translations",
+        "su4_level23_four_rotations",
+        "su4_complete_level23_and_one_dot_products",
+        "su4_complete_level23_dressing_quotient",
+        "unitary_twelve_slot_reverse_ward",
+        "unitary_level26_and_window_product_quotients",
+        "unitary_complete_mixed_product_degrees",
+        "unitary_stable_colour_and_products",
+        "unitary_evaluated_product_faces",
+        "unitary_joint_fortuitous_quotients",
+        "unitary_six_higher_degree_rotations",
+        "unitary_eleven_additional_rotations",
+        "unitary_higher_product_quotients",
+        "su4_high_spin_120_charges",
+        "su4_level24_complete_products",
+        "su3_two_degree_fourteen_product_ranks",
+        "su3_second_reverse_ward_and_narrow_survival"
       ],
-      "next_action": "Import the per-level data and enumerate precisely which class, product and rational certificates remain absent.",
+      "next_action": "Resolve the remaining three-colour level-27 and four-colour level-25 charges with their product and translation ranks.",
       "id": "L-B06",
       "track": "C",
       "points": 1,
@@ -971,17 +1095,50 @@
         "F-A05"
       ],
       "receipts": [],
-      "assessment": "The root table reports these extensive frontiers and explicit classes. A uniform machine-checkable fortuity/generator census at this standard is not present."
+      "assessment": "Exact classical and final dimensions are known on 6014 of 7364 three-colour charges and 4403 of 5543 four-colour charges, including each unit. Every classified positive charge has stable, proper-product and translation ranks. The latest 75 three-colour blocks are exhausted by 63168 stable-product dimensions. The separately pinned second reverse Ward calculation also settles the two narrow degree-twelve incoming channels, retaining all 64 components; its earlier seven-dimensional improvement is not added twice to later census totals."
     },
     {
       "title": "Unseeded discovery completes two gauge-family level scans",
       "scope": "Every character-nonzero derivative-free level-30 block for Sp3 and G2.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
         "g2_column",
-        "fortuity"
+        "fortuity",
+        "bmn_level30_two_flavours_20261205",
+        "bmn_level30_scalar_and_high_spin",
+        "bmn_level30_spin_seven",
+        "bmn_level30_three_flavour_columns",
+        "exceptional_cartan_module",
+        "exceptional_spin_six",
+        "level30_direct_highest",
+        "level30_singlet_multiplication",
+        "level30_first_spin",
+        "exceptional_first_spin_restriction",
+        "level30_spin_six_both_families",
+        "level30_spin_five_native_products",
+        "level30_adjacent_native_ranks",
+        "level30_quadratic_trace_and_complete_columns",
+        "level30_three_complete_columns_and_restriction",
+        "level30_complete_g2_restriction",
+        "sp3_level30_first_spin_image",
+        "level30_cartan_plane_specialization",
+        "sp3_level30_four_boundary_blocks",
+        "sp3_level30_spin_five_cartan_character",
+        "sp3_level30_complete_cartan_product_index",
+        "sp3_level30_complete_flavour_singlet",
+        "level30_native_specialization_spins_one_seven",
+        "sp3_level30_spin_two_663",
+        "sp3_level30_quadratic_scalar_images",
+        "sp3_polarized_scalar_ideal_and_663",
+        "sp3_complete_843_and_753_fifth",
+        "sp3_complete_744",
+        "sp3_spin2_753",
+        "sp3_complete_spin_five",
+        "sp3_level30_complete_spin_two",
+        "bmn_level30_654_permanent",
+        "complete_bmn_level30_sp3_g2"
       ],
-      "next_action": "Enumerate the unresolved character-nonzero blocks before launching the complete solver.",
+      "next_action": "Retain the group-and-level character generators, complete rank certificates, explicit products and independent replays.",
       "id": "L-B07",
       "track": "C",
       "points": 1,
@@ -994,18 +1151,29 @@
         "F-C03",
         "L-C08"
       ],
-      "receipts": [],
-      "assessment": "41 product sectors per group and the complete G2 column are useful inputs; they do not exhaust the level."
+      "receipts": [
+        {
+          "commit": "0872887c084d54c90a8d8cc6b5fc73decd67c2e8",
+          "path": "algorithms/bmn_level_census_20261205/data/complete-Sp3.json",
+          "command": "From algorithms/bmn_level_census_20261205 run complete_level.py --repository <native-checkout> --group Sp3 --verify data/complete-Sp3.json and the corresponding G2 command. The final symplectic column in THREE_FLAVOURS.md gives the literal boundary and factorwise replays at native revision c778cd7c3ceb72ad8082d791b2aee5f0df082164.",
+          "exit_code": 0,
+          "independent_review": "Literal variation reproduces all 1,351,795,905 coordinates of the last boundary. Independent left and right solves give product rank 99 and joint determinant 74 modulo 251. An independent factorwise calculation gives Cartan rank 97 and reproduces both integral kernel relations. The unsigned seven-letter character, archived parity characters, ordinary flavour multiplicities and full colour restrictions agree in both groups."
+        }
+      ],
+      "assessment": "Starting from the two groups, the seven native letters and level 30, the unsigned character enumerates 171 symplectic and 170 exceptional nonempty blocks. Exact boundary bounds and proper-product witnesses resolve them all, including the two final spin multiplicities 99 and zero at symplectic weight (7,5,3). Both quotients vanish block by block.",
+      "integration_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/ledger/review.md"
     },
     {
       "title": "Autonomous discovery finds a new independent generator family",
       "scope": "A prospectively frozen region outside the known generator list, with gauge rank at least three.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "fortuity",
-        "discussion"
+        "discussion",
+        "su4_registered_pure_dotted_primitive",
+        "nine_letter_four_colour_survival"
       ],
-      "next_action": "Choose the first unresolved block in the frozen discovery manifest and record the algorithm input before inspecting candidates.",
+      "next_action": "The nine-letter rank classification and the formal survival of the entire multiplet are pinned. Use a fresh prospective registration for the next discovery.",
       "id": "L-B08",
       "track": "C",
       "points": 1,
@@ -1016,18 +1184,32 @@
         "F-A02",
         "L-C08"
       ],
-      "receipts": [],
-      "assessment": "Known-control regeneration and a nonzero coefficient on a chosen ansatz do not meet this gate."
+      "receipts": [
+        {
+          "commit": "e25999b7d64585d48696d4710bf41a9425d5aa71",
+          "path": "algorithms/su_full_jet_census_20261206/README.md",
+          "command": "Run the five --verify commands under Preregistered four-colour discovery at dotted charge (6,6), including pure_dotted_cycle.py, review_pure_dotted_cycle.py and pure_dotted_family.py, with native revision c778cd7c3ceb72ad8082d791b2aee5f0df082164 and the two frozen inventories. All five byte comparisons passed.",
+          "exit_code": 0,
+          "independent_review": "Independent labelled matrix-unit contractions annihilate all 8016 nonzero formal terms of the derivative on rationally complete frames of dimension 4542. Direct exterior multiplication verifies all 24 nonzero Cartan coefficients. Native splitting reproduces the stable calculation on 64203 cyclic words. The inventory comparison retains all 20 mechanically generated matching slots."
+        }
+      ],
+      "assessment": "The candidate-free four-colour search at b9ff301 covered 87 charges and selected (6,6). Its 11758-term negative-parity trace is closed, nonexact, absent at stable rank and independent of all proper products, translations and the frozen public generator families. The colour algebra has rank three.",
+      "integration_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/ledger/review.md"
     },
     {
       "title": "A new family has an exact rank/charge classification",
       "scope": "One family beyond the fixed omega grading, extending over unbounded rank or unbounded charge.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "rank_window",
-        "f1_tower"
+        "f1_tower",
+        "seven_letter_rectangle_colour_classification",
+        "su4_registered_pure_dotted_primitive",
+        "nine_letter_rectangle_all_colours",
+        "nine_letter_four_colour_survival",
+        "su4_rectangle_all_lengths"
       ],
-      "next_action": "Derive a relation-space recursion or representation-theoretic construction from a certified new family.",
+      "next_action": "Retain the three predictions registered at 9cba454 and the exceptional four-colour primitive. Test any further diagram under a separate registration.",
       "id": "L-B09",
       "track": "C",
       "points": 1,
@@ -1038,8 +1220,17 @@
         "F-C03",
         "L-B08"
       ],
-      "receipts": [],
-      "assessment": "The fixed omega rank theorem is established; a general generator classification is not."
+      "receipts": [
+        {
+          "commit": "41f84cb97974c26c0c6fbeeefb50176c8fdee944",
+          "path": "algorithms/su_full_jet_census_20261206/README.md",
+          "command": "From algorithms/su_full_jet_census_20261206 run the three --verify commands under The nine-letter rectangle at every colour. Both rank specializations use native production c778cd7c3ceb72ad8082d791b2aee5f0df082164. The classification reuses the rational primitive pinned at e25999b7d64585d48696d4710bf41a9425d5aa71.",
+          "exit_code": 0,
+          "independent_review": "Independently split the integral highest-weight traces and evaluate their images by signed, polarized matrix-unit contractions at 1000033. All ten ranks agree with direct trace coefficients at 1000003. The independent character agrees at all six colour choices, including stable rank. The earlier rational Cartan certificate supplies the missing four-colour lower bound."
+        }
+      ],
+      "assessment": "The nine-letter (6,6) rectangle occurs only at four colours, with multiplicity 720-470-249=1, detected modulo boundaries, stable classes, products and translations. Both adjacent ranks saturate the negative middle dimension at three colours and all three held-out colours. Two colours have inner conjugation. Restriction proves stability from seven colours.",
+      "integration_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/ledger/review.md"
     },
     {
       "title": "The full census meets both 99-percent discovery thresholds",
@@ -1047,9 +1238,16 @@
       "status": "open",
       "evidence": [
         "conventions",
-        "discussion"
+        "discussion",
+        "unitary_stable_colour_and_products",
+        "unitary_evaluated_product_faces",
+        "unitary_joint_fortuitous_quotients",
+        "unitary_higher_product_quotients",
+        "su4_high_spin_120_charges",
+        "su4_level24_complete_products",
+        "su3_two_degree_fourteen_product_ranks"
       ],
-      "next_action": "Generate the immutable coverage manifest; compute denominators only from certified dimensions.",
+      "next_action": "Complete the unresolved finite charge/length/parity dimensions and classify their stable and proper-product ranks before forming the two coverage fractions.",
       "id": "L-B10",
       "track": "C",
       "points": 1,
@@ -1062,7 +1260,7 @@
         "L-B07"
       ],
       "receipts": [],
-      "assessment": "No complete manifest or two-denominator coverage measurement exists yet."
+      "assessment": "The classified positive charges include 5990 nonzero three-colour blocks of total dimension 4171674 and 4381 nonzero four-colour blocks of total dimension 3912044. The full-window nonzero-block and dimension denominators remain open."
     },
     {
       "title": "A physical sector with its complete leading inner product",
@@ -1275,12 +1473,13 @@
     {
       "title": "S-duality makes successful new operator-level predictions",
       "scope": "The SO7/Sp3 pair first, with a prospective common full-charge window.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "conventions",
-        "discussion"
+        "discussion",
+        "so7_sp3_protected_scalar_pairings"
       ],
-      "next_action": "Freeze three new sectors and derive their duality predictions before either direct calculation.",
+      "next_action": "Complete the perturbative census required by L-D10 before crediting this gate.",
       "id": "L-F06",
       "track": "D",
       "points": 1,
@@ -1293,17 +1492,18 @@
         "L-D10"
       ],
       "receipts": [],
-      "assessment": "Finite-window second-page dimension agreement is already reported; the stronger operator/correlator predictions are open."
+      "assessment": "The protected operator dictionary, complete single-scalar survivor dimensions through degree eight, and three prospectively fixed off-diagonal physical pairings are checked in both SO7 and Sp3. The scored prerequisite L-D10 remains partial."
     },
     {
       "title": "A giant-graviton description reproduces a fortuitous result",
       "scope": "One explicitly selected non-Abelian fortuitous family or complete finite charge block.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "fortuity_paper",
-        "discussion"
+        "discussion",
+        "so6_wrapped_d3_pfaffian_pairings"
       ],
-      "next_action": "Choose one completely certified family and formulate a finite-rank brane quantization problem with testable outputs.",
+      "next_action": "Extend the correspondence to a finite block with an unprotected worldvolume excitation.",
       "id": "L-F07",
       "track": "D",
       "points": 1,
@@ -1315,8 +1515,17 @@
         "L-B08",
         "L-D06"
       ],
-      "receipts": [],
-      "assessment": "No such matched giant-graviton calculation is present in the audited record."
+      "receipts": [
+        {
+          "commit": "502c34e56e8fe3408307414a3ff2b1c27ffa4b93",
+          "path": "algorithms/so6_wrapped_giant/README.md",
+          "command": "python -B algorithms/so6_wrapped_giant/verify.py --production /path/to/c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+          "exit_code": 0,
+          "independent_review": "A separate native calculation expanded the five Pfaffian trace products on all 15 independent skew entries. It reproduced all 15 symmetric Wick coefficients, detected one rational relation on all 104625 monomials and found rank four on six Cartan jet specializations. Replaying the committed files passed. Changing the off-diagonal pairing by one was rejected."
+        }
+      ],
+      "assessment": "The finite-flux orientifold oscillator reproduces the full four-dimensional SO(6) degree-eleven scalar block, all 15 leading two-point coefficients and the single finite-rank trace relation. The four polarized double-translation descendants have independent Cartan restrictions and survive the admissible first-order channels. The oscillator predictions were frozen locally before the independent native computation.",
+      "integration_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/giant/README.md"
     },
     {
       "title": "One physical mechanism explains and predicts the observed patterns",
@@ -1448,10 +1657,20 @@
       "title": "First positive undeformed-N4 d2 certificate in the stated complex",
       "scope": "One new nonzero d2 in the same relative holomorphic complex and conventions used by the repository.",
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        "unitary_full_jet_quantum_through16",
+        "unitary_full_jet_level17",
+        "unitary_complete_level18_cartan",
+        "unitary_cartan_taylor_degree_eight",
+        "unitary_taylor_summands_and_level19",
+        "su3_degree_eleven_level22",
+        "su3_narrow_second_sources",
+        "su3_complete_degree_eleven_and_third_order_window",
+        "su3_second_reverse_ward_and_narrow_survival"
+      ],
       "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Choose a complete d1-surviving source/target channel and decide its full d2 quotient.",
+      "assessment": "Every three-colour second differential through physical level 28 vanishes. At levels 29 and 30 the charge and Cartan tests leave 72 and 84 ordinary degree-fourteen to degree-twelve pairs before the additional symmetry restrictions. A positive second differential remains open.",
+      "next_action": "Test an admissible higher-level or different-family channel whose target has a nonzero Cartan kernel and compute the full first-page quotient.",
       "id": "F-E05",
       "track": "E",
       "points": 2,
@@ -1469,10 +1688,15 @@
       "title": "First positive undeformed-N4 d4 certificate in the stated complex",
       "scope": "One new nonzero d4 in the same relative holomorphic complex and conventions used by the repository.",
       "status": "open",
-      "evidence": [],
+      "evidence": [
+        "unitary_fourth_through27",
+        "unitary_bmn_complete_sources",
+        "unitary_complete_level20",
+        "su3_degree_ten_level21"
+      ],
       "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Choose a complete source/target channel surviving d1,d2,d3 and decide its full d4 quotient.",
+      "assessment": "All 31 admissible SU3 fourth-order charge maps through level 30 vanish. All SU4 fourth-order maps through level 28 also vanish. The positive undeformed-N4 fourth differential remains open.",
+      "next_action": "Search beyond the two excluded unitary windows or use a different gauge family, with both endpoints and every lower correction accounted for.",
       "id": "F-E06",
       "track": "E",
       "points": 3,
@@ -1489,12 +1713,22 @@
     {
       "title": "The F4 seventh-power second differential is decided",
       "scope": "All admissible second-page sources of the level-42 seventh-power target.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "f4_withdrawal",
-        "discussion"
+        "discussion",
+        "f4_seventh_scalar_equations_20261205",
+        "f4_seventh_cubic_quartic_ward",
+        "f4_seventh_marked_scalar_singlet",
+        "f4_marked_adjoint_second_pairing",
+        "f4_fifth_ward_and_marked_total_derivatives",
+        "f4_seventh_nested_scalar_derivatives",
+        "f4_sixth_cartan_power_mixed_ward",
+        "f4_sextic_scalar_casimir_75",
+        "f4_three_mixed_dotted_spin_kernels",
+        "f4_three_symmetric26_mixed_blocks_20261207"
       ],
-      "next_action": "Generate the exact second-source inventory before testing further special ansatzes.",
+      "next_action": "Solve the remaining mixed-ghost blocks and test the prescribed scalar-bracket functional on the intersection with the remaining marked-scalar image.",
       "id": "L-D04",
       "track": "E",
       "points": 1,
@@ -1506,7 +1740,7 @@
         "F-A03"
       ],
       "receipts": [],
-      "assessment": "First-page survival is established by the 68-coefficient Ward certificate; the second page remains open."
+      "assessment": "The sextic scalar blocks have exact mixed ranks 25 of 27 and 64 of 65. Dotted spin removes one more fifth Cartan-power coefficient. At most 3397 homogeneous coefficients remain. The two marked-row bounds are 9839 and 14904. The complete inhomogeneous marked-scalar intersection and the second differential are open. An independent December 7 implementation also checks the three ranks 13,23,23 already included in this bound; it earns no extra rank subtraction or point."
     },
     {
       "title": "The three high-order orthogonal targets reach their final page",
@@ -1543,13 +1777,16 @@
     {
       "title": "The higher-page engine has no hard-coded order ceiling",
       "scope": "Every order permitted by the finite charge/length bounds of a supplied target.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "coupled_solver",
         "orthogonal_d3",
-        "discussion"
+        "discussion",
+        "su6_fifth_native_20261205",
+        "su_native_displaced_fans_20261205",
+        "su3_complete_fifth_jet_fibre_20261205"
       ],
-      "next_action": "Implement source-order bounds and an order-independent equation assembler before adding a special fifth-order source.",
+      "next_action": "Apply the charge-bounded construction to an unresolved incoming differential.",
       "id": "L-D06",
       "track": "E",
       "points": 1,
@@ -1561,8 +1798,25 @@
         "L-C03",
         "L-C05"
       ],
-      "receipts": [],
-      "assessment": "Local higher-order constructions and a second-correction solver exist; the general complete engine is absent."
+      "receipts": [
+        {
+          "commit": "bb3ac76a76bfc36c66e8b5c25fe1131e17b01fcf",
+          "path": "algorithms/pure_jet_orders_20261205/data/pure-terminal/order-5-review.json",
+          "command": "Execute sparse_fibre.py, review_terminal_words.py and source_pages.py with n=5 as in TERMINAL_JETS.md; run review_recursion.py on both candidate-free archives.",
+          "exit_code": 0,
+          "independent_review": "Fresh production of all 42 archive members gave byte-identical inputs and actions. Independent ordered contractions reproduce 2024838 nonzero coefficients. The exact parent packet and all 39 affine prefixes agree."
+        },
+        {
+          "commit": "70d3bcf9f60e05b2aeba2776a5f4a2133cc50b45",
+          "path": "algorithms/pure_jet_orders_20261205/data/orthogonal/fibres.json",
+          "command": "Run both orthogonal_relations.py methods, the native first-pair and third-order controls and replay_orthogonal.py as in ORDERS.md.",
+          "exit_code": 0,
+          "independent_review": "A separate first-order contraction gives -3. Both 29-by-257 third-order relation matrices agree and all 26 homogeneous changes preserve the coefficient 8640. The new affine fibre packet matches the pinned file."
+        }
+      ],
+      "assessment": "The recursive solver retains every homogeneous correction and uses the native charge cutoff. The positive first and third controls give -3 and 8640. At three colours the complete fifth-order system has 3936 inputs, rank 3906, 30 kernel directions and four permanent parent classes. Its bare Q5 is nonzero and its induced incoming rank is zero.",
+      "accepted_date": "2026-12-06",
+      "integration_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/ledger/review.md"
     },
     {
       "title": "The first incoming order is predicted uniformly for orthogonal powers",
@@ -1590,13 +1844,54 @@
     {
       "title": "Almost all perturbative lifts in the frozen region are decided",
       "scope": "The core region and every named frontier target in SCOPE.md.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "discussion",
         "f4_withdrawal",
-        "conventions"
+        "conventions",
+        "unitary_full_jet_quantum_through16",
+        "unitary_one_direction_current_algebra",
+        "unitary_full_jet_level17",
+        "unitary_complete_level18_cartan",
+        "unitary_cartan_taylor_degree_eight",
+        "unitary_level19_20_dressed_survivors",
+        "unitary_taylor_summands_and_level19",
+        "unitary_bmn_complete_sources",
+        "unitary_bmn_taylor_descendants",
+        "unitary_maximal_length",
+        "unitary_permanent_taylor_hooks",
+        "unitary_complete_level20",
+        "su3_degree_ten_level21",
+        "su3_degree_eleven_level22",
+        "bmn_level30_654_permanent",
+        "su4_level22_degree_ten_balanced_eleven",
+        "complete_bmn_level30_sp3_g2",
+        "su3_level23_dressings_and_taylor_minors",
+        "su3_degree_eleven_cartan_transport",
+        "unitary_full_window_hooks_and_su4_level22_quotients",
+        "nine_slot_ward_and_narrow_unitary_targets",
+        "su3_complete_level23_rotation_characters",
+        "su3_level24_primitive_rectangle",
+        "su4_rectangle_all_lengths",
+        "su3_narrow_second_sources",
+        "su3_complete_degree_eleven_and_third_order_window",
+        "su3_wide_degree_twelve_survival_bounds",
+        "su3_one_dot_product_diagrams",
+        "su4_level23_four_rotations",
+        "unitary_formal_rotation_indices",
+        "su4_complete_level23_and_one_dot_products",
+        "unitary_twelve_slot_reverse_ward",
+        "unitary_taylor_component_indices",
+        "unitary_level26_and_window_product_quotients",
+        "unitary_six_higher_degree_rotations",
+        "unitary_six_vanishing_second_differentials",
+        "unitary_eleven_additional_rotations",
+        "su4_high_spin_120_charges",
+        "su4_level24_complete_products",
+        "su3_two_degree_fourteen_product_ranks",
+        "su3_second_reverse_ward_and_narrow_survival"
       ],
-      "next_action": "Generate the per-block order bounds and a work queue from the certified classical census.",
+      "next_action": "Compute the residual ranks on the determinant-partner multiplicity spaces and the possible second-order maps with their complete homogeneous corrections.",
       "id": "L-D10",
       "track": "E",
       "points": 1,
@@ -1611,7 +1906,7 @@
         "L-D06"
       ],
       "receipts": [],
-      "assessment": "Neither complete denominators nor this coverage are available. No valid positive undeformed-N4 second differential or order-four-and-higher example was located."
+      "assessment": "Including the unit, the exact final dimensions total 4171675 on 6014 of 7364 three-colour charges and 3912045 on 4403 of 5543 four-colour charges. The 75 latest three-colour charges are permanent. The other full-window blocks and the named targets remain open. The separately pinned second reverse Ward calculation also settles the two narrow degree-twelve incoming channels, retaining all 64 components; its earlier seven-dimensional improvement is not added twice to later census totals."
     },
     {
       "title": "Known protected sectors are rigorously removed from the instanton search",
@@ -1788,13 +2083,15 @@
     {
       "title": "A permitted physical chaos diagnostic is defined",
       "scope": "A complete genuine non-Abelian one-sixteenth-BPS state block at fixed charges.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
+        "physical_diagnostic_20261204",
+        "physical_diagnostic_review_20261204",
         "chaos_paper",
         "fortuity",
         "physical_konishi_probe_20261208"
       ],
-      "next_action": "Identify the complete interacting physical survivors and their mixing on the conserved charge line, then evaluate the fixed normalized correlator on that actual block; retain every allowed partner.",
+      "next_action": "Calibrate the frozen statistical and numerical controls under L-G02, then construct the complete exact physical target blocks before any spectrum claim.",
       "id": "L-G01",
       "track": "G",
       "points": 1,
@@ -1807,6 +2104,27 @@
       ],
       "receipts": [
         {
+          "command": "python -B algorithms/physical_diagnostic_20261204/check_half_bps.py --out NEW_REPLAY.json",
+          "path": "algorithms/physical_diagnostic_20261204/half-bps-control.json",
+          "commit": "1da5e01ef388ce83d764e129f1f2ace0d72a8568",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/physical_diagnostic_20261204/check_radial_algebra.py --out NEW_REPLAY.json",
+          "path": "algorithms/physical_diagnostic_20261204/radial-algebra-control.json",
+          "commit": "1da5e01ef388ce83d764e129f1f2ace0d72a8568",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/physical_diagnostic_20261204/check_flavour.py --out NEW_REPLAY.json",
+          "path": "algorithms/physical_diagnostic_20261204/flavour-control.json",
+          "commit": "1da5e01ef388ce83d764e129f1f2ace0d72a8568",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
           "command": "python -B algorithms/chaos_observable_20261208/verify_probe.py; python -B algorithms/chaos_observable_20261208/index_independent.py",
           "commit": "7b0c12cf2cb885e9a8868c970e6e58b5885ae561",
           "path": "algorithms/chaos_observable_20261208/independent-probe.json",
@@ -1815,17 +2133,21 @@
           "scope": "Complete leading correlator and exact index only; interacting survivors remain unresolved."
         }
       ],
-      "assessment": "The complete leading physical Konishi correlator now supplies all 529 multiplicity and 4761 flavour entries, an exact degree-21 irreducibility certificate and full basis/mixing covariance on the supplied one-loop harmonic block. The complete conserved-charge-line index is 3, not a saturation certificate for all 23 states. Full interacting-survivor identification remains unproved; no point or chaos claim."
+      "assessment": "The intrinsic physical product-amplitude endomorphism satisfies all unchanged definition conditions: exact separated Ward descent, full physical mixing, charge preservation, Hermiticity, fixed normalization, physical simplicity and prospectively registered hypotheses. Independent Wick and radial/tensor controls agree exactly. No exact target dimension or target spectrum is inferred from the69-state leading block. The separate December 8 Konishi calculation supplies the complete leading tensor on the supplied harmonic block; its interacting-survivor identification remains unresolved and earns no further point.",
+      "accepted_date": "2026-12-04",
+      "integration_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/chaos/independent_audit.md"
     },
     {
       "title": "The chaos-analysis pipeline passes matched controls",
       "scope": "Exactly specified structured and random reference models, plus a protected physical benchmark.",
-      "status": "open",
+      "status": "revoked",
       "evidence": [
+        "chaos_calibration_20261204",
+        "chaos_calibration_review_20261204",
         "chaos_paper",
         "conventions"
       ],
-      "next_action": "Freeze reference ensembles, test windows and numerical error bounds before analyzing the target dataset.",
+      "next_action": "Prospectively register and independently verify a sufficiently powered fixed-sample calibration using the unchanged false-positive limit 1/100 and power at least 9/10.",
       "id": "L-G02",
       "track": "G",
       "points": 1,
@@ -1835,8 +2157,27 @@
       "dependencies": [
         "L-G01"
       ],
-      "receipts": [],
-      "assessment": "Classical charge infrastructure exists, but no physical chaos calibration pipeline is public."
+      "receipts": [
+        {
+          "command": "python -B algorithms/chaos_calibration_20261204/run.py --registration-sha d3ebe5f92d9f894bef66c04be552cb4787c9cba7 --out NEW_CALIBRATION",
+          "path": "algorithms/chaos_calibration_20261204/results-complete.tar.gz",
+          "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+        },
+        {
+          "command": "python -B algorithms/chaos_calibration_20261204/exact_residual_audit.py NEW_CALIBRATION/RESULTS.json --out NEW_EXACT_AUDIT.json",
+          "path": "algorithms/chaos_calibration_20261204/exact-residual-audit.json",
+          "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+        }
+      ],
+      "assessment": "The archived numerical reconstruction passes, but its false-positive test uses 1/20 instead of the frozen scope requirement 1/100. At the declared one-sided significance 1/40, the observed one error in 128 trials fails: 40*227*99^127 > 100^128. Even zero errors would fail at this sample count. The prior one-point award is withdrawn; no criterion or weight is changed.",
+      "accepted_date": "2026-12-04",
+      "revoked_date": "2026-12-09",
+      "revocation_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/chaos/independent_audit.md",
+      "integration_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/chaos/independent_audit.md"
     },
     {
       "title": "Two physical probes are fully computed on usable survivor blocks",
@@ -1943,6 +2284,7 @@
     "F-C06",
     "L-D04",
     "L-C04",
+    "L-C05",
     "L-F04",
     "L-E03",
     "L-G01"

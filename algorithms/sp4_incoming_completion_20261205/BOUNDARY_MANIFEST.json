@@ -1,0 +1,115 @@
+{
+  "schema": "Sp4-boundary-rank116-publication-manifest-v1",
+  "date": "2026-12-05",
+  "scope": "New complete-image lower-bound116 and independent replay. No complete132-source-basis claim; separate combined195 result remains separately reviewed.",
+  "files": [
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/PLAN.json",
+      "bytes": 1217,
+      "sha256": "26c317b24f62e48aaf3aa6b982102f7c1329a7e5faa3f631ee801d6f374297c7"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/README.md",
+      "bytes": 5174,
+      "sha256": "e5dba230471e0123e1881d329a2bbdd57363668beaed7b7e1f35818ecbfaef9c"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/boundary-rank116.json",
+      "bytes": 324575,
+      "sha256": "ba5cc622105069d7a02c3bc80049251f64ad3cc40f5ae1d8b755d69f27993d43"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/complete_identity_bank.py",
+      "bytes": 6529,
+      "sha256": "718e5d6b2d81883c39755880cf7c3d4385ea4c81a86be91d545fcdfa4d48fbb1"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/exact_identity_action.py",
+      "bytes": 9202,
+      "sha256": "c7407d8ca24100c996c6304e74bb98a846183bf8b3bf98da2497811873224d40"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/BOUNDARY_REVIEW.md",
+      "bytes": 4166,
+      "sha256": "55eec6417e666d2808aef67c724a6573e77f42484666d4f4e5f9eb06468261a6"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/EXACT_SEQUENCE_AND_FATE.md",
+      "bytes": 5169,
+      "sha256": "34348ea3a3e1427decf8991853a3ca1808c6df787958e144d5192b477d41ce6f"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/boundary-rank116-review.json",
+      "bytes": 3313,
+      "sha256": "dacfd90c7a7bb30d53c5ce889e2d6f079f7d0798f6752df3bffc3d80038141fa"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/compare_integer_packets.py",
+      "bytes": 2065,
+      "sha256": "e9a7ba70e66c083fae31e3546a1b64ca287a85429776798b7d6c37604ad8bf06"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/integer-packet-comparison.json",
+      "bytes": 454,
+      "sha256": "991aa0ea8f5a28bd6dafd9e844ee6bb3d396bb43ac7c445fa24c309bee68a7a5"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/new-boundary-independent-exact.json.gz",
+      "bytes": 203558,
+      "sha256": "65d224a681c2046e17af60e8f69ef8c496ecbdc49373e311c72ac9a0b63f0c0b"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/verify_boundary_extension.py",
+      "bytes": 9025,
+      "sha256": "34e25f2bdbd03dae29c9a810a1171d033e766606d21127ad395da6879def3ec8"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/verify_exact_identity_action.py",
+      "bytes": 12697,
+      "sha256": "1cc3a77a573dfe67e6afcf48c4a730d922c190a2cbf6cafdf615b812daeb3cda"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/new-boundary-exact.json.gz",
+      "bytes": 167760,
+      "sha256": "1777dae51fa5d1baf3b6345375552052691727350378f031a518473dbb6b0c71"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/replay.json",
+      "bytes": 2708,
+      "sha256": "f65e73d3947a3370441a9d8b45f82769574c340d00d019faa8f07f969d664c9f"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/replay_boundary_extension.py",
+      "bytes": 4592,
+      "sha256": "0543b7b642509b71828190b26aaa17590bce3fb359461f50860eeeb186db0573"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/search-provenance.json",
+      "bytes": 1173,
+      "sha256": "59f0522c181220acd368da0364a3990be66aef23f60f260a07ef891e7f0ea499"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/search-receipt.json",
+      "bytes": 972,
+      "sha256": "006199c444c525ee43e056aba7f5ca2e3dde23445be619a19609d569252cfd31"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/source-search-checkpoint.json.gz",
+      "bytes": 273093,
+      "sha256": "a50eb95661ff0763f1872d3c5c8139b932cfd2437e297f569f984eae95587772"
+    },
+    {
+      "path": "algorithms/sp4_incoming_completion_20261205/source-search.log",
+      "bytes": 1378,
+      "sha256": "2644b52ebd61e30171bd8ad36816c27f0b3d85c7ce03008165f8574a05732671"
+    }
+  ],
+  "exact_result": {
+    "prime": 1000003,
+    "rank_lower_bound": 116,
+    "minor_determinant": 877617,
+    "fresh_source_terms": 9159,
+    "fresh_image_terms": 28582
+  },
+  "score_points": 0
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "g++",
+    "-O3",
+    "-std=c++17",
+    "-shared",
+    "-fPIC",
+    "algorithms/f4_tensor_independent_20261205/integer_reverse.cpp",
+    "-o",
+    "algorithms/f4_tensor_independent_20261205/runtime/integer_reverse.so"
+  ],
+  "exit_code": 0,
+  "stderr": "",
+  "CPU_seconds": 2.597302,
+  "wall_ns": 2601565887,
+  "peak_RSS_bytes": 115175424,
+  "source_sha256": "6d5704d3f177f14b8b33f45a29462c1db74b400ccc3f322af28aabba37172aef",
+  "binary_sha256": "b20a2fd7bb2588d74df433dfe035481cc01010e6e4a634c5e2485a00a7745e36"
+}

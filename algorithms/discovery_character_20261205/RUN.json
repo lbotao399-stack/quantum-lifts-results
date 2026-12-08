@@ -1,0 +1,94 @@
+{
+  "schema": "full-jet-relation-screen-run-v1",
+  "date": "2026-12-05",
+  "prospective_registration_commit": "870f8732575e78fe784ef5305b9d5f09be59b1c0",
+  "construction_command": "python -B algorithms/discovery_character_20261205/screen.py --registered-window --out algorithms/discovery_character_20261205/screen.json",
+  "construction_exit_code": 0,
+  "independent_command": "python -B algorithms/discovery_character_20261205/independent_check.py --out algorithms/discovery_character_20261205/independent_check.json",
+  "independent_exit_code": 0,
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "construction_wall_ns": 24723275015,
+  "construction_processor_ns": 24698459591,
+  "construction_peak_rss_kib": 76772,
+  "independent_wall_ns": 30212377306,
+  "independent_processor_ns": 30210630685,
+  "independent_peak_rss_kib": 81476,
+  "blocks": 344,
+  "exact_no_fortuity": 234,
+  "nonempty_exact_no_fortuity": 126,
+  "empty_finite_source": 108,
+  "unresolved": 110,
+  "known_native_dimension_controls": [
+    {
+      "rank": 3,
+      "weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ],
+      "lengths": [
+        8,
+        9,
+        10
+      ],
+      "stable_dimensions": [
+        2624,
+        2870,
+        1455
+      ],
+      "finite_dimensions": [
+        2559,
+        2689,
+        1281
+      ],
+      "relations": [
+        65,
+        181,
+        174
+      ]
+    },
+    {
+      "rank": 4,
+      "weight": [
+        3,
+        3,
+        7,
+        0,
+        0
+      ],
+      "lengths": [
+        10,
+        11,
+        12
+      ],
+      "stable_dimensions": [
+        11419,
+        11627,
+        5699
+      ],
+      "finite_dimensions": [
+        11352,
+        11439,
+        5516
+      ],
+      "relations": [
+        67,
+        188,
+        183
+      ]
+    }
+  ],
+  "scope": "Standalone exact screen and independent complete-window replay; neither a whole discovery timing campaign nor a positive new cohomology certificate.",
+  "outputs_sha256": {
+    "screen.json": "89f1a1e7d2a5badc8178b32025ca80510607ba3f2a559abb7070596dcc84ca55",
+    "independent_check.json": "e647a4439ef12e092553d7abd9771288fb7be04d225399e66c48c71756f8c1de",
+    "execution.log": "413c1788429e6cc8ff43ee6f4140370e2fbdea3944751b7cbb147f42b4ce9a2b",
+    "independent_execution.log": "a3c5f8fd25c93eba72a8893194e908423afdcdf20d3bfa7cbadc44865bc85167"
+  },
+  "sum_of_stage_wall_ns": 54935652321,
+  "sum_of_stage_processor_ns": 54909090276,
+  "timing_qualification": "Sum of observed process stages, not an enclosing end-to-end orchestration timer."
+}

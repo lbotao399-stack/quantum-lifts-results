@@ -1,0 +1,97 @@
+{
+  "schema": "sp4-incoming-frozen-inputs-lossless-archive-v1",
+  "date": "2026-12-04",
+  "archive": "incoming-frozen-inputs.tar.gz",
+  "bytes": 12692463,
+  "sha256": "94aabf0a4588a985b18337d83b31b3232e88f9c973de85d1cbaab0746077bc1d",
+  "members": [
+    {
+      "path": "pfaffian-identities-Y12-checkpoint.pkl.gz",
+      "bytes": 12373712,
+      "sha256": "15c8f130b78ee51f22fa608d23eac029c929581b71cfe93a266de781c3630804"
+    },
+    {
+      "path": "packed-rank-Y11.json",
+      "bytes": 326767,
+      "sha256": "b4ff02103ade2e424bb71b79c54ba9c86f992d53fd9ec710c008e59cff7dd3e4"
+    },
+    {
+      "path": "packed-rank-Y12.json",
+      "bytes": 517415,
+      "sha256": "8bbbe2dc832232d91d70b25b8ea4fa23baa274111ffcfa834d913465aab05c79"
+    },
+    {
+      "path": "independent-packed-Y11.json",
+      "bytes": 14920,
+      "sha256": "00d38581cf40856f47b73911bade843cb4bd211271b319dbd333342daf975ffe"
+    },
+    {
+      "path": "packed-controls.json",
+      "bytes": 2807,
+      "sha256": "1e8c2dac4e0ca4d9c4c10f0214fdec96ba1ae06a2c275f52b19a33b4f51bd690"
+    },
+    {
+      "path": "packed-rank-Y11-first.log",
+      "bytes": 1766,
+      "sha256": "a86e98f779ec90f57ccdedeb0f2f66f3cb12fb99134736eb9488c22979f5709c"
+    },
+    {
+      "path": "packed-rank-Y12-first.log",
+      "bytes": 2834,
+      "sha256": "ca7b75a2595b0106a52013fadb97d8927bda8160573141a60a57df43156c3b6e"
+    },
+    {
+      "path": "independent-packed-Y11.log",
+      "bytes": 1627,
+      "sha256": "58fc8b3b8bdb9ade75e1a9f1784ceb95592d5e8c5c3f2d5051c3b9f74a518b4a"
+    },
+    {
+      "path": "independent-packed-Y11-initial-guard.log",
+      "bytes": 486,
+      "sha256": "06d1d44923364cbb8997170e4a0e1535ad4d841719e317d9df3b849f6a160ca4"
+    },
+    {
+      "path": "packed-controls-before-provenance-hardening.json",
+      "bytes": 2807,
+      "sha256": "2dd0eb60a900482bc5ab16cd043c1f85be5bb6381ecaa6c793fc16ab1ae6667f"
+    },
+    {
+      "path": "packed-controls-before-provenance-hardening.log",
+      "bytes": 106,
+      "sha256": "7eab901dd36f2faa7ec43d2a690d2a03412d5ff2ac21a2deca0b706a8fedea7f"
+    }
+  ],
+  "scope": "Exact prior checkpoints, all selected native recipes, failed-search goal flags and independent115-rank replay. The archived literalY12 bank is solely a public candidate-generation input; its coefficients are not assumed to certify any rank. All decisive selected identities are independently reconstructed.",
+  "no_score_increment": true,
+  "published_storage": "Four ordered lossless binary parts; concatenate in numeric filename order to recover the original archive.",
+  "parts": [
+    {
+      "path": "incoming-frozen-inputs.tar.gz.part01",
+      "bytes": 4000000,
+      "sha256": "a8a591a4a3e12b82eb5bf320936f9974bfbfa15c7cfd8f066bf09b4355470ff4",
+      "git_blob": "97939f42f5a0733cb71146929dce91cd688b0627"
+    },
+    {
+      "path": "incoming-frozen-inputs.tar.gz.part02",
+      "bytes": 4000000,
+      "sha256": "f894bb6984b24fe5c1d109b31bae34b3d366f1f93eaf1ea5638d2f147f0a5114",
+      "git_blob": "ff42934a04dbdcf19782e34bf953981cf42d976a"
+    },
+    {
+      "path": "incoming-frozen-inputs.tar.gz.part03",
+      "bytes": 4000000,
+      "sha256": "864eb22f7fc41094a2b3e5fd54f75b80d14e6c30fcaa8a9d799c21049d5c3a74",
+      "git_blob": "7a37f685caefbc62b91f61831493578740a65b4e"
+    },
+    {
+      "path": "incoming-frozen-inputs.tar.gz.part04",
+      "bytes": 692463,
+      "sha256": "eab93c61f14a1484496d855c6fc0642f528d8c7407cc085d82a328fc3f51e081",
+      "git_blob": "0f7e6cf64494f2560f1bb87cae39e8cae06a6123"
+    }
+  ],
+  "transport_attempt": {
+    "full_blob_publication": "Did not pass returned Git blob checksum verification; no branch ref changed for that attempt.",
+    "recovery": "Each smaller part is independently checked against its local Git blob hash; reconstructed archive matches its SHA256."
+  }
+}

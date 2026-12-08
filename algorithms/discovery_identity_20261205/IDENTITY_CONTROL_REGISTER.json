@@ -1,0 +1,67 @@
+{
+  "schema": "prospective-native-identity-engine-controls-v1",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "purpose": "Validate a generic direct Pfaffian identity constructor against two existing fully published Sp3 results. These are disclosed regression controls, not new discoveries or score claims.",
+  "prior_result_source": "algorithms/discovery_mixed_20261205/README.md and PANEL.json at b53ba0259fe795481ed40c8c46ebc3ec53b5b7df",
+  "native_weight_order": ["n_plus", "n_minus", "theta_1", "theta_2", "theta_3"],
+  "complete_scope": "Every native divided-Taylor letter content, jet-order/theta-count skeleton and fermion degree at the stated exact weight and source length. All three bosonic highest-weight operators are imposed jointly. Q0 is applied to the coupled direct sum of complete highest identity spaces. No finite evaluation frame or complete formal cochain basis is generated.",
+  "controls": [
+    {
+      "name": "existing-sp3-small-source-identities",
+      "rank": 3,
+      "weight": [3, 2, 3, 1, 0],
+      "length": 8,
+      "known_formal_source_dimension": 1170,
+      "known_finite_source_dimension": 1150,
+      "known_complete_highest_identity_dimension": 20,
+      "known_Q0_identity_image_rank": 15,
+      "known_formal_outgoing_dimension": 272,
+      "known_finite_outgoing_dimension": 257,
+      "known_complete_outgoing_identity_dimension": 15,
+      "known_fortuitous_dimension": 0,
+      "runs": [
+        {"mode": "full-polynomial", "exact_highest_lift": true},
+        {"mode": "maximum-trace-projection", "exact_highest_lift": true}
+      ],
+      "wall_limit_seconds_per_run": 600
+    },
+    {
+      "name": "existing-sp3-large-source-identities",
+      "rank": 3,
+      "weight": [3, 3, 4, 1, 0],
+      "length": 10,
+      "known_formal_source_dimension": 6250,
+      "known_finite_source_dimension": 5520,
+      "known_complete_highest_identity_dimension": 730,
+      "known_Q0_identity_image_rank": 230,
+      "known_formal_outgoing_dimension": 1171,
+      "known_finite_outgoing_dimension": 941,
+      "known_complete_outgoing_identity_dimension": 230,
+      "known_fortuitous_dimension": 0,
+      "runs": [
+        {"mode": "full-polynomial", "exact_highest_lift": false}
+      ],
+      "wall_limit_seconds_per_run": 600,
+      "qualification": "This source is two letters above the minimal identity length. The generic port-recipe budget may fail to saturate; such a failure is retained as unknown and does not invalidate the successful smaller control. No performance improvement is assumed."
+    }
+  ],
+  "shared_parameters": {
+    "prime": 1000003,
+    "seed": 41611,
+    "extra_port_recipes_per_content": 1024,
+    "heavy_processes_at_once": 1,
+    "OMP_NUM_THREADS": 1,
+    "OPENBLAS_NUM_THREADS": 1
+  },
+  "acceptance": [
+    "Every raw generator has an exact Pfaffian recipe; the complete identity character must be saturated by a native-coordinate unit minor in each exact content.",
+    "The modular raising rank must equal the independently computed complete raw identity dimension minus the complete highest-weight identity dimension.",
+    "All selected highest combinations are fully expanded before Q0; all native fermion degrees remain coupled.",
+    "The small full and leading runs must both produce 20 complete highest identities, exact full highest checks, Q0 rank 15 and outgoing identity dimension 15.",
+    "If the large run completes, it must produce 730 complete highest identities, Q0 rank 230 and outgoing identity dimension 230.",
+    "Nonzero modular residues are not described as literal exact rational highest vectors. Positive upper bounds are unresolved and are never positive cohomology claims.",
+    "Preserve failed, partial or timed-out attempts and source hashes. Freeze and publish this registration before running these controls."
+  ],
+  "excluded": "No new rank-five task answers, no SU2/Sp1/SO3 scans, no private data or HIGHLY_INNOVATIVE material, and no score change from this regression packet."
+}

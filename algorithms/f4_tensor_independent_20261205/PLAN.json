@@ -1,0 +1,16 @@
+{
+  "schema": "f4-independent-forward-dual-development-v1",
+  "date": "2026-12-05",
+  "purpose": "Independently verify the scalar and directional derivative of the full literal four-cubic network, with bounded native integer arithmetic and no reverse-mode differentiation.",
+  "scope": "Disclosed correctness controls only; no new candidate search or score claim.",
+  "candidate_ids": [0, 17],
+  "native_point_seed": 2026120509,
+  "direction_seed": 2026120510,
+  "primes": [1009, 1013],
+  "initial_control_policy": "First run one candidate at one prime to measure feasibility, then retain remaining planned controls as not-run if the total budget is insufficient. Code, compiler and all inputs will be hashed before native evaluation.",
+  "resource_limits": {"cpu_seconds": 180, "address_space_bytes": 1073741824, "workers": 1},
+  "inputs": ["algorithms/f4_resume_20261204/native26.json.gz", "algorithms/f4_native_checkpoint_20261204/albert_bank/cubic.json", "algorithms/f4_native_checkpoint_20261204/albert_bank/candidates.json"],
+  "all_physical_normalizations_unchanged": true,
+  "full_coordinate_rank_claimed": false,
+  "score_points": 0
+}

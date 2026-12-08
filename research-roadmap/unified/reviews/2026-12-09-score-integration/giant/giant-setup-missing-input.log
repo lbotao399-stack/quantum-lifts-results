@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/6c128887cbfa/quantum-lifts-integration-20261209/algorithms/so6_wrapped_giant/verify.py", line 35, in <module>
+    print(json.dumps(verify(args.production.resolve(),Path(__file__).resolve().parent),sort_keys=True))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/6c128887cbfa/quantum-lifts-integration-20261209/algorithms/so6_wrapped_giant/verify.py", line 18, in verify
+    native = json.loads(json.dumps(calculate(production)))
+                                   ^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/6c128887cbfa/quantum-lifts-integration-20261209/algorithms/so6_wrapped_giant/native.py", line 121, in calculate
+    matchings,pins = native_inputs(production)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/6c128887cbfa/quantum-lifts-integration-20261209/algorithms/so6_wrapped_giant/native.py", line 50, in native_inputs
+    if any(sha256(p.read_bytes()).hexdigest()!=h for p,h in files.items()):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/6c128887cbfa/quantum-lifts-integration-20261209/algorithms/so6_wrapped_giant/native.py", line 50, in <genexpr>
+    if any(sha256(p.read_bytes()).hexdigest()!=h for p,h in files.items()):
+                  ^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1019, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/6c128887cbfa/quantum-lifts-integration-20261209/algorithms/discovery_identity_20261205/pfaffian.py'

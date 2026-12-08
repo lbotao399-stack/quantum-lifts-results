@@ -1,0 +1,25 @@
+{
+  "controls": [
+    {
+      "all_input_files_unchanged": true,
+      "expected_error": "checkpoint payload failed its integrity checksum",
+      "input_file_count": 25,
+      "kind": "receipt_checksum",
+      "rejected": true,
+      "return_code": 1
+    },
+    {
+      "all_input_files_unchanged": true,
+      "expected_error": "saved native block failed its integrity checksum",
+      "input_file_count": 25,
+      "kind": "binary_block_checksum",
+      "rejected": true,
+      "return_code": 1
+    }
+  ],
+  "original_receipt_sha256": "8bc6e56791d7d655347d5faeb4c91ed4dbdbccab03996afc11dffa24d002ecde",
+  "passed": true,
+  "points_claimed": 0,
+  "schema": "f4-exterior-checkpoint-corruption-controls-v1",
+  "scientific_sha256": "6095c4050ceace7ee5cd7264c632948ffde7493b37da0981852bca245c1048a5"
+}

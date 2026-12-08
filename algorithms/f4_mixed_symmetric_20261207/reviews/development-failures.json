@@ -1,0 +1,28 @@
+{
+  "scope": "Independent reviewer development; no producer or scientific output changed",
+  "failures": [
+    {
+      "order": 1,
+      "packet": "degree2.json",
+      "exit_status": 1,
+      "error": "AttributeError: fmpq_mat has no attribute is_zero",
+      "stage": "Native quadratic-form validation, before seed or mixed-map computation",
+      "repair": "Compare the rational matrix directly with the zero matrix",
+      "original_output": "Retained in the tool transcript"
+    },
+    {
+      "order": 2,
+      "packet": "degree2.json",
+      "exit_status": 1,
+      "error": "ValueError: incompatible shapes for matrix multiplication",
+      "stage": "An empty constraint system on the one-dimensional crossed seed weight",
+      "repair": "Construct the zero-row matrix with its explicit one-column dimension",
+      "original_output": "reviews/development-empty-equation-matrix.log"
+    }
+  ],
+  "attribution": {
+    "kind": "internal AI review",
+    "agent_task": "score_audit"
+  },
+  "note": "These failures occurred during initial scratch development. The final portable checker has been rerun on the published deterministic compressed packets. No mathematical producer output was altered."
+}

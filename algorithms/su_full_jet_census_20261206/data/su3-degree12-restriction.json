@@ -1,0 +1,441 @@
+{
+  "colours": 3,
+  "degree": 12,
+  "cutoff": 30,
+  "upstream_git_blob": "b6ffb2269078652ac417d21e0f3d02c25784cfc4",
+  "theorem_sha256": "b107a66d00c105379771911fab6f8dea82a04398b2898ee5eadecebff4b08ecd",
+  "input_sha256": {
+    "su3-level20-parents-review.json": "b81a1b0999143f7bae05e10438454bb395499ee19d3e918091f2bf4e3b972d9c",
+    "su3-cochains.csv.gz": "d1d3f5641a155f8c17a1c3fce16036594217088689bbeafd24f009e8fa40cc37",
+    "su3-bmn-taylor.json": "114611c90629bf9c6718c33ae741897deb0065aea3e5363ecc93c418f511ad07",
+    "su3-taylor-hooks.json": "52b80e9c76ef282ec828ee3e0bfe67fe361dbf976935e9061a3d49828fcb516a",
+    "su3-full-window-hooks.json": "605ecb4cdb7fc3edc0e6aa4ddc28ca60bdc3eb0b731eb4a570ab0c43fb4defd6",
+    "su3-degree12-balanced-minors.json": "85b2b0b977d8d3e8fe1bbc7dfc9005a7714f777c621f698b8dfc0cdc182c4a1b",
+    "su3-degree12-adjacent-minors.json": "4eda73ba05740c5fc1b916e9da65f1d25c1975f8833658b292bf67fd3b162fdb"
+  },
+  "native": [
+    {
+      "weight": [
+        0,
+        0,
+        4,
+        4,
+        4
+      ],
+      "certificate_sha256": "85b2b0b977d8d3e8fe1bbc7dfc9005a7714f777c621f698b8dfc0cdc182c4a1b",
+      "lengths": [
+        {
+          "length": 0,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 1,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 2,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 3,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 4,
+          "finite": 1,
+          "incoming": 0,
+          "outgoing": 1,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 5,
+          "finite": 34,
+          "incoming": 1,
+          "outgoing": 33,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 6,
+          "finite": 524,
+          "incoming": 33,
+          "outgoing": 490,
+          "cohomology": 1,
+          "cartan_rank": 1
+        },
+        {
+          "length": 7,
+          "finite": 3036,
+          "incoming": 490,
+          "outgoing": 2526,
+          "cohomology": 20,
+          "cartan_rank": 20
+        },
+        {
+          "length": 8,
+          "finite": 8052,
+          "incoming": 2526,
+          "outgoing": 5439,
+          "cohomology": 87,
+          "cartan_rank": 87
+        },
+        {
+          "length": 9,
+          "finite": 11316,
+          "incoming": 5439,
+          "outgoing": 5739,
+          "cohomology": 138,
+          "cartan_rank": 137
+        },
+        {
+          "length": 10,
+          "finite": 8932,
+          "incoming": 5739,
+          "outgoing": 3061,
+          "cohomology": 132,
+          "cartan_rank": 132
+        },
+        {
+          "length": 11,
+          "finite": 3807,
+          "incoming": 3061,
+          "outgoing": 666,
+          "cohomology": 80,
+          "cartan_rank": 80
+        },
+        {
+          "length": 12,
+          "finite": 687,
+          "incoming": 666,
+          "outgoing": 0,
+          "cohomology": 21,
+          "cartan_rank": 21
+        }
+      ],
+      "full_image": [
+        {
+          "length": 9,
+          "all_products": 2262,
+          "monomial_rows": 928,
+          "rational_rank": 137
+        }
+      ]
+    },
+    {
+      "weight": [
+        0,
+        0,
+        5,
+        4,
+        3
+      ],
+      "certificate_sha256": "4eda73ba05740c5fc1b916e9da65f1d25c1975f8833658b292bf67fd3b162fdb",
+      "lengths": [
+        {
+          "length": 0,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 1,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 2,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 3,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 4,
+          "finite": 0,
+          "incoming": 0,
+          "outgoing": 0,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 5,
+          "finite": 14,
+          "incoming": 0,
+          "outgoing": 14,
+          "cohomology": 0,
+          "cartan_rank": 0
+        },
+        {
+          "length": 6,
+          "finite": 303,
+          "incoming": 14,
+          "outgoing": 288,
+          "cohomology": 1,
+          "cartan_rank": 1
+        },
+        {
+          "length": 7,
+          "finite": 1976,
+          "incoming": 288,
+          "outgoing": 1673,
+          "cohomology": 15,
+          "cartan_rank": 15
+        },
+        {
+          "length": 8,
+          "finite": 5662,
+          "incoming": 1673,
+          "outgoing": 3921,
+          "cohomology": 68,
+          "cartan_rank": 68
+        },
+        {
+          "length": 9,
+          "finite": 8475,
+          "incoming": 3921,
+          "outgoing": 4434,
+          "cohomology": 120,
+          "cartan_rank": 120
+        },
+        {
+          "length": 10,
+          "finite": 7030,
+          "incoming": 4434,
+          "outgoing": 2472,
+          "cohomology": 124,
+          "cartan_rank": 124
+        },
+        {
+          "length": 11,
+          "finite": 3098,
+          "incoming": 2472,
+          "outgoing": 551,
+          "cohomology": 75,
+          "cartan_rank": 75
+        },
+        {
+          "length": 12,
+          "finite": 571,
+          "incoming": 551,
+          "outgoing": 0,
+          "cohomology": 20,
+          "cartan_rank": 20
+        }
+      ],
+      "full_image": []
+    }
+  ],
+  "narrow_diagrams": 19,
+  "registered_charges": 1302,
+  "kernel": [
+    {
+      "length": 9,
+      "diagram": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "copies": 1
+    }
+  ],
+  "total_kernel_weights": 64,
+  "possible_incoming": [
+    {
+      "target": [
+        2,
+        1,
+        4,
+        3,
+        2
+      ],
+      "lengths": {
+        "9": 1
+      },
+      "rotation_dimension": 16,
+      "possible_sources": [
+        [
+          1,
+          [
+            1,
+            0,
+            5,
+            4,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "target": [
+        2,
+        2,
+        4,
+        2,
+        2
+      ],
+      "lengths": {
+        "9": 1
+      },
+      "rotation_dimension": 6,
+      "possible_sources": [
+        [
+          1,
+          [
+            1,
+            1,
+            5,
+            3,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "target": [
+        3,
+        1,
+        3,
+        3,
+        2
+      ],
+      "lengths": {
+        "9": 1
+      },
+      "rotation_dimension": 9,
+      "possible_sources": [
+        [
+          1,
+          [
+            2,
+            0,
+            4,
+            4,
+            3
+          ]
+        ]
+      ]
+    },
+    {
+      "target": [
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      "lengths": {
+        "9": 1
+      },
+      "rotation_dimension": 6,
+      "possible_sources": [
+        [
+          1,
+          [
+            2,
+            1,
+            4,
+            3,
+            3
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            0,
+            5,
+            4,
+            4
+          ]
+        ]
+      ]
+    },
+    {
+      "target": [
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "lengths": {
+        "9": 1
+      },
+      "rotation_dimension": 1,
+      "possible_sources": [
+        [
+          1,
+          [
+            2,
+            2,
+            3,
+            3,
+            3
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            1,
+            4,
+            4,
+            4
+          ]
+        ]
+      ]
+    }
+  ],
+  "narrow_closed_by_level": {
+    "24": 11552,
+    "25": 59442,
+    "26": 121902,
+    "27": 127810,
+    "28": 72705,
+    "29": 21600,
+    "30": 2696
+  },
+  "possible_loss_by_level": {
+    "27": 16,
+    "28": 15,
+    "29": 6,
+    "30": 1
+  },
+  "narrow_closed": 417707,
+  "narrow_permanent_lower": 417669,
+  "previous_narrow_lower": 234257,
+  "increase": 183412,
+  "full_window_permanent_lower": 4113938
+}

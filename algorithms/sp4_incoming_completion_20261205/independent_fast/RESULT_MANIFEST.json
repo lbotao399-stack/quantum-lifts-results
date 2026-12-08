@@ -1,0 +1,95 @@
+{
+  "all_195_rows_independently_reconstructed": true,
+  "all_native_workers_finished": true,
+  "claims": "Complete finite incoming-source vanishing and constructive complete identity bases. Conditional formal/Laurent survival of the specified already known parent retains the separately reviewed full-kernel, equivariance and pagewise Cartan-image hypotheses. The combined rank is not the Q0-only rank; H12(I)=0 is not asserted.",
+  "date": "2026-12-05",
+  "exact_result": {
+    "boundary_minor_determinant": 877617,
+    "boundary_rank": 116,
+    "combined_map_rank": 195,
+    "combined_minor_determinant": 919103,
+    "complete_I11_basis_size": 132,
+    "complete_I12_basis_size": 311,
+    "finite_incoming_rank": 3751,
+    "finite_incoming_source_cohomology_dimension": 0,
+    "finite_outgoing_rank": 5638,
+    "prime": 1000003
+  },
+  "files": [
+    {
+      "bytes": 29548,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/range-0.json",
+      "sha256": "07757c031aa8d126c49f08d021ccb3f79fa26d6fbcbd38076d004e0d7f74f62e"
+    },
+    {
+      "bytes": 1317,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/range-0.log",
+      "sha256": "f670daf09dc616120934ccde19d0d59d9e8a6d4bebbfd550c39a05254c39f8ba"
+    },
+    {
+      "bytes": 30053,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/range-1.json",
+      "sha256": "5dcc9353769345e814e759e8f0cd1cef52e8d25191e6ec781872c39c4e9a1ad8"
+    },
+    {
+      "bytes": 1368,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/range-1.log",
+      "sha256": "5aded2d4bcbb66e339dc17357d61c5127dc4b7a581f899a05168e4120241fb97"
+    },
+    {
+      "bytes": 30054,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/range-2.json",
+      "sha256": "7603a29b63fe05993651f65182394f78085c2964e23c99bd6c2c30e5f5b54006"
+    },
+    {
+      "bytes": 1371,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/range-2.log",
+      "sha256": "ac246da0f6215d7efb6a7d314db09ee35f3cfd5a6417180640714a4a0a7882e1"
+    },
+    {
+      "bytes": 90150,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/complete-rank195.json",
+      "sha256": "4bbc9d2e407bad1e9e4b2e1e6ccdaf3da030d124ad4967071f97fed1944f5123"
+    },
+    {
+      "bytes": 9265,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/REPLAY_RESULT.md",
+      "sha256": "9beaa06c404162b85635d01a5901df6aca6a871b3ff8a7504a4995cdc698c58e"
+    },
+    {
+      "bytes": 2612,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent_fast/CONTINUATION.json",
+      "sha256": "297ef3e25e1fe84096b9fea6cb78e172c6939635b019d690097510f0e1adfbc2"
+    },
+    {
+      "bytes": 10148,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/verify_augmented_assembly.py",
+      "sha256": "ec5885af2c45dce8339c42963533ef7f0df70a7666e83aac4d8f80056e9ccd0f"
+    },
+    {
+      "bytes": 2236,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/augmented-assembly-review.json",
+      "sha256": "b39ebece7e8a9f634862971d5f361988d357a712c49e724afb400c89353e2d88"
+    },
+    {
+      "bytes": 10163,
+      "path": "algorithms/sp4_incoming_completion_20261205/independent/COMPLETION.md",
+      "sha256": "c7735cdbee84edbf27ffcfa0fe1e8667bead310464538c85f6d1529ead1e7c04"
+    }
+  ],
+  "independent_final_assembly_passed": true,
+  "native_reconstruction": {
+    "coefficient_domain": "Modulo 1000003; complete reconstructed polynomials and all 400 functional values per row. Full polynomial hash equality is additionally checked for overlapping rows 32, 33 and 34.",
+    "full_Q0_functionals": 74880,
+    "image_coefficient_positions": 3941062,
+    "literal_Cartan_functionals": 3120,
+    "source_coefficient_positions": 4614471
+  },
+  "preexecution_registration_commit": "02a595b564dfb9b63959c0424dfb0e3e18f0f6bd",
+  "prior_boundary_manifest_sha256": "41c104dc34f8371454c886a70d8ed295e69ee13769b563095f3b7ddc3f25498b",
+  "prior_manifest_files_unchanged": 39,
+  "prior_registration_manifest_sha256": "0aeb43d59a653d5e5e620d48313f7898bff58127116441ef2e41f16f9aabac01",
+  "resource_scope": "Every completed range stage has exact CPU/RSS accounting. The two interrupted preliminary runs do not have final CPU totals, so no whole-job timing or speedup is claimed.",
+  "schema": "Sp4-independent-complete-incoming-result-manifest-v1",
+  "score_points": 0
+}

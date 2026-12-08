@@ -1,0 +1,45 @@
+{
+  "primes": [
+    1000003,
+    1000033,
+    1000037
+  ],
+  "modulus": 1000073001431003663,
+  "historical_free_coordinates": 27492,
+  "historical_pivots": 50147,
+  "coefficient_residues_sha256": "0298566e9147d020998e5d7e287dd898c4020d9f45cd09cbe0dd194a9853f989",
+  "individual_reconstruction_bound": 707132590,
+  "lattice_witness_coordinates_per_order": 40,
+  "orders": [
+    {
+      "order": 1,
+      "coordinates": 28311,
+      "free_fixed_to_zero": 293,
+      "proved_nonzero": 28018,
+      "distinct_nonzero_residues": 28018,
+      "individual_heights_exceeding_bound_at_least": 10833,
+      "common_height_at_least": 26995240989126238
+    },
+    {
+      "order": 2,
+      "coordinates": 49328,
+      "free_fixed_to_zero": 27199,
+      "proved_nonzero": 21585,
+      "distinct_nonzero_residues": 21584,
+      "individual_heights_exceeding_bound_at_least": 8438,
+      "common_height_at_least": 27625888766322765
+    }
+  ],
+  "direct_sources": [
+    {
+      "order": 1,
+      "terms": 213104,
+      "coefficient_denominator": 630
+    },
+    {
+      "order": 2,
+      "terms": 23055,
+      "coefficient_denominator": 45
+    }
+  ]
+}

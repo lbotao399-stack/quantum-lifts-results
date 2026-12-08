@@ -604,13 +604,13 @@ Maximum: **23 points**.
 
 ### L-C04
 
-**The complete F4 sixth-power source is usable natively — 1 points — open**
+**The complete F4 sixth-power source is usable natively — 1 points — met**
 
 **Scored prerequisites:** F-A02, L-C03.
 
-**Assessment:** D03 now uses the published complete-source rank theorem (kernel 3017, boundaries 3016, one product class) and fresh direct-factor identities. A complete freshly reconstructed native basis and classical action oracle for all 3720 source cochains remain absent.
+**Assessment:** Complete native bases have dimensions 10007, 3720 and 704. The rational incoming and outgoing ranks are 3016 and 703. The closed product generates the middle cohomology and all 6991 predecessor relations are determined on a nonsingular native minor with an exact entry oracle.
 
-**Next calculation:** Rebuild the 3720-cochain basis and test frame injectivity before solving the residual quotient.
+**Next calculation:** Use the full native action and homogeneous solution family in the separately scored streamed solver.
 
 #### Source test L-C04
 
@@ -630,17 +630,17 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [f4_sixth_second_map](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b362a657a92a929d13fba7ef102dc29753edcbc9/algorithms/f4_complete_source_20261124/README.md).
+**Pinned evidence:** [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [f4_sixth_second_map](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b362a657a92a929d13fba7ef102dc29753edcbc9/algorithms/f4_complete_source_20261124/README.md); [f4_native_middle_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3e2407849480f0f3f31555f338a55dab35b05df6/algorithms/f4_third_jet_injection_20261205/MIDDLE.md); [f4_native_predecessor_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3244c4363c67b574e44a3496214007845ac91659/algorithms/f4_exterior_covariants_20261205/SOURCE.md); [f4_native_intersection_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/bda47bfa85c15cfd9920be5f7e30ce65856f1d35/algorithms/f4_exterior_covariants_20261205/OVERLAP.md); [f4_full_native_incoming_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/841e82f7579aca3820081a3f5fb37c6c0f9857b5/algorithms/f4_exterior_covariants_20261205/INCOMING.md); [f4_exact_native_cohomology_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/606949b818f286b64617efbab4aa8658e0abc095/algorithms/f4_exterior_covariants_20261205/RATIONAL.md).
 
 ### L-C05
 
-**A solver avoids storing the full dense maps — 1 points — open**
+**A solver avoids storing the full dense maps — 1 points — met**
 
 **Scored prerequisites:** F-A03, L-C03, L-C04.
 
-**Assessment:** Large dense payloads and repeated small-file reads are documented bottlenecks. Packing is an input improvement, not this solver.
+**Assessment:** Complete native solutions are available for both production workloads. The SU3 prime-1000033 solver retains 27492 free coefficients and matches every archived chart. The F4 characteristic-zero computation retains 6991 free coefficients on 10007 predecessors. Both measured constructions include certificate generation and independent verification.
 
-**Next calculation:** Prototype one complete matrix-action solve on a frozen production task with exact output comparison.
+**Next calculation:** Use the two published complete workloads for prospectively frozen CPU and memory comparisons.
 
 #### Source test L-C05
 
@@ -660,17 +660,17 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md).
+**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [f4_bound](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c3688a7ad9d17f5c949d22ff96d098846c5698b4/algorithms/dual_singlets_20261118/f4/j36_source/global_boundaries/README.md); [f4_native_predecessor_solver_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1200f9621687b892b21b452d04d010966515fa8a/algorithms/f4_exterior_covariants_20261205/FIBRES.md); [su3_native_coefficients_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PRIME_LIFT.md); [su3_native_shared_solve_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09d5fc84985b2551cc5376da7122df83f4034414/algorithms/su3_coupled_rank_20261205/PROJECTIONS.md); [su3_sixteen_native_extensions_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4b62d039a7ed16e30ef90d505684dbb5f6db8449/algorithms/su3_coupled_rank_20261205/WARD.md); [su3_original_native_stages_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/06d71ae5b41493024b02ad2eb66a6cf58e97f64f/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [su3_joint_quantum_cokernel_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/38fc15f973baa1b313f10a38ba6f382970590106/algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md); [su3_native_fortyfour_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e0c871ae47cb531ce93c91d1448b3077a0568786/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [su3_original_stage45_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b14a53b36357599c54fd8e23135bec8562653f8d/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [su3_complete_native_fibre_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/65b036868ae6519dc291f2a1d9dd02ee98650314/algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md); [f4_complete_native_costs_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e7a09ad2d08ac0ee50cf76cbb9d92588af9087e9/algorithms/f4_exterior_covariants_20261205/FIBRES.md).
 
 ### L-C06
 
-**Total processor time improves by a factor of at least ten — 1 points — open**
+**Total processor time improves by a factor of at least ten — 1 points — met**
 
 **Scored prerequisites:** F-A04, L-C03.
 
-**Assessment:** Enumeration is faster, but full recipe regeneration does not show a reliable total-stage gain. No end-to-end factor-ten result is established.
+**Assessment:** The preregistered four-level windows for G2 and Sp3 agree in all 24 complete columns. The five-pair reference/native median CPU times are 251755/3993 and 274232/6074 microseconds. Worst new RSS is below best reference RSS in both groups. The independent faster Python/FLINT control also passes the tenfold bound.
 
-**Next calculation:** Freeze workloads, exact output hashes and baseline commands before optimizing.
+**Next calculation:** Retain the pinned raw paired trials, full certificates and independent replay.
 
 #### Source test L-C06
 
@@ -690,7 +690,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [optimization](https://github.com/lbotao399-stack/quantum-lifts-results/blob/715d185f85e9277c7cc7a54cec80e6bdb2a65544/algorithms/optimization_20261122/README.md); [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md).
+**Pinned evidence:** [optimization](https://github.com/lbotao399-stack/quantum-lifts-results/blob/715d185f85e9277c7cc7a54cec80e6bdb2a65544/algorithms/optimization_20261122/README.md); [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [two_impurity_paired_cpu](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7ea4af6b5b5eb9c03697defd141163959522082e/algorithms/bmn_level_census_20261205/TWO_IMPURITY.md).
 
 ### L-C07
 
@@ -724,13 +724,13 @@ Maximum: **23 points**.
 
 ### L-C08
 
-**Group and charges alone drive a complete discovery run — 1 points — open**
+**Group and charges alone drive a complete discovery run — 1 points — met**
 
 **Scored prerequisites:** F-A05, L-C03, L-C05.
 
-**Assessment:** Existing engines perform substantial stages; a generic candidate-free pipeline with complete certificates is not demonstrated.
+**Assessment:** Both registered charge blocks run from group and native degrees alone. All relations, classical and permanent classes, corrections and boundaries are checked through the charge cutoff. Fresh forced interruptions and restarts, independent substitution and corrupt-packet rejection pass at both ranks.
 
-**Next calculation:** Connect the independent input, relation-image and coupled-solver stages on one complete block.
+**Next calculation:** Extend candidate-free discovery beyond the two certified charge blocks.
 
 #### Source test L-C08
 
@@ -750,7 +750,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md).
+**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [candidate_free_charge_fibres_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3bc2749e95ae9d510ce84c7fd802a363a40bb99c/algorithms/charge_fibre_discovery_20261205/README.md).
 
 ### L-C09
 
@@ -1093,9 +1093,9 @@ Maximum: **17 points**.
 
 **Scored prerequisites:** F-A02, F-A05.
 
-**Assessment:** The root table reports these extensive frontiers and explicit classes. A uniform machine-checkable fortuity/generator census at this standard is not present.
+**Assessment:** Exact classical and final dimensions are known on 6014 of 7364 three-colour charges and 4403 of 5543 four-colour charges, including each unit. Every classified positive charge has stable, proper-product and translation ranks. The latest 75 three-colour blocks are exhausted by 63168 stable-product dimensions. The separately pinned second reverse Ward calculation also settles the two narrow degree-twelve incoming channels, retaining all 64 components; its earlier seven-dimensional improvement is not added twice to later census totals.
 
-**Next calculation:** Import the per-level data and enumerate precisely which class, product and rational certificates remain absent.
+**Next calculation:** Resolve the remaining three-colour level-27 and four-colour level-25 charges with their product and translation ranks.
 
 #### Source test L-B06
 
@@ -1115,17 +1115,17 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [su3_su4_full_jet_scalar_axes](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1c5bd2fed38e2d56ea9bc6c70957d41a9b7b9b4e/algorithms/su_full_jet_census_20261206/README.md); [su3_su4_full_jet_colour_identity_characters](https://github.com/lbotao399-stack/quantum-lifts-results/blob/50e76407e4dff9d66bc69067bd0489923289bf11/algorithms/su_full_jet_census_20261206/README.md); [su3_su4_full_jet_through_16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b3e83687f6b7a20f507331133ee1adec224c182/algorithms/su_full_jet_census_20261206/README.md); [unitary_one_direction_current_algebra](https://github.com/lbotao399-stack/quantum-lifts-results/blob/672981a178e9869aeb830d2971b65c976635d1c3/algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order); [unitary_full_jet_level17](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c9bc6d12755020747a9efd854de618b45ad636ca/algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17); [unitary_classical_taylor_degree_eight](https://github.com/lbotao399-stack/quantum-lifts-results/blob/ed54b4563fd4b853d4209481908a5989bd9cb8bd/algorithms/su_full_jet_census_20261206/README.md#classical-cohomology-through-total-taylor-degree-eight); [unitary_complete_level18_cartan](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3a2c938b02864be07ba2f75f181c5f7dbeb44748/algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction); [unitary_level19_20_dressed_survivors](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b22c86d1c310c618f343b70c54449749fc848b7/algorithms/su_full_jet_census_20261206/README.md#permanent-products-and-translations-at-levels-19-and-20); [unitary_taylor_summands_and_level19](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5dbf039267565b714e919f84ecfb420a3492a521/algorithms/su_full_jet_census_20261206/README.md#the-four-colour-level-19-census-and-taylor-summands); [unitary_maximal_length](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6187a8baa60c3917897b57e463d68b80caf7cb43/algorithms/su_full_jet_census_20261206/README.md#all-maximal-length-classes-and-their-perturbative-fate); [unitary_permanent_taylor_hooks](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7fe686457f9f3e1b5ab35457c4a2df0c633c43ab/algorithms/su_full_jet_census_20261206/README.md#permanent-taylor-hook-classes); [unitary_complete_level20](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c013c166771aac0408c7dc36fcafcda5fe888bb9/algorithms/su_full_jet_census_20261206/README.md#complete-unitary-census-through-physical-level-20); [su3_degree_ten_level21](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0f8671f0509d619deb49c926757dff63c23416c7/algorithms/su_full_jet_census_20261206/README.md#three-colour-level-21-and-the-last-fourth-order-target); [su3_degree_eleven_level22](https://github.com/lbotao399-stack/quantum-lifts-results/blob/8f894f35818ab08fe7ab8c848cb5c2db089a1da0/algorithms/su_full_jet_census_20261206/README.md#three-colour-level-22-and-the-degree-eleven-cartan-image); [su3_level22_product_translation_quotients](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a54c77b90332abb5e6f0e3089f0cd49027167194/algorithms/su_full_jet_census_20261206/README.md#products-and-translations-at-three-colour-level-22); [su4_level22_degree_ten_balanced_eleven](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09fc0f58bac3c51aa0bf3bf13db6eaa8fe16116d/algorithms/su_full_jet_census_20261206/README.md#four-colour-levels-21-and-22); [su3_level23_dressings_and_taylor_minors](https://github.com/lbotao399-stack/quantum-lifts-results/blob/927b78eb9dafbaf08561c375736fe8319e16bdc4/algorithms/su_full_jet_census_20261206/README.md#three-colour-level-23); [su3_degree_eleven_cartan_transport](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0336c89cb4899c43a63744b2270619f66f099c3e/algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-eleven-image-through-level-30); [unitary_full_window_hooks_and_su4_level22_quotients](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2101c465724d2d1fa101a08043cbdb5fb34ab69b/algorithms/su_full_jet_census_20261206/README.md#all-taylor-hooks-in-the-registered-windows); [nine_slot_ward_and_narrow_unitary_targets](https://github.com/lbotao399-stack/quantum-lifts-results/blob/8918e6508471b849047c3f8581aaccde96001a17/algorithms/su_full_jet_census_20261206/README.md#degree-twelve-cartan-kernel-and-the-first-differential); [su3_complete_level23_rotation_characters](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4fd2e083a13b6698fd6500abab71a3f8fd8db4ca/algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-23-from-rotation-highest-weights); [su3_level24_primitive_rectangle](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f1b320a1aa03c2089855dab97d18a6652149ce2a/algorithms/su_full_jet_census_20261206/README.md#the-primitive-three-colour-class-at-level-24); [su3_complete_degree_eleven_and_third_order_window](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b21694ee0b1785bfb571a70c95862ac2944147d7/algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-degree-eleven-character); [su3_wide_degree_twelve_survival_bounds](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cd19a4e4186a192205ccd83782ded556256ea400/algorithms/su_full_jet_census_20261206/README.md#degree-twelve-survivors-from-the-finite-cochain-character); [su3_one_dot_product_diagrams](https://github.com/lbotao399-stack/quantum-lifts-results/blob/dcaed808470f5d7de2fdba37ff2c01a32fef0a35/algorithms/su_full_jet_census_20261206/README.md#three-colour-proper-products-with-one-dotted-slot-at-level-25); [su3_level25_five_seven_dressings](https://github.com/lbotao399-stack/quantum-lifts-results/blob/04e3f0ab22603528c383c00eecad8b7628e84093/algorithms/su_full_jet_census_20261206/README.md#five-and-seven-dotted-slots-at-three-colour-level-25); [su3_complete_level25_cohomology](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3fa580cc9806c29d050ee2c0c251c92cb6ec85fe/algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-25-cohomology); [su3_complete_level25_dressing_quotient](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4ebd95609039c8160a6ea1449172950c31ca1787/algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-25-dressing-quotient); [su3_level26_translation_images](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7c408768edeabeb9689a567ff017f8f606dfb7a4/algorithms/su_full_jet_census_20261206/README.md#three-colour-level-26-cohomology-and-translations); [unitary_translation_product_ward](https://github.com/lbotao399-stack/quantum-lifts-results/blob/212e8150d5b62570f1931466b49b2e662b5fe793/algorithms/su_full_jet_census_20261206/README.md#translation-ranks-modulo-proper-products); [su3_seven_letter_exterior_translations](https://github.com/lbotao399-stack/quantum-lifts-results/blob/9fc86a3a45594eb3b2718acc9607a9b132fdd621/algorithms/su_full_jet_census_20261206/README.md#exterior-translations-of-the-three-colour-seven-letter-rectangle); [su4_level23_four_rotations](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6055dc558bf6f38ab1a5a3bcadec592477abe642/algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-and-two-additional-three-colour-rotations); [su4_complete_level23_and_one_dot_products](https://github.com/lbotao399-stack/quantum-lifts-results/blob/ca7a4c236ad811903a30cbffd0de7b91ea563b45/algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-23-and-its-one-dot-products); [su4_complete_level23_dressing_quotient](https://github.com/lbotao399-stack/quantum-lifts-results/blob/fad28b8704f854950e5c8657cb788ccabe4b7234/algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-modulo-proper-products-and-translations); [unitary_twelve_slot_reverse_ward](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e12ecf98bd9f19e3e76f0edb2bfc4f39f47df950/algorithms/su_full_jet_census_20261206/README.md#twelve-slot-reverse-taylor-identity-and-the-first-differential); [unitary_level26_and_window_product_quotients](https://github.com/lbotao399-stack/quantum-lifts-results/blob/38cc87a2f150967e2c54a2a75503cb79bedcc8f5/algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-26-and-product-quotients-in-both-windows); [unitary_complete_mixed_product_degrees](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e99bd92328f5bd8182b7fcc1b9e913196e913f5c/algorithms/su_full_jet_census_20261206/README.md#complete-proper-product-characters-at-degrees-eleven-and-ten); [unitary_stable_colour_and_products](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4e33ed270df6310b46e9e55fe4b47472251a52a7/algorithms/su_full_jet_census_20261206/README.md#stable-colour-and-the-proper-product-quotient); [unitary_evaluated_product_faces](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cfb719f6fca0a9da0a3d40a24e7b5ed374d7b6ac/algorithms/su_full_jet_census_20261206/README.md#proper-products-on-four-mixed-taylor-charges); [unitary_joint_fortuitous_quotients](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2000b32b9301f0bb968ad2c1ea94148aa7e0454d/algorithms/su_full_jet_census_20261206/README.md#the-complete-three-colour-level-26-product-space); [unitary_six_higher_degree_rotations](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3c5b1378eddc55bba24a012b75ac12bb99d7b16f/algorithms/su_full_jet_census_20261206/README.md#six-higher-degree-taylor-multiplicities); [unitary_eleven_additional_rotations](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d7143f4c07b078fa4f374178b4539c03901e0d61/algorithms/su_full_jet_census_20261206/README.md#eleven-further-taylor-multiplicities); [unitary_higher_product_quotients](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a561c57ef40b12ddd02ca2cd8cf5bd6ad5243bcc/algorithms/su_full_jet_census_20261206/README.md#proper-products-at-taylor-degrees-thirteen-and-fourteen); [su4_high_spin_120_charges](https://github.com/lbotao399-stack/quantum-lifts-results/blob/25cd9bb0cf966acb76b95ab0663ed55b64b69a72/algorithms/su_full_jet_census_20261206/README.md#four-colour-cohomology-at-high-dotted-spin); [su4_level24_complete_products](https://github.com/lbotao399-stack/quantum-lifts-results/blob/41ab9c39482d97d3cd417e4bcba900cb0b1b0cc0/algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-24); [su3_two_degree_fourteen_product_ranks](https://github.com/lbotao399-stack/quantum-lifts-results/blob/60462bd77ee5e82100ba036c64018fcf2b15bf66/algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-fourteen-product-ranks); [su3_second_reverse_ward_and_narrow_survival](https://github.com/lbotao399-stack/quantum-lifts-results/blob/af35473d64ae9120d7062aaab137d218d90a286b/algorithms/su3_second_reverse_ward_20261207/README.md).
 
 ### L-B07
 
-**Unseeded discovery completes two gauge-family level scans — 1 points — partial**
+**Unseeded discovery completes two gauge-family level scans — 1 points — met**
 
 **Scored prerequisites:** F-A05, F-C01, F-C03, L-C08.
 
-**Assessment:** 41 product sectors per group and the complete G2 column are useful inputs; they do not exhaust the level.
+**Assessment:** Starting from the two groups, the seven native letters and level 30, the unsigned character enumerates 171 symplectic and 170 exceptional nonempty blocks. Exact boundary bounds and proper-product witnesses resolve them all, including the two final spin multiplicities 99 and zero at symplectic weight (7,5,3). Both quotients vanish block by block.
 
-**Next calculation:** Enumerate the unresolved character-nonzero blocks before launching the complete solver.
+**Next calculation:** Retain the group-and-level character generators, complete rank certificates, explicit products and independent replays.
 
 #### Source test L-B07
 
@@ -1145,17 +1145,17 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md).
+**Pinned evidence:** [g2_column](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/bmn_rank_certificates_20261117/README.md); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [bmn_level30_two_flavours_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1a1622607ef16393f8ae8a42e6a8798845bfaddf/algorithms/bmn_level_census_20261205/README.md); [bmn_level30_scalar_and_high_spin](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b2526dbc015be9bb4a2a0a31aef4ff1873c6a328/algorithms/bmn_level_census_20261205/BALANCED.md); [bmn_level30_spin_seven](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f76cbebe06c8a1758c7b96a9ca685fdbbe219f07/algorithms/bmn_level_census_20261205/SPIN_SEVEN.md); [bmn_level30_three_flavour_columns](https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c3e3aa57d30e880606c7640839ed00c386b891c/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [exceptional_cartan_module](https://github.com/lbotao399-stack/quantum-lifts-results/blob/04ab496f850ca933408bafb5d440bee4ad90d7b8/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [exceptional_spin_six](https://github.com/lbotao399-stack/quantum-lifts-results/blob/04ab496f850ca933408bafb5d440bee4ad90d7b8/algorithms/bmn_level_census_20261205/SPIN_SIX.md); [level30_direct_highest](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b5decff3e16e5efeec223726649b0fe32a1d2b2a/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [level30_singlet_multiplication](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b5decff3e16e5efeec223726649b0fe32a1d2b2a/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [level30_first_spin](https://github.com/lbotao399-stack/quantum-lifts-results/blob/aed501ce53a71b61a04ab86da9f5926b9b9c0868/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [exceptional_first_spin_restriction](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7caea2525186e9e57ca1efd930f2895c339bd2c1/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [level30_spin_six_both_families](https://github.com/lbotao399-stack/quantum-lifts-results/blob/063d5d3b6c0f6d091e2231bc8f7c9795c95bf896/algorithms/bmn_level_census_20261205/SPIN_SIX.md); [level30_spin_five_native_products](https://github.com/lbotao399-stack/quantum-lifts-results/blob/063d5d3b6c0f6d091e2231bc8f7c9795c95bf896/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [level30_adjacent_native_ranks](https://github.com/lbotao399-stack/quantum-lifts-results/blob/063d5d3b6c0f6d091e2231bc8f7c9795c95bf896/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [level30_quadratic_trace_and_complete_columns](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4faad11f06002a3828fd7dce6a305ef9f0f7ef7b/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [level30_three_complete_columns_and_restriction](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1781e6fa704d348b135e7340284dc364c7fcfdf8/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [level30_complete_g2_restriction](https://github.com/lbotao399-stack/quantum-lifts-results/blob/26f415924d6e0999923690ab88cd334d1844454c/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [sp3_level30_first_spin_image](https://github.com/lbotao399-stack/quantum-lifts-results/blob/59981f1f7526be9fa0b8bba1f37f46021cb685f6/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [level30_cartan_plane_specialization](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3bb817ff1dc75d59674a9c863e26e4546db272e7/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [sp3_level30_four_boundary_blocks](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f70cd3505e04e34b15584ae97a7d69cd92cbd952/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [sp3_level30_spin_five_cartan_character](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a1323429f608ddf865f44bda48f7d5a368e7c842/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [sp3_level30_complete_cartan_product_index](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f67c7e22d0b7811a0ec4aec9f27e204798c38108/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [sp3_level30_complete_flavour_singlet](https://github.com/lbotao399-stack/quantum-lifts-results/blob/df38cb4f2bb41f7ff23277573d18903520a6b21b/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [level30_native_specialization_spins_one_seven](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b44e96347e2c203258f2684dff0524dc0f63206/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [sp3_level30_spin_two_663](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3d59d271d8ae10d81109fad5140225117ff0d73d/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [sp3_level30_quadratic_scalar_images](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f0d16e790a31095e727d1b4094868b46740bcf66/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [sp3_polarized_scalar_ideal_and_663](https://github.com/lbotao399-stack/quantum-lifts-results/blob/265b6341f2e44239efb72f6de99206d8ffa216fc/algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md); [sp3_complete_843_and_753_fifth](https://github.com/lbotao399-stack/quantum-lifts-results/blob/625737c21137f75ed0445fec5f4a5ba602befc63/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [sp3_complete_744](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f7e49312103bcf5f68011a33d246987d2c078a35/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [sp3_spin2_753](https://github.com/lbotao399-stack/quantum-lifts-results/blob/9271af2ab8ff4fa401087613a5803c9b848a4242/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [sp3_complete_spin_five](https://github.com/lbotao399-stack/quantum-lifts-results/blob/bca58804318016d93fb8af2a27656720b76819ee/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [sp3_level30_complete_spin_two](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7341577edb5626d5475f345b566187c469ede11f/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md); [bmn_level30_654_permanent](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c6dc2b195ebcb3d915208cbed238266ac2ada424/algorithms/bmn_level_census_20261205/README.md#perturbative-survival-at-level-30); [complete_bmn_level30_sp3_g2](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0872887c084d54c90a8d8cc6b5fc73decd67c2e8/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-final-symplectic-column).
 
 ### L-B08
 
-**Autonomous discovery finds a new independent generator family — 1 points — open**
+**Autonomous discovery finds a new independent generator family — 1 points — met**
 
 **Scored prerequisites:** F-A02, L-C08.
 
-**Assessment:** Known-control regeneration and a nonzero coefficient on a chosen ansatz do not meet this gate.
+**Assessment:** The candidate-free four-colour search at b9ff301 covered 87 charges and selected (6,6). Its 11758-term negative-parity trace is closed, nonexact, absent at stable rank and independent of all proper products, translations and the frozen public generator families. The colour algebra has rank three.
 
-**Next calculation:** Choose the first unresolved block in the frozen discovery manifest and record the algorithm input before inspecting candidates.
+**Next calculation:** The nine-letter rank classification and the formal survival of the entire multiplet are pinned. Use a fresh prospective registration for the next discovery.
 
 #### Source test L-B08
 
@@ -1175,17 +1175,17 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [su4_registered_pure_dotted_primitive](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e25999b7d64585d48696d4710bf41a9425d5aa71/algorithms/su_full_jet_census_20261206/README.md#preregistered-four-colour-discovery-at-dotted-charge-66); [nine_letter_four_colour_survival](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5210e70abb36ba9b82d68e77f3200e312485a8c8/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-of-all-64-four-colour-components).
 
 ### L-B09
 
-**A new family has an exact rank/charge classification — 1 points — open**
+**A new family has an exact rank/charge classification — 1 points — met**
 
 **Scored prerequisites:** F-C03, L-B08.
 
-**Assessment:** The fixed omega rank theorem is established; a general generator classification is not.
+**Assessment:** The nine-letter (6,6) rectangle occurs only at four colours, with multiplicity 720-470-249=1, detected modulo boundaries, stable classes, products and translations. Both adjacent ranks saturate the negative middle dimension at three colours and all three held-out colours. Two colours have inner conjugation. Restriction proves stability from seven colours.
 
-**Next calculation:** Derive a relation-space recursion or representation-theoretic construction from a certified new family.
+**Next calculation:** Retain the three predictions registered at 9cba454 and the exceptional four-colour primitive. Test any further diagram under a separate registration.
 
 #### Source test L-B09
 
@@ -1205,7 +1205,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [rank_window](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/rank_persistence/README.md); [f1_tower](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-su3-f1-tower/ALL_ORDER_PROOF.md).
+**Pinned evidence:** [rank_window](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/rank_persistence/README.md); [f1_tower](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-su3-f1-tower/ALL_ORDER_PROOF.md); [seven_letter_rectangle_colour_classification](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f21ba2ad842f7399c5361aa3732d470e933e5d43/algorithms/su_full_jet_census_20261206/README.md#disappearance-of-the-rectangle-at-four-and-all-higher-colours); [su4_registered_pure_dotted_primitive](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e25999b7d64585d48696d4710bf41a9425d5aa71/algorithms/su_full_jet_census_20261206/README.md#preregistered-four-colour-discovery-at-dotted-charge-66); [nine_letter_rectangle_all_colours](https://github.com/lbotao399-stack/quantum-lifts-results/blob/41f84cb97974c26c0c6fbeeefb50176c8fdee944/algorithms/su_full_jet_census_20261206/README.md#the-nine-letter-rectangle-at-every-colour); [nine_letter_four_colour_survival](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5210e70abb36ba9b82d68e77f3200e312485a8c8/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-of-all-64-four-colour-components); [su4_rectangle_all_lengths](https://github.com/lbotao399-stack/quantum-lifts-results/blob/88d05ace32455848e5cbbcde21e7ed36532c7428/algorithms/su_full_jet_census_20261206/README.md#all-lengths-of-the-four-colour-rectangle).
 
 ### L-B10
 
@@ -1213,9 +1213,9 @@ Maximum: **17 points**.
 
 **Scored prerequisites:** F-A05, L-B06, L-B07.
 
-**Assessment:** No complete manifest or two-denominator coverage measurement exists yet.
+**Assessment:** The classified positive charges include 5990 nonzero three-colour blocks of total dimension 4171674 and 4381 nonzero four-colour blocks of total dimension 3912044. The full-window nonzero-block and dimension denominators remain open.
 
-**Next calculation:** Generate the immutable coverage manifest; compute denominators only from certified dimensions.
+**Next calculation:** Complete the unresolved finite charge/length/parity dimensions and classify their stable and proper-product ranks before forming the two coverage fractions.
 
 #### Source test L-B10
 
@@ -1235,7 +1235,7 @@ Maximum: **17 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [unitary_stable_colour_and_products](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4e33ed270df6310b46e9e55fe4b47472251a52a7/algorithms/su_full_jet_census_20261206/README.md#stable-colour-and-the-proper-product-quotient); [unitary_evaluated_product_faces](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cfb719f6fca0a9da0a3d40a24e7b5ed374d7b6ac/algorithms/su_full_jet_census_20261206/README.md#proper-products-on-four-mixed-taylor-charges); [unitary_joint_fortuitous_quotients](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2000b32b9301f0bb968ad2c1ea94148aa7e0454d/algorithms/su_full_jet_census_20261206/README.md#the-complete-three-colour-level-26-product-space); [unitary_higher_product_quotients](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a561c57ef40b12ddd02ca2cd8cf5bd6ad5243bcc/algorithms/su_full_jet_census_20261206/README.md#proper-products-at-taylor-degrees-thirteen-and-fourteen); [su4_high_spin_120_charges](https://github.com/lbotao399-stack/quantum-lifts-results/blob/25cd9bb0cf966acb76b95ab0663ed55b64b69a72/algorithms/su_full_jet_census_20261206/README.md#four-colour-cohomology-at-high-dotted-spin); [su4_level24_complete_products](https://github.com/lbotao399-stack/quantum-lifts-results/blob/41ab9c39482d97d3cd417e4bcba900cb0b1b0cc0/algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-24); [su3_two_degree_fourteen_product_ranks](https://github.com/lbotao399-stack/quantum-lifts-results/blob/60462bd77ee5e82100ba036c64018fcf2b15bf66/algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-fourteen-product-ranks).
 
 ## D · Physical understanding and prediction / 物理
 
@@ -1513,13 +1513,13 @@ Maximum: **13 points**.
 
 ### L-F06
 
-**S-duality makes successful new operator-level predictions — 1 points — open**
+**S-duality makes successful new operator-level predictions — 1 points — partial**
 
 **Scored prerequisites:** F-D01, F-D02, L-D10.
 
-**Assessment:** Finite-window second-page dimension agreement is already reported; the stronger operator/correlator predictions are open.
+**Assessment:** The protected operator dictionary, complete single-scalar survivor dimensions through degree eight, and three prospectively fixed off-diagonal physical pairings are checked in both SO7 and Sp3. The scored prerequisite L-D10 remains partial.
 
-**Next calculation:** Freeze three new sectors and derive their duality predictions before either direct calculation.
+**Next calculation:** Complete the perturbative census required by L-D10 before crediting this gate.
 
 #### Source test L-F06
 
@@ -1539,17 +1539,17 @@ Maximum: **13 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [so7_sp3_protected_scalar_pairings](https://github.com/lbotao399-stack/quantum-lifts-results/blob/05714d63cbfa1506d5ce9aa6369ad09253e93f6a/algorithms/so7_sp3_protected_pairings/README.md).
 
 ### L-F07
 
-**A giant-graviton description reproduces a fortuitous result — 1 points — open**
+**A giant-graviton description reproduces a fortuitous result — 1 points — met**
 
 **Scored prerequisites:** F-D02, L-B08, L-D06.
 
-**Assessment:** No such matched giant-graviton calculation is present in the audited record.
+**Assessment:** The finite-flux orientifold oscillator reproduces the full four-dimensional SO(6) degree-eleven scalar block, all 15 leading two-point coefficients and the single finite-rank trace relation. The four polarized double-translation descendants have independent Cartan restrictions and survive the admissible first-order channels. The oscillator predictions were frozen locally before the independent native computation.
 
-**Next calculation:** Choose one completely certified family and formulate a finite-rank brane quantization problem with testable outputs.
+**Next calculation:** Extend the correspondence to a finite block with an unprotected worldvolume excitation.
 
 #### Source test L-F07
 
@@ -1569,7 +1569,7 @@ Maximum: **13 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [fortuity_paper](https://arxiv.org/abs/2402.10129v3); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [fortuity_paper](https://arxiv.org/abs/2402.10129v3); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [so6_wrapped_d3_pfaffian_pairings](https://github.com/lbotao399-stack/quantum-lifts-results/blob/502c34e56e8fe3408307414a3ff2b1c27ffa4b93/algorithms/so6_wrapped_giant/README.md).
 
 ### L-F08
 
@@ -1820,9 +1820,9 @@ Maximum: **20 points**.
 
 **Scored prerequisites:** F-A01, F-A02, F-A03, F-A04.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** Every three-colour second differential through physical level 28 vanishes. At levels 29 and 30 the charge and Cartan tests leave 72 and 84 ordinary degree-fourteen to degree-twelve pairs before the additional symmetry restrictions. A positive second differential remains open.
 
-**Next calculation:** Choose a complete d1-surviving source/target channel and decide its full d2 quotient.
+**Next calculation:** Test an admissible higher-level or different-family channel whose target has a nonzero Cartan kernel and compute the full first-page quotient.
 
 #### Source test F-E05
 
@@ -1846,15 +1846,17 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
 
+**Pinned evidence:** [unitary_full_jet_quantum_through16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/adf40a011700032c8851d17f0ca5ae403c66898c/algorithms/su_full_jet_census_20261206/README.md); [unitary_full_jet_level17](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c9bc6d12755020747a9efd854de618b45ad636ca/algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17); [unitary_complete_level18_cartan](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3a2c938b02864be07ba2f75f181c5f7dbeb44748/algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction); [unitary_cartan_taylor_degree_eight](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0e84a30dd328ea8a0ffc57f0b4d1892036bca5ac/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-through-taylor-degree-eight); [unitary_taylor_summands_and_level19](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5dbf039267565b714e919f84ecfb420a3492a521/algorithms/su_full_jet_census_20261206/README.md#the-four-colour-level-19-census-and-taylor-summands); [su3_degree_eleven_level22](https://github.com/lbotao399-stack/quantum-lifts-results/blob/8f894f35818ab08fe7ab8c848cb5c2db089a1da0/algorithms/su_full_jet_census_20261206/README.md#three-colour-level-22-and-the-degree-eleven-cartan-image); [su3_narrow_second_sources](https://github.com/lbotao399-stack/quantum-lifts-results/blob/88d05ace32455848e5cbbcde21e7ed36532c7428/algorithms/su_full_jet_census_20261206/README.md#two-source-diagrams-for-the-three-colour-second-differential); [su3_complete_degree_eleven_and_third_order_window](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b21694ee0b1785bfb571a70c95862ac2944147d7/algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-degree-eleven-character); [su3_second_reverse_ward_and_narrow_survival](https://github.com/lbotao399-stack/quantum-lifts-results/blob/af35473d64ae9120d7062aaab137d218d90a286b/algorithms/su3_second_reverse_ward_20261207/README.md).
+
 ### F-E06
 
 **First positive undeformed-N4 d4 certificate in the stated complex — 3 points — open**
 
 **Scored prerequisites:** F-A01, F-A02, F-A03, F-A04.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** All 31 admissible SU3 fourth-order charge maps through level 30 vanish. All SU4 fourth-order maps through level 28 also vanish. The positive undeformed-N4 fourth differential remains open.
 
-**Next calculation:** Choose a complete source/target channel surviving d1,d2,d3 and decide its full d4 quotient.
+**Next calculation:** Search beyond the two excluded unitary windows or use a different gauge family, with both endpoints and every lower correction accounted for.
 
 #### Source test F-E06
 
@@ -1878,15 +1880,17 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
 
+**Pinned evidence:** [unitary_fourth_through27](https://github.com/lbotao399-stack/quantum-lifts-results/blob/eb1c905177e5f6f1c315b0ccf92b048f4a2a4d05/algorithms/su_full_jet_census_20261206/README.md#fourth-order-targets-through-level-27); [unitary_bmn_complete_sources](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a15a8db9f6bc4eb70b47b05b4708f2f9e83f5109/algorithms/su_full_jet_census_20261206/README.md#derivative-free-sources-and-the-fourth-differential-at-level-28); [unitary_complete_level20](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c013c166771aac0408c7dc36fcafcda5fe888bb9/algorithms/su_full_jet_census_20261206/README.md#complete-unitary-census-through-physical-level-20); [su3_degree_ten_level21](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0f8671f0509d619deb49c926757dff63c23416c7/algorithms/su_full_jet_census_20261206/README.md#three-colour-level-21-and-the-last-fourth-order-target).
+
 ### L-D04
 
-**The F4 seventh-power second differential is decided — 1 points — open**
+**The F4 seventh-power second differential is decided — 1 points — partial**
 
 **Scored prerequisites:** F-A02, F-A03.
 
-**Assessment:** First-page survival is established by the 68-coefficient Ward certificate; the second page remains open.
+**Assessment:** The sextic scalar blocks have exact mixed ranks 25 of 27 and 64 of 65. Dotted spin removes one more fifth Cartan-power coefficient. At most 3397 homogeneous coefficients remain. The two marked-row bounds are 9839 and 14904. The complete inhomogeneous marked-scalar intersection and the second differential are open. An independent December 7 implementation also checks the three ranks 13,23,23 already included in this bound; it earns no extra rank subtraction or point.
 
-**Next calculation:** Generate the exact second-source inventory before testing further special ansatzes.
+**Next calculation:** Solve the remaining mixed-ghost blocks and test the prescribed scalar-bracket functional on the intersection with the remaining marked-scalar image.
 
 #### Source test L-D04
 
@@ -1906,7 +1910,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_seventh_scalar_equations_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/680cbbf09db7226ffdf9291e4ae92a2036ff98e3/algorithms/f4_complete_source_20261124/D04_STATUS.md); [f4_seventh_cubic_quartic_ward](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7632bc393ff58e9719839158bca10cafe31d7a79/algorithms/f4_complete_source_20261124/D04_STATUS.md#symmetric-powers-of-the-26-dimensional-colour-representation); [f4_seventh_marked_scalar_singlet](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6c111e6d2b0f512a8f50d09c4a03953c5122bed0/algorithms/f4_complete_source_20261124/D04_STATUS.md#a-differentiated-scalar-constraint-on-the-singlet); [f4_marked_adjoint_second_pairing](https://github.com/lbotao399-stack/quantum-lifts-results/blob/52a3cf5abfe0decd9d88fd12784b05582e18f82a/algorithms/f4_complete_source_20261124/D04_STATUS.md#the-adjoint-marked-scalar-sector-has-zero-second-pairing); [f4_fifth_ward_and_marked_total_derivatives](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5134a13bc4bd0697d3eabcd3c3162f497a763b27/algorithms/f4_complete_source_20261124/D04_STATUS.md#the-fifth-cartan-power-in-the-mixed-ghost-equation); [f4_seventh_nested_scalar_derivatives](https://github.com/lbotao399-stack/quantum-lifts-results/blob/dd6db25d31f6470823320d5b665512a1878ba0d5/algorithms/f4_complete_source_20261124/D04_STATUS.md#ten-further-marked-derivative-types); [f4_sixth_cartan_power_mixed_ward](https://github.com/lbotao399-stack/quantum-lifts-results/blob/80fc50fd040f0fc062256c13ecc3039305b3f1d3/algorithms/f4_complete_source_20261124/D04_STATUS.md#sixth-cartan-power-in-the-mixed-ward-equation); [f4_sextic_scalar_casimir_75](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b8607dc153c0b323edf8b05303941cbc4cda903e/algorithms/f4_complete_source_20261124/D04_STATUS.md#the-sextic-scalar-at-casimir-75); [f4_three_mixed_dotted_spin_kernels](https://github.com/lbotao399-stack/quantum-lifts-results/blob/bf7f357fbe32a6b7abec13afc0dea696bed933c0/algorithms/f4_complete_source_20261124/D04_STATUS.md#dotted-spin-projection-of-three-mixed-kernels); [f4_three_symmetric26_mixed_blocks_20261207](https://github.com/lbotao399-stack/quantum-lifts-results/blob/61e2c383877e38b5710f2d60a2ca48596e8257de/algorithms/f4_mixed_symmetric_20261207/README.md).
 
 ### L-D05
 
@@ -1940,13 +1944,13 @@ Maximum: **20 points**.
 
 ### L-D06
 
-**The higher-page engine has no hard-coded order ceiling — 1 points — open**
+**The higher-page engine has no hard-coded order ceiling — 1 points — met**
 
 **Scored prerequisites:** F-A03, L-C03, L-C05.
 
-**Assessment:** Local higher-order constructions and a second-correction solver exist; the general complete engine is absent.
+**Assessment:** The recursive solver retains every homogeneous correction and uses the native charge cutoff. The positive first and third controls give -3 and 8640. At three colours the complete fifth-order system has 3936 inputs, rank 3906, 30 kernel directions and four permanent parent classes. Its bare Q5 is nonzero and its induced incoming rank is zero.
 
-**Next calculation:** Implement source-order bounds and an order-independent equation assembler before adding a special fifth-order source.
+**Next calculation:** Apply the charge-bounded construction to an unresolved incoming differential.
 
 #### Source test L-D06
 
@@ -1966,7 +1970,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [orthogonal_d3](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e1d184d388c588c0a5a825a19ecbca4e24427242/reviews/dot-orthogonal-d3/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [orthogonal_d3](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e1d184d388c588c0a5a825a19ecbca4e24427242/reviews/dot-orthogonal-d3/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [su6_fifth_native_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/70d3bcf9f60e05b2aeba2776a5f4a2133cc50b45/algorithms/pure_jet_orders_20261205/ORDERS.md); [su_native_displaced_fans_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/43a6ccaafa8ac43ba849b81235dab1cbed5c1eaf/algorithms/pure_jet_orders_20261205/FANS.md); [su3_complete_fifth_jet_fibre_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/bb3ac76a76bfc36c66e8b5c25fe1131e17b01fcf/algorithms/pure_jet_orders_20261205/TERMINAL_JETS.md).
 
 ### L-D09
 
@@ -2000,13 +2004,13 @@ Maximum: **20 points**.
 
 ### L-D10
 
-**Almost all perturbative lifts in the frozen region are decided — 1 points — open**
+**Almost all perturbative lifts in the frozen region are decided — 1 points — partial**
 
 **Scored prerequisites:** F-E04, L-B10, L-D04, L-D05, L-D06.
 
-**Assessment:** Neither complete denominators nor this coverage are available. No valid positive undeformed-N4 second differential or order-four-and-higher example was located.
+**Assessment:** Including the unit, the exact final dimensions total 4171675 on 6014 of 7364 three-colour charges and 3912045 on 4403 of 5543 four-colour charges. The 75 latest three-colour charges are permanent. The other full-window blocks and the named targets remain open. The separately pinned second reverse Ward calculation also settles the two narrow degree-twelve incoming channels, retaining all 64 components; its earlier seven-dimensional improvement is not added twice to later census totals.
 
-**Next calculation:** Generate the per-block order bounds and a work queue from the certified classical census.
+**Next calculation:** Compute the residual ranks on the determinant-partner multiplicity spaces and the possible second-order maps with their complete homogeneous corrections.
 
 #### Source test L-D10
 
@@ -2026,7 +2030,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md).
+**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [unitary_full_jet_quantum_through16](https://github.com/lbotao399-stack/quantum-lifts-results/blob/adf40a011700032c8851d17f0ca5ae403c66898c/algorithms/su_full_jet_census_20261206/README.md); [unitary_one_direction_current_algebra](https://github.com/lbotao399-stack/quantum-lifts-results/blob/672981a178e9869aeb830d2971b65c976635d1c3/algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order); [unitary_full_jet_level17](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c9bc6d12755020747a9efd854de618b45ad636ca/algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17); [unitary_complete_level18_cartan](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3a2c938b02864be07ba2f75f181c5f7dbeb44748/algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction); [unitary_cartan_taylor_degree_eight](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0e84a30dd328ea8a0ffc57f0b4d1892036bca5ac/algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-through-taylor-degree-eight); [unitary_level19_20_dressed_survivors](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b22c86d1c310c618f343b70c54449749fc848b7/algorithms/su_full_jet_census_20261206/README.md#permanent-products-and-translations-at-levels-19-and-20); [unitary_taylor_summands_and_level19](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5dbf039267565b714e919f84ecfb420a3492a521/algorithms/su_full_jet_census_20261206/README.md#the-four-colour-level-19-census-and-taylor-summands); [unitary_bmn_complete_sources](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a15a8db9f6bc4eb70b47b05b4708f2f9e83f5109/algorithms/su_full_jet_census_20261206/README.md#derivative-free-sources-and-the-fourth-differential-at-level-28); [unitary_bmn_taylor_descendants](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5283f55d11a4edecfddbdaf3fb25ddedfc389390/algorithms/su_full_jet_census_20261206/README.md#closed-taylor-descendants-above-degree-ten); [unitary_maximal_length](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6187a8baa60c3917897b57e463d68b80caf7cb43/algorithms/su_full_jet_census_20261206/README.md#all-maximal-length-classes-and-their-perturbative-fate); [unitary_permanent_taylor_hooks](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7fe686457f9f3e1b5ab35457c4a2df0c633c43ab/algorithms/su_full_jet_census_20261206/README.md#permanent-taylor-hook-classes); [unitary_complete_level20](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c013c166771aac0408c7dc36fcafcda5fe888bb9/algorithms/su_full_jet_census_20261206/README.md#complete-unitary-census-through-physical-level-20); [su3_degree_ten_level21](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0f8671f0509d619deb49c926757dff63c23416c7/algorithms/su_full_jet_census_20261206/README.md#three-colour-level-21-and-the-last-fourth-order-target); [su3_degree_eleven_level22](https://github.com/lbotao399-stack/quantum-lifts-results/blob/8f894f35818ab08fe7ab8c848cb5c2db089a1da0/algorithms/su_full_jet_census_20261206/README.md#three-colour-level-22-and-the-degree-eleven-cartan-image); [bmn_level30_654_permanent](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c6dc2b195ebcb3d915208cbed238266ac2ada424/algorithms/bmn_level_census_20261205/README.md#perturbative-survival-at-level-30); [su4_level22_degree_ten_balanced_eleven](https://github.com/lbotao399-stack/quantum-lifts-results/blob/09fc0f58bac3c51aa0bf3bf13db6eaa8fe16116d/algorithms/su_full_jet_census_20261206/README.md#four-colour-levels-21-and-22); [complete_bmn_level30_sp3_g2](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0872887c084d54c90a8d8cc6b5fc73decd67c2e8/algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-final-symplectic-column); [su3_level23_dressings_and_taylor_minors](https://github.com/lbotao399-stack/quantum-lifts-results/blob/927b78eb9dafbaf08561c375736fe8319e16bdc4/algorithms/su_full_jet_census_20261206/README.md#three-colour-level-23); [su3_degree_eleven_cartan_transport](https://github.com/lbotao399-stack/quantum-lifts-results/blob/0336c89cb4899c43a63744b2270619f66f099c3e/algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-eleven-image-through-level-30); [unitary_full_window_hooks_and_su4_level22_quotients](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2101c465724d2d1fa101a08043cbdb5fb34ab69b/algorithms/su_full_jet_census_20261206/README.md#all-taylor-hooks-in-the-registered-windows); [nine_slot_ward_and_narrow_unitary_targets](https://github.com/lbotao399-stack/quantum-lifts-results/blob/8918e6508471b849047c3f8581aaccde96001a17/algorithms/su_full_jet_census_20261206/README.md#degree-twelve-cartan-kernel-and-the-first-differential); [su3_complete_level23_rotation_characters](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4fd2e083a13b6698fd6500abab71a3f8fd8db4ca/algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-23-from-rotation-highest-weights); [su3_level24_primitive_rectangle](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f1b320a1aa03c2089855dab97d18a6652149ce2a/algorithms/su_full_jet_census_20261206/README.md#the-primitive-three-colour-class-at-level-24); [su4_rectangle_all_lengths](https://github.com/lbotao399-stack/quantum-lifts-results/blob/88d05ace32455848e5cbbcde21e7ed36532c7428/algorithms/su_full_jet_census_20261206/README.md#all-lengths-of-the-four-colour-rectangle); [su3_narrow_second_sources](https://github.com/lbotao399-stack/quantum-lifts-results/blob/88d05ace32455848e5cbbcde21e7ed36532c7428/algorithms/su_full_jet_census_20261206/README.md#two-source-diagrams-for-the-three-colour-second-differential); [su3_complete_degree_eleven_and_third_order_window](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b21694ee0b1785bfb571a70c95862ac2944147d7/algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-degree-eleven-character); [su3_wide_degree_twelve_survival_bounds](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cd19a4e4186a192205ccd83782ded556256ea400/algorithms/su_full_jet_census_20261206/README.md#degree-twelve-survivors-from-the-finite-cochain-character); [su3_one_dot_product_diagrams](https://github.com/lbotao399-stack/quantum-lifts-results/blob/dcaed808470f5d7de2fdba37ff2c01a32fef0a35/algorithms/su_full_jet_census_20261206/README.md#three-colour-proper-products-with-one-dotted-slot-at-level-25); [su4_level23_four_rotations](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6055dc558bf6f38ab1a5a3bcadec592477abe642/algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-and-two-additional-three-colour-rotations); [unitary_formal_rotation_indices](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a0dd0d22b8d9da3a174a9fa28269bac00923316f/algorithms/su_full_jet_census_20261206/README.md#formal-survivor-bounds-from-rotation-characters); [su4_complete_level23_and_one_dot_products](https://github.com/lbotao399-stack/quantum-lifts-results/blob/ca7a4c236ad811903a30cbffd0de7b91ea563b45/algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-23-and-its-one-dot-products); [unitary_twelve_slot_reverse_ward](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e12ecf98bd9f19e3e76f0edb2bfc4f39f47df950/algorithms/su_full_jet_census_20261206/README.md#twelve-slot-reverse-taylor-identity-and-the-first-differential); [unitary_taylor_component_indices](https://github.com/lbotao399-stack/quantum-lifts-results/blob/99030e016af7e2f8068ab21e402bf690080b446c/algorithms/su_full_jet_census_20261206/README.md#final-page-indices-on-taylor-summands); [unitary_level26_and_window_product_quotients](https://github.com/lbotao399-stack/quantum-lifts-results/blob/38cc87a2f150967e2c54a2a75503cb79bedcc8f5/algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-26-and-product-quotients-in-both-windows); [unitary_six_higher_degree_rotations](https://github.com/lbotao399-stack/quantum-lifts-results/blob/3c5b1378eddc55bba24a012b75ac12bb99d7b16f/algorithms/su_full_jet_census_20261206/README.md#six-higher-degree-taylor-multiplicities); [unitary_six_vanishing_second_differentials](https://github.com/lbotao399-stack/quantum-lifts-results/blob/ca0caf9dc086fa554399e4c24dae046b4de16011/algorithms/su_full_jet_census_20261206/README.md#six-vanishing-second-differentials); [unitary_eleven_additional_rotations](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d7143f4c07b078fa4f374178b4539c03901e0d61/algorithms/su_full_jet_census_20261206/README.md#eleven-further-taylor-multiplicities); [su4_high_spin_120_charges](https://github.com/lbotao399-stack/quantum-lifts-results/blob/25cd9bb0cf966acb76b95ab0663ed55b64b69a72/algorithms/su_full_jet_census_20261206/README.md#four-colour-cohomology-at-high-dotted-spin); [su4_level24_complete_products](https://github.com/lbotao399-stack/quantum-lifts-results/blob/41ab9c39482d97d3cd417e4bcba900cb0b1b0cc0/algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-24); [su3_two_degree_fourteen_product_ranks](https://github.com/lbotao399-stack/quantum-lifts-results/blob/60462bd77ee5e82100ba036c64018fcf2b15bf66/algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-fourteen-product-ranks); [su3_second_reverse_ward_and_narrow_survival](https://github.com/lbotao399-stack/quantum-lifts-results/blob/af35473d64ae9120d7062aaab137d218d90a286b/algorithms/su3_second_reverse_ward_20261207/README.md).
 
 ## F · Physical instanton programme / 非微扰
 
@@ -2278,13 +2282,13 @@ Maximum: **6 points**.
 
 ### L-G01
 
-**A permitted physical chaos diagnostic is defined — 1 points — partial**
+**A permitted physical chaos diagnostic is defined — 1 points — met**
 
 **Scored prerequisites:** F-D01, F-D02.
 
-**Assessment:** The complete leading physical Konishi correlator now supplies all 529 multiplicity and 4761 flavour entries, an exact degree-21 irreducibility certificate and full basis/mixing covariance on the supplied one-loop harmonic block. The complete conserved-charge-line index is 3, not a saturation certificate for all 23 states. Full interacting-survivor identification remains unproved; no point or chaos claim.
+**Assessment:** The intrinsic physical product-amplitude endomorphism satisfies all unchanged definition conditions: exact separated Ward descent, full physical mixing, charge preservation, Hermiticity, fixed normalization, physical simplicity and prospectively registered hypotheses. Independent Wick and radial/tensor controls agree exactly. No exact target dimension or target spectrum is inferred from the69-state leading block. The separate December 8 Konishi calculation supplies the complete leading tensor on the supplied harmonic block; its interacting-survivor identification remains unresolved and earns no further point.
 
-**Next calculation:** Identify the complete interacting physical survivors and their mixing on the conserved charge line, then evaluate the fixed normalized correlator on that actual block; retain every allowed partner.
+**Next calculation:** Calibrate the frozen statistical and numerical controls under L-G02, then construct the complete exact physical target blocks before any spectrum claim.
 
 #### Source test L-G01
 
@@ -2304,17 +2308,17 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [physical_konishi_probe_20261208](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b0c12cf2cb885e9a8868c970e6e58b5885ae561/algorithms/chaos_observable_20261208/README.md).
+**Pinned evidence:** [physical_diagnostic_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/README.md); [physical_diagnostic_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md); [chaos_paper](https://arxiv.org/abs/2407.19387v4); [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [physical_konishi_probe_20261208](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b0c12cf2cb885e9a8868c970e6e58b5885ae561/algorithms/chaos_observable_20261208/README.md).
 
 ### L-G02
 
-**The chaos-analysis pipeline passes matched controls — 1 points — open**
+**The chaos-analysis pipeline passes matched controls — 1 points — revoked**
 
 **Scored prerequisites:** L-G01.
 
-**Assessment:** Classical charge infrastructure exists, but no physical chaos calibration pipeline is public.
+**Assessment:** The archived numerical reconstruction passes, but its false-positive test uses 1/20 instead of the frozen scope requirement 1/100. At the declared one-sided significance 1/40, the observed one error in 128 trials fails: 40*227*99^127 > 100^128. Even zero errors would fail at this sample count. The prior one-point award is withdrawn; no criterion or weight is changed.
 
-**Next calculation:** Freeze reference ensembles, test windows and numerical error bounds before analyzing the target dataset.
+**Next calculation:** Prospectively register and independently verify a sufficiently powered fixed-sample calibration using the unchanged false-positive limit 1/100 and power at least 9/10.
 
 #### Source test L-G02
 
@@ -2334,7 +2338,7 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md).
+**Pinned evidence:** [chaos_calibration_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/algorithms/chaos_calibration_20261204/RESULTS.md); [chaos_calibration_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md); [chaos_paper](https://arxiv.org/abs/2407.19387v4); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md).
 
 ### L-G03
 

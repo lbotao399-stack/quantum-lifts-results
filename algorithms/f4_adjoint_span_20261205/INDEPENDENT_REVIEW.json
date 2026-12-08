@@ -1,0 +1,35 @@
+{
+  "schema": "independent-native-trace-Jacobian-review-v1",
+  "passed": true,
+  "method": "Original sparse Cartan matrices, integer differentiation, all24Leibnizdeterminantterms; no producer imports or elimination routine.",
+  "Jacobian": [
+    [
+      -72,
+      -384,
+      -1020,
+      2700
+    ],
+    [
+      -60440202936,
+      -310788623232,
+      -425192645700,
+      1386915844500
+    ],
+    [
+      -1526353666900896,
+      -7452278465889792,
+      -6072229009483440,
+      25093621417244400
+    ],
+    [
+      -705743618137303100364144,
+      -2956935664027211427249408,
+      -1047710814530031172847880,
+      7342297928330524956973800
+    ]
+  ],
+  "determinant": "-504845270917949116228338634457088000000000000000",
+  "manifest_files_authenticated": 6,
+  "proof_review": "Chevalley restriction and exactequalHilbertseries give native single-input generators; adjacent-swap induction reducesorderedtraces beforecontractingwithoddcoefficientvariables. No finite sampled bank completeness claim.",
+  "proof_sha256": "cc8d100b882f42d641b033715ac21971ac45a83144d2df18823a7c03cd34dc0a"
+}

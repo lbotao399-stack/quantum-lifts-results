@@ -1,0 +1,202 @@
+{
+  "source_commit": "pre-freeze",
+  "registration_commit": "7fedd82bf641a777ef03d26c585f242dc50cb5e2",
+  "production_commit": "c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+  "machine": [
+    "Darwin",
+    "25.5.0",
+    "arm64"
+  ],
+  "python": "3.13.2 (v3.13.2:4f8bb3947cf, Feb  4 2025, 11:51:10) [Clang 15.0.0 (clang-1500.3.9.4)]",
+  "binary_sha256": "89b6bc68d61c573ff87733da6eb8d01f57f43f3f68833e413a5ddb4fa8a82253",
+  "scientific_sources": {
+    "two_impurity_reference.py": "dde423d19dc518852ec547359a2082a843ae63e0432e97ce5c51572adad20bef",
+    "two_impurity.py": "6cd3e6b84a4904570b38e050ca742e86b2898e96342abe309f66380f7ea00454",
+    "two_impurity_native.cpp": "c00f8b015eba101c343d2623e922932661d8b8d4a365cb214cb5459acfdf2ecc",
+    "two_impurity_trials.py": "92764863003610d78e997b293b84f1a661a25182c41b60413d813813f8170003",
+    "two_impurity_timing.py": "17a9527d76450ddbdf1cf4352fb14513a404ad743a4635f1e6fe74274d74f76e",
+    "cartan_products.py": "3a0724c99041c28907cfd712e5414daed22a3f8fef19db287968c8670bc778c2",
+    "characters.py": "c702b40ab20fb1a13b5215435f2e3c8e61ace90a2a722336ecbf2253c93d9877",
+    "two_flavours.py": "397347b6c25d91ed638a774c65999e64bc14a89c5de1d9c78b74cea12c6d1783",
+    "review.py": "53f0c73578c2bb6b831403662bb72b68fc59aaac228e0db4a82a03ee7fdec312",
+    "review_compressed.py": "58e60c3f38dd43ced13d9c72c2471c2644e2fa0ce7d840e717e74cd9eae79ef2"
+  },
+  "single_thread_environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "native_reference_libraries": {
+    "bmn_derivation_rank_v1_d6_p1000003.dylib": "80b0675766ce64e52abd5c8227484bcef22e0e3173b4e06f410c027ff7a33648",
+    "bmn_derivation_rank_v1_d7_p1000003.dylib": "3398aa59f54c3e937390cf497b46d1f41a02aa0d4f93e8e3d2e48760a9834d6b"
+  },
+  "pilot": true,
+  "trials": [
+    {
+      "implementation": "published",
+      "exit": 0,
+      "wall_ns": 761521208,
+      "user_us": 651038,
+      "system_us": 55843,
+      "cpu_us": 706881,
+      "peak_rss_bytes": 65454080,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "16196a237bb3561c0898bf51c40d71b8cc4e65fd08d04eccf2fd9a742f3210a3",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 118869000,
+        "characters": 438822000,
+        "products_and_checks": 24895000,
+        "serialization": 583000,
+        "startup_assembly_and_exit": 123712000
+      },
+      "group": "G2",
+      "pair": 1
+    },
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 252165834,
+      "user_us": 208047,
+      "system_us": 40813,
+      "cpu_us": 248860,
+      "peak_rss_bytes": 63635456,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "16196a237bb3561c0898bf51c40d71b8cc4e65fd08d04eccf2fd9a742f3210a3",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 108041000,
+        "characters": 1998000,
+        "products_and_checks": 24059000,
+        "serialization": 492000,
+        "startup_assembly_and_exit": 114270000
+      },
+      "group": "G2",
+      "pair": 1
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 2466278875,
+      "user_us": 2815,
+      "system_us": 1518,
+      "cpu_us": 4333,
+      "peak_rss_bytes": 2277376,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "characters": 268000,
+        "input_frames": 98000,
+        "products_and_checks": 547000,
+        "boundaries_and_checks": 1130000,
+        "serialization": 337000,
+        "startup_assembly_and_exit": 1953000
+      },
+      "group": "G2",
+      "pair": 1
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 77830292,
+      "user_us": 60921,
+      "system_us": 14419,
+      "cpu_us": 75340,
+      "peak_rss_bytes": 30572544,
+      "answer_sha256": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+      "certificate_sha256": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 3731000,
+        "characters": 1776000,
+        "input_frames": 1265000,
+        "products_and_checks": 5275000,
+        "serialization": 584000,
+        "startup_assembly_and_exit": 62709000
+      },
+      "group": "G2",
+      "pair": 1
+    },
+    {
+      "implementation": "published",
+      "exit": 0,
+      "wall_ns": 1224953792,
+      "user_us": 1152188,
+      "system_us": 65910,
+      "cpu_us": 1218098,
+      "peak_rss_bytes": 79233024,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "615c4a22b2cd534c51c45096b0939c84ff01f19fdf70f668423d8f30a49d49de",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 105796000,
+        "characters": 947283000,
+        "products_and_checks": 38287000,
+        "serialization": 687000,
+        "startup_assembly_and_exit": 126045000
+      },
+      "group": "Sp3",
+      "pair": 1
+    },
+    {
+      "implementation": "direct",
+      "exit": 0,
+      "wall_ns": 310795708,
+      "user_us": 249087,
+      "system_us": 56278,
+      "cpu_us": 305365,
+      "peak_rss_bytes": 72073216,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "615c4a22b2cd534c51c45096b0939c84ff01f19fdf70f668423d8f30a49d49de",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 114444000,
+        "characters": 19775000,
+        "products_and_checks": 39629000,
+        "serialization": 640000,
+        "startup_assembly_and_exit": 130877000
+      },
+      "group": "Sp3",
+      "pair": 1
+    },
+    {
+      "implementation": "native",
+      "exit": 0,
+      "wall_ns": 6897125,
+      "user_us": 4851,
+      "system_us": 1278,
+      "cpu_us": 6129,
+      "peak_rss_bytes": 2637824,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "characters": 684000,
+        "input_frames": 95000,
+        "products_and_checks": 1512000,
+        "boundaries_and_checks": 1832000,
+        "serialization": 410000,
+        "startup_assembly_and_exit": 1596000
+      },
+      "group": "Sp3",
+      "pair": 1
+    },
+    {
+      "implementation": "python-check",
+      "exit": 0,
+      "wall_ns": 111482250,
+      "user_us": 92692,
+      "system_us": 16290,
+      "cpu_us": 108982,
+      "peak_rss_bytes": 30687232,
+      "answer_sha256": "3ce23783b27329268dd222519b6dbabdd746f61c4e4e17732990065a426a1450",
+      "certificate_sha256": "a3df1b0dee408fda08ace8fe07b63b51d74fd185d18f0be604d4776f6a6ab077",
+      "stage_cpu_ns": {
+        "boundaries_and_checks": 8784000,
+        "characters": 5898000,
+        "input_frames": 1392000,
+        "products_and_checks": 26493000,
+        "serialization": 853000,
+        "startup_assembly_and_exit": 65562000
+      },
+      "group": "Sp3",
+      "pair": 1
+    }
+  ]
+}

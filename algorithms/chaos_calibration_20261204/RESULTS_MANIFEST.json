@@ -1,0 +1,37 @@
+{
+  "schema": "matched-calibration-execution-manifest-v1",
+  "registration_commit": "d3ebe5f92d9f894bef66c04be552cb4787c9cba7",
+  "registered_run_py_sha256": "4b22403048aba4129f05a19a644962756ce5be0a19133927d027d8c2d1b3d0bc",
+  "files": [
+    {
+      "path": "RESULTS.json",
+      "bytes": 4763483,
+      "sha256": "65ebaf5ec977853c5e1dace3cb2669bda2e11f562eb0a650857d5eb7347aef6d"
+    },
+    {
+      "path": "current_attempt.json",
+      "bytes": 12595,
+      "sha256": "996bbfacbfc3b942de004ff41db202d1fc7ecfa526597de1a6f9969265e4b868"
+    },
+    {
+      "path": "independent.json",
+      "bytes": 436,
+      "sha256": "4fb9b348a26384a7e9bb4d601ded924bd7804540e8bc4d6d1ed62f76ff861ed2"
+    },
+    {
+      "path": "progress.json",
+      "bytes": 456,
+      "sha256": "24c5b5d1cecb578a357d18600ce992fa48f5490b697b6192d42ae512294e593d"
+    },
+    {
+      "path": "records.jsonl",
+      "bytes": 2593776,
+      "sha256": "4ce9daae1cd7e6257ce4ee68de3f0b470ff93a7e16baa47e3e26d4a7ea7f5707"
+    }
+  ],
+  "artifact_bytes": 7370746,
+  "exit_code": 0,
+  "calibration_passed": true,
+  "target_spectrum_computed": false,
+  "independent_review": "pending separate review"
+}

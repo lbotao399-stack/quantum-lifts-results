@@ -1,5 +1,15 @@
 # Roadmap history
 
+## 2026-12-09 — Integrate the higher-score continuation; corrected current score 65/100
+
+- The remembered higher score was present on the public unmerged continuation: 62/100 at `4fa872a3a3410c8e68fb8a7b14c88a4252e8133a` on December 6, then 65/100 at `b7cbc025d78c0f24d8cbd66197a78c8e6aaef37d` on December 7, Asia/Shanghai. The prior default-branch-only report of 55 omitted that work. [Authenticated score history](unified/reviews/2026-12-09-score-integration/ledger/score-history.json).
+- Integrate the continuation at `5d25d68cb6f429dbe7dd91bab70d427ce432848e` and the separately stacked December 7 contribution at `a8c95901c0dfe883bbcd28e79658b5d77cc203d5`, retaining the complete December 8 physical and SO19 packets from main.
+- Retain ten independently reviewed gains: L-C04, L-C05, L-C06, L-C08, L-B07, L-B08, L-B09, L-F07, L-D06 and L-G01. Their original complete scientific evidence was already published; this integration itself earns no research credit. [Complete integration review](unified/reviews/2026-12-09-score-integration/README.md).
+- Withdraw L-G02's previous one-point award. Its complete numerical archive passes fresh reconstruction, but its five-percent false-positive test does not establish the frozen one-percent requirement. At the original significance, `40*227*99^127 > 100^128`; even zero errors among 128 trials would fail. The original data and historical acceptance remain visible with the superseding audit.
+- Correct arithmetic: **55 + 10 = 66 - 1 = 65/100**, **37/67** gates met. All 90 source tests, weights, dependencies, resource limits, baseline and policy hash remain unchanged.
+- Repair publication verification through an explicit supplemental inventory while preserving the frozen 62-file release and all original input pins. A separate gzip-header adapter preserves the complete mathematical payload and existing archive bytes. Neither repair changes a scientific claim or earns a point.
+- The December 8 direct Konishi target still lacks its full interacting-survivor identification. The earlier intrinsic observable independently satisfies the definition gate. The unresolved F4 second map, SO19 higher-page decision and broader censuses remain partial; overlapping supporting rank/count improvements are not added twice.
+
 ## Exact physical probe and complete SO19 relation inventory — 2026-12-08 — 55/100 unchanged
 
 - [Immutable scientific packet and independent reviews](https://github.com/lbotao399-stack/quantum-lifts-results/commit/7b0c12cf2cb885e9a8868c970e6e58b5885ae561) precede this evidence assessment.
@@ -10,6 +20,688 @@
 - The source-order audit distinguishes charge-only cutoffs `10,13,14` from the stronger `7,10,11` under the inherited full Taylor-Ward selection. The native jet-excess-one reduction to bare Q0/Q1 is attributed to its prior proof. No fifth differential or final-page decision is inferred; L-D05 is partial and earns zero.
 - Both tasks were remotely registered at `9e34a8844efccbfb967e6f2f689fef9368caf2ad` before their new probe or orthogonal calculations. The index test is explicitly retained as a separate supporting calculation, not an unseen prediction. Independent checks preserve their shared-input boundaries.
 - The sole score remains **55/100**, with **27/67** gates met. All 90 source tests, weights, prerequisites, baseline and policy hash remain unchanged. No physical-chaos, all-order-survival, performance or new-lift point is awarded.
+
+## Dotted spin on three mixed Ward kernels
+
+The fifth Cartan-power kernel contains one dotted-spin singlet. Both sixth Cartan-power vectors and the Casimir-75 vector are singlets. The surviving combinations satisfy all $435+3\cdot1920=6195$ rational coordinate equations. The homogeneous upper bound is $3397$. [Spin action and certificate](../algorithms/f4_complete_source_20261124/D04_STATUS.md#dotted-spin-projection-of-three-mixed-kernels)
+
+## Rank of the sextic scalar at Casimir 75
+
+The mixed Ward equation on $(0,0,1,3)$ has rational rank $64$ and nullity one. All $114324$ coefficients of the remaining relation vanish. The homogeneous upper bound is $3398$. [Seeds, minor and direct substitution](../algorithms/f4_complete_source_20261124/D04_STATUS.md#the-sextic-scalar-at-casimir-75)
+
+## Sixth Cartan-power Ward rank
+
+The seventh-power $F_4$ mixed Ward equation removes 25 of the 27 coefficients of scalar type $(0,0,0,6)$. Two independent rational null vectors give zero in all 228648 tested coordinates. The homogeneous upper bound is $3462$. [Rational kernel and transposed minor](../algorithms/f4_complete_source_20261124/D04_STATUS.md#sixth-cartan-power-in-the-mixed-ward-equation)
+
+## Ten nested-bracket derivative types
+
+Ten additional irreducible colour types remove another $181+277=458$ marked Ward rows. Their dimension sum is $1154906$. Two native modular replays reproduce all ten rational projection witnesses. [Nested-bracket calculation](../algorithms/f4_complete_source_20261124/D04_STATUS.md#ten-further-marked-derivative-types)
+
+## Seventh-power mixed Ward rank and bracket derivatives
+
+On the fifth Cartan power, a nonzero order-23 minor and 60960 vanishing rational coefficients leave two kernel vectors among 25 columns. The homogeneous bound is $3487$. Seven additional total-derivative copies remove $48+73=121$ marked rows, giving upper bounds $10020$ and $15181$ before the remaining Ward equations. [Rational rank and null vectors](../algorithms/f4_complete_source_20261124/D04_STATUS.md#the-fifth-cartan-power-in-the-mixed-ghost-equation) · [Native derivatives and Casimir replay](../algorithms/f4_complete_source_20261124/D04_STATUS.md#total-derivatives-of-six-scalar-brackets)
+
+## Three-colour degree-fourteen product ranks
+
+Two new Taylor diagrams have negative and positive multiplicities $(43,37)$ and $(26,26)$. Three direct product ranks $521,599,626$ classify all 75 additional ordinary charge blocks at levels 29 and 30. The joint quotient by stable classes, proper products and translations on the 6013 resolved positive charges has dimension $329-84=245$. [Native ranks and independent replays](../algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-fourteen-product-ranks)
+
+## Protected scalar pairings under orthogonal-symplectic duality
+
+The common rank-three Weyl measure predicts the two-point forms of the entire single-scalar charge window through degree eight. Direct defining-matrix Wick contractions for $SO(7)$ and $Sp(3)$ reproduce the three registered off-diagonal ratios and the full Gram matrices of ranks $1,2,3,4$. The broader perturbative census required by L-F06 is open. [Predictions, operator dictionary and physical coefficients](../algorithms/so7_sp3_protected_pairings/README.md)
+
+## Complete four-colour level 24
+
+The four-colour Taylor diagram $(5,3,2,1)$ resolves the last 21 charges at level 24. An independent product calculation at $(1,1,3,3,3)$ gives seven nonzero minors of total order $16937$ at each prime. All 475 charges now have exact final dimension, stable image, proper-product rank and quotient by translations. [Full level and the three higher-degree diagrams](../algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-24)
+
+## Seventh-power adjoint marked-scalar sector
+
+The five-spectator quotient leaves one adjoint marking. Cartan evaluations on the projected Gram split are nonzero in all three summands $1,324,1053$. The split is disjoint from the scalar-bracket image, so the prescribed Ward functional can vanish on the entire marked adjoint. An independent exact calculation reproduces the Cartan minor $-69120/91$ and the two proportional ghost rows. [Sector proof](../algorithms/f4_complete_source_20261124/D04_STATUS.md#the-adjoint-marked-scalar-sector-has-zero-second-pairing)
+
+## Four-colour cohomology at high dotted spin
+
+The native rotation $(5,1,5,0,0)$ fixes the odd and even multiplicities $50$ and $51$ of $(6,2,1,1,1)$. This resolves $24+45+36+15=120$ additional ordinary charges at levels 25 through 28. At $(5,0,5,1,0)$ the independently evaluated proper-product determinants have total order $389$. [Charge and rank certificates](../algorithms/su_full_jet_census_20261206/README.md#four-colour-cohomology-at-high-dotted-spin)
+
+## A differentiated-scalar constraint at the seventh power
+
+In the $F_4$ scalar-singlet channel the native marked split gives $24624^2=606341376$. This imposes one independent constraint after the mixed-ghost equations, giving the combined homogeneous upper bound $3511-1=3510$. The full inhomogeneous intersection remains open. [Marked cochain, invariant projection and receipt](../algorithms/f4_complete_source_20261124/D04_STATUS.md#a-differentiated-scalar-constraint-on-the-singlet)
+
+## Two further colour types in the seventh-power Ward equation
+
+For the highest summands of the cubic and quartic symmetric powers of the 26-dimensional $F_4$ module, the mixed-ghost Ward matrices have rational ranks $13$ and $23$ and nullities $1$ and $1$. Independent bracket evaluations reproduce $21168+177120=198288$ coefficients modulo 1009. The homogeneous-dimension bound falls from $3547$ to $3511$. The differentiated-scalar equations and the full second differential remain open. [Matrices, kernels and replay](../algorithms/f4_complete_source_20261124/D04_STATUS.md#symmetric-powers-of-the-26-dimensional-colour-representation)
+
+## Proper products at Taylor degrees thirteen and fourteen
+
+Independent evaluations of 34 determinants give ranks $398,489,350,955,1121$ at three colours and $814$ at four colours. Together with earlier determinants they extend the joint quotient calculation by $447+111=558$ positive charges. [Full charge tables](../algorithms/su_full_jet_census_20261206/README.md#proper-products-at-taylor-degrees-thirteen-and-fourteen)
+
+## Eleven further Taylor multiplicities
+
+Across the two unitary windows, 145 adjacent differential ranks give 264 additional exact ordinary charges. The final dimensions on the resolved charges are $4108507$ for $SU(3)$ and $3020894$ for $SU(4)$. [Length and charge certificates](../algorithms/su_full_jet_census_20261206/README.md#eleven-further-taylor-multiplicities)
+
+## Six vanishing second differentials
+
+Graviton-product ranks $341,353,463$ and the earlier diagonal minors determine the Cartan kernels of six full target rotations. The three-colour dimensions on 21 additional final-page charges sum to $32367$. The lower bound over the full three-colour window increases by $2470$. [Native ranks and charge support](../algorithms/su_full_jet_census_20261206/README.md#six-vanishing-second-differentials)
+
+## Six higher-degree Taylor multiplicities
+
+Two-prime adjacent differential ranks and conjugation-resolved indices determine four Taylor diagrams at three colours and two at four. The newly certified classical dimensions total $3927319-3654556=272763$ and $2963462-2894246=69216$. At three colours $5714-5693=21$ classically resolved charges still meet possible higher differentials. [Minors, character replay and charge counts](../algorithms/su_full_jet_census_20261206/README.md#six-higher-degree-taylor-multiplicities)
+
+## Complete three-colour level-26 product and translation ranks
+
+All 615 classical charges now have exact joint ranks. The independent calculation detects $9325$ proper products on the diagonal of the balanced charge and recovers the other two from the derivative-free graviton kernel. In the four-colour window a further $9479$ product columns close the nine outstanding product ranks among charges with known cohomology. The joint quotient by stable classes, proper products and both dotted translations has dimension $245$ across the 5491 classified positive three-colour charges and zero across 4030 four-colour charges. [Certificates and charge tables](../algorithms/su_full_jet_census_20261206/README.md#the-complete-three-colour-level-26-product-space)
+
+## Proper products on four mixed Taylor charges
+
+Independent evaluations of the integral trace products at primes 1000003 and 1000033 give $752+2275+414+1385=4826$ independent classes. The joint stable-colour and product census covers 5452 of 7363 positive three-colour charges and 4021 of 5542 positive four-colour charges. L-B06 remains partial. [Length ranks and reproduction](../algorithms/su_full_jet_census_20261206/README.md#proper-products-on-four-mixed-taylor-charges)
+
+## Stable colour in the two unitary windows
+
+The classical stable-colour and proper-product ranks are now exact together on 5243 nonzero three-colour charges and 3841 nonzero four-colour charges. Their fortuitous quotients have dimensions 329 and zero. At three-colour degree eleven the stable image has dimension $2070090-255=2069835$ through level 30. [Stable trace proof and per-charge ranks](../algorithms/su_full_jet_census_20261206/README.md#stable-colour-and-the-proper-product-quotient)
+
+## Wrapped D3 pairings at six colours
+
+Four odd Slater states correspond to four dressed Pfaffians at scalar degree eleven. The independent skew-matrix calculation reproduces all fifteen two-point coefficients and the relation $(1,-12,12,32,-48)$. At dotted-first charge $(1,1,9,1,1)$ the four polarized descendants have Cartan multiplier $1210$ and survive every formal order. [Finite-rank proof and pairings](../algorithms/so6_wrapped_giant/README.md)
+
+## Complete proper-product characters at three-colour degree eleven and four-colour degree ten
+
+Mixed-weight determinants of orders totaling $130,275,94$ fix the last eight and five Taylor diagrams of the two quotients. The quotients by products and by products plus translations are now determined together on 5256 three-colour and 3862 four-colour positive charges. [Exact rank calculations](../algorithms/su_full_jet_census_20261206/README.md#complete-proper-product-characters-at-degrees-eleven-and-ten)
+
+## Complete three-colour level 26
+
+The $615$ three-colour dimensions sum to $910905$. The four-colour rotation $(4,2,5,0,0)$ isolates 124 copies of a degree-eleven Taylor diagram and settles nine additional level-24 charges. Signed-cycle arithmetic verifies the two product and translation quotient censuses. [Lengths, ranks and replays](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-26-and-product-quotients-in-both-windows)
+
+## Final-page indices on Taylor summands
+
+Separating the determinant-related Taylor summands adds $1834274$ to the three-colour formal survivor lower bound and $1438084$ to the four-colour bound. The independent calculation reconstructs all $1114+784$ parity components from the ordinary finite cochains. [Level-by-level bounds and certificates](../algorithms/su_full_jet_census_20261206/README.md#final-page-indices-on-taylor-summands)
+
+## Twelve-slot Taylor Ward identity
+
+The three-colour solve fixes 8857 rational coefficients. A four-colour replay passes 2349916 equations. Determinant-weight selection excludes 44 three-colour and 39 four-colour first-order rotation pairs. The lower bounds on the final formal dimensions rise by $3053444$ and $3572408$. [Colour separation, exact ranks and charge inventories](../algorithms/su_full_jet_census_20261206/README.md#twelve-slot-reverse-taylor-identity-and-the-first-differential)
+
+## Complete four-colour level-23 dressing quotient
+
+The balanced three-dot product minors have ranks $4495$ and $4751$ in the two conjugation parities. Proper products and dotted translations together span all $512754$ dimensions at level 23. The stable image is the entire cohomology. [Both calculations and all 390 charge quotients](../algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-modulo-proper-products-and-translations)
+
+## Complete four-colour level 23 and two first-order exclusions
+
+The last 24 charges contribute exactly $88794$ classes, giving $512754$ over all 390. At the balanced one-dot weight, six independent product minors of total rank $4625$ imply product saturation throughout its 132 charges. The resulting Cartan injections give two zero first-order maps and raise the four-colour formal bound through level 28 from $12372947$ to $12761735$. [Calculation and certificates](../algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-23-and-its-one-dot-products)
+
+## Formal survivor bounds in both unitary windows
+
+Pairing the residual even and odd cochains after reserving the proved permanent subspaces raises the final dimension bounds by $1824248$ at three colours and $4349153$ at four. Positive-character subtraction and Weyl differences reproduce the same 978 and 752 connected components. [Calculation and checks](../algorithms/su_full_jet_census_20261206/README.md#formal-survivor-bounds-from-rotation-characters)
+
+## 2026-12-07 — Four-colour level 23
+
+Four Cartan-injective rotations at two primes certify 366 of 390 charges. The full level contains at least $423960+88794=512754$ classes. At three colours two more rotations determine the length multiplicities of $(4,4,3,1)$ and $(5,3,3,1)$. [Certificates](../algorithms/su_full_jet_census_20261206/README.md#four-colour-level-23-and-two-additional-three-colour-rotations)
+
+## 2026-12-07 — Exterior translations of the three-colour seven-letter class
+
+The Taylor diagrams $(5,5,1),(5,5,2),(5,5,3)$ give $192+192+64=448$ formal permanent components. The pure length-seven first-order target has cohomology $819-407-412=0$. Fourteen integer determinants separate the iterated exterior derivatives in the classical quotient by stable classes, proper products and dotted translations. Together with the seed this gives $512$ dimensions, including $302$ through level 30. [Derivation and independent replays](../algorithms/su_full_jet_census_20261206/README.md#exterior-translations-of-the-three-colour-seven-letter-rectangle)
+
+## 2026-12-07 — Second reverse Ward identity and three further F4 mixed blocks
+
+The complete second-order reverse Taylor identity passes all $1545148$ rational output equations on $90304$ admitted colour assignments. A separate universal colour calculation has determinant $128$, and literal native trace reconnections agree on $432$ coefficients. The two previously unresolved maps into the three-colour length-nine diagram $(3,3,3,3)$ have rank zero. All 64 components survive formally, adding $6+1=7$ to the registered lower bound: $8596746+7=8596753$. The full source and every homogeneous first correction are retained; wider degree-twelve targets remain separate. [Exact identity, all-order proof and replay](../algorithms/su3_second_reverse_ward_20261207/README.md).
+
+For the seventh $F_4$ power, the scalar types $(0,0,0,3)$, $(0,0,0,4)$ and $(0,0,0,5)$ have complete rational ranks $13,23,23$ in $14,24,25$ columns. Separate implementations reconstruct $1920576$ matrix coefficients across two primes and verify $69852$ rational kernel coordinates. Each new type occurs once, so the remaining homogeneous bound is $3547-13-23-23=3488$. All $20936$ first-correction freedoms remain allowed. The other scalar types and differentiated-scalar intersection still prevent a complete second-map decision. [Full rational packets and independent decisive checks](../algorithms/f4_mixed_symmetric_20261207/README.md).
+
+The sole score remains **65/100**, with **37/67** gates met. The positive-only F-E05 test and the complete L-D04 and regional tests are unchanged. Concurrent level-26 census and translation work is preserved; the README's stale 62-point summary is corrected to the already-existing 65-point ledger, without new credit.
+
+## 2026-12-07 — Translation ranks modulo proper products
+
+A quadratic change of the dotted and exterior coordinates determines the product intersection from the two lower physical levels. At three colours the intersections are $374325,612262,996189$ at levels 26–28. At four colours they are $174972,307117,535848$ at levels 23–25. [Native identity and rank checks](../algorithms/su_full_jet_census_20261206/README.md#translation-ranks-modulo-proper-products)
+
+## 2026-12-07 — Both translation images at three-colour level 26
+
+The joint translation rank is $210396+210396-46236=374556$ across all 615 charges. Six native minors at the balanced mixed charge settle the intersection in all 66 mixed two-dot charges. Six further degree-twelve diagrams give exact cohomology in 579 charges. [Proof, native ranks and replay](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-26-cohomology-and-translations)
+
+## 2026-12-07 — Complete three-colour level-25 dressing quotient
+
+All $336840$ three-dot classes at level 25 are proper products, and $132564$ are translations. Across all 510 charges the dimension outside products and translations is $562152-(561918+228072-227844)=6$. The stable image has dimension $562146$. [Level-25 determinants and receipts](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-25-dressing-quotient) · [Product and translation characters at Taylor degrees nine and ten](../algorithms/su_full_jet_census_20261206/README.md#proper-products-and-translations-at-taylor-degrees-nine-and-ten)
+
+## 2026-12-07 — Exact three-colour level-25 cohomology
+
+All 510 charges at level 25 give 562152 formal permanent classes, including exactly 90024 proper products in the one-dot sector. Independent ranks at two primes saturate the signed-character bounds in all nine required four-column non-hook diagrams. They also settle 99 degree-twelve charges at level 26. Together with the other degrees, 516 level-26 charges contribute exactly 600750 classes. [Finite ranks, source pins and 409 length-resolved degree-twelve charges](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-25-cohomology)
+
+## 2026-12-07 — Level-25 five- and seven-dot primitive quotients
+
+Across 174 three-colour charges, the two formal cohomology dimensions are 131208 and 4080. The quotients by proper products and translations have dimensions $131208-131166-78924+78888=6$ and $4080-3888-3126+2934=0$. All six primitive classes belong to the previously identified $(5,5)$ diagram. [Traces, determinants and replay](../algorithms/su_full_jet_census_20261206/README.md#five-and-seven-dotted-slots-at-three-colour-level-25)
+
+## 2026-12-07 — Level-25 products and their Taylor components
+
+At three colours, the 156 charges with one dotted slot contain at least $90018+6=90024$ permanent proper products, including all 13458 translations. The balanced rotation has exactly 24 copies of $(4,3,3,2)$. Transporting the detected products in nine four-column diagrams adds $8748+16908+129546+77544=232746$ independent permanent dimensions through level 30, bringing the lower bound to $8596746$. [Trace minors, character calculation and overlap subtraction](../algorithms/su_full_jet_census_20261206/README.md#three-colour-proper-products-with-one-dotted-slot-at-level-25)
+
+## 2026-12-07 — Three-colour index and dotted-spin survival bounds
+
+Levels 25 and 26 have at least $562152$ and $910905$ formal permanent classes. At degree twelve, removing previously counted narrow diagrams and hooks leaves $28512+204081$ additional dimensions there. Dotted spin and the nine-slot Ward identity protect at least $2960087$ further dimensions at levels 27 through 30. The registered three-colour lower bound is $5171320+232593+2960087=8364000$. [Character calculations and length bounds](../algorithms/su_full_jet_census_20261206/README.md#degree-twelve-survivors-from-the-finite-cochain-character)
+
+## 2026-12-07 — All 56 three-colour degree-eleven Taylor diagrams
+
+The 1260 registered degree-eleven charges give $1009436+1060654=2070090$ permanent classes. The full-window lower bound is $4885425-1784195+2070090=5171320$. An order-$r$ source outside the derivative-free face with target degree at least twelve requires physical level at least $2(12+r)+1$. This excludes every third and higher differential throughout the three-colour window. [Exact character, native minors and independent replays](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-degree-eleven-character)
+
+## 2026-12-07 — Degree-eleven three-colour product and translation classes
+
+At three colours the degree-eleven Taylor diagrams $(6,5)$ and $(7,4)$ contribute 2176 permanent components. Proper products account for 2048, and the remaining 128 belong to the copy containing the translation of the seven-letter primitive. [Native ranks and rational representatives](../algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-eleven-diagrams-at-pure-dotted-charge)
+
+## 2026-12-07 — Complete four-colour rectangle and two three-colour source diagrams
+
+The four-colour rectangle $(6,6)$ has classical copy counts $1,1,2,1$ at lengths $4,6,8,9$ and zero at all other lengths. The first four copies are products of completed lower-degree classes. The last is the nine-letter primitive. Together they give 320 formal permanent dimensions. At three colours the unresolved level-29 and level-30 second-order sources reduce to $(4,3,3,3,1)$ and $(4,4,3,3)$. Forward shears exclude loss of the six-dimensional target without loss of the top singlet. [Four-colour maps and products](../algorithms/su_full_jet_census_20261206/README.md#all-lengths-of-the-four-colour-rectangle) · [Second-order sources](../algorithms/su_full_jet_census_20261206/README.md#two-source-diagrams-for-the-three-colour-second-differential)
+
+## 2026-12-07 — All 64 components of the nine-letter rectangle survive
+
+The first differential commutes with the Taylor action with the graded sign. Its corrected lowering identity passes $764799$ rational equations on four-colour generators and ordered pairs through five slots. At second order only the target $(5,5,0,0,0)$ at length eight is allowed, and its Cartan kernel vanishes. The 64 classes at levels 30 through 36 survive every formal perturbative order. [Calculation and replay](../algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-of-all-64-four-colour-components)
+
+## 2026-12-07 — Complete rank classification of the nine-letter rectangle
+
+At negative parity and length nine the $(6,6)$ Taylor diagram has primitive multiplicity one at four colours and zero at every other unitary colour number $N\geq2$. Independent determinants certify all ten finite adjacent ranks. At seven colours the three cochain dimensions equal the stable dimensions. All three frozen predictions hold. [Registration, proof and replays](../algorithms/su_full_jet_census_20261206/README.md#the-nine-letter-rectangle-at-every-colour)
+
+## 2026-12-07 — Preregistered rank-three unitary discovery
+
+At four colours the first charge selected among 87 is $(6,6,0,0,0)$. A rational nine-letter negative-parity cycle has nonzero Cartan restriction. The stable dimension in its parity is zero, all 45 possible nontrivial lower factor charges have zero negative cohomology, and the two degree-eleven translation sources have zero length-nine diagonal restriction. An independent polarized matrix-unit calculation cancels all 8016 derivative terms on complete finite frames of total dimension 4542. The earlier four-colour threshold belongs to a different Taylor diagram. [Registration, explicit representative, inventory and replay](../algorithms/su_full_jet_census_20261206/README.md#preregistered-four-colour-discovery-at-dotted-charge-66)
+
+## 2026-12-07 — Exact unitary rank dependence of the primitive rectangle
+
+At four and five colours the negative-parity length-seven dimensions at weight $(5,5,0,0,0)$ are exhausted by the adjacent ranks, $1157-683-474=0$ and $1291-726-565=0$. The cochains at lengths six, seven and eight are already stable at six colours. The 64-component diagram occurs at three colours and disappears at every higher colour. [Finite minors and stable-range proof](../algorithms/su_full_jet_census_20261206/README.md#disappearance-of-the-rectangle-at-four-and-all-higher-colours)
+
+## 2026-12-07 — Primitive three-colour class and complete level 24
+
+The 475 charges at level 24 give $344823$ permanent classes, with $247$ dimensions modulo proper products and one dimension modulo both products and translations. The remaining seven-letter class is the unique level-24 component of the primitive Taylor diagram $(5,5)$. Its 64 components occupy 54 ordinary charges at levels 24 through 30. A rational trace, a nonzero diagonal coefficient and stable acyclicity certify fortuity. The two new degree-eleven rotation witnesses raise the permanent lower bound through level 30 by $126464$ to $4885425$. [Proof and reproduction](../algorithms/su_full_jet_census_20261206/README.md#the-primitive-three-colour-class-at-level-24)
+
+## 2026-12-07 — Complete three-colour level 23
+
+The three missing rotation sectors have zero Cartan kernel at every length. The full level has $210198+82914-82716=210396$ classes across all 390 ordinary charges. The quotient by proper products has dimension $198$ and is spanned by translations. Ten rotation witnesses certify 44 Taylor diagrams at degree eleven. Their $1657731$ permanent classes raise the three-colour bound through level 30 to $4758961$. [Proof, minors and second-prime replay](../algorithms/su_full_jet_census_20261206/README.md#complete-three-colour-level-23-from-rotation-highest-weights)
+
+## 2026-12-07 — Degree-twelve Cartan restriction and the nine-slot Taylor identity
+
+At three colours the balanced length-nine block has classical dimension $11316-5439-5739=138$ and Cartan rank $137$. All $9674274$ native component equations of the first-order reverse Taylor identity vanish with the solved correction. The three-colour narrow degree-thirteen dimension is $703356$, with every class permanent. Two order-two channels of dimensions $6$ and $1$ remain possible at degree twelve. The full-window lower bounds are $4419225$ and $6992392$. [Ranks, proof and replay](../algorithms/su_full_jet_census_20261206/README.md#degree-twelve-cartan-kernel-and-the-first-differential)
+
+## 2026-12-07 — All hooks at the registered unitary endpoints
+
+At three colours the six additional Taylor hooks give $14315+53364+32791=100470$ permanent classes. At four colours six hooks give $4410+50925+64495=119830$. The full-window lower bounds are $3930526$ through level 30 and $6248397$ through level 28. The computation checks 64 auxiliary Cartan determinants and counts each ordinary charge inside its original endpoint. [Proof and coefficients](../algorithms/su_full_jet_census_20261206/README.md#all-taylor-hooks-in-the-registered-windows)
+
+## 2026-12-07 — Four-colour level-22 product quotient
+
+All 360 charges give $294975+99354-98961=295368$ independent classes. The quotient by proper products has dimension $393$. Translations span this quotient. All determinants and rational ranks replay from the level-19 parent archive. [Certificates and reproduction](../algorithms/su_full_jet_census_20261206/README.md#products-and-translations-at-four-colour-level-22)
+
+## 2026-12-07 — Three-colour degree-eleven Cartan image
+
+Two more injective charges give $1175915$ classes in 34 Taylor diagrams. Three ordinary-weight inequalities, with nonnegative coefficients $768,384,384$, give $69504+72576=142080$ further permanent classes. Accounting for the 2220 already counted at level 23 raises the full-window lower bound from $3459148$ to $3830056$. [Native minors, weight identities and exact replay](../algorithms/su_full_jet_census_20261206/README.md#three-colour-degree-eleven-image-through-level-30)
+
+## 2026-12-07 — Three-colour level 23 and degree-eleven Taylor diagrams
+
+Four new charge calculations extend the certified diagrams from $22$ to $32$. Their two parity totals give $477797+467070=944867$ permanent degree-eleven classes. At physical level 23 the evaluated product and translation images have joint rank $210198+82914-82716=210396$. Native upper bounds close 366 of 390 charges. The full-window lower bound through level 30 is $3459148$. [Determinants and charge bounds](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-23)
+
+## 2026-12-07 — Complete derivative-free level 30 for both gauge families
+
+At symplectic highest weight $(7,5,3)$ the remaining two cohomology dimensions are $66796-36639-30058=99$ and $60833-24194-36639=0$. The $99$ proper products have joint determinant $74$ modulo $251$. This completes all $171+170$ nonempty symplectic and exceptional blocks. The formal permanent dimensions are $169249$ and $21926$. [Rank proof and reproduction](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-final-symplectic-column)
+
+## 2026-12-06 — Four-colour cohomology at levels 21 and 22
+
+At level 21 proper products and translations span $168708+55986-55606=169088$ classes. At level 22 the dotted and derivative-free sectors contribute $269445+25923=295368$. The cumulative dimension is $683582$. At Taylor degree eleven the 16 narrow diagrams give $835812$ classes. Including the wider hooks gives a full-window lower bound of $6128567$ permanent classes. [Native minors and character checks](../algorithms/su_full_jet_census_20261206/README.md#four-colour-levels-21-and-22)
+
+## 2026-12-06 — Three-colour level-22 product and translation quotients
+
+Across all 360 charges proper products have rank 127647, translations have rank 49614 and their intersection has dimension 49419. The joint rank equals the complete cohomology dimension 127842. [Representatives and native readback](../algorithms/su_full_jet_census_20261206/README.md#products-and-translations-at-three-colour-level-22)
+
+## 2026-12-06 — Symplectic (6,5,4) and the derivative-free perturbative spectrum
+
+The final two spins at $(6,5,4)$ give zero and 37 classical classes. All 37 have proper-product witnesses, including one with vanishing Cartan restriction. At level 30 all 21926 exceptional classes and at least 169195 symplectic classes survive perturbatively. [Native cohomology](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-column-at-654) · [Perturbative proof](../algorithms/bmn_level_census_20261205/README.md#perturbative-survival-at-level-30)
+
+## 2026-12-06 — Three-colour degree ten and physical level 22
+
+The two remaining degree-ten Taylor diagrams are detected at $(4,4,1,1,0)$. All $634054$ classes of that degree are permanent. At physical level 22 the 360 charges contribute $121113+6729=127842$ permanent classes. At degree eleven the native Cartan minors and an independent character solve give $188755+188444=377199$ permanent classes in 22 diagrams. The full-window lower bound is $2889260$. [Derivation and certificates](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-22-and-the-degree-eleven-cartan-image)
+
+## 2026-12-06 — Three-colour level 21 and the complete fourth-order exclusion
+
+The proper products and translations span $76890+29424-29216=77098$ classes in all 290 three-colour charges at level 21. The last six level-29 fourth differentials have an 83-dimensional Cartan-injective target. All 31 possible three-colour fourth maps through level 30 vanish. The degree-ten Taylor calculation raises the full-window lower bound by $620230-184590=435640$ permanent classes. [Certificates and reproduction](../algorithms/su_full_jet_census_20261206/README.md#three-colour-level-21-and-the-last-fourth-order-target)
+
+## 2026-12-06 — Both unitary full-jet censuses through physical level 20
+
+The $210+270$ ordinary charges at levels 19 and 20 are resolved at both ranks, with cumulative dimensions $112799$ and $219126$ through level 20. All 13 possible $SU(3)$ fourth differentials at level 30 vanish. Recomputing the degree-nine and degree-ten Taylor characters raises the full-window permanent-class lower bounds to $2348388$ and $4958342$. [Native ranks and charge inventory](../algorithms/su_full_jet_census_20261206/README.md#complete-unitary-census-through-physical-level-20)
+
+## 2026-12-06 — Permanent unitary Taylor hook classes
+
+The unitary census resolves 12 wider Taylor hooks at three colours and six at four. Their Cartan-detected graviton classes and the reduction of possible incoming ranks increase the disjoint permanent-class bounds by $537496+7060=544556$ and $439948+8640=448588$. [Ranks, proof and replay](../algorithms/su_full_jet_census_20261206/README.md#permanent-taylor-hook-classes)
+
+## 2026-12-06 — Complete maximal-length cohomology in both full-jet windows
+
+At maximal letter length, diagonal restriction identifies the full classical cohomology with the signed permutation invariants of the traceless first Taylor coefficients. All 51921 three-colour and 271472 four-colour classes survive. Removing the overlap with the preceding Taylor calculation raises the two permanent lower bounds to 1578393 and 4197938. [Proof, exact counts and replay](../algorithms/su_full_jet_census_20261206/README.md#all-maximal-length-classes-and-their-perturbative-fate)
+
+## 2026-12-06 — Permanent Taylor descendants above degree ten
+
+All-order forward Taylor shears give closed representatives for 1944180 three-colour and 4693143 four-colour classes above Taylor degree ten. Bounding every incoming order in its dotted-spin and flavour representation proves that at least 1352117 and 3563848 survive. [Derivation and ordinary multiplicities](../algorithms/su_full_jet_census_20261206/README.md#closed-taylor-descendants-above-degree-ten)
+
+## 2026-12-06 — Complete derivative-free perturbative source counts at both unitary endpoints
+
+The 172 three-colour and 145 four-colour Fortuity highest-weight columns reproduce every positive-level native derivative-free cochain dimension. Quantum products and the existing R-007 completion account for all 123629 and 408181 classes including the unit. At level 28 all six fourth-order source charges consist of graviton products at both ranks. [Reconstruction, native checks and inputs](../algorithms/su_full_jet_census_20261206/README.md#derivative-free-sources-and-the-fourth-differential-at-level-28)
+
+## 2026-12-06 — Complete four-colour level 19 and Taylor-diagram cohomology
+
+The $26$ independent endpoint determinants complete all $210$ four-colour charges at level 19. Degrees nine and ten supply $98670+48279$ three-colour and $342415+135390$ four-colour permanent classes. At three colours the unique fifth-order charge arrow through level 30 has zero image. [Proof and certificates](../algorithms/su_full_jet_census_20261206/README.md#the-four-colour-level-19-census-and-taylor-summands)
+
+## 2026-12-06 — Vanishing of the complete symplectic spin-two row
+
+The last highest-weight calculation gives $32354-9205-23149=0$ at $(6,5,4)$. All $136$ ordinary weights have zero spin-two cohomology. This resolves $170+167=337$ of the $341$ nonempty blocks in the two-family level-30 census. [Rational ranks and native replay](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-row-at-spin-label-two)
+
+## 2026-12-06 — Permanent dressed classes at physical levels 19 and 20
+
+At three colours the two levels have at least $27612$ and $46236$ permanent classes. At four colours the bounds are $54420$ and $96243$. Their Cartan minors and the independent exterior-polynomial replay cover all $960$ rank and charge pairs. [224511 independent classes](../algorithms/su_full_jet_census_20261206/README.md#permanent-products-and-translations-at-levels-19-and-20)
+
+## 2026-12-06 — Complete symplectic spin-five cohomology at level 30
+
+The last highest-weight multiplicity is $34128-23714-10380=34$ at $(6,5,4)$. The full spin-five row has $9371$ proper-product classes and restriction cokernel dimension $43669$. [Native boundaries and the full restriction character](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#complete-symplectic-cohomology-at-spin-label-five)
+
+## 2026-12-06 — All fourth-order unitary maps through physical level 27
+
+The joint outgoing differential and Cartan minors prove injectivity in the complete level-26 and level-27 targets. All five allowed sources at those two levels have zero induced fourth differential. [Proof and determinant replay](../algorithms/su_full_jet_census_20261206/README.md#fourth-order-targets-through-level-27)
+
+## 2026-12-06 — Symplectic level-30 spin-two cohomology at (7,5,3)
+
+The two adjacent boundary ranks exhaust the $43491$ cochains in this flavour block. The symplectic census now resolves 165 of 171 nonempty blocks. [Exact minors and independent reconstruction](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-spin-two-block-at-753)
+
+## 2026-12-06 — Cartan injectivity in all Taylor degrees through eight
+
+Cartan-injective native charges detect all 67 allowed diagrams. This proves perturbative survival of all 193173 classes in that domain, including 93326 above physical level 18. Every allowed arrow through level 19 lands inside the injective region. [Exact weight tests and page bounds](../algorithms/su_full_jet_census_20261206/README.md#perturbative-survival-through-taylor-degree-eight)
+
+## 2026-12-06 — Full unitary level 18
+
+At $SU(3)$ and $SU(4)$ the classical dimensions and Cartan ranks at level 18 are $16329$ and $30603$. Under the pagewise Cartan theorem every induced map vanishes, including the third differential. Each rank contributes 3510 complete charge, length and parity blocks. [Representatives, minors and proof](../algorithms/su_full_jet_census_20261206/README.md#complete-level-18-and-cartan-restriction)
+
+## 2026-12-06 — All unitary classical multiplicities through Taylor degree eight
+
+At each rank, the character matrices for 67 partitions across nine degrees resolve 19734 native blocks. The stable image has dimension $74438$ for three colours and $118735$ for four. Proper products span $72539$ and $115451$ dimensions. [Exact multiplicities and signed-cycle verification](../algorithms/su_full_jet_census_20261206/README.md#classical-cohomology-through-total-taylor-degree-eight)
+
+## 2026-12-06 — Full classical and perturbative unitary census at level 17
+
+Level 17 adds $9558+17064=26622$ permanent classes across 5016 registered blocks. Both raw second-order rank sums are 48. All induced differentials vanish after the allowed corrections. At both ranks, proper products and translations span every level-17 class. [Native certificates and independent trace calculation](../algorithms/su_full_jet_census_20261206/README.md#complete-classical-and-perturbative-cohomology-at-level-17)
+
+## 2026-12-06 — One-direction cohomology at every derivative order
+
+Theorem B of Fishel, Grojnowski and Teleman identifies the full native one-dotted, one-flavour cohomology. Its trace generators and translation images give $8692+7124=15816$ exact charge, length and conjugation blocks through the two registered endpoints. All $6739+8353=15092$ classes survive every allowed perturbative order. [Native trace generators and independent minors](../algorithms/su_full_jet_census_20261206/README.md#one-dotted-direction-at-every-derivative-order)
+
+## 2026-12-06 — Full perturbative survival through level 16 at three and four colours
+
+The coupled native equations have parity-preserving corrections for every one of the $13064+20796=33860$ classical basis vectors. The raw second-order rank sums are $29$ at both ranks. All induced first- and second-order ranks vanish. [Explicit lifts and separate trace replay](../algorithms/su_full_jet_census_20261206/README.md#perturbative-fate-through-level-16)
+
+## 2026-12-06 — Complete symplectic (7,4,4) column
+
+At spin labels three and four the cohomology multiplicities are $52$ and $0$. All 52 classes are proper products, with Cartan rank $51$. The two-family level-30 census resolves $170+164=334$ of 341 nonempty blocks. [Adjacent ranks and integral Cartan relation](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-column-at-744)
+
+## 2026-12-06 — Complete unitary full-jet cohomology through level 16
+
+Every full-jet block through level 16 is resolved for $SU(3)$ and $SU(4)$. The classical cohomology dimensions are $13064$ and $20796$. All classes lift to stable rank. The positive-degree quotients by proper products and translations have dimensions $104$ and $232$. [Cycle representatives, duals and level counts](../algorithms/su_full_jet_census_20261206/README.md#complete-classical-cohomology-through-level-16)
+
+## 2026-12-06 — Complete symplectic (8,4,3) column
+
+The classical multiplicities are $13,123,46,1$ at spin labels $1,3,5,7$ and zero at every other spin. The spin-three Cartan kernel has dimension $70$ after flavour multiplicity. At $(7,5,3)$ the fifth-spin multiplicity is $52$. The census resolves $170+162=332$ of 341 nonempty blocks. [Boundary and product certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-column-at-843)
+
+## 2026-12-06 — Complete unitary finite-colour cochain characters
+
+At all 293952 registered native charge, length and parity blocks, a second calculation reproduces the finite-colour character, stable character and identity dimension. The empty cochain counts are $77010$ for three colours and $54781$ for four. In nonempty spaces, the outgoing identity test excludes fortuity in $17806$ and $18518$ blocks respectively. [Exact tables and independent checks](../algorithms/su_full_jet_census_20261206/README.md#exact-cochain-and-finite-colour-identity-dimensions)
+
+## 2026-12-06 — Unitary full-jet census and one-flavour cohomology
+
+The frozen $SU(3)$ and $SU(4)$ domains contain $172270$ and $121682$ charge, length and parity blocks, including empty spaces. The one-flavour calculations resolve $2224$ and $1948$ blocks. Their cohomologies have dimensions $469$ and $883$. Proper products and holomorphic translations intersect in dimensions $108$ and $180$. [Block lists and exact calculation](../algorithms/su_full_jet_census_20261206/README.md)
+
+## 2026-12-06 — Polarized scalar products and the complete symplectic (6,6,3) column
+
+The quadratic and quartic trace images at spin five have dimensions $4320,720$ and zero intersection. Commuting two quadratic traces accounts for the entire $720$-dimensional kernel. At spin three the 28-dimensional $(9,3,3)$ Cartan-kernel representation lies in the scalar product image. The complete $(6,6,3)$ column brings the census to 328 of 341 blocks. [Polarized multiplication](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#all-scalar-factors-at-symplectic-spin-five) · [Native column](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-symplectic-column-at-663)
+
+## 2026-12-06 — Quadratic scalar multiplication into symplectic level 30
+
+The complete derivative-free source levels 18, 22 and 26 have dimensions $2653,11982,47640$. Multiplication by the indicated powers of the native quadratic trace is injective at all three levels. At level 30 the spin-five cohomology at $(8,4,3)$ has dimension $46$ and is spanned by proper products. The two-family census covers 326 of 341 nonempty blocks. [Scalar multiplication](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#quadratic-scalar-multiplication-into-symplectic-level-30) · [Spin-five ranks](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-fifth-spin-block-at-843)
+
+## 2026-12-06 — Symplectic spin two at flavour weight (6,6,3)
+
+The adjacent native boundary ranks exhaust all $6382+15453=21835$ cochains. The level-30 census covers 155 of 171 symplectic blocks and all 170 exceptional blocks. [Boundary minors](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-second-spin-block-at-663)
+
+## 2026-12-06 — Native symplectic and exceptional product specialization
+
+The complete spin-one specialization has rank $8431$ and kernel dimension $65158$. At spin seven it is an isomorphism on all 80 classes. Five further cohomology blocks complete the symplectic spin-one row and the $(7,6,2)$ column. The census covers 154 of 171 symplectic blocks. [Specialization matrices](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#specialization-on-native-cohomology-at-spins-one-and-seven) · [Boundary ranks](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#completion-of-the-symplectic-spin-one-row)
+
+## 2026-12-06 — Complete symplectic level-30 flavour singlet
+
+The singlet has multiplicities $1,4,7$ at spin labels $1,3,5$ and zero elsewhere. The spin-one multiplicity at highest weight $(8,4,3)$ is $13$. Proper-product minors attain all three newly verified bounds. This resolves 149 of 171 nonempty symplectic blocks. [Exact boundary ranks and products](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-symplectic-flavour-singlet)
+
+## 2026-12-06 — Complete level-30 Cartan product index
+
+At $Sp(3)$ spin label three the universal proper products have Cartan rank $86039$. Across all spins their rank is $169079$, leaving index difference $170$ at five highest weights. Four new native cohomology multiplicities complete the $(8,5,2)$ column and bring the symplectic census to 146 of 171 nonempty blocks. [Index and weight decomposition](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#symplectic-proper-products-and-the-native-index) · [Native ranks and products](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-completed-symplectic-column-at-852)
+
+## 2026-12-06 — Symplectic spin-five product character
+
+At level 30, the universal proper products span a $9371$-dimensional subspace on the symplectic Cartan at $2J=5$. Restriction to the exceptional plane has kernel dimension $9371-2428=6943$ on this subspace. Native differential and product minors also give cohomology multiplicities $140$ at $(8,5,2)$, $2J=3$, and $7$ at $(5,5,5)$, $2J=5$. The symplectic census covers 142 of 171 nonempty blocks. [Product character](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#symplectic-proper-products-at-spin-five) · [Native cohomology](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md)
+
+## 2026-12-06 — Four symplectic level-30 blocks
+
+At $(7,6,2)$ and $2J=3$ the cohomology has multiplicity $82$. At $(6,6,3)$ and $2J=1$ it has multiplicity $3$. Proper products span both spaces. The spin-two cohomology vanishes at $(8,5,2)$ and $(5,5,5)$. This resolves 140 of 171 nonempty symplectic blocks. [Exact ranks and witnesses](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#four-symplectic-boundary-calculations)
+
+## 2026-12-06 — Trace-zero Cartan specialization
+
+All exceptional Weyl-invariant Cartan tensors lift to symplectic ones. At level 30 the specialization has kernel dimension $271146-28115=243031$. On the spin-one product images the kernel dimension is $73589-8431=65158$, and on the Cartan cokernels it is $4585-182=4403$. At spin seven the 80-dimensional product images are isomorphic. [Proof and finite checks](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#specialization-to-the-exceptional-cartan-plane)
+
+## 2026-12-06 — Symplectic spin-one Cartan restriction
+
+At level 30 the $Sp(3)$ spin-one restriction has rank $73589$ and cokernel dimension $4585$. Signed-colour orbit enumeration reproduces the Cartan target dimension $78174$. The native $(8,5,2)$ spin-one and $(7,6,2)$ spin-two cohomology dimensions are $24$ and $0$. [Restriction calculation](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#symplectic-spin-one-restriction) · [Native ranks](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#two-further-symplectic-blocks)
+
+## 2026-12-06 — Complete exceptional level-30 cohomology and colour restriction
+
+The four nonzero $G_2$ spin rows have dimensions $8431,10759,2656,80$. Proper products span every class in all 170 nonempty blocks. Of these $21926$ classes, $155+228=383$ lie in the Cartan kernel. The twelve archived parity bounds are attained separately. At $Sp(3)$ the spin-one multiplicities at $(7,4,4)$ and $(5,5,5)$ are $3$ and $1$. [Exact spectrum](../algorithms/bmn_level_census_20261205/data/flavour-spectrum-G2.json) · [Cartan dimensions and independent checks](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#the-complete-exceptional-restriction-map)
+
+## 2026-12-06 — Three complete level-30 flavour columns
+
+Spin-three cohomology at $G_2$ weight $(8,4,3)$ and $Sp(3)$ weights $(9,3,3),(9,4,2)$ has dimensions $5,79,162$. Proper products attain all three. Colour Cartan restriction has nullities $2,1,0$ on their highest-weight spaces. The adjacent even spins vanish in each column. [Rank calculations and native certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#three-complete-columns-at-spins-two-through-four)
+
+## 2026-12-06 — Two complete exceptional columns and the level-22 product map
+
+The full level-30 exceptional columns at $(6,6,3)$ and $(7,6,2)$ contain respectively $(2,9)$ and $(7,5)$ proper-product highest vectors at spins three and five. The quadratic-trace minor maps the four spin-three source copies at $(4,4,3)$ onto both target copies at $(6,6,3)$. On the full target isotypic component its scalar orbit has rank twenty and rank ten on the source Cartan kernel. Three additional middle-spin vanishing blocks and 29 proper products at symplectic $(9,4,2)$ are certified. [Complete columns](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-complete-exceptional-columns-at-663-and-762) · [Level-22 multiplication](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#multiplication-onto-the-two-spin-three-classes-at-663)
+
+## 2026-12-06 — Complete symplectic spin-six vanishing and exceptional spin-five products
+
+The last $Sp(3)$ spin-six multiplicity is $12865-2485-10380=0$. All 27 highest weights at this spin now vanish for each group. At exceptional weight $(6,6,3)$ the spin-two and spin-five multiplicities are zero and nine. Four exceptional spin-five representations contain 224 independent proper-product classes in the Cartan kernel. At symplectic weight $(9,3,3)$ the spin-one multiplicity is twelve. [Spin six](../algorithms/bmn_level_census_20261205/SPIN_SIX.md) · [Adjacent minors](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#adjacent-highest-weight-minors) · [Cartan kernels](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#spin-five-restriction-on-four-flavour-representations)
+
+## 2026-12-06 — The complete exceptional spin-one cohomology at level 30
+
+All 27 highest weights are resolved. The 8431 cohomology classes restrict injectively to a Cartan space of dimension 8613. Two explicit highest-weight Weyl sums extend the seven lifted copies at $(13,1,1)$ to nine. Their joint determinant is 316432 modulo 1000003. [Flavour decomposition and integral coefficients](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#the-cartan-restriction-image)
+
+## 2026-12-06 — Exceptional spin-one boundaries
+
+At level 30 the spin-one cohomology vanishes at flavour highest weights $(7,4,4)$ and $(8,4,3)$. The incoming native minors have orders 1449 and 2070 and determinants 139 and 156 modulo 251. [Cochain dimensions and certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#exceptional-spin-one-highest-weights)
+
+## 2026-12-06 — The four exceptional spin-five singlets
+
+The level-22 multiplication by $w_2$ has image dimension three in the level-30 singlet. Its restriction to the source Cartan kernel has rank two. The fifth flavour trace of $v_2$ completes the four-dimensional target. The symplectic $(8,6,1)$ column has proper-product dimensions $28,48,1$ at spins one, three and five. [Exact singlet calculation](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#the-four-spin-five-flavour-singlets) · [Complete symplectic column](../algorithms/bmn_level_census_20261205/data/highest-Sp3-8-6-1.zip)
+
+## 2026-12-06 — Direct level-30 highest-weight cohomology
+
+At symplectic $(7,7,1)$ the cohomology consists of ten proper products at spin one and seventeen at spin three. At $(8,6,1)$ the spin-three dimension is $10109-4763-5298=48$. At exceptional $(7,6,2)$ the spin-five dimension is $4159-1158-2996=5$. The census resolves 141 of 170 nonempty exceptional blocks and 120 of 171 symplectic blocks. [Native boundary and proper-product minors](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md#direct-symplectic-highest-weights)
+
+## 2026-12-06 — The lower-level source of the exceptional Cartan kernel
+
+All sixteen dominant ordinary weights at $G_2$ level 22 are resolved. The spin-three restriction kernel has dimension 42. Multiplication by two quadratic scalar traces and flavour variation maps onto the full 28-dimensional level-30 summand of highest weight $(9,3,3)$. The quotient by proper products vanishes throughout level 22. [Native product, boundary and restriction certificates](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#the-level-22-source-of-the-level-30-kernel)
+
+## 2026-12-06 — Unified score 62/100
+
+The two predeclared production windows pass L-C06. Five alternating pairs per group give median processor times of 251755 and 3993 microseconds for $G_2$, and 274232 and 6074 for $Sp(3)$. Both groups also pass against the independently implemented Python/FLINT control. The ledger records 34 of 67 gates and 17 points above the fixed baseline. [Complete timing receipts and independent replay](../algorithms/bmn_level_census_20261205/TWO_IMPURITY.md)
+
+## 2026-12-06 — Exceptional spin-six vanishing and a 28-dimensional Cartan kernel subrepresentation
+
+At spin six the last exceptional highest weight gives $5038-1109-3929=0$, completing all 27 positions. At spin three the two simple raising targets of the integral Cartan-null class have injective restrictions of ranks 77 and 113. Its highest weight $(9,3,3)$ generates 28 independent proper-product classes. [Spin-six calculation](../algorithms/bmn_level_census_20261205/SPIN_SIX.md) · [Flavour orbit](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md#flavour-orbit-at-spin-three)
+
+## 2026-12-06 — A nonzero class with zero Cartan restriction
+
+At exceptional ordinary weight $(9,3,3)$ and spin three, the cohomology has dimension $18307-8132-10025=150$. All 150 classes are products. One integral combination vanishes on every Cartan polynomial coefficient and has noncommuting replacement determinant 123 modulo 251. The full column and sixteen spin-six highest-weight certificates bring the resolved total to 134 of 170 exceptional and 107 of 171 symplectic blocks. [Integral relation](../algorithms/bmn_level_census_20261205/CARTAN_KERNEL.md) · [Spin-six certificates](../algorithms/bmn_level_census_20261205/SPIN_SIX.md)
+
+## 2026-12-06 — Three further complete level-30 flavour columns
+
+The symplectic highest weights $(10,3,2)$ and $(9,5,1)$ and the exceptional highest weight $(9,4,2)$ contain only proper products. Independent symbolic variations reproduce 618906183 joint boundary coordinates. The census covers 99 of 171 nonempty symplectic blocks and 122 of 170 exceptional blocks. [Native ranks, product minors and reproduction](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md)
+
+## 2026-12-06 — Complete level-30 spin-seven cohomology for two gauge groups
+
+For each group the balanced weight has eight independent proper products. Their full flavour module has dimension $35+27+10+8=80$. Independent trace evaluation reproduces the native outgoing minors of orders 6707 and 14858. The level census now resolves 116 of 170 nonempty exceptional blocks and 88 of 171 symplectic blocks. [Proof, flavour decomposition and exact witnesses](../algorithms/bmn_level_census_20261205/SPIN_SEVEN.md)
+
+## 2026-12-05 — All scalar and upper-spin flavour sectors at level 30
+
+The complete scalar row and both highest spin rows vanish for both groups. An explicit primitive works at every symplectic rank for odd scalar degree. At the exceptional balanced weight, 7879 native primitives span all scalar cochains. Independent evaluations check 62141673 scalar entries. Two further complete exceptional flavour columns have zero primitive quotients. The coverage inventory now resolves 109 of 170 exceptional and 78 of 171 symplectic nonempty blocks, with overlapping certificates counted once. [Proof and computational witnesses](../algorithms/bmn_level_census_20261205/BALANCED.md)
+
+## 2026-12-05 — Twelve level-30 three-flavour highest weights
+
+Five complete symplectic and seven complete exceptional columns contain only universal proper products. The independent computation reproduces 85035306 entries across the native boundary evaluations. [Cohomology and computational certificates](../algorithms/bmn_level_census_20261205/THREE_FLAVOURS.md)
+
+## 2026-12-05 — Unified score 61/100
+
+The two streamed production solves meet L-C05. The registered candidate-free charge runs meet L-C08, and the unrestricted order recursion with positive first/third controls and a complete fifth-order decision meets L-D06. Each earns one point. The independent reruns reproduce all 42 fifth-order packet members and both charge-block archives. The ledger now records 33 of 67 gates met and 16 points earned above the frozen baseline. [SU(3) production solve](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md) · [F4 production solve](../algorithms/f4_exterior_covariants_20261205/FIBRES.md) · [Candidate-free runs](../algorithms/charge_fibre_discovery_20261205/README.md) · [Higher orders](../algorithms/pure_jet_orders_20261205/ORDERS.md)
+
+## 2026-12-05 — Complete two-flavour Sp(3) and G₂ BMN cohomology at level 30
+
+The unsigned character computation agrees on all 594 flavour and spin blocks. Native boundary minors and universal proper products exhaust the 16 two-flavour columns. Independent symbolic variations reproduce 12879516 boundary entries. Three-flavour cohomology remains to be completed. [Proof, source and full computational witnesses](../algorithms/bmn_level_census_20261205/README.md)
+
+## 2026-12-05 — All 50 native SU(3) correction stages
+
+Independent pivot discovery and recovery in the historical gauge reproduce the complete rank-50147 solution with 27492 free coefficients. Direct substitution checks all 1739328032 coefficients of the 378 original maps. Three explicit covectors give rank two on the three prescribed sources. The 123 timing receipts cover construction through the independent checks. [Complete calculation and resource receipts](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
+
+## 2026-12-05 — Four complete colour blocks of the seventh-power mixed-ghost map
+
+The scalar singlet, the two nonsinglet symmetric-square types and the third exterior harmonic have mixed ranks $1,8,10,38$ on $2,9,11,40$ coefficients. The last type occurs twice. The dual calculation checks 292992 entries and the rational kernels saturate all four ranks. This gives 94 further independent conditions on the homogeneous Ward extension. [Proof and native matrices](../algorithms/f4_complete_source_20261124/D04_STATUS.md#mixed-ghost-equations-on-four-scalar-colour-types)
+
+## 2026-12-05 — Five scalar spectators in the seventh-power Ward equation
+
+Two native projections give scalar-bracket rank $3376048$ in dimension $15226900$. Tensoring the resulting quotient with the marked adjoint and removing the guaranteed total derivatives leaves at most 10068 and 15254 rows in the two dotted channels. The seventh-power second differential is open. [Proof, complete characters and native rank certificates](../algorithms/f4_complete_source_20261124/D04_STATUS.md#five-undifferentiated-scalar-spectators)
+
+## 2026-12-05 — Level-30 SU(3) correction through stage 47
+
+Two eliminations yield $77639-44572=33067$ free coefficients. Substitution in all 338 original matrices gives 305252 zero residuals. Independent circuit evaluation also reconstructs all 471264315 entries on second targets 5 and 22. [Normalized charts, matrix digests and residuals](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
+
+## 2026-12-05 — Complete three-colour jet equations through order five
+
+The two-letter targets at dotted degrees $(3,3),(4,4),(5,5)$ each survive every allowed incoming order. At order five the bare map has rank one on the 46 leading cochains. Its unique classical cycle is a boundary. An independent ordered-path calculation recovers 2024838 nonzero coefficients and checks 30 rational kernel vectors on 100524 equations. In the parent degree 26 boundaries leave four permanent classes. [Exact calculations and replay](../algorithms/pure_jet_orders_20261205/TERMINAL_JETS.md)
+
+## 2026-12-05 — The 45th original three-colour stage
+
+Second target 19 raises the joint rank from 39060 to 40549 at prime 1000033. Both independent reductions recover the same original chart. Direct evaluation gives 270596 zero solution residuals. [Complete stage receipts](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
+
+## 2026-12-05 — Fourth- and fifth-order native trace actions
+
+At three colours all 456 and 1047 coordinates of the respective $Q^2$ identities vanish on the tested words. Omitting the highest-order action leaves 217 and 367 nonzero coordinates. Independent matrix-unit contractions also verify the actions on the polarized fourth trace identity at three and four colours. The induced positive fourth differential remains open. [Native calculation and receipts](../algorithms/pure_jet_orders_20261205/FANS.md)
+
+## 2026-12-05 — Native trace evaluation on the remaining SU(3) matrices
+
+The factored trace evaluation reproduces all 20,594,328 entries from first-correction source 11 to second target 7 and all 12,719,850 from source 14 to target 19. Independent reassembly also recovers the original digests of both controls. L-C05 remains partial. [Evaluation, arithmetic bounds and original-coordinate receipts](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md#evaluating-the-original-trace-polynomials)
+
+## 2026-12-05 — Literal fifth-order corrections and the complete orthogonal relation fibre
+
+The six-colour singlet now has explicit corrections of sizes 13887, 90110, 140822, 20109 and 86. The independent Fierz implementation reproduces 198103 exact cancellations. At $SO(11)$ the 29 independent relations span three commuting correction directions. All 26 remaining freedoms annihilate the terminal pairing, and a single determinant relation gives $-17280+180\cdot144=8640$. [Native polynomials, positive controls and rational charts](../algorithms/pure_jet_orders_20261205/ORDERS.md)
+
+## 2026-12-05 — Six-colour fifth-page glueball decision
+
+All five allowed incoming ranks of the fifth glueball power vanish. Finite-colour Cartan restriction determines all maximal-length targets along the chain. Independent character calculations agree on 374 letter contents, and two integral charts recover each of the 472 free terminal corrections. The general higher-page engine and streamed-solver gate remain open. [Proof, fifth-page source and native matrix](../algorithms/pure_jet_orders_20261205/README.md)
+
+## 2026-12-05 — Candidate-free quantum corrections at three and four colours
+
+The two registered charge blocks have 35 and six permanent classes in their requested grades. Independent character counts, trace operations and rational kernel and boundary checks reproduce every page. Each run resumes from a deliberate interruption. L-C08 awaits its L-C05 prerequisite. [Complete calculation and replay](../algorithms/charge_fibre_discovery_20261205/README.md)
+
+## 2026-12-05 — Exact stages of the SU3 source constraints
+
+The first source ratio is forced at stage 13 and the second at stage 41. An explicit rational primitive with 866 nonzero coordinates accommodates independent rescaling of the second source through stage 40. A nonzero Ward evaluation on the next target proves the threshold. [Proof and original evaluation frames](../algorithms/su3_coupled_rank_20261205/SOURCES.md#the-first-stage-that-forces-each-coefficient)
+
+## 2026-12-05 — SU3 source conditions on the full first image
+
+On second targets 12, 28 and 29, exactly 17976 of the 18003 independent rational first-source directions extend at zero second source. The complementary 27 directions are explicit and have determinant 47304. Independent native reductions also agree through 40 of 50 original stages. The full production gate remains partial. [Exact source calculation](../algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md#which-first-order-sources-extend) · [Original stage checks](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
+
+## 2026-12-05 — Sharp support of a mismatched SU3 source
+
+With the direct second source rescaled relative to the full first equation and its own target enforced, exactly two second-target failures are unavoidable. A rational primitive realizes the bound. The same primitive proves a three-colour identity on 37395 cyclic multitraces whose four-colour value is $3012705532/15$ at an integral point. [Proof and original evaluations](../algorithms/su3_coupled_rank_20261205/SOURCES.md#two-unavoidable-second-target-residuals)
+
+## 2026-12-05 — Exact simultaneous second-target conditions
+
+The three-profile classical and coupled SU3 ranks are 1575 and 1602. Twenty-five conditions act in individual target profiles and two test the shared image. Independent substitution into the production maps recovers the order-27 quantum minor and the cancellation on the complete first-correction space at prime 1000033. [Exact covectors and native replay](../algorithms/su3_coupled_rank_20261205/JOINT_QUOTIENT.md)
+
+## 2026-12-05 — The complete original SU3 first-correction chart
+
+Two native eliminations recover 33 of 50 production stages. The complete first-order rank is 18003 at prime 1000033. The next 20 targets increase it to 25811. Direct substitution gives 179812 zero residuals on four vectors in 195 original action blocks. L-C05 remains partial. [Native equations and replay](../algorithms/su3_coupled_rank_20261205/NATIVE_STAGES.md)
+
+## 2026-12-05 — Twelve conditions on intermediate SU3 correction coefficients
+
+Adding second targets 28 and 29 to the fourteen-equation solve raises its rational rank by 1188. The 5061 newly incident variables supply rank 1176. Exactly twelve independent equations select the old coefficient assignments that extend. Their dimension is 14186 and each has a 3885-dimensional fibre on the new variables. L-C05 remains partial at 58/100. [Proof, twelve covectors and original-coordinate checks](../algorithms/su3_coupled_rank_20261205/WARD.md#extending-an-assigned-correction-to-second-targets-28-and-29)
+
+## 2026-12-05 — A complete two-profile SU3 Ward equation
+
+The length-eleven successor of first targets 1 and 3 has dimension 143. The joint incoming and outgoing rational ranks are 661 and 143 in 804 native cochains. The complex is exact there. With fourteen full target equations the native rational rank is 3259. All 133 inter-profile compatibility relations come from this one successor, with independently checked native minors and integer covectors. L-C05 remains partial at 58/100. [Proof and replay](../algorithms/su3_coupled_rank_20261205/WARD.md)
+
+## 2026-12-05 — Compatibility of all three direct SU3 source components
+
+The three profile-supported source columns increase the rational rank of the complete R-007 system from 50147 to 50149. Their original sum spans the whole intersection of their span with the image. The direct second-order term fails classical closure on a specified integral colour assignment for every choice of first-correction gauge. All 100307 original right-hand-side coordinates have bounded integer reconstruction, and all 50 original digests agree. The full numerical elimination required by L-C05 remains open at 58/100. [Exact calculation](../algorithms/su3_coupled_rank_20261205/SOURCES.md)
+
+## 2026-12-05 — The original SU3 rational correction at three primes
+
+The same rational particular reduces to all three archived prime vectors. Its first correction has exactly 28018 nonzero, pairwise distinct coefficients. A joint solve with twelve native targets has rational rank 2037. Independent original-coordinate tests cover 49 matrices, 2501 rational residuals, three primes and three digits at prime 1000033. The full L-C05 production elimination remains open at 58/100. [Prime-local proof](../algorithms/su3_coupled_rank_20261205/PRIME_LIFT.md) · [Native joint solve](../algorithms/su3_coupled_rank_20261205/PROJECTIONS.md)
+
+## 2026-12-05 — Both native projections of the F4 boundary image
+
+The projected ranks are $1845$ and $1865$. Their two pure-component subspaces inside the joint image have dimensions $1151$ and $1171$, leaving a quotient of dimension $694$. Every assignment to the $6991$ free predecessors now gives an explicit rational vector. An independent substitution tests all $10007$ coefficients at once. [Native tables, proof and solver](../algorithms/f4_exterior_covariants_20261205/FIBRES.md)
+
+## 2026-12-05 — Full rational correction space of R-007
+
+The level-30 $SU(3)$ correction equations through the charge cutoff at order four have rank $64035$ on $97727$ variables. Every rational partial solution extends. The fourth correction has $344$ homogeneous directions, all exact. [Proof, native terminal replay and dimensions](../algorithms/su3_coupled_rank_20261205/README.md#extension-through-the-last-allowed-order)
+
+## 2026-12-05 — All rational first corrections of R-007 extend
+
+The complete level-30 $SU(3)$ correction equations have rational rank $50147$ on $77639$ original variables. Each assignment to the $10308$ free first-correction coordinates has a second-correction fibre of dimension $17184$. In target 31, the direct second-order source has 480 nonzero native evaluations and an exact second correction on 424 pivot rows. L-C05 still requires the full production solver comparison. [Rational ranks](../algorithms/su3_coupled_rank_20261205/README.md) · [Native projected equations](../algorithms/su3_coupled_rank_20261205/PROJECTIONS.md)
+
+## 2026-12-05 — The rational F4 sixth-power source
+
+The original 87-term product pairs to $243/2$ with a rational functional annihilating all 10,007 predecessors. Its class generates the full middle cohomology. The incoming rank is 3016, the outgoing rank is 703, and the predecessor kernel has dimension 6991. The regular matched-product completion has nonzero reduction modulo $\hbar$. [Native proof and exact data](../algorithms/f4_exterior_covariants_20261205/RATIONAL.md)
+
+## 2026-12-05 — Complete native F4 incoming matrix at the prime 1009
+
+All 37,226,040 entries are available. Two eliminations give rank 3016 and determinant 207 on the selected minor. The original 87-term product enlarges the rank to 3017, with determinant 327. Its separating functional annihilates all 10,007 images and pairs to 645 with the product. The rational rank decision remains open at 57/100. [Native matrix and rational oracle](../algorithms/f4_exterior_covariants_20261205/INCOMING.md)
+
+## 2026-12-05 — All native level-36 predecessor representatives
+
+The eight two-second-jet frames saturate their character dimensions. Independent multiplication of the original tensors reproduces 18,725,772 entries. The full 10,007-dimensional predecessor has determinant 558 modulo 1009. All 9103 exterior representatives have a rational differential, with 18,206 exact source and image values checked independently at one integral assignment. The complete incoming rank remains between 3016 and 3017. [Proof, data and replay](../algorithms/f4_exterior_covariants_20261205/SOURCE.md)
+
+## 2026-12-05 — Exact intersection of two native incoming families
+
+The alternating-colour determinant family injects with rank 649. Evaluations annihilating every third-jet image give a quotient minor of order 531. The native colour bracket and the signed Jacobi identity exhibit 118 independent common images, proving equality in both bounds. Two evaluations reproduce all 2,429,856 image entries. The other seven exterior families still enter L-C04. [Rational proof and reproducible computations](../algorithms/f4_exterior_covariants_20261205/OVERLAP.md)
+
+## 2026-12-05 — Complete 3720-dimensional native middle basis and outgoing action
+
+The two first-jet families have 1851 and 1869 representatives, with original minors 349 and 759 modulo 1009. Their triangular coupled minor is 102. Independent ordered evaluations cover 8898240 colour entries. All 3720 exact source and image pairs at an integral assignment agree modulo 1009 with a separate calculation by flavour substitution. The outgoing rank is 703, with 3017 homogeneous directions. The full incoming action remains open at 57/100. [Native basis, action and checks](../algorithms/f4_third_jet_injection_20261205/MIDDLE.md)
+
+## 2026-12-05 — Complete 904-dimensional native third-jet action
+
+The two first-jet covariant frames have dimensions 670 and 234 and determinants 870 and 554 modulo 1009. The original highest-weight coupling gives the common source and image determinant 794. At 18 native first-jet assignments, all 904 test coordinates lift to rational second-jet assignments with 188032 exact coordinate checks. Independent polynomial evaluators agree on 912496 source coefficients. The two-second-jet differential and its intersection with this rank-904 image remain open. [Native action and certificates](../algorithms/f4_third_jet_injection_20261205/BASIS.md)
+
+## 2026-12-05 — Degree-thirteen scalar decision and native third-jet injectivity
+
+The first marked-product substitution has a rational primitive in ordinary type $(4,3,3,3)$. Its complete 999-to-174 classical differential has rank 174, native minor 724 modulo 1009 and kernel dimension 825. Independent implementations match 998001 source-minor entries and 179820 action entries. In the original predecessor space the full third-jet substitution has a 208-row integer minor with residue 11 and is injective on all 904 invariant directions. The 9103-dimensional exterior summand and its overlap with the third-jet image still enter L-C04. The score is 57/100. [Scalar proof](../algorithms/f4_scalar_product_fate_20261205/degree13/SCALAR_COHOMOLOGY.md) · [Third-jet proof](../algorithms/f4_third_jet_injection_20261205/PROOF.md)
+
+## 2026-12-05 — Complete native F4 terminal basis and outgoing image
+
+The full 704-dimensional terminal basis has determinant 313 modulo 1009 in original evaluation coordinates. Explicit rational primitives split all 703 outgoing image directions. The trace construction uses 1419 marked terms and the independent verifier checks every one of the 7,311,616 ordered native quartics. The full middle kernel has dimension 3017. The incoming rank is still 3016 or 3017, depending on the last closed product. L-C04 remains open at 57/100. [Native basis](../algorithms/f4_terminal_saturation_20261205/README.md) · [Rational right inverse](../algorithms/f4_terminal_saturation_20261205/RIGHT_INVERSE.md)
+
+## 2026-12-05 — Independent native Albert replay completes rank591
+
+All48 new rows have been independently reconstructed at every registered point using integer C++ and separately reconstructed rational corners:49920 terminal derivatives,74880 left-source coefficients,240 scalars. The determinant6 minor overF1009 and inherited543-row certificate therefore give a native rank591 lower bound. The frozen producer packet remains unchanged. Full-process performance accounting was not collected for this first replay; its exact recorded timing scope is disclosed. No scoring gate is newly met; official score57/100. [Complete supplement](../algorithms/f4_tensor_independent_20261205/FIRST48_COMPLETION.md).
+
+
+## Complete mixed-flavour fortuitous discovery — 2026-12-05 — no score change
+
+- [The core solver](../algorithms/discovery_mixed_20261205/README.md) now assembles every fermion-degree summand into the same native differential and quotient. The actual degree-image intersections 24 and 34 demonstrate why separate-degree kernel solving loses closed combinations.
+- A complete character-saturated integer source frame provides a rigorous modular lower bound for the full source-identity image. Combined with the exact rational stable-image rank and the finite-image lower bound, a zero upper bound certifies zero fortuity without rational identity reconstruction. Positive upper bounds remain unresolved and enter the complete rational fallback.
+- All 39 prospectively registered tasks pass independent review: 33 character exclusions and six full native differential packets. The new mixed full-map zeros are `59-59-0`, `61-61-0`, `1171-941-230`, `865-865-0` and `272-257-15`; the known positive regression gives `1198-1081-116=1` with exact detector pairing 1.
+- The four complete all-zero columns are Sp(3) weights `(2,2,3,1,0)`, `(2,2,2,2,0)`, `(2,2,2,1,1)` at lengths 0..8 and `(3,2,3,1,0)` at lengths 0..9. The large stress packet retains all 730 source identities; the forced rational mixed packet reconstructs all 20 identities and verifies 69,000 CRT zero coordinates.
+- Decisive independent checks reconstruct 51,854,220 native frame coordinates, verify 12,624 literal source derivatives and 1,532,970 bounded-CRT zero coordinates. Generic controls cover 180 exact compatible chain-specialization problems and nine rejected malformed inputs. The exact mixed overlap gives `1170-865-272=33`, `1150-865-257=28`, `20-0-15=5` and the exact sequence `0 -> 5 -> 33 -> 28 -> 0`.
+- Initial and guarded executed source snapshots, an interrupted review with its actual transient concurrency deviation, and all bounded replay receipts are retained. The successful large constructor takes 227,467,380,198ns enclosing wall time; its source-frame stage alone takes 149,402,791,686ns. These are observed run costs, not a controlled speedup or Pro-budget novelty claim.
+- [Next-step proofs](../algorithms/discovery_mixed_20261205/NEXT_ALGORITHM.md) explain source-identity saturation and source-first evaluation; those further optimizations remain unimplemented and unbenchmarked. No new primitive generator, quantum decision, complete frontier or scientific gate is claimed. The sole score remains 57/100; goal 65 remains open.
+
+## Explicit physical-product matching direction — 2026-12-05 — no score change
+
+- The [new exact calculation](../algorithms/quantum_product_20261205/PROOF.md) constructs `S^(p-2) det(Tr(gamma^I gamma^J))` at the same physical charges as the four existing SO7/8/9 pure-glueball targets. All819 Cartan monomials are retained; selected coefficients are-64,384,384,-3072. Native literal closure is separate from the adopted pagewise Cartan-image hypothesis for formal non-torsion.
+- All288 scalar Wick graphs and signed fermion pairings give raw canonical free norms160876800,55635600384,264278246400,34884728524800. Independent full-colour occupation expansion and bitmask exterior multiplication reproduce all norms and every Cartan term without producer imports.
+- A transported higher-order composite-coordinate change preserves nilpotence and Ward identities while leaving leading physical calibrations unchanged. Thus those calibrations alone do not fix the SO7 `S^2 star S^2` conversion coefficient along the displayed direction. The fixed physical MS prescription is not changed or computed.
+- The [scope amendment](../algorithms/quantum_product_20261205/SCOPE_AMENDMENT.md) explicitly narrows an aspirational protected-physical label: this packet proves a formal-native class and its raw free norm, not an interacting physical harmonic state or the full product bridge. L-F05 and the unchanged57/100 score remain open.
+
+## Literal full-cubic F4 terminal extension — 2026-12-05 — no score change
+
+- The [first48 literal Albert cochains](../algorithms/f4_terminal_20261205/README.md) all add independent rows to the previous543-dimensional terminal frame: rank591, determinant6 modulo1009. The complete49920 derivatives and74880 left-second-jet source coefficients are preserved. The source maps to its terminal graph with coefficientone.
+- Exact independent algebraic verification checks bothinverseproducts (698562entries), reconstructs all614640retainedframeentries, and checks723320nativecommutatorentries,12480gaugeconstraints,3120flavourconstraints and240sourceQ0values. The separate full-coordinate integer tensor replay is still running at this checkpoint; it is not silently counted as complete.
+- Primary production completed its entire registered48-candidate prefix in325711110913CPU ns with518991872bytes peakRSS. The original4096-candidatebank is unchanged. All203logicalresult/checkpointfiles are retained in a6383981-byte archive; all513oldbaselinefiles remain byte-identical to their existing public archive.
+- Independent tensor controls compare a separately written C++ integer forward-dual oracle with the producer, including exact913952cornercoordinates per control. A second integer implementation computes the complete208+312coordinates and is performing the full48-row replay. No score or fullsource/actioncompletion is claimed.
+
+## Complete F4 adjoint-to-native trace reduction — 2026-12-05 — no score change
+
+- The [ordered-trace theorem](../algorithms/f4_adjoint_span_20261205/PROOF.md) proves that every adjoint52 trace word reduces to full native26 multitraces, preserving noncommuting order, labelled arguments, odd-slot Koszul signs and all native normalizations.
+- The exact Cartan Jacobian determinant is `-504845270917949116228338634457088000000000000000`. Independent review reconstructs the actual sparse native weights and sums all24 Leibniz terms. The producer checks all1407 Cartan polynomial coefficients through degree14, six noncommuting words and64 parity assignments; its CPU charge is1002155660ns.
+- This establishes equality of the complete representation-trace spans, not completeness of a sampled bank or the full invariant space. Literal Albert cubic networks remain necessary candidates. L-C04 and the unchanged score57/100 remain open.
+
+## Independent native F4 terminal lower bound543 — 2026-12-04 — no score change
+
+- The separate native implementation reconstructs every selected coefficient:433 original rows plus110 fixed supplementary rows, for543*1040=564720 derivative coordinates and543*5=2715 scalar values. All294849 entries of the complete right-inverse identity pass. This certifies543 rationally independent native cochains; it supplies no upper bound below the complete704-dimensional space.
+- The selected543 rows also have an independently checked rank543 matrix at prime1013 using the original compiled kernel. This second-prime check is kept distinct from the separate implementation's complete primary-prime reconstruction.
+- The original1200-CPU-second validation trial remains frozen at433 rows. The distinct110-row supplementary verification was registered and independently reviewed before execution, with180 additional CPU seconds for evaluator and checker. It uses87.05174991 seconds; the combined conservative charge is1272.078168216<=1380, including the full600-second charge for an earlier checker's unrecorded duration and the30-second reserve. No original-budget success or performance point is claimed retrospectively.
+- All primary data remain at `af7b72ca4e395561fb065a6bbae0ee11c956179b`. The final supplement preserves both verification phases, all native source pins, exact partial duality, immutable receipts and decisive peer review. The unattempted385 primary candidates, remaining161 terminal directions and missing complete3720-source action remain explicit. L-C04 and the single57/100 score are unchanged.
+
+## F4 terminal primary rank543 checkpoint — 2026-12-04 — no score change
+
+- The bounded primary trial retains4605 of4990 candidates and all4789200 native derivative coordinates. The exact sampled matrix has rank543, with589698 independently checked inverse-product entries and every sampled row reconstructed from the selected basis. The385 unattempted candidates and incomplete704 target remain explicit.
+- Complete source, data, controls and restart history are preserved as513 logical files/33508205 raw bytes in14 authenticated archive parts. The producer uses1775.4898193769998 CPU seconds and440987648 bytes peak RSS. Exact binary64 accounting-order correction and the original failed checker are preserved; its missing CPU is conservatively charged by its full600-second hard limit in later verification.
+- Separate native-coordinate verification is published independently from this sampled-matrix checkpoint. No full independent543-native-basis claim or unchanged L-C04 completion is inferred here.
+- The permitted full-cubic handoff defines4096 fresh literal graph recipes with zero finite-colour evaluations. Full invariance checks cover913952 cubic and35152 metric coordinates; four complete free-word differential identities pass. No historical colour projector or rescaling is used. This is future candidate input, with zero new points.
+
+## Complete Sp4 incoming vanishing and formal survival — 2026-12-04 — no score change
+
+- The full195-row independent replay passes:4614471 native source coordinates and3941062 native image coordinates are reconstructed modulo1000003; all78000 functional values match. The order195 determinant is919103. The independently verified boundary minor has order116 and determinant877617.
+- The exact dimension311 yields116+195=311. The two families form an exported complete rational identity basis, the combined rank is exactly195, and the original196 search target is mathematically impossible for this class of functionals. The complete finite source has incoming3751, outgoing5638 and9389-3751-5638=0 cohomology. No exact nativeQ0 rank is inferred from the184 compressed-image rank.
+- The prior complete outgoing targets,13035-10491-2544=0 and1451-1198-227=26 with complete Cartan injectivity, give a closed completion through ordertwo with every homogeneous freedom retained. Native charges exclude all later outgoing and all higher incoming pages. Under the pinned manuscript hypotheses, the parent survives formally and after Laurent extension. Exact highest projection and restoration of the raw parent are addressed explicitly.
+- The adopted independent replay consumes2967.240926717 CPU seconds with429864KiB maximum individual-process RSS. All six bounded worker processes exit0; the separate49-row prefix and all earlier attempts retain their original receipts. No aggregate-memory, speedup, new Pro-budget discovery, quantum-product independence or physical protection claim is made. The unchanged score remains57/100.
+
+## Complete native F4 adjoint input — 2026-12-04 — no score change
+
+- All52 adjoint matrices are derived over the rationals in the unchanged original52-generator order and normalization. There are1196 nonzero integral entries, common denominator1, and maximum absolute entry4. The native coordinate minor has determinant1.
+- A separate standard-library verifier reconstructs all1827904 entries of the original26-dimensional brackets and all7311616 entries of the full52-dimensional adjoint brackets. All2704 unscaled native trace-form entries,140608 invariance equations and52 trace-zero checks pass. No colour-subspace projector enters the computation.
+- The producer uses814843948 CPU ns and12451840 bytes peak RSS; the independent checker uses6182362510 CPU ns and13631488 bytes peak RSS. This is complete representation input for future literal native candidates; no candidate-bank completeness or score point follows.
+- A separate [unchanged-gate scope review](unified/reviews/2026-12-04-f4-native-oracle-scope.md) states the exact complete-domain and homogeneous-freedom obligations for L-C04. It does not award the gate or replace the missing complete3720-source package.
+
+## Exact Sp4 identity-image rank116 and next-space dimension311 — 2026-12-04 — no score change
+
+- The concurrent public boundary extension at `f117083b149e5e24d629a4ec91c788bb70f0fdf6` is preserved unchanged. A fresh independent audit authenticates all20 files, reconstructs the new9159-term native source and28582-term full image, checks exact highest equations and nilpotence, matches all384 image functionals, and recomputes the order116 determinant877617 modulo1000003. The inherited115-column replay remains explicitly reused.
+- The separately certified complete rank16 preceding identity map gives the matching upper bound132-16=116. A fresh literal character calculation gives stable768+8698=9466, finite739+8416=9155, and exact identity dimension29+282=311. It uses2207443311 CPU ns and40398848 bytes peak RSS.
+- The independent195-row augmented replay is still running. If complete,116+195=311 will force finite incoming3751, outgoing5638 and cohomology9389-3751-5638=0. These final conclusions are not accepted in this checkpoint.
+- The now unnecessary full132-source search stopped at123 retained recipes. Its three attempts, failed timing command and missing second-stage outer receipt are preserved with their actual scope; no out-of-memory cause is inferred. No new gate or score point is claimed.
+
+## Compiled exact native F4 opening — 2026-12-04 — no score change
+
+- The [new integer C++ kernel](../algorithms/f4_native_checkpoint_20261204/middle_native/README.md) preserves every14-slot epsilon sign and all52 native colour coordinates. All **41600** complete coordinate comparisons pass across144 cases: middle sources, terminal derivatives, classical actions, forced cache eviction and partial Taylor masks.
+- All **288** original literal scalar controls pass. The stdlib verifier separately reconstructs **578656** complete commutator entries and verifies48 middle source contractions,48 classical actions,32 Euler identities,416 flavour identities and1664 gauge identities. Independent review adds six complete compiled vectors and26 fresh scalar checks.
+- The deliberately restarted producer records **56.262025134 CPU seconds**, including compiler children, and **140009472 bytes** peak RSS. Corruption controls reject invalid coefficients, schedules and vectors before numerical reconstruction. This is a correctness result, with no cold production performance ratio claimed.
+- A distinct finite terminal-bank experiment now tests4989 literal trace candidates across34 partitions plus the unchanged Gram-determinant product, at five full-native points. The target704 is a completeness obligation, not a reported rank. Native Albert-network candidates remain available if the trace bank is insufficient. L-C04 and the score remain unchanged at **57/100**.
+
+## Complete Sp4 length-ten identity map — 2026-12-04 — no score change
+
+- The [new exact I10 result](../algorithms/sp4_quantum_checkpoint_20261204/README.md) proves `rank(Q0:I10->I11)=16` with native-word determinant372995 modulo1000003. Independent native and literal differentials agree on all **274429** full image coefficients, all16 nilpotence identities and all256 arithmetic coordinate-Gram entries. Complete source dimension16 supplies the matching characteristic-zero upper bound.
+- Exact nilpotence gives `rank(Q0:I11->I12)<=132-16=116`; the inherited independent lower bound is115. This leaves a genuine one-rank question.
+- The original four-point attempt remains at188. The separately registered sixteen-point construction reaches195, determinant919103 modulo1000003, after253 inherited and339 fresh recipes; its196 goal is unmet and complete independent replay remains pending. All72944 overlapping coordinates match the original frame.
+- The interrupted literal verification retains seven atomic rows and its actual observed resource sample. A separately proved Cartan-only coefficient aggregation passes83104 word-value and592 coefficient-sum controls and supports the ongoing full replay. The original reader's serialization failure and its schema-correct replacement are both documented.
+- Full incoming vanishing, all-order nonzero survival and quantum-product independence are not established. The unchanged score remains **57/100**.
+
+## Complete native F4 terminal-gradient checkpoint — 2026-12-04 — no score change
+
+- The [terminal first-jet oracle](../algorithms/f4_native_checkpoint_20261204/terminal/README.md) opens every one of the14 even occurrences, retaining all `4*52=208` native derivatives per supplied trace recipe. All **832** literal coordinate comparisons, four scalar-source comparisons, four Euler identities,52 flavour identities and208 gauge contractions pass.
+- A separate stdlib reconstruction verifies **562432** full native commutator matrix entries; independent review adds **16** fresh literal derivatives. The deliberate restart and both corruption-rejection tests pass. Peak RSS is **59293696 bytes**.
+- At the audited integer assignment the gauge relations have rank52; including homogeneous flavour constraints gives rank64 at both registered primes. Thus each such generic derivative point has at most `208-64=144` independent functionals. Four points give at most576, below704; five points only permit a possible720-dimensional frame and still require an actual complete minor.
+- Literal traces are not assumed to span all F4 invariants. Full metric, bracket and Albert-network candidates remain allowed and may be necessary. Complete source bases and actions remain open; no scientific gate or points are added to **57/100**.
+
+## Exact separated odd-trace contraction — 2026-12-04 — no score change
+
+- The [native exterior outer-product algorithm](../algorithms/f4_native_checkpoint_20261204/hessian/split_trace/README.md) evaluates two odd jets in distinct trace factors, with any number of even spectators. Its termwise integer proof preserves every Taylor division, sign and native colour coefficient.
+- Four complete matrices supply **389376** exact entry comparisons: two against frozen full matrices and two against freshly reconstructed complete row implementations. All **256** original literal scalar checks and **24** fresh independent review checks pass. The deliberate restart completes at **68.492448787 CPU seconds**, **46444544 bytes peak RSS**.
+- Measured contraction phases are retained as implementation controls only. No complete production speed ratio, invariant-basis completeness or score gate is claimed. The score remains **57/100**.
+
+## Complete native F4 exterior-matrix checkpoint — 2026-12-04 — no score change
+
+- The [two-second-jet recipe oracle](../algorithms/f4_native_checkpoint_20261204/hessian/README.md) retains all six Taylor pairs and all 52 native colour coordinates in each odd input. Four complete `312*312` matrices contain **389376** coefficients; all agree with the separate row implementation. The complete native actions contain **1248** coefficients.
+- All **256** literal exterior-entry checks, **336** literal action checks, **8** generic contractions and **2** exact nilpotence controls pass. Independent review authenticates every stored block and adds **32** fresh literal scalar comparisons. The checkpoint interrupt/resume and corruption-rejection controls pass. Producer CPU time is **187.208277631 seconds** and peak RSS is **175562752 bytes**.
+- A reporting erratum preserves the frozen executed source: the distinct off-diagonal skew pairs number `312*311/2=48516`, with312 diagonal entries. The producer actually checked all `97344` ordered entries, so its old incorrect count label omits no coefficient or mathematical check. Independent verification reports the correct count.
+- The termwise native proof and four implementation controls certify supplied recipes. They do not establish completeness of the9103 predecessor recipes, the full invariant frame or the `10007 -> 3720 -> 704` obstruction problem. No gate changes and the score remains **57/100**.
+
+## Bounded F4 source/action checkpoint — 2026-12-04 — no score change
+
+- The [complete third-jet recipe oracle](../algorithms/f4_native_checkpoint_20261204/README.md) returns all `4*52=208` independent source coefficients and all `6*52=312` native classical-action coefficients, preserving the original 26-dimensional defining realization and Taylor signs.
+- A deliberately interrupted/resumed construction and a fresh independent replay agree on all **4160** coefficients. All **632** independent scalar coordinate comparisons, **16** generic comparisons and **8** nilpotence controls pass. Both modified-checkpoint rejection tests pass. Peak RSS is **46059520 bytes** for the producer and **46534656 bytes** for the fresh reviewer.
+- The independent proof/review checks cyclic opening, all six third-jet differential terms and exact polynomial nilpotence. This certifies the operation for supplied recipes, not a complete invariant basis or an injective full source frame. The full `10007 -> 3720 -> 704` F4 construction and unchanged L-C04 remain open.
+- The resumed independent G01/G02 audit preserves the already accepted **57/100**. No new gate, performance claim or Pro-budget discovery is credited. Intermediate commits and the [continuation record](unified/continuations/2026-12-04-score65-checkpoint.json) preserve progress without waiting for the requested65.
+
+## Registered spectral calibration — 2026-12-04 — 57/100
+
+- Sole new award: **L-G02 (+1)** under the unchanged rubric. Current score **45 + 12 = 57**, **29/67** gates met. All weights, source tests, dependencies and ceilings are unchanged. Requested target65 remains open.
+- Science and independent review were published at [d33c2a6](https://github.com/lbotao399-stack/quantum-lifts-results/commit/d33c2a61c216dff0e78dd19babb09f831da67356) before this ledger update. Registration remains `d3ebe5f92d9f894bef66c04be552cb4787c9cba7`; no seed, threshold or window changed.
+- All **256** spectra, **32768** intervals and **32256** ratios are included. The original **1/128** false positive and **0/128** misses pass both exact binomial tests. Independent integer arithmetic checks **262144** residual/orthogonality entries and **254** coupling edges; the complete physical benchmark is `det(C-xG)=309657600(x-40)(x-112)`.
+- No physical-chaos, new primitive, positive d2/d4 or performance claim is added. The same science commit prospectively registers the complete Sp4 incoming identity-image calculation; it earns zero until its own scientific obligations are decided, and no separate score gate is pre-awarded.
+
+## Intrinsic physical diagnostic — 2026-12-04 — 56/100
+
+- Accepted unchanged **L-G01 (+1)**. The sole score is **55+1=56**, with **28/67** gates and11 post-merger scientific points. Weights, dependencies, all90 source tests and the immutable policy are unchanged.
+- [Scientific packet and independent review](https://github.com/lbotao399-stack/quantum-lifts-results/commit/1da5e01ef388ce83d764e129f1f2ace0d72a8568) define the observable directly by separated protected scalar insertions on complete exact physical Q-cohomology. Ward descent precedes the radial metric; all mixing and native normalization are retained.
+- The independent physical Wick and radial/tensor controls agree on `G=[[46080,1920],[1920,6800]]` and `G_product=[[5160960,215040],[215040,277760]]`, with exact eigenvalues40,112. All720 pairings and36 flavour entries are checked. No target spectrum or statistical result is inferred.
+- Supporting reconstruction independently proves the universal Sp4 incoming source is acyclic: `9521-3767-5754=0`. Its finite-colour identity obligation remains open at this checkpoint. The F4 recovery preserves all312 colour coefficients, passes368 independent coordinate checks and16 source/action comparisons, reproduces after interruption, and rejects a corrupt checkpoint. These supporting calculations earn zero new points.
 
 ## New primitive Sp4 seed — 2026-12-04 — 55/100
 
@@ -116,3 +808,18 @@ An evidence-only update under unchanged tests keeps the rubric version and recor
 
 A change to a weight, completion test, coverage universe or scientific question increments the rubric version. Preserve the previous JSON documents under `history/<version>/`, explain the reason, and show both old and new scoring on the same evidence. A withdrawn certificate reopens its gate unless another complete independent certificate still passes it. Do not edit the historical assessment to imply that a later correction was known earlier.
 
+
+
+## 2026-12-05 — Core fortuitous-discovery algorithms, score unchanged at 57
+
+Published verified results incrementally under the user's standing GitHub authorization, then integrated them with the concurrent native F4 continuation. The immutable unified rubric, all 90 source tests and the current 57/100 score are unchanged. The requested 65-point target remains unmet.
+
+- Character screening: [the initial complete Sp window](../algorithms/discovery_character_20261205/README.md) and [three-family extension](../algorithms/discovery_character_families_20261205/README.md) prove exact fortuity exclusions before trace enumeration. The latter independently reconstructs all 2746 dimension maps and all 1172 quotient bounds.
+- Sparse rank: [five complete native maps](../algorithms/discovery_core_20261205/README.md) receive exact rational rank certificates from primitive integer elimination, with no stable-acyclicity assumption. Separate 241-case modular and 181-case Fraction reviews pass. All 20 paired timing runs are retained. Sp4 map-stage median total CPU is 134.275767 s versus 29.047567 s, including decoding and independent certificate verification; this is not a tenfold whole-discovery award.
+- Generic quotient: [four preregistered charge-driven Sp tasks](../algorithms/discovery_quotient_20261205/README.md) construct complete fortuitous quotients 0, 1, 0, 0. All 36,267,899 complete native frame coordinates, 9819 literal derivative rows and 2,854,551 bounded-CRT zero coordinates pass independent replay. Complete overlapping complexes have exact-sequence dimensions 0,1,16,29,14,0; ordinary finite cohomology is not confused with fortuity.
+- The initial empty-kernel failure, corrected fresh run, original and guarded source snapshots, distinct-CRT controls, unsupported inputs and process-group timeout test are retained. No archived candidate, rank, relation, frame or dual was a fresh constructor input.
+- The [integer trace experiment](../algorithms/discovery_trace_20261205/README.md) reproduces all eight existing Sp3 mathematical outputs exactly. Its actual memory increase and uncompleted Sp4 integrated validation are explicit; no performance gate is awarded.
+- Publication checkpoints: `f0c5842db443ad7416b45cb1ffdc09b0683961a1`, `229f677a6b4783fef9bdd286e9b98abda1c3813a`, `7ecf892084c40ecaac0c54f9cfc4b15c558903b8`, `386a781fa4a4da66ab5174ca542072b96ff31a29`, `e32aacae12b7dc7ccad0be87a8cf73e962debf21`.
+- Every one of the 213 published artifact files was authenticated by matching the complete remote tree's Git blob ID to the independently computed ID of the reviewed local bytes. The active score calculator and all six corruption controls pass.
+
+See [the persistent continuation record](unified/continuations/2026-12-05-discovery-core.json) for the exact remaining gate obligations.

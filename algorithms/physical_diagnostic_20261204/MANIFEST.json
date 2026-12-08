@@ -1,0 +1,90 @@
+{
+  "schema": "physical-diagnostic-files-v1",
+  "files": [
+    {
+      "path": "CONTROL_PROOF.md",
+      "bytes": 4310,
+      "sha256": "2b16d59cf47f62b2f115ec65e733dfca9b997c3b5774068a5d29d5f5c1df2ab8"
+    },
+    {
+      "path": "INDEPENDENT_REVIEW.md",
+      "bytes": 8270,
+      "sha256": "12d0863e3f57a4aa95f83689026804149dbff122259d8f484ba12c014ea3bb58"
+    },
+    {
+      "path": "README.md",
+      "bytes": 16193,
+      "sha256": "82be0083cf2a09bd7425003d6dd00fcb8a25cd9b8e0a6f7776fcabec0a919d3d"
+    },
+    {
+      "path": "REGISTER.json",
+      "bytes": 3933,
+      "sha256": "77a902a394da34d9b4987a04257cc236cf7f79b9b386fff973060a42190ca1be"
+    },
+    {
+      "path": "check_flavour.py",
+      "bytes": 2212,
+      "sha256": "0f293685f13b72bae31f0b3d4feeef00e9b44b8ffa995ef3968b7c70d42cbc14"
+    },
+    {
+      "path": "check_half_bps.py",
+      "bytes": 5140,
+      "sha256": "eba5f5046b4d0441fcd6d628a5ab6536ca9ba51dd7b86d396c3861dd2dce89a3"
+    },
+    {
+      "path": "check_radial_algebra.py",
+      "bytes": 3568,
+      "sha256": "0893713bd82eb0a41f6932234f1c359fba1638fe13a44d0bb2dab43f9166396c"
+    },
+    {
+      "path": "flavour-control.json",
+      "bytes": 745,
+      "sha256": "43afbd156341ad4503034dc3592ad2256c31f78a899cc1afde1dcf54004f8aa9"
+    },
+    {
+      "path": "half-bps-control.json",
+      "bytes": 1624,
+      "sha256": "5f23d5c55eb12aec932ba65537e524e1824fa2d7d8e3949bef4fef882e15a6c8"
+    },
+    {
+      "path": "independent-review.json",
+      "bytes": 3213,
+      "sha256": "66d1e8f668861fe09ee4063375f9d86125fdab62fecb2892d980a39bdbdc4c77"
+    },
+    {
+      "path": "radial-algebra-control.json",
+      "bytes": 895,
+      "sha256": "f61ee9b22db0c24c18f2ba147769e8445ac583db3dc5be4df1d31cc444114b84"
+    }
+  ],
+  "scientific_inputs": [
+    {
+      "path": "algorithms/physical_block_20261124/README.md",
+      "sha256": "affd6d10cd1a616bdabd05df6d9ae4f9cfabafc821237377b3adac67db7a7618"
+    },
+    {
+      "path": "algorithms/physical_block_20261124/declaration.json",
+      "sha256": "c16d94905a5c7eee3b44b6f3f89fda62e784a28d81b27218db837985c6a8e025"
+    },
+    {
+      "path": "research-roadmap/unified/source-tests.json",
+      "sha256": "de8e218b594962a11060e4aa543a55b1d908ceb48165859a01c7df93c1afcb38"
+    }
+  ],
+  "commands": [
+    {
+      "command": "python -B algorithms/physical_diagnostic_20261204/check_half_bps.py --out algorithms/physical_diagnostic_20261204/half-bps-control.json",
+      "exit_code": 0
+    },
+    {
+      "command": "python -B algorithms/physical_diagnostic_20261204/check_radial_algebra.py --out algorithms/physical_diagnostic_20261204/radial-algebra-control.json",
+      "exit_code": 0
+    },
+    {
+      "command": "python -B algorithms/physical_diagnostic_20261204/check_flavour.py --out algorithms/physical_diagnostic_20261204/flavour-control.json",
+      "exit_code": 0
+    }
+  ],
+  "target_spectrum_computed": false,
+  "scientific_gate_review": "Accepted L-G01 definition only; see INDEPENDENT_REVIEW.md and independent-review.json."
+}

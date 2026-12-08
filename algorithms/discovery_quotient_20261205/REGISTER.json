@@ -1,0 +1,25 @@
+{
+  "schema": "generic-relative-image-discovery-registration-v1",
+  "date": "2026-12-05",
+  "timezone": "Asia/Shanghai",
+  "group_domain": "Sp(N)=USp(2N), N>=3",
+  "charge_domain": "Every native dotted weight (a,b), a>=b>=0, and single-flavour highest weight (m,0,0), with arbitrary admissible length Y. All native Taylor letters at those exact charges are retained.",
+  "requested_output": "Complete rational classical fortuitous quotient, generated representatives and separating functionals; ordinary finite cohomology, primitive-product quotient and quantum lifting are separate outputs not inferred here.",
+  "method": "Identify fortuity with (image(Q0) intersect outgoing finite identities)/Q0(source finite identities). Prove its dimension by exact rational stable-image rank, complete source identities, a native finite-image minor, exact closed representatives and full rational duals. No stable-acyclicity or predecessor-rank assumption is used.",
+  "prospective_validation_tasks": [
+    {"rank":3,"weight":[3,3,5,0,0],"length":8},
+    {"rank":3,"weight":[3,3,5,0,0],"length":9},
+    {"rank":3,"weight":[3,3,5,0,0],"length":10},
+    {"rank":4,"weight":[3,3,5,0,0],"length":9}
+  ],
+  "prior_information": "Dimension-only character screens and the published Sp3 middle-block fortuitous dimension1 are known validation observations. These tasks are not new-family or Pro-budget trials. No representative, kernel, identity matrix, evaluation frame, rank or dual is a constructor input.",
+  "unsupported": "Mixed-flavour weights are explicitly rejected pending complete coupled-fermion-degree integration; no direction is silently omitted.",
+  "proof_requirements": [
+    "Complete stable source and outgoing trace bases with independent character dimensions.",
+    "Every finite identity and full native evaluation frame in characteristic zero.",
+    "Exact rank over Q, not a bare modular rank.",
+    "Independent literal native differential and all detector pairings.",
+    "Boundary cases and vanishing quotient retained as exact outcomes."
+  ],
+  "score_claim": 0
+}

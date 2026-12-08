@@ -1,0 +1,14 @@
+{
+  "schema": "scale-preserving-highest-primitive-control-v1",
+  "date": "2026-12-05",
+  "producer": "highest_preimage.py",
+  "existing_algorithm": "primitive_search_continuation_20261204/general_highest_projector.py root order and exact denominators, with final coefficient rescaling omitted",
+  "scope": "The first twelve nonzero Q0 images among ordered native length-two/three words over PREIMAGE_CONTROL_REGISTER.json alphabet whose native weight is dominant; then the already registered known Sp3 positive relation and its exact support-search primitive.",
+  "generic_checks": ["All three full native raising maps vanish on the projected source and target", "Projection is idempotent", "Q0 of projected source equals the projected full Q0 image coefficientwise"],
+  "known_positive_check": "Full literal Q0 of projected primitive equals the exact2038-term target relation, with its original scale; every full raising equation vanishes.",
+  "input_files": ["controls/positive-quotient/relation.json", "controls/positive-quotient/preimage-attempt1.json"],
+  "independent_decisive_check": "Use the separate sp3_verify.q_literal and raising_literal maps on the final positive primitive and require literal equality with the recorded target.",
+  "new_discovery_claim": false,
+  "score_claim": 0,
+  "policy": "Publish this registration and producer before execution; retain any failed attempt."
+}

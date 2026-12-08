@@ -1,0 +1,51 @@
+{
+  "Euler_checks": 2715,
+  "Gram_dual_controls_authenticated": 40,
+  "attempted_candidates": 543,
+  "checkpoint_sha256": "b4a78881194861c35004940829d325605090843ec7fb65a86a89f0cdf995613c",
+  "complete_C04": false,
+  "complete_terminal_basis": false,
+  "flavour_checks": 35295,
+  "full_commutator_matrix_entries_reconstructed": 723320,
+  "gauge_checks": 141180,
+  "independent_checker_CPU_seconds": 2.225818499,
+  "independent_checker_peak_RSS_bytes": 61083648,
+  "independent_inverse_product_entry_checks": 589698,
+  "native_gradient_coordinates_authenticated": 564720,
+  "passed": true,
+  "phase": "validation",
+  "points_claimed": 0,
+  "pointwise_relation_ranks": [
+    {
+      "gauge_plus_flavour_rank": 64,
+      "gauge_rank": 52,
+      "seed": 202612047100
+    },
+    {
+      "gauge_plus_flavour_rank": 64,
+      "gauge_rank": 52,
+      "seed": 202612047101
+    },
+    {
+      "gauge_plus_flavour_rank": 64,
+      "gauge_rank": 52,
+      "seed": 202612047102
+    },
+    {
+      "gauge_plus_flavour_rank": 64,
+      "gauge_rank": 52,
+      "seed": 202612047103
+    },
+    {
+      "gauge_plus_flavour_rank": 64,
+      "gauge_rank": 52,
+      "seed": 202612047104
+    }
+  ],
+  "prime": 1013,
+  "sampled_frame_entries_reconstructed": 564720,
+  "sampled_matrix_rank": 543,
+  "schema": "f4-native-terminal-bank-independent-rank-check-v1",
+  "scientific_sha256": "ac5f6978ffb0addf7dc7c857d5746ac578d162650aa603bb604c48bf8b806082",
+  "scope": "No elimination library used: full inverse products prove independence and every sampled row reconstructs from the retained basis. Rank below704 does not bound the full invariant or trace-polynomial space."
+}

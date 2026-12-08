@@ -1,0 +1,70 @@
+{
+  "finite_dimension": 9155,
+  "identity_dimension": 311,
+  "identity_dimension_basis": "The defining symplectic contraction theorem spans every finite invariant. In characteristic zero taking these finite-dimensional highest-weight spaces is exact; the kernel dimension is therefore the stable character dimension minus the finite character dimension.",
+  "identity_dimensions_by_fermion_degree": {
+    "0": 29,
+    "2": 282
+  },
+  "inherited_finite_character_receipt_sha256": "6a51de6ce160fd15bada37f57956e5fd9cdc6560a643926a531a0e820ae087e9",
+  "method": "Independent seven-letter occupation inventory, GL3 Weyl alternation, and literal rim-strip symplectic characters; no matrix or identity-rank sampling.",
+  "passed": true,
+  "plan_sha256": "aa5d74b167903fd57334598c8d217edff4b4395780ef8b67a2d8a91d6987ba24",
+  "records": [
+    {
+      "fermion_dimensions": {
+        "0": 739,
+        "2": 8416
+      },
+      "flavour_first_weight": [
+        8,
+        3,
+        3,
+        0,
+        0
+      ],
+      "native_length": 12,
+      "symplectic_rank": 4,
+      "total": 9155,
+      "weyl_inventory_terms": {
+        "0": 6,
+        "2": 30
+      }
+    },
+    {
+      "fermion_dimensions": {
+        "0": 768,
+        "2": 8698
+      },
+      "flavour_first_weight": [
+        8,
+        3,
+        3,
+        0,
+        0
+      ],
+      "native_length": 12,
+      "symplectic_rank": 12,
+      "total": 9466,
+      "weyl_inventory_terms": {
+        "0": 6,
+        "2": 30
+      }
+    }
+  ],
+  "resources": {
+    "CPU_ns": 2207443311,
+    "peak_RSS_bytes": 40398848,
+    "wall_ns": 2208581741
+  },
+  "schema": "independent-Sp4-stable-minus-finite-identity-dimension-v1",
+  "score_points": 0,
+  "source_sha256": {
+    "algorithms/sp4_incoming_20261204/receipts/independent-characters.json": "6a51de6ce160fd15bada37f57956e5fd9cdc6560a643926a531a0e820ae087e9",
+    "algorithms/sp4_incoming_20261204/verify_characters.py": "cb61a91e3b020cce60233aa0107281d67e194d2d5f51b7fc4859bc15e9ee0563",
+    "algorithms/sp4_quantum_checkpoint_20261204/partition_replay/dimension_receipt.py": "4a63b0085acfb3fdb51b60f92a709853cbae042198b6da41c4ba3849848b88b5",
+    "algorithms/symplectic_independent_20261204/characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876"
+  },
+  "stable_rank_justification": "An adjoint letter is Sym^2 of the defining symplectic representation. Twelve letters use24 defining indices. At symplectic rank12 the first Pfaffian tensor relation needs26 indices, so there are no additional finite-rank relations. Slot symmetrization and the GL3 highest-weight projector preserve this stable identification over Q.",
+  "universal_dimension": 9466
+}

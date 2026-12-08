@@ -1,0 +1,24 @@
+{
+  "schema": "single-bounded-child-process-resource-receipt-v1",
+  "command": [
+    "python3",
+    "-B",
+    "algorithms/sp4_incoming_20261204/relations.py",
+    "--work",
+    "algorithms/sp4_quantum_checkpoint_20261204/i11_diagnostic/work",
+    "--length",
+    "11",
+    "--action",
+    "generate",
+    "--soft-cpu",
+    "250"
+  ],
+  "exit_code": 0,
+  "wall_ns": 276591595658,
+  "child_user_seconds": 266.68231,
+  "child_system_seconds": 4.650587,
+  "child_peak_rss_bytes": 939184128,
+  "log_sha256": "ec12dac648afdb1d4291d6f3a88ffa2e0a8c44d01045268b3c0385b830fcb799",
+  "wrapper_sha256": "186f7c21a10545ec8dbc3ccef96de2deb287549781c1d7bb1c7a84e2d6ae84f7",
+  "scope": "Single child including its final serialization and exit; no reference comparison or performance gate."
+}

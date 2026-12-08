@@ -1,0 +1,2253 @@
+{
+  "schema_version": 1,
+  "benchmark": "lbt-unified-research",
+  "rubric_version": "1.0",
+  "assessment_date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "owner": "lbt",
+  "purpose": "lbt 试图测试利用 GPT 的刷题能力进行一些探索。 One active score for the combined research programme.",
+  "repository": "lbotao399-stack/quantum-lifts-results",
+  "baseline_commit": "cde4e5b59cc3a3af8224fe38805447a410c0d26a",
+  "baseline_score": 45,
+  "total_points": 100,
+  "gate_count": 67,
+  "source_test_count": 90,
+  "tracks": [
+    {
+      "id": "A",
+      "title": "Scientific foundation / 可信基础",
+      "maximum": 13
+    },
+    {
+      "id": "B",
+      "title": "Algorithms and Pro discovery / 算法",
+      "maximum": 23
+    },
+    {
+      "id": "C",
+      "title": "Independent families and frontier / 发现与前沿",
+      "maximum": 17
+    },
+    {
+      "id": "D",
+      "title": "Physical understanding and prediction / 物理",
+      "maximum": 13
+    },
+    {
+      "id": "E",
+      "title": "Perturbative lifts / 微扰提升",
+      "maximum": 20
+    },
+    {
+      "id": "F",
+      "title": "Physical instanton programme / 非微扰",
+      "maximum": 8
+    },
+    {
+      "id": "G",
+      "title": "Physical chaos programme / 混沌",
+      "maximum": 6
+    }
+  ],
+  "protocols": {
+    "focused": {
+      "pro": {
+        "max_wall_seconds": 3600,
+        "max_total_cpu_seconds": 14400,
+        "max_cpu_cores": 4,
+        "max_memory_bytes": 17179869184,
+        "max_disk_bytes": 10737418240,
+        "remote_compute_allowed": false,
+        "task_specific_precompute_allowed": false,
+        "notes": "ChatGPT Pro inference is allowed and logged; mathematical tool execution and task-dependent work share one bounded runtime. Reusable code/dependencies may be prepared before task disclosure, but no task-specific answer data may be imported. README.md defines the complete boundary."
+      },
+      "performance": {
+        "tasks": [
+          {
+            "id": "Sp3-omega-full-quotient",
+            "group": "Sp(3)",
+            "level": 28,
+            "evidence": "fortuity",
+            "output": "Complete finite-rank fortuitous quotient, closed representative and exact detector, starting from the native sector rather than its answer."
+          },
+          {
+            "id": "SU3-j30-primitive-generator",
+            "group": "SU(3)",
+            "level": 30,
+            "evidence": "explicit_su3_generator",
+            "output": "Complete classical and proper-product quotient, explicit generator, all finite relations and decisive exact verification; regenerate inherited task-specific proper-factor data inside the timed run."
+          },
+          {
+            "id": "SO11-j36-S6-d3",
+            "group": "SO(11)",
+            "level": 36,
+            "evidence": "orthogonal_d3",
+            "output": "Full source/correction construction, complete lower-page target checks and exact nonzero d3 certificate in the existing source normalization; include any required endpoint/finite-relation generation."
+          }
+        ],
+        "cold_runs_per_implementation": 3,
+        "measure": "Median process-tree CPU time in integer nanoseconds, plus aggregate peak memory; all scientific stages and certificate verification included.",
+        "baseline_measurements": "not_yet_frozen_or_measured; B04 and B05 remain open",
+        "reference_rule": "Before comparisons, commit complete machine-readable task manifests (all charges, lengths, derivative ranges, allowed input hashes and exact outputs), every reference driver/adapter and all implementation exclusions. Measure all valid original references frozen there and use the fastest median separately for each task. Unmeasured timeouts and kernel ratios do not supply baseline timings.",
+        "memory_measure": "Whole-runtime simultaneous memory peak, preferably an enforced cgroup with a fixed accounting definition; no sum of separate historical process maxima."
+      },
+      "frontier": {
+        "level": "j = 2(E + J_L), unchanged repository convention",
+        "tracks": [
+          {
+            "group": "SO(11)",
+            "reference_endpoint": 24,
+            "required_endpoint": 36
+          },
+          {
+            "group": "SU(3)",
+            "reference_endpoint": 30,
+            "required_endpoint": 45
+          },
+          {
+            "group": "SU(4)",
+            "reference_endpoint": 28,
+            "required_endpoint": 42
+          }
+        ],
+        "reference_status": "Advertised legacy endpoints; legacy B06 says uniform certification is incomplete. New credit requires closing earlier gaps as well.",
+        "task": "Every full-jet classical sector and its complete proper-product/known-class quotient, including all allowed native charges, lengths and derivatives; no projection or BMN-only substitution.",
+        "coverage_percent": 100
+      },
+      "prediction": {
+        "training_min_sectors": 12,
+        "held_out_sectors": 12,
+        "min_ranks": 3,
+        "min_levels": 2,
+        "min_distinct_outcomes": 2,
+        "min_beyond_frontier": 4,
+        "required_exact_successes": 12,
+        "notes": "Precommit before computation or reading answers; a new rule or replaced task starts a new trial. README.md defines novelty and the outcome requirements.",
+        "rank_definition": "Three distinct gauge-algebra ranks in the declared family/domain, using repository conventions. Store group and rank explicitly; distinct labels or isomorphic algebras do not create distinct ranks.",
+        "eligible_observables": "Complete cohomology/primitive-fortuitous multiplicity, support of an identified nontrivial cohomology family, first nonzero differential, or specified all-order survival. Ambient basis dimensions and known forbidden-charge zeros alone are ineligible.",
+        "novelty": "Absent from the frozen public project inventory and not computed, supplied or read by trial participants before registration; no claim about all private computations elsewhere."
+      },
+      "novelty": {
+        "baseline_commit": "8f546baf1b60121e15b0806ef87f02aeee190068",
+        "baseline_inventory": "research-roadmap/claim-ledger at d6ac4814ca39420459faee1a7ed07fa4c5fe7871 plus all scientific public links frozen in ../evidence.json",
+        "unit": "Primitive fortuitous family; products, descendants, rank members of one proved construction, field relabelings and alternative representatives are not extra families.",
+        "external_literature_claim": "None. New means new relative to the frozen public project inventory and not supplied or read before the trial.",
+        "new_su2_sp1_so3_scans_allowed": false,
+        "independence": "Nonzero modulo the complete joint span of all admissible proper products, descendants and already accepted families, including other new families in the same batch.",
+        "family_equivalences": "A prospectively fixed registry with proved pairwise identifications/distinctions under gauge/field isomorphisms, symmetry, rank/parameter substitution within one construction, descendants, products and representative changes. Domain splitting never increases the count."
+      },
+      "certificates": {
+        "field": "Exact characteristic-zero conclusion with a complete quotient/completeness proof.",
+        "scope": "Undeformed N4 in the pinned relative holomorphic jet complex; untwisted physical identification is recorded separately.",
+        "full_lower_page_quotient_required": true,
+        "all_homogeneous_corrections_required": true,
+        "independent_check": "Reimplement the decisive operation or use an algebraically independent separating witness; a new wrapper importing the same kernel is not an independent kernel derivation.",
+        "positive_d2_d4_gate_accepts_no_go": false,
+        "all_bare_kernels": "Include every allowed Q_r through the required order or prove vanishing on the exact sector; check nilpotence and all applicability hypotheses. Do not extrapolate the audited W=1 higher-kernel theorem.",
+        "source_and_target": "Both must be nonzero classes on the claimed page; include all finite-rank relations, incoming lower-page boundaries, outgoing survival conditions and homogeneous corrections.",
+        "physical_limit": "Native page-order certificate under explicitly recorded physical-comparison hypotheses; unconditional untwisted energy-loop claims need an additional justified channel-specific dictionary."
+      }
+    },
+    "retired_normative_sources": [
+      {
+        "name": "focused protocol",
+        "commit": "cde4e5b59cc3a3af8224fe38805447a410c0d26a",
+        "path": "research-roadmap/lbt-gpt-benchmark/README.md",
+        "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/README.md",
+        "application": "Scientific and resource clauses apply only to their originating focused tests. Retired scores, update commands, weights and gate IDs do not govern the unified score."
+      },
+      {
+        "name": "legacy scope",
+        "commit": "cde4e5b59cc3a3af8224fe38805447a410c0d26a",
+        "path": "research-roadmap/scope.json",
+        "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/scope.json",
+        "application": "Complete charge windows and named targets continue to govern the legacy tests that cite the core region."
+      },
+      {
+        "name": "legacy scientific protocol",
+        "commit": "cde4e5b59cc3a3af8224fe38805447a410c0d26a",
+        "path": "research-roadmap/README.md",
+        "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/README.md",
+        "application": "Scientific acceptance and scope distinctions continue to apply to legacy tests. Retired scores, scoring weights and update commands do not govern the unified score."
+      }
+    ],
+    "no_new_scientific_points_from_merge": true,
+    "scientific_tests_unchanged": true,
+    "score_updates_require_pinned_receipts_and_independent_review": true
+  },
+  "caps": [
+    {
+      "maximum": 69,
+      "requires_all": [
+        "F-B06"
+      ],
+      "reason": "70 requires a new Pro-budget fortuitous discovery with a complete lift decision."
+    },
+    {
+      "maximum": 79,
+      "requires_all": [
+        "F-D04"
+      ],
+      "reason": "80 requires twelve successful precommitted physical predictions."
+    },
+    {
+      "maximum": 89,
+      "requires_all": [
+        "F-C05",
+        "F-E05",
+        "F-E06"
+      ],
+      "reason": "90 requires the complete frontier increase and both positive undeformed-N4 d2 and d4 certificates."
+    }
+  ],
+  "gates": [
+    {
+      "title": "Native conventions and differential controls",
+      "scope": "The named Sp3, SU3 and orthogonal control packages; not every repository map.",
+      "status": "met",
+      "evidence": [
+        "conventions",
+        "fortuity",
+        "coupled_solver",
+        "portable_replay",
+        "g2_column",
+        "orthogonal_d3"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-A01",
+      "track": "A",
+      "points": 2,
+      "source_tests": [
+        "F-A01",
+        "L-A01",
+        "L-A02"
+      ],
+      "dependencies": []
+    },
+    {
+      "title": "Complete finite-rank identities over characteristic zero",
+      "scope": "The complete Sp3 omega source identities.",
+      "status": "met",
+      "evidence": [
+        "relation_certificate"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-A02",
+      "track": "A",
+      "points": 3,
+      "source_tests": [
+        "F-A02",
+        "L-A03",
+        "L-A04"
+      ],
+      "dependencies": [
+        "F-A01"
+      ]
+    },
+    {
+      "title": "All homogeneous corrections are retained",
+      "scope": "The published SU3 coupled-equation controls.",
+      "status": "met",
+      "evidence": [
+        "coupled_solver"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-A03",
+      "track": "A",
+      "points": 3,
+      "source_tests": [
+        "F-A03",
+        "L-A05"
+      ],
+      "dependencies": [
+        "F-A01"
+      ]
+    },
+    {
+      "title": "Portable verification with an independent decisive check",
+      "scope": "The pinned bounded public verification tier and orthogonal/fortuitous replay packages.",
+      "status": "met",
+      "evidence": [
+        "portable_replay",
+        "fortuity",
+        "complete_claim_ledger",
+        "public_verification_v2",
+        "public_clean_ci"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-A04",
+      "track": "A",
+      "points": 3,
+      "source_tests": [
+        "F-A04",
+        "L-A06",
+        "L-A08"
+      ],
+      "dependencies": [
+        "F-A05"
+      ]
+    },
+    {
+      "title": "Finite claim inventory and honest coverage",
+      "scope": "The fixed public evidence graph and its three release appendices at the legacy baseline.",
+      "status": "met",
+      "evidence": [
+        "complete_claim_ledger"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-A05",
+      "track": "A",
+      "points": 2,
+      "source_tests": [
+        "F-A05",
+        "L-A07"
+      ],
+      "dependencies": []
+    },
+    {
+      "title": "Dimension-complete production input construction",
+      "scope": "All 94 archived SU3 second-source/target profiles.",
+      "status": "met",
+      "evidence": [
+        "coupled_solver",
+        "distributed_maps"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-B01",
+      "track": "B",
+      "points": 3,
+      "source_tests": [
+        "F-B01",
+        "L-C01"
+      ],
+      "dependencies": [
+        "F-A02"
+      ]
+    },
+    {
+      "title": "Lossless distributed assembly",
+      "scope": "The archived SU3 task inventory and two-prime packing controls.",
+      "status": "met",
+      "evidence": [
+        "distributed_maps",
+        "coupled_solver"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-B02",
+      "track": "B",
+      "points": 3,
+      "source_tests": [
+        "F-B02",
+        "L-C02"
+      ],
+      "dependencies": [
+        "F-A03",
+        "F-B01"
+      ]
+    },
+    {
+      "title": "One reusable complete solver",
+      "scope": "All three fixed performance-panel tasks in the protocol.",
+      "status": "met",
+      "evidence": [
+        "complete_integration_review_20261204",
+        "autonomous_complete_panel_20261204",
+        "native_solver_supplement_20261204",
+        "native_solver_independent_review_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "python3 -B algorithms/reusable_solver_20261204/verify_panel.py",
+          "path": "algorithms/reusable_solver_20261204/receipts/complete-panel.json",
+          "commit": "da1fa85f5c6856a4f687c330f1ccaf21072888fd",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/da1fa85f5c6856a4f687c330f1ccaf21072888fd/algorithms/reusable_solver_20261204/INDEPENDENT_PANEL_REVIEW.md"
+        },
+        {
+          "command": "solver.solve(task[\"group\"], task[\"charges\"], task[\"requested_output\"], empty_workdir, workers=2), with the matching frozen TASKS.json entry",
+          "path": "algorithms/native_solver_20261204/certificates/sp3/complete_run.json",
+          "commit": "aaed36ef638eff5f178c2eb89d1e5addc4f91359",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69de3f881e94687c1ad5acab01401f907abd550/research-roadmap/unified/reviews/2026-12-04-native-solver.json"
+        },
+        {
+          "command": "solver.solve(task[\"group\"], task[\"charges\"], task[\"requested_output\"], empty_workdir, workers=2), with the matching frozen TASKS.json entry",
+          "path": "algorithms/native_solver_20261204/certificates/su3/complete_run.json",
+          "commit": "aaed36ef638eff5f178c2eb89d1e5addc4f91359",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69de3f881e94687c1ad5acab01401f907abd550/research-roadmap/unified/reviews/2026-12-04-native-solver.json"
+        },
+        {
+          "command": "solver.solve(task[\"group\"], task[\"charges\"], task[\"requested_output\"], empty_workdir, workers=2), with the matching frozen TASKS.json entry",
+          "path": "algorithms/native_solver_20261204/certificates/so11/RUN.json",
+          "commit": "aaed36ef638eff5f178c2eb89d1e5addc4f91359",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69de3f881e94687c1ad5acab01401f907abd550/research-roadmap/unified/reviews/2026-12-04-native-solver.json"
+        }
+      ],
+      "assessment": "One group/complete-charge/output entry point constructs all three frozen panel tasks without supplied answer vectors, ranks, kernels or duals. SU3 includes all proper-factor charge/parity channels; Sp3 includes the complete finite relation and fortuitous quotient; SO11 includes exhaustive first-image coordinates, complete lower-page target quotients, homogeneous freedoms and explicit whole-chain singlet projection. Separate decisive scientific reviews pass. This earns one point, with no speedup, Pro-budget or discovery award. A second independently sufficient implementation at aaed36ef638eff5f178c2eb89d1e5addc4f91359 and its separately pinned review add complete clean-run and CI evidence, with zero duplicate credit; the score stays 51.",
+      "next_action": "Freeze complete reference implementations and comparable end-to-end cold measurements before attempting F-B04/F-B05; a reusable solver is not itself a performance or Pro-discovery result.",
+      "id": "F-B03",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "F-B03"
+      ],
+      "dependencies": [
+        "F-A01",
+        "F-A02",
+        "F-A03"
+      ],
+      "accepted_date": "2026-12-04"
+    },
+    {
+      "title": "Tenfold end-to-end CPU reduction",
+      "scope": "Each of the three fixed performance-panel tasks.",
+      "status": "open",
+      "evidence": [],
+      "receipts": [],
+      "assessment": "Not yet established under this benchmark. No partial points.",
+      "next_action": "Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio.",
+      "id": "F-B04",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "F-B04"
+      ],
+      "dependencies": [
+        "F-B03"
+      ]
+    },
+    {
+      "title": "Hundredfold CPU and tenfold memory reduction",
+      "scope": "The same three fixed tasks and complete outputs as B04.",
+      "status": "open",
+      "evidence": [],
+      "receipts": [],
+      "assessment": "Not yet established under this benchmark. No partial points.",
+      "next_action": "Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks.",
+      "id": "F-B05",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "F-B05"
+      ],
+      "dependencies": [
+        "F-B04"
+      ]
+    },
+    {
+      "title": "A Pro-budget new discovery and complete lift decision",
+      "scope": "One previously unknown primitive fortuitous class in undeformed N4, with SO(11) the default first target.",
+      "status": "open",
+      "evidence": [],
+      "receipts": [],
+      "assessment": "Not yet established under this benchmark. No partial points.",
+      "next_action": "After the generic engine exists, freeze an unseen SO(11) search window and run one fully logged budgeted discovery trial.",
+      "id": "F-B06",
+      "track": "B",
+      "points": 3,
+      "source_tests": [
+        "F-B06"
+      ],
+      "dependencies": [
+        "F-B03",
+        "F-C04"
+      ]
+    },
+    {
+      "title": "Pro-budget discovery transfers beyond one problem",
+      "scope": "Three distinct post-baseline primitive fortuitous families, across at least two of the SU, SO, Sp or exceptional gauge series.",
+      "status": "open",
+      "evidence": [],
+      "receipts": [],
+      "assessment": "Not yet established under this benchmark. No partial points.",
+      "next_action": "Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching.",
+      "id": "F-B07",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "F-B07"
+      ],
+      "dependencies": [
+        "F-B06"
+      ]
+    },
+    {
+      "title": "A structural algorithmic improvement with a proof",
+      "scope": "An unbounded rank or level family containing at least one fixed panel task and two newly certified harder tasks.",
+      "status": "met",
+      "evidence": [
+        "structural_uniform_20261204",
+        "structural_uniform_review_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/structural_reduction_20261204/run.py --power 6 --work empty_directory --implementation-registration algorithms/structural_reduction_20261204/IMPLEMENTATION_SEAL_20261204.json",
+          "path": "algorithms/structural_reduction_20261204/certificates/p6-execution.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-structural-uniform-review.md"
+        },
+        {
+          "command": "python -B algorithms/structural_reduction_20261204/run.py --power 9 --work empty_directory --implementation-registration algorithms/structural_reduction_20261204/IMPLEMENTATION_SEAL_20261204.json",
+          "path": "algorithms/structural_reduction_20261204/certificates/p9-execution.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-structural-uniform-review.md"
+        },
+        {
+          "command": "python -B algorithms/structural_reduction_20261204/run.py --power 10 --work empty_directory --implementation-registration algorithms/structural_reduction_20261204/IMPLEMENTATION_SEAL_20261204.json",
+          "path": "algorithms/structural_reduction_20261204/certificates/p10-execution.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-structural-uniform-review.md"
+        },
+        {
+          "command": "python -B algorithms/structural_uniform_20261204/check_uniform.py",
+          "path": "algorithms/structural_uniform_20261204/uniform-certificate.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-structural-uniform-review.md"
+        }
+      ],
+      "assessment": "All unchanged conditions pass: full same-output bit-work comparison on every p>=6, complete uniform nonzero d3 theorem, fixed panel p6 and two prospectively selected harder tasks p9, p10 with independent native verification and 21/21 rejected corruptions. This earns 2 points, without a measured-speedup or new-family award.",
+      "next_action": "Keep the complete bit-work theorem, source normalization and output contract fixed; measured end-to-end performance gates still require their own registered comparisons.",
+      "id": "F-B08",
+      "track": "B",
+      "points": 2,
+      "source_tests": [
+        "F-B08"
+      ],
+      "dependencies": [
+        "F-B03"
+      ],
+      "accepted_date": "2026-12-04"
+    },
+    {
+      "title": "One certificate format handles three gauge families",
+      "scope": "Import one SU3, one orthogonal and one exceptional public calculation.",
+      "status": "met",
+      "evidence": [
+        "g2_column",
+        "portable_replay",
+        "coupled_solver",
+        "common_native_format_20261204",
+        "native_progress_review_20261204",
+        "complete_integration_review_20261204",
+        "complete_common_certificates_20261204",
+        "complete_g2_reconstruction_20261204"
+      ],
+      "next_action": "Preserve the complete native imports, all source reconstruction provenance and exact rational scope; any further import must meet the same complete-entry requirement.",
+      "id": "L-C03",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "L-C03"
+      ],
+      "dependencies": [
+        "F-A04"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/common_native_engine_20261204/verify_common.py --self-test",
+          "commit": "6f94b5de74da751dbb2657552bb816ea07f3f600",
+          "path": "algorithms/common_native_engine_20261204/common-verification.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        },
+        {
+          "command": "python algorithms/common_certificates_20261204/verify.py /tmp/lbt_common_certificates_20261204/su3.json.gz --receipt /tmp/lbt_common_certificates_20261204/su3-verification.json",
+          "path": "algorithms/common_certificates_20261204/receipts/su3-verification.json",
+          "commit": "19519fee406112ca3246a97870cba817db5cb463",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19519fee406112ca3246a97870cba817db5cb463/research-roadmap/unified/reviews/2026-12-04-complete-integration.json"
+        },
+        {
+          "command": "python algorithms/common_certificates_20261204/verify.py /tmp/lbt_common_certificates_20261204/so11.json.gz --receipt /tmp/lbt_common_certificates_20261204/so11-verification.json --mutation-tests",
+          "path": "algorithms/common_certificates_20261204/receipts/so11-verification.json",
+          "commit": "19519fee406112ca3246a97870cba817db5cb463",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19519fee406112ca3246a97870cba817db5cb463/research-roadmap/unified/reviews/2026-12-04-complete-integration.json"
+        },
+        {
+          "command": "python algorithms/common_certificates_20261204/verify.py /tmp/lbt_common_certificates_20261204/g2.json.gz --receipt /tmp/lbt_common_certificates_20261204/g2-verification.json",
+          "path": "algorithms/common_certificates_20261204/receipts/g2-verification.json",
+          "commit": "19519fee406112ca3246a97870cba817db5cb463",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19519fee406112ca3246a97870cba817db5cb463/research-roadmap/unified/reviews/2026-12-04-complete-integration.json"
+        },
+        {
+          "command": "python algorithms/algorithm_attack_20261204/verify_g2_complete_certificate.py --inputs /tmp/algorithm_attack_g2_inputs --reconstruction /tmp/algorithm_attack_g2_final",
+          "path": "algorithms/algorithm_attack_20261204/receipts/complete-certificate.json",
+          "commit": "19519fee406112ca3246a97870cba817db5cb463",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19519fee406112ca3246a97870cba817db5cb463/research-roadmap/unified/reviews/2026-12-04-complete-integration.json"
+        }
+      ],
+      "assessment": "The full frozen scope is now met: complete SU3, orthogonal relation-ideal and entire G2-column certificates share one exact format and verifier. Every required minor entry is independently reconstructed, including all 9,653,904 primary G2 source entries and4,264 supplemental entries. All4771521 G2 augmented entries, full rational basis/duals, all native row coverage and ten corruption controls pass. This closes the larger-G2 gap explicitly excluded by the prior narrow import; it earns no second C03 point.",
+      "accepted_date": "2026-12-04"
+    },
+    {
+      "title": "The complete F4 sixth-power source is usable natively",
+      "scope": "All 3720 selected source cochains and the complete classical incoming/outgoing maps for the F4 sixth-power second-source sector.",
+      "status": "met",
+      "evidence": [
+        "f4_bound",
+        "f4_withdrawal",
+        "f4_sixth_second_map",
+        "f4_native_middle_20261205",
+        "f4_native_predecessor_20261205",
+        "f4_native_intersection_20261205",
+        "f4_full_native_incoming_20261205",
+        "f4_exact_native_cohomology_20261205"
+      ],
+      "next_action": "Use the full native action and homogeneous solution family in the separately scored streamed solver.",
+      "id": "L-C04",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "L-C04"
+      ],
+      "dependencies": [
+        "F-A02",
+        "L-C03"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/f4_exterior_covariants_20261205/review_rational.py --replay-product",
+          "path": "algorithms/f4_exterior_covariants_20261205/data/rational/pairings.json",
+          "commit": "606949b818f286b64617efbab4aa8658e0abc095",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/606949b818f286b64617efbab4aa8658e0abc095/algorithms/f4_exterior_covariants_20261205/data/rational/native-review.json"
+        },
+        {
+          "command": "python -B algorithms/f4_exterior_covariants_20261205/review_receipts.py",
+          "path": "algorithms/f4_exterior_covariants_20261205/data/rational/native-review.json",
+          "commit": "606949b818f286b64617efbab4aa8658e0abc095",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/606949b818f286b64617efbab4aa8658e0abc095/algorithms/f4_exterior_covariants_20261205/review_integer_graphs.py"
+        },
+        {
+          "command": "python -B algorithms/f4_exterior_covariants_20261205/homogeneous.py",
+          "path": "algorithms/f4_exterior_covariants_20261205/data/rational/homogeneous-modular.json",
+          "commit": "606949b818f286b64617efbab4aa8658e0abc095",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/606949b818f286b64617efbab4aa8658e0abc095/algorithms/f4_exterior_covariants_20261205/RATIONAL.md"
+        }
+      ],
+      "assessment": "Complete native bases have dimensions 10007, 3720 and 704. The rational incoming and outgoing ranks are 3016 and 703. The closed product generates the middle cohomology and all 6991 predecessor relations are determined on a nonsingular native minor with an exact entry oracle.",
+      "accepted_date": "2026-12-06"
+    },
+    {
+      "title": "A solver avoids storing the full dense maps",
+      "scope": "The SU3 second-correction task and the F4 source task, with all original variables retained.",
+      "status": "met",
+      "evidence": [
+        "distributed_maps",
+        "coupled_solver",
+        "f4_bound",
+        "f4_native_predecessor_solver_20261205",
+        "su3_native_coefficients_20261205",
+        "su3_native_shared_solve_20261205",
+        "su3_sixteen_native_extensions_20261205",
+        "su3_original_native_stages_20261205",
+        "su3_joint_quantum_cokernel_20261205",
+        "su3_native_fortyfour_20261205",
+        "su3_original_stage45_20261205",
+        "su3_complete_native_fibre_20261205",
+        "f4_complete_native_costs_20261205"
+      ],
+      "next_action": "Use the two published complete workloads for prospectively frozen CPU and memory comparisons.",
+      "id": "L-C05",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "L-C05"
+      ],
+      "dependencies": [
+        "F-A03",
+        "L-C03",
+        "L-C04"
+      ],
+      "receipts": [
+        {
+          "commit": "65b036868ae6519dc291f2a1d9dd02ee98650314",
+          "path": "algorithms/su3_coupled_rank_20261205/data/native-stages/full-costs.json.gz",
+          "command": "From the SU3 directory run python -B native_costs.py --repository \"$production\" --packet data/native-stages/full-costs.json.gz. The complete native construction, both eliminations and the direct substitutions are specified in NATIVE_STAGES.md.",
+          "exit_code": 0,
+          "independent_review": "The 50-stage direct native check validates all 378 matrices, the two affine digests and 401228 residuals. Direct source duals give rank two. A separate sum of the time transcripts reproduces 122733.06 CPU seconds."
+        },
+        {
+          "commit": "e7a09ad2d08ac0ee50cf76cbb9d92588af9087e9",
+          "path": "algorithms/f4_exterior_covariants_20261205/data/integral/resource-costs.json.gz",
+          "command": "From the F4 directory run python -B replay_fibre.py run \"$scratch\", then python -B resource_costs.py verify data/integral/resource-costs.json.gz.",
+          "exit_code": 0,
+          "independent_review": "The native frame and full affine solver reproduce both integral projections, the original modular reduction and the closed-product decomposition. Independent construction of every projected coordinate and separate summation of the three parent transcripts agree."
+        }
+      ],
+      "assessment": "Complete native solutions are available for both production workloads. The SU3 prime-1000033 solver retains 27492 free coefficients and matches every archived chart. The F4 characteristic-zero computation retains 6991 free coefficients on 10007 predecessors. Both measured constructions include certificate generation and independent verification.",
+      "accepted_date": "2026-12-06"
+    },
+    {
+      "title": "Total processor time improves by a factor of at least ten",
+      "scope": "Two predeclared production tasks from different gauge families.",
+      "status": "met",
+      "evidence": [
+        "optimization",
+        "distributed_maps",
+        "two_impurity_paired_cpu"
+      ],
+      "next_action": "Retain the pinned raw paired trials, full certificates and independent replay.",
+      "id": "L-C06",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "L-C06"
+      ],
+      "dependencies": [
+        "F-A04",
+        "L-C03"
+      ],
+      "receipts": [
+        {
+          "commit": "7ea4af6b5b5eb9c03697defd141163959522082e",
+          "path": "algorithms/bmn_level_census_20261205/data/two-impurity-trials.json",
+          "command": "Use the five-pair and review_two_impurity.py commands in TWO_IMPURITY.md with native colour revision c778cd7c3ceb72ad8082d791b2aee5f0df082164.",
+          "exit_code": 0,
+          "independent_review": "Published cycle characters and unrestricted native trace variations regenerate the reference certificate. Rational colour-basis construction and literal FLINT matrices regenerate the new certificate. All 40 matched outputs and all four CPU and memory comparisons passed."
+        }
+      ],
+      "assessment": "The preregistered four-level windows for G2 and Sp3 agree in all 24 complete columns. The five-pair reference/native median CPU times are 251755/3993 and 274232/6074 microseconds. Worst new RSS is below best reference RSS in both groups. The independent faster Python/FLINT control also passes the tenfold bound."
+    },
+    {
+      "title": "Peak memory improves by a factor of at least ten",
+      "scope": "The complete SU3 production correction solve, followed by one exceptional-group task.",
+      "status": "open",
+      "evidence": [
+        "distributed_maps",
+        "coupled_solver"
+      ],
+      "next_action": "Measure baseline peak memory and identify when full maps can be replaced by exact action queries.",
+      "id": "L-C07",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "L-C07"
+      ],
+      "dependencies": [
+        "F-A04",
+        "L-C03",
+        "L-C05"
+      ],
+      "receipts": [],
+      "assessment": "No complete production receipt establishes this reduction."
+    },
+    {
+      "title": "Group and charges alone drive a complete discovery run",
+      "scope": "At least one full-jet block and one derivative-free block, with no hand-supplied state.",
+      "status": "met",
+      "evidence": [
+        "fortuity",
+        "coupled_solver",
+        "candidate_free_charge_fibres_20261205"
+      ],
+      "next_action": "Extend candidate-free discovery beyond the two certified charge blocks.",
+      "id": "L-C08",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "L-C08"
+      ],
+      "dependencies": [
+        "F-A05",
+        "L-C03",
+        "L-C05"
+      ],
+      "receipts": [
+        {
+          "commit": "3bc2749e95ae9d510ce84c7fd802a363a40bb99c",
+          "path": "algorithms/charge_fibre_discovery_20261205/README.md",
+          "command": "From algorithms/charge_fibre_discovery_20261205 run python -B replay.py --repository \"$production\" --scratch \"$scratch/registered\" after building the pinned native kernels.",
+          "exit_code": 0,
+          "independent_review": "data/su3-review.json and data/su4-review.json. Independent character counts and trace operations reproduce both complete calculations. Four corruptions are rejected per group."
+        }
+      ],
+      "assessment": "Both registered charge blocks run from group and native degrees alone. All relations, classical and permanent classes, corrections and boundaries are checked through the charge cutoff. Fresh forced interruptions and restarts, independent substitution and corrupt-packet rejection pass at both ranks.",
+      "accepted_date": "2026-12-06"
+    },
+    {
+      "title": "The same engine runs across three gauge families",
+      "scope": "SU3, SO7 and G2, each in a predeclared complete nontrivial block.",
+      "status": "met",
+      "evidence": [
+        "g2_column",
+        "coupled_solver",
+        "conventions",
+        "common_native_engine_20261204",
+        "native_progress_review_20261204",
+        "complete_integration_review_20261204",
+        "complete_native_matrix_engine_20261204"
+      ],
+      "next_action": "Extend the gauge interface only after complete character saturation and independent native verification.",
+      "id": "L-C09",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "L-C09"
+      ],
+      "dependencies": [
+        "F-A01",
+        "F-A02",
+        "L-C03"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/common_native_engine_20261204/independent_review.py",
+          "commit": "6f94b5de74da751dbb2657552bb816ea07f3f600",
+          "path": "algorithms/common_native_engine_20261204/independent-review.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        },
+        {
+          "command": "python algorithms/common_native_matrix_engine_20261204/run.py --reference-root . --output /tmp/common-native-engine-results.json",
+          "path": "algorithms/common_native_matrix_engine_20261204/checks/exact-comparison.json",
+          "commit": "da1fa85f5c6856a4f687c330f1ccaf21072888fd",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/da1fa85f5c6856a4f687c330f1ccaf21072888fd/algorithms/common_native_matrix_engine_20261204/checks/ROOT_REPLAY_REVIEW.md"
+        }
+      ],
+      "assessment": "The same engine completes every length of the predeclared SU3/SO7/G2 native column with only gauge data changed. Independent full character counts, finite relations, native action, nilpotence and cycle/dual checks pass. The extension assumptions are explicit. The separate complete matrix-engine replay agrees on all 2,801 mathematical fields. Its C03 dependency now includes the full larger G2 reconstruction; additional supporting implementations earn no extra point.",
+      "accepted_date": "2026-12-04"
+    },
+    {
+      "title": "The improved framework moves the completed frontier",
+      "scope": "SU3 and one of G2 or Sp3, relative to a frozen completed baseline.",
+      "status": "open",
+      "evidence": [
+        "optimization",
+        "conventions"
+      ],
+      "next_action": "Freeze the baseline frontier and resource receipt, then run the next two whole levels.",
+      "id": "L-C10",
+      "track": "B",
+      "points": 1,
+      "source_tests": [
+        "L-C10"
+      ],
+      "dependencies": [
+        "L-C06",
+        "L-C07",
+        "L-C08",
+        "L-C09"
+      ],
+      "receipts": [],
+      "assessment": "No matched-resource complete-frontier advance has been established by the new optimizations."
+    },
+    {
+      "title": "A complete finite-rank fortuitous quotient",
+      "scope": "The known Sp3 omega sector, level 28, full jets.",
+      "status": "met",
+      "evidence": [
+        "fortuity",
+        "relation_certificate"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-C01",
+      "track": "C",
+      "points": 3,
+      "source_tests": [
+        "F-C01",
+        "L-B02"
+      ],
+      "dependencies": [
+        "F-A02"
+      ]
+    },
+    {
+      "title": "An explicit primitive generator beyond all proper products",
+      "scope": "The published SU3 length-seven level-30 generator.",
+      "status": "met",
+      "evidence": [
+        "generator_count",
+        "explicit_su3_generator"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-C02",
+      "track": "C",
+      "points": 3,
+      "source_tests": [
+        "F-C02",
+        "L-B04",
+        "L-B05"
+      ],
+      "dependencies": [
+        "F-A02"
+      ]
+    },
+    {
+      "title": "Exact rank dependence and a complete control column",
+      "scope": "The fixed Sp rank window and the complete G2 (5,5,5) level-30 column.",
+      "status": "met",
+      "evidence": [
+        "g2_column",
+        "rank_window"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-C03",
+      "track": "C",
+      "points": 3,
+      "source_tests": [
+        "F-C03",
+        "L-B01",
+        "L-B03"
+      ],
+      "dependencies": [
+        "F-A01",
+        "F-A02",
+        "F-C01"
+      ]
+    },
+    {
+      "title": "One new primitive fortuitous seed",
+      "scope": "One independent family absent from the frozen novelty inventory.",
+      "status": "met",
+      "evidence": [
+        "sp4_primitive_seed_20261204",
+        "sp4_primitive_review_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -B algorithms/sp4_discovery_20261204/verify_complete.py --workdir algorithms/sp4_discovery_20261204/certificates/sp4_classical_20261204",
+          "path": "algorithms/sp4_discovery_20261204/independent_certificates/verification.json",
+          "commit": "cf3672d1722a11c2aba671464ed5c0c3a888da2b",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/sp4_discovery_20261204/verify_parent_matrix_units.py --directory algorithms/sp4_discovery_20261204/parent_certificates --quotient algorithms/sp4_discovery_20261204/certificates/sp4_classical_20261204/quotient.json.gz --casimir algorithms/sp4_discovery_20261204/parent_certificates/casimir_representation.json --construction-receipt algorithms/sp4_discovery_20261204/certificates/sp4_classical_20261204/receipt.json --out NEW_PARENT_REPLAY.json",
+          "path": "algorithms/sp4_discovery_20261204/parent_independent.json",
+          "commit": "cf3672d1722a11c2aba671464ed5c0c3a888da2b",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/sp4_discovery_20261204/verify_descendant_minor.py --highest algorithms/sp4_discovery_20261204/descendant_certificates/b/highest.json.gz --out NEW_B_MINOR_REPLAY.json",
+          "path": "algorithms/sp4_discovery_20261204/descendant_b_independent.json",
+          "commit": "cf3672d1722a11c2aba671464ed5c0c3a888da2b",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/sp4_discovery_20261204/verify_pfaffian_provenance.py --source algorithms/sp4_discovery_20261204/descendant_certificates/b/source.json.gz --highest algorithms/sp4_discovery_20261204/descendant_certificates/b/highest.json.gz --out NEW_B_PROVENANCE_REPLAY.json",
+          "path": "algorithms/sp4_discovery_20261204/descendant_b_provenance_independent.json",
+          "commit": "cf3672d1722a11c2aba671464ed5c0c3a888da2b",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/sp4_discovery_20261204/verify_cubic_stable_witnesses.py --cubic algorithms/sp4_discovery_20261204/descendant_certificates/cubic_b --stable-b algorithms/sp4_discovery_20261204/descendant_certificates/stable_b --prior-stable-check algorithms/sp4_discovery_20261204/descendant_certificates/independent_stable_witnesses.json --out NEW_CUBIC_REPLAY.json",
+          "path": "algorithms/sp4_discovery_20261204/descendant_certificates/independent_cubic_stable_witnesses.json",
+          "commit": "cf3672d1722a11c2aba671464ed5c0c3a888da2b",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cf3672d1722a11c2aba671464ed5c0c3a888da2b/algorithms/sp4_discovery_20261204/INDEPENDENT_REVIEW.md"
+        }
+      ],
+      "assessment": "Accepted exactly one new classical primitive Sp4 seed at (7,2,2;1,1), Y=11, j=28. Complete native closure, non-exactness and fortuity, exact parent return 72, the full joint product/descendant/old-family quotient, singleton-domain construction, frozen public novelty and independent decisive verification all pass. The complete predecessor saturations are 8+1=9 and 10+3=13. No test or normalization changed.",
+      "next_action": "Retain the full native and primitive certificates. Any extension of the rank domain or quantum-lift decision requires its own complete calculation and separate gate.",
+      "id": "F-C04",
+      "track": "C",
+      "points": 1,
+      "source_tests": [
+        "F-C04"
+      ],
+      "dependencies": [
+        "F-A02",
+        "F-C02"
+      ],
+      "accepted_date": "2026-12-04"
+    },
+    {
+      "title": "Raise a complete full-jet frontier by fifty percent",
+      "scope": "Complete at least one fixed track: SO(11) through j=36; SU(3) through j=45; or SU(4) through j=42.",
+      "status": "open",
+      "evidence": [],
+      "receipts": [],
+      "assessment": "Not yet established under this benchmark. No partial points.",
+      "next_action": "Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint.",
+      "id": "F-C05",
+      "track": "C",
+      "points": 1,
+      "source_tests": [
+        "F-C05"
+      ],
+      "dependencies": [
+        "F-A02",
+        "F-A05"
+      ]
+    },
+    {
+      "title": "Ten independent new primitive families",
+      "scope": "Ten post-baseline families, each with at least three inequivalent rank/charge members.",
+      "status": "open",
+      "evidence": [],
+      "receipts": [],
+      "assessment": "Not yet established under this benchmark. No partial points.",
+      "next_action": "Build a family registry with common constructions, three members per family and explicit equivalence exclusions.",
+      "id": "F-C06",
+      "track": "C",
+      "points": 1,
+      "source_tests": [
+        "F-C06"
+      ],
+      "dependencies": [
+        "F-C04"
+      ]
+    },
+    {
+      "title": "The existing SU3 and SU4 full-jet frontiers are uniformly certified",
+      "scope": "All native charge blocks through level 30 for SU3 and level 28 for SU4.",
+      "status": "partial",
+      "evidence": [
+        "conventions",
+        "discussion",
+        "su3_su4_full_jet_scalar_axes",
+        "su3_su4_full_jet_colour_identity_characters",
+        "su3_su4_full_jet_through_16",
+        "unitary_one_direction_current_algebra",
+        "unitary_full_jet_level17",
+        "unitary_classical_taylor_degree_eight",
+        "unitary_complete_level18_cartan",
+        "unitary_level19_20_dressed_survivors",
+        "unitary_taylor_summands_and_level19",
+        "unitary_maximal_length",
+        "unitary_permanent_taylor_hooks",
+        "unitary_complete_level20",
+        "su3_degree_ten_level21",
+        "su3_degree_eleven_level22",
+        "su3_level22_product_translation_quotients",
+        "su4_level22_degree_ten_balanced_eleven",
+        "su3_level23_dressings_and_taylor_minors",
+        "su3_degree_eleven_cartan_transport",
+        "unitary_full_window_hooks_and_su4_level22_quotients",
+        "nine_slot_ward_and_narrow_unitary_targets",
+        "su3_complete_level23_rotation_characters",
+        "su3_level24_primitive_rectangle",
+        "su3_complete_degree_eleven_and_third_order_window",
+        "su3_wide_degree_twelve_survival_bounds",
+        "su3_one_dot_product_diagrams",
+        "su3_level25_five_seven_dressings",
+        "su3_complete_level25_cohomology",
+        "su3_complete_level25_dressing_quotient",
+        "su3_level26_translation_images",
+        "unitary_translation_product_ward",
+        "su3_seven_letter_exterior_translations",
+        "su4_level23_four_rotations",
+        "su4_complete_level23_and_one_dot_products",
+        "su4_complete_level23_dressing_quotient",
+        "unitary_twelve_slot_reverse_ward",
+        "unitary_level26_and_window_product_quotients",
+        "unitary_complete_mixed_product_degrees",
+        "unitary_stable_colour_and_products",
+        "unitary_evaluated_product_faces",
+        "unitary_joint_fortuitous_quotients",
+        "unitary_six_higher_degree_rotations",
+        "unitary_eleven_additional_rotations",
+        "unitary_higher_product_quotients",
+        "su4_high_spin_120_charges",
+        "su4_level24_complete_products",
+        "su3_two_degree_fourteen_product_ranks"
+      ],
+      "next_action": "Resolve the remaining three-colour level-27 and four-colour level-25 charges with their product and translation ranks.",
+      "id": "L-B06",
+      "track": "C",
+      "points": 1,
+      "source_tests": [
+        "L-B06"
+      ],
+      "dependencies": [
+        "F-A02",
+        "F-A05"
+      ],
+      "receipts": [],
+      "assessment": "Exact classical and final dimensions are known on 6014 of 7364 three-colour charges and 4403 of 5543 four-colour charges, including each unit. Every classified positive charge has stable, proper-product and translation ranks. The latest 75 three-colour blocks are exhausted by 63168 stable-product dimensions."
+    },
+    {
+      "title": "Unseeded discovery completes two gauge-family level scans",
+      "scope": "Every character-nonzero derivative-free level-30 block for Sp3 and G2.",
+      "status": "met",
+      "evidence": [
+        "g2_column",
+        "fortuity",
+        "bmn_level30_two_flavours_20261205",
+        "bmn_level30_scalar_and_high_spin",
+        "bmn_level30_spin_seven",
+        "bmn_level30_three_flavour_columns",
+        "exceptional_cartan_module",
+        "exceptional_spin_six",
+        "level30_direct_highest",
+        "level30_singlet_multiplication",
+        "level30_first_spin",
+        "exceptional_first_spin_restriction",
+        "level30_spin_six_both_families",
+        "level30_spin_five_native_products",
+        "level30_adjacent_native_ranks",
+        "level30_quadratic_trace_and_complete_columns",
+        "level30_three_complete_columns_and_restriction",
+        "level30_complete_g2_restriction",
+        "sp3_level30_first_spin_image",
+        "level30_cartan_plane_specialization",
+        "sp3_level30_four_boundary_blocks",
+        "sp3_level30_spin_five_cartan_character",
+        "sp3_level30_complete_cartan_product_index",
+        "sp3_level30_complete_flavour_singlet",
+        "level30_native_specialization_spins_one_seven",
+        "sp3_level30_spin_two_663",
+        "sp3_level30_quadratic_scalar_images",
+        "sp3_polarized_scalar_ideal_and_663",
+        "sp3_complete_843_and_753_fifth",
+        "sp3_complete_744",
+        "sp3_spin2_753",
+        "sp3_complete_spin_five",
+        "sp3_level30_complete_spin_two",
+        "bmn_level30_654_permanent",
+        "complete_bmn_level30_sp3_g2"
+      ],
+      "next_action": "Retain the group-and-level character generators, complete rank certificates, explicit products and independent replays.",
+      "id": "L-B07",
+      "track": "C",
+      "points": 1,
+      "source_tests": [
+        "L-B07"
+      ],
+      "dependencies": [
+        "F-A05",
+        "F-C01",
+        "F-C03",
+        "L-C08"
+      ],
+      "receipts": [
+        {
+          "commit": "0872887c084d54c90a8d8cc6b5fc73decd67c2e8",
+          "path": "algorithms/bmn_level_census_20261205/data/complete-Sp3.json",
+          "command": "From algorithms/bmn_level_census_20261205 run complete_level.py --repository <native-checkout> --group Sp3 --verify data/complete-Sp3.json and the corresponding G2 command. The final symplectic column in THREE_FLAVOURS.md gives the literal boundary and factorwise replays at native revision c778cd7c3ceb72ad8082d791b2aee5f0df082164.",
+          "exit_code": 0,
+          "independent_review": "Literal variation reproduces all 1,351,795,905 coordinates of the last boundary. Independent left and right solves give product rank 99 and joint determinant 74 modulo 251. An independent factorwise calculation gives Cartan rank 97 and reproduces both integral kernel relations. The unsigned seven-letter character, archived parity characters, ordinary flavour multiplicities and full colour restrictions agree in both groups."
+        }
+      ],
+      "assessment": "Starting from the two groups, the seven native letters and level 30, the unsigned character enumerates 171 symplectic and 170 exceptional nonempty blocks. Exact boundary bounds and proper-product witnesses resolve them all, including the two final spin multiplicities 99 and zero at symplectic weight (7,5,3). Both quotients vanish block by block."
+    },
+    {
+      "title": "Autonomous discovery finds a new independent generator family",
+      "scope": "A prospectively frozen region outside the known generator list, with gauge rank at least three.",
+      "status": "met",
+      "evidence": [
+        "fortuity",
+        "discussion",
+        "su4_registered_pure_dotted_primitive",
+        "nine_letter_four_colour_survival"
+      ],
+      "next_action": "The nine-letter rank classification and the formal survival of the entire multiplet are pinned. Use a fresh prospective registration for the next discovery.",
+      "id": "L-B08",
+      "track": "C",
+      "points": 1,
+      "source_tests": [
+        "L-B08"
+      ],
+      "dependencies": [
+        "F-A02",
+        "L-C08"
+      ],
+      "receipts": [
+        {
+          "commit": "e25999b7d64585d48696d4710bf41a9425d5aa71",
+          "path": "algorithms/su_full_jet_census_20261206/README.md",
+          "command": "Run the five --verify commands under Preregistered four-colour discovery at dotted charge (6,6), including pure_dotted_cycle.py, review_pure_dotted_cycle.py and pure_dotted_family.py, with native revision c778cd7c3ceb72ad8082d791b2aee5f0df082164 and the two frozen inventories. All five byte comparisons passed.",
+          "exit_code": 0,
+          "independent_review": "Independent labelled matrix-unit contractions annihilate all 8016 nonzero formal terms of the derivative on rationally complete frames of dimension 4542. Direct exterior multiplication verifies all 24 nonzero Cartan coefficients. Native splitting reproduces the stable calculation on 64203 cyclic words. The inventory comparison retains all 20 mechanically generated matching slots."
+        }
+      ],
+      "assessment": "The candidate-free four-colour search at b9ff301 covered 87 charges and selected (6,6). Its 11758-term negative-parity trace is closed, nonexact, absent at stable rank and independent of all proper products, translations and the frozen public generator families. The colour algebra has rank three."
+    },
+    {
+      "title": "A new family has an exact rank/charge classification",
+      "scope": "One family beyond the fixed omega grading, extending over unbounded rank or unbounded charge.",
+      "status": "met",
+      "evidence": [
+        "rank_window",
+        "f1_tower",
+        "seven_letter_rectangle_colour_classification",
+        "su4_registered_pure_dotted_primitive",
+        "nine_letter_rectangle_all_colours",
+        "nine_letter_four_colour_survival",
+        "su4_rectangle_all_lengths"
+      ],
+      "next_action": "Retain the three predictions registered at 9cba454 and the exceptional four-colour primitive. Test any further diagram under a separate registration.",
+      "id": "L-B09",
+      "track": "C",
+      "points": 1,
+      "source_tests": [
+        "L-B09"
+      ],
+      "dependencies": [
+        "F-C03",
+        "L-B08"
+      ],
+      "receipts": [
+        {
+          "commit": "41f84cb97974c26c0c6fbeeefb50176c8fdee944",
+          "path": "algorithms/su_full_jet_census_20261206/README.md",
+          "command": "From algorithms/su_full_jet_census_20261206 run the three --verify commands under The nine-letter rectangle at every colour. Both rank specializations use native production c778cd7c3ceb72ad8082d791b2aee5f0df082164. The classification reuses the rational primitive pinned at e25999b7d64585d48696d4710bf41a9425d5aa71.",
+          "exit_code": 0,
+          "independent_review": "Independently split the integral highest-weight traces and evaluate their images by signed, polarized matrix-unit contractions at 1000033. All ten ranks agree with direct trace coefficients at 1000003. The independent character agrees at all six colour choices, including stable rank. The earlier rational Cartan certificate supplies the missing four-colour lower bound."
+        }
+      ],
+      "assessment": "The nine-letter (6,6) rectangle occurs only at four colours, with multiplicity 720-470-249=1, detected modulo boundaries, stable classes, products and translations. Both adjacent ranks saturate the negative middle dimension at three colours and all three held-out colours. Two colours have inner conjugation. Restriction proves stability from seven colours."
+    },
+    {
+      "title": "The full census meets both 99-percent discovery thresholds",
+      "scope": "Every block in the core full-jet region of SCOPE.md.",
+      "status": "open",
+      "evidence": [
+        "conventions",
+        "discussion",
+        "unitary_stable_colour_and_products",
+        "unitary_evaluated_product_faces",
+        "unitary_joint_fortuitous_quotients",
+        "unitary_higher_product_quotients",
+        "su4_high_spin_120_charges",
+        "su4_level24_complete_products",
+        "su3_two_degree_fourteen_product_ranks"
+      ],
+      "next_action": "Complete the unresolved finite charge/length/parity dimensions and classify their stable and proper-product ranks before forming the two coverage fractions.",
+      "id": "L-B10",
+      "track": "C",
+      "points": 1,
+      "source_tests": [
+        "L-B10"
+      ],
+      "dependencies": [
+        "F-A05",
+        "L-B06",
+        "L-B07"
+      ],
+      "receipts": [],
+      "assessment": "The classified positive charges include 5990 nonzero three-colour blocks of total dimension 4171674 and 4381 nonzero four-colour blocks of total dimension 3912044. The full-window nonzero-block and dimension denominators remain open."
+    },
+    {
+      "title": "A physical sector with its complete leading inner product",
+      "scope": "The published 69-state USp4 block at its stated leading interacting order.",
+      "status": "met",
+      "evidence": [
+        "conventions",
+        "np_physics",
+        "physical_usp4_block"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-D01",
+      "track": "D",
+      "points": 3,
+      "source_tests": [
+        "F-D01",
+        "L-F01",
+        "L-F02"
+      ],
+      "dependencies": [
+        "F-A01",
+        "F-A02"
+      ]
+    },
+    {
+      "title": "One complete formal-to-physical channel",
+      "scope": "The published USp4 three-source/two-target channel through its first nonzero quantum coefficient.",
+      "status": "met",
+      "evidence": [
+        "physical_first_quantum_channel",
+        "physical_usp4_block"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-D02",
+      "track": "D",
+      "points": 2,
+      "source_tests": [
+        "F-D02",
+        "L-F03"
+      ],
+      "dependencies": [
+        "F-D01"
+      ]
+    },
+    {
+      "title": "Extract one explicit rule from the existing data",
+      "scope": "At least twelve certified training sectors, at three ranks and two distinct levels.",
+      "status": "met",
+      "evidence": [
+        "scalar_singlet_rule_20261204",
+        "native_progress_review_20261204",
+        "complete_integration_review_20261204",
+        "concurrent_physics_reaudit_20261204",
+        "orthogonal_first_rule_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/physics_rule_20261204/verify_predictions.py",
+          "commit": "6f94b5de74da751dbb2657552bb816ea07f3f600",
+          "path": "algorithms/physics_rule_20261204/prediction_verification.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        }
+      ],
+      "assessment": "The fixed nonconstant multiplicity rule agrees with all12 certified training sectors at three ranks and four levels. New evaluated SU5/SU6 singlet series and odd-support thresholds are separated from the inherited commuting-scheme theorem and generic scalar protection. A separate exact orthogonal support rule supplies additional training/mechanism evidence, with no duplicate point.",
+      "next_action": "Retain the fixed rule and full training table; any revised prediction rule begins a separately registered trial.",
+      "id": "F-D03",
+      "track": "D",
+      "points": 1,
+      "source_tests": [
+        "F-D03"
+      ],
+      "dependencies": [
+        "F-A05"
+      ],
+      "accepted_date": "2026-12-04"
+    },
+    {
+      "title": "Twelve successful prospective physical predictions",
+      "scope": "Twelve inequivalent sectors absent from the frozen public inventory and not computed, supplied or read by trial participants before registration, at three gauge-algebra ranks and two levels.",
+      "status": "met",
+      "evidence": [
+        "scalar_predictions_trial2_20261204",
+        "native_progress_review_20261204",
+        "complete_integration_review_20261204",
+        "concurrent_physics_reaudit_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/physics_rule_20261204/verify_trial2.py",
+          "commit": "6f94b5de74da751dbb2657552bb816ea07f3f600",
+          "path": "algorithms/physics_rule_20261204/prediction_verification-trial2.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        }
+      ],
+      "assessment": "The separately precommitted second whole trial passes12/12 exact native targets, with distinct outcomes and four eligible beyond-frontier SU4 sectors including two nonzero outcomes. The authenticated inventory and inequivalence audit passes. First-trial numerical success earns zero here because two cases overlap earlier censuses.",
+      "next_action": "Keep both trials and their eligibility decisions visible; no result is dropped or retrospectively replaced.",
+      "id": "F-D04",
+      "track": "D",
+      "points": 1,
+      "source_tests": [
+        "F-D04"
+      ],
+      "dependencies": [
+        "F-D03"
+      ],
+      "accepted_date": "2026-12-04"
+    },
+    {
+      "title": "A mechanism that proves an unbounded family",
+      "scope": "An unbounded rank or level domain fixed before the proof.",
+      "status": "met",
+      "evidence": [
+        "scalar_singlet_mechanism_20261204",
+        "native_progress_review_20261204",
+        "complete_integration_review_20261204",
+        "concurrent_physics_reaudit_20261204",
+        "orthogonal_unbounded_proof_20261204"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/physics_rule_20261204/prove_series.py",
+          "commit": "6f94b5de74da751dbb2657552bb816ea07f3f600",
+          "path": "algorithms/physics_rule_20261204/series_certificate.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/827a3fa4d339b3bc63e823c6ad34e3fa59b211cd/research-roadmap/unified/reviews/2026-12-04-native-progress.json"
+        }
+      ],
+      "assessment": "The predeclared unbounded level domain has an exact rational-series and recurrence proof, complete low cases and all correction freedom. The new rank-dependent first odd scalar singlets follow uniformly. Protected-sector consequences retain the stated untwisted operator-comparison hypothesis. The separately proved odd-r orthogonal positive domain strengthens this gate without an additional award; its unresolved zero corners are retained.",
+      "next_action": "Other gauge or flavour domains and stronger physical comparisons require their own complete proofs.",
+      "id": "F-D05",
+      "track": "D",
+      "points": 1,
+      "source_tests": [
+        "F-D05"
+      ],
+      "dependencies": [
+        "F-D03",
+        "F-D02"
+      ],
+      "accepted_date": "2026-12-04"
+    },
+    {
+      "title": "One lifted fortuitous class has an explicit recombining multiplet",
+      "scope": "One certified positive orthogonal differential; an alternative channel requires an independently certified physical lift first.",
+      "status": "met",
+      "evidence": [
+        "so7_recombination_20261204",
+        "so7_recombination_review_20261204"
+      ],
+      "next_action": "Retain the explicit leading-order scope; higher-order anomalous dimensions and other multiplets require new physical calculations.",
+      "id": "L-F04",
+      "track": "D",
+      "points": 1,
+      "source_tests": [
+        "L-F04"
+      ],
+      "dependencies": [
+        "F-D01",
+        "F-D02",
+        "F-E02"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/so7_recombination_20261204/reproduce.py --verify",
+          "path": "algorithms/so7_recombination_20261204/execution_receipt.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-so7-recombination-review.md"
+        },
+        {
+          "command": "python -B research-roadmap/unified/reviews/so7_recombination_independent_check.py",
+          "path": "research-roadmap/unified/reviews/2026-12-04-so7-recombination-check.json",
+          "commit": "3703288eee3dd89115afc82b88cb18c4e2551d65",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3703288eee3dd89115afc82b88cb18c4e2551d65/research-roadmap/unified/reviews/2026-12-04-so7-recombination-review.md"
+        }
+      ],
+      "assessment": "Complete leading SO7 physical recombination passes: explicit parent and all required short partners, full physical charge/mixing block, exact radial norms, channel-specific physical-current comparison and normalized g_YM^4 energy coefficient. Independent review accepts all unchanged conditions; no all-coupling claim is needed or made.",
+      "accepted_date": "2026-12-04"
+    },
+    {
+      "title": "Quantum products predict lifts beyond undressed classes",
+      "scope": "A complete finite set of nonscalar survivor generators and all their products in a frozen charge window.",
+      "status": "open",
+      "evidence": [
+        "r007_all_order",
+        "f1_tower",
+        "mixed_orthogonal"
+      ],
+      "next_action": "Build one finite physically matched product table from fully specified generators.",
+      "id": "L-F05",
+      "track": "D",
+      "points": 1,
+      "source_tests": [
+        "L-F05"
+      ],
+      "dependencies": [
+        "F-C02",
+        "F-D02"
+      ],
+      "receipts": [],
+      "assessment": "Matched formal product machinery and specific product consequences exist; the complete physically matched product table does not."
+    },
+    {
+      "title": "S-duality makes successful new operator-level predictions",
+      "scope": "The SO7/Sp3 pair first, with a prospective common full-charge window.",
+      "status": "partial",
+      "evidence": [
+        "conventions",
+        "discussion",
+        "so7_sp3_protected_scalar_pairings"
+      ],
+      "next_action": "Complete the perturbative census required by L-D10 before crediting this gate.",
+      "id": "L-F06",
+      "track": "D",
+      "points": 1,
+      "source_tests": [
+        "L-F06"
+      ],
+      "dependencies": [
+        "F-D01",
+        "F-D02",
+        "L-D10"
+      ],
+      "receipts": [],
+      "assessment": "The protected operator dictionary, complete single-scalar survivor dimensions through degree eight, and three prospectively fixed off-diagonal physical pairings are checked in both SO7 and Sp3. The scored prerequisite L-D10 remains partial."
+    },
+    {
+      "title": "A giant-graviton description reproduces a fortuitous result",
+      "scope": "One explicitly selected non-Abelian fortuitous family or complete finite charge block.",
+      "status": "met",
+      "evidence": [
+        "fortuity_paper",
+        "discussion",
+        "so6_wrapped_d3_pfaffian_pairings"
+      ],
+      "next_action": "Extend the correspondence to a finite block with an unprotected worldvolume excitation.",
+      "id": "L-F07",
+      "track": "D",
+      "points": 1,
+      "source_tests": [
+        "L-F07"
+      ],
+      "dependencies": [
+        "F-D02",
+        "L-B08",
+        "L-D06"
+      ],
+      "receipts": [
+        {
+          "commit": "502c34e56e8fe3408307414a3ff2b1c27ffa4b93",
+          "path": "algorithms/so6_wrapped_giant/README.md",
+          "command": "python -B algorithms/so6_wrapped_giant/verify.py --production /path/to/c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+          "exit_code": 0,
+          "independent_review": "A separate native calculation expanded the five Pfaffian trace products on all 15 independent skew entries. It reproduced all 15 symmetric Wick coefficients, detected one rational relation on all 104625 monomials and found rank four on six Cartan jet specializations. Replaying the committed files passed. Changing the off-diagonal pairing by one was rejected."
+        }
+      ],
+      "assessment": "The finite-flux orientifold oscillator reproduces the full four-dimensional SO(6) degree-eleven scalar block, all 15 leading two-point coefficients and the single finite-rank trace relation. The four polarized double-translation descendants have independent Cartan restrictions and survive the admissible first-order channels. The oscillator predictions were frozen locally before the independent native computation."
+    },
+    {
+      "title": "One physical mechanism explains and predicts the observed patterns",
+      "scope": "Fortuity, rank dependence, perturbative first-hit orders and at least one physical instanton decision.",
+      "status": "open",
+      "evidence": [
+        "discussion",
+        "np_open",
+        "fortuity_paper"
+      ],
+      "next_action": "Compare independently certified patterns only after operator matching, and record falsifiable predictions before calculations.",
+      "id": "L-F08",
+      "track": "D",
+      "points": 1,
+      "source_tests": [
+        "L-F08"
+      ],
+      "dependencies": [
+        "L-B09",
+        "L-D09",
+        "L-E06",
+        "L-F04"
+      ],
+      "receipts": [],
+      "assessment": "Several exact mechanisms and strong clues exist; a single physically validated predictive account is not established."
+    },
+    {
+      "title": "A uniform first-differential lift family",
+      "scope": "The published orthogonal Pfaffian/glueball first-differential family.",
+      "status": "met",
+      "evidence": [
+        "orthogonal_first_family",
+        "discussion",
+        "f4_withdrawal"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-E01",
+      "track": "E",
+      "points": 2,
+      "source_tests": [
+        "F-E01",
+        "L-D01"
+      ],
+      "dependencies": [
+        "F-A01",
+        "F-A02",
+        "F-A04"
+      ]
+    },
+    {
+      "title": "Three certified orthogonal third-differential targets",
+      "scope": "SO(11) j=36 S^6; SO(12) j=42 S^7 reflection-even; SO(13) j=42 S^7.",
+      "status": "met",
+      "evidence": [
+        "orthogonal_d3",
+        "portable_replay",
+        "mixed_orthogonal"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-E02",
+      "track": "E",
+      "points": 4,
+      "source_tests": [
+        "F-E02",
+        "L-D02"
+      ],
+      "dependencies": [
+        "F-A03",
+        "F-A04"
+      ]
+    },
+    {
+      "title": "Formal all-order survival with every allowed source controlled",
+      "scope": "The packaged F4 fifth-power, SU3 nine-letter, corrected R-007 and F1 statements in their published domains.",
+      "status": "met",
+      "evidence": [
+        "f4_fifth_survival",
+        "su3_nine_survival",
+        "r007_all_order",
+        "f1_tower",
+        "discussion"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-E03",
+      "track": "E",
+      "points": 2,
+      "source_tests": [
+        "F-E03",
+        "L-D07",
+        "L-D08"
+      ],
+      "dependencies": [
+        "F-A01",
+        "F-A02",
+        "F-A03"
+      ]
+    },
+    {
+      "title": "A complete negative second-differential decision",
+      "scope": "The complete F4 sixth-power incoming second map.",
+      "status": "met",
+      "evidence": [
+        "f4_sixth_second_map",
+        "f4_bound",
+        "f4_withdrawal"
+      ],
+      "receipts": [],
+      "assessment": "Accepted from the immutable published legacy evidence, with its stated limits; no new scientific result or fresh full replay is claimed by this benchmark release.",
+      "next_action": "Retain the accepted pinned evidence and its limitations; this release adds no points for repeating it.",
+      "id": "F-E04",
+      "track": "E",
+      "points": 2,
+      "source_tests": [
+        "F-E04",
+        "L-D03"
+      ],
+      "dependencies": [
+        "F-A02",
+        "F-A03"
+      ]
+    },
+    {
+      "title": "First positive undeformed-N4 d2 certificate in the stated complex",
+      "scope": "One new nonzero d2 in the same relative holomorphic complex and conventions used by the repository.",
+      "status": "open",
+      "evidence": [
+        "unitary_full_jet_quantum_through16",
+        "unitary_full_jet_level17",
+        "unitary_complete_level18_cartan",
+        "unitary_cartan_taylor_degree_eight",
+        "unitary_taylor_summands_and_level19",
+        "su3_degree_eleven_level22",
+        "su3_narrow_second_sources",
+        "su3_complete_degree_eleven_and_third_order_window"
+      ],
+      "receipts": [],
+      "assessment": "Every three-colour second differential through physical level 28 vanishes. At levels 29 and 30 the charge and Cartan tests leave 72 and 84 ordinary degree-fourteen to degree-twelve pairs before the additional symmetry restrictions. A positive second differential remains open.",
+      "next_action": "Test an admissible higher-level or different-family channel whose target has a nonzero Cartan kernel and compute the full first-page quotient.",
+      "id": "F-E05",
+      "track": "E",
+      "points": 2,
+      "source_tests": [
+        "F-E05"
+      ],
+      "dependencies": [
+        "F-A01",
+        "F-A02",
+        "F-A03",
+        "F-A04"
+      ]
+    },
+    {
+      "title": "First positive undeformed-N4 d4 certificate in the stated complex",
+      "scope": "One new nonzero d4 in the same relative holomorphic complex and conventions used by the repository.",
+      "status": "open",
+      "evidence": [
+        "unitary_fourth_through27",
+        "unitary_bmn_complete_sources",
+        "unitary_complete_level20",
+        "su3_degree_ten_level21"
+      ],
+      "receipts": [],
+      "assessment": "All 31 admissible SU3 fourth-order charge maps through level 30 vanish. All SU4 fourth-order maps through level 28 also vanish. The positive undeformed-N4 fourth differential remains open.",
+      "next_action": "Search beyond the two excluded unitary windows or use a different gauge family, with both endpoints and every lower correction accounted for.",
+      "id": "F-E06",
+      "track": "E",
+      "points": 3,
+      "source_tests": [
+        "F-E06"
+      ],
+      "dependencies": [
+        "F-A01",
+        "F-A02",
+        "F-A03",
+        "F-A04"
+      ]
+    },
+    {
+      "title": "The F4 seventh-power second differential is decided",
+      "scope": "All admissible second-page sources of the level-42 seventh-power target.",
+      "status": "partial",
+      "evidence": [
+        "f4_withdrawal",
+        "discussion",
+        "f4_seventh_scalar_equations_20261205",
+        "f4_seventh_cubic_quartic_ward",
+        "f4_seventh_marked_scalar_singlet",
+        "f4_marked_adjoint_second_pairing",
+        "f4_fifth_ward_and_marked_total_derivatives",
+        "f4_seventh_nested_scalar_derivatives",
+        "f4_sixth_cartan_power_mixed_ward",
+        "f4_sextic_scalar_casimir_75",
+        "f4_three_mixed_dotted_spin_kernels"
+      ],
+      "next_action": "Solve the remaining mixed-ghost blocks and test the prescribed scalar-bracket functional on the intersection with the remaining marked-scalar image.",
+      "id": "L-D04",
+      "track": "E",
+      "points": 1,
+      "source_tests": [
+        "L-D04"
+      ],
+      "dependencies": [
+        "F-A02",
+        "F-A03"
+      ],
+      "receipts": [],
+      "assessment": "The sextic scalar blocks have exact mixed ranks 25 of 27 and 64 of 65. Dotted spin removes one more fifth Cartan-power coefficient. At most 3397 homogeneous coefficients remain. The two marked-row bounds are 9839 and 14904. The complete inhomogeneous marked-scalar intersection and the second differential are open."
+    },
+    {
+      "title": "The three high-order orthogonal targets reach their final page",
+      "scope": "SO19 tenth power, SO25 thirteenth power and SO26 fourteenth power.",
+      "status": "open",
+      "evidence": [
+        "discussion"
+      ],
+      "next_action": "Start with SO19 at the first unresolved order and keep a complete source inventory.",
+      "id": "L-D05",
+      "track": "E",
+      "points": 1,
+      "source_tests": [
+        "L-D05"
+      ],
+      "dependencies": [
+        "F-A02",
+        "F-A03",
+        "F-E02"
+      ],
+      "receipts": [],
+      "assessment": "SO19 reaches the fifth page; SO25 and SO26 reach the sixth. No positive fifth-order result follows from that survival."
+    },
+    {
+      "title": "The higher-page engine has no hard-coded order ceiling",
+      "scope": "Every order permitted by the finite charge/length bounds of a supplied target.",
+      "status": "met",
+      "evidence": [
+        "coupled_solver",
+        "orthogonal_d3",
+        "discussion",
+        "su6_fifth_native_20261205",
+        "su_native_displaced_fans_20261205",
+        "su3_complete_fifth_jet_fibre_20261205"
+      ],
+      "next_action": "Apply the charge-bounded construction to an unresolved incoming differential.",
+      "id": "L-D06",
+      "track": "E",
+      "points": 1,
+      "source_tests": [
+        "L-D06"
+      ],
+      "dependencies": [
+        "F-A03",
+        "L-C03",
+        "L-C05"
+      ],
+      "receipts": [
+        {
+          "commit": "bb3ac76a76bfc36c66e8b5c25fe1131e17b01fcf",
+          "path": "algorithms/pure_jet_orders_20261205/data/pure-terminal/order-5-review.json",
+          "command": "Execute sparse_fibre.py, review_terminal_words.py and source_pages.py with n=5 as in TERMINAL_JETS.md; run review_recursion.py on both candidate-free archives.",
+          "exit_code": 0,
+          "independent_review": "Fresh production of all 42 archive members gave byte-identical inputs and actions. Independent ordered contractions reproduce 2024838 nonzero coefficients. The exact parent packet and all 39 affine prefixes agree."
+        },
+        {
+          "commit": "70d3bcf9f60e05b2aeba2776a5f4a2133cc50b45",
+          "path": "algorithms/pure_jet_orders_20261205/data/orthogonal/fibres.json",
+          "command": "Run both orthogonal_relations.py methods, the native first-pair and third-order controls and replay_orthogonal.py as in ORDERS.md.",
+          "exit_code": 0,
+          "independent_review": "A separate first-order contraction gives -3. Both 29-by-257 third-order relation matrices agree and all 26 homogeneous changes preserve the coefficient 8640. The new affine fibre packet matches the pinned file."
+        }
+      ],
+      "assessment": "The recursive solver retains every homogeneous correction and uses the native charge cutoff. The positive first and third controls give -3 and 8640. At three colours the complete fifth-order system has 3936 inputs, rank 3906, 30 kernel directions and four permanent parent classes. Its bare Q5 is nonzero and its induced incoming rank is zero.",
+      "accepted_date": "2026-12-06"
+    },
+    {
+      "title": "The first incoming order is predicted uniformly for orthogonal powers",
+      "scope": "Every classically nonzero pure-glueball power in SO(N), N at least nine.",
+      "status": "open",
+      "evidence": [
+        "discussion",
+        "orthogonal_d3"
+      ],
+      "next_action": "Use the resolved high-order targets to derive and then independently test a rank-dependent mechanism.",
+      "id": "L-D09",
+      "track": "E",
+      "points": 1,
+      "source_tests": [
+        "L-D09"
+      ],
+      "dependencies": [
+        "F-E01",
+        "F-E02",
+        "L-D05"
+      ],
+      "receipts": [],
+      "assessment": "A first-order family and several third-order cases exist; they do not determine the higher-order pattern."
+    },
+    {
+      "title": "Almost all perturbative lifts in the frozen region are decided",
+      "scope": "The core region and every named frontier target in SCOPE.md.",
+      "status": "partial",
+      "evidence": [
+        "discussion",
+        "f4_withdrawal",
+        "conventions",
+        "unitary_full_jet_quantum_through16",
+        "unitary_one_direction_current_algebra",
+        "unitary_full_jet_level17",
+        "unitary_complete_level18_cartan",
+        "unitary_cartan_taylor_degree_eight",
+        "unitary_level19_20_dressed_survivors",
+        "unitary_taylor_summands_and_level19",
+        "unitary_bmn_complete_sources",
+        "unitary_bmn_taylor_descendants",
+        "unitary_maximal_length",
+        "unitary_permanent_taylor_hooks",
+        "unitary_complete_level20",
+        "su3_degree_ten_level21",
+        "su3_degree_eleven_level22",
+        "bmn_level30_654_permanent",
+        "su4_level22_degree_ten_balanced_eleven",
+        "complete_bmn_level30_sp3_g2",
+        "su3_level23_dressings_and_taylor_minors",
+        "su3_degree_eleven_cartan_transport",
+        "unitary_full_window_hooks_and_su4_level22_quotients",
+        "nine_slot_ward_and_narrow_unitary_targets",
+        "su3_complete_level23_rotation_characters",
+        "su3_level24_primitive_rectangle",
+        "su4_rectangle_all_lengths",
+        "su3_narrow_second_sources",
+        "su3_complete_degree_eleven_and_third_order_window",
+        "su3_wide_degree_twelve_survival_bounds",
+        "su3_one_dot_product_diagrams",
+        "su4_level23_four_rotations",
+        "unitary_formal_rotation_indices",
+        "su4_complete_level23_and_one_dot_products",
+        "unitary_twelve_slot_reverse_ward",
+        "unitary_taylor_component_indices",
+        "unitary_level26_and_window_product_quotients",
+        "unitary_six_higher_degree_rotations",
+        "unitary_six_vanishing_second_differentials",
+        "unitary_eleven_additional_rotations",
+        "su4_high_spin_120_charges",
+        "su4_level24_complete_products",
+        "su3_two_degree_fourteen_product_ranks"
+      ],
+      "next_action": "Compute the residual ranks on the determinant-partner multiplicity spaces and the possible second-order maps with their complete homogeneous corrections.",
+      "id": "L-D10",
+      "track": "E",
+      "points": 1,
+      "source_tests": [
+        "L-D10"
+      ],
+      "dependencies": [
+        "F-E04",
+        "L-B10",
+        "L-D04",
+        "L-D05",
+        "L-D06"
+      ],
+      "receipts": [],
+      "assessment": "Including the unit, the exact final dimensions total 4171675 on 6014 of 7364 three-colour charges and 3912045 on 4403 of 5543 four-colour charges. The 75 latest three-colour charges are permanent. The other full-window blocks and the named targets remain open."
+    },
+    {
+      "title": "Known protected sectors are rigorously removed from the instanton search",
+      "scope": "The stated SU(N) pure-scalar quotient and total translations of one-scalar half-BPS primaries.",
+      "status": "met",
+      "evidence": [
+        "np_physics",
+        "np_open"
+      ],
+      "next_action": "Encode only these proved exclusions in the physical partner census.",
+      "id": "L-E01",
+      "track": "F",
+      "points": 1,
+      "source_tests": [
+        "L-E01"
+      ],
+      "dependencies": [],
+      "receipts": [],
+      "assessment": "These physical exclusions are public and reduce the search space."
+    },
+    {
+      "title": "The instanton normalization machinery passes a physical control",
+      "scope": "The archived undeformed-N4 Konishi calculation; historical SU2 control only.",
+      "status": "met",
+      "evidence": [
+        "konishi"
+      ],
+      "next_action": "Reuse the checked normalization conventions; schedule no new SU2 research.",
+      "id": "L-E02",
+      "track": "F",
+      "points": 1,
+      "source_tests": [
+        "L-E02"
+      ],
+      "dependencies": [],
+      "receipts": [],
+      "assessment": "An exact portable control and receipt exist. This contributes one infrastructure point and zero positive-lift claims."
+    },
+    {
+      "title": "One complete physical instanton source/target channel is fixed",
+      "scope": "SU3 R-007 and every allowed incoming/outgoing primary in its charge channels, including the new length-seven quotient.",
+      "status": "open",
+      "evidence": [
+        "r007_all_order",
+        "generator_count",
+        "np_open",
+        "explicit_su3_generator"
+      ],
+      "next_action": "Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization.",
+      "id": "L-E03",
+      "track": "F",
+      "points": 1,
+      "source_tests": [
+        "L-E03"
+      ],
+      "dependencies": [
+        "F-C02",
+        "F-D01",
+        "F-D02",
+        "F-E03"
+      ],
+      "receipts": [],
+      "assessment": "R-007 and several targets survive formally. B05 now supplies the explicit remaining algebraic generator, but the completed SU3 physical primaries, complete mixing, forms and all symmetry-compatible partners remain open."
+    },
+    {
+      "title": "The charge-one microscopic Ward insertion is complete",
+      "scope": "The physical channel fixed in E03.",
+      "status": "open",
+      "evidence": [
+        "np_open",
+        "np_physics"
+      ],
+      "next_action": "Write a complete insertion/face/contact inventory before evaluating another isolated topology.",
+      "id": "L-E04",
+      "track": "F",
+      "points": 1,
+      "source_tests": [
+        "L-E04"
+      ],
+      "dependencies": [
+        "L-E02",
+        "L-E03"
+      ],
+      "receipts": [],
+      "assessment": "Zero-mode and selected-topology controls exist. The full microscopic current action is absent."
+    },
+    {
+      "title": "One genuine N4 instanton channel is decided",
+      "scope": "The complete physical source-target sector from E03 and E04.",
+      "status": "open",
+      "evidence": [
+        "np_open"
+      ],
+      "next_action": "Evaluate the complete insertion on the normalized physical channel and reduce only by proved boundaries.",
+      "id": "L-E05",
+      "track": "F",
+      "points": 1,
+      "source_tests": [
+        "L-E05"
+      ],
+      "dependencies": [
+        "L-E04"
+      ],
+      "receipts": [],
+      "assessment": "No microscopic nonzero BPS instanton pairing is certified. A complete zero result earns a channel-resolution point but never a positive-lift label."
+    },
+    {
+      "title": "A second method independently checks the instanton decision",
+      "scope": "The same normalized channel decided in E05.",
+      "status": "open",
+      "evidence": [
+        "np_open",
+        "np_physics"
+      ],
+      "next_action": "Choose the independent method after the first channel is fully specified, before comparing its outcome.",
+      "id": "L-E06",
+      "track": "F",
+      "points": 1,
+      "source_tests": [
+        "L-E06"
+      ],
+      "dependencies": [
+        "L-E05"
+      ],
+      "receipts": [],
+      "assessment": "No physical channel has yet reached the stage where such an independent check is possible."
+    },
+    {
+      "title": "The complete charge-one matrix is known in the instanton window",
+      "scope": "SU3 full-jet targets through level 36, SU4 through level 28, plus the named G2/F4 targets in SCOPE.md.",
+      "status": "open",
+      "evidence": [
+        "np_open",
+        "np_physics",
+        "generator_count"
+      ],
+      "next_action": "Extend the first checked channel to all admissible primary pairs in the frozen instanton manifest.",
+      "id": "L-E07",
+      "track": "F",
+      "points": 1,
+      "source_tests": [
+        "L-E07"
+      ],
+      "dependencies": [
+        "L-D10",
+        "L-E01",
+        "L-E06"
+      ],
+      "receipts": [],
+      "assessment": "Several channels and protected subspaces are excluded, but the complete physical matrix is open."
+    },
+    {
+      "title": "Higher instanton orders are controlled by a theorem",
+      "scope": "One explicitly fixed nontrivial nonscalar survivor family, starting with the R-007 channel if nontrivial.",
+      "status": "open",
+      "evidence": [
+        "np_open",
+        "np_physics"
+      ],
+      "next_action": "Derive a multi-instanton recursion or exact physical identity and test the first two new charges independently.",
+      "id": "L-E08",
+      "track": "F",
+      "points": 1,
+      "source_tests": [
+        "L-E08"
+      ],
+      "dependencies": [
+        "L-E06",
+        "L-E07"
+      ],
+      "receipts": [],
+      "assessment": "There is no all-instanton control of a general nonscalar family in the public record."
+    },
+    {
+      "title": "A permitted physical chaos diagnostic is defined",
+      "scope": "A complete genuine non-Abelian one-sixteenth-BPS state block at fixed charges.",
+      "status": "met",
+      "evidence": [
+        "physical_diagnostic_20261204",
+        "physical_diagnostic_review_20261204"
+      ],
+      "next_action": "Calibrate the frozen statistical and numerical controls under L-G02, then construct the complete exact physical target blocks before any spectrum claim.",
+      "id": "L-G01",
+      "track": "G",
+      "points": 1,
+      "source_tests": [
+        "L-G01"
+      ],
+      "dependencies": [
+        "F-D01",
+        "F-D02"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/physical_diagnostic_20261204/check_half_bps.py --out NEW_REPLAY.json",
+          "path": "algorithms/physical_diagnostic_20261204/half-bps-control.json",
+          "commit": "1da5e01ef388ce83d764e129f1f2ace0d72a8568",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/physical_diagnostic_20261204/check_radial_algebra.py --out NEW_REPLAY.json",
+          "path": "algorithms/physical_diagnostic_20261204/radial-algebra-control.json",
+          "commit": "1da5e01ef388ce83d764e129f1f2ace0d72a8568",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md"
+        },
+        {
+          "command": "python -B algorithms/physical_diagnostic_20261204/check_flavour.py --out NEW_REPLAY.json",
+          "path": "algorithms/physical_diagnostic_20261204/flavour-control.json",
+          "commit": "1da5e01ef388ce83d764e129f1f2ace0d72a8568",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/1da5e01ef388ce83d764e129f1f2ace0d72a8568/algorithms/physical_diagnostic_20261204/INDEPENDENT_REVIEW.md"
+        }
+      ],
+      "assessment": "The intrinsic physical product-amplitude endomorphism satisfies all unchanged definition conditions: exact separated Ward descent, full physical mixing, charge preservation, Hermiticity, fixed normalization, physical simplicity and prospectively registered hypotheses. Independent Wick and radial/tensor controls agree exactly. No exact target dimension or target spectrum is inferred from the69-state leading block.",
+      "accepted_date": "2026-12-04"
+    },
+    {
+      "title": "The chaos-analysis pipeline passes matched controls",
+      "scope": "Exactly specified structured and random reference models, plus a protected physical benchmark.",
+      "status": "met",
+      "evidence": [
+        "chaos_calibration_20261204",
+        "chaos_calibration_review_20261204"
+      ],
+      "next_action": "Construct the complete physical survivor blocks and both registered probes required by L-G03; retain its full renormalization and mixing requirements.",
+      "id": "L-G02",
+      "track": "G",
+      "points": 1,
+      "source_tests": [
+        "L-G02"
+      ],
+      "dependencies": [
+        "L-G01"
+      ],
+      "receipts": [
+        {
+          "command": "python -B algorithms/chaos_calibration_20261204/run.py --registration-sha d3ebe5f92d9f894bef66c04be552cb4787c9cba7 --out NEW_CALIBRATION",
+          "path": "algorithms/chaos_calibration_20261204/results-complete.tar.gz",
+          "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+        },
+        {
+          "command": "python -B algorithms/chaos_calibration_20261204/exact_residual_audit.py NEW_CALIBRATION/RESULTS.json --out NEW_EXACT_AUDIT.json",
+          "path": "algorithms/chaos_calibration_20261204/exact-residual-audit.json",
+          "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+        }
+      ],
+      "assessment": "Unchanged registered128-by128 controls pass with1/128 false positives and0/128 misses. All256 spectra, full numerical intervals, antiunitary/unitary control, null and exact basis-change checks, physical two-state mixing and separate exact arithmetic review are complete. This is pipeline calibration, not a physical chaos result.",
+      "accepted_date": "2026-12-04"
+    },
+    {
+      "title": "Two physical probes are fully computed on usable survivor blocks",
+      "scope": "The prospectively fixed complete blocks from G01; sample sizes follow the power requirement in G02.",
+      "status": "open",
+      "evidence": [
+        "fortuity",
+        "chaos_paper"
+      ],
+      "next_action": "Generate a complete survivor block large enough for the predeclared test and evaluate both physical observables.",
+      "id": "L-G03",
+      "track": "G",
+      "points": 1,
+      "source_tests": [
+        "L-G03"
+      ],
+      "dependencies": [
+        "F-D01",
+        "L-G01",
+        "L-G02"
+      ],
+      "receipts": [],
+      "assessment": "No complete physical probe matrices are public. The one-dimensional omega block has zero adjacent gaps and cannot provide a spacing sample."
+    },
+    {
+      "title": "A finite-block chaos test has reproducible statistical conclusions",
+      "scope": "The complete target and control datasets from G02/G03.",
+      "status": "open",
+      "evidence": [
+        "chaos_paper"
+      ],
+      "next_action": "Run the frozen analysis once on the complete dataset and preserve every result, including failed hypotheses.",
+      "id": "L-G04",
+      "track": "G",
+      "points": 1,
+      "source_tests": [
+        "L-G04"
+      ],
+      "dependencies": [
+        "L-G02",
+        "L-G03"
+      ],
+      "receipts": [],
+      "assessment": "No target spectra or statistical analysis were located in the audited public files."
+    },
+    {
+      "title": "Rank, charge and coupling dependence are resolved",
+      "scope": "At least three distinct non-Abelian ranks, three growing-charge blocks per rank and both physical probes.",
+      "status": "open",
+      "evidence": [
+        "chaos_paper",
+        "fortuity_paper"
+      ],
+      "next_action": "Extend the same normalized physical observable along the frozen rank/charge sequence.",
+      "id": "L-G05",
+      "track": "G",
+      "points": 1,
+      "source_tests": [
+        "L-G05"
+      ],
+      "dependencies": [
+        "F-D02",
+        "L-G04"
+      ],
+      "receipts": [],
+      "assessment": "There is no growing physical chaos dataset, and no controlled continuation from weak coupling to the black-hole regime."
+    },
+    {
+      "title": "Fortuity, lifting and chaos are connected by a controlled predictive test",
+      "scope": "Complete physical blocks containing classified fortuitous and monotone states, with controlled rank or coupling variation.",
+      "status": "open",
+      "evidence": [
+        "fortuity_paper",
+        "chaos_paper"
+      ],
+      "next_action": "Choose a rank/coupling transition with known state fate and derive its observable prediction before measurement.",
+      "id": "L-G06",
+      "track": "G",
+      "points": 1,
+      "source_tests": [
+        "L-G06"
+      ],
+      "dependencies": [
+        "L-B09",
+        "L-D09",
+        "L-F08",
+        "L-G05"
+      ],
+      "receipts": [],
+      "assessment": "The connection is motivated by primary literature, but no repository calculation tests it physically."
+    }
+  ],
+  "priority_queue": [
+    "F-B03",
+    "F-C04",
+    "F-B04",
+    "F-B06",
+    "F-E05",
+    "F-E06",
+    "F-C05",
+    "F-B08",
+    "F-B05",
+    "F-B07",
+    "F-C06",
+    "L-D04",
+    "L-C04",
+    "L-C05",
+    "L-F04",
+    "L-E03",
+    "L-G01"
+  ],
+  "maintenance": "Only met gates earn their whole integer weight. Open, partial and revoked earn zero. Every source test mapped to a gate is conjunctive. Apply all unmet ceilings. The merge earns zero research points. Change weights, scientific conditions, domains, resource limits or ceilings only in a new version with a same-evidence comparison."
+}

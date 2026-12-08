@@ -1,0 +1,63 @@
+{
+  "schema": "Sp4-independent-parallel-range-plan-v1",
+  "date": "2026-12-05",
+  "authorization": "Parent requested up to three disjoint independent verification workers; the previous single-worker plan remains unchanged history.",
+  "source": "algorithms/sp4_quantum_checkpoint_20261204/extended-rank.json",
+  "source_sha256": "ab8de404a3630dd73018ce59cc57d170f1fa78cd34b5f5e11325bd1699b68938",
+  "total_registered_rows": 195,
+  "full_Q0_functionals_per_row": 384,
+  "literal_Cartan_functionals_per_row": 16,
+  "unchanged_reference_sha256": "a5e2cb0ac5593449fac90cb7f9ba065500c10fb1301ece749386e14bbcc1ba3f",
+  "reference_rows_used": [
+    0,
+    32
+  ],
+  "serial_suffix_sha256": "7a6361ec0c47ec13aeda8eb9c72619919e24674c4c61781b61c978f8add88ca0",
+  "serial_rows_used": [
+    32,
+    42
+  ],
+  "existing_overlap_checks": [
+    32,
+    33,
+    34
+  ],
+  "ranges": [
+    {
+      "id": 0,
+      "first_row": 42,
+      "last_row_exclusive": 93,
+      "CPU": 5,
+      "output": "range-0.json"
+    },
+    {
+      "id": 1,
+      "first_row": 93,
+      "last_row_exclusive": 144,
+      "CPU": 6,
+      "output": "range-1.json"
+    },
+    {
+      "id": 2,
+      "first_row": 144,
+      "last_row_exclusive": 195,
+      "CPU": 7,
+      "output": "range-2.json"
+    }
+  ],
+  "cached_native_sha256": "327ee0bd2d1770503b858ef59f13e190f8ce89d6a89f587975e1798698530060",
+  "shared_verifier_sha256": "b4725f1ded45d722c96d709f4660ff965ff116475ce3853e3b419a10b073022c",
+  "range_verifier_sha256": "d637ad5c7fcdb7b1e5e00b301bcc05bf01bae141c9aff322ae3951d4999ffa3d",
+  "arithmetic_controls_sha256": "1231a8bd0ba517026056f04ee1846821049691af3f13ed8753066bec23b79f2d",
+  "execution": {
+    "concurrent_worker_limit": 3,
+    "per_worker_hard_CPU_seconds": 600,
+    "per_worker_soft_CPU_seconds_per_stage": 500,
+    "per_worker_address_space_bytes": 3221225472,
+    "resume": "Each range atomically checkpoints full completed rows. Restart only the same range with identical pins."
+  },
+  "validation": "Verify exact disjoint coverage0..194, source and code pins, every full native source/image polynomial and all400functionals; recompute the complete195 determinant independently. No scientific scope changes.",
+  "score_or_performance_claim": false,
+  "launch_status_at_registration": "Not launched; awaiting parent checkpoint of this plan and code.",
+  "aggregate_sha256": "a4065d50cd30a18c195b160db09f22b30c4a750fc45e83ed388b3c0f1ce1d7d9"
+}

@@ -1,6 +1,6 @@
 {
   "schema": "f4-permitted-public-packet-v1",
-  "date": "2026-11-24",
+  "date": "2026-12-06",
   "manifest_self_digest_excluded": true,
   "files": [
     {
@@ -10,8 +10,8 @@
     },
     {
       "path": "D04_STATUS.md",
-      "bytes": 2331,
-      "sha256": "196e9ab29865da753d4c6df6aa9960d83b262005c56d2727b15bbdb421ee2c17"
+      "bytes": 20624,
+      "sha256": "67823705e92e1e73a162f005431cee0bcdf37c47d5dc063e1c5e9ca29c195904"
     },
     {
       "path": "METHOD_AUDIT.md",
@@ -74,6 +74,76 @@
       "sha256": "19a2de18af1491505cdba1ae0a64ca23fe59fd7c61f86348f1ffc28c94a04615"
     },
     {
+      "path": "data/seventh-mixed/harmonic-three-review.json",
+      "bytes": 1265,
+      "sha256": "8f85402dcfb038f6cfcd88ec1dc1e41ab5298baac3378fe03f698fc2cb2fb1e4"
+    },
+    {
+      "path": "data/seventh-mixed/harmonic-three.json.gz",
+      "bytes": 1045764,
+      "sha256": "e410d986da462cc2abd48908c97b207b5552815652b4a222a5523e09b6a0328c"
+    },
+    {
+      "path": "data/seventh-mixed/marked-adjoint-review.json",
+      "bytes": 757,
+      "sha256": "e1a21c96ea2985988b239b60a3f7fc0ddd9d1d117af6dec873b7a09246b3d552"
+    },
+    {
+      "path": "data/seventh-mixed/marked-adjoint.json",
+      "bytes": 1273,
+      "sha256": "6b17c4f574b92b951bc5fe4b5743ed151ff88bb4503e710108016cc3e52e5061"
+    },
+    {
+      "path": "data/seventh-mixed/marked-scalar-singlet.json",
+      "bytes": 611,
+      "sha256": "46be9a8658551dea316fd9db63a5805bc16e5c6d7f27062bb720de5f33bdbe87"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-cube-review.json",
+      "bytes": 969,
+      "sha256": "65e556078736ecfed2b0173e69f27c1f9be975ef3accaab190e8344b92ab97dd"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-cube.json.gz",
+      "bytes": 62685,
+      "sha256": "869ab6deab18418576a9819194d9b8731bb8592c31e32218713e4c2790091a3e"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-fourth-review.json",
+      "bytes": 1220,
+      "sha256": "f3c5e92943498afadf66cd605a75b90d795e5f0c795f68d7491fad5890b51c2f"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-fourth.json.gz",
+      "bytes": 626826,
+      "sha256": "a9557bed4d216389fef3724ccff6372b61e8a315f4e72d5e6ca9c692895625d4"
+    },
+    {
+      "path": "data/seventh-mixed/square-review.json",
+      "bytes": 1189,
+      "sha256": "2a1f474900da785aa131a3faef2f6e4902c57e6c67cc3f8f7fd0ec056475f8d7"
+    },
+    {
+      "path": "data/seventh-mixed/square.json.gz",
+      "bytes": 39075,
+      "sha256": "2b912d8a11caca20170baa8625e9512bb3692e566e87869bcbf2bda222ac31a5"
+    },
+    {
+      "path": "data/seventh-spectators/bracket-blocks.json",
+      "bytes": 17654,
+      "sha256": "319a69064fb92a6daac3afde64987e5ac61f0ad5b63d79e24c4e172610566479"
+    },
+    {
+      "path": "data/seventh-spectators/character.json",
+      "bytes": 5732,
+      "sha256": "b5a97ce412bb53a05ac26fb8e525cdbe1953a8f0e70f471e39e46291021349b4"
+    },
+    {
+      "path": "data/seventh-spectators/young-ranks.json",
+      "bytes": 6036,
+      "sha256": "34fca81566df69ecc1cb79dbb1c3fe7f340be840f593d41c0edabc05221af0ab"
+    },
+    {
       "path": "dependency_replay.py",
       "bytes": 4772,
       "sha256": "7bb3c083c6fd9da817de27aaa2f2851c5ead737c2e2b253240ffc1d1355a4b4b"
@@ -115,8 +185,8 @@
     },
     {
       "path": "publication.py",
-      "bytes": 3797,
-      "sha256": "b9633a00e5e4e9801542817792c8811c1d8b98ec9905570d2a3831c527fc1b2f"
+      "bytes": 5079,
+      "sha256": "4a92e83d7201859c4dffe7b6ed2f358a00aba8b77043dae14b42ca8c9d521bbe"
     },
     {
       "path": "rebuild_albert_extension.py",
@@ -127,6 +197,11 @@
       "path": "requirements.txt",
       "bytes": 111,
       "sha256": "f0ccd87a90a5ecacf0cef80d4a88aaa0f46f7f5e8b499b816aeff85735853300"
+    },
+    {
+      "path": "review_seventh_marked_adjoint.py",
+      "bytes": 9935,
+      "sha256": "4e578e6a763d87119b97ee422f7faab7d3825a2a4a1fcbafec6b46567ee43ef8"
     },
     {
       "path": "second_source_inventory.json",
@@ -144,9 +219,54 @@
       "sha256": "b2fe85e23d6dbdafd94aa2f857434fc08d5ef7ae98330b742262066780bb3669"
     },
     {
+      "path": "seventh_marked_adjoint.py",
+      "bytes": 7237,
+      "sha256": "8ad18ae7e5a209e1ede9063b07778c2d105426d2fa752caeb2066b5015d8c97d"
+    },
+    {
+      "path": "seventh_marked_singlet.py",
+      "bytes": 7299,
+      "sha256": "c5fdec7e19cff9cccca687f8df48b3b4a70c3b1b339097787428a3a45b521741"
+    },
+    {
+      "path": "seventh_minimal_scalar.py",
+      "bytes": 7843,
+      "sha256": "3be5d287525f16525a10adf48d5dc3ca8e38ba91751f79bb7e2c2c6021c76079"
+    },
+    {
+      "path": "seventh_mixed_dual.py",
+      "bytes": 18018,
+      "sha256": "3630477710bccddc0c3e96bcc60449671cbde7bdb0f2b084cafd1ba372ae7c15"
+    },
+    {
+      "path": "seventh_mixed_kernel.py",
+      "bytes": 3083,
+      "sha256": "1d6ee4d24113de62a416015ac708f0a4998b14e46547b070ceff6c966026183b"
+    },
+    {
+      "path": "seventh_mixed_square.py",
+      "bytes": 9840,
+      "sha256": "79407b2d5bfa5492a1d8cd68709d1c249abbda1ea4dfef05db9578f623f80588"
+    },
+    {
       "path": "seventh_scalar_ward_replay.json",
       "bytes": 6793,
       "sha256": "fd21579ef801ea4166956c26a81d148002155e82eb5a24b81423ec0960d8c9da"
+    },
+    {
+      "path": "seventh_spectator_character.py",
+      "bytes": 6515,
+      "sha256": "ab3acf87a8c33dd0121cce697ac0659a4c257abb0b5a4a1c28483795b88955ec"
+    },
+    {
+      "path": "seventh_spectator_review.py",
+      "bytes": 1969,
+      "sha256": "6ea6681b3d1be6329c5c890d66f9c7f22cae00c3ebf7c6ec0627adfa15f4c89e"
+    },
+    {
+      "path": "seventh_spectators.py",
+      "bytes": 3722,
+      "sha256": "3bb8a10231749097a5b0cd2d6be56179100d10bb9d9d7cd9a183973a80104c65"
     },
     {
       "path": "seventh_ward_complete_inventory.json",
@@ -157,6 +277,11 @@
       "path": "seventh_ward_inventory.py",
       "bytes": 4190,
       "sha256": "77d435db8fc435e9577ae8658d4d043ae2c1b531664b81776ba0e2885814c1da"
+    },
+    {
+      "path": "seventh_young_rows.cpp",
+      "bytes": 6900,
+      "sha256": "c1934a099d402f504d2007013d8dcd4af4636bf90238bf4c858bfe14f639799c"
     },
     {
       "path": "stopped_route_provenance.json",
@@ -794,6 +919,12 @@
   "public_input_repository": "lbotao399-stack/quantum-lifts-results",
   "input_file_count": 100,
   "input_bytes": 2724659,
+  "seventh_minimal_input": {
+    "commit": "d7f5f88bc17ba457654cc00d00fc412c778e4064",
+    "path": "algorithms/f4_resume_20261204/native26.json.gz",
+    "bytes": 1406,
+    "sha256": "49ceb60f78e9ac681a1a7c627ebb90b14dfe17e5e773214fc4cc1dd95e6cc8e0"
+  },
   "result_scope": "Complete sixth-power second-map zero from the audited public full-rank theorem and the fresh exact direct closed-factor proof.",
   "fresh_native_complete_minor_rebuilt": false,
   "literal_extension_entries": 150850,

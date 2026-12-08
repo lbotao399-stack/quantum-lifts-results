@@ -1,0 +1,28 @@
+{
+  "schema": "f4-complete-skew-hessian-control-v1",
+  "status": "prospective_not_a_completion_certificate",
+  "condition": "Run after the current middle-basis construction reaches its complete3720 dimension and after this plan is published immutably.",
+  "principal_gate": "L-C04",
+  "adjacent_native_dimensions": {"one_third_jet": 904, "two_second_jets": 9103, "terminal_first_jets": 704},
+  "control_input": "Only the four already public two-second-jet literal pilot recipes with indices0,1,2,3, read directly from the published pilot-receipt.json of f4_complete_action_20261204. That public bank uses seed202612041 and candidate count16. No new adjacent-space candidate search occurs in this control.",
+  "first_jet_seeds": [202612042, 202612043],
+  "primes": [1009, 1013],
+  "coordinate_order": "The six lexicographic native second-jet pairs, each followed by all52 pinned full26 generators:312 complete odd coordinates.",
+  "literal_hessian": "For every coordinate pair, extract the existing epsilon1*epsilon2 coefficient with the first odd input in coordinatea and the second in coordinateb. Store the full312-by312 matrix. No factor1/2 or new normalization is introduced.",
+  "independent_checks": [
+    "Compare every full matrix entry against312 separate calls to the already checked opened-colour gradient evaluator, one native second input at a time.",
+    "Verify all diagonal entries and all skew-symmetry equations exactly modulo the registered prime; the underlying exact skew identity follows from the unchanged exterior algebra.",
+    "For k=0,...,63 use coordinate pairs((53*k+17) mod312,(97*k+29) mod312), and independently evaluate the original Python literal scalar contraction with those two individual native generators.",
+    "Evaluate the full matrix on the original two generic second-jet coefficient vectors and reproduce the preceding published scalar source value."
+  ],
+  "implementation": "Preserve only matrix-word cache entries proved independent of the changed second jets. Rebuild every dependent word. Retain all312 rows and all312 columns and both odd-letter placements.",
+  "complete_matrix_count": 16,
+  "complete_coefficient_count": 1557504,
+  "maximum_process_cpu_seconds": 600,
+  "maximum_resident_memory_bytes": 2147483648,
+  "maximum_workers": 1,
+  "recording": "Retain all sixteen complete matrices, scalar checks, full equality counts, exact input/code hashes, process CPU, wall time, peak memory, cache counts and every stopped or failed attempt.",
+  "scope": "A correctness and cost control only. It neither chooses an assumed injective colour slice nor certifies the complete9103 predecessor space. The later bounded full-space construction receives its own prospective plan after these measurements.",
+  "stop_rule": "Stop at the stated cap with all completed matrices and attempted columns retained. An incomplete control is not a full-space certificate and earns zero points.",
+  "points_claimed": 0
+}

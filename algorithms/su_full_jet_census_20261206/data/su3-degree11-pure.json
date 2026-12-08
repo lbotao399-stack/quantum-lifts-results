@@ -1,0 +1,385 @@
+{
+  "colours": 3,
+  "degree": 11,
+  "diagrams": [
+    {
+      "diagram": [
+        6,
+        5
+      ],
+      "by_length": {
+        "4": {
+          "products": 1,
+          "translated_seed": 0
+        },
+        "6": {
+          "products": 3,
+          "translated_seed": 0
+        },
+        "7": {
+          "products": 0,
+          "translated_seed": 1
+        }
+      },
+      "character_by_level": {
+        "27": 2,
+        "28": 12,
+        "29": 30,
+        "30": 40,
+        "31": 30,
+        "32": 12,
+        "33": 2
+      }
+    },
+    {
+      "diagram": [
+        7,
+        4
+      ],
+      "by_length": {
+        "4": {
+          "products": 2,
+          "translated_seed": 0
+        },
+        "6": {
+          "products": 4,
+          "translated_seed": 0
+        }
+      },
+      "character_by_level": {
+        "27": 4,
+        "28": 24,
+        "29": 60,
+        "30": 80,
+        "31": 60,
+        "32": 24,
+        "33": 4
+      }
+    }
+  ],
+  "translations": [
+    {
+      "dotted": [
+        6,
+        5
+      ],
+      "trace_terms": 1347,
+      "cartan_terms": 30,
+      "monomial": [
+        0,
+        4209670
+      ],
+      "coefficient": "24/5"
+    },
+    {
+      "dotted": [
+        5,
+        6
+      ],
+      "trace_terms": 1154,
+      "cartan_terms": 30,
+      "monomial": [
+        0,
+        67137550
+      ],
+      "coefficient": "-48/5"
+    }
+  ],
+  "factor_parities_at_6_5": [
+    [
+      0,
+      2,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      0,
+      1
+    ],
+    [
+      1,
+      3,
+      0,
+      1
+    ],
+    [
+      1,
+      4,
+      0,
+      1
+    ],
+    [
+      1,
+      5,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      1,
+      0,
+      1
+    ],
+    [
+      2,
+      2,
+      0,
+      2
+    ],
+    [
+      2,
+      3,
+      0,
+      2
+    ],
+    [
+      2,
+      4,
+      0,
+      3
+    ],
+    [
+      2,
+      5,
+      0,
+      3
+    ],
+    [
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      0,
+      1
+    ],
+    [
+      3,
+      2,
+      0,
+      2
+    ],
+    [
+      3,
+      3,
+      0,
+      3
+    ],
+    [
+      3,
+      4,
+      0,
+      4
+    ],
+    [
+      3,
+      5,
+      0,
+      6
+    ],
+    [
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      1,
+      0,
+      1
+    ],
+    [
+      4,
+      2,
+      0,
+      3
+    ],
+    [
+      4,
+      3,
+      0,
+      4
+    ],
+    [
+      4,
+      4,
+      0,
+      7
+    ],
+    [
+      4,
+      5,
+      0,
+      10
+    ],
+    [
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      1,
+      0,
+      1
+    ],
+    [
+      5,
+      2,
+      0,
+      3
+    ],
+    [
+      5,
+      3,
+      0,
+      6
+    ],
+    [
+      5,
+      4,
+      0,
+      10
+    ],
+    [
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      1,
+      0,
+      1
+    ],
+    [
+      6,
+      2,
+      0,
+      4
+    ],
+    [
+      6,
+      3,
+      0,
+      8
+    ]
+  ],
+  "input_sha256": {
+    "su3-degree11-pure-rotations.zip": "656c46dad5da3c468122d1bbc45b923b214c8caf9c8aa0038d9c5120cd44a0c2",
+    "su3-degree11-pure-review.json": "95c2b10a152441031b44fa9dc3f5b85f5dc4ca217b0f7eb351b3124e02a7d005",
+    "su3-pure-dotted-primitive.json": "9d3ac1f69bd434c4aff34db85f94cfb44fe241de75e8a9cec251129b65a9b40f",
+    "su3-pure-dotted-primitive-review.json": "26725c4657974d3cc9e2fd1bcfcdf503e2b5ec1b014e891db08777db4f4ff0c8",
+    "su3-degree10-census.json": "ae0a76c91bb3d2ba47ad24403c682120151e6667c24c9c06fe777af8b66c3cac",
+    "su3-degree11-level24-rotations.json": "079274f54c69410d2b5eccafbcb40d25b323fe6fe200059a93104850636d242c",
+    "su3-degree11-extended-census.json": "ca2559985cbac2c30d63d335713aa68be9f27a5741de0974a1208ea7cd764a11",
+    "su3-cochains.csv.gz": "d1d3f5641a155f8c17a1c3fce16036594217088689bbeafd24f009e8fa40cc37"
+  },
+  "ordinary_product_ranks": {
+    "(6, 5)": {
+      "2": {
+        "products": 1,
+        "diagonal_rank": 1
+      },
+      "4": {
+        "products": 10,
+        "diagonal_rank": 10
+      },
+      "6": {
+        "products": 12,
+        "diagonal_rank": 11
+      },
+      "8": {
+        "products": 4,
+        "diagonal_rank": 0
+      },
+      "10": {
+        "products": 1,
+        "diagonal_rank": 0
+      }
+    },
+    "(7, 4)": {
+      "2": {
+        "products": 1,
+        "diagonal_rank": 1
+      },
+      "4": {
+        "products": 9,
+        "diagonal_rank": 9
+      },
+      "6": {
+        "products": 9,
+        "diagonal_rank": 8
+      },
+      "8": {
+        "products": 3,
+        "diagonal_rank": 0
+      }
+    },
+    "(8, 3)": {
+      "2": {
+        "products": 1,
+        "diagonal_rank": 1
+      },
+      "4": {
+        "products": 7,
+        "diagonal_rank": 7
+      },
+      "6": {
+        "products": 5,
+        "diagonal_rank": 4
+      }
+    }
+  },
+  "permanent_by_level": {
+    "27": 34,
+    "28": 204,
+    "29": 510,
+    "30": 680,
+    "31": 510,
+    "32": 204,
+    "33": 34
+  },
+  "permanent": 2176,
+  "proper_product_dimensions": 2048,
+  "increase_through_30": 1428,
+  "degree_eleven_permanent_through_30": 1785623
+}

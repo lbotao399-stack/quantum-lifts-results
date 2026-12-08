@@ -1,0 +1,7648 @@
+{
+  "attempted_candidate_id": 1509,
+  "available_replay_cpu_seconds": 332.751797572,
+  "build": {
+    "binary_sha256": "18d56bca5c9c177697c4dbc0e4f5bdf4c8ab52a6cf0c77a782c749e7ebbbd7ed",
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "flags": [
+      "-O3",
+      "-std=c++17",
+      "-march=native",
+      "-shared",
+      "-fPIC"
+    ],
+    "source_sha256": "8065147cb5472bff51c49eceea2cdaaf3b50d0a02ba96f18041c1a26fb81c7b9"
+  },
+  "charged_checker_CPU_seconds": {
+    "0a1a9ed91527fddf77dc7c1b051ddec38219a3437e50e6150f34c2c48317f643": 3.879670814,
+    "5fb38c59d8a6a25135cad112f761f938ae2e086a0aa6977a69302284f15dcebf": 8.175495442,
+    "77902160def63cbef45bc012dec0731776437d0c8ecd00b61e25b83102961bae": 0.938231289,
+    "a0e2c12fa1b88d2ea53e7e5a74952acaf262156dbef2b07204538107c38a5dde": 8.09594764,
+    "b4a78881194861c35004940829d325605090843ec7fb65a86a89f0cdf995613c": 2.225818499,
+    "complete_initial_independent_coefficients": 3.972664322,
+    "f2a54b08bb8a256ce146e237c602c66f3fff75dbc25e97cce5107bc07a531a0f": 8.456298141000001,
+    "uncaptured_original_checker_attempt_hard_CPU_bound": 600
+  },
+  "checkpoint_sha256": "a67d821cc05bbcbf41a7216b238800e9aa68c60678cd649c9c25f13fa0c16c84",
+  "checks": [
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4989,
+      "complete_native_coordinates": 1040,
+      "kind": "gram_determinant_product",
+      "native_vector_sha256": "412604f2382ed584616cd55c04310b5d5ea4ce4613a061d89eb6501cc0d30aab",
+      "primary_position": 0,
+      "scalar_checks": 5,
+      "scalar_values": [
+        29,
+        581,
+        366,
+        545,
+        663
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 0,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "78a8428d75ebac73355ef4dff1383a91f71a341060babf198a80cc7354402f63",
+      "primary_position": 1,
+      "scalar_checks": 5,
+      "scalar_values": [
+        656,
+        89,
+        810,
+        883,
+        680
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1422,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e0e590d38eccf56e833361f9cb4e05c4a406571b65f56775b819ff2a4a5ca050",
+      "primary_position": 2,
+      "scalar_checks": 5,
+      "scalar_values": [
+        108,
+        251,
+        299,
+        531,
+        749
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2268,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "264672b185cb975e0cf7b3a5edf034a3f393d58c2b88f824bc3d1756a2856118",
+      "primary_position": 3,
+      "scalar_checks": 5,
+      "scalar_values": [
+        264,
+        395,
+        875,
+        440,
+        949
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2508,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7ea57ba6211e6828e8770e295c9e7559ea0ee5e6eae42debb7104963d51cfc2f",
+      "primary_position": 4,
+      "scalar_checks": 5,
+      "scalar_values": [
+        873,
+        953,
+        401,
+        206,
+        169
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2808,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c2b1f54f60902a4dfb44d12de2376d455d7c8380d74841c4f7ad8bd77f226509",
+      "primary_position": 5,
+      "scalar_checks": 5,
+      "scalar_values": [
+        560,
+        338,
+        935,
+        370,
+        730
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3108,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ef6ce75ceee4a6e515ff16bcf3a3d7edc3e01ccaf239ec319d5d3b8e07fd78cf",
+      "primary_position": 6,
+      "scalar_checks": 5,
+      "scalar_values": [
+        94,
+        16,
+        275,
+        348,
+        340
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3324,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "036748fa8ff590aa41d7a063adf983324098257090cca9cc1442ae7cb5617530",
+      "primary_position": 7,
+      "scalar_checks": 5,
+      "scalar_values": [
+        259,
+        858,
+        285,
+        362,
+        492
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3477,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "eb1b6d01681c65e334db8b80daca62fc8111d63f2902b7d0a8b59a986a97301d",
+      "primary_position": 8,
+      "scalar_checks": 5,
+      "scalar_values": [
+        974,
+        26,
+        501,
+        577,
+        368
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3729,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e43cb9b6de3e23013bda5e09daa149e4e2230daa45c8b9a07d0c2be7926f1dab",
+      "primary_position": 9,
+      "scalar_checks": 5,
+      "scalar_values": [
+        873,
+        569,
+        205,
+        979,
+        913
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3921,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a190a6ab8d35d51e7c368b40b05020a566d35372a8c4343d40b0dd965101ba82",
+      "primary_position": 10,
+      "scalar_checks": 5,
+      "scalar_values": [
+        843,
+        836,
+        377,
+        53,
+        712
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3963,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a9e0c0d35ff14b7e80db76674e56ff6615d0446c485ce62b1ed8baeb88a3440a",
+      "primary_position": 11,
+      "scalar_checks": 5,
+      "scalar_values": [
+        933,
+        74,
+        253,
+        861,
+        941
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4044,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3ef8835426e531225c9949364dabdd789ed0eb2500c25124e8e7e84ed8a5bdbc",
+      "primary_position": 12,
+      "scalar_checks": 5,
+      "scalar_values": [
+        224,
+        432,
+        930,
+        200,
+        713
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4155,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1839e41a5d720b33848c54c47d67132ff9e90db3827a55a1a5bd604c3dc73747",
+      "primary_position": 13,
+      "scalar_checks": 5,
+      "scalar_values": [
+        415,
+        75,
+        86,
+        69,
+        813
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4299,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "375e39c4dea6c140f5223cdf4ef2c5e9873510e6adbaf5c88b49b48fe138527d",
+      "primary_position": 14,
+      "scalar_checks": 5,
+      "scalar_values": [
+        451,
+        524,
+        684,
+        54,
+        657
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4353,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3126e5ee6e558a58cff8f5ffdfec72c25abad72afc235c8dcc3d5965631902a6",
+      "primary_position": 15,
+      "scalar_checks": 5,
+      "scalar_values": [
+        218,
+        815,
+        381,
+        845,
+        820
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4407,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "adc106a575c1873352b944f52e8dc5f555e894a97628106651a3d1c7871fb7ee",
+      "primary_position": 16,
+      "scalar_checks": 5,
+      "scalar_values": [
+        62,
+        102,
+        630,
+        491,
+        307
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4506,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "112f81924f0b9699fa4645c91618200a1f8debccceb6637341eaf58d19c0d5d7",
+      "primary_position": 17,
+      "scalar_checks": 5,
+      "scalar_values": [
+        848,
+        590,
+        655,
+        886,
+        98
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4560,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7eca08ed8043fbd18e0fdb98a1eebd23882dd892bf79503e45a82485ecbb9369",
+      "primary_position": 18,
+      "scalar_checks": 5,
+      "scalar_values": [
+        636,
+        442,
+        171,
+        537,
+        42
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4614,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "48939699f32663d4c9163a95b78286388b829d86bebdaf5130d64efe6f476d76",
+      "primary_position": 19,
+      "scalar_checks": 5,
+      "scalar_values": [
+        330,
+        591,
+        876,
+        590,
+        313
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4701,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "2acff027463740688aae95b87942d4dfc34e7a91bcf124a059c8054fa478adf8",
+      "primary_position": 20,
+      "scalar_checks": 5,
+      "scalar_values": [
+        190,
+        247,
+        66,
+        689,
+        282
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4731,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "06cc18c900275f9f224d5875de9968c85df9e9eef6a157b9e7d52ee86cdba70e",
+      "primary_position": 21,
+      "scalar_checks": 5,
+      "scalar_values": [
+        1,
+        924,
+        147,
+        369,
+        208
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4758,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b77222031c43c4e92732b3e335f17b30c6b1f642d778887b4f759a25b6ed4d70",
+      "primary_position": 22,
+      "scalar_checks": 5,
+      "scalar_values": [
+        358,
+        429,
+        601,
+        513,
+        385
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4797,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a722292d004bef3d5373fb0135ac1bd0b6524072e94e456fe2513f2fa8d34fcf",
+      "primary_position": 23,
+      "scalar_checks": 5,
+      "scalar_values": [
+        262,
+        343,
+        453,
+        555,
+        342
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4836,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7b2606660b8cce7034ada5c6c2c397bffcad53c2129da19652812ef45d793eab",
+      "primary_position": 24,
+      "scalar_checks": 5,
+      "scalar_values": [
+        240,
+        312,
+        645,
+        923,
+        610
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4878,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c55e5b08e95eccb9b9dc92b160d87d78b0c3e0d886a4dfe04cddede4ed3de2f8",
+      "primary_position": 25,
+      "scalar_checks": 5,
+      "scalar_values": [
+        986,
+        667,
+        496,
+        495,
+        585
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4884,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "5b2ab220ae5710db6bf62dc6efd3200d04a26e4b01acb273473d7be8eb612fc1",
+      "primary_position": 26,
+      "scalar_checks": 5,
+      "scalar_values": [
+        659,
+        693,
+        817,
+        444,
+        622
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4902,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b0d6152df79452d8b3c3174ff6cda2d100fcd7f7abbe16a182cf8ef72967d6e7",
+      "primary_position": 27,
+      "scalar_checks": 5,
+      "scalar_values": [
+        322,
+        819,
+        852,
+        472,
+        660
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4923,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "06a17f99ce5d17b0255d4aa504b100f79db94bd494b2484dac60543bad591000",
+      "primary_position": 28,
+      "scalar_checks": 5,
+      "scalar_values": [
+        780,
+        16,
+        13,
+        94,
+        841
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4932,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3e8d4172fd6c4e60216fa79b19bbc4dd39f3349fd5fae356981814c4d1f36572",
+      "primary_position": 29,
+      "scalar_checks": 5,
+      "scalar_values": [
+        411,
+        143,
+        504,
+        408,
+        214
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4953,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6b2234a9d70ba004f122457e93442e6865c9633652e85330b4c765c72d4c0d0c",
+      "primary_position": 30,
+      "scalar_checks": 5,
+      "scalar_values": [
+        225,
+        60,
+        132,
+        795,
+        168
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4968,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7142ed3088c4d652aa6849fe939615f48b2d092dcf8e8c3d6ace20ddbe473ad0",
+      "primary_position": 31,
+      "scalar_checks": 5,
+      "scalar_values": [
+        401,
+        912,
+        560,
+        28,
+        942
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4980,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "71d31cec13f2f9af6f8cfd231fd9522df7c89df9a14dc84cec2bfbfe0b48d404",
+      "primary_position": 33,
+      "scalar_checks": 5,
+      "scalar_values": [
+        419,
+        754,
+        951,
+        884,
+        493
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b7f8c82f08965208272e54bdf1f498304ee95f0cc6249123531550709dd15462",
+      "primary_position": 35,
+      "scalar_checks": 5,
+      "scalar_values": [
+        576,
+        553,
+        220,
+        413,
+        512
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1423,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6455d63cae67a9dc6af238032e644739e9dbd4fc3e2a1c22ef52d4245f2f3e3a",
+      "primary_position": 36,
+      "scalar_checks": 5,
+      "scalar_values": [
+        128,
+        383,
+        782,
+        228,
+        698
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2269,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ecd8725239d392715d3a74bff126c4baff49c2bdfba9eb01d8fe346ae215d233",
+      "primary_position": 37,
+      "scalar_checks": 5,
+      "scalar_values": [
+        241,
+        270,
+        52,
+        670,
+        108
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2509,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "cf2b27434f84fdb54da5a1320cd34767fec32277224bcd5ae0b374935b45305c",
+      "primary_position": 38,
+      "scalar_checks": 5,
+      "scalar_values": [
+        365,
+        508,
+        689,
+        715,
+        701
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2809,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6d3167b59cfff895e06658ed8165f1eca03ff461876976ea1d55d19961042d8f",
+      "primary_position": 39,
+      "scalar_checks": 5,
+      "scalar_values": [
+        232,
+        691,
+        900,
+        960,
+        395
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3109,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "81f201ee0f110ca2a3e338c35e770d9f3371df4571e5d0677f7d97dd5a122819",
+      "primary_position": 40,
+      "scalar_checks": 5,
+      "scalar_values": [
+        465,
+        595,
+        649,
+        664,
+        830
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3325,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8604e5e51791de2bb2d9a944321a181e9d6c22529fc88860366338d4ed21c759",
+      "primary_position": 41,
+      "scalar_checks": 5,
+      "scalar_values": [
+        500,
+        86,
+        839,
+        452,
+        923
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3478,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "63260085f88d131d564cebb645c2b855fe2974d016c1370a25c571727d0ef154",
+      "primary_position": 42,
+      "scalar_checks": 5,
+      "scalar_values": [
+        247,
+        937,
+        642,
+        540,
+        844
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3730,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "862637ae01d8ef2bba69f1997f5058bbd4f248c830efbc4b6d57f77fe8115b65",
+      "primary_position": 43,
+      "scalar_checks": 5,
+      "scalar_values": [
+        665,
+        69,
+        881,
+        164,
+        549
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3922,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "417837b5a4de51069000ec4ff416c3c803bff36cc9587b66962154a54dfa805e",
+      "primary_position": 44,
+      "scalar_checks": 5,
+      "scalar_values": [
+        713,
+        599,
+        624,
+        777,
+        395
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3964,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7da0132ad27d42fe06cb7842ca68274369c3449c9949b66cb10d1087a80ffb14",
+      "primary_position": 45,
+      "scalar_checks": 5,
+      "scalar_values": [
+        16,
+        374,
+        946,
+        687,
+        523
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4045,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e31679790b3ce81958d9d158bcab94f01421964cd5b9d9271542d6fb7a62569f",
+      "primary_position": 46,
+      "scalar_checks": 5,
+      "scalar_values": [
+        266,
+        501,
+        184,
+        1003,
+        43
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4156,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "295c224fa24f52f2ea3fce2742d1212d93e1448e9814eb6793184be5213a9ebb",
+      "primary_position": 47,
+      "scalar_checks": 5,
+      "scalar_values": [
+        935,
+        1005,
+        463,
+        177,
+        390
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4300,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1ad31f861af861296bf6bb34cc8fc422ef553db170a7120777a24f2c1e29715c",
+      "primary_position": 48,
+      "scalar_checks": 5,
+      "scalar_values": [
+        895,
+        682,
+        894,
+        363,
+        27
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4354,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b66b301fd43fa9c901642b6dbd8425503d6cd56fd8d7765495f6cab493910e7d",
+      "primary_position": 49,
+      "scalar_checks": 5,
+      "scalar_values": [
+        390,
+        605,
+        403,
+        272,
+        729
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4408,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7bd99453b8c379ff257da29c8aaff8a5e130ffc406230d4060bec4de79cd1e52",
+      "primary_position": 50,
+      "scalar_checks": 5,
+      "scalar_values": [
+        230,
+        546,
+        590,
+        1000,
+        900
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4507,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ba10f8d4bfbb46b0da93a583d35a010040f1bd07f29339495c8cda32f491e116",
+      "primary_position": 51,
+      "scalar_checks": 5,
+      "scalar_values": [
+        176,
+        681,
+        697,
+        969,
+        346
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4561,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "575712491888434ab8678335b64317f50cb8f6548782eb7cf355b368998554be",
+      "primary_position": 52,
+      "scalar_checks": 5,
+      "scalar_values": [
+        188,
+        496,
+        626,
+        635,
+        260
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4615,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1713461edee05e99d6e5b6e058a826418010b5734bfbfa50e252226cd7576222",
+      "primary_position": 53,
+      "scalar_checks": 5,
+      "scalar_values": [
+        561,
+        538,
+        782,
+        149,
+        999
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4702,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0325425a4392171cce3ac2501312b24a15a93d68ac5509a1ccd008b60bf193e4",
+      "primary_position": 54,
+      "scalar_checks": 5,
+      "scalar_values": [
+        831,
+        169,
+        955,
+        27,
+        231
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4732,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "4b13af12662416fe96863a7bbda0cc7ad8260a9c1df0907bd3a354f9d38cdce6",
+      "primary_position": 55,
+      "scalar_checks": 5,
+      "scalar_values": [
+        960,
+        708,
+        700,
+        472,
+        483
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4759,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b27d34b58d59c464b0a5c683fdf70557e5b44753869ad08fcfc96435d94e5106",
+      "primary_position": 56,
+      "scalar_checks": 5,
+      "scalar_values": [
+        414,
+        366,
+        121,
+        129,
+        228
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4798,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "707897db91df4ccd137a329abff370715969ca3e145d4a8945a2b18621dd6488",
+      "primary_position": 57,
+      "scalar_checks": 5,
+      "scalar_values": [
+        81,
+        238,
+        606,
+        990,
+        996
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4837,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "40968a672837d4b43a47e4c1ce19c1a8eeeacffd4d5e69d7cd40aa4662ec91a6",
+      "primary_position": 58,
+      "scalar_checks": 5,
+      "scalar_values": [
+        817,
+        216,
+        269,
+        507,
+        367
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4885,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "76e3ee98138a8b22714330dc3cd587a2223971b3b4965a6f127d6d284db724b2",
+      "primary_position": 60,
+      "scalar_checks": 5,
+      "scalar_values": [
+        80,
+        888,
+        621,
+        326,
+        513
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4903,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ee17f833dd215ea608e48542d415a4dcfac276631996192e6c39e12ebb192202",
+      "primary_position": 61,
+      "scalar_checks": 5,
+      "scalar_values": [
+        366,
+        511,
+        828,
+        683,
+        87
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4924,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f1b69864081175468fddbaf08178a7c5e70fa06b5736ddd79d4a2327be9ec8bc",
+      "primary_position": 62,
+      "scalar_checks": 5,
+      "scalar_values": [
+        973,
+        247,
+        235,
+        598,
+        5
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4954,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "267ec2cf43fa4487be19da66d11c2536d461d8f436df234a1dfe73d54eab1c79",
+      "primary_position": 64,
+      "scalar_checks": 5,
+      "scalar_values": [
+        949,
+        863,
+        172,
+        316,
+        767
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4969,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a173182c9f7a5913440987458bc05b6b5ae9856b66dd85db0a52a7a83a6408ae",
+      "primary_position": 65,
+      "scalar_checks": 5,
+      "scalar_values": [
+        628,
+        634,
+        744,
+        148,
+        823
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4981,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e37f171be629e9fa2448add7994854ae5576523e65c6ba815f6385829a03c954",
+      "primary_position": 67,
+      "scalar_checks": 5,
+      "scalar_values": [
+        885,
+        537,
+        432,
+        95,
+        823
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "97dfe081be9fb33eddaf4c4790f761e2def974ab2dd5ec7b019ccbeb09a05ade",
+      "primary_position": 69,
+      "scalar_checks": 5,
+      "scalar_values": [
+        916,
+        661,
+        825,
+        12,
+        688
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1424,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "25a590c1c5bbc75dbcb1da303c798275af3c5551fb3b0d77c163784e8b084ee9",
+      "primary_position": 70,
+      "scalar_checks": 5,
+      "scalar_values": [
+        86,
+        712,
+        975,
+        105,
+        605
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2270,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "434705aeabcb4d7e7fdb20a1e975346c2a38c8e6ee412f1d56cd7af238f880a6",
+      "primary_position": 71,
+      "scalar_checks": 5,
+      "scalar_values": [
+        483,
+        840,
+        322,
+        827,
+        500
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2510,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d097363828191e122f2c46f8ae7e1e0cf9b9ec8d09953f2631e878b3e2c8fd4f",
+      "primary_position": 72,
+      "scalar_checks": 5,
+      "scalar_values": [
+        830,
+        809,
+        226,
+        914,
+        298
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2810,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "afcab1ddabca3c31baf2039f94523b35d71cf46ad04434c31662754f4853bffe",
+      "primary_position": 73,
+      "scalar_checks": 5,
+      "scalar_values": [
+        482,
+        43,
+        373,
+        598,
+        751
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3110,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0f2889ff8826804b04c65020902682a0db0c06567a01349cfba1d65b73d4cf08",
+      "primary_position": 74,
+      "scalar_checks": 5,
+      "scalar_values": [
+        117,
+        405,
+        965,
+        875,
+        593
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3326,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "5c40e51526d96eb8988f0cb96c74bf452ee2040491e0f27223c3bcaa3120b20a",
+      "primary_position": 75,
+      "scalar_checks": 5,
+      "scalar_values": [
+        604,
+        358,
+        824,
+        598,
+        349
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3479,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "dae1ab6765bbb13ae99d1dc111a26012ae3366a41bf970be344f2e6c39c9a074",
+      "primary_position": 76,
+      "scalar_checks": 5,
+      "scalar_values": [
+        852,
+        277,
+        594,
+        990,
+        590
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3731,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6889cd90d27cf8e128a42ef8f4789f8ed9c788eb27ccb7d611c6e3d952e86cbf",
+      "primary_position": 77,
+      "scalar_checks": 5,
+      "scalar_values": [
+        157,
+        263,
+        981,
+        1,
+        193
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3923,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "eb8b8113bad3a66884a0b1635bf94044ade3ff70b76a1140d09c0801be8e323a",
+      "primary_position": 78,
+      "scalar_checks": 5,
+      "scalar_values": [
+        124,
+        776,
+        237,
+        305,
+        402
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3965,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "198b8f223064efb520b7b720e9bb1eb4040b46b31b3aa9446caf5bd61e845ef5",
+      "primary_position": 79,
+      "scalar_checks": 5,
+      "scalar_values": [
+        834,
+        339,
+        815,
+        659,
+        440
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4046,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "eace8938fb1854be84735e603da62865a510bef09bfb36fbd4d4d1314d94e7ce",
+      "primary_position": 80,
+      "scalar_checks": 5,
+      "scalar_values": [
+        226,
+        284,
+        977,
+        383,
+        117
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4157,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "047d614e6e5c0f27b0c78d33f0f4b9a42b2a17f4b4ad0ca98ef9d0791d1b90d7",
+      "primary_position": 81,
+      "scalar_checks": 5,
+      "scalar_values": [
+        671,
+        596,
+        321,
+        533,
+        700
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4301,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0316b69b6c08c86f27ee8d28f1e22169e6f5d1d4d1e8159f8178be1dc7d5cda5",
+      "primary_position": 82,
+      "scalar_checks": 5,
+      "scalar_values": [
+        698,
+        98,
+        28,
+        397,
+        778
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4355,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "cb55ae2369063ce4d1a58ec9b504d7508e836e7d41e2d7d987532890bd4093aa",
+      "primary_position": 83,
+      "scalar_checks": 5,
+      "scalar_values": [
+        679,
+        234,
+        224,
+        16,
+        165
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4409,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0574ed962742b9bb7f51b0974ab02620e7db4a49873985ee722aef747a1df498",
+      "primary_position": 84,
+      "scalar_checks": 5,
+      "scalar_values": [
+        473,
+        834,
+        1000,
+        71,
+        634
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4508,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b0791a2cfbfae2affd040abd21cdffcbf7e639206f9eff06e9890a1de01c91d2",
+      "primary_position": 85,
+      "scalar_checks": 5,
+      "scalar_values": [
+        389,
+        182,
+        299,
+        121,
+        171
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4562,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7c0ea77753379d1a16720b65e5595decf81036f5e3e8c4384a80c9fccaff0b13",
+      "primary_position": 86,
+      "scalar_checks": 5,
+      "scalar_values": [
+        368,
+        604,
+        447,
+        640,
+        978
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4616,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9e0d7a2d40d299176bb7ea960f368ddb42a4439100822c534959efb1b204d27f",
+      "primary_position": 87,
+      "scalar_checks": 5,
+      "scalar_values": [
+        188,
+        601,
+        574,
+        914,
+        745
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4703,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6b93eafae7f399d8bb4e3253b1c1c71c49352eb2d75c50ee2ad7399bb265c7bd",
+      "primary_position": 88,
+      "scalar_checks": 5,
+      "scalar_values": [
+        897,
+        232,
+        449,
+        822,
+        368
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4760,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "616495efc0cde3ce5855caced9c0a15ac4eafd87dfd437db38ece6325cd9424f",
+      "primary_position": 90,
+      "scalar_checks": 5,
+      "scalar_values": [
+        568,
+        671,
+        796,
+        830,
+        211
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4799,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "fb0552a096bc5d2025b26fe704bea39c09433c504457a6750cac277b9382bd17",
+      "primary_position": 91,
+      "scalar_checks": 5,
+      "scalar_values": [
+        825,
+        683,
+        358,
+        633,
+        797
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4838,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b3c530d869f0883d2f43ada4b8a075b9cbcb94df80a01d716a499756b2b51917",
+      "primary_position": 92,
+      "scalar_checks": 5,
+      "scalar_values": [
+        897,
+        59,
+        205,
+        445,
+        593
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4880,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6c6e3732f65c61e733d0dcc00aef2149e081d174e9f0c79aeb65c9a560402d06",
+      "primary_position": 93,
+      "scalar_checks": 5,
+      "scalar_values": [
+        95,
+        592,
+        606,
+        802,
+        601
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4886,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "53ccb017d4b9c60600f40ae7a38d70b0b8dd70ceba1314b9fd9ab5db34d9a01a",
+      "primary_position": 94,
+      "scalar_checks": 5,
+      "scalar_values": [
+        966,
+        899,
+        816,
+        762,
+        94
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4904,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "cf3178ee4f0ab89a09b14bfaa7a14204cd0e4fa6517ed596f8f477c4a9383647",
+      "primary_position": 95,
+      "scalar_checks": 5,
+      "scalar_values": [
+        987,
+        807,
+        314,
+        937,
+        691
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4925,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1ea399ab554f60dd989948730d9b5a84c500099b7847bc980a3717d0d9ce74e9",
+      "primary_position": 96,
+      "scalar_checks": 5,
+      "scalar_values": [
+        956,
+        353,
+        598,
+        320,
+        350
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4934,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "2aebc2694900b453a590ab6269999ba787ebef53a44079348d71f865f41d0bd9",
+      "primary_position": 97,
+      "scalar_checks": 5,
+      "scalar_values": [
+        921,
+        929,
+        567,
+        633,
+        947
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "32659e7c3870388dfde66286a70ccbf143e8cc13a3f4c9413fdb2a414ab0482a",
+      "primary_position": 103,
+      "scalar_checks": 5,
+      "scalar_values": [
+        827,
+        912,
+        509,
+        791,
+        336
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1425,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "fcac56c3fa5620343980de05b5cc9b8bb74eac2025b3eaeb7048cca39e223193",
+      "primary_position": 104,
+      "scalar_checks": 5,
+      "scalar_values": [
+        952,
+        450,
+        790,
+        693,
+        177
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2271,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1a9d349076dcb1959f316bf14b84790f4b1f841b322d74e8b65a918998bea46d",
+      "primary_position": 105,
+      "scalar_checks": 5,
+      "scalar_values": [
+        41,
+        824,
+        593,
+        63,
+        673
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2511,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "083fd930667b3e0fa9f2193439b7e9fdaac62998ef24fc274d3aeb0c2db79877",
+      "primary_position": 106,
+      "scalar_checks": 5,
+      "scalar_values": [
+        142,
+        745,
+        432,
+        609,
+        339
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2811,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e6c0926d05ebf8e795646ff318def71eea42e32f616e14967ac32400ccec72e3",
+      "primary_position": 107,
+      "scalar_checks": 5,
+      "scalar_values": [
+        224,
+        41,
+        495,
+        435,
+        959
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3111,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3fa7459bce8b1a221ccca10b31486b2ecd9d66c8b251b4581133bb3b52091b29",
+      "primary_position": 108,
+      "scalar_checks": 5,
+      "scalar_values": [
+        925,
+        809,
+        696,
+        233,
+        518
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3327,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6cbbf1bb7f3ae34cb0e62a06f226177fe2d5094986d49965130505dbfab46cb9",
+      "primary_position": 109,
+      "scalar_checks": 5,
+      "scalar_values": [
+        816,
+        415,
+        174,
+        625,
+        0
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3480,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "405340c7c78867aa2703570c0ce063b9b6850692c485587661c00b99d20cfafa",
+      "primary_position": 110,
+      "scalar_checks": 5,
+      "scalar_values": [
+        673,
+        100,
+        203,
+        865,
+        570
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3732,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d2c1e5b3bc189b9415742101498c9eafab0303c063463974c0c8b8a048d7bc6e",
+      "primary_position": 111,
+      "scalar_checks": 5,
+      "scalar_values": [
+        853,
+        174,
+        30,
+        783,
+        921
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3924,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "fecb31583defab4997f40abcf174050f316de58d87e28acb5b4958ba4a62ac2c",
+      "primary_position": 112,
+      "scalar_checks": 5,
+      "scalar_values": [
+        131,
+        329,
+        327,
+        440,
+        219
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3966,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "de860ec0b8942e7ce73552a2959d5b4920e9a5909f2ce436e86db984e89db60f",
+      "primary_position": 113,
+      "scalar_checks": 5,
+      "scalar_values": [
+        383,
+        255,
+        943,
+        246,
+        946
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4047,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c725326104070ec3e0a6afa91095feab2821e02b159a0ea7bfc33a0657ff1fdd",
+      "primary_position": 114,
+      "scalar_checks": 5,
+      "scalar_values": [
+        492,
+        982,
+        500,
+        516,
+        481
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4158,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "02665cbc57cc3d737e9af6a69381107deb6237b58ad1159c78eac9cee677e348",
+      "primary_position": 115,
+      "scalar_checks": 5,
+      "scalar_values": [
+        5,
+        940,
+        792,
+        994,
+        992
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4302,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1e70eeaf5c4388814342cc4776e0786b45c088b877866be31cf6e10f223cfb78",
+      "primary_position": 116,
+      "scalar_checks": 5,
+      "scalar_values": [
+        0,
+        346,
+        999,
+        154,
+        791
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4410,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "2edabda9a8a6c7073553352c7c8eb848d3efc3b5688edca07b91591b1b5dd04f",
+      "primary_position": 118,
+      "scalar_checks": 5,
+      "scalar_values": [
+        332,
+        539,
+        853,
+        235,
+        745
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4509,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d51f4e29203768e4240f3474b0fbe62c795b867470bb9f77f2af0fa07a29d65e",
+      "primary_position": 119,
+      "scalar_checks": 5,
+      "scalar_values": [
+        473,
+        78,
+        102,
+        893,
+        445
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4563,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d6ecc41330fd7f3ee4d394605d9cae9ce728cbc5f274df9d370faab4cc39078a",
+      "primary_position": 120,
+      "scalar_checks": 5,
+      "scalar_values": [
+        571,
+        549,
+        634,
+        667,
+        684
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4617,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ebed9b4cd6317df5d360e0fbfef0d4943953d460d79b9415554bbd072e78978b",
+      "primary_position": 121,
+      "scalar_checks": 5,
+      "scalar_values": [
+        32,
+        465,
+        116,
+        952,
+        967
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4704,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "22025d99341a9fd1fab07848fa5d597592ee32e8782339bfd88f62cd8a302d9c",
+      "primary_position": 122,
+      "scalar_checks": 5,
+      "scalar_values": [
+        964,
+        864,
+        345,
+        685,
+        678
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4734,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "539cc68960afae8ec5a649c51ab03c3aab89f66e689e99df5f7dc826f5f0b505",
+      "primary_position": 123,
+      "scalar_checks": 5,
+      "scalar_values": [
+        799,
+        966,
+        725,
+        206,
+        165
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4761,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "2401905172c1e9a0895927e01956742ecbb6e291dea33787b8e9649652089045",
+      "primary_position": 124,
+      "scalar_checks": 5,
+      "scalar_values": [
+        934,
+        1000,
+        73,
+        353,
+        513
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4800,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "46620f0bcc180f4e330dde783f28a6afb5bbb1c3cca428d2d69dc59c93d1f016",
+      "primary_position": 125,
+      "scalar_checks": 5,
+      "scalar_values": [
+        841,
+        562,
+        795,
+        826,
+        923
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4839,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1a984cf7ee5158e84bbfda4bdf08dc0212e2c13e0829ca5b2bdf7431e57830d6",
+      "primary_position": 126,
+      "scalar_checks": 5,
+      "scalar_values": [
+        128,
+        529,
+        630,
+        838,
+        607
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4905,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0f6de5967205b8c24007483895345a29f3afb04af135fd129c34f0a1c3cbb853",
+      "primary_position": 129,
+      "scalar_checks": 5,
+      "scalar_values": [
+        375,
+        534,
+        940,
+        810,
+        73
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4935,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d80e131e1841be57c936e352c3b94e47c121e7bd246baaac7e5ed685213aebc6",
+      "primary_position": 131,
+      "scalar_checks": 5,
+      "scalar_values": [
+        898,
+        566,
+        169,
+        234,
+        373
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f13ab58bc92f2971abb02c86332b3fbec69b4969f6b3e5608c60fa4852b191cd",
+      "primary_position": 135,
+      "scalar_checks": 5,
+      "scalar_values": [
+        210,
+        199,
+        48,
+        722,
+        799
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1426,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "888dc1b76376de36d7cebbf1ae040cb62e256a78fb5c4f243033e8c605803fb7",
+      "primary_position": 136,
+      "scalar_checks": 5,
+      "scalar_values": [
+        935,
+        551,
+        682,
+        207,
+        646
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2272,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "24e5b04bf64e3091ca62362413dba1e303e74aee48e588de4263a38cc68bec31",
+      "primary_position": 137,
+      "scalar_checks": 5,
+      "scalar_values": [
+        364,
+        836,
+        683,
+        492,
+        862
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2512,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "658064dfa94712ef22c16364f03ae180851e0029542c8dec4d7649805625d405",
+      "primary_position": 138,
+      "scalar_checks": 5,
+      "scalar_values": [
+        895,
+        329,
+        513,
+        330,
+        168
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2812,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7f277c7230c63d25e80cb82e6250eeb53889c0b6efbc9f5d3ef17ffa84d41150",
+      "primary_position": 139,
+      "scalar_checks": 5,
+      "scalar_values": [
+        67,
+        928,
+        409,
+        953,
+        156
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3112,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "350c1cfab9f6507031d6e37e2e2fbcda8a7ec461fa7738453be75d420dfeab41",
+      "primary_position": 140,
+      "scalar_checks": 5,
+      "scalar_values": [
+        489,
+        292,
+        39,
+        235,
+        251
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3328,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "53a46b620cb0269fb9dc08cb98f0863aa89489961b6b9ed528b2bcf5a2d6d0c5",
+      "primary_position": 141,
+      "scalar_checks": 5,
+      "scalar_values": [
+        89,
+        753,
+        796,
+        85,
+        607
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3481,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "47e37c9b7454124358de1a35008a612ec22018744fc6624e0eeefcda2de783eb",
+      "primary_position": 142,
+      "scalar_checks": 5,
+      "scalar_values": [
+        190,
+        520,
+        261,
+        748,
+        711
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3733,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a8c19d6ac1a47db02c0d7afbfbc84faf704b891bbb2b5c9885b9324873f6d13f",
+      "primary_position": 143,
+      "scalar_checks": 5,
+      "scalar_values": [
+        526,
+        859,
+        521,
+        950,
+        657
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3925,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "66bdfaade2d06acab671cd41465d8e47eabd028329fe9bcf6195407e0d910dd3",
+      "primary_position": 144,
+      "scalar_checks": 5,
+      "scalar_values": [
+        275,
+        536,
+        622,
+        546,
+        225
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3967,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3e258be58d9472cf7af4b93548af81b4d414495a8b639cda43cc23324b316591",
+      "primary_position": 145,
+      "scalar_checks": 5,
+      "scalar_values": [
+        422,
+        244,
+        767,
+        980,
+        774
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4048,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0e1c3c3a77102afe7df3ad721399a88424cd4c7e351e5a0f5ab794283243283a",
+      "primary_position": 146,
+      "scalar_checks": 5,
+      "scalar_values": [
+        212,
+        485,
+        544,
+        936,
+        246
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4159,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d7ca6a2d8d56a98e53668bc3b83bd2761431fd7a933390e66d6474b69ae513a7",
+      "primary_position": 147,
+      "scalar_checks": 5,
+      "scalar_values": [
+        619,
+        228,
+        785,
+        276,
+        316
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4303,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9f82145d9cc3ee4da3942e37bcd4055271566868cfc5d93a144d62c223bdd7ab",
+      "primary_position": 148,
+      "scalar_checks": 5,
+      "scalar_values": [
+        641,
+        929,
+        617,
+        642,
+        305
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4357,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a4b44eab2d1f2844f1fbc17778c26f6d430ac32daab000ec69985a955021c1bd",
+      "primary_position": 149,
+      "scalar_checks": 5,
+      "scalar_values": [
+        608,
+        334,
+        641,
+        1003,
+        366
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4411,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f73d97042f03f8104ce12f47b692beefd304ecab72eb96136172af6ce78a8f72",
+      "primary_position": 150,
+      "scalar_checks": 5,
+      "scalar_values": [
+        548,
+        714,
+        803,
+        575,
+        577
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4618,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1b215155413043e37f6b3dcf8f2e4817df657bce6c1eb1035d9aa0b690cbfe80",
+      "primary_position": 153,
+      "scalar_checks": 5,
+      "scalar_values": [
+        854,
+        593,
+        795,
+        679,
+        406
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 5,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e42b03d73ce1f2c4d5549d67b13c95bae265e5a596d24f42ecec82b53a9b4318",
+      "primary_position": 167,
+      "scalar_checks": 5,
+      "scalar_values": [
+        758,
+        476,
+        60,
+        324,
+        650
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1427,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3f6f65fbd2626f50eec53a8a856bfc77d96956012b9f03acc120d0e070322048",
+      "primary_position": 168,
+      "scalar_checks": 5,
+      "scalar_values": [
+        718,
+        527,
+        868,
+        888,
+        538
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2273,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "027cd6ae370595c536719f73a16ec9aab0867916a66818a31c446ef137136793",
+      "primary_position": 169,
+      "scalar_checks": 5,
+      "scalar_values": [
+        592,
+        87,
+        821,
+        878,
+        908
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2513,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b48f713fc40e3e83ea639af70061a8fa1d9b11d80d9170bdd054874c6d092062",
+      "primary_position": 170,
+      "scalar_checks": 5,
+      "scalar_values": [
+        916,
+        995,
+        800,
+        762,
+        438
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2813,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "5aa2344dad1f1b1b68f1823592daee074346576aea7a1026146cebe477d5ece7",
+      "primary_position": 171,
+      "scalar_checks": 5,
+      "scalar_values": [
+        794,
+        246,
+        716,
+        655,
+        951
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3113,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "99a8c9029cbd03ef771ba49d8252dfe5530ad3a73a1e11a704ff669f64a8dc95",
+      "primary_position": 172,
+      "scalar_checks": 5,
+      "scalar_values": [
+        448,
+        146,
+        955,
+        868,
+        687
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3329,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8c706292a22588576c0e5bfea6204827eda50ae89d47d5e5ac6d497ae3a2c28a",
+      "primary_position": 173,
+      "scalar_checks": 5,
+      "scalar_values": [
+        937,
+        204,
+        415,
+        837,
+        239
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3482,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3e7afb4b7fe00df9eb29e846b9237b18e2cbbf3daef1299ac770f2b49eb964ca",
+      "primary_position": 174,
+      "scalar_checks": 5,
+      "scalar_values": [
+        455,
+        949,
+        634,
+        532,
+        538
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3734,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "246c033e1e49105a268feb44ca2a78e4eeaac7ecbd71c0c979249ceaf0c6a546",
+      "primary_position": 175,
+      "scalar_checks": 5,
+      "scalar_values": [
+        207,
+        897,
+        874,
+        250,
+        275
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3968,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "deec5eca444ddc9b881f9e4dca0505fe547cea57363725ddd6911a7f599744ab",
+      "primary_position": 177,
+      "scalar_checks": 5,
+      "scalar_values": [
+        384,
+        781,
+        287,
+        603,
+        272
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4049,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8f76214e4ac3d55365c82676e8a341e831ca512e49f21d0b6cee6efceb4b18b6",
+      "primary_position": 178,
+      "scalar_checks": 5,
+      "scalar_values": [
+        658,
+        619,
+        305,
+        376,
+        874
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4160,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "dbc9c9f3fee9a130b1af2fbc17bcaed98d0beb14256a47e208de0e4b594803f2",
+      "primary_position": 179,
+      "scalar_checks": 5,
+      "scalar_values": [
+        78,
+        820,
+        716,
+        56,
+        715
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4412,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f35755546c65a2cbd2abe1bf5252c85a2a432aa8644f5abcbe6b0e4fb554ff6d",
+      "primary_position": 182,
+      "scalar_checks": 5,
+      "scalar_values": [
+        118,
+        398,
+        940,
+        542,
+        484
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4565,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "53149332ea64b90cdc6f767c7a2feb52293ca6378fdcee1637d1e837e2a49a6c",
+      "primary_position": 184,
+      "scalar_checks": 5,
+      "scalar_values": [
+        782,
+        813,
+        208,
+        326,
+        977
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4619,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e5f93b6b300ea503c11e27f4fe2c8d90733e7be9e417da43beb90a78a8f7fa6f",
+      "primary_position": 185,
+      "scalar_checks": 5,
+      "scalar_values": [
+        160,
+        826,
+        418,
+        372,
+        393
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 6,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ea0cc5f82a39ced3d3851bffb3aa6dfd99320e4d9b6e3bae4fc005a7b923a903",
+      "primary_position": 199,
+      "scalar_checks": 5,
+      "scalar_values": [
+        778,
+        890,
+        645,
+        646,
+        454
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1428,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "61ead4d5ca882201438c2cc7e37048814be0d0adab434ec736d4d515b825cc9b",
+      "primary_position": 200,
+      "scalar_checks": 5,
+      "scalar_values": [
+        61,
+        748,
+        426,
+        653,
+        485
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2274,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "fe968f2f64816d9c38cebc6484e2b3d18b71545df701ef76c66e061c9f334d57",
+      "primary_position": 201,
+      "scalar_checks": 5,
+      "scalar_values": [
+        378,
+        965,
+        134,
+        821,
+        360
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2514,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "08cec08296df3c109e298d573e68ee6f88377fe6fa0a5cd37862db8bd86d5486",
+      "primary_position": 202,
+      "scalar_checks": 5,
+      "scalar_values": [
+        346,
+        773,
+        604,
+        278,
+        179
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2814,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "49a499925011b142fc3bf34d32a13ff2fa99e7ce515da9b842dc431f4ae8c3f3",
+      "primary_position": 203,
+      "scalar_checks": 5,
+      "scalar_values": [
+        867,
+        742,
+        619,
+        608,
+        384
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3114,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7d97cca41f8b4df85046f6bebfa06df3fa73d2e9bfb4dcd102f09757c4a9e5b5",
+      "primary_position": 204,
+      "scalar_checks": 5,
+      "scalar_values": [
+        630,
+        683,
+        94,
+        887,
+        453
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3330,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "59a8af3e5f49c4108b97756e27c9be6803c04340df8cc72585fa63461e5afa80",
+      "primary_position": 205,
+      "scalar_checks": 5,
+      "scalar_values": [
+        256,
+        348,
+        288,
+        99,
+        576
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3483,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d94fb37cf92c413990bc8475bbc236c3cdf70ac1d8afb07ed34dac14d1a161da",
+      "primary_position": 206,
+      "scalar_checks": 5,
+      "scalar_values": [
+        455,
+        796,
+        252,
+        573,
+        506
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3735,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "5ca44326b69608b07bdb8d18d6888591b2794f300b0132ee6806517a7fdd3caa",
+      "primary_position": 207,
+      "scalar_checks": 5,
+      "scalar_values": [
+        149,
+        346,
+        847,
+        567,
+        453
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3969,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7c6f2c51d3220ae8c4cc512b6a6d5e8d802624a91d5c1fa2a902ab8bdb715497",
+      "primary_position": 209,
+      "scalar_checks": 5,
+      "scalar_values": [
+        500,
+        970,
+        380,
+        800,
+        589
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4050,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "fba09ff59ebbb580dd577ee611d53bc03c4c33492eca0a4b76e12db60da11f06",
+      "primary_position": 210,
+      "scalar_checks": 5,
+      "scalar_values": [
+        578,
+        321,
+        638,
+        383,
+        858
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4161,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "2394346fe7d2adff13f7e4cc992b93d23a45b8eeb4d3f3ed6c0f0de9e9d50322",
+      "primary_position": 211,
+      "scalar_checks": 5,
+      "scalar_values": [
+        176,
+        485,
+        405,
+        414,
+        736
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4359,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "37255f8d0e9b7572ff543976e67c5dc761a3532107d5e348c102efc89f59c919",
+      "primary_position": 213,
+      "scalar_checks": 5,
+      "scalar_values": [
+        811,
+        594,
+        826,
+        77,
+        329
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4566,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7d6c26ee7c59957df42ba85ce84ec9fdb9f35952ca435f6249a4da8ea6a8f3cf",
+      "primary_position": 216,
+      "scalar_checks": 5,
+      "scalar_values": [
+        849,
+        869,
+        911,
+        963,
+        358
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 7,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a79bf4fa04d1ca542547ba2e4b9c910448a08b778d04ff7843fc239676c36ed0",
+      "primary_position": 229,
+      "scalar_checks": 5,
+      "scalar_values": [
+        682,
+        747,
+        276,
+        38,
+        88
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1429,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a115e8dd8ca6a999a53469571d89788b85fd752b74bc7d560509cf1060b79933",
+      "primary_position": 230,
+      "scalar_checks": 5,
+      "scalar_values": [
+        679,
+        551,
+        601,
+        674,
+        378
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2275,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8aea1d7fcf7421023ab2125068b9f6667fa8cc2d0331d0bdd048ffce1bb027dc",
+      "primary_position": 231,
+      "scalar_checks": 5,
+      "scalar_values": [
+        234,
+        851,
+        53,
+        590,
+        337
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2515,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8f8fff35b87d5a00788a75df7bd556ad1a949e429af45ee834d95cbf146c7c25",
+      "primary_position": 232,
+      "scalar_checks": 5,
+      "scalar_values": [
+        361,
+        147,
+        63,
+        700,
+        175
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2815,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "2e463981b4ae07f56f6f7c26ea74e2624f183839641d8fe55c7525691f289520",
+      "primary_position": 233,
+      "scalar_checks": 5,
+      "scalar_values": [
+        199,
+        854,
+        885,
+        628,
+        691
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3115,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7d34ba403a49ba19e1429e126b4262045a2f7b30c82b800f0c34c6d3e2814b12",
+      "primary_position": 234,
+      "scalar_checks": 5,
+      "scalar_values": [
+        605,
+        595,
+        128,
+        28,
+        494
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3331,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "36791b7a74d34c51617ebcea533812eda2a83b3a272a24c44fabfadd9f35d32a",
+      "primary_position": 235,
+      "scalar_checks": 5,
+      "scalar_values": [
+        272,
+        481,
+        1002,
+        898,
+        307
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3484,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "35e6fa14a463b3256908ef05b9fd5f06bc21acb4f5169a94a3ef4ceec613f4f2",
+      "primary_position": 236,
+      "scalar_checks": 5,
+      "scalar_values": [
+        76,
+        811,
+        336,
+        152,
+        513
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3736,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ce7efbdcc8393daf64963a1dffa299de8780e7ad284029573ff4a6e156404a21",
+      "primary_position": 237,
+      "scalar_checks": 5,
+      "scalar_values": [
+        907,
+        524,
+        381,
+        524,
+        920
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3928,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6049b8ec6a00afe6477d9e6da01abebca2ef7aab3a80d1824c2a7d0aae909e31",
+      "primary_position": 238,
+      "scalar_checks": 5,
+      "scalar_values": [
+        363,
+        178,
+        108,
+        690,
+        710
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3970,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f6720b7a7fed874e6fa5e8c4ac4738db1043b43ca78e0883a7d3f4ced0b1b4b1",
+      "primary_position": 239,
+      "scalar_checks": 5,
+      "scalar_values": [
+        785,
+        926,
+        903,
+        658,
+        381
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 8,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f42332195053a9c6754d171ef7c6b0b9a12e84d644690b102762465310ba3f0a",
+      "primary_position": 259,
+      "scalar_checks": 5,
+      "scalar_values": [
+        833,
+        266,
+        936,
+        908,
+        728
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1430,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "252dae1f7668c4f756f92035844108266232e62d4c39e2ce108431e593869cf1",
+      "primary_position": 260,
+      "scalar_checks": 5,
+      "scalar_values": [
+        717,
+        802,
+        586,
+        312,
+        535
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2276,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "08780c1cebbebb90dd14b33b456e4bcfb834660385d14c2f4c392ef2e8d853a4",
+      "primary_position": 261,
+      "scalar_checks": 5,
+      "scalar_values": [
+        427,
+        231,
+        297,
+        198,
+        158
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2516,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b2fd389c8bfb23d6a74047af5bd309e285863f5d81e98a3c339d81eaee4ccd9d",
+      "primary_position": 262,
+      "scalar_checks": 5,
+      "scalar_values": [
+        188,
+        871,
+        258,
+        154,
+        443
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2816,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "75862f08e529d28fed7121b06f141e4ca9b16944ffd64a0f299a80aa99db5156",
+      "primary_position": 263,
+      "scalar_checks": 5,
+      "scalar_values": [
+        5,
+        66,
+        969,
+        218,
+        452
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3116,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "838a6c12e76d91e68c43b74282fcf61c6b238888203496758b06d5e88342dc9f",
+      "primary_position": 264,
+      "scalar_checks": 5,
+      "scalar_values": [
+        226,
+        489,
+        37,
+        494,
+        40
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3332,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "99ae920f2856091c24ad85df790a6986a9609860d278a0d5baf9e3768652943c",
+      "primary_position": 265,
+      "scalar_checks": 5,
+      "scalar_values": [
+        686,
+        376,
+        931,
+        778,
+        1
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3485,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "32959c61ea39bdb946545bf42bc8d9670ff07016ad427b9b81a7d06f3d929ab1",
+      "primary_position": 266,
+      "scalar_checks": 5,
+      "scalar_values": [
+        43,
+        286,
+        157,
+        137,
+        345
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3737,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "947cca8220814cfd7573a727d5fb284b4880607afc243b26f1b1c18b8425576e",
+      "primary_position": 267,
+      "scalar_checks": 5,
+      "scalar_values": [
+        164,
+        565,
+        101,
+        228,
+        783
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3971,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a96ee19e8a545b696a7386c0db70dd037b78135d05ca2ed121838ee875782f98",
+      "primary_position": 269,
+      "scalar_checks": 5,
+      "scalar_values": [
+        809,
+        126,
+        370,
+        28,
+        414
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 9,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6390607b30e6dc31c9de989b8f6afdd6eaa1ba9038d12981b84183af9c7d0a2a",
+      "primary_position": 289,
+      "scalar_checks": 5,
+      "scalar_values": [
+        873,
+        398,
+        201,
+        420,
+        282
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1431,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "72d179fac0d40c4d4fdf4d783a2ac6c582f37f38755166332deac87dc6604b7d",
+      "primary_position": 290,
+      "scalar_checks": 5,
+      "scalar_values": [
+        246,
+        527,
+        92,
+        41,
+        161
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2277,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "23b6ca1599c24f352047f871b318d3bc7e5791387ff288dc5d6ae08d71000a77",
+      "primary_position": 291,
+      "scalar_checks": 5,
+      "scalar_values": [
+        109,
+        554,
+        122,
+        367,
+        852
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2517,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7c5cca770e60bed6a8f7eac608880519e4a48dbdeb3f63f149b98fc30293e19c",
+      "primary_position": 292,
+      "scalar_checks": 5,
+      "scalar_values": [
+        273,
+        866,
+        682,
+        902,
+        959
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2817,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0f73340e233b8311df53c18fd5d4ec2140fda023311b3febefecaa2f228a9aee",
+      "primary_position": 293,
+      "scalar_checks": 5,
+      "scalar_values": [
+        499,
+        683,
+        428,
+        384,
+        878
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3117,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9fe2f3e91235e10411107b221b445f1fc6870407b3e2c809eca87c4f09528b1a",
+      "primary_position": 294,
+      "scalar_checks": 5,
+      "scalar_values": [
+        207,
+        653,
+        397,
+        895,
+        4
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3333,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7afd7055402abb44f10c8d05e88e2c65d93c04fb5cb56fbaaff43dbf93fbcc17",
+      "primary_position": 295,
+      "scalar_checks": 5,
+      "scalar_values": [
+        434,
+        332,
+        580,
+        406,
+        705
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3486,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0f5a2ed9534443943fc762f3cd0b31de593e4e932d8383aa24fb08bd55cc07cb",
+      "primary_position": 296,
+      "scalar_checks": 5,
+      "scalar_values": [
+        741,
+        479,
+        296,
+        57,
+        38
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3738,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c2cac32199a83e13cb1766121e202eaff22dc89d7fe9a739374326776dd742ea",
+      "primary_position": 297,
+      "scalar_checks": 5,
+      "scalar_values": [
+        640,
+        951,
+        409,
+        361,
+        767
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3972,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "623a7a9d35c4a42583cc6880843e592c7f14df6dae3db2abaf112bddbdd91034",
+      "primary_position": 299,
+      "scalar_checks": 5,
+      "scalar_values": [
+        563,
+        472,
+        319,
+        355,
+        316
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 10,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ea6775ca7e1213e5f2bb22bc5968687b2d11cdcaf9ae138a17edf877a365bb7e",
+      "primary_position": 317,
+      "scalar_checks": 5,
+      "scalar_values": [
+        65,
+        200,
+        90,
+        800,
+        51
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1432,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c3038a151985521a31006e8e23cc17560ec856c7de640ccb1bc4d6d7730312f2",
+      "primary_position": 318,
+      "scalar_checks": 5,
+      "scalar_values": [
+        1002,
+        891,
+        240,
+        737,
+        526
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2278,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "5a8ddc3ac7f2967e56d0152160b55e213a90c855d225a882f592ee03063bcf67",
+      "primary_position": 319,
+      "scalar_checks": 5,
+      "scalar_values": [
+        540,
+        559,
+        70,
+        299,
+        833
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2518,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7950e9246acbb7eaf669b1bb12a39d83cab468d63d713c2c286416fa2dd72add",
+      "primary_position": 320,
+      "scalar_checks": 5,
+      "scalar_values": [
+        331,
+        968,
+        43,
+        612,
+        486
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2818,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6da60953147febf3b5a94eecba19a83cc4aa7cc73ff565a83036cee2221faa84",
+      "primary_position": 321,
+      "scalar_checks": 5,
+      "scalar_values": [
+        415,
+        479,
+        7,
+        546,
+        55
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3118,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "cac60a70899a4d548109776b1f1429490bb7c8b108be6477c6de185b9f8817e1",
+      "primary_position": 322,
+      "scalar_checks": 5,
+      "scalar_values": [
+        181,
+        262,
+        7,
+        760,
+        120
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3334,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "638287a8bc49b9d2a05ae3e5cfc16782d6964c412eca40e2f781c6ac7ba8345f",
+      "primary_position": 323,
+      "scalar_checks": 5,
+      "scalar_values": [
+        785,
+        832,
+        92,
+        0,
+        523
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3487,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3fab7bdc63426d9876662dfac3aeabad2259716f791a83c99217917c3ffa62da",
+      "primary_position": 324,
+      "scalar_checks": 5,
+      "scalar_values": [
+        253,
+        830,
+        946,
+        758,
+        501
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3739,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "823cd82b88c5536bb9a1cb4e86341efc9ddfcbd934fa84314233143b079954e3",
+      "primary_position": 325,
+      "scalar_checks": 5,
+      "scalar_values": [
+        794,
+        389,
+        442,
+        878,
+        671
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3973,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d0113c212b150d28ea6fe9f4a16a67646871ed93a8a9b6aacf847e75dafc9ca1",
+      "primary_position": 327,
+      "scalar_checks": 5,
+      "scalar_values": [
+        538,
+        785,
+        208,
+        52,
+        340
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 11,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "737c0bb344c61b48e294c353fa8db5c4212f47a13b8d47ec9a1d3c246f95c37b",
+      "primary_position": 345,
+      "scalar_checks": 5,
+      "scalar_values": [
+        628,
+        788,
+        765,
+        722,
+        608
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1433,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "de3ef2e09a1cdde7912c632f7832b35e74e8c4bc13007d9472a41245b455e67d",
+      "primary_position": 346,
+      "scalar_checks": 5,
+      "scalar_values": [
+        931,
+        259,
+        974,
+        755,
+        851
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2279,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "5328c322f302d7564aa1825bd6de9083aad7ebfd5319672b98b79c38739558b9",
+      "primary_position": 347,
+      "scalar_checks": 5,
+      "scalar_values": [
+        895,
+        311,
+        506,
+        795,
+        242
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2519,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6713a9bb23a484efa4818f53b98e4543a4791f75eb20daf7d2287643830c446a",
+      "primary_position": 348,
+      "scalar_checks": 5,
+      "scalar_values": [
+        682,
+        10,
+        690,
+        202,
+        441
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2819,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ec1a8e0da68049433488b856d844c71565106b10051792502e055081f380110d",
+      "primary_position": 349,
+      "scalar_checks": 5,
+      "scalar_values": [
+        421,
+        620,
+        35,
+        187,
+        12
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3119,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "51a68d774ba476f758b57317095695e59b6edfa1d6cf8b9358ce0b55d3c6b31d",
+      "primary_position": 350,
+      "scalar_checks": 5,
+      "scalar_values": [
+        531,
+        418,
+        217,
+        479,
+        640
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3335,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f8223f1770674b86c29daabe7316258677b6f907e10ad09a0cc56349bdf64ec9",
+      "primary_position": 351,
+      "scalar_checks": 5,
+      "scalar_values": [
+        839,
+        179,
+        2,
+        320,
+        203
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3488,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "16e6b35dcb069f2d0f980a57e6970a5dc79873cc4ac62933128f5515d1bf4823",
+      "primary_position": 352,
+      "scalar_checks": 5,
+      "scalar_values": [
+        79,
+        528,
+        287,
+        690,
+        770
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3740,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "59a9219a6f0e0d3e1aff0752ed5a5fb046ed238b701b8ba2c5a503d829fbda6e",
+      "primary_position": 353,
+      "scalar_checks": 5,
+      "scalar_values": [
+        180,
+        596,
+        788,
+        192,
+        951
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 12,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "de68fdde623196e21c36ace4045cba9bee74edaf84d4b89b6f70f6bf4d3ecec3",
+      "primary_position": 373,
+      "scalar_checks": 5,
+      "scalar_values": [
+        997,
+        11,
+        153,
+        83,
+        681
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1434,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8b68c8cf89d5ae42dfb6952ddd9416de740acc53f2e0edbc2423bf4a709a3015",
+      "primary_position": 374,
+      "scalar_checks": 5,
+      "scalar_values": [
+        954,
+        531,
+        240,
+        352,
+        751
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2280,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "17f67c446a62f066f092c1f67a5a4d0833e0826517dac50755cb2549f52815bd",
+      "primary_position": 375,
+      "scalar_checks": 5,
+      "scalar_values": [
+        398,
+        336,
+        476,
+        611,
+        309
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2520,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "95e50b3ba9aeb8e3ad6c950f3c8f9ba1cc96bf4f35a9134352f7ff701c987bf0",
+      "primary_position": 376,
+      "scalar_checks": 5,
+      "scalar_values": [
+        667,
+        926,
+        515,
+        397,
+        904
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2820,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9a823ce1149287ca3d005fe59838fa9c339783886bf501353ccebb326a921f11",
+      "primary_position": 377,
+      "scalar_checks": 5,
+      "scalar_values": [
+        383,
+        408,
+        251,
+        896,
+        498
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3489,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "270c131718c7460b9a59241c4ebf17dad4634c632c0d770e286b816801169fc2",
+      "primary_position": 380,
+      "scalar_checks": 5,
+      "scalar_values": [
+        153,
+        858,
+        321,
+        737,
+        999
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3741,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0ea260724998070f0171481aa0bc9af68656ef3bd84651ae9849fa1626884c32",
+      "primary_position": 381,
+      "scalar_checks": 5,
+      "scalar_values": [
+        301,
+        948,
+        67,
+        973,
+        988
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 13,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "bad638342fc4bcac5465a62b85d258a6eb2f678f05551f6a95ba7aef4973f773",
+      "primary_position": 401,
+      "scalar_checks": 5,
+      "scalar_values": [
+        301,
+        674,
+        936,
+        68,
+        472
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1435,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7d3b3feea020d9c64a0c8953b82bb8bdfa4a9bf606baefc8903a9941f2a58b73",
+      "primary_position": 402,
+      "scalar_checks": 5,
+      "scalar_values": [
+        989,
+        284,
+        861,
+        848,
+        675
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2281,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "319f54468ee785a72786a8dd31d5b28248bb594daf38f080d1999a1c84805807",
+      "primary_position": 403,
+      "scalar_checks": 5,
+      "scalar_values": [
+        820,
+        371,
+        905,
+        438,
+        131
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2521,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b2f6db98f589f1544e4ffc5e738260e1c274d6a407993ef2dc86851e883038e6",
+      "primary_position": 404,
+      "scalar_checks": 5,
+      "scalar_values": [
+        530,
+        300,
+        516,
+        618,
+        955
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2821,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "4bca9cecfe967b1a078dcc8e9863f140ed55b32806ce86a588933caf1f18ab3f",
+      "primary_position": 405,
+      "scalar_checks": 5,
+      "scalar_values": [
+        721,
+        107,
+        798,
+        672,
+        550
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3121,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8343b61a9568d0821721c2a33e076dfc7ed0c0ee4795ec9d72387de4adccbe19",
+      "primary_position": 406,
+      "scalar_checks": 5,
+      "scalar_values": [
+        656,
+        908,
+        894,
+        741,
+        460
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3337,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "4d2aec70ce41d334d2096684c4148e7efc6dbc7f8ebb813f9d2725fb65707e2e",
+      "primary_position": 407,
+      "scalar_checks": 5,
+      "scalar_values": [
+        657,
+        107,
+        719,
+        271,
+        490
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3490,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "184ef00e8ab4067ebd25d942dfadd770615e94e0306cc6232afec84139ad6793",
+      "primary_position": 408,
+      "scalar_checks": 5,
+      "scalar_values": [
+        545,
+        295,
+        9,
+        291,
+        27
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3742,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b5cd6ce1ce24d7a92681dbe9cc975b88c5c2d65aeaff554f8dad936abc4b7d5f",
+      "primary_position": 409,
+      "scalar_checks": 5,
+      "scalar_values": [
+        372,
+        5,
+        995,
+        944,
+        131
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 14,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f1fc88bbad16890f7a606b60b97b36255f8c59c0a588c3ae0d7f637346475c8b",
+      "primary_position": 429,
+      "scalar_checks": 5,
+      "scalar_values": [
+        264,
+        791,
+        839,
+        132,
+        543
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1436,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "56eac7797d2038915ba474fab76e827e77e9af9241ee3669ccccb26bd9e4e10b",
+      "primary_position": 430,
+      "scalar_checks": 5,
+      "scalar_values": [
+        922,
+        255,
+        43,
+        21,
+        599
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2282,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "40cc6659cdefaf589dc43e0e54c4a4e119c1295500bcad118013a6224d5c59fd",
+      "primary_position": 431,
+      "scalar_checks": 5,
+      "scalar_values": [
+        152,
+        182,
+        84,
+        562,
+        7
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2522,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6586f778a36e7d60ad95e498c93eb74a2e556b8e03101601dc570e447697e4c8",
+      "primary_position": 432,
+      "scalar_checks": 5,
+      "scalar_values": [
+        468,
+        680,
+        598,
+        321,
+        389
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2822,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e609e7c1b5c63baf0f7aca3ec446f7a2735d6b9b4c91647804e3904b87da53cb",
+      "primary_position": 433,
+      "scalar_checks": 5,
+      "scalar_values": [
+        337,
+        358,
+        191,
+        639,
+        62
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3122,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9ef9c13b552d8971d321ca484c713d8e1fd647716262ed2d6c89fdfc559b7309",
+      "primary_position": 434,
+      "scalar_checks": 5,
+      "scalar_values": [
+        543,
+        79,
+        608,
+        320,
+        290
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3338,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f65f57b0242c09b983ae78aabdaa43d84c4ac970372cfd846ce1f9dbbf885c78",
+      "primary_position": 435,
+      "scalar_checks": 5,
+      "scalar_values": [
+        53,
+        755,
+        54,
+        700,
+        230
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3491,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9afdd09fba13484306c115efd76ac45bffda7f165b0346f580934ed629387731",
+      "primary_position": 436,
+      "scalar_checks": 5,
+      "scalar_values": [
+        787,
+        350,
+        777,
+        512,
+        255
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3743,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b6887632eb373328802cb26b5f6b598051caa93a88a0b689dea0d55c2b2cd87f",
+      "primary_position": 437,
+      "scalar_checks": 5,
+      "scalar_values": [
+        115,
+        113,
+        753,
+        112,
+        596
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 4421,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "36881ba596d2fac1429cb5ae1963b95b669b0d7a7d8c6d652229eef67801579b",
+      "primary_position": 444,
+      "scalar_checks": 5,
+      "scalar_values": [
+        797,
+        213,
+        358,
+        630,
+        583
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 15,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "84e5c3eda65018d18abc9be4f2699407b6387ac480ed16143ecbb0017a2b77dc",
+      "primary_position": 457,
+      "scalar_checks": 5,
+      "scalar_values": [
+        57,
+        564,
+        501,
+        86,
+        56
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1437,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d6c3758445a20e88dccbf06a68797823fd8001e59cf93a107e525b2f19d029f1",
+      "primary_position": 458,
+      "scalar_checks": 5,
+      "scalar_values": [
+        911,
+        936,
+        328,
+        510,
+        185
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2283,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e5625660d5b40b61c68920fed06fdc6da21fdd27fc22cd3cd0490ae8634c3269",
+      "primary_position": 459,
+      "scalar_checks": 5,
+      "scalar_values": [
+        159,
+        107,
+        539,
+        87,
+        268
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2523,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c5aa84244abfb22f1c1aab3fd828bcca93ad9324f808845dc69c62ac26f96daf",
+      "primary_position": 460,
+      "scalar_checks": 5,
+      "scalar_values": [
+        675,
+        973,
+        210,
+        716,
+        747
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2823,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "40fec596233a850b58adbe50f697519af11410d9ba02f5f74f48613403f5021e",
+      "primary_position": 461,
+      "scalar_checks": 5,
+      "scalar_values": [
+        951,
+        539,
+        228,
+        719,
+        180
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3123,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "4a10370edfb84c533df50fa3b90466067a46fec118a554775ec939e87e31cb67",
+      "primary_position": 462,
+      "scalar_checks": 5,
+      "scalar_values": [
+        829,
+        954,
+        1003,
+        24,
+        446
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 3492,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6326132d2cc3b41ad2b1b96165c6734a0f85095b9b0a1d2a1c086d1ece9c1755",
+      "primary_position": 464,
+      "scalar_checks": 5,
+      "scalar_values": [
+        283,
+        132,
+        467,
+        945,
+        625
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 16,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "56dfe2cdd644b87c5181a846ce19e91e31b7784703a24f1cb800b9353b93246f",
+      "primary_position": 484,
+      "scalar_checks": 5,
+      "scalar_values": [
+        616,
+        289,
+        649,
+        209,
+        348
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1438,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "235e848cf5937ced51fd0234f79f5c426226794711c80d0986e249358c3e7489",
+      "primary_position": 485,
+      "scalar_checks": 5,
+      "scalar_values": [
+        547,
+        104,
+        494,
+        267,
+        796
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2284,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e22a447cd5bc4086a05f33b667e2c6b454ed2fc9a8321e14b002cb9456eb44f2",
+      "primary_position": 486,
+      "scalar_checks": 5,
+      "scalar_values": [
+        900,
+        581,
+        485,
+        204,
+        962
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2524,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c35ed8943b3f4f080f7c298d2c7d7d986a088ce5d89b4246ef768653dddc6cbd",
+      "primary_position": 487,
+      "scalar_checks": 5,
+      "scalar_values": [
+        957,
+        503,
+        570,
+        77,
+        710
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2824,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ed4c498659fab8f00eef95fcfa4fc5da318e55c67414e26b09235d76bee9c33a",
+      "primary_position": 488,
+      "scalar_checks": 5,
+      "scalar_values": [
+        158,
+        874,
+        869,
+        48,
+        604
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 17,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "07f3719de0949fc258f3344c0bf466b23ed9f93d3b4974ee398a3bd3a832b8a8",
+      "primary_position": 511,
+      "scalar_checks": 5,
+      "scalar_values": [
+        81,
+        372,
+        216,
+        944,
+        699
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1439,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3f1f61b2e84450222122c8b15d7d0a315965260e686d5c279d3ce1fca0c3a3de",
+      "primary_position": 512,
+      "scalar_checks": 5,
+      "scalar_values": [
+        500,
+        940,
+        630,
+        117,
+        386
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2285,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "47d505f379c89006344c9f0ccd11e6798b1259c329b79955027cb680776fadb7",
+      "primary_position": 513,
+      "scalar_checks": 5,
+      "scalar_values": [
+        48,
+        296,
+        892,
+        795,
+        401
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2525,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "bf262c72f208ae4fb908f2ca6fbb0870309c3e324ff640579d571cb7e60783f9",
+      "primary_position": 514,
+      "scalar_checks": 5,
+      "scalar_values": [
+        538,
+        877,
+        270,
+        234,
+        820
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2825,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6139baf434ceb72b72e51ea88d15fb83f989f494fa80fe36861b8737473ca919",
+      "primary_position": 515,
+      "scalar_checks": 5,
+      "scalar_values": [
+        820,
+        133,
+        367,
+        777,
+        948
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 18,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9b7b89502196b6c1a16ad548923ecb4cd7fdf90d1fff59530d3467c161c0a48c",
+      "primary_position": 538,
+      "scalar_checks": 5,
+      "scalar_values": [
+        827,
+        976,
+        482,
+        422,
+        360
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1440,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6f63d50375ce958a5d06c5d69c9fa01def843a66ebfcb4346ee4d77b325e272d",
+      "primary_position": 539,
+      "scalar_checks": 5,
+      "scalar_values": [
+        509,
+        696,
+        462,
+        650,
+        111
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2286,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "65315d57bf2a650bbfaa58b1d2168513a9a7e19935009f6110d491b0caf22b18",
+      "primary_position": 540,
+      "scalar_checks": 5,
+      "scalar_values": [
+        725,
+        124,
+        286,
+        778,
+        187
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2526,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "5843b08f4c2e6b6503f1641a28f8ac55ce8f78b0948bbd78e6b7e1f471c894d6",
+      "primary_position": 541,
+      "scalar_checks": 5,
+      "scalar_values": [
+        331,
+        750,
+        87,
+        642,
+        379
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2826,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "de7fc3a6a3a939a53914ca2ba7db6b0ba6959013a50e2c35e4dc572b01daa4d1",
+      "primary_position": 542,
+      "scalar_checks": 5,
+      "scalar_values": [
+        635,
+        167,
+        63,
+        927,
+        302
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 19,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "86fe35dd6895db504c9706ebab437d2348c15b223599e161c74b5d1a36a8c7bc",
+      "primary_position": 564,
+      "scalar_checks": 5,
+      "scalar_values": [
+        722,
+        870,
+        653,
+        680,
+        494
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1441,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "bf256a10fe1183da86bbb848e402168a1b71f7c874306cfb772e1d8f070c3f78",
+      "primary_position": 565,
+      "scalar_checks": 5,
+      "scalar_values": [
+        806,
+        29,
+        875,
+        934,
+        27
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2287,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "843f57b3221da609622b1f8f9feac45268f07d635aab6e1f110872718522ad3b",
+      "primary_position": 566,
+      "scalar_checks": 5,
+      "scalar_values": [
+        549,
+        324,
+        142,
+        718,
+        374
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2527,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "82d1e34428794447b57560d1f79ad71c25122dc155b7c03c734f542d77c74a17",
+      "primary_position": 567,
+      "scalar_checks": 5,
+      "scalar_values": [
+        571,
+        169,
+        781,
+        88,
+        244
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2827,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "522d89ec6e1ba9d03a87ba277dfc07bb2aed2b06df34b25e19f1ce47b8da3199",
+      "primary_position": 568,
+      "scalar_checks": 5,
+      "scalar_values": [
+        411,
+        965,
+        194,
+        604,
+        188
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 20,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8830836b3285f3a4ee08eb62035ff76a052c209dd850add0f9bdc29c39caae37",
+      "primary_position": 590,
+      "scalar_checks": 5,
+      "scalar_values": [
+        454,
+        31,
+        788,
+        152,
+        352
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1442,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "30334f9e88a728ae105fc5965090c9faee22b4111488361e483515b6e6c839d6",
+      "primary_position": 591,
+      "scalar_checks": 5,
+      "scalar_values": [
+        629,
+        914,
+        748,
+        164,
+        906
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2288,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "07f3b495d829126afc23ba3be06495f0d7abda895cb6099bc5f419243b446d40",
+      "primary_position": 592,
+      "scalar_checks": 5,
+      "scalar_values": [
+        127,
+        172,
+        721,
+        527,
+        17
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2528,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e0adf6f9cb519daa8f81d1ae70e0745e00f573229c4d4415b1cc13284b4a694e",
+      "primary_position": 593,
+      "scalar_checks": 5,
+      "scalar_values": [
+        149,
+        801,
+        147,
+        584,
+        930
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2828,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "28e7e25c7ed90c1499312af91bf23446deb948adf7b0a3a3c0ca97c7eedd3715",
+      "primary_position": 594,
+      "scalar_checks": 5,
+      "scalar_values": [
+        192,
+        16,
+        790,
+        566,
+        761
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 21,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a703c7b60181baede5e176c4aee9d99fc6e7681c80ac74e41b5fdd0b52b28ae9",
+      "primary_position": 616,
+      "scalar_checks": 5,
+      "scalar_values": [
+        510,
+        944,
+        190,
+        243,
+        919
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1443,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "2198d503c2c01813e9c376262ea5b1a70bbe4d997e13cd19e0fcc7d85dfe80f2",
+      "primary_position": 617,
+      "scalar_checks": 5,
+      "scalar_values": [
+        837,
+        442,
+        111,
+        192,
+        17
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2289,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "28a0586ac1bc38baf661cd893dbaa03b8136158dfa516b22f5f745f78a068c97",
+      "primary_position": 618,
+      "scalar_checks": 5,
+      "scalar_values": [
+        869,
+        658,
+        403,
+        580,
+        7
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2529,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b41ab9ba06176b6327bdbb617eb1629162279180995aa1e9227d56130d00db48",
+      "primary_position": 619,
+      "scalar_checks": 5,
+      "scalar_values": [
+        805,
+        228,
+        74,
+        386,
+        604
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2829,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "19dd13016f77f727d423cbc9704ae126f6afb42244ead3ad5937ed545f6dc60a",
+      "primary_position": 620,
+      "scalar_checks": 5,
+      "scalar_values": [
+        698,
+        526,
+        975,
+        511,
+        935
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 22,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b82b09b1451caf3a3eb2dd709f992a1531a6cc1d0caef8274e61872ca42d26c0",
+      "primary_position": 640,
+      "scalar_checks": 5,
+      "scalar_values": [
+        805,
+        44,
+        950,
+        419,
+        868
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1444,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "36e7f81786c36e0edda5065cc09849434929d70993373eed9bc6048503d1841d",
+      "primary_position": 641,
+      "scalar_checks": 5,
+      "scalar_values": [
+        196,
+        670,
+        233,
+        867,
+        825
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2290,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7ce83f168c87b7204ea62289230cddf3c21fda5e417d723f0a9fa10bdc7caf77",
+      "primary_position": 642,
+      "scalar_checks": 5,
+      "scalar_values": [
+        183,
+        901,
+        444,
+        437,
+        478
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2530,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f2297adbc6508b7e42ba10299e315a37515ef8fb5505173240a4fdc538468178",
+      "primary_position": 643,
+      "scalar_checks": 5,
+      "scalar_values": [
+        843,
+        746,
+        79,
+        274,
+        726
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2830,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a43ed69815086e1f4d16d54dd4224bf42d77f69fc59d6aa2828b2f1eb1672fa6",
+      "primary_position": 644,
+      "scalar_checks": 5,
+      "scalar_values": [
+        215,
+        927,
+        905,
+        619,
+        494
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 23,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9e238481998167523707ea5d2bfc0834d8a4785369356ed4588d4f2367ce2300",
+      "primary_position": 664,
+      "scalar_checks": 5,
+      "scalar_values": [
+        687,
+        876,
+        341,
+        333,
+        12
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1445,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "674930fbade07a6c169832e1e261009d00070b6366e9d31952a5dcaf67336c6c",
+      "primary_position": 665,
+      "scalar_checks": 5,
+      "scalar_values": [
+        10,
+        957,
+        7,
+        39,
+        37
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2291,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d8ecd8dee75111b8f78428d6d9ebb063c8ccc527bda5d09f352d5f62a0752608",
+      "primary_position": 666,
+      "scalar_checks": 5,
+      "scalar_values": [
+        601,
+        388,
+        276,
+        617,
+        846
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2531,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "baf6d8023b4e83395f4e995829147394c1544f3ea3af1eb065a4f2a8dc26ab24",
+      "primary_position": 667,
+      "scalar_checks": 5,
+      "scalar_values": [
+        660,
+        425,
+        217,
+        63,
+        703
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2831,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "56cfec450cad15cd597869131d91fc73617969f744c7880fb7ce82b891579f68",
+      "primary_position": 668,
+      "scalar_checks": 5,
+      "scalar_values": [
+        760,
+        894,
+        55,
+        250,
+        615
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 24,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ebfe0a077c827315aa1dcc187ac34fd54531fd3d029ab9a6778625290053021d",
+      "primary_position": 688,
+      "scalar_checks": 5,
+      "scalar_values": [
+        113,
+        340,
+        873,
+        671,
+        345
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1446,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b320bc1858e3c4494327e431ba2dc6a9a9a8d45e1c74e2f0616470f31f4a333d",
+      "primary_position": 689,
+      "scalar_checks": 5,
+      "scalar_values": [
+        128,
+        165,
+        137,
+        919,
+        268
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2292,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9408209dd40aefe340448fd4315bc2b4b1cb4dc181b7aabb5a4649d573500fe1",
+      "primary_position": 690,
+      "scalar_checks": 5,
+      "scalar_values": [
+        974,
+        10,
+        555,
+        143,
+        835
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2532,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "11ced59a323e29e28583a89fcb76dd23d2b1c4225349d295cd379ce2aa837dea",
+      "primary_position": 691,
+      "scalar_checks": 5,
+      "scalar_values": [
+        245,
+        729,
+        645,
+        73,
+        551
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2832,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "35bc6b4aa38e0b8302d1dceab0287d9daafeec0f6b0e252f0316a7ff9b3b4941",
+      "primary_position": 692,
+      "scalar_checks": 5,
+      "scalar_values": [
+        90,
+        689,
+        496,
+        616,
+        151
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 25,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d68e1b2cd043f65ae840a554e6b4ecf023efc0ca6f075167cd6fdfc5064d4808",
+      "primary_position": 712,
+      "scalar_checks": 5,
+      "scalar_values": [
+        514,
+        646,
+        779,
+        256,
+        952
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1447,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "088ebb1f26da6c8b4e4132511d50cffe70d6d17871efb9ea9aa11822b1b72dad",
+      "primary_position": 713,
+      "scalar_checks": 5,
+      "scalar_values": [
+        843,
+        201,
+        874,
+        801,
+        270
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2293,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "76941f1f243b3fcf3916da8ef5384aaefa472fac881940c0e406d5dc1b6eb5f5",
+      "primary_position": 714,
+      "scalar_checks": 5,
+      "scalar_values": [
+        849,
+        3,
+        725,
+        208,
+        113
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2533,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6823e6d9cab799b66f0be5c77599cd04238a7369a6556eae739cc2fd5f997e64",
+      "primary_position": 715,
+      "scalar_checks": 5,
+      "scalar_values": [
+        455,
+        496,
+        974,
+        272,
+        842
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2833,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a5fd656379eb67129d535b461589f7cf204845fb21662f84d43274b586aaad85",
+      "primary_position": 716,
+      "scalar_checks": 5,
+      "scalar_values": [
+        864,
+        26,
+        907,
+        565,
+        444
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 26,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8646614ac53dcb10cf20dda3768b8ef495a592bd7c6bba593d196231c054c778",
+      "primary_position": 736,
+      "scalar_checks": 5,
+      "scalar_values": [
+        347,
+        390,
+        312,
+        618,
+        826
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1448,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "37b05325356d4af8dda1971e2b85e31f933e0a7354036317c6e616e03164411e",
+      "primary_position": 737,
+      "scalar_checks": 5,
+      "scalar_values": [
+        317,
+        688,
+        253,
+        660,
+        603
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2294,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "aed8f444d2f59c48fcc1d6e2b3b801c51c6adce5c78a9874be6d37fdc6aad2e0",
+      "primary_position": 738,
+      "scalar_checks": 5,
+      "scalar_values": [
+        133,
+        230,
+        468,
+        437,
+        731
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2534,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d2aadfa0e6fe32aad11ce1ae4fd3f25040431f519478821d15e6e9e44dd1b96d",
+      "primary_position": 739,
+      "scalar_checks": 5,
+      "scalar_values": [
+        698,
+        199,
+        482,
+        800,
+        329
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2834,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ff7acff1eee890700fdac3e954607ded91cbf3ff9dc62b1cb6f334fcd1e64d0e",
+      "primary_position": 740,
+      "scalar_checks": 5,
+      "scalar_values": [
+        909,
+        298,
+        110,
+        1,
+        970
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 27,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "2a24adb777eae7f99f063cc546dbcd5b4a74a1cd6e0a13a37ba3e9de7083d6db",
+      "primary_position": 760,
+      "scalar_checks": 5,
+      "scalar_values": [
+        642,
+        757,
+        887,
+        716,
+        557
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1449,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e8aefa79909988fd5da3eb9b33ad0eef72be99837a1de8ad21ffe8a8f540842f",
+      "primary_position": 761,
+      "scalar_checks": 5,
+      "scalar_values": [
+        403,
+        457,
+        215,
+        850,
+        144
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2535,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c196d041b4ecaf22ac6a87d421927c349f6995b85e399b3a3d77a83969e6872a",
+      "primary_position": 763,
+      "scalar_checks": 5,
+      "scalar_values": [
+        927,
+        306,
+        10,
+        742,
+        967
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2835,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ee0bbda68622a7e98e039d7c51fe6a42eb6f41113eea22f0e63ad5171938526c",
+      "primary_position": 764,
+      "scalar_checks": 5,
+      "scalar_values": [
+        62,
+        621,
+        868,
+        748,
+        188
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 28,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "aafa84fcec5c45fe3c996a267b94180945a0dedeb7b44713b0ff884bb58cd895",
+      "primary_position": 783,
+      "scalar_checks": 5,
+      "scalar_values": [
+        491,
+        276,
+        719,
+        396,
+        460
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1450,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "42c67b7657b9e3eeb185e6c3109d866ba7011ef83d7e0ed8e6eca782dfc0aa9f",
+      "primary_position": 784,
+      "scalar_checks": 5,
+      "scalar_values": [
+        656,
+        684,
+        779,
+        828,
+        405
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2536,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6174c84dd794227a5e8f205bc97f651efe8759af088707fdfcaa30ce86772a75",
+      "primary_position": 786,
+      "scalar_checks": 5,
+      "scalar_values": [
+        432,
+        780,
+        40,
+        78,
+        277
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2836,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "cd9f43d0db570f3739bacaaea4df1dc5a62ad68a0be080cbee0a6804569f7c61",
+      "primary_position": 787,
+      "scalar_checks": 5,
+      "scalar_values": [
+        386,
+        298,
+        33,
+        406,
+        239
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 29,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a7a9ad3a79607eef0c96413b4e4c81927d288d12b762051e0c7a3d6a070b55c2",
+      "primary_position": 806,
+      "scalar_checks": 5,
+      "scalar_values": [
+        349,
+        140,
+        127,
+        278,
+        742
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1451,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8ddcd4e8964eae72fd2174dff6da46584fef47f8106084f9892905c801d05d7d",
+      "primary_position": 807,
+      "scalar_checks": 5,
+      "scalar_values": [
+        127,
+        84,
+        696,
+        252,
+        384
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2537,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "913ac64b1bc4d4e47f0450f47dbf1249ef6aab3c31750197239f996a06962bee",
+      "primary_position": 809,
+      "scalar_checks": 5,
+      "scalar_values": [
+        415,
+        402,
+        179,
+        330,
+        375
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2837,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c856699677c8501c089a3e5130942f62b978a5698066ff61f11195b65d8094a4",
+      "primary_position": 810,
+      "scalar_checks": 5,
+      "scalar_values": [
+        342,
+        699,
+        844,
+        916,
+        1002
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 30,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "23fbca1637472d9fd680efe380f74552955aeda07379e9bab8e2279fe4a985db",
+      "primary_position": 829,
+      "scalar_checks": 5,
+      "scalar_values": [
+        463,
+        336,
+        105,
+        391,
+        667
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1452,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "671e280d4a6ad15356f1a06ae815ed6f93d3579681bd2a3bb3fc99b35722222c",
+      "primary_position": 830,
+      "scalar_checks": 5,
+      "scalar_values": [
+        637,
+        771,
+        1000,
+        316,
+        400
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2538,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "053961397f1933d951ef47ca8542831e29d316660efa97cc5ccc33ba37069c4e",
+      "primary_position": 832,
+      "scalar_checks": 5,
+      "scalar_values": [
+        952,
+        795,
+        765,
+        764,
+        699
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2838,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8c8c1c1c1418d0aff240becd8392c82c6f07892c641432ec54da4f9f3e124276",
+      "primary_position": 833,
+      "scalar_checks": 5,
+      "scalar_values": [
+        716,
+        305,
+        838,
+        743,
+        106
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 31,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7d4d910218da59a700eff059a8cc62bef92c10f72042a0fcbcdd3f3d2eb8f362",
+      "primary_position": 851,
+      "scalar_checks": 5,
+      "scalar_values": [
+        780,
+        828,
+        756,
+        23,
+        25
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1453,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "87e3501832f20e1ae49a5917e1602fd0cb1411138b0fa618f6ffcdff027e6a39",
+      "primary_position": 852,
+      "scalar_checks": 5,
+      "scalar_values": [
+        303,
+        498,
+        966,
+        250,
+        211
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2539,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6c1d39c62bae31fc3daad1625116a93256b06e3d668edeb9844f3af331769de5",
+      "primary_position": 854,
+      "scalar_checks": 5,
+      "scalar_values": [
+        952,
+        29,
+        1006,
+        291,
+        437
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2839,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d3018152da382697b99f2f2da2006ddab55a5e28097cfb41ac0438655f649757",
+      "primary_position": 855,
+      "scalar_checks": 5,
+      "scalar_values": [
+        981,
+        558,
+        211,
+        69,
+        558
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 32,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "124a9b3145894e1f8e86a580257e223cb4ed96931540619b1b3302c669a9f391",
+      "primary_position": 873,
+      "scalar_checks": 5,
+      "scalar_values": [
+        610,
+        115,
+        487,
+        780,
+        400
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1454,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f8fa9f9733793877603bc132ed919265a26ef3d298214ff1ed98160e89421d04",
+      "primary_position": 874,
+      "scalar_checks": 5,
+      "scalar_values": [
+        53,
+        938,
+        449,
+        481,
+        593
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2540,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "dff9d8cdaeeafb9db12dae4252eac9cc1224b860145d5216b40f67372b0cd642",
+      "primary_position": 876,
+      "scalar_checks": 5,
+      "scalar_values": [
+        686,
+        814,
+        538,
+        737,
+        67
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 2840,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c59eba4d7b8bc23a5375c676078c87409bb37439a1339b91c79e6956f4d85458",
+      "primary_position": 877,
+      "scalar_checks": 5,
+      "scalar_values": [
+        129,
+        48,
+        350,
+        548,
+        879
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 33,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f5804b5107b4b01e0dfa809c5d17acc685eb0cac487b5f39e1e081d84db9846d",
+      "primary_position": 895,
+      "scalar_checks": 5,
+      "scalar_values": [
+        985,
+        841,
+        697,
+        568,
+        398
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1455,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "748830caeb65db6f1c8a798532466408ff45659cbb391b7f9bdddb656db53598",
+      "primary_position": 896,
+      "scalar_checks": 5,
+      "scalar_values": [
+        882,
+        858,
+        830,
+        327,
+        710
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 34,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0f61ac7829a8308866039820e5669e8625a74251fb14c6d808bdb5aaf18d5fbe",
+      "primary_position": 917,
+      "scalar_checks": 5,
+      "scalar_values": [
+        676,
+        687,
+        308,
+        510,
+        363
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1456,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e1592ca05eb0e472b61366d697143bded6bc88150fdff6dff2e2e93c5c41ba2c",
+      "primary_position": 918,
+      "scalar_checks": 5,
+      "scalar_values": [
+        556,
+        998,
+        502,
+        846,
+        472
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 35,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "2cc1bc7d6406347c489615d3dbe1937101d475ab1818763809bcfef9e84f9fea",
+      "primary_position": 939,
+      "scalar_checks": 5,
+      "scalar_values": [
+        818,
+        106,
+        366,
+        500,
+        945
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1457,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f1b7e0d4fa13ef75f4905e136c6929fbb64b5988c93e73c1d6f98c64f7807122",
+      "primary_position": 940,
+      "scalar_checks": 5,
+      "scalar_values": [
+        892,
+        405,
+        299,
+        688,
+        798
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 36,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "91b8c15288ae0f649cd3f5bf518932ec6264f89f65704c5906b720f45a9e1f06",
+      "primary_position": 961,
+      "scalar_checks": 5,
+      "scalar_values": [
+        623,
+        50,
+        937,
+        765,
+        245
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1458,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "de0c92b558e0bea038531d34c2e65904c38d8b0d7b45386b26fffb9e14264086",
+      "primary_position": 962,
+      "scalar_checks": 5,
+      "scalar_values": [
+        854,
+        344,
+        156,
+        59,
+        132
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 37,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f2dd5cc3a230b2fe5d27501baa9fead60b1d67b7ae885dc152af2353f8876857",
+      "primary_position": 983,
+      "scalar_checks": 5,
+      "scalar_values": [
+        81,
+        10,
+        737,
+        515,
+        951
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1459,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "37b785f86a98453d122b0910e9d70ff052d550b00b79210e56b848ef3f620595",
+      "primary_position": 984,
+      "scalar_checks": 5,
+      "scalar_values": [
+        821,
+        872,
+        444,
+        990,
+        102
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 38,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e72bc0c1e373b1a57c57ca12ca882c0b09aeb64b5123baffc0873e8f0f1dc7bb",
+      "primary_position": 1005,
+      "scalar_checks": 5,
+      "scalar_values": [
+        572,
+        665,
+        20,
+        241,
+        844
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1460,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e9b04fef0cbe1f9eb0cfe28ee666960806671fd8c1c0c434e15f0bfb96794c05",
+      "primary_position": 1006,
+      "scalar_checks": 5,
+      "scalar_values": [
+        518,
+        832,
+        581,
+        447,
+        323
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 39,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "911e208956fb086aec03921bef4b9c7861478e3846a615347144b4c5708cd8b8",
+      "primary_position": 1027,
+      "scalar_checks": 5,
+      "scalar_values": [
+        502,
+        727,
+        279,
+        249,
+        720
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1461,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "01ef44daa9ad35f572e3f6eca761eef1f291ea7cfd10d60032583eb08315da80",
+      "primary_position": 1028,
+      "scalar_checks": 5,
+      "scalar_values": [
+        347,
+        906,
+        474,
+        920,
+        671
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 40,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d8731fafdddb592e79db5f54e4f6e18f1bf28a88c8b7ea51c5d863a6d741bf6a",
+      "primary_position": 1047,
+      "scalar_checks": 5,
+      "scalar_values": [
+        710,
+        4,
+        279,
+        564,
+        495
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1462,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "89e36bff15f9530acb9eb8428dfdaf90c2a8e347f3248b7f32e955a0c55a6ccf",
+      "primary_position": 1048,
+      "scalar_checks": 5,
+      "scalar_values": [
+        30,
+        980,
+        469,
+        778,
+        101
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 41,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "83e76b60505a2c8d1f4da751297d37f28a06e1632688a437f1ab34fc58eccb8e",
+      "primary_position": 1067,
+      "scalar_checks": 5,
+      "scalar_values": [
+        512,
+        526,
+        688,
+        825,
+        88
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1463,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9fafbc166f3ba48197f09066a7c415ad02c70aa3667eac0919a3299a4d154844",
+      "primary_position": 1068,
+      "scalar_checks": 5,
+      "scalar_values": [
+        474,
+        832,
+        973,
+        998,
+        395
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 42,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c7e2ac373d26029800cc6de4ad3b471bc42bc9e9451bdbddf0e43a28e5c1ebc7",
+      "primary_position": 1087,
+      "scalar_checks": 5,
+      "scalar_values": [
+        971,
+        1007,
+        367,
+        249,
+        388
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1464,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "baf4fed78f81b6aa28a0d073d4eadbaaac10dfc7edae0dd43223038dd685dd8e",
+      "primary_position": 1088,
+      "scalar_checks": 5,
+      "scalar_values": [
+        373,
+        137,
+        249,
+        672,
+        856
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 43,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3a18598220619e51597727b718f5b360d0e9cbca2d085073e47784a897a89c96",
+      "primary_position": 1105,
+      "scalar_checks": 5,
+      "scalar_values": [
+        34,
+        848,
+        84,
+        494,
+        838
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1465,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "cf7aff6f130399bde51ed91c6a9f3920e7c9006ab63fe42334892839ad8db153",
+      "primary_position": 1106,
+      "scalar_checks": 5,
+      "scalar_values": [
+        868,
+        428,
+        963,
+        616,
+        749
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 44,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3310f0bceee7539e1a39f0126ffa633fe9f5375854f0d631501ef5ebfe74d3be",
+      "primary_position": 1123,
+      "scalar_checks": 5,
+      "scalar_values": [
+        247,
+        950,
+        482,
+        416,
+        612
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1466,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3b979ed03c3e96e28c0839144f8e9521aaa7ca1588a41a1d470bdf430b337a84",
+      "primary_position": 1124,
+      "scalar_checks": 5,
+      "scalar_values": [
+        159,
+        399,
+        859,
+        242,
+        292
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 45,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ffbd19778d97fd83806fdf327c08ee123fa91738cafe4b7afa20b0ec519ed9df",
+      "primary_position": 1141,
+      "scalar_checks": 5,
+      "scalar_values": [
+        364,
+        836,
+        281,
+        636,
+        867
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1467,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e0471ee167c394819f1f501ba79cfe39f1e9daddf2503676408c9639378daee7",
+      "primary_position": 1142,
+      "scalar_checks": 5,
+      "scalar_values": [
+        967,
+        645,
+        35,
+        919,
+        1001
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 46,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3dd362decb978555cc7b96678eb1f7c86e62d84d9f8d1c866feb8596ef0f3a60",
+      "primary_position": 1159,
+      "scalar_checks": 5,
+      "scalar_values": [
+        907,
+        616,
+        72,
+        297,
+        310
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1468,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f386a5e6c2344c56e038be0477410ed8fe2aa38e0f110e29c643523ec8842b34",
+      "primary_position": 1160,
+      "scalar_checks": 5,
+      "scalar_values": [
+        455,
+        456,
+        618,
+        573,
+        289
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 47,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0870c48c389677585716199db7d73aab4ec88dce0bfa9911571d2883337283da",
+      "primary_position": 1177,
+      "scalar_checks": 5,
+      "scalar_values": [
+        7,
+        221,
+        902,
+        615,
+        641
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1469,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "2bb9cdbeada925e6c2448cf8a5e8f3578e4478aaee03630f856f4f08fe33f8f9",
+      "primary_position": 1178,
+      "scalar_checks": 5,
+      "scalar_values": [
+        280,
+        798,
+        359,
+        422,
+        892
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 48,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c9a5b173b5c9a72c93b5b751fcd3e5ff88669972755bad9721b83686d08901be",
+      "primary_position": 1195,
+      "scalar_checks": 5,
+      "scalar_values": [
+        122,
+        696,
+        173,
+        216,
+        597
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1470,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "286e65e75e531df68bee33339e237846f9b98e235db2e096a79a53551ea6111f",
+      "primary_position": 1196,
+      "scalar_checks": 5,
+      "scalar_values": [
+        294,
+        997,
+        444,
+        451,
+        497
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 49,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "63d87f6631799921acea1f6a82c3abb9479480a1d20b2eea8fb8c69d436d4bb8",
+      "primary_position": 1213,
+      "scalar_checks": 5,
+      "scalar_values": [
+        305,
+        426,
+        825,
+        203,
+        331
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1471,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "3be1d9a9c31fb3780299a93ddd8332a61cfe9eb921d8fbbe15835d3cc1e669ec",
+      "primary_position": 1214,
+      "scalar_checks": 5,
+      "scalar_values": [
+        246,
+        998,
+        142,
+        263,
+        654
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 50,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "bba68c999bed8186959c2de6f0156616976e6251bfb0c8576886015b974ee49d",
+      "primary_position": 1231,
+      "scalar_checks": 5,
+      "scalar_values": [
+        799,
+        575,
+        448,
+        143,
+        403
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1472,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d9cb8629441b00f5be5c572c0df351e22128411fd622b3fe83d65644fb11dbb2",
+      "primary_position": 1232,
+      "scalar_checks": 5,
+      "scalar_values": [
+        974,
+        544,
+        857,
+        6,
+        358
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 51,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e9e0d2ac10a20e65f864b2766456c8030f526e222bd2213941bb9f45a3d13ed6",
+      "primary_position": 1249,
+      "scalar_checks": 5,
+      "scalar_values": [
+        291,
+        256,
+        728,
+        738,
+        12
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1473,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6a61963d73ffca554fa0baf9e3c7186a0500981d91a028324ea2fd29ac4072b7",
+      "primary_position": 1250,
+      "scalar_checks": 5,
+      "scalar_values": [
+        101,
+        395,
+        148,
+        542,
+        183
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 52,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "183114db530792fa0e74a457b6b99314432d0baed1bccd696304264a63552b93",
+      "primary_position": 1267,
+      "scalar_checks": 5,
+      "scalar_values": [
+        311,
+        481,
+        353,
+        70,
+        988
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1474,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "472bb8528a419d06812f0941de8d2e9dcc502ac706d9ee50f2e2ec104ea6e2a8",
+      "primary_position": 1268,
+      "scalar_checks": 5,
+      "scalar_values": [
+        450,
+        810,
+        60,
+        197,
+        816
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 53,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a6e15a4ecf707e57c4a208a5ada5225238002167fea6afb9fb8ceb5d75d0a375",
+      "primary_position": 1285,
+      "scalar_checks": 5,
+      "scalar_values": [
+        912,
+        990,
+        439,
+        692,
+        602
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1475,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f06dfecdd39125771b583979a9997dd37b5fa5cd1b71d61ec4ca222dde1286ee",
+      "primary_position": 1286,
+      "scalar_checks": 5,
+      "scalar_values": [
+        157,
+        76,
+        592,
+        761,
+        375
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 54,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e86aed610c04dc33046330f67f20fd28a748997ef46603053583fd8adeeac89d",
+      "primary_position": 1303,
+      "scalar_checks": 5,
+      "scalar_values": [
+        952,
+        795,
+        291,
+        861,
+        778
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1476,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6b3638daaa8e0b9fe52f1245995f2ddb49ff673beeb2c17534a5ad4af77f770a",
+      "primary_position": 1304,
+      "scalar_checks": 5,
+      "scalar_values": [
+        135,
+        637,
+        665,
+        894,
+        48
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 55,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "4c7ec7f6f02e570056a75159c30f0bbb0411b57d28655a1116db8d088928cc75",
+      "primary_position": 1317,
+      "scalar_checks": 5,
+      "scalar_values": [
+        802,
+        262,
+        492,
+        438,
+        644
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1477,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b43c3b2885b0509268fb8b4694c2912a9c175e1ecf63c3900b529c8dbaeadae6",
+      "primary_position": 1318,
+      "scalar_checks": 5,
+      "scalar_values": [
+        322,
+        974,
+        782,
+        788,
+        928
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 56,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "cf32b1d92bc6a2ee909ce1d793773133455c7ab2ec0a9fe0c3f1c8ac8b7cf38f",
+      "primary_position": 1331,
+      "scalar_checks": 5,
+      "scalar_values": [
+        236,
+        759,
+        979,
+        376,
+        467
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1478,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7d6bcac6ad1b8db1caf993823b26f7b692e9cf0817bc9e9631f624949dc5fc3d",
+      "primary_position": 1332,
+      "scalar_checks": 5,
+      "scalar_values": [
+        613,
+        564,
+        194,
+        229,
+        18
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 57,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f44d3d965327bd58f8bbca457e9e31ecb38087c82c72d3734c9823cdefa97ecd",
+      "primary_position": 1345,
+      "scalar_checks": 5,
+      "scalar_values": [
+        901,
+        138,
+        964,
+        317,
+        173
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1479,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b58877c5fa4a6807f0855e30bee0e63bdde851c1a97b89544af4c0ca6209a47c",
+      "primary_position": 1346,
+      "scalar_checks": 5,
+      "scalar_values": [
+        832,
+        909,
+        57,
+        344,
+        791
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 58,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6e8ba86d66220433d1d0f7aa4c10d93c6f03819604dc7fc81b47ac3e6b42e8c7",
+      "primary_position": 1359,
+      "scalar_checks": 5,
+      "scalar_values": [
+        643,
+        971,
+        514,
+        762,
+        780
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1480,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "5198b53a4392eb908d84eeb6715acfd24f77153022a38719c12a67af1d392292",
+      "primary_position": 1360,
+      "scalar_checks": 5,
+      "scalar_values": [
+        896,
+        545,
+        561,
+        391,
+        712
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 59,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b280177250e10f653e2c0736d82a7db9a4854104a77960e39f297f76129525ec",
+      "primary_position": 1373,
+      "scalar_checks": 5,
+      "scalar_values": [
+        929,
+        628,
+        268,
+        202,
+        836
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1481,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7bb8eae846b8f6e2f95ab1f0ffc46c6262bdff481f1d0e9fe7a2da02ce2e91c8",
+      "primary_position": 1374,
+      "scalar_checks": 5,
+      "scalar_values": [
+        344,
+        920,
+        476,
+        688,
+        225
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 60,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "40c18cc348ae72523f2c34ecec4882da84f8bea2a69192a8b541ae40236e956b",
+      "primary_position": 1387,
+      "scalar_checks": 5,
+      "scalar_values": [
+        568,
+        58,
+        525,
+        442,
+        59
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1482,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "4963dacee9ea8cc9236161be22f5852171710cb90b2802622d8e83078072f898",
+      "primary_position": 1388,
+      "scalar_checks": 5,
+      "scalar_values": [
+        131,
+        670,
+        479,
+        779,
+        593
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 61,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0da9e49a3aaeadac9a65665b7ef65a963149bf4d134d30387cc46c6c3948cc5e",
+      "primary_position": 1401,
+      "scalar_checks": 5,
+      "scalar_values": [
+        563,
+        179,
+        590,
+        885,
+        665
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1483,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "5201c5d690e967f91852a0c9cab9c24c924e645996dba059cfd749feeb40cd3b",
+      "primary_position": 1402,
+      "scalar_checks": 5,
+      "scalar_values": [
+        468,
+        742,
+        76,
+        774,
+        50
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 62,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "928c690944b5a541e542de0a232f0754eaed7d95ded96ba8f2dac23f086cdc4f",
+      "primary_position": 1415,
+      "scalar_checks": 5,
+      "scalar_values": [
+        525,
+        608,
+        216,
+        469,
+        909
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1484,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e2edc9ca4c7e163dc1af2996da8e703ba73711c9eeeed94bf5fdc2a3364fde26",
+      "primary_position": 1416,
+      "scalar_checks": 5,
+      "scalar_values": [
+        663,
+        895,
+        899,
+        393,
+        6
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 63,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e89ed24853c4784bf738f62cadd14a551573e5ac5f2b045f5af185d3a094aec9",
+      "primary_position": 1429,
+      "scalar_checks": 5,
+      "scalar_values": [
+        181,
+        244,
+        828,
+        102,
+        21
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1485,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e6126fd829e19d13839e15ddc8fbd1cd4c91b7b8632227aa4e16d1bf05c4f060",
+      "primary_position": 1430,
+      "scalar_checks": 5,
+      "scalar_values": [
+        890,
+        879,
+        791,
+        925,
+        575
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 64,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6c682f0c8b0bd7dd35744990ce8a7ae93c223d310734145b05bdf2b002f170b6",
+      "primary_position": 1443,
+      "scalar_checks": 5,
+      "scalar_values": [
+        604,
+        847,
+        507,
+        867,
+        126
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1486,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "f18219b3a6ba4b1ee9b25cac854037030ad08975b9496e46ff0cf6240418f917",
+      "primary_position": 1444,
+      "scalar_checks": 5,
+      "scalar_values": [
+        92,
+        352,
+        204,
+        911,
+        261
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 65,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "54abe10f3fc97a2e370623226eef56e791f522cde1bb4ddfe9a1ca7e4029e35e",
+      "primary_position": 1457,
+      "scalar_checks": 5,
+      "scalar_values": [
+        16,
+        270,
+        188,
+        394,
+        843
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1487,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1391dc2ef17a42f637ee54937aaa3922b9f0289a159ea4d64db9aaade1ced92a",
+      "primary_position": 1458,
+      "scalar_checks": 5,
+      "scalar_values": [
+        732,
+        365,
+        669,
+        780,
+        936
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 66,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d31fac31fcef3e80a108b3d1c4f3bbbe772d362bc792c154610a1fef6e99af75",
+      "primary_position": 1471,
+      "scalar_checks": 5,
+      "scalar_values": [
+        60,
+        720,
+        952,
+        420,
+        86
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1488,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "dd461d4582da319864fae51027f5e6f5b05012ef2bc1c8cd068849089cc91a8f",
+      "primary_position": 1472,
+      "scalar_checks": 5,
+      "scalar_values": [
+        512,
+        432,
+        349,
+        107,
+        284
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 67,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e0f52bd95dc9c0d70baf7c3acbd537cd9db9aef1a7062bde17717d9af08658e3",
+      "primary_position": 1485,
+      "scalar_checks": 5,
+      "scalar_values": [
+        662,
+        234,
+        243,
+        1000,
+        163
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1489,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "546f5def5f518c2350cb5cb2cd5e9db3a3c63522962a98a2723f5910879bcec2",
+      "primary_position": 1486,
+      "scalar_checks": 5,
+      "scalar_values": [
+        100,
+        706,
+        196,
+        566,
+        888
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 68,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "21f4f0819227585b750cbad8ef54bca48eb3d17b9167aea7b7172738b80fc5e7",
+      "primary_position": 1499,
+      "scalar_checks": 5,
+      "scalar_values": [
+        401,
+        319,
+        114,
+        520,
+        534
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1490,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c811c67047ade1e05e4f4cfb0e85bb21eaed8c5875ee7311f4a8fc5e0036b135",
+      "primary_position": 1500,
+      "scalar_checks": 5,
+      "scalar_values": [
+        267,
+        890,
+        436,
+        181,
+        994
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 69,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e83a0e159946426462bbb8f75b85d13a32c8cdee5dd9319c13dc928fa4fd5d73",
+      "primary_position": 1513,
+      "scalar_checks": 5,
+      "scalar_values": [
+        33,
+        368,
+        961,
+        437,
+        132
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1491,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d3fb2ced113b318a4bd9790fda1db9784cb9b5148a438d5d46c7afaeec870faa",
+      "primary_position": 1514,
+      "scalar_checks": 5,
+      "scalar_values": [
+        167,
+        922,
+        982,
+        497,
+        905
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 70,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e200a08bb877203a16a326f12aa27aae288a5998816486a920bedf0e4ff65c0f",
+      "primary_position": 1527,
+      "scalar_checks": 5,
+      "scalar_values": [
+        527,
+        705,
+        715,
+        667,
+        416
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1492,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "50cfde4d5be7d11c57e6376828019b551698b42568a0c4ffa78e31c49ff66199",
+      "primary_position": 1528,
+      "scalar_checks": 5,
+      "scalar_values": [
+        968,
+        448,
+        921,
+        272,
+        494
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 71,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b34b72eabdd570fc815ee6532b72c179fcf23eea9b3de9bc6a68bc8d77bd7bb6",
+      "primary_position": 1541,
+      "scalar_checks": 5,
+      "scalar_values": [
+        130,
+        116,
+        405,
+        637,
+        159
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 72,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8bfbcbdfd3844039610281a9fd0f622c2a5524df81154621b98aec692d41e888",
+      "primary_position": 1555,
+      "scalar_checks": 5,
+      "scalar_values": [
+        256,
+        495,
+        16,
+        163,
+        898
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1494,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "510d62ac3f379f919ade4c4ca9d03fcc0acb42ea3826650c80a245a009b055d1",
+      "primary_position": 1556,
+      "scalar_checks": 5,
+      "scalar_values": [
+        819,
+        916,
+        117,
+        761,
+        248
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 73,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1225fde1ce29865fff91caa8bdde0aada6fa41d7324e21bc4372597d40343d58",
+      "primary_position": 1569,
+      "scalar_checks": 5,
+      "scalar_values": [
+        584,
+        491,
+        25,
+        664,
+        882
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1495,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e9501c22966e6f22cfaacac72b66bccb25640248058e66bca319f9e599d040ae",
+      "primary_position": 1570,
+      "scalar_checks": 5,
+      "scalar_values": [
+        621,
+        656,
+        538,
+        709,
+        240
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 74,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "ed6f4aadc8a060d095ff1bc606f37eec3ba9feaeaa2e1d01e96e750710f2443c",
+      "primary_position": 1583,
+      "scalar_checks": 5,
+      "scalar_values": [
+        420,
+        591,
+        175,
+        169,
+        303
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1496,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1b8329b690a7cd13903ebbb20386e20b4a3d76b1ad614dfca6a4ef8a18ee8b45",
+      "primary_position": 1584,
+      "scalar_checks": 5,
+      "scalar_values": [
+        877,
+        430,
+        9,
+        2,
+        381
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 75,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8022d499d3bd3b80ad96e9f9033faf1419385b84222b425e7d682e5366295903",
+      "primary_position": 1597,
+      "scalar_checks": 5,
+      "scalar_values": [
+        99,
+        892,
+        583,
+        862,
+        754
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1497,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9f191be58f1818ee74256b5d45d333707d27415568d398c0f0044644db146e97",
+      "primary_position": 1598,
+      "scalar_checks": 5,
+      "scalar_values": [
+        939,
+        937,
+        330,
+        363,
+        713
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 76,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "0b72f3ea0a900c14696e9ea8c0ac8030302b49fb56909b385429d395eb1b4e26",
+      "primary_position": 1611,
+      "scalar_checks": 5,
+      "scalar_values": [
+        775,
+        426,
+        471,
+        905,
+        271
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1498,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "566be792d0316bbdc2e706a761ca5e122e4cc8ebbb590aebc5c360cdf0c930a9",
+      "primary_position": 1612,
+      "scalar_checks": 5,
+      "scalar_values": [
+        757,
+        838,
+        851,
+        430,
+        851
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 77,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9b91f5d8acf73356727e4b15937e54b6d3ad91722a450d55df9e42fd84d2777f",
+      "primary_position": 1625,
+      "scalar_checks": 5,
+      "scalar_values": [
+        337,
+        855,
+        123,
+        884,
+        844
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1499,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "4f538e8cc4a13ebee31001b74e4c8ccb9fa73a2fa7de9b92fc8112e1cf8cbf5e",
+      "primary_position": 1626,
+      "scalar_checks": 5,
+      "scalar_values": [
+        399,
+        200,
+        57,
+        946,
+        235
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 78,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "6a34f2372fbc4df55472f756118c9c100214288b09d606152563cfd33044b90e",
+      "primary_position": 1639,
+      "scalar_checks": 5,
+      "scalar_values": [
+        933,
+        736,
+        540,
+        677,
+        648
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1500,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1eea38333bb96cabc671bfb1a5f79783e3186df678670d66c3c51ea6801f13e8",
+      "primary_position": 1640,
+      "scalar_checks": 5,
+      "scalar_values": [
+        811,
+        757,
+        174,
+        878,
+        420
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 79,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "1d5429c2fbc8c7ab1a5657dff6af2b5c6ccb9c37dbaee461ffa21889e2ab555f",
+      "primary_position": 1653,
+      "scalar_checks": 5,
+      "scalar_values": [
+        889,
+        768,
+        671,
+        706,
+        833
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1501,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "8911ffa04b4f74b6546a824872fcbe8d60f8ab89c36e8d1c107a29c74168a177",
+      "primary_position": 1654,
+      "scalar_checks": 5,
+      "scalar_values": [
+        719,
+        474,
+        561,
+        773,
+        644
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 80,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "a40a569dae05f4821321c80b885407ea924adb9801480fec3acd88cf144ef029",
+      "primary_position": 1667,
+      "scalar_checks": 5,
+      "scalar_values": [
+        472,
+        160,
+        643,
+        839,
+        811
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1502,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "208d5b08e3719f73e9028b438a4a2844bff32491124c8b1676edb8ef445c1dfb",
+      "primary_position": 1668,
+      "scalar_checks": 5,
+      "scalar_values": [
+        820,
+        3,
+        403,
+        588,
+        68
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 81,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9d9ac3d5529c71397a8085a197dc3db9b564acb43907a0ee4e6e09fdfd3f925c",
+      "primary_position": 1681,
+      "scalar_checks": 5,
+      "scalar_values": [
+        145,
+        615,
+        31,
+        728,
+        685
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1503,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "81779a8242054133b20ce492e33946520266ac94903ff28ffdd8bf5a18ce99f2",
+      "primary_position": 1682,
+      "scalar_checks": 5,
+      "scalar_values": [
+        493,
+        508,
+        162,
+        556,
+        886
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 82,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "80c651fcd462f1f57d6d9455a1401044c6cd7dca186a0e5894573dd35c7a3f9f",
+      "primary_position": 1694,
+      "scalar_checks": 5,
+      "scalar_values": [
+        916,
+        64,
+        949,
+        723,
+        551
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1504,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "9e013c30693a7a7711e20fab1b7e2491a2ad30ed7984b7c13c9a466446ae142a",
+      "primary_position": 1695,
+      "scalar_checks": 5,
+      "scalar_values": [
+        32,
+        555,
+        874,
+        871,
+        365
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 83,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "abf37a6bc92165020aac4e8fb2b1c44e8f5251425f344a243108c3c6559a6232",
+      "primary_position": 1707,
+      "scalar_checks": 5,
+      "scalar_values": [
+        496,
+        693,
+        958,
+        810,
+        376
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1505,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "7f6c6d4f6c3d2fc5a6cc6e2c93b0b1b75594b99fb40f3a457b9c3ecaf242e461",
+      "primary_position": 1708,
+      "scalar_checks": 5,
+      "scalar_values": [
+        313,
+        511,
+        122,
+        129,
+        272
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 84,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "efb861151f8f51a3eb3e913375fb8dba91025103c0b60229ecf30c56b485d959",
+      "primary_position": 1720,
+      "scalar_checks": 5,
+      "scalar_values": [
+        405,
+        192,
+        603,
+        177,
+        931
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1506,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "b6c3836696ed8fe48fd239dcba75d49bc736dd1ad1b62f9e4ff15abc81480499",
+      "primary_position": 1721,
+      "scalar_checks": 5,
+      "scalar_values": [
+        495,
+        199,
+        15,
+        260,
+        62
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 85,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "e786bd92884bd0734e57136c9eda0c72bc54c0181ccb43bb8d065fbe567f4a88",
+      "primary_position": 1733,
+      "scalar_checks": 5,
+      "scalar_values": [
+        94,
+        282,
+        237,
+        471,
+        928
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1507,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "d4447d1921d150cb0ed229b6a406c95544cf49314c12120d5adb82fbcafbff89",
+      "primary_position": 1734,
+      "scalar_checks": 5,
+      "scalar_values": [
+        598,
+        853,
+        803,
+        814,
+        74
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 86,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "c3a286d5d05afdca5d58f9ddf6602142a6624c9ea0d48b62f61f71040ad2a1aa",
+      "primary_position": 1746,
+      "scalar_checks": 5,
+      "scalar_values": [
+        210,
+        111,
+        731,
+        16,
+        538
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1508,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "bb884226564c57983c2d3afdad7a6ceb1e1d34ab2f775ef2e7f7f0837ddbb911",
+      "primary_position": 1747,
+      "scalar_checks": 5,
+      "scalar_values": [
+        208,
+        972,
+        466,
+        867,
+        714
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 87,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "05cca9ffd85831c1a2acf1d5bf46363db1c000459ecebf52f495b9dab93a67a1",
+      "primary_position": 1759,
+      "scalar_checks": 5,
+      "scalar_values": [
+        389,
+        879,
+        535,
+        594,
+        940
+      ]
+    },
+    {
+      "all_coordinates_equal": true,
+      "candidate_id": 1509,
+      "complete_native_coordinates": 1040,
+      "kind": "trace",
+      "native_vector_sha256": "476c5c58e7ff6dcff70e95c1ef5c667245e4b908f3917bf4de208332f2125772",
+      "primary_position": 1760,
+      "scalar_checks": 5,
+      "scalar_values": [
+        227,
+        489,
+        197,
+        691,
+        714
+      ]
+    }
+  ],
+  "complete_C04": false,
+  "complete_native_coordinates_replayed": 450320,
+  "complete_separate_implementation_replay": false,
+  "inputs": {
+    "primary_checkpoint_sha256": "5fb38c59d8a6a25135cad112f761f938ae2e086a0aa6977a69302284f15dcebf",
+    "registration_sha256": "e750f1c5caf21753154cc9b4ec96e9f0aacac36cc9468251b8993e880bd8415d",
+    "secondary_checkpoint_sha256": "b4a78881194861c35004940829d325605090843ec7fb65a86a89f0cdf995613c"
+  },
+  "peak_resident_memory_bytes": 129531904,
+  "planned_1013_CPU_seconds": 201.504076281,
+  "point_seeds": [
+    202612047100,
+    202612047101,
+    202612047102,
+    202612047103,
+    202612047104
+  ],
+  "points_claimed": 0,
+  "prime": 1009,
+  "reserved_CPU_seconds": 30,
+  "resume_count": 0,
+  "schedule": [
+    4989,
+    0,
+    1422,
+    2268,
+    2508,
+    2808,
+    3108,
+    3324,
+    3477,
+    3729,
+    3921,
+    3963,
+    4044,
+    4155,
+    4299,
+    4353,
+    4407,
+    4506,
+    4560,
+    4614,
+    4701,
+    4731,
+    4758,
+    4797,
+    4836,
+    4878,
+    4884,
+    4902,
+    4923,
+    4932,
+    4953,
+    4968,
+    4980,
+    1,
+    1423,
+    2269,
+    2509,
+    2809,
+    3109,
+    3325,
+    3478,
+    3730,
+    3922,
+    3964,
+    4045,
+    4156,
+    4300,
+    4354,
+    4408,
+    4507,
+    4561,
+    4615,
+    4702,
+    4732,
+    4759,
+    4798,
+    4837,
+    4885,
+    4903,
+    4924,
+    4954,
+    4969,
+    4981,
+    2,
+    1424,
+    2270,
+    2510,
+    2810,
+    3110,
+    3326,
+    3479,
+    3731,
+    3923,
+    3965,
+    4046,
+    4157,
+    4301,
+    4355,
+    4409,
+    4508,
+    4562,
+    4616,
+    4703,
+    4760,
+    4799,
+    4838,
+    4880,
+    4886,
+    4904,
+    4925,
+    4934,
+    3,
+    1425,
+    2271,
+    2511,
+    2811,
+    3111,
+    3327,
+    3480,
+    3732,
+    3924,
+    3966,
+    4047,
+    4158,
+    4302,
+    4410,
+    4509,
+    4563,
+    4617,
+    4704,
+    4734,
+    4761,
+    4800,
+    4839,
+    4905,
+    4935,
+    4,
+    1426,
+    2272,
+    2512,
+    2812,
+    3112,
+    3328,
+    3481,
+    3733,
+    3925,
+    3967,
+    4048,
+    4159,
+    4303,
+    4357,
+    4411,
+    4618,
+    5,
+    1427,
+    2273,
+    2513,
+    2813,
+    3113,
+    3329,
+    3482,
+    3734,
+    3968,
+    4049,
+    4160,
+    4412,
+    4565,
+    4619,
+    6,
+    1428,
+    2274,
+    2514,
+    2814,
+    3114,
+    3330,
+    3483,
+    3735,
+    3969,
+    4050,
+    4161,
+    4359,
+    4566,
+    7,
+    1429,
+    2275,
+    2515,
+    2815,
+    3115,
+    3331,
+    3484,
+    3736,
+    3928,
+    3970,
+    8,
+    1430,
+    2276,
+    2516,
+    2816,
+    3116,
+    3332,
+    3485,
+    3737,
+    3971,
+    9,
+    1431,
+    2277,
+    2517,
+    2817,
+    3117,
+    3333,
+    3486,
+    3738,
+    3972,
+    10,
+    1432,
+    2278,
+    2518,
+    2818,
+    3118,
+    3334,
+    3487,
+    3739,
+    3973,
+    11,
+    1433,
+    2279,
+    2519,
+    2819,
+    3119,
+    3335,
+    3488,
+    3740,
+    12,
+    1434,
+    2280,
+    2520,
+    2820,
+    3489,
+    3741,
+    13,
+    1435,
+    2281,
+    2521,
+    2821,
+    3121,
+    3337,
+    3490,
+    3742,
+    14,
+    1436,
+    2282,
+    2522,
+    2822,
+    3122,
+    3338,
+    3491,
+    3743,
+    4421,
+    15,
+    1437,
+    2283,
+    2523,
+    2823,
+    3123,
+    3492,
+    16,
+    1438,
+    2284,
+    2524,
+    2824,
+    17,
+    1439,
+    2285,
+    2525,
+    2825,
+    18,
+    1440,
+    2286,
+    2526,
+    2826,
+    19,
+    1441,
+    2287,
+    2527,
+    2827,
+    20,
+    1442,
+    2288,
+    2528,
+    2828,
+    21,
+    1443,
+    2289,
+    2529,
+    2829,
+    22,
+    1444,
+    2290,
+    2530,
+    2830,
+    23,
+    1445,
+    2291,
+    2531,
+    2831,
+    24,
+    1446,
+    2292,
+    2532,
+    2832,
+    25,
+    1447,
+    2293,
+    2533,
+    2833,
+    26,
+    1448,
+    2294,
+    2534,
+    2834,
+    27,
+    1449,
+    2535,
+    2835,
+    28,
+    1450,
+    2536,
+    2836,
+    29,
+    1451,
+    2537,
+    2837,
+    30,
+    1452,
+    2538,
+    2838,
+    31,
+    1453,
+    2539,
+    2839,
+    32,
+    1454,
+    2540,
+    2840,
+    33,
+    1455,
+    34,
+    1456,
+    35,
+    1457,
+    36,
+    1458,
+    37,
+    1459,
+    38,
+    1460,
+    39,
+    1461,
+    40,
+    1462,
+    41,
+    1463,
+    42,
+    1464,
+    43,
+    1465,
+    44,
+    1466,
+    45,
+    1467,
+    46,
+    1468,
+    47,
+    1469,
+    48,
+    1470,
+    49,
+    1471,
+    50,
+    1472,
+    51,
+    1473,
+    52,
+    1474,
+    53,
+    1475,
+    54,
+    1476,
+    55,
+    1477,
+    56,
+    1478,
+    57,
+    1479,
+    58,
+    1480,
+    59,
+    1481,
+    60,
+    1482,
+    61,
+    1483,
+    62,
+    1484,
+    63,
+    1485,
+    64,
+    1486,
+    65,
+    1487,
+    66,
+    1488,
+    67,
+    1489,
+    68,
+    1490,
+    69,
+    1491,
+    70,
+    1492,
+    71,
+    72,
+    1494,
+    73,
+    1495,
+    74,
+    1496,
+    75,
+    1497,
+    76,
+    1498,
+    77,
+    1499,
+    78,
+    1500,
+    79,
+    1501,
+    80,
+    1502,
+    81,
+    1503,
+    82,
+    1504,
+    83,
+    1505,
+    84,
+    1506,
+    85,
+    1507,
+    86,
+    1508,
+    87,
+    1509,
+    88,
+    1510,
+    89,
+    1511,
+    90,
+    1512,
+    91,
+    1513,
+    92,
+    1514,
+    93,
+    1515,
+    94,
+    1516,
+    95,
+    1517,
+    96,
+    1518,
+    97,
+    1519,
+    98,
+    1520,
+    99,
+    1521,
+    100,
+    1522,
+    101,
+    1523,
+    102,
+    1524,
+    103,
+    1525,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181
+  ],
+  "schema": "f4-terminal-full-independent-selected-replay-v1",
+  "scientific_sha256": "a6b9b2f3b9db176810b23c8264a275da8f4622637e85d96a4b9608402a1226cf",
+  "stages": [
+    {
+      "completed_candidates": 433,
+      "cpu_seconds": 317.778215878,
+      "first_candidate": 0,
+      "status": "registered_resource_cap",
+      "wall_seconds": 320.0697936329998
+    }
+  ],
+  "status": "registered_resource_cap",
+  "total_cpu_seconds": 317.778215878,
+  "unverified_candidate_ids": [
+    88,
+    1510,
+    89,
+    1511,
+    90,
+    1512,
+    91,
+    1513,
+    92,
+    1514,
+    93,
+    1515,
+    94,
+    1516,
+    95,
+    1517,
+    96,
+    1518,
+    97,
+    1519,
+    98,
+    1520,
+    99,
+    1521,
+    100,
+    1522,
+    101,
+    1523,
+    102,
+    1524,
+    103,
+    1525,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139,
+    140,
+    141,
+    142,
+    143,
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160,
+    161,
+    162,
+    163,
+    164,
+    165,
+    166,
+    167,
+    168,
+    169,
+    170,
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181
+  ]
+}

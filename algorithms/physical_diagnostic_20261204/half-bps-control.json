@@ -1,0 +1,83 @@
+{
+  "scope": "Complete SU(3) one-scalar half-BPS degree-six block and its degree-eight product target; control only",
+  "normalization": "Tr(T_A T_B)=delta_AB and unit radial norm per canonical native scalar colour component",
+  "independent_construction": "Explicit compact-colour matrices and exact Wick factorial sums",
+  "source": [
+    "(Tr X^2)^3",
+    "(Tr X^3)^2"
+  ],
+  "target": [
+    "(Tr X^2)^4",
+    "(Tr X^2)(Tr X^3)^2"
+  ],
+  "source_hilbert_series_coefficient": 2,
+  "target_hilbert_series_coefficient": 2,
+  "source_monomial_counts": [
+    120,
+    126
+  ],
+  "target_monomial_counts": [
+    330,
+    522
+  ],
+  "radial_gram": [
+    [
+      "46080",
+      "1920"
+    ],
+    [
+      "1920",
+      "6800"
+    ]
+  ],
+  "product_radial_gram": [
+    [
+      "5160960",
+      "215040"
+    ],
+    [
+      "215040",
+      "277760"
+    ]
+  ],
+  "intrinsic_matrix": [
+    [
+      "112",
+      "3"
+    ],
+    [
+      "0",
+      "40"
+    ]
+  ],
+  "exact_eigenvalues": [
+    "40",
+    "112"
+  ],
+  "characteristic_polynomial": [
+    "1",
+    "-152",
+    "4480"
+  ],
+  "changed_intrinsic_matrix": [
+    [
+      "187",
+      "75"
+    ],
+    [
+      "-147",
+      "-35"
+    ]
+  ],
+  "wrong_one_direction_ratio": "3472/85",
+  "controls": {
+    "physical_hermiticity": true,
+    "source_and_product_positivity": true,
+    "basis_covariance": true,
+    "coefficient_metric_shortcut_rejected": true,
+    "corrupt_mixed_pairing_rejected": true,
+    "omitted_mixing_direction_rejected": true
+  },
+  "target_1_16_bps_spectrum_computed": false,
+  "code_sha256": "eba5f5046b4d0441fcd6d628a5ab6536ca9ba51dd7b86d396c3861dd2dce89a3"
+}

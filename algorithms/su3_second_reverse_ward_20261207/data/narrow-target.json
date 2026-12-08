@@ -1,0 +1,762 @@
+{
+  "colours": 3,
+  "target_diagram": [
+    3,
+    3,
+    3,
+    3
+  ],
+  "target_length": 9,
+  "target_highest_weight": [
+    3,
+    3,
+    2,
+    2,
+    2
+  ],
+  "required_source_highest_weight": [
+    1,
+    1,
+    4,
+    4,
+    4
+  ],
+  "tested_polynomial_source_diagrams": 130,
+  "matching_polynomial_source_diagrams": [],
+  "complete_source_degrees": {
+    "leading_taylor_degree": 14,
+    "leading_length": 10,
+    "maximum_three_input_slots": 7,
+    "maximum_two_input_slots": 6,
+    "first_correction_taylor_degree": 13,
+    "first_correction_length": 9,
+    "first_correction_maximum_two_input_slots": 6,
+    "incoming_first_page_taylor_degree": 15,
+    "incoming_first_page_length": 10,
+    "incoming_first_page_maximum_two_input_slots": 7
+  },
+  "all_64_target_weights": [
+    {
+      "weight": [
+        0,
+        0,
+        4,
+        4,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        4,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        0,
+        1,
+        4,
+        3,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        0,
+        1,
+        4,
+        4,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        0,
+        2,
+        3,
+        3,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        0,
+        2,
+        3,
+        4,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        0,
+        2,
+        4,
+        3,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        0,
+        3,
+        3,
+        3,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        4,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        3,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        4,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        1,
+        2,
+        4,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        1,
+        3,
+        3,
+        4
+      ],
+      "multiplicity": 2
+    },
+    {
+      "weight": [
+        1,
+        1,
+        3,
+        4,
+        3
+      ],
+      "multiplicity": 2
+    },
+    {
+      "weight": [
+        1,
+        1,
+        4,
+        2,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        1,
+        4,
+        3,
+        3
+      ],
+      "multiplicity": 2
+    },
+    {
+      "weight": [
+        1,
+        1,
+        4,
+        4,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        2,
+        2,
+        3,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        2,
+        2,
+        4,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        2,
+        3,
+        2,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        2,
+        3,
+        3,
+        3
+      ],
+      "multiplicity": 3
+    },
+    {
+      "weight": [
+        1,
+        2,
+        3,
+        4,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        2,
+        4,
+        2,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        2,
+        4,
+        3,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        3,
+        2,
+        3,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        3,
+        3,
+        2,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        1,
+        3,
+        3,
+        3,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        0,
+        3,
+        3,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        0,
+        3,
+        4,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        0,
+        4,
+        3,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        3,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        4,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        1,
+        3,
+        2,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        1,
+        3,
+        3,
+        3
+      ],
+      "multiplicity": 3
+    },
+    {
+      "weight": [
+        2,
+        1,
+        3,
+        4,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        2,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        1,
+        4,
+        3,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "multiplicity": 2
+    },
+    {
+      "weight": [
+        2,
+        2,
+        2,
+        4,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        2,
+        3,
+        2,
+        3
+      ],
+      "multiplicity": 2
+    },
+    {
+      "weight": [
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      "multiplicity": 2
+    },
+    {
+      "weight": [
+        2,
+        2,
+        4,
+        2,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        3,
+        2,
+        2,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        3,
+        2,
+        3,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        2,
+        3,
+        3,
+        2,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        3,
+        0,
+        3,
+        3,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        3,
+        1,
+        2,
+        3,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        3,
+        1,
+        3,
+        2,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        3,
+        1,
+        3,
+        3,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        3,
+        2,
+        2,
+        2,
+        3
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        3,
+        2,
+        2,
+        3,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      "multiplicity": 1
+    },
+    {
+      "weight": [
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "multiplicity": 1
+    }
+  ],
+  "target_dimensions_by_level": {
+    "24": 1,
+    "25": 6,
+    "26": 15,
+    "27": 20,
+    "28": 15,
+    "29": 6,
+    "30": 1
+  },
+  "channels": [
+    {
+      "source": [
+        1,
+        0,
+        5,
+        4,
+        4
+      ],
+      "target": [
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      "rotation_dimension": 6,
+      "source_length": 10,
+      "target_length": 9,
+      "non_BMN_diagrams": [
+        [
+          4,
+          3,
+          3,
+          3,
+          1
+        ]
+      ],
+      "induced_second_differential_rank": 0
+    },
+    {
+      "source": [
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "target": [
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "rotation_dimension": 1,
+      "source_length": 10,
+      "target_length": 9,
+      "non_BMN_diagrams": [
+        [
+          4,
+          3,
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          4,
+          3,
+          3
+        ]
+      ],
+      "induced_second_differential_rank": 0
+    }
+  ],
+  "separate_polynomial_degree_twelve_pairs": [
+    {
+      "target_diagram": [
+        7,
+        5
+      ],
+      "source_diagram": [
+        5,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "target_diagram": [
+        6,
+        6
+      ],
+      "source_diagram": [
+        4,
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "target_diagram": [
+        6,
+        5,
+        1
+      ],
+      "source_diagram": [
+        4,
+        3,
+        3,
+        3,
+        1
+      ]
+    },
+    {
+      "target_diagram": [
+        5,
+        5,
+        2
+      ],
+      "source_diagram": [
+        3,
+        3,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "target_diagram": [
+        5,
+        5,
+        1,
+        1
+      ],
+      "source_diagram": [
+        3,
+        3,
+        3,
+        3,
+        1,
+        1
+      ]
+    }
+  ],
+  "inherited_all_order_inputs": {
+    "outgoing_closed_narrow_classes": 417707,
+    "complete_derivative_free_level_30_classes": 47806,
+    "only_third_order_source": [
+      0,
+      0,
+      5,
+      5,
+      5
+    ],
+    "only_third_order_source_length": 11,
+    "maximum_dotted_target_degree": 3,
+    "no_admissible_incoming_order_above": 3
+  },
+  "previous_unresolved_target_dimensions_by_level": {
+    "29": 6,
+    "30": 1
+  },
+  "additional_permanent_classes": 7,
+  "previous_full_window_permanent_lower": 8596746,
+  "full_window_permanent_lower": 8596753,
+  "scope": "This target module and its two incoming channels; the other degree-twelve modules remain separate.",
+  "score_change": 0,
+  "native_symbol_packet_sha256": {
+    "colours-01.json": "40256f7e73400f89e199a48427f4a0d3ed1b106d1cdec5bd8905a4c50ef06c86",
+    "colours-23.json": "f7f813db14515fdb99edbf33e88a493d2cbee65f5065dc57b32d60673851fa6b",
+    "colours-45.json": "00bd4b120f923bfebbc8c441db3114c4a824517456b247fa61d0973d45589881",
+    "colours-67.json": "56595aa633f5bb92b26fa5f9597f70ad54fc1a0e6a75703573ed15e8a5a90114"
+  },
+  "inherited_input_sha256": {
+    "su3-degree12-restriction.json": "96df568c41ba1338653a33b8d27869cb09e7cd0292ff81dbee0cc90c977625fe",
+    "su3-narrow-ward.json": "6d5a3d074b01830d238722513ad40be21b02060c3e75dbc87a68faec67f9fc2a",
+    "su3-narrow-second-sources.json": "eb74984901d509899d5e61c4658811ba781cbb89cee84013cb0baf8a380e6dfd",
+    "su3-one-dot-product-diagrams.json": "a6780cb630c058b41b63b69f1d1709613b2ea75e2fdf8dd4a152f6f75664b25a",
+    "su3-bmn-sources.json": "0d4efa599ffe04e6c225d8eae1aa984dbd9bfd6a604ad47f2007ce8e41f6dc43",
+    "su3-degree11-complete.json": "40e551d2b3988daa041f63c071a52fa5b79cd04205a205333020f4c2884a5733"
+  }
+}

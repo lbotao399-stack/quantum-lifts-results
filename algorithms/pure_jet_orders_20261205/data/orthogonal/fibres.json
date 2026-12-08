@@ -1,0 +1,340 @@
+[
+  {
+    "group": "SO(9)",
+    "positive_order": 1,
+    "S_convention_coefficient": "-3",
+    "native_trace_terms": 13,
+    "independent_coordinate_checks": {
+      "colours": 9,
+      "power": 5,
+      "order": 1,
+      "pfaffian_cycles": 14,
+      "direct_adjoint_coordinates": 13,
+      "coefficient": "3"
+    }
+  },
+  {
+    "group": "SO(11)",
+    "positive_order": 3,
+    "native_relation_dimension": 29,
+    "commuting_coordinates": 257,
+    "commuting_rank": 3,
+    "fixed_source_relation_freedom": 26,
+    "probe_minor": "5983560995463773616373296508630663618556816636006891520",
+    "selected_native_indices": [
+      0,
+      6,
+      20
+    ],
+    "site_indices": [
+      0,
+      1,
+      2
+    ],
+    "site_minor": "8153726976",
+    "selected_coefficients": [
+      "180",
+      "0",
+      "0"
+    ],
+    "uncorrected": "-17280",
+    "finite_relation_correction": "25920",
+    "S_convention_coefficient": "8640",
+    "consistent_stages": [
+      {
+        "grade": 0,
+        "coefficient_count": 1,
+        "new_equations": 1,
+        "projected_rank": 1,
+        "free": 0
+      },
+      {
+        "grade": 1,
+        "coefficient_count": 30,
+        "new_equations": 257,
+        "projected_rank": 3,
+        "free": 26
+      },
+      {
+        "grade": 2,
+        "coefficient_count": 30,
+        "new_equations": 0,
+        "projected_rank": 0,
+        "free": 26
+      },
+      {
+        "grade": 3,
+        "coefficient_count": 30,
+        "new_equations": 1,
+        "projected_rank": 0,
+        "free": 26
+      }
+    ],
+    "zero_endpoint_obstruction": {
+      "grade": 3,
+      "projected_rank": 0,
+      "previous_freedom": 26,
+      "affine_evaluation": "-8640",
+      "separator": {
+        "shape": [
+          1,
+          1
+        ],
+        "entries": [
+          [
+            0,
+            0,
+            "1"
+          ]
+        ]
+      }
+    },
+    "particular": {
+      "shape": [
+        30,
+        1
+      ],
+      "entries": [
+        [
+          0,
+          0,
+          "1"
+        ],
+        [
+          1,
+          0,
+          "180"
+        ]
+      ]
+    },
+    "homogeneous": {
+      "shape": [
+        30,
+        26
+      ],
+      "entries": [
+        [
+          1,
+          8,
+          "-16"
+        ],
+        [
+          1,
+          11,
+          "-8"
+        ],
+        [
+          1,
+          12,
+          "16"
+        ],
+        [
+          1,
+          13,
+          "16"
+        ],
+        [
+          1,
+          15,
+          "4"
+        ],
+        [
+          1,
+          16,
+          "16"
+        ],
+        [
+          1,
+          22,
+          "2"
+        ],
+        [
+          2,
+          0,
+          "1"
+        ],
+        [
+          3,
+          1,
+          "1"
+        ],
+        [
+          4,
+          2,
+          "-1/3"
+        ],
+        [
+          4,
+          14,
+          "4"
+        ],
+        [
+          5,
+          2,
+          "1"
+        ],
+        [
+          6,
+          3,
+          "1"
+        ],
+        [
+          7,
+          4,
+          "1"
+        ],
+        [
+          8,
+          5,
+          "1"
+        ],
+        [
+          9,
+          6,
+          "1"
+        ],
+        [
+          10,
+          7,
+          "1"
+        ],
+        [
+          11,
+          8,
+          "2"
+        ],
+        [
+          11,
+          9,
+          "1"
+        ],
+        [
+          11,
+          11,
+          "1"
+        ],
+        [
+          11,
+          12,
+          "-2"
+        ],
+        [
+          11,
+          13,
+          "-2"
+        ],
+        [
+          11,
+          14,
+          "-6"
+        ],
+        [
+          11,
+          15,
+          "-1/2"
+        ],
+        [
+          11,
+          16,
+          "-2"
+        ],
+        [
+          11,
+          22,
+          "-1/4"
+        ],
+        [
+          12,
+          8,
+          "1"
+        ],
+        [
+          13,
+          9,
+          "1"
+        ],
+        [
+          14,
+          10,
+          "1"
+        ],
+        [
+          15,
+          11,
+          "1"
+        ],
+        [
+          16,
+          12,
+          "1"
+        ],
+        [
+          17,
+          13,
+          "1"
+        ],
+        [
+          18,
+          14,
+          "1"
+        ],
+        [
+          19,
+          15,
+          "1"
+        ],
+        [
+          20,
+          16,
+          "1"
+        ],
+        [
+          21,
+          17,
+          "1"
+        ],
+        [
+          22,
+          18,
+          "1"
+        ],
+        [
+          23,
+          19,
+          "1"
+        ],
+        [
+          24,
+          20,
+          "1"
+        ],
+        [
+          25,
+          21,
+          "1"
+        ],
+        [
+          26,
+          22,
+          "1"
+        ],
+        [
+          27,
+          23,
+          "1"
+        ],
+        [
+          28,
+          24,
+          "1"
+        ],
+        [
+          29,
+          25,
+          "1"
+        ]
+      ]
+    },
+    "independent_adjoint_parents": 18035
+  }
+]

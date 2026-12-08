@@ -1,0 +1,606 @@
+{
+  "schema": "f4-existing-trace-bank-diagnosis-v1",
+  "source_sha256": "1ba946a2a7425af3743bf15797d12bef83d74bb9b09a3d428426e13070a675b9",
+  "complete_C04": false,
+  "points_claimed": 0,
+  "new_candidate_evaluations": 0,
+  "original_receipt_sha256": "7a2c3a3567be71626cfe4154290ad2e1c645eebb2ed4063c61911fd4f53141d8",
+  "connected_completed_slice_shape": [
+    16,
+    4096,
+    312
+  ],
+  "connected_completed_slice_sha256": "9457955799fe6880489743755660f7e00938e17dd7d1a2fd4fe573d12032f433",
+  "connected_sampled_rank": 1807,
+  "combined_sampled_rank": 2970,
+  "groups": [
+    {
+      "trace_lengths": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "marked_trace_length": 2,
+      "candidates": 243,
+      "sampled_rank": 3
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      "marked_trace_length": 3,
+      "candidates": 93,
+      "sampled_rank": 2
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        2,
+        2,
+        5
+      ],
+      "marked_trace_length": 2,
+      "candidates": 225,
+      "sampled_rank": 10
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        2,
+        2,
+        5
+      ],
+      "marked_trace_length": 5,
+      "candidates": 136,
+      "sampled_rank": 11
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        2,
+        3,
+        4
+      ],
+      "marked_trace_length": 2,
+      "candidates": 158,
+      "sampled_rank": 14
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        2,
+        3,
+        4
+      ],
+      "marked_trace_length": 3,
+      "candidates": 73,
+      "sampled_rank": 10
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        2,
+        3,
+        4
+      ],
+      "marked_trace_length": 4,
+      "candidates": 87,
+      "sampled_rank": 10
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        2,
+        7
+      ],
+      "marked_trace_length": 2,
+      "candidates": 164,
+      "sampled_rank": 37
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        2,
+        7
+      ],
+      "marked_trace_length": 7,
+      "candidates": 196,
+      "sampled_rank": 54
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "marked_trace_length": 2,
+      "candidates": 104,
+      "sampled_rank": 3
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "marked_trace_length": 3,
+      "candidates": 240,
+      "sampled_rank": 5
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        3,
+        6
+      ],
+      "marked_trace_length": 2,
+      "candidates": 105,
+      "sampled_rank": 28
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        3,
+        6
+      ],
+      "marked_trace_length": 3,
+      "candidates": 64,
+      "sampled_rank": 27
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        3,
+        6
+      ],
+      "marked_trace_length": 6,
+      "candidates": 144,
+      "sampled_rank": 45
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        4,
+        5
+      ],
+      "marked_trace_length": 2,
+      "candidates": 103,
+      "sampled_rank": 34
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        4,
+        5
+      ],
+      "marked_trace_length": 4,
+      "candidates": 99,
+      "sampled_rank": 30
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        4,
+        5
+      ],
+      "marked_trace_length": 5,
+      "candidates": 136,
+      "sampled_rank": 50
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        9
+      ],
+      "marked_trace_length": 2,
+      "candidates": 99,
+      "sampled_rank": 78
+    },
+    {
+      "trace_lengths": [
+        2,
+        2,
+        9
+      ],
+      "marked_trace_length": 9,
+      "candidates": 226,
+      "sampled_rank": 131
+    },
+    {
+      "trace_lengths": [
+        2,
+        3,
+        3,
+        5
+      ],
+      "marked_trace_length": 2,
+      "candidates": 65,
+      "sampled_rank": 7
+    },
+    {
+      "trace_lengths": [
+        2,
+        3,
+        3,
+        5
+      ],
+      "marked_trace_length": 3,
+      "candidates": 156,
+      "sampled_rank": 15
+    },
+    {
+      "trace_lengths": [
+        2,
+        3,
+        3,
+        5
+      ],
+      "marked_trace_length": 5,
+      "candidates": 123,
+      "sampled_rank": 17
+    },
+    {
+      "trace_lengths": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "marked_trace_length": 2,
+      "candidates": 52,
+      "sampled_rank": 7
+    },
+    {
+      "trace_lengths": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "marked_trace_length": 3,
+      "candidates": 83,
+      "sampled_rank": 14
+    },
+    {
+      "trace_lengths": [
+        2,
+        3,
+        4,
+        4
+      ],
+      "marked_trace_length": 4,
+      "candidates": 216,
+      "sampled_rank": 27
+    },
+    {
+      "trace_lengths": [
+        2,
+        3,
+        8
+      ],
+      "marked_trace_length": 2,
+      "candidates": 48,
+      "sampled_rank": 39
+    },
+    {
+      "trace_lengths": [
+        2,
+        3,
+        8
+      ],
+      "marked_trace_length": 3,
+      "candidates": 84,
+      "sampled_rank": 59
+    },
+    {
+      "trace_lengths": [
+        2,
+        3,
+        8
+      ],
+      "marked_trace_length": 8,
+      "candidates": 236,
+      "sampled_rank": 137
+    },
+    {
+      "trace_lengths": [
+        2,
+        4,
+        7
+      ],
+      "marked_trace_length": 2,
+      "candidates": 54,
+      "sampled_rank": 29
+    },
+    {
+      "trace_lengths": [
+        2,
+        4,
+        7
+      ],
+      "marked_trace_length": 4,
+      "candidates": 108,
+      "sampled_rank": 66
+    },
+    {
+      "trace_lengths": [
+        2,
+        4,
+        7
+      ],
+      "marked_trace_length": 7,
+      "candidates": 176,
+      "sampled_rank": 97
+    },
+    {
+      "trace_lengths": [
+        2,
+        5,
+        6
+      ],
+      "marked_trace_length": 2,
+      "candidates": 39,
+      "sampled_rank": 30
+    },
+    {
+      "trace_lengths": [
+        2,
+        5,
+        6
+      ],
+      "marked_trace_length": 5,
+      "candidates": 160,
+      "sampled_rank": 104
+    },
+    {
+      "trace_lengths": [
+        2,
+        5,
+        6
+      ],
+      "marked_trace_length": 6,
+      "candidates": 149,
+      "sampled_rank": 90
+    },
+    {
+      "trace_lengths": [
+        2,
+        11
+      ],
+      "marked_trace_length": 2,
+      "candidates": 45,
+      "sampled_rank": 45
+    },
+    {
+      "trace_lengths": [
+        2,
+        11
+      ],
+      "marked_trace_length": 11,
+      "candidates": 289,
+      "sampled_rank": 249
+    },
+    {
+      "trace_lengths": [
+        3,
+        3,
+        3,
+        4
+      ],
+      "marked_trace_length": 3,
+      "candidates": 213,
+      "sampled_rank": 5
+    },
+    {
+      "trace_lengths": [
+        3,
+        3,
+        3,
+        4
+      ],
+      "marked_trace_length": 4,
+      "candidates": 98,
+      "sampled_rank": 3
+    },
+    {
+      "trace_lengths": [
+        3,
+        3,
+        7
+      ],
+      "marked_trace_length": 3,
+      "candidates": 137,
+      "sampled_rank": 23
+    },
+    {
+      "trace_lengths": [
+        3,
+        3,
+        7
+      ],
+      "marked_trace_length": 7,
+      "candidates": 185,
+      "sampled_rank": 33
+    },
+    {
+      "trace_lengths": [
+        3,
+        4,
+        6
+      ],
+      "marked_trace_length": 3,
+      "candidates": 69,
+      "sampled_rank": 32
+    },
+    {
+      "trace_lengths": [
+        3,
+        4,
+        6
+      ],
+      "marked_trace_length": 4,
+      "candidates": 96,
+      "sampled_rank": 37
+    },
+    {
+      "trace_lengths": [
+        3,
+        4,
+        6
+      ],
+      "marked_trace_length": 6,
+      "candidates": 151,
+      "sampled_rank": 51
+    },
+    {
+      "trace_lengths": [
+        3,
+        5,
+        5
+      ],
+      "marked_trace_length": 3,
+      "candidates": 77,
+      "sampled_rank": 15
+    },
+    {
+      "trace_lengths": [
+        3,
+        5,
+        5
+      ],
+      "marked_trace_length": 5,
+      "candidates": 279,
+      "sampled_rank": 36
+    },
+    {
+      "trace_lengths": [
+        3,
+        10
+      ],
+      "marked_trace_length": 3,
+      "candidates": 77,
+      "sampled_rank": 76
+    },
+    {
+      "trace_lengths": [
+        3,
+        10
+      ],
+      "marked_trace_length": 10,
+      "candidates": 255,
+      "sampled_rank": 254
+    },
+    {
+      "trace_lengths": [
+        4,
+        4,
+        5
+      ],
+      "marked_trace_length": 4,
+      "candidates": 226,
+      "sampled_rank": 40
+    },
+    {
+      "trace_lengths": [
+        4,
+        4,
+        5
+      ],
+      "marked_trace_length": 5,
+      "candidates": 146,
+      "sampled_rank": 30
+    },
+    {
+      "trace_lengths": [
+        4,
+        9
+      ],
+      "marked_trace_length": 4,
+      "candidates": 117,
+      "sampled_rank": 94
+    },
+    {
+      "trace_lengths": [
+        4,
+        9
+      ],
+      "marked_trace_length": 9,
+      "candidates": 249,
+      "sampled_rank": 162
+    },
+    {
+      "trace_lengths": [
+        5,
+        8
+      ],
+      "marked_trace_length": 5,
+      "candidates": 138,
+      "sampled_rank": 123
+    },
+    {
+      "trace_lengths": [
+        5,
+        8
+      ],
+      "marked_trace_length": 8,
+      "candidates": 205,
+      "sampled_rank": 164
+    },
+    {
+      "trace_lengths": [
+        6,
+        7
+      ],
+      "marked_trace_length": 6,
+      "candidates": 159,
+      "sampled_rank": 154
+    },
+    {
+      "trace_lengths": [
+        6,
+        7
+      ],
+      "marked_trace_length": 7,
+      "candidates": 196,
+      "sampled_rank": 185
+    },
+    {
+      "trace_lengths": [
+        13
+      ],
+      "marked_trace_length": 13,
+      "candidates": 341,
+      "sampled_rank": 339
+    }
+  ],
+  "cpu_seconds": 81.17574142199999,
+  "elapsed_seconds": 97.69948083599957,
+  "peak_resident_memory_bytes": 960376832,
+  "scope": "Diagnostics of frozen sampled polynomials only; sampled ranks are lower bounds, not invariant-space or bank-span upper bounds."
+}

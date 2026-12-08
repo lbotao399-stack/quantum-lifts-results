@@ -1,0 +1,55 @@
+{
+  "assembled_receipt": "algorithms/sp4_incoming_completion_20261205/independent_fast/complete-rank195.json",
+  "assembled_receipt_sha256": "4bbc9d2e407bad1e9e4b2e1e6ccdaf3da030d124ad4967071f97fed1944f5123",
+  "boundary_rank116_already_independently_accepted": true,
+  "completed_rows": 195,
+  "date": "2026-12-05",
+  "durable_prefix_rows": 42,
+  "full_joint195_review_complete": true,
+  "independent_final_review": "algorithms/sp4_incoming_completion_20261205/independent/augmented-assembly-review.json",
+  "independent_final_review_sha256": "b39ebece7e8a9f634862971d5f361988d357a712c49e724afb400c89353e2d88",
+  "public_registration_commit": "02a595b564dfb9b63959c0424dfb0e3e18f0f6bd",
+  "ranges": [
+    {
+      "checkpoint": "algorithms/sp4_incoming_completion_20261205/independent_fast/range-0.json",
+      "checkpoint_sha256": "07757c031aa8d126c49f08d021ccb3f79fa26d6fbcbd38076d004e0d7f74f62e",
+      "complete": true,
+      "completed_rows": 51,
+      "first_row": 42,
+      "id": 0,
+      "last_completed_row": 92,
+      "last_row_exclusive": 93
+    },
+    {
+      "checkpoint": "algorithms/sp4_incoming_completion_20261205/independent_fast/range-1.json",
+      "checkpoint_sha256": "5dcc9353769345e814e759e8f0cd1cef52e8d25191e6ec781872c39c4e9a1ad8",
+      "complete": true,
+      "completed_rows": 51,
+      "first_row": 93,
+      "id": 1,
+      "last_completed_row": 143,
+      "last_row_exclusive": 144
+    },
+    {
+      "checkpoint": "algorithms/sp4_incoming_completion_20261205/independent_fast/range-2.json",
+      "checkpoint_sha256": "7603a29b63fe05993651f65182394f78085c2964e23c99bd6c2c30e5f5b54006",
+      "complete": true,
+      "completed_rows": 51,
+      "first_row": 144,
+      "id": 2,
+      "last_completed_row": 194,
+      "last_row_exclusive": 195
+    }
+  ],
+  "resume": "No arithmetic worker remains active. All 195 rows and both final determinant/assembly checks passed. Preserve frozen plans, code and receipts. Publish the final result bundle after its mathematical review; no further Sp4 incoming computation is required.",
+  "schema": "Sp4-joint195-independent-replay-continuation-v1",
+  "scientific_caution": "The rank 195 minor concerns the combined Q0 and universal Cartan functionals, not Q0 alone. The complete finite source cohomology vanishes; this does not claim H12(I)=0. Parent formal survival retains the separate outgoing hypotheses.",
+  "scientific_conclusion": {
+    "boundary_rank": 116,
+    "combined_map_rank": 195,
+    "finite_incoming_rank": 3751,
+    "finite_incoming_source_cohomology_dimension": 0,
+    "finite_outgoing_rank": 5638
+  },
+  "score_claim": 0
+}

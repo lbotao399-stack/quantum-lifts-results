@@ -1,0 +1,23 @@
+{
+  "schema": "f4-independent-third-jet-action-control-v1",
+  "principal_gate": "L-C04",
+  "status": "fixed_before_execution",
+  "purpose": "Implement every independent third-jet source coefficient and every native one-second-jet classical-action coefficient; preserve the still-unresolved complete invariant-basis problem.",
+  "input": "The existing public one_third pilot recipes, indices 0 and 1, from algorithms/f4_complete_action_20261204/pilot-receipt.json; complete pinned native full26 generators.",
+  "recipe_indices": [0, 1],
+  "first_jet_seeds": [202612042, 202612043],
+  "primes": [1009, 1013],
+  "coordinate_order": "Lexicographic triples or pairs of 0,1,2,3, followed by every native colour 0 through 51.",
+  "cases": 8,
+  "source_coordinates_per_case": 208,
+  "action_coordinates_per_case": 312,
+  "complete_native_coefficients": 4160,
+  "scalar_checks": "Compare all 208 source and all 312 action coordinates for case 0. For each other case compare 8 source coordinates (53*k+17) mod 208 and 8 action coordinates (97*k+29) mod 312. For every case compare the original generic scalar source and action and check the computed Q0-squared scalar.",
+  "complete_scalar_coordinate_checks": 632,
+  "limits": {"maximum_total_process_cpu_seconds": 600, "maximum_resident_memory_bytes": 2147483648, "workers": 1},
+  "checkpoint": "Atomic checked JSON after every gradient and every scalar coordinate; deliberate restart after two gradients, plus independent fresh replay and corrupted-checkpoint rejection.",
+  "independence": "Scalar source uses the original literal trace contraction. Scalar action first expands all six original Q0 third-jet terms, then uses the original literal trace evaluator; it does not use the opened source or action formulas.",
+  "old_hessian_plan": "The separate previously frozen 16-matrix two-second-jet Hessian trial is not executed or relabelled by this third-jet calculation.",
+  "scope": "An exact native contraction oracle for each supplied literal recipe. No finite frame is assumed injective; no complete 904-dimensional predecessor basis or complete L-C04 gate is claimed.",
+  "points_claimed": 0
+}

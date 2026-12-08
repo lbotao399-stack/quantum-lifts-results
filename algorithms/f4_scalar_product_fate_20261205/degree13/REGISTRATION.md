@@ -1,0 +1,5 @@
+# Degree-thirteen scalar test for the last middle class
+
+The first target is the `(4,3,3,3)` scalar of the [actual substitution](../substitution.json). Its ordinary four-coordinate character is 174 scalar cochains and 999 one-marked predecessors. Compute its native evaluations using the original 26-dimensional colour matrices, both archived Albert corners and the two unaltered metric bilinears. Build an injective native target and source frame and substitute the literal commutator; retain every source freedom. A nonzero scalar quotient image would prove incoming rank 3016 in the selected level-36 middle complex. A zero image would decide only this particular substitution. The 620- and 744-dimensional targets remain separate alternatives.
+
+Start with full native trace boundaries, then cubic networks with marked openings. For the actual test use exact integral or rational images and a separating functional or primitive. No rank deficiency modulo one or more primes proves non-exactness over the rationals. The 67-dimensional degree-eleven scalar result is a completed prerequisite. This test carries no independent rubric points.
