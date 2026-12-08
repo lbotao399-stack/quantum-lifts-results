@@ -1513,13 +1513,13 @@ Maximum: **13 points**.
 
 ### L-F06
 
-**S-duality makes successful new operator-level predictions — 1 points — open**
+**S-duality makes successful new operator-level predictions — 1 points — partial**
 
 **Scored prerequisites:** F-D01, F-D02, L-D10.
 
-**Assessment:** Finite-window second-page dimension agreement is already reported; the stronger operator/correlator predictions are open.
+**Assessment:** The protected operator dictionary, complete single-scalar survivor dimensions through degree eight, and three prospectively fixed off-diagonal physical pairings are checked in both SO7 and Sp3. The scored prerequisite L-D10 remains partial.
 
-**Next calculation:** Freeze three new sectors and derive their duality predictions before either direct calculation.
+**Next calculation:** Complete the perturbative census required by L-D10 before crediting this gate.
 
 #### Source test L-F06
 
@@ -1539,7 +1539,7 @@ Maximum: **13 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md).
+**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [so7_sp3_protected_scalar_pairings](https://github.com/lbotao399-stack/quantum-lifts-results/blob/05714d63cbfa1506d5ce9aa6369ad09253e93f6a/algorithms/so7_sp3_protected_pairings/README.md).
 
 ### L-F07
 

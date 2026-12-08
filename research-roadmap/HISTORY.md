@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Protected scalar pairings under orthogonal-symplectic duality
+
+The common rank-three Weyl measure predicts the two-point forms of the entire single-scalar charge window through degree eight. Direct defining-matrix Wick contractions for $SO(7)$ and $Sp(3)$ reproduce the three registered off-diagonal ratios and the full Gram matrices of ranks $1,2,3,4$. The broader perturbative census required by L-F06 is open. [Predictions, operator dictionary and physical coefficients](../algorithms/so7_sp3_protected_pairings/README.md)
+
 ## Complete four-colour level 24
 
 The four-colour Taylor diagram $(5,3,2,1)$ resolves the last 21 charges at level 24. An independent product calculation at $(1,1,3,3,3)$ gives seven nonzero minors of total order $16937$ at each prime. All 475 charges now have exact final dimension, stable image, proper-product rank and quotient by translations. [Full level and the three higher-degree diagrams](../algorithms/su_full_jet_census_20261206/README.md#complete-four-colour-level-24)

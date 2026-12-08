@@ -74,7 +74,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-D05](MILESTONES.md#f-d05) | A mechanism that proves an unbounded family | 1 / 1 | met |
 | [L-F04](MILESTONES.md#l-f04) | One lifted fortuitous class has an explicit recombining multiplet | 1 / 1 | met |
 | [L-F05](MILESTONES.md#l-f05) | Quantum products predict lifts beyond undressed classes | 0 / 1 | open |
-| [L-F06](MILESTONES.md#l-f06) | S-duality makes successful new operator-level predictions | 0 / 1 | open |
+| [L-F06](MILESTONES.md#l-f06) | S-duality makes successful new operator-level predictions | 0 / 1 | partial |
 | [L-F07](MILESTONES.md#l-f07) | A giant-graviton description reproduces a fortuitous result | 1 / 1 | met |
 | [L-F08](MILESTONES.md#l-f08) | One physical mechanism explains and predicts the observed patterns | 0 / 1 | open |
 | [F-E01](MILESTONES.md#f-e01) | A uniform first-differential lift family | 2 / 2 | met |
