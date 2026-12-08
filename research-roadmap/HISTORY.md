@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Four-colour cohomology at high dotted spin
+
+The native rotation $(5,1,5,0,0)$ fixes the odd and even multiplicities $50$ and $51$ of $(6,2,1,1,1)$. This resolves $24+45+36+15=120$ additional ordinary charges at levels 25 through 28. At $(5,0,5,1,0)$ the independently evaluated proper-product determinants have total order $389$. [Charge and rank certificates](../algorithms/su_full_jet_census_20261206/README.md#four-colour-cohomology-at-high-dotted-spin)
+
 ## A differentiated-scalar constraint at the seventh power
 
 In the $F_4$ scalar-singlet channel the native marked split gives $24624^2=606341376$. This imposes one independent constraint after the mixed-ghost equations, giving the combined homogeneous upper bound $3511-1=3510$. The full inhomogeneous intersection remains open. [Marked cochain, invariant projection and receipt](../algorithms/f4_complete_source_20261124/D04_STATUS.md#a-differentiated-scalar-constraint-on-the-singlet)

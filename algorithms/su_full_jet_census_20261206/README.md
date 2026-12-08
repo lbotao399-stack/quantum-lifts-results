@@ -2354,3 +2354,37 @@ for n in 3 4; do
   python -B review_stable_product_descendants.py --repository "$production" --window "$window.json" --packet "$joint.json" --verify "$joint-review.json"
 done
 ~~~
+
+## Four-colour cohomology at high dotted spin
+
+At dotted-first weight $(5,1,5,0,0)$ the native differential minors and the independent second-prime calculation give length-five through length-ten dimensions $(5,53,113,110,34,2)$. Subtracting the previously determined summands leaves one new Taylor diagram, $(6,2,1,1,1)$, with length multiplicities $(5,29,42,22,3,0)$. The charge-conjugation indices saturate the odd and even upper bounds $5+42+3=50$ and $29+22=51$. [Native minors](data/su4-degree11-edge-51500.zip) · [Independent length reconstruction](data/su4-high-spin-level28-lengths-review.json)
+
+| Level | Additional ordinary charges | Additional final dimension |
+|---:|---:|---:|
+| 25 | 24 | 155700 |
+| 26 | 45 | 158835 |
+| 27 | 36 | 64680 |
+| 28 | 15 | 10659 |
+| Total | 120 | 389874 |
+
+Including the unit, $4142+120=4262$ of the $5543$ charges have exact final dimension, with sum $3020894+389874=3410768$. The product test at $(5,0,5,1,0)$ gives six full-rank determinants at each prime, of orders $12,83,139,119,34,2$. These $389$ proper products exhaust this charge. Together with the earlier product tests they determine the product rank on all $4261$ classified positive charges, including $21$ of dimension zero. Their stable image has total dimension $3410767$. [Complete charge table](data/su4-high-spin-level28-charges.json) · [Signed-cycle check](data/su4-high-spin-level28-charges-review.json) · [Product determinants](data/su4-high-spin-products-review.json) · [Stable ranks](data/su4-high-spin-level28-stable-products.json) · [Translation quotient](data/su4-high-spin-level28-descendants-review.json)
+
+Replay from this directory with the production checkout and the pinned four-colour derivative-free input used above.
+
+~~~sh
+base=data/su4
+source="$scratch/su4-bmn.json"
+census="$base-level24-ten-edges.json"
+lengths="$base-high-spin-level28-lengths.json"
+charges="$base-high-spin-level28-charges.json"
+window="$base-high-spin-level28-stable-products.json"
+joint="$base-high-spin-level28-descendants.json"
+python -B review_rotation_length_extension.py --repository "$production" --source "$source" --census "$census" --packet "$lengths" --verify "$base-high-spin-level28-lengths-review.json"
+python -B review_exact_window_charges.py --repository "$production" --source "$source" --census "$census" --extension "$lengths" --cartan "$base-graviton-page-bounds.json" --packet "$charges" --verify "$base-high-spin-level28-charges-review.json"
+python -B review_evaluated_product_faces.py --repository "$production" --source "$source" --charges "$charges" --packet "$base-high-spin-products.json" --verify "$base-high-spin-products-review.json"
+set -- --source "$source" --charges "$charges"
+for suffix in level24-formal next-rotation further-rotations; do set -- "$@" --previous-charges "$base-$suffix-charges.json"; done
+for suffix in evaluated-products level24-balanced-products higher-graviton-faces degree-13-products high-spin-products; do set -- "$@" --faces "$base-$suffix.json"; done
+python -B review_stable_colour_window.py --repository "$production" "$@" --packet "$window" --verify "$base-high-spin-level28-stable-products-review.json"
+python -B review_stable_product_descendants.py --repository "$production" --window "$window" --packet "$joint" --verify "$base-high-spin-level28-descendants-review.json"
+~~~

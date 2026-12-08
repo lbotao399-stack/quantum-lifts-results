@@ -2,6 +2,8 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
+At four colours, the degree-eleven Taylor diagram $(6,2,1,1,1)$ fixes the final dimension on 120 additional charges. The resolved dimension through level 28 increases by $389874$ to $3410768$, including the unit. Six proper-product minors determine the remaining product ranks on these charges. [Cohomology by level and product determinants](algorithms/su_full_jet_census_20261206/README.md#four-colour-cohomology-at-high-dotted-spin)
+
 Six product calculations at Taylor degrees thirteen and fourteen give $4127$ independent diagonal trace products. Stable, proper-product and dotted-translation ranks now cover all $5938$ three-colour and $4141$ four-colour positive charges with known classical dimensions. [Trace determinants and quotient ranks](algorithms/su_full_jet_census_20261206/README.md#proper-products-at-taylor-degrees-thirteen-and-fourteen)
 
 The eleven new Taylor multiplicities fix the classical and final formal dimensions on 225 further three-colour charges and 39 four-colour charges. The new dimensions sum to $181188+57432=238620$. [Native ranks and character checks](algorithms/su_full_jet_census_20261206/README.md#eleven-further-taylor-multiplicities)
