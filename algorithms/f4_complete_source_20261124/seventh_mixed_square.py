@@ -1,7 +1,7 @@
 """Solve complete colour blocks of the seventh-power mixed-ghost Ward equation."""
 import argparse
 from collections import defaultdict
-from functools import cache
+from functools import lru_cache
 from itertools import combinations_with_replacement
 import json
 from math import gcd, lcm
@@ -10,10 +10,11 @@ import sys
 
 from flint import fmpq, fmpz_mat
 
+from seventh_minimal_scalar import CARTAN_POWERS, MinimalPower, integer_kernel
 from seventh_spectators import native_paths
 
 
-def run(repository, scalar):
+def run(repository, scalar, minimal=None, compact_certificate=False):
     page = native_paths(repository)
     sys.path.insert(0, str(page.parent / "eight_albert_review"))
     from colour import Colour, add, apply, compact, items, wedge
@@ -22,13 +23,19 @@ def run(repository, scalar):
 
     colour = Colour()
     harmonics = Harmonics(colour)
-    pairs = list(combinations_with_replacement(range(52), 2))
-    by_weight = defaultdict(list)
-    for i, j in pairs:
-        by_weight[tuple(x+y for x,y in zip(colour.weights[i],colour.weights[j]))].append((i,j))
+    power = None
+    if scalar in CARTAN_POWERS:
+        degree = CARTAN_POWERS[scalar]
+        power = MinimalPower(minimal or repository/"algorithms/f4_resume_20261204/native26.json.gz",colour,degree)
+    else:
+        by_weight = defaultdict(list)
+        for i,j in combinations_with_replacement(range(52),2):
+            by_weight[tuple(x+y for x,y in zip(colour.weights[i],colour.weights[j]))].append((i,j))
 
-    @cache
+    @lru_cache(32768)
     def act(root, pair):
+        if power is not None:
+            return power.act(root,pair)
         if scalar == "harmonic-three":
             return colour.act(root,pair)
         i, j = pair
@@ -40,6 +47,8 @@ def run(repository, scalar):
         return compact(out)
 
     def reverse(pair):
+        if power is not None:
+            return power.reverse(pair)
         if scalar == "harmonic-three":
             transformed = [harmonics.mirror[k] for k in items(pair)]
             dest,sign = wedge([i for i,_ in transformed])
@@ -54,17 +63,18 @@ def run(repository, scalar):
             return harmonics.seed_basis(5,i,j)
         left = colour.weight(harmonics.high[5][i])
         right = colour.weight(harmonics.high[5][j])
-        slots = by_weight[tuple(a-b for a,b in zip(left,right))]
+        weight = tuple(a-b for a,b in zip(left,right))
+        slots = power.words(weight) if power is not None else by_weight[weight]
         equations = defaultdict(dict)
         for column,pair in enumerate(slots):
-            vector = colour.shifted({pair:1},eigenvalue)
+            vector = power.shifted(pair,eigenvalue) if power is not None else colour.shifted({pair:1},eigenvalue)
             for dest,x in vector.items():
                 equations["Casimir",dest][column] = x
             for tag, roots, powers in (("raise",colour.data["raising"],harmonics.labels[5,j]),
                                       ("lower",colour.data["lowering"],harmonics.labels[5,i])):
-                for k,(root,power) in enumerate(zip(roots,powers)):
+                for k,(root,string_length) in enumerate(zip(roots,powers)):
                     vector = {pair:1}
-                    for _ in range(power+1):
+                    for _ in range(string_length+1):
                         vector = apply(lambda term: act(root,term),vector)
                     for dest,x in vector.items():
                         equations[tag,k,dest][column] = x
@@ -72,6 +82,9 @@ def run(repository, scalar):
                 dest, s = reverse(pair)
                 add(equations["exchange",dest],column,s)
                 add(equations["exchange",pair],column,-1)
+        if power is not None and power.degree >= 5:
+            vectors = integer_kernel(equations.values(), len(slots))
+            return [{p:x for p,x in zip(slots, v, strict=True) if x} for v in vectors]
         rows = []
         for eq in equations.values():
             den = lcm(*(int(fmpq(v).denominator) for v in eq.values()))
@@ -101,12 +114,20 @@ def run(repository, scalar):
                 for dest,y in act(root,pair).items():
                     add(out,(col,dest),factor*x*y)
 
-    model = SymmetricDescent()
     columns, types = [], []
-    sectors = ([((0,0,0,0),0),((0,0,0,2),26),((2,0,0,0),40)] if scalar == "square"
-               else [((0,0,2,0),54)])
+    seed_vectors = {(i,j):{} for i in range(2) for j in range(2)}
+    if power is not None:
+        highest = max(power.weights,key=lambda w:colour.scalar_product(w,colour.rho2))
+        highest = tuple(power.degree*x for x in highest)
+        eigen = colour.scalar_product(highest,tuple(x+y for x,y in zip(highest,colour.rho2)))
+        if eigen != power.degree*(power.degree+11):
+            raise ArithmeticError("The highest Cartan power has inconsistent Casimir eigenvalue")
+        sectors = [((0,0,0,power.degree),int(eigen))]
+    else:
+        sectors = ([((0,0,0,0),0),((0,0,0,2),26),((2,0,0,0),40)] if scalar == "square"
+                   else [((0,0,2,0),54)])
     def labels(key):
-        return key if scalar == "square" else items(key)
+        return items(key) if scalar == "harmonic-three" else key
     for weight,eigenvalue in sectors:
         start = len(columns)
         for i in range(2):
@@ -122,17 +143,32 @@ def run(repository, scalar):
                     col = len(columns)
                     columns.append(dict(ghosts=[i,j],weight=weight,
                                         seed=[[*labels(p),x] for p,x in sorted(vector.items())]))
-                    model.vectors[i,j].update({(col,p):v for p,v in vector.items()})
+                    seed_vectors[i,j].update({(col,p):v for p,v in vector.items()})
                     if i != j:
                         phase = harmonics.phase[5,j]/harmonics.phase[5,i]
                         for p,x in vector.items():
                             dest,s = reverse(p)
-                            model.vectors[j,i][col,dest] = phase*s*x
+                            seed_vectors[j,i][col,dest] = phase*s*x
         types.append(dict(weight=weight,eigenvalue=eigenvalue,start=start,stop=len(columns)))
+    model = SymmetricDescent()
+    if compact_certificate:
+        if power is None or len(types) != 1:
+            raise ValueError("The compact certificate requires one highest Cartan power")
+        from seventh_mixed_kernel import compact_rank
+        rows, receipt = compact_rank(model, seed_vectors, types[0], power)
+        return dict(scalar=scalar,columns=columns,rows=rows,types=types,rational_substitution=receipt)
     matrix = {}
-    for r in range(52):
-        for (column,pair),v in model.test(0,0,r).items():
-            matrix.setdefault((r,*labels(pair)),{})[column] = v
+    batch = 2 if power is not None and power.degree >= 5 else len(columns)
+    for first in range(0,len(columns),batch):
+        model.vectors = {key:{term:x for term,x in values.items() if first <= term[0] < first+batch}
+                         for key,values in seed_vectors.items()}
+        for r in range(52):
+            for (column,pair),value in model.test(0,0,r).items():
+                matrix.setdefault((r,*labels(pair)),{})[column] = value
+            if batch < len(columns) and r%4 == 3:
+                model.upper_vector.cache_clear()
+        model.upper_vector.cache_clear()
+        model.lower_vector.cache_clear()
     data = []
     for key, row in sorted(matrix.items()):
         den = lcm(*(int(fmpq(v).denominator) for v in row.values()))
@@ -155,9 +191,11 @@ def run(repository, scalar):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repository",type=Path,required=True)
-    parser.add_argument("--scalar",choices=("square","harmonic-three"),default="square")
+    parser.add_argument("--scalar",choices=("square","harmonic-three",*CARTAN_POWERS),default="square")
+    parser.add_argument("--minimal",type=Path,help="Pinned native 26-dimensional representation for its Cartan powers")
+    parser.add_argument("--compact",action="store_true",help="Save a rank minor and substitute every rational kernel vector on all colours")
     parser.add_argument("--out",type=Path,required=True)
     a = parser.parse_args()
-    result = run(a.repository.resolve(),a.scalar)
+    result = run(a.repository.resolve(),a.scalar,a.minimal,a.compact)
     a.out.write_text(json.dumps(result,separators=(",",":"))+"\n")
     print(json.dumps(result["types"]),flush=True)

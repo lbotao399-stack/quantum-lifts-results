@@ -10,8 +10,8 @@
     },
     {
       "path": "D04_STATUS.md",
-      "bytes": 9485,
-      "sha256": "ca8066f2fa781ce18d0d1fc45e8186608040a9ae56a8581895490199fe4fc7f0"
+      "bytes": 12563,
+      "sha256": "86150a62ad1072153e1fa49f2c74b0e739415d0286b33e4507c86b50304ad3c1"
     },
     {
       "path": "METHOD_AUDIT.md",
@@ -84,6 +84,26 @@
       "sha256": "e410d986da462cc2abd48908c97b207b5552815652b4a222a5523e09b6a0328c"
     },
     {
+      "path": "data/seventh-mixed/minimal-cube-review.json",
+      "bytes": 969,
+      "sha256": "65e556078736ecfed2b0173e69f27c1f9be975ef3accaab190e8344b92ab97dd"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-cube.json.gz",
+      "bytes": 62685,
+      "sha256": "869ab6deab18418576a9819194d9b8731bb8592c31e32218713e4c2790091a3e"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-fourth-review.json",
+      "bytes": 1220,
+      "sha256": "f3c5e92943498afadf66cd605a75b90d795e5f0c795f68d7491fad5890b51c2f"
+    },
+    {
+      "path": "data/seventh-mixed/minimal-fourth.json.gz",
+      "bytes": 626826,
+      "sha256": "a9557bed4d216389fef3724ccff6372b61e8a315f4e72d5e6ca9c692895625d4"
+    },
+    {
       "path": "data/seventh-mixed/square-review.json",
       "bytes": 1189,
       "sha256": "2a1f474900da785aa131a3faef2f6e4902c57e6c67cc3f8f7fd0ec056475f8d7"
@@ -150,8 +170,8 @@
     },
     {
       "path": "publication.py",
-      "bytes": 4294,
-      "sha256": "b95d2022e5f8004952e2eb5264cf10de5a61dfe9ced50c29724a05bc56620eed"
+      "bytes": 4833,
+      "sha256": "357483472fc756ed0e12607193163188ffeb597f42870e6469789e5894fd5d41"
     },
     {
       "path": "rebuild_albert_extension.py",
@@ -179,14 +199,24 @@
       "sha256": "b2fe85e23d6dbdafd94aa2f857434fc08d5ef7ae98330b742262066780bb3669"
     },
     {
+      "path": "seventh_minimal_scalar.py",
+      "bytes": 7843,
+      "sha256": "3be5d287525f16525a10adf48d5dc3ca8e38ba91751f79bb7e2c2c6021c76079"
+    },
+    {
       "path": "seventh_mixed_dual.py",
-      "bytes": 8391,
-      "sha256": "4ed75488726dc3603dcfac48fc27694acebd325d83b5ffd69de661b76474ffad"
+      "bytes": 18018,
+      "sha256": "3630477710bccddc0c3e96bcc60449671cbde7bdb0f2b084cafd1ba372ae7c15"
+    },
+    {
+      "path": "seventh_mixed_kernel.py",
+      "bytes": 3083,
+      "sha256": "1d6ee4d24113de62a416015ac708f0a4998b14e46547b070ceff6c966026183b"
     },
     {
       "path": "seventh_mixed_square.py",
-      "bytes": 7279,
-      "sha256": "9563bca9305d1a1463645c0c9744587d785763bb61ea9a761d41d57a566fd79d"
+      "bytes": 9840,
+      "sha256": "79407b2d5bfa5492a1d8cd68709d1c249abbda1ea4dfef05db9578f623f80588"
     },
     {
       "path": "seventh_scalar_ward_replay.json",
@@ -859,6 +889,12 @@
   "public_input_repository": "lbotao399-stack/quantum-lifts-results",
   "input_file_count": 100,
   "input_bytes": 2724659,
+  "seventh_minimal_input": {
+    "commit": "d7f5f88bc17ba457654cc00d00fc412c778e4064",
+    "path": "algorithms/f4_resume_20261204/native26.json.gz",
+    "bytes": 1406,
+    "sha256": "49ceb60f78e9ac681a1a7c627ebb90b14dfe17e5e773214fc4cc1dd95e6cc8e0"
+  },
   "result_scope": "Complete sixth-power second-map zero from the audited public full-rank theorem and the fresh exact direct closed-factor proof.",
   "fresh_native_complete_minor_rebuilt": false,
   "literal_extension_entries": 150850,

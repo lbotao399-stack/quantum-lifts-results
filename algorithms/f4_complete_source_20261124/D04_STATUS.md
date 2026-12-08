@@ -187,3 +187,61 @@ do
   cmp "$scratch/$scalar-review.json" "data/seventh-mixed/$scalar-review.json"
 done
 ~~~
+
+## Symmetric powers of the 26-dimensional colour representation
+
+The highest Dynkin label of the native 26-dimensional module is $(0,0,0,1)$.
+In its symmetric power of degree $k$, the highest vector to the power $k$
+spans the top weight $(0,0,0,k)$. Its Casimir eigenvalue in the native metric
+is $k(k+11)$. For any lower dominant highest weight the difference of Casimir
+eigenvalues is the inner product of the weight difference with the sum of
+the two weights and twice the Weyl vector. The first argument is a nonzero
+sum of positive roots and the second is strictly dominant. Thus this
+eigenvalue selects precisely one irreducible copy.
+
+| Scalar Dynkin label | Casimir | Ghost-channel multiplicities in character-inventory order | Mixed rank | Rational nullity | Minor modulo 1009 |
+|---|---:|---|---:|---:|---:|
+| $(0,0,0,3)$ | 42 | $4,3,7$ | 13 | 1 | 507 |
+| $(0,0,0,4)$ | 60 | $6,6,12$ | 23 | 1 | 51 |
+
+The 52 matrices satisfy all $52\cdot51/2=1326$ native bracket identities.
+The simple-root intertwining equations on the minimal module determine the
+longest Weyl representative up to a scalar. Its square is the identity and
+preservation of the invariant cubic fixes its sign. The independent
+calculation instead multiplies simple-root exponentials and fixes the torus
+factor on the native adjoint. On each integral extremal vector it tests the
+simple-root strings, the normally ordered Casimir and the identical-ghost
+exchange. The independent seed ranks equal the three character multiplicities
+in each row.
+
+For the cubic row, all $1512\cdot14=21168$ possible matrix entries agree with
+the transposed bracket calculation modulo 1009. For the quartic row, all
+$7380\cdot24=177120$ agree. The nonzero minors give rational rank lower
+bounds. Multiplication of the full integer numerator matrices by the
+respective primitive kernel vectors gives zero in every coordinate.
+Each scalar representation occurs once in the six-scalar quotient, so the
+remaining homogeneous dimension is at most
+
+$$
+3547-13-23=3511.
+$$
+
+[Cubic matrix](data/seventh-mixed/minimal-cube.json.gz) ·
+[Cubic rank and seed checks](data/seventh-mixed/minimal-cube-review.json) ·
+[Quartic matrix](data/seventh-mixed/minimal-fourth.json.gz) ·
+[Quartic rank and seed checks](data/seventh-mixed/minimal-fourth-review.json)
+
+Use the same pinned production checkout as above. Obtain the minimal matrices
+from [their immutable source](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d7f5f88bc17ba457654cc00d00fc412c778e4064/algorithms/f4_resume_20261204/native26.json.gz).
+
+~~~sh
+for scalar in minimal-cube minimal-fourth
+do
+  python -B seventh_mixed_square.py --repository "$production" --minimal "$minimal" \
+    --scalar "$scalar" --out "$scratch/$scalar.json"
+  gzip -dc "data/seventh-mixed/$scalar.json.gz" | cmp - "$scratch/$scalar.json"
+  python -B seventh_mixed_dual.py --repository "$production" --minimal "$minimal" \
+    --packet "$scratch/$scalar.json" --out "$scratch/$scalar-review.json"
+  cmp "data/seventh-mixed/$scalar-review.json" "$scratch/$scalar-review.json"
+done
+~~~
