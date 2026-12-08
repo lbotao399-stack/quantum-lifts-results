@@ -1,5 +1,9 @@
 # Roadmap history
 
+## Seventh-power adjoint marked-scalar sector
+
+The five-spectator quotient leaves one adjoint marking. Cartan evaluations on the projected Gram split are nonzero in all three summands $1,324,1053$. The split is disjoint from the scalar-bracket image, so the prescribed Ward functional can vanish on the entire marked adjoint. An independent exact calculation reproduces the Cartan minor $-69120/91$ and the two proportional ghost rows. [Sector proof](../algorithms/f4_complete_source_20261124/D04_STATUS.md#the-adjoint-marked-scalar-sector-has-zero-second-pairing)
+
 ## Four-colour cohomology at high dotted spin
 
 The native rotation $(5,1,5,0,0)$ fixes the odd and even multiplicities $50$ and $51$ of $(6,2,1,1,1)$. This resolves $24+45+36+15=120$ additional ordinary charges at levels 25 through 28. At $(5,0,5,1,0)$ the independently evaluated proper-product determinants have total order $389$. [Charge and rank certificates](../algorithms/su_full_jet_census_20261206/README.md#four-colour-cohomology-at-high-dotted-spin)

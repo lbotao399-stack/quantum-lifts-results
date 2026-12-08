@@ -274,3 +274,54 @@ The independent contraction starts with the ordered native colour pair $(42,19)$
 ~~~sh
 python -B seventh_marked_singlet.py --repository "$production" --verify data/seventh-mixed/marked-scalar-singlet.json
 ~~~
+
+## The adjoint marked-scalar sector has zero second pairing
+
+Consider a classical cycle whose differentiated-scalar terms transform in the adjoint on the six scalar slots, one of which is marked. Allow arbitrary matter-fermion and second-ghost terms in the cycle. Its incoming second pairing at $S^7$ vanishes.
+
+First remove brackets among the five scalar spectators. Replace such a bracket by its matter-fermion primitive. Applying $Q_0$ gives the original marked term plus a signed matter-fermion term. Their sum is a classical boundary and $Q_1$ vanishes on the marked term. The [first Ward identity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c778cd7c3ceb72ad8082d791b2aee5f0df082164/algorithms/dual_singlets_20261118/f4/j36_source/focused_powers/seventh_ward.md) therefore gives zero prescribed pairing on the split of the original term.
+
+The distinguished scalar is an adjoint. Self-duality gives its adjoint multiplicity after this reduction by pairing the five-spectator quotient with the adjoint tensor square. In the following equations the integers denote irreducible colour dimensions.
+
+$$
+\operatorname{Sym}^2(52)=1\oplus324\oplus1053,\qquad
+\Lambda^2(52)=52\oplus1274.
+$$
+
+In this order the five-spectator quotient has multiplicities $(0,0,0,1,0)$. There is exactly one marked adjoint copy. The unmarked six-scalar quotient has multiplicities $(1,1,1,0,0)$. [Five-spectator character](data/seventh-spectators/character.json) · [Six-scalar character](seventh_ward_complete_inventory.json)
+
+Use the [marked Gram determinant above](#a-differentiated-scalar-constraint-on-the-singlet). Before splitting, act with one external adjoint colour on the marked scalar. After splitting, the emitted ghost supplies the other adjoint action on that same occurrence. Antisymmetrization in the two actions gives their commutator summed over the six occurrences. This is the total gauge action on an invariant polynomial and vanishes. Thus the colour map factors through $\operatorname{Sym}^2(52)$ already before dividing by scalar brackets.
+
+Project the ordered pair of open colours onto the three native Casimir eigenvalues $0,26,40$. Evaluate the resulting scalar polynomials on the commuting Cartan triple $(0,1,2)$. For diagonal input pairs $(0,0)$ and $(3,3)$ the results are
+
+$$
+\begin{pmatrix}
+864/13 & 3520/91 & -736/7 \\
+432/13 & 720/91 & -288/7
+\end{pmatrix},\qquad
+\frac{864}{13}\frac{720}{91}-\frac{432}{13}\frac{3520}{91}
+=-\frac{69120}{91}.
+$$
+
+Every scalar bracket vanishes on this triple. Each column is nonzero, so the split is nonzero on each of the three distinct irreducible summands even after passage to the quotient. Its full colour image therefore meets the scalar-bracket image in zero. This also shows that the marked Gram construction spans the one surviving adjoint copy. Tensoring with the quotient by the pure and mixed ghost brackets preserves the zero intersection. Taking gauge, spin and flavour invariants preserves it as well.
+
+Extend the prescribed matter-fermion functional by zero on this complementary image. The spectator-bracket terms already have zero prescribed value. This solves all differentiated-scalar equations from the marked adjoint simultaneously with the matter-fermion and ghost equations. A nonzero incoming second pairing consequently requires a differentiated-scalar component of another marked colour type.
+
+The homogeneous constraint can also be read in the existing [symmetric-square mixed kernels](data/seventh-mixed/square.json.gz). Pull a covector back through the Gram colour map and use the three stored primitive kernel vectors in Casimir order. With the native highest four-plus word and the two lowest five-minus words, the only external colours allowed by weight are respectively $47$ and $31$. The two rows are
+
+$$
+\begin{pmatrix}
+741 & -1457790048 & 455559390 \\
+-1496 & 2943122688 & -919725840
+\end{pmatrix}
+=
+\begin{pmatrix}741\\-1496\end{pmatrix}
+\begin{pmatrix}1&-1967328&614790\end{pmatrix}.
+$$
+
+Raising the lowest ghost while fixing the highest, then lowering the first factor by induction, generates both complete tensor products. These two rows thus give rank one on three mixed-kernel lines. This accounts for the rank one already used in the bound $3510$. The inhomogeneous test on the other marked colour types remains open. [Exact rows](data/seventh-mixed/marked-adjoint.json) · [Independent character, Gram-cofactor and transposed ghost check](data/seventh-mixed/marked-adjoint-review.json)
+
+~~~sh
+python -B seventh_marked_adjoint.py --repository "$production" --verify data/seventh-mixed/marked-adjoint.json
+python -B review_seventh_marked_adjoint.py --repository "$production" --verify data/seventh-mixed/marked-adjoint-review.json
+~~~
