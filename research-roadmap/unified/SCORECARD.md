@@ -115,7 +115,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | F-B05 | F-B04 | Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks. |
 | F-B07 | F-B06 | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
 | F-C06 | None | Build a family registry with common constructions, three members per family and explicit equivalence exclusions. |
-| L-D04 | None | Compute the scalar-bracket intersection for the remaining non-adjoint marked colours with every mixed and homogeneous correction retained. |
+| L-D04 | None | Solve the remaining mixed-ghost blocks and test the prescribed scalar-bracket functional on the intersection with the remaining marked-scalar image. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).
