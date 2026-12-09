@@ -1,0 +1,150 @@
+{
+  "cases": [
+    {
+      "known_outcome": "zero",
+      "name": "historical-negative",
+      "quotient": "negative-quotient",
+      "source": "small-full",
+      "target": "negative-target-full",
+      "weight": [
+        3,
+        2,
+        3,
+        1,
+        0
+      ]
+    },
+    {
+      "known_outcome": "positive",
+      "name": "historical-positive",
+      "quotient": "positive-quotient",
+      "source": "positive-source-full",
+      "target": "positive-target-full",
+      "weight": [
+        3,
+        3,
+        5,
+        0,
+        0
+      ]
+    }
+  ],
+  "failed_replays_preserved": true,
+  "historical_admission": "Only the four explicit historical SHA256-pinned full packets; missing exact kernels are recomputed on all original raising coordinates.",
+  "input_pins": [
+    {
+      "bytes": 2483,
+      "path": "algorithms/discovery_identity_20261205/controls/small-full/receipt.json",
+      "sha256": "fd9a274e77c468c541df9485af053f469010179ec43def5242da4737034958d2"
+    },
+    {
+      "bytes": 31837,
+      "path": "algorithms/discovery_identity_20261205/controls/small-full/identity_packet.json.gz",
+      "sha256": "d7abbfc50306a5ee5f844d9faeafa305eb5e3d1825cf5783e4aa499176761a48"
+    },
+    {
+      "bytes": 793,
+      "path": "algorithms/discovery_identity_20261205/controls/negative-target-full/receipt.json",
+      "sha256": "eedb3b16b1d2da1ef8675e2ff553a903814c5fae7833035c6d23272a1dc6b276"
+    },
+    {
+      "bytes": 14577,
+      "path": "algorithms/discovery_identity_20261205/controls/negative-target-full/identity_packet.json.gz",
+      "sha256": "db70d3afdc645104becb946494064ff2b000a4b548608c824e8c574d47f6d6bc"
+    },
+    {
+      "bytes": 2731,
+      "path": "algorithms/discovery_identity_20261205/controls/negative-quotient/receipt.json",
+      "sha256": "7453e85128caaca75f9bf3d70246a6bdc86d43b506898bfcd55d48be0eeb3f7b"
+    },
+    {
+      "bytes": 822,
+      "path": "algorithms/discovery_identity_20261205/controls/negative-quotient/quotient_packet.json.gz",
+      "sha256": "0c1613341c6bff3236e87fe06af4b37c2c565f64f0e82c333f5dfc8ca1583d56"
+    },
+    {
+      "bytes": 13793,
+      "path": "algorithms/discovery_identity_20261205/controls/positive-source-full/receipt.json",
+      "sha256": "17d236cea0cd5a68f451f53145177aaf1dd922b3018c798899bc586140001598"
+    },
+    {
+      "bytes": 285944,
+      "path": "algorithms/discovery_identity_20261205/controls/positive-source-full/identity_packet.json.gz",
+      "sha256": "cc533ad5b8f0c9d16e0526f544eef910dcdb09d392fd62b1a0a9c32a987cc443"
+    },
+    {
+      "bytes": 799,
+      "path": "algorithms/discovery_identity_20261205/controls/positive-target-full/receipt.json",
+      "sha256": "6985969938cff0a98031276abcd0dd149d741126739803a12df24d351cb86ad7"
+    },
+    {
+      "bytes": 311822,
+      "path": "algorithms/discovery_identity_20261205/controls/positive-target-full/identity_packet.json.gz",
+      "sha256": "855d26219e0f1ce719f54d3a324fe426d0d5ee8a525cb5656513502e546a0d83"
+    },
+    {
+      "bytes": 41423,
+      "path": "algorithms/discovery_identity_20261205/controls/positive-quotient/receipt.json",
+      "sha256": "61a2b7fcfb119ab3677db40bc6ddbe4aa73fa4f59d9e22942eaca38079f71c92"
+    },
+    {
+      "bytes": 865399,
+      "path": "algorithms/discovery_identity_20261205/controls/positive-quotient/quotient_packet.json.gz",
+      "sha256": "a9b5489832781ed43f2123b80c288906e39b7e091e2f163144744e79289c065d"
+    }
+  ],
+  "new_scientific_points": 0,
+  "previous_registration_commit": "ed6e5bc963c2bc01e7012ed31562397a9e9e738b",
+  "requirements": [
+    "complete literal identity spaces",
+    "all independent highest directions",
+    "all Q0 and Cartan equations",
+    "full exact quotient and separating pairings"
+  ],
+  "reviewer": "algorithms/pro_budget_independent_20261209/full_identity_review_v2.py",
+  "schema": "complete-independent-identity-historical-controls-v2",
+  "scientific_base_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+  "source_pins": [
+    {
+      "bytes": 28254,
+      "path": "algorithms/pro_budget_independent_20261209/full_identity_review.py",
+      "sha256": "25af3d0a101661d1cbf395d0499f5cb3be59351e6e43b301d6817f9dc4795f6f"
+    },
+    {
+      "bytes": 2908,
+      "path": "algorithms/pro_budget_independent_20261209/register_controls.py",
+      "sha256": "5c084e86d5646b8c72efabc4127a02feaa5818cd17e4f323dfd1d5a73d3e65d2"
+    },
+    {
+      "bytes": 3677,
+      "path": "algorithms/pro_budget_independent_20261209/README.md",
+      "sha256": "3d16dc689c1757636a37f00d19683ec550114a09803d977a37201f5232c4d61e"
+    },
+    {
+      "bytes": 15688,
+      "path": "algorithms/native_solver_20261204/sp3_verify.py",
+      "sha256": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018"
+    },
+    {
+      "bytes": 7261,
+      "path": "algorithms/symplectic_independent_20261204/characters.py",
+      "sha256": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876"
+    },
+    {
+      "bytes": 32397,
+      "path": "algorithms/pro_budget_independent_20261209/full_identity_review_v2.py",
+      "sha256": "97c36702dad11353a901a9b102d6be86a6ad057bceb8d5f6c28b1b1421439e50"
+    },
+    {
+      "bytes": 2557,
+      "path": "algorithms/pro_budget_independent_20261209/HISTORICAL_SCHEMA_REVIEW.md",
+      "sha256": "63f9b6cb476318cfaf61e88046865e9ffecdf730feaaf75e5f30864cc469714e"
+    },
+    {
+      "bytes": 635,
+      "path": "algorithms/pro_budget_independent_20261209/controls/pre-execution-schema-rejection-v1.json",
+      "sha256": "21fff7f0211f68c07e6daeb4939a72630700fc448f2208a23cd1d8c271edddc4"
+    }
+  ],
+  "state": "Prospectively fixed old-answer replay; no unknown task is selected or evaluated"
+}

@@ -1,0 +1,14 @@
+{
+  "issues": [
+    "Authenticated historical full packets omit later mode fields.",
+    "Three historical full packets lack rational highest lifts.",
+    "Exact bases may have different normalizations."
+  ],
+  "new_scientific_points": 0,
+  "registration_commit": "ed6e5bc963c2bc01e7012ed31562397a9e9e738b",
+  "replay_executed": false,
+  "resolution": "A separate v2 reviewer reconstructs full historical kernels and checks equality of complete exact spans; no input or v1 source changes.",
+  "schema": "pre-execution-independent-schema-review-v1",
+  "status": "rejected-before-execution",
+  "unknown_discovery_task_selected": false
+}

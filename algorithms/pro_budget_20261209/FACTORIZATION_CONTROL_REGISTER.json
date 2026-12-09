@@ -1,0 +1,48 @@
+{
+  "Pro_budget_trial_claim": false,
+  "acceptance": [
+    "Same complete raw source and exact image/nullity",
+    "All full original differential and raising equations checked independently",
+    "Complete homogeneous spans equal",
+    "Particular-solution difference lies in the full common kernel",
+    "Inconsistent targets have full literal separating witnesses"
+  ],
+  "date": "2026-12-09",
+  "existing_source_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+  "factored_guards": {
+    "coefficient_bit_limit": 16384,
+    "maximum_joint_entries": 10000000,
+    "maximum_raising_matrix_entries": 10000000,
+    "maximum_source_words": 100000,
+    "operation_limit": 50000000,
+    "stored_entry_limit": 10000000
+  },
+  "historical_registration_sha256": "da2cf1545472b20373037de3712df46d50892ee18a44c1de1851bcff42d76344",
+  "independent_method": "FLINT rational row reduction and separately implemented literal maps, in addition to the complete independent reference algorithm.",
+  "new_finite_rank_class_claim": false,
+  "new_unknown_window_disclosed": false,
+  "prospective_policy": "Publish this registration and the three new source/proof files before executing these controls; preserve every failed attempt.",
+  "reference_guards": {
+    "coefficient_bit_limit": 16384,
+    "maximum_joint_entries": 10000000,
+    "maximum_source_words": 100000,
+    "operation_limit": 50000000,
+    "stored_entry_limit": 10000000
+  },
+  "reference_registration_commit": "8120174236025f575aaf83c9cc98e337584c3f45",
+  "schema": "complete-factored-native-control-registration-v1",
+  "scope": "Generic block elimination of every full raising equation before the full differential; comparison against the literal full joint reference on the identical twelve historical native examples only. No unknown sector disclosed.",
+  "score_claim": 0,
+  "source_sha256": {
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/pro_budget_20261209/FACTORIZATION_PROOF.md": "9d3e30261235eaae47dd99c3d9ccd707a75a1f55c18eac107a14de7773b10b8c",
+    "algorithms/pro_budget_20261209/PROOF.md": "350a87a19f57a274b1cc0661b82017418fb50abd093e80308c5a937b3b9bb638",
+    "algorithms/pro_budget_20261209/complete_exact_solve.py": "aa8fe0cc105e4147449d2e439bb128d93ed76d18f751e09a1c4bcbe21a966a67",
+    "algorithms/pro_budget_20261209/factored_native_primitive.py": "e7da4a85cd75db49a94e1dc40101e3b28b1f0ad1a4e54da150d0aa0a69c59a9c",
+    "algorithms/pro_budget_20261209/full_native_primitive.py": "7a3c4b09de8666c0ffe916b5393c105a23155d4d7d6a9cd385c55fe3461c0c03",
+    "algorithms/pro_budget_20261209/verify_factored_controls.py": "927c98275239924361be10ce52d5f5f8b885d58ecbe03519f59465dffc809e21",
+    "algorithms/pro_budget_20261209/verify_old_controls.py": "354411b3551fa996db1f7c838205e24c9586d3a095be5210d700f03fba35a688",
+    "algorithms/pro_budget_20261209/verify_old_controls_v2.py": "51ca5f780627d07bf84fa998814d1750a9e5e791c96d93162a93b02332a4f7b6"
+  }
+}
