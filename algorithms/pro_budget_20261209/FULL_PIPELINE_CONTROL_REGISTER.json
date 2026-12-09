@@ -1,0 +1,73 @@
+{
+  "Pro_budget_trial_claim": false,
+  "controls": [
+    {
+      "comparison_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+      "comparison_directory": "algorithms/discovery_identity_20261205/controls/negative-quotient",
+      "input": "known-zero-input.json",
+      "input_sha256": "e5922199f86acc2e19944c00dd2b8cf14e94f74522596bea1a4eeadce9d2634d",
+      "name": "known-zero",
+      "published_comparison": {
+        "fortuitous_dimension": 0,
+        "source_identity_dimension": 20,
+        "target_identity_dimension": 15
+      }
+    },
+    {
+      "comparison_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+      "comparison_directory": "algorithms/discovery_identity_20261205/controls/positive-quotient",
+      "input": "known-positive-input.json",
+      "input_sha256": "0d6eb8b7956cd907e9a0e2fce8d200dc2aba3e52f62933f6f2a5f7dd462f4c39",
+      "name": "known-positive",
+      "published_comparison": {
+        "fortuitous_dimension": 1,
+        "source_identity_dimension": 181,
+        "target_identity_dimension": 174
+      }
+    }
+  ],
+  "date": "2026-12-09",
+  "existing_source_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+  "historical_negative_replay_failure": {
+    "observed_by": "Independent root replay, preserved at algorithms/pro_budget_independent_20261209/controls/negative-attempt1.json",
+    "reason": "The archived negative quotient pins source SHA256dcbb83ea5bb22bf929a7d231eeb399427387008a4474f8e1cbb57f1ab41417d7, which differs from authenticated full small-full source packet SHA256d7abbfc50306a5ee5f844d9faeafa305eb5e3d1825cf5783e4aa499176761a48. No hash or packet substitution is permitted.",
+    "response": "This registration regenerates both complete full-polynomial identity packets and their quotient together. The fresh quotient must pin those exact new full input packets and pass the independent verifier. The old negative quotient mismatch remains a failed replay.",
+    "unchanged_zero_comparison": "The complete small-full identity source at the same old degree independently proves20source-identity directions withQ0image rank15, saturating all15outgoing identities, so fortuitous dimension0 is unchanged. No incomplete or projected input is imported."
+  },
+  "independent_reviewer": "algorithms/pro_budget_independent_20261209/full_identity_review_v2.py",
+  "new_unknown_window_disclosed": false,
+  "novelty_claim": false,
+  "publication_policy": "Freeze these sources, both group/degree input files and this registration publicly before execution. Preserve failures; no archived candidate or relation is a producer input.",
+  "quantum_lift_claim": false,
+  "required_checks": [
+    "Complete raw finite identities at both adjacent lengths, including all native contents",
+    "Complete exact raising kernels in full polynomial coordinates",
+    "Complete exact fortuitous quotient by all source-identity boundaries",
+    "Every positive relation has a full exact native primitive and its full formal homogeneous family",
+    "Exact historical dimension comparisons made only after production",
+    "Independent full identity/quotient replay and separate direct primitive equations before any scientific acceptance"
+  ],
+  "resource_limits": {
+    "CPU_seconds": 1800,
+    "address_space_bytes": 17179869184,
+    "cores": 4,
+    "wall_seconds": 1800
+  },
+  "schema": "complete-full-identity-known-production-registration-v1",
+  "scope": "Fresh full classical producer validation on exactly two previously published controls. No unknown task is selected or disclosed.",
+  "score_claim": 0,
+  "source_sha256": {
+    "algorithms/discovery_identity_20261205/REVIEW_STABLE_REVERSAL.md": "83ae58920b6d3dfb7078544743bcadea4b7b5f852e467551a9d09576ac70bd72",
+    "algorithms/discovery_identity_20261205/decorated_pfaffian.py": "9f04662cbf3ee90d6f05081713ebd77911ba6434cb66a07b7b0090bc4c881b84",
+    "algorithms/discovery_identity_20261205/identity_quotient.py": "3041d1e2586da1218682112fbcb0983ad8b77d455b1ba928cbe305a42758a347",
+    "algorithms/discovery_identity_20261205/identity_source.py": "dbe0e22221a5f571f085be5b2dd80abca26b6a50311c21776a7193c0e40429fb",
+    "algorithms/discovery_identity_20261205/pfaffian.py": "2cf90c93c5c73d2bb44755f8077dbb30fcd9086a7d4214e1085d24563ababccb",
+    "algorithms/discovery_identity_20261205/universal_cartan.py": "03fba2b5054a010a4e7a5bc07326eeaf49f967b12deddd3e14dbe1abe4ffd156",
+    "algorithms/pro_budget_20261209/FULL_PIPELINE_PROOF.md": "a9c6e69e7dc5934833e84b0f397d3356f7994d5fbc4174dc0c35b6ab70110991",
+    "algorithms/pro_budget_20261209/complete_exact_solve.py": "aa8fe0cc105e4147449d2e439bb128d93ed76d18f751e09a1c4bcbe21a966a67",
+    "algorithms/pro_budget_20261209/factored_native_primitive.py": "e7da4a85cd75db49a94e1dc40101e3b28b1f0ad1a4e54da150d0aa0a69c59a9c",
+    "algorithms/pro_budget_20261209/full_fortuity_pipeline.py": "691c78e7b6078283e7ac05c2e3513b5a0e85696e5ec598aec5958a887a849e61",
+    "algorithms/pro_budget_20261209/full_native_primitive.py": "7a3c4b09de8666c0ffe916b5393c105a23155d4d7d6a9cd385c55fe3461c0c03",
+    "algorithms/pro_budget_20261209/run_known_pipeline_controls.py": "fa25f4be28d1ef2108953b5f167454d627abffa9e8f5786fa4152167afd2c70d"
+  }
+}
