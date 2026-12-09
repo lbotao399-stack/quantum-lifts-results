@@ -1,0 +1,39 @@
+{
+  "candidate_or_expected_answer": null,
+  "finite_Cartan_resources": {
+    "CPU_seconds": 14400,
+    "address_space_bytes": 16106127360,
+    "maximum_product_recipes": 1000000,
+    "workers": 1
+  },
+  "finite_Cartan_source_sha256": {
+    "algorithms/discovery_identity_20261205/finite_cartan.py": "37c702467ac04dfc96c5246b0635fde80131f256f2fc5ddb709df6494bd69b3c",
+    "algorithms/discovery_identity_20261205/finite_cartan_task.py": "2ebea0bfbad1f44feabd4945e407da72c5a63c18ffa2f4a4c7dc9290dbee7d00",
+    "algorithms/discovery_identity_20261205/quantum_inventory.py": "8d4966bcf69e5a97bbf120860f9457bba98075bb47f4eca9359469b0bf5fdfa4",
+    "algorithms/discovery_identity_20261205/trial_limits.py": "bcd081e0422fb8609820ca2a65b1b1bef2816e68911e8629594b0778687af4aa",
+    "algorithms/discovery_identity_20261205/universal_cartan.py": "03fba2b5054a010a4e7a5bc07326eeaf49f967b12deddd3e14dbe1abe4ffd156",
+    "algorithms/discovery_identity_20261205/verify_finite_cartan.py": "c952285cfd19c33e542c59da86ff961491c359909e2592c100d7f5e99a3293d3",
+    "algorithms/discovery_identity_20261205/verify_finite_cartan_task.py": "fc3de055594f1161dd4685fccb776e9636f5415522386fc8c03e17e249ff08a9",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/sp4_discovery_20261204/translation_controls.py": "9461a2b323aed8bbe9767bbfe20bf1eb0619ad20a81397f46056c92788dde16c"
+  },
+  "guards_are_only_failure_bounds_not_completeness_claims": true,
+  "identity_parameters": {
+    "extra_port_recipes": 1024,
+    "maximum_artifact_bytes": 1073741824,
+    "prime": 1000003,
+    "primitive_guards": {
+      "coefficient_bit_limit": 16384,
+      "maximum_joint_entries": 10000000,
+      "maximum_raising_matrix_entries": 50000000,
+      "maximum_source_words": 1000000,
+      "operation_limit": 50000000,
+      "stored_entry_limit": 10000000
+    },
+    "seed": 41611
+  },
+  "inherited_runtime_bounds_take_precedence": true,
+  "new_unknown_window_disclosed": false,
+  "schema": "complete-generic-symplectic-discovery-configuration-v1",
+  "score_claim": 0
+}
