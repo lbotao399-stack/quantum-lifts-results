@@ -1,0 +1,105 @@
+{
+  "Pro_budget_trial_claim": false,
+  "command": [
+    "python3",
+    "-B",
+    "algorithms/pro_budget_20261209/verify_pipeline_primitive_controls.py",
+    "--registration",
+    "algorithms/pro_budget_20261209/PRIMITIVE_REVIEW_CONTROL_REGISTER.json",
+    "--output",
+    "algorithms/pro_budget_20261209/controls/primitive-review-attempt1"
+  ],
+  "controls": [
+    {
+      "directory": "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-zero",
+      "name": "known-zero",
+      "published_comparison": {
+        "fortuitous_dimension": 0,
+        "literal_primitives": 0
+      },
+      "quotient_review": "algorithms/pro_budget_independent_20261209/controls/modern-negative-attempt1.json"
+    },
+    {
+      "directory": "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-positive",
+      "name": "known-positive",
+      "published_comparison": {
+        "fortuitous_dimension": 1,
+        "homogeneous_dimension": 1672,
+        "literal_primitives": 1
+      },
+      "quotient_review": "algorithms/pro_budget_independent_20261209/controls/modern-positive-attempt1.json"
+    }
+  ],
+  "input_sha256": {
+    "algorithms/pro_budget_20261209/FULL_PIPELINE_CONTROL_REGISTER.json": "34cda8acb40fd4b174e214fce79853aadd81b8f3b972e297007a7106ae5d337a",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-positive/classical-representatives.json.gz": "b1ad6ef4ecb7c76b7e734cf79d7193a2a72b887f5b6187ddc420d028e0370672",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-positive/complete-formal-homogeneous-family.json.gz": "4837396aab2b1bf98abcbc92c30c0a6af7dab974386b06ab7d8cdd42835ff0a7",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-positive/pipeline-receipt.json": "1f520e0893445db02d1bf2c0dc7a37f5daed324bd75c3beaa632851f6de63263",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-positive/quotient/quotient_packet.json.gz": "63b4c401297d74419ec3631a945dff4faa7cbd6c908e0e2df8ccec0882bab6b6",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-positive/source-identities/identity_packet.json.gz": "d52acdb417a5ca86315fe0568a188bc48a18b6375cb0eb253c3993c6bda88f23",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-positive/target-identities/identity_packet.json.gz": "dc1f3b19a41cfa578ce3cf848b0201b1be604ba4ceace247f0160e6d802f13cc",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-zero/classical-representatives.json.gz": "abc129be8d26e8d4afe9ce45f9d5a73c8ed9aa62810ca24ee789fe4581dc4a80",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-zero/pipeline-receipt.json": "c49f964603f2d32a0c0ab6e0377727b0aaa6d13e7b624d590c9b277f9fd81a8b",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-zero/quotient/quotient_packet.json.gz": "824dcee41d7070b609b41164d16bae4f74b71cece734ef8b4977eb779070c1f8",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-zero/source-identities/identity_packet.json.gz": "6920e3c88aef57446f06e95d281a7923771ade51da2c82a14b3f6f6b2de3616b",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-zero/target-identities/identity_packet.json.gz": "de1f2552316f7650ba681c699b891c9c54803052a4f8a2f32e78cbbd74e1939b",
+    "algorithms/pro_budget_independent_20261209/controls/modern-negative-attempt1.json": "3691e23293b67344c47fc160a5280a44c114933f1e56e2e0c1bb3c0a6d796fb7",
+    "algorithms/pro_budget_independent_20261209/controls/modern-positive-attempt1.json": "fe702c9683bc92d275807dd6b32e036f12cc8be5855162e72fa626004e09eaf6"
+  },
+  "new_unknown_window_disclosed": false,
+  "novelty_claim": false,
+  "prime": 1000003,
+  "publication_policy": "Publish this registration, all new review sources, and their exact source/input pins before the first control execution.",
+  "quantum_lift_claim": false,
+  "requirements": [
+    "Authenticate every full identity, quotient and primitive packet and the completed independent quotient reviews.",
+    "Recompute complete stable cochain and cohomology characters at every source length from zero through the declared length.",
+    "Prove the complete formal homogeneous dimension by exact rank recurrence, independently of producer elimination.",
+    "Reconstruct the entire original-coefficient homogeneous minor and evaluate its nonzero determinant independently.",
+    "Check every full literal Q0 and raising equation for every homogeneous direction and every printed primitive.",
+    "Preserve all attempts and failures; compare known outcome values only after independent verification."
+  ],
+  "resource_limits": {
+    "CPU_seconds": 1800,
+    "address_space_bytes": 17179869184,
+    "numerical_library_threads": 1,
+    "wall_seconds": 1800
+  },
+  "schema": "complete-native-primitive-review-known-controls-v1",
+  "scientific_base_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+  "scope": "Independent complete literal primitive and formal homogeneous-family checks on two already published classical controls.",
+  "score_claim": 0,
+  "shared_dependencies": "The literal reviewer imports the public native definitions as a module dependency; its decisive canonicalizer, differential and raising maps do not call production equivalents. The cochain character and stable-cohomology character are separate independent implementations.",
+  "source_sha256": {
+    "algorithms/discovery_identity_20261205/REVIEW_STABLE_REVERSAL.md": "83ae58920b6d3dfb7078544743bcadea4b7b5f852e467551a9d09576ac70bd72",
+    "algorithms/discovery_identity_20261205/verify_quantum_inventory.py": "e8da6675109d4270657afcde435e585953b15663523e9bee25c5f493b04bc16c",
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/pro_budget_20261209/INDEPENDENT_KERNEL_PROOF.md": "7ac0784f686bca6155f0611828cdd737a85cb3d681f3942295cd621d9d001ea8",
+    "algorithms/pro_budget_20261209/register_primitive_review_controls.py": "cae5cbae99d5595b3d6d42d97c1449337c8a9dfc0f15c9beb9132d8f3e62f7b0",
+    "algorithms/pro_budget_20261209/verify_pipeline_primitive_controls.py": "bfee650aa004e33030971c0d065e9ace7a6021d221e6a678489d17f8d8e55a35",
+    "algorithms/pro_budget_20261209/verify_pipeline_primitives.py": "2961aaf6965a440650e6c2cfb27a1dcb7caaa97015b8d92c15c6dcb3ca6d75a6",
+    "algorithms/pro_budget_independent_20261209/full_identity_review_v2.py": "97c36702dad11353a901a9b102d6be86a6ad057bceb8d5f6c28b1b1421439e50",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/src/exact_dims.py": "8dd059e835f67ee1886744f06fa5bdf5d3fe74bae525b53731c347853ab8528c",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/modp.py": "e4b78c87b0f47360b9c346d12f83ffdda200c921af1b3d9fb0793891a8e3b860",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/evalg.py": "1498c453a2723f60887897d966f4e0ee0bc429980532d01898e5a3a3904f0036",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/wordenum.py": "e003ac53a33b1685ca85616d06a1e42a0aeb407d205b0f6a1560c1f398e8bc95",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py": "779c524c1283715feb6fe03d50fa8b23d596f04d134d791daa8394524d2a5dc8",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/evalg.py": "5c8b404f878c25dbf40e7bcc7aa2b88cad444a5923da139bcb8b82b312db6933",
+    "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_dimensions.py": "c5d24a42fe466892dbee9f58b25b9e0f6309d4f440d6888fb520041c08f54fc4",
+    "algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_environment.py": "89d4fca7f8f82a073b0cf7ea53d8f5c1aed308eaf3bad8a1fdd3570809165c09",
+    "algorithms/symplectic_independent_20261204/characters.py": "4370257a05ba3ccd20e40b5efd0c6d3b29c84ad106bdc211dde748c9d2a5b876"
+  },
+  "thread_limits": {
+    "BLIS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}
