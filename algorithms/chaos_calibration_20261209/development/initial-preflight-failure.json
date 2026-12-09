@@ -1,0 +1,9 @@
+{
+  "status": "failed",
+  "exception": "ValueError",
+  "message": "The measured archived-input extrapolation exceeds the prospective CPU budget",
+  "traceback": "Traceback (most recent call last):\n  File \"/workspace/scratch/6c128887cbfa/quantum-lifts-results/algorithms/chaos_calibration_20261209/preflight.py\", line 218, in main\n    answer = calculate()\n             ^^^^^^^^^^^\n  File \"/workspace/scratch/6c128887cbfa/quantum-lifts-results/algorithms/chaos_calibration_20261209/preflight.py\", line 179, in calculate\n    require(headroom_ns > 0, \"The measured archived-input extrapolation exceeds the prospective CPU budget\")\n  File \"/workspace/scratch/6c128887cbfa/quantum-lifts-results/algorithms/chaos_calibration_20261209/registration.py\", line 17, in require\n    raise ValueError(message)\nValueError: The measured archived-input extrapolation exceeds the prospective CPU budget\n",
+  "fresh_reference_matrices_generated": 0,
+  "preflight_script_sha256": "2904db4503cc3fee462c4aeda6ea7d035722920c8c904f7eb6ab4c877b2f39e1",
+  "development_history": []
+}

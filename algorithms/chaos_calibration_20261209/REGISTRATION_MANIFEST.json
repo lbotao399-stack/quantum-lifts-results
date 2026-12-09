@@ -1,0 +1,118 @@
+{
+  "schema": "immutable-prospective-calibration-source-manifest-v2",
+  "scientific_base_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+  "registration_file_count": 16,
+  "registration_files": [
+    {
+      "path": "DESIGN.json",
+      "bytes": 551941,
+      "sha256": "8fbda5a6439a8c4870aa8360587d2115da65034f9ea3177365c71d43d3ebf3a8"
+    },
+    {
+      "path": "INPUTS.json",
+      "bytes": 2205,
+      "sha256": "6db5eab53ac939d9dcf1d0b5ce92a6c0151d9d46bb8b500b62e66205a81c8c27"
+    },
+    {
+      "path": "NUMERICAL_PROOF.md",
+      "bytes": 7201,
+      "sha256": "ab32cdbc64bf6ec00dcb9f2a3ced639e92d95cb32be20f2a5e2419f87861d5e3"
+    },
+    {
+      "path": "PLAN.json",
+      "bytes": 10271,
+      "sha256": "680ece9038a62cd5088475d83542b1306ab509d982fd1e961325babe5a2d0b9a"
+    },
+    {
+      "path": "PREFLIGHT.json",
+      "bytes": 19450,
+      "sha256": "aa350cee086cfddae361a3ef24125d7747c08e66e80df48403494e4a37bd5273"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10354,
+      "sha256": "e474963f6c775a016e8ac5bf6b2530c3545164b675bcd333dd294d4c331b84a9"
+    },
+    {
+      "path": "SEEDS.json",
+      "bytes": 2396717,
+      "sha256": "5972f49645ec30a654228482086387a6eb4fdb7ed6d4df8618b9d63c602b2890"
+    },
+    {
+      "path": "binomial.py",
+      "bytes": 2588,
+      "sha256": "b60f1f537f109264f184aeaa23d507cd2438c44b11c8914c91baeffc4029c1d8"
+    },
+    {
+      "path": "design.py",
+      "bytes": 7446,
+      "sha256": "64dc631795f08c4d58af182eabaa42b0e4e39ef96e2bcbd66faf5c0b25ed8cc3"
+    },
+    {
+      "path": "exact_frobenius.py",
+      "bytes": 4684,
+      "sha256": "a2cc70a531b2ddd6e1794a1c7fd27ed94a22db5f020c6287a6bf1f9e3706d02e"
+    },
+    {
+      "path": "independent_residuals.py",
+      "bytes": 11015,
+      "sha256": "6d1a634e7fc3a84f12d06d58507a3538b24832a6dc20a2ef8f4aa17d826293a4"
+    },
+    {
+      "path": "independent_statistics.py",
+      "bytes": 11910,
+      "sha256": "d544a1e763f82b5c6efad7685b8b4974f0608e986f436d88cf12b62f59981653"
+    },
+    {
+      "path": "preflight.py",
+      "bytes": 14532,
+      "sha256": "03b5ecfe84549584ce14bfc35357737f2a1b1287203d65ea8b9f7c57c752a2f7"
+    },
+    {
+      "path": "record_codec.py",
+      "bytes": 4736,
+      "sha256": "c98baee1a6e09d41f23307a8d8aa637d551a18b37fa611810429afa44f342a6c"
+    },
+    {
+      "path": "registration.py",
+      "bytes": 5814,
+      "sha256": "09a20f0f6a0411925613695ebe2c50f0499726e1b6130a5ec24912bd83e9e06e"
+    },
+    {
+      "path": "run.py",
+      "bytes": 14308,
+      "sha256": "d8566300b4d279ae8a2b6ddcaaa2cf47da05bebcc35f87354815134e8f35209c"
+    }
+  ],
+  "registration_records_sha256": "08a1e8d98aed37fc505ab20f489b8eb0ab201aeb40d6ea833cc1a5ec36374ee9",
+  "preserved_development_files": [
+    {
+      "path": "development/initial-preflight-failure.json",
+      "bytes": 1074,
+      "sha256": "a749acf2e9dc22648848a3363a6ca6cac0b35c4beddd6fc6f8269317cf5f51de"
+    },
+    {
+      "path": "development/preflight-v1.py.txt",
+      "bytes": 14230,
+      "sha256": "2904db4503cc3fee462c4aeda6ea7d035722920c8c904f7eb6ab4c877b2f39e1"
+    },
+    {
+      "path": "development/preflight-v2-before-thread-fix.json",
+      "bytes": 9894,
+      "sha256": "0ef2aac38e5eea0f033484742c0f73cb4bf9b77c00fc1aa36209975998744a9e"
+    },
+    {
+      "path": "development/preflight-v2-before-thread-fix.py.txt",
+      "bytes": 14290,
+      "sha256": "666d3ce86dcabf4937797134fb35e67f15f1584df7e46733976f31a42e72937d"
+    },
+    {
+      "path": "development/registration-before-thread-fix.py.txt",
+      "bytes": 5557,
+      "sha256": "a9a0a2563a0580a7d71269e08821404d71aca1c99d49a41b45fa47c1dda5b00e"
+    }
+  ],
+  "fresh_reference_matrices_generated": 0,
+  "manifest_self_digest_excluded": true,
+  "state": "Ready for independent review and public registration; the experiment has not run."
+}

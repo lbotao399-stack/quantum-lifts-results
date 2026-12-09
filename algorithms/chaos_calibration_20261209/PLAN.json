@@ -1,0 +1,194 @@
+{
+  "schema": "matched-chaos-calibration-v2",
+  "principal_gate": "L-G02",
+  "state": "prospective; no fresh reference matrix or spectrum before immutable public registration and independent review",
+  "public_science_base_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+  "matrix_dimension": 128,
+  "independent_trials": {
+    "wigner": 512,
+    "poisson": 32768
+  },
+  "seed_book": "SEEDS.json",
+  "reference_generator": "Unchanged run.py and numeric_certificate.py from algorithms/chaos_calibration_20261204, authenticated by INPUTS.json; public seed book gives every deterministic input.",
+  "random_reference": {
+    "label": "finite dyadic real symmetric Wigner reference",
+    "upper_triangle_entries": "Successive SHA256-expanded signed 21-bit words in [-2^20,2^20-1], divided by 2^20 and reflected; the exact statistical ensemble is the image of one uniform 256-bit seed, not a theorem of within-matrix word independence.",
+    "positive_shift": 129,
+    "interpretation": "An exactly specified finite random symmetric reference, not an assertion that its entry law is exactly continuous GOE"
+  },
+  "structured_reference": {
+    "label": "finite dyadic Poisson level reference in a randomized real basis",
+    "levels": "128 distinct SHA256-expanded 40-bit words divided by 2^40, with one added; redraw only an identical raw integer and log redraws.",
+    "basis": "Product of four real Householder matrices I-2vv^T/128 with signs obtained from the registered stream; factors and product are exact dyadics.",
+    "matrix": "Round the upper triangle of Q diag(levels) Q^T to nearest 2^-40, ties to even, then reflect. The rounded symmetric dyadic matrix is the actual reference input; certify its displacement from the ideal levels.",
+    "interpretation": "Finite quantized uncorrelated-level reference, not a claim of exact continuous Poisson distribution"
+  },
+  "symmetries": {
+    "reference_sector": "One declared sector per matrix; spectra of different matrices are never combined into a level sequence",
+    "antiunitary": "Ordinary conjugation in the real reference representation; square +1",
+    "deterministic_unitary_symmetry": "Before acceptance, certify on the first two matrices in each reference that their common linear unitary commutant is scalar: a complete simple first spectrum and a connected certified nonzero coupling graph of the second matrix in its exact eigenbasis. Thus no fixed symmetry block common to the seeded reference family is pooled.",
+    "poisson_diagonalization": "The random diagonal list specifies eigenvalues only; its diagonal coordinate projectors are not declared physical charges. Random conjugation removes a fixed diagonal representation. Spectral projectors of a particular realized matrix are not extra external symmetry sectors.",
+    "physical_benchmark": "Complete one-scalar SU3 half-BPS degree-six block, with inherited physical radial metric, fixed scalar charge and gauge invariance; real oscillator conjugation squares to +1. This benchmark does not establish the antiunitary class of the one-sixteenth-BPS target.",
+    "commutant_check_indices": [
+      0,
+      1
+    ]
+  },
+  "statistic": {
+    "definition": "Mean of min(gap_i,gap_(i+1))/max(gap_i,gap_(i+1)) over all 126 consecutive-gap pairs of one ordered 128-level spectrum",
+    "threshold_rational": [
+      23,
+      50
+    ],
+    "random_label": "The entire certified statistic interval is strictly above 23/50",
+    "structured_label": "The entire certified statistic interval is strictly below 23/50",
+    "undecidable": "An interval meeting the threshold counts as an error for its reference class; numerical-certificate failure fails the calibration",
+    "selection": "No trimming, fitting, unfolding, omitted eigenvalue, selected bulk window, or post-outcome threshold change"
+  },
+  "acceptance": {
+    "maximum_false_positive_probability": [
+      1,
+      100
+    ],
+    "minimum_power": [
+      9,
+      10
+    ],
+    "one_sided_binomial_alpha_each": [
+      1,
+      40
+    ],
+    "simultaneous_coverage_by_union_bound": [
+      19,
+      20
+    ],
+    "maximum_observed_errors": {
+      "poisson": 292,
+      "wigner": 37
+    },
+    "sampling_model": "Independent ideal OS-uniform 256-bit seed proposals, sampled with replacement after excluding the fixed 256 archived seeds. No rejection against earlier new draws. The two full fixed counts are independent. SHA256 word independence and continuous GOE/Poisson laws are not asserted. A coupling correction of trials*256/(2^256-256), checked exactly, extends both boundary tests to the unchanged original full uniform-seed ensembles.",
+    "exact_tests": {
+      "false_positives": "40*sum(comb(32768,j)*99^(32768-j), j=0..observed_false_positives) <= 100^32768",
+      "misses": "40*sum(comb(512,j)*9^(512-j), j=0..observed_misses) <= 10^512"
+    },
+    "seed_domain_correction": "Require each exact binomial lower tail plus trials*256/(2^256-256) <= 1/40; this preserves the same maximal integer cutoffs.",
+    "planning_alternatives": {
+      "false_positive_probability": [
+        1,
+        128
+      ],
+      "miss_probability": [
+        1,
+        20
+      ],
+      "interpretation": "Sample-size design assumptions only, not claims about the unknown finite-ensemble error probabilities."
+    },
+    "no_optional_stopping": true,
+    "no_outcome_selected_reruns": true,
+    "old_data_in_new_denominators": false
+  },
+  "numerical_certificate": {
+    "arithmetic": "IEEE binary64, round-to-nearest for LAPACK/BLAS; explicit outward-rounded error bounds in numeric_certificate.py",
+    "complete_check": "Every eigenvalue, every eigenvector residual, and the entire orthogonality defect are checked; a polar-decomposition and Weyl bound encloses all ordered exact eigenvalues of each dyadic input",
+    "spectral_intervals": "Require all eigenvalue intervals disjoint for the statistical references; propagate them outward to every gap ratio and the mean",
+    "maximum_statistic_interval_width": "1/1000000",
+    "alternate_solver_indices_per_reference": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "exact_basis_change_indices_per_reference": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "basis_change": "B=I+sum over even a of E_(a,a+1), inverse I-sum E_(a,a+1); compare generalized physical matrices B^T A B with metric B^T B, retaining all coordinates",
+    "null_control": "Exact four-dimensional positive-semidefinite matrix with eigenvalues 0,2,2,3; explicitly check the null vector and refuse it as a nondegenerate spacing sample",
+    "corruption_control": "Perturb one returned eigenvalue by 1/1000 while retaining its eigenvector; require its residual/error acceptance check to reject it"
+  },
+  "protected_physical_benchmark": {
+    "input": "algorithms/physical_diagnostic_20261204/half-bps-control.json",
+    "source_metric": [
+      [
+        46080,
+        1920
+      ],
+      [
+        1920,
+        6800
+      ]
+    ],
+    "product_metric": [
+      [
+        5160960,
+        215040
+      ],
+      [
+        215040,
+        277760
+      ]
+    ],
+    "exact_eigenvalues": [
+      40,
+      112
+    ],
+    "spacing_triples": 0,
+    "role": "Physical metric, normalization and complete mixing control only; two levels cannot calibrate level statistics or supply a one-sixteenth-BPS target",
+    "sha256": "5f23d5c55eb12aec932ba65537e524e1824fa2d7d8e3949bef4fef882e15a6c8"
+  },
+  "numerical_fallback": {
+    "trigger": "Only failure of the original full interval ordering or original positive-gap/1e-6 width requirement; never classification outcome or threshold intersection alone.",
+    "method": "Every exact integer residual and orthogonality entry; complete Frobenius squared norms; outward square-root enclosures with denominator 2^120; same polar/Weyl proof on the unchanged matrix, complete binary64 spectrum and eigenvectors.",
+    "failure": "Any unresolved fallback fails the complete experiment. No alternative seed, dropped level, altered threshold, or partial calibration is allowed.",
+    "independent_check": "Every triggered reference fallback is recomputed using separate standard-library integer dot products. The eight prospectively selected alternate-solver and basis controls retain their original implementation and can fail the trial."
+  },
+  "resource_limits": {
+    "cpu_workers": 1,
+    "cpu_seconds": 1200,
+    "wall_seconds": 1800,
+    "maximum_resident_bytes": 1073741824,
+    "artifact_bytes": 268435456,
+    "metadata_reservation_bytes": 8388608
+  },
+  "resource_version": "Experiment v2 only; original 120-CPU-second/20-MiB experiment remains unchanged; scientific scope, gate criteria, score policy and weights remain unchanged. Same-evidence comparison is in DESIGN.json.",
+  "record_format": {
+    "maximum_complete_record_bytes": 7680,
+    "gzip_overhead_allowance_per_record": 64,
+    "records_per_chunk": 256,
+    "complete_record_count": 33280,
+    "chunk_count": 130,
+    "all_eigenvalues": 4259840,
+    "all_gap_ratios": 4193280,
+    "encoding": "Lossless binary64 arrays, complete 40-bit structured levels and all 512 Householder signs; raw spectra and every numerical bound retained; matrices and vectors reproducibly regenerated from frozen seeds and code."
+  },
+  "required_environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "python-flint": "0.9.0",
+    "machine": "x86_64"
+  },
+  "preservation": "Retain every old failed trial unchanged. Retain every new classification, undecidable interval, numerical failure and partial checkpoint. All fixed trials remain in their prescribed denominators. A failed or interrupted run cannot yield a valid complete-calibration result. Reproduction repeats this identical seed book; it is not another statistical trial.",
+  "no_target_spectrum": true,
+  "later_gates": "No G03/G04, physical survival, large-rank scaling or physical-chaos claim.",
+  "registration_files": [
+    "DESIGN.json",
+    "INPUTS.json",
+    "NUMERICAL_PROOF.md",
+    "PLAN.json",
+    "PREFLIGHT.json",
+    "README.md",
+    "SEEDS.json",
+    "binomial.py",
+    "design.py",
+    "exact_frobenius.py",
+    "independent_residuals.py",
+    "independent_statistics.py",
+    "preflight.py",
+    "record_codec.py",
+    "registration.py",
+    "run.py"
+  ]
+}

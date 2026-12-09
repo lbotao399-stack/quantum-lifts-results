@@ -1,0 +1,426 @@
+{
+  "schema": "archived-only-prospective-calibration-preflight-v2",
+  "status": "passed",
+  "fresh_reference_matrices_generated": 0,
+  "only_archived_seeds_permitted_by_wrapper": true,
+  "archived_source_sha256": "65ebaf5ec977853c5e1dace3cb2669bda2e11f562eb0a650857d5eb7347aef6d",
+  "public_future_seed_book_check_without_evaluation": {
+    "fresh_seeds": 33280,
+    "archived_seeds": 256,
+    "overlap": 0,
+    "fresh_duplicates_retained": 0
+  },
+  "archive_records_independently_replayed": 256,
+  "archive_eigenvalue_intervals_checked": 32768,
+  "archive_gap_ratios_checked": 32256,
+  "retained_archived_error_indices": {
+    "wigner": [],
+    "poisson": [
+      86
+    ]
+  },
+  "new_complete_replay_of_archived_matrices": 256,
+  "replayed_archived_error_indices": {
+    "wigner": [],
+    "poisson": [
+      86
+    ]
+  },
+  "archived_generator_calls_including_controls_and_forced_replay": {
+    "wigner": 134,
+    "poisson": 134
+  },
+  "largest_archived_complete_record_bytes": 6457,
+  "largest_replayed_complete_record_bytes": 6457,
+  "largest_forced_fallback_record_bytes": 7079,
+  "prospective_complete_record_bound": 7680,
+  "old_128_record_chunk_bytes": {
+    "wigner": 337333,
+    "poisson": 445311
+  },
+  "corruption_controls": [
+    {
+      "case": "missing eigenvalue",
+      "rejected": true
+    },
+    {
+      "case": "incorrect seed",
+      "rejected": true
+    },
+    {
+      "case": "incorrect decision",
+      "rejected": true
+    },
+    {
+      "case": "invalid spectral enclosure",
+      "rejected": true
+    }
+  ],
+  "archived_interval_arithmetic_nanoseconds": {
+    "wigner": 281175329,
+    "poisson": 354326791
+  },
+  "full_generation_numerical_controls_and_storage_nanoseconds": {
+    "wigner": 1016745960,
+    "poisson": 1567021445
+  },
+  "complete_independent_rational_replay_nanoseconds": {
+    "wigner": 284641867,
+    "poisson": 357892888
+  },
+  "fixed_eight_control_integer_audit_nanoseconds": 806984594,
+  "fixed_controls": {
+    "all_eight_fixed_controls_checked": true,
+    "integer_entries_checked": 262144,
+    "controls": [
+      {
+        "reference": "wigner",
+        "index": 0,
+        "input_sha256": "e5b33ff3f57cdd6b3a60101e6cea8d6e2d5de95adb8c1b56b28125b524800a2c",
+        "exact_residual_entry_maximum": "278545661668411/4951760157141521099596496896",
+        "exact_orthogonality_entry_maximum": "66741682324960142757/41538374868278621028243970633760768"
+      },
+      {
+        "reference": "wigner",
+        "index": 1,
+        "input_sha256": "20e3730c9194dae112a1817dade612c68f5f5465ce51fafa619355ac8bd9301f",
+        "exact_residual_entry_maximum": "20638665114193639/316912650057057350374175801344",
+        "exact_orthogonality_entry_maximum": "6982198023323954164269/5316911983139663491615228241121378304"
+      },
+      {
+        "reference": "wigner",
+        "index": 2,
+        "input_sha256": "595ba86ace38a3c40bb450edd7d82ab9dd7f9a59b40a942c147151ee98904382",
+        "exact_residual_entry_maximum": "40395035195403905/633825300114114700748351602688",
+        "exact_orthogonality_entry_maximum": "1230895109188329842433/664613997892457936451903530140172288"
+      },
+      {
+        "reference": "wigner",
+        "index": 3,
+        "input_sha256": "3bc7f8c745cea1d0ab2b64c954ec4cd52f4b1fdd518729d3452f32429fc4dd30",
+        "exact_residual_entry_maximum": "10265551429222227/158456325028528675187087900672",
+        "exact_orthogonality_entry_maximum": "9798642474291262775871/5316911983139663491615228241121378304"
+      },
+      {
+        "reference": "poisson",
+        "index": 0,
+        "input_sha256": "9d1aee3017e1358db7df8a2a105b8fc0a5e55a18eb8ce03b244f9451195bd814",
+        "exact_residual_entry_maximum": "7444178601377115/5070602400912917605986812821504",
+        "exact_orthogonality_entry_maximum": "116622642139650288032037/42535295865117307932921825928971026432"
+      },
+      {
+        "reference": "poisson",
+        "index": 1,
+        "input_sha256": "09d980cdf46c5dfb65804fa5ff5f5658776c3415c25d2740ab897ee96348083d",
+        "exact_residual_entry_maximum": "14783002305825325/10141204801825835211973625643008",
+        "exact_orthogonality_entry_maximum": "13201746741088799442507/5316911983139663491615228241121378304"
+      },
+      {
+        "reference": "poisson",
+        "index": 2,
+        "input_sha256": "1cec3c96ad189e4c11d1ff7916808c12145e10d457519b1aa9b16f3738f24157",
+        "exact_residual_entry_maximum": "13706981392955971/10141204801825835211973625643008",
+        "exact_orthogonality_entry_maximum": "27313868882391932770413/10633823966279326983230456482242756608"
+      },
+      {
+        "reference": "poisson",
+        "index": 3,
+        "input_sha256": "75b9384ccc61fe67044693ee81df827153a907f830e68690f31a79e59f10a95d",
+        "exact_residual_entry_maximum": "28454797265299747/20282409603651670423947251286016",
+        "exact_orthogonality_entry_maximum": "21620858051635358056347/10633823966279326983230456482242756608"
+      }
+    ],
+    "symmetry_couplings": {
+      "wigner": {
+        "integer_edges_checked": 127,
+        "connected_vertices": 128,
+        "minimum_exact_margin": "459803084175396110771312608795088824367287/89202980794122492566142873090593446023921664"
+      },
+      "poisson": {
+        "integer_edges_checked": 127,
+        "connected_vertices": 128,
+        "minimum_exact_margin": "47835920633509576705959127678939451354675609/182687704666362864775460604089535377456991567872"
+      }
+    },
+    "physical_characteristic_polynomial": [
+      309657600,
+      -47067955200,
+      1387266048000
+    ],
+    "physical_exact_eigenvalues": [
+      40,
+      112
+    ]
+  },
+  "actual_fallbacks_during_old_replay": [],
+  "forced_archived_exact_fallbacks": [
+    {
+      "reference": "wigner",
+      "archived_index": 0,
+      "complete_record_bytes": 6009,
+      "production_cpu_nanoseconds": 74741521,
+      "independent_integer_and_rational_replay_nanoseconds": 537349501,
+      "primary_eigenvalue_error_hex": "0x1.a82301bcdccf6p-31",
+      "refined_eigenvalue_error_hex": "0x1.b3bb6fa566237p-39",
+      "independent_complete_check": {
+        "reference": "wigner",
+        "index": 0,
+        "all_integer_entries_checked": 32768,
+        "residual_squared": "12822144584146166766392514135810898663934753/6739986666787659948666753771754907668409286105635143120275902562304",
+        "orthogonality_squared": "12011537166618671507476610516540762545825512393156129/29642774844752946028434172162224104410437116074403984394101141506025761187823616"
+      }
+    },
+    {
+      "reference": "poisson",
+      "archived_index": 0,
+      "complete_record_bytes": 7079,
+      "production_cpu_nanoseconds": 73972784,
+      "independent_integer_and_rational_replay_nanoseconds": 549451500,
+      "primary_eigenvalue_error_hex": "0x1.878f3763d12a9p-35",
+      "refined_eigenvalue_error_hex": "0x1.7cb12f81543a4p-44",
+      "independent_complete_check": {
+        "reference": "poisson",
+        "index": 0,
+        "all_integer_entries_checked": 32768,
+        "residual_squared": "26683393944961532705375759038614656431967/107839786668602559178668060348078522694548577690162289924414440996864",
+        "orthogonality_squared": "332789686040412629410345325636697142145900160015/904625697166532776746648320380374280103671755200316906558262375061821325312"
+      }
+    }
+  ],
+  "linear_extrapolation_including_full_rational_replay_seconds": "9975812103/20000000",
+  "fixed_budget_seconds": 1200,
+  "extrapolated_headroom_seconds": "14024187897/20000000",
+  "measured_worst_forced_fallback_total_nanoseconds": 623424284,
+  "additional_fallback_cases_fitting_that_linear_time_model": 1124,
+  "runtime_qualification": "Planning extrapolation on unchanged archived seeds only, not a future runtime guarantee; every actual fallback and complete independent replay consumes the hard prospective budget.",
+  "script_hashes": {
+    "binomial.py": "b60f1f537f109264f184aeaa23d507cd2438c44b11c8914c91baeffc4029c1d8",
+    "design.py": "64dc631795f08c4d58af182eabaa42b0e4e39ef96e2bcbd66faf5c0b25ed8cc3",
+    "exact_frobenius.py": "a2cc70a531b2ddd6e1794a1c7fd27ed94a22db5f020c6287a6bf1f9e3706d02e",
+    "independent_residuals.py": "6d1a634e7fc3a84f12d06d58507a3538b24832a6dc20a2ef8f4aa17d826293a4",
+    "independent_statistics.py": "d544a1e763f82b5c6efad7685b8b4974f0608e986f436d88cf12b62f59981653",
+    "preflight.py": "03b5ecfe84549584ce14bfc35357737f2a1b1287203d65ea8b9f7c57c752a2f7",
+    "record_codec.py": "c98baee1a6e09d41f23307a8d8aa637d551a18b37fa611810429afa44f342a6c",
+    "registration.py": "09a20f0f6a0411925613695ebe2c50f0499726e1b6130a5ec24912bd83e9e06e",
+    "run.py": "d8566300b4d279ae8a2b6ddcaaa2cf47da05bebcc35f87354815134e8f35209c"
+  },
+  "total_preflight_cpu_nanoseconds": 6474868385,
+  "development_history": [
+    {
+      "status": "failed",
+      "exception": "ValueError",
+      "message": "The measured archived-input extrapolation exceeds the prospective CPU budget",
+      "traceback": "Traceback (most recent call last):\n  File \"/workspace/scratch/6c128887cbfa/quantum-lifts-results/algorithms/chaos_calibration_20261209/preflight.py\", line 218, in main\n    answer = calculate()\n             ^^^^^^^^^^^\n  File \"/workspace/scratch/6c128887cbfa/quantum-lifts-results/algorithms/chaos_calibration_20261209/preflight.py\", line 179, in calculate\n    require(headroom_ns > 0, \"The measured archived-input extrapolation exceeds the prospective CPU budget\")\n  File \"/workspace/scratch/6c128887cbfa/quantum-lifts-results/algorithms/chaos_calibration_20261209/registration.py\", line 17, in require\n    raise ValueError(message)\nValueError: The measured archived-input extrapolation exceeds the prospective CPU budget\n",
+      "fresh_reference_matrices_generated": 0,
+      "preflight_script_sha256": "2904db4503cc3fee462c4aeda6ea7d035722920c8c904f7eb6ab4c877b2f39e1"
+    },
+    {
+      "schema": "archived-only-prospective-calibration-preflight-v2",
+      "status": "resource_revision_required_before_registration",
+      "fresh_reference_matrices_generated": 0,
+      "only_archived_seeds_permitted_by_wrapper": true,
+      "archived_source_sha256": "65ebaf5ec977853c5e1dace3cb2669bda2e11f562eb0a650857d5eb7347aef6d",
+      "public_future_seed_book_check_without_evaluation": {
+        "fresh_seeds": 33280,
+        "archived_seeds": 256,
+        "overlap": 0,
+        "fresh_duplicates_retained": 0
+      },
+      "archive_records_independently_replayed": 256,
+      "archive_eigenvalue_intervals_checked": 32768,
+      "archive_gap_ratios_checked": 32256,
+      "retained_archived_error_indices": {
+        "wigner": [],
+        "poisson": [
+          86
+        ]
+      },
+      "new_complete_replay_of_archived_matrices": 256,
+      "replayed_archived_error_indices": {
+        "wigner": [],
+        "poisson": [
+          86
+        ]
+      },
+      "archived_generator_calls_including_controls_and_forced_replay": {
+        "wigner": 134,
+        "poisson": 134
+      },
+      "largest_archived_complete_record_bytes": 6457,
+      "largest_replayed_complete_record_bytes": 6457,
+      "largest_forced_fallback_record_bytes": 7079,
+      "prospective_complete_record_bound": 7680,
+      "old_128_record_chunk_bytes": {
+        "wigner": 337333,
+        "poisson": 445311
+      },
+      "corruption_controls": [
+        {
+          "case": "missing eigenvalue",
+          "rejected": true
+        },
+        {
+          "case": "incorrect seed",
+          "rejected": true
+        },
+        {
+          "case": "incorrect decision",
+          "rejected": true
+        },
+        {
+          "case": "invalid spectral enclosure",
+          "rejected": true
+        }
+      ],
+      "archived_interval_arithmetic_nanoseconds": {
+        "wigner": 324266395,
+        "poisson": 361768199
+      },
+      "full_generation_numerical_controls_and_storage_nanoseconds": {
+        "wigner": 61396501388,
+        "poisson": 69549657382
+      },
+      "complete_independent_rational_replay_nanoseconds": {
+        "wigner": 2559100581,
+        "poisson": 3930669344
+      },
+      "fixed_eight_control_integer_audit_nanoseconds": 8250329579,
+      "fixed_controls": {
+        "all_eight_fixed_controls_checked": true,
+        "integer_entries_checked": 262144,
+        "controls": [
+          {
+            "reference": "wigner",
+            "index": 0,
+            "input_sha256": "e5b33ff3f57cdd6b3a60101e6cea8d6e2d5de95adb8c1b56b28125b524800a2c",
+            "exact_residual_entry_maximum": "278545661668411/4951760157141521099596496896",
+            "exact_orthogonality_entry_maximum": "66741682324960142757/41538374868278621028243970633760768"
+          },
+          {
+            "reference": "wigner",
+            "index": 1,
+            "input_sha256": "20e3730c9194dae112a1817dade612c68f5f5465ce51fafa619355ac8bd9301f",
+            "exact_residual_entry_maximum": "20638665114193639/316912650057057350374175801344",
+            "exact_orthogonality_entry_maximum": "6982198023323954164269/5316911983139663491615228241121378304"
+          },
+          {
+            "reference": "wigner",
+            "index": 2,
+            "input_sha256": "595ba86ace38a3c40bb450edd7d82ab9dd7f9a59b40a942c147151ee98904382",
+            "exact_residual_entry_maximum": "40395035195403905/633825300114114700748351602688",
+            "exact_orthogonality_entry_maximum": "1230895109188329842433/664613997892457936451903530140172288"
+          },
+          {
+            "reference": "wigner",
+            "index": 3,
+            "input_sha256": "3bc7f8c745cea1d0ab2b64c954ec4cd52f4b1fdd518729d3452f32429fc4dd30",
+            "exact_residual_entry_maximum": "10265551429222227/158456325028528675187087900672",
+            "exact_orthogonality_entry_maximum": "9798642474291262775871/5316911983139663491615228241121378304"
+          },
+          {
+            "reference": "poisson",
+            "index": 0,
+            "input_sha256": "9d1aee3017e1358db7df8a2a105b8fc0a5e55a18eb8ce03b244f9451195bd814",
+            "exact_residual_entry_maximum": "7444178601377115/5070602400912917605986812821504",
+            "exact_orthogonality_entry_maximum": "116622642139650288032037/42535295865117307932921825928971026432"
+          },
+          {
+            "reference": "poisson",
+            "index": 1,
+            "input_sha256": "09d980cdf46c5dfb65804fa5ff5f5658776c3415c25d2740ab897ee96348083d",
+            "exact_residual_entry_maximum": "14783002305825325/10141204801825835211973625643008",
+            "exact_orthogonality_entry_maximum": "13201746741088799442507/5316911983139663491615228241121378304"
+          },
+          {
+            "reference": "poisson",
+            "index": 2,
+            "input_sha256": "1cec3c96ad189e4c11d1ff7916808c12145e10d457519b1aa9b16f3738f24157",
+            "exact_residual_entry_maximum": "13706981392955971/10141204801825835211973625643008",
+            "exact_orthogonality_entry_maximum": "27313868882391932770413/10633823966279326983230456482242756608"
+          },
+          {
+            "reference": "poisson",
+            "index": 3,
+            "input_sha256": "75b9384ccc61fe67044693ee81df827153a907f830e68690f31a79e59f10a95d",
+            "exact_residual_entry_maximum": "28454797265299747/20282409603651670423947251286016",
+            "exact_orthogonality_entry_maximum": "21620858051635358056347/10633823966279326983230456482242756608"
+          }
+        ],
+        "symmetry_couplings": {
+          "wigner": {
+            "integer_edges_checked": 127,
+            "connected_vertices": 128,
+            "minimum_exact_margin": "459803084175396110771312608795088824367287/89202980794122492566142873090593446023921664"
+          },
+          "poisson": {
+            "integer_edges_checked": 127,
+            "connected_vertices": 128,
+            "minimum_exact_margin": "47835920633509576705959127678939451354675609/182687704666362864775460604089535377456991567872"
+          }
+        },
+        "physical_characteristic_polynomial": [
+          309657600,
+          -47067955200,
+          1387266048000
+        ],
+        "physical_exact_eigenvalues": [
+          40,
+          112
+        ]
+      },
+      "actual_fallbacks_during_old_replay": [],
+      "forced_archived_exact_fallbacks": [
+        {
+          "reference": "wigner",
+          "archived_index": 0,
+          "complete_record_bytes": 6009,
+          "production_cpu_nanoseconds": 973242407,
+          "independent_integer_and_rational_replay_nanoseconds": 1515718552,
+          "primary_eigenvalue_error_hex": "0x1.a82301bcdccf6p-31",
+          "refined_eigenvalue_error_hex": "0x1.b3bb6fa566237p-39",
+          "independent_complete_check": {
+            "reference": "wigner",
+            "index": 0,
+            "all_integer_entries_checked": 32768,
+            "residual_squared": "12822144584146166766392514135810898663934753/6739986666787659948666753771754907668409286105635143120275902562304",
+            "orthogonality_squared": "12011537166618671507476610516540762545825512393156129/29642774844752946028434172162224104410437116074403984394101141506025761187823616"
+          }
+        },
+        {
+          "reference": "poisson",
+          "archived_index": 0,
+          "complete_record_bytes": 7079,
+          "production_cpu_nanoseconds": 1006473753,
+          "independent_integer_and_rational_replay_nanoseconds": 1586069791,
+          "primary_eigenvalue_error_hex": "0x1.878f3763d12a9p-35",
+          "refined_eigenvalue_error_hex": "0x1.7cb12f81543a4p-44",
+          "independent_complete_check": {
+            "reference": "poisson",
+            "index": 0,
+            "all_integer_entries_checked": 32768,
+            "residual_squared": "26683393944961532705375759038614656431967/107839786668602559178668060348078522694548577690162289924414440996864",
+            "orthogonality_squared": "332789686040412629410345325636697142145900160015/904625697166532776746648320380374280103671755200316906558262375061821325312"
+          }
+        }
+      ],
+      "linear_extrapolation_including_full_rational_replay_seconds": "19075036379311/1000000000",
+      "fixed_budget_seconds": 1200,
+      "extrapolated_headroom_seconds": "-17875036379311/1000000000",
+      "measured_worst_forced_fallback_total_nanoseconds": 2592543544,
+      "additional_fallback_cases_fitting_that_linear_time_model": 0,
+      "runtime_qualification": "Planning extrapolation on unchanged archived seeds only, not a future runtime guarantee; every actual fallback and complete independent replay consumes the hard prospective budget.",
+      "script_hashes": {
+        "binomial.py": "b60f1f537f109264f184aeaa23d507cd2438c44b11c8914c91baeffc4029c1d8",
+        "design.py": "64dc631795f08c4d58af182eabaa42b0e4e39ef96e2bcbd66faf5c0b25ed8cc3",
+        "exact_frobenius.py": "a2cc70a531b2ddd6e1794a1c7fd27ed94a22db5f020c6287a6bf1f9e3706d02e",
+        "independent_residuals.py": "6d1a634e7fc3a84f12d06d58507a3538b24832a6dc20a2ef8f4aa17d826293a4",
+        "independent_statistics.py": "d544a1e763f82b5c6efad7685b8b4974f0608e986f436d88cf12b62f59981653",
+        "preflight.py": "666d3ce86dcabf4937797134fb35e67f15f1584df7e46733976f31a42e72937d",
+        "record_codec.py": "c98baee1a6e09d41f23307a8d8aa637d551a18b37fa611810429afa44f342a6c",
+        "registration.py": "a9a0a2563a0580a7d71269e08821404d71aca1c99d49a41b45fa47c1dda5b00e",
+        "run.py": "d8566300b4d279ae8a2b6ddcaaa2cf47da05bebcc35f87354815134e8f35209c"
+      },
+      "total_preflight_cpu_nanoseconds": 153194269400
+    }
+  ]
+}
