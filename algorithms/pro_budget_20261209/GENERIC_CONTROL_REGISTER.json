@@ -1,0 +1,46 @@
+{
+  "Pro_budget_trial_claim": false,
+  "date": "2026-12-09",
+  "existing_source_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+  "failure_controls": [
+    "floating-point rejection",
+    "resource exhaustion remains Unresolved",
+    "zero target with empty complete source",
+    "exact separating functional for nonzero target with empty complete source"
+  ],
+  "historical_registration": {
+    "commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+    "git_blob": "c0653ee0de0d6bba652df28232e583d699addce3",
+    "local_byte_identical_copy": "historical_preimage_control_registration.json",
+    "path": "algorithms/discovery_identity_20261205/PREIMAGE_CONTROL_REGISTER.json",
+    "repository": "lbotao399-stack/quantum-lifts-results",
+    "sha256": "da2cf1545472b20373037de3712df46d50892ee18a44c1de1851bcff42d76344"
+  },
+  "independent_method": "FLINT rational row reduction and rank/nullity; independent sp3_verify.q_literal and raising_literal for every full native column, particular solution and homogeneous direction. Trace enumerator and character theorem are shared and explicitly labelled.",
+  "input_policy": "Only pinned source definitions and historical control registration. No old candidate, finite identity, relation matrix, correction or known scientific answer is imported.",
+  "matrix_controls": "The exact historical 64 rational matrices, historical seed20261205 and historical random-call order. Verify full image and augmented ranks, every homogeneous direction, complete nullity, and either the full particular solution or an exact separating functional.",
+  "native_controls": "The exact first twelve nonzero native Q0 images of the historical six-letter alphabet and ordered trace lengths[2,3]. Enumerate the complete formal source at each old example degree and solve Q0 plus all three raising maps simultaneously. Both consistent and inconsistent highest-target outcomes are accepted only when independent full rational ranks and every literal equation agree.",
+  "native_guards": {
+    "coefficient_bit_limit": 16384,
+    "maximum_joint_entries": 10000000,
+    "maximum_source_words": 100000,
+    "operation_limit": 50000000,
+    "stored_entry_limit": 10000000
+  },
+  "new_finite_rank_class_claim": false,
+  "new_unknown_window_disclosed": false,
+  "prospective_policy": "Publish this registration and all new producer/verifier source files before executing any control. Preserve failed attempts and amended versions. Root coordinates publication; this package never updates the ledger.",
+  "schema": "complete-simultaneous-native-generic-control-registration-v1",
+  "scope": "Generic complete rational equations and complete formal native primitives on already published old controls only. No unknown task, finite-rank discovery or budget trial is disclosed or executed.",
+  "score_claim": 0,
+  "source_scope": "All formal native trace coordinates, all Taylor contents and all three full raising equations. No highest projector, trace-count projector, coordinate truncation or finite-rank input answer. Complete formal source characters are checked at every content.",
+  "source_sha256": {
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/pro_budget_20261209/PROOF.md": "350a87a19f57a274b1cc0661b82017418fb50abd093e80308c5a937b3b9bb638",
+    "algorithms/pro_budget_20261209/complete_exact_solve.py": "aa8fe0cc105e4147449d2e439bb128d93ed76d18f751e09a1c4bcbe21a966a67",
+    "algorithms/pro_budget_20261209/full_native_primitive.py": "7a3c4b09de8666c0ffe916b5393c105a23155d4d7d6a9cd385c55fe3461c0c03",
+    "algorithms/pro_budget_20261209/verify_old_controls.py": "354411b3551fa996db1f7c838205e24c9586d3a095be5210d700f03fba35a688"
+  },
+  "transitive_definition_policy": "Existing Python native definitions resolve within the unchanged pinned repository source tree. The receipt records every imported repository Python file hash for baseline authentication. A source mismatch is not silently rebound."
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "exact-primitive-generic-control-registration-v1",
+  "date": "2026-12-05",
+  "scope": "Generic rational linear algebra and literal native Q0 primitives only; no finite-rank cohomology or new target charge computation.",
+  "matrix_controls": {"seed": 20261205, "random_cases": 64, "dimensions": "1 through 12 source rows, 2 through 13 columns", "inputs": "Integer and rational rows, exact in-span targets, and targets with a separate unsupported coordinate", "independent_check": "FLINT rational ranks of source and augmented matrices, plus every coefficient of the returned source combination"},
+  "native_controls": {"alphabet": [[1,0,[]],[0,1,[]],[0,0,[0]],[0,0,[1]],[1,0,[0]],[0,0,[0,1]]], "ordered_trace_lengths": [2,3], "domain": "First twelve nonzero literal Q0 images in the ordered declared domain", "required": "Each support-search primitive has literally identical full Q0 image; Q0 squared is also zero", "max_sources_per_case": 1000, "wall_limit_seconds_per_case": 30},
+  "failure_controls": ["Nonintegral floating-point coefficients rejected", "Declared elimination operation cap returns Unresolved", "An empty target has an exact empty primitive", "Zero source span and nonzero target stay unresolved"],
+  "score_claim": 0,
+  "prospective_policy": "Publish this registration and producer before executing these controls; preserve failed attempts."
+}
