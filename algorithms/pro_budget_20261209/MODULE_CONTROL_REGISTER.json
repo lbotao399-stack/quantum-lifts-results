@@ -1,0 +1,58 @@
+{
+  "Pro_budget_trial_claim": false,
+  "combinatorial_old_ranks": [
+    3,
+    4
+  ],
+  "date": "2026-12-09",
+  "existing_source_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+  "input_sha256": {
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-positive/quotient/quotient_packet.json.gz": "63b4c401297d74419ec3631a945dff4faa7cbd6c908e0e2df8ccec0882bab6b6",
+    "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-positive/quotient/receipt.json": "00d9e15fae0b19c604675e271f5abaf0792dd8287b72c78e60deacd81b7d5e24",
+    "algorithms/pro_budget_independent_20261209/controls/modern-positive-attempt1.json": "fe702c9683bc92d275807dd6b32e036f12cc8be5855162e72fa626004e09eaf6"
+  },
+  "known_complete_companion": {
+    "complete_dimension": 1,
+    "independent_review": "algorithms/pro_budget_independent_20261209/controls/modern-positive-attempt1.json",
+    "predicted_desired_multiplicity": 1,
+    "prediction_status": "Prospective old-input prediction; this new full Casimir calculation has not been executed.",
+    "quotient": "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-positive/quotient",
+    "rank": 3
+  },
+  "known_production_registration_commit": "33bd916669a422159a5123468605c41ec496736f",
+  "new_unknown_window_disclosed": false,
+  "novelty_claim": false,
+  "publication_policy": "Publish all three new code/proof files and this registration before execution. Preserve any failure unchanged. This is an old-control preparation, not an unseen discovery trial.",
+  "quantum_lift_claim": false,
+  "required_checks": [
+    "Exhaustive independent literal two-box vertical-strip enumeration equals all six parent diagrams at each old rank.",
+    "All six exact content eigenvalues agree and are distinct.",
+    "The entire old quotient Casimir is computed by all twenty-five original native terms.",
+    "Every complete Casimir image equals the independent full six-odd-pair action coefficientwise.",
+    "All allowed eigenspaces are retained; their combined exact rank equals the whole quotient dimension.",
+    "The desired-module multiplicity is a checked prospective prediction, not hardcoded as the computed answer."
+  ],
+  "resource_limits": {
+    "CPU_seconds": 600,
+    "address_space_bytes": 17179869184,
+    "cores": 4,
+    "wall_seconds": 600
+  },
+  "schema": "complete-native-known-module-registration-v1",
+  "scope": "Only combinatorial branching at old ranks three and four, and a complete Casimir action on the already produced and independently reviewed old Sp3 companion quotient. No unknown task is selected or disclosed.",
+  "score_claim": 0,
+  "source_sha256": {
+    "algorithms/discovery_character_20261205/independent_check.py": "5232d79ded1ad1f0ce0ef15c78be01ed400c4f592667221f0870602536a42fa7",
+    "algorithms/discovery_identity_20261205/REVIEW_PRIMITIVE_ROUTE.md": "2829f39d94b3083cd6031754e3106a4f70cfebb42ace8213158332b1529e4ab2",
+    "algorithms/discovery_identity_20261205/REVIEW_STABLE_REVERSAL.md": "83ae58920b6d3dfb7078544743bcadea4b7b5f852e467551a9d09576ac70bd72",
+    "algorithms/discovery_identity_20261205/universal_cartan.py": "03fba2b5054a010a4e7a5bc07326eeaf49f967b12deddd3e14dbe1abe4ffd156",
+    "algorithms/native_solver_20261204/sp3_native.py": "4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd",
+    "algorithms/native_solver_20261204/sp3_verify.py": "4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018",
+    "algorithms/pro_budget_20261209/PARENT_MODULE_PROOF.md": "4ce4041d1bdb973b8f9b03b53d26d0636281d91d5607fe2c5a492f49dfdc6c67",
+    "algorithms/pro_budget_20261209/complete_native_modules.py": "ff1efd1b1458ebd389961185169e6cc9f480b91ff4b7adcf39f1df08d3f98a68",
+    "algorithms/pro_budget_20261209/verify_known_module_controls.py": "cbc02e4a8327aac3163e63aa5e0ad95af368a4ac996c295b806d26193364e5eb",
+    "algorithms/pro_budget_independent_20261209/full_identity_review_v2.py": "97c36702dad11353a901a9b102d6be86a6ad057bceb8d5f6c28b1b1421439e50",
+    "algorithms/sp4_discovery_20261204/casimir_omega.py": "0769c403b46b8fe6a62c10fcccfddf145b1500c943e31c7be7c33858b6dfe50a",
+    "algorithms/sp4_discovery_20261204/super_transport.py": "6f76d52abfec2205f47491ff0a75fab2a0aad4a537d2becf0844481fc817700a"
+  }
+}
