@@ -1,0 +1,14 @@
+{
+  "checks": null,
+  "disk_limit_caveat": "The inherited 50-ms workspace observer and per-file size limit do not alone prove a strict aggregate disk peak. A trial also needs a bound on transient artifacts.",
+  "passed": false,
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "returncode": 1,
+  "review_source_sha256": "eeb9229418e03d0c037728ffdd995faefc805a8d57c1d9492bb8e9ef7764c0af",
+  "runtime_source_sha256": "9865d296b546643f499027a53774d5f0f0daf83641424f6defaed875003a410d",
+  "schema": "generic-resource-filter-environment-review-v1",
+  "scientific_points": 0,
+  "scientific_task_disclosed": false,
+  "scope": "Actual kernel denials and hard limits on synthetic controls; no discovery computation.",
+  "stderr": "Traceback (most recent call last):\n  File \"<string>\", line 18, in <module>\n  File \"<string>\", line 14, in <lambda>\nValueError: not allowed to raise maximum limit\n"
+}

@@ -1,0 +1,61 @@
+{
+  "checks": {
+    "affinity": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "allocation_control": {
+      "allocated_blocks": 13,
+      "block_bytes": 33554432,
+      "limited": true
+    },
+    "denials": {
+      "change_affinity": {
+        "denied": true,
+        "errno": 1,
+        "exception": "PermissionError"
+      },
+      "change_cpu_limit": {
+        "denied": true,
+        "errno": null,
+        "exception": "ValueError"
+      },
+      "execute": {
+        "denied": true,
+        "errno": 1,
+        "exception": "PermissionError"
+      },
+      "fork": {
+        "denied": true,
+        "errno": 1,
+        "exception": "PermissionError"
+      }
+    },
+    "hard_address_space_bytes": 536870912,
+    "hard_cpu_seconds": 10,
+    "isolation": {
+      "affinity_changes": "denied",
+      "architecture": "x86_64",
+      "enabled": true,
+      "exec": "denied",
+      "new_processes": "denied",
+      "resource_limit_changes": "denied",
+      "shared_address_space_threads": "allowed"
+    },
+    "passed": true,
+    "thread_sum": 136
+  },
+  "disk_limit_caveat": "The inherited 50-ms workspace observer and per-file size limit do not alone prove a strict aggregate disk peak. A trial also needs a bound on transient artifacts.",
+  "passed": true,
+  "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "returncode": 0,
+  "review_source_sha256": "ad34ecb931e13a40d81b683b79ee70a50ee53b8915715ee0e4688362b9060502",
+  "runtime_source_sha256": "9865d296b546643f499027a53774d5f0f0daf83641424f6defaed875003a410d",
+  "schema": "generic-resource-filter-environment-review-v1",
+  "scientific_points": 0,
+  "scientific_task_disclosed": false,
+  "scope": "Actual kernel denials and hard limits on synthetic controls; no discovery computation.",
+  "stderr": ""
+}

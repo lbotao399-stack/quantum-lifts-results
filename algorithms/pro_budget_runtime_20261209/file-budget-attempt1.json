@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "actual_bytes": 10240,
+    "actual_files": 3,
+    "deletion_denied": true,
+    "file_alias_denied": true,
+    "new_file_limit_enforced": true,
+    "open_replacement_denied": true,
+    "passed": true,
+    "per_file_limit_enforced": true,
+    "strict_bound": {
+      "aggregate_file_bytes_upper_bound": 12288,
+      "closed_file_replacement_only": true,
+      "hard_per_file_bytes": 4096,
+      "maximum_regular_file_paths": 3,
+      "retained_failed_files": true,
+      "scope": "Complete registered Python write schedule; native arithmetic creates no files"
+    }
+  },
+  "new_scientific_points": 0,
+  "passed": true,
+  "returncode": 0,
+  "reviewer_sha256": "8ccf8ad71c1dd03a03cb1146eb448eafc00b45e99f94295ba14f89ca9cd831ea",
+  "runtime_sha256": "dc41eebf58de6c942232f3a38476faefa7d558e79812164311c43b707f30399f",
+  "schema": "strict-reviewed-file-budget-control-v1",
+  "scientific_task_disclosed": false,
+  "stderr": ""
+}

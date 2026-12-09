@@ -1,0 +1,79 @@
+{
+  "Pro_budget_trial_claim": false,
+  "date": "2026-12-09",
+  "expected_independent_review": {
+    "fortuitous_relation_quotient_dimension": 0,
+    "joint_target_rank": 0,
+    "source_highest_identity_dimension": 20,
+    "source_identity_image_rank": 15,
+    "target_highest_identity_dimension": 15
+  },
+  "expected_producer": {
+    "fortuitous_dimension": 0,
+    "literal_representatives": 0,
+    "source_identity_dimension": 20,
+    "target_identity_dimension": 15
+  },
+  "fixed_commands": [
+    "start",
+    "run full_fortuity_pipeline.py on the known-zero input",
+    "run full_identity_review_v2.py on all freshly produced full packets",
+    "finish"
+  ],
+  "historical_comparison_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+  "independent_reviewer": "algorithms/pro_budget_independent_20261209/full_identity_review_v2.py",
+  "input": {
+    "path": "algorithms/pro_budget_20261209/known-zero-input.json",
+    "sha256": "e5922199f86acc2e19944c00dd2b8cf14e94f74522596bea1a4eeadce9d2634d"
+  },
+  "known_domain": {
+    "group": "Sp",
+    "rank": 3,
+    "source_length": 8,
+    "weight": [
+      3,
+      2,
+      3,
+      1,
+      0
+    ]
+  },
+  "limits": {
+    "controller_memory_mib": 1024,
+    "cpu_seconds": 14400,
+    "disk_mib": 10240,
+    "memory_mib": 16384,
+    "stage_CPU_seconds": 600,
+    "stage_wall_seconds": 600,
+    "wall_seconds": 3600
+  },
+  "new_unknown_window_disclosed": false,
+  "producer": "algorithms/pro_budget_20261209/full_fortuity_pipeline.py",
+  "publication_policy": "Publish the driver, builder, manifest, registration and control note before execution. Preserve any failed attempt. Do not change the bounded runtime to suppress a failure.",
+  "registration_inventory_origins_only": [
+    {
+      "path": "algorithms/pro_budget_20261209/controls/full-production-attempt1/known-zero/pipeline-receipt.json",
+      "sha256": "c49f964603f2d32a0c0ab6e0377727b0aaa6d13e7b624d590c9b277f9fd81a8b"
+    },
+    {
+      "path": "algorithms/pro_budget_independent_20261209/controls/modern-negative-attempt1.json",
+      "sha256": "3691e23293b67344c47fc160a5280a44c114933f1e56e2e0c1bb3c0a6d796fb7"
+    }
+  ],
+  "required_checks": [
+    "Both workers accepted with empty input-policy logs and unchanged complete source map",
+    "Every run_start reservation agrees with its final stage record",
+    "Seccomp and hard address-space/CPU/file guards installed before worker release",
+    "Both full identity packets and their complete quotient independently replayed",
+    "Historical 20 and 15 identity dimensions and zero quotient reproduced",
+    "Full final artifact hashes, strict workspace inventory, immutable final runtime record"
+  ],
+  "runtime": "algorithms/pro_budget_runtime_20261209/trial_runtime_bounded.py",
+  "schema": "integrated-bounded-known-zero-control-registration-v1",
+  "scope": "Actual old native worker integration check; no discovery, novelty, physical or score claim. Outer orchestration logs are separately retained and timed.",
+  "score_claim": 0,
+  "source_manifest": {
+    "path": "algorithms/pro_budget_runtime_20261209/INTEGRATED_ZERO_SOURCE_MANIFEST.json",
+    "sha256": "a6318397d987ed2516e4eb8a056232405771f9612180fdb9e048b5fe488a6908"
+  }
+}
