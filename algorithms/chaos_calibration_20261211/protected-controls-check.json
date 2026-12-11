@@ -1,0 +1,48 @@
+{
+  "accepted": true,
+  "arithmetic": "exact rational basis change and integer polynomial checks; no floating eigensolver used in this check",
+  "registration_sha": "6590bf3a610bfbfca99759e6752a3eda12ab6c4a",
+  "protected_input_sha256": "5f23d5c55eb12aec932ba65537e524e1824fa2d7d8e3949bef4fef882e15a6c8",
+  "results_sha256": "eb6ef4443ff08789f06fd13041fe7a6deaa497894d7cba398d074aba9738753c",
+  "changed_source_metric": [
+    [
+      "46080",
+      "0"
+    ],
+    [
+      "0",
+      "6720"
+    ]
+  ],
+  "changed_product_metric": [
+    [
+      "5160960",
+      "0"
+    ],
+    [
+      "0",
+      "268800"
+    ]
+  ],
+  "generalized_characteristic_polynomial": [
+    309657600,
+    -47067955200,
+    1387266048000
+  ],
+  "physical_eigenvalues": [
+    40,
+    112
+  ],
+  "physical_spacing_triples": 0,
+  "null_eigenvalues": [
+    0,
+    2,
+    2,
+    3
+  ],
+  "null_basis_determinant": 2,
+  "null_rank": 3,
+  "all_eight_registered_alternate_controls_present": true,
+  "corruption_rejected": true,
+  "scope": "Checks complete retained protected and null controls and presence of all eight alternate-solver/basis controls. Full matrix residual arithmetic is in the independent full reviewer."
+}

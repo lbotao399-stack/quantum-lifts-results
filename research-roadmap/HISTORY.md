@@ -1,5 +1,13 @@
 # Roadmap history
 
+## 2026-12-11 — Fresh one-percent calibration; current score 66/100
+
+- Preregister all nine source/input files at `6590bf3a610bfbfca99759e6752a3eda12ab6c4a`, before generating any new reference matrix. Keep the original false-positive limit `1/100`, minimum power `9/10`, numerical and physical controls unchanged. The new operating point is `12/25`, with 1024 independent seed trials per reference.
+- Complete all 2048 spectra: zero false positives and 38 misses satisfy exact acceptance cutoffs four and 83. Both integer binomial inequalities pass at significance `1/40` each, with simultaneous confidence coverage at least `19/20` under the frozen seed model. The full archive includes every miss and all 262144 eigenvalue intervals and 258048 gap ratios.
+- A separately authored classical-QR/integer review checks all 67108864 residual and orthogonality entries, every interval and ratio, 254 symmetry-coupling edges and the exact physical eigenvalues `40,112`. Preserve the first inconclusive `evr` verification attempt; no sample, interval, threshold or statistical criterion changed.
+- [Scientific evidence and complete independent review](https://github.com/lbotao399-stack/quantum-lifts-results/commit/87f8c77af29996e6e8744e11544f321054e3fc93) precede this ledger update. The December 4 dataset and December 9 revocation remain valid history; the new experiment independently supports restoring L-G02.
+- Sole current score: **65 + 1 = 66/100**, **38/67** gates met. All 90 source tests, weights, prerequisites, baseline and policy hash remain unchanged. Physical chaos, the complete new-discovery Pro trial and the requested 75-point endpoint remain unproved.
+
 ## 2026-12-09 — Integrate the higher-score continuation; corrected current score 65/100
 
 - The remembered higher score was present on the public unmerged continuation: 62/100 at `4fa872a3a3410c8e68fb8a7b14c88a4252e8133a` on December 6, then 65/100 at `b7cbc025d78c0f24d8cbd66197a78c8e6aaef37d` on December 7, Asia/Shanghai. The prior default-branch-only report of 55 omitted that work. [Authenticated score history](unified/reviews/2026-12-09-score-integration/ledger/score-history.json).

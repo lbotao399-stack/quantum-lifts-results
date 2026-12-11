@@ -2,7 +2,7 @@
   "schema_version": 1,
   "benchmark": "lbt-unified-research",
   "rubric_version": "1.0",
-  "assessment_date": "2026-12-09",
+  "assessment_date": "2026-12-11",
   "timezone": "Asia/Shanghai",
   "owner": "lbt",
   "purpose": "lbt 试图测试利用 GPT 的刷题能力进行一些探索。 One active score for the combined research programme.",
@@ -2140,14 +2140,16 @@
     {
       "title": "The chaos-analysis pipeline passes matched controls",
       "scope": "Exactly specified structured and random reference models, plus a protected physical benchmark.",
-      "status": "revoked",
+      "status": "met",
       "evidence": [
+        "chaos_calibration_20261211",
+        "chaos_calibration_review_20261211",
         "chaos_calibration_20261204",
         "chaos_calibration_review_20261204",
         "chaos_paper",
         "conventions"
       ],
-      "next_action": "Prospectively register and independently verify a sufficiently powered fixed-sample calibration using the unchanged false-positive limit 1/100 and power at least 9/10.",
+      "next_action": "Apply the accepted reference controls to complete interacting physical survivor blocks under L-G03; retain the original physical and statistical requirements.",
       "id": "L-G02",
       "track": "G",
       "points": 1,
@@ -2159,25 +2161,51 @@
       ],
       "receipts": [
         {
-          "command": "python -B algorithms/chaos_calibration_20261204/run.py --registration-sha d3ebe5f92d9f894bef66c04be552cb4787c9cba7 --out NEW_CALIBRATION",
-          "path": "algorithms/chaos_calibration_20261204/results-complete.tar.gz",
-          "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+          "command": "python -B algorithms/chaos_calibration_20261211/run.py --registration-sha 6590bf3a610bfbfca99759e6752a3eda12ab6c4a --out NEW_EMPTY_DIRECTORY",
+          "path": "algorithms/chaos_calibration_20261211/results-complete.tar.xz",
+          "commit": "87f8c77af29996e6e8744e11544f321054e3fc93",
           "exit_code": 0,
-          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/87f8c77af29996e6e8744e11544f321054e3fc93/research-roadmap/unified/reviews/2026-12-11-chaos-calibration/README.md"
         },
         {
-          "command": "python -B algorithms/chaos_calibration_20261204/exact_residual_audit.py NEW_CALIBRATION/RESULTS.json --out NEW_EXACT_AUDIT.json",
-          "path": "algorithms/chaos_calibration_20261204/exact-residual-audit.json",
-          "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+          "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 python -B research-roadmap/unified/reviews/2026-12-11-chaos-calibration/verify.py --calibration algorithms/chaos_calibration_20261211 --results algorithms/chaos_calibration_20261211/results/RESULTS.json --out NEW_REVIEW.json",
+          "path": "research-roadmap/unified/reviews/2026-12-11-chaos-calibration/review.json",
+          "commit": "87f8c77af29996e6e8744e11544f321054e3fc93",
           "exit_code": 0,
-          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/87f8c77af29996e6e8744e11544f321054e3fc93/research-roadmap/unified/reviews/2026-12-11-chaos-calibration/README.md"
         }
       ],
-      "assessment": "The archived numerical reconstruction passes, but its false-positive test uses 1/20 instead of the frozen scope requirement 1/100. At the declared one-sided significance 1/40, the observed one error in 128 trials fails: 40*227*99^127 > 100^128. Even zero errors would fail at this sample count. The prior one-point award is withdrawn; no criterion or weight is changed.",
-      "accepted_date": "2026-12-04",
+      "assessment": "The new 1024-trial-per-reference validation was registered before sampling, with threshold 12/25 and the unchanged false-positive limit 1/100 and power requirement 9/10. It records zero false positives and 38 misses, below the exact fixed-sample cutoffs 4 and 83 at one-sided significance 1/40 each. Independent alternate-QR integer review verifies every entry of all 2048 eigensystem residuals and orthogonality defects, all 262144 intervals, 258048 ratios, 254 symmetry edges and both exact binomial tests. Protected physical, null, corruption and exact-basis controls pass. The withdrawn December 4 experiment remains invalid at one percent; this new evidence supports the restored one point without a physical-chaos claim.",
+      "accepted_date": "2026-12-11",
       "revoked_date": "2026-12-09",
       "revocation_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/chaos/independent_audit.md",
-      "integration_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/chaos/independent_audit.md"
+      "integration_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/chaos/independent_audit.md",
+      "assessment_history": [
+        {
+          "status": "revoked",
+          "assessment": "The archived numerical reconstruction passes, but its false-positive test uses 1/20 instead of the frozen scope requirement 1/100. At the declared one-sided significance 1/40, the observed one error in 128 trials fails: 40*227*99^127 > 100^128. Even zero errors would fail at this sample count. The prior one-point award is withdrawn; no criterion or weight is changed.",
+          "accepted_date": "2026-12-04",
+          "revoked_date": "2026-12-09",
+          "revocation_review": "research-roadmap/unified/reviews/2026-12-09-score-integration/chaos/independent_audit.md",
+          "receipts": [
+            {
+              "command": "python -B algorithms/chaos_calibration_20261204/run.py --registration-sha d3ebe5f92d9f894bef66c04be552cb4787c9cba7 --out NEW_CALIBRATION",
+              "path": "algorithms/chaos_calibration_20261204/results-complete.tar.gz",
+              "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+              "exit_code": 0,
+              "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+            },
+            {
+              "command": "python -B algorithms/chaos_calibration_20261204/exact_residual_audit.py NEW_CALIBRATION/RESULTS.json --out NEW_EXACT_AUDIT.json",
+              "path": "algorithms/chaos_calibration_20261204/exact-residual-audit.json",
+              "commit": "d33c2a61c216dff0e78dd19babb09f831da67356",
+              "exit_code": 0,
+              "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md"
+            }
+          ]
+        }
+      ],
+      "reinstated_date": "2026-12-11"
     },
     {
       "title": "Two physical probes are fully computed on usable survivor blocks",

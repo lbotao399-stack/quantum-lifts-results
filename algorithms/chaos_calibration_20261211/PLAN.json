@@ -1,0 +1,158 @@
+{
+  "schema": "matched-chaos-calibration-v2",
+  "principal_gate": "L-G02",
+  "state": "prospective; no matrix or spectrum generated before publication",
+  "prerequisite": "Independent acceptance of the intrinsic physical observable in algorithms/physical_diagnostic_20261204",
+  "matrix_dimension": 128,
+  "independent_trials_per_reference": 1024,
+  "seeds": "SEEDS.json; 2048 fresh OS-entropy 256-bit seeds drawn before any matrix generation; no seed is selected or rejected based on its output",
+  "seed_expander": "SHA256(seed_bytes || counter_as_8_big_endian_bytes), successive 8-byte unsigned integers; explicit finite algorithm in run.py",
+  "random_reference": {
+    "label": "finite dyadic real symmetric Wigner reference",
+    "upper_triangle_entries": "Successive SHA256-expanded signed 21-bit words in [-2^20,2^20-1], divided by 2^20 and reflected; the exact statistical ensemble is the image of one uniform 256-bit seed, not a theorem of within-matrix word independence.",
+    "positive_shift": 129,
+    "interpretation": "An exactly specified finite random symmetric reference, not an assertion that its entry law is exactly continuous GOE"
+  },
+  "structured_reference": {
+    "label": "finite dyadic Poisson level reference in a randomized real basis",
+    "levels": "128 distinct SHA256-expanded 40-bit words divided by 2^40, with one added; redraw only an identical raw integer and log redraws.",
+    "basis": "Product of four real Householder matrices I-2vv^T/128 with signs obtained from the registered stream; factors and product are exact dyadics.",
+    "matrix": "Round the upper triangle of Q diag(levels) Q^T to nearest 2^-40, ties to even, then reflect. The rounded symmetric dyadic matrix is the actual reference input; certify its displacement from the ideal levels.",
+    "interpretation": "Finite quantized uncorrelated-level reference, not a claim of exact continuous Poisson distribution"
+  },
+  "symmetries": {
+    "reference_sector": "One declared sector per matrix; spectra of different matrices are never combined into a level sequence",
+    "antiunitary": "Ordinary conjugation in the real reference representation; square +1",
+    "deterministic_unitary_symmetry": "Before acceptance, certify on the first two matrices in each reference that their common linear unitary commutant is scalar: a complete simple first spectrum and a connected certified nonzero coupling graph of the second matrix in its exact eigenbasis. Thus no fixed symmetry block common to the seeded reference family is pooled.",
+    "poisson_diagonalization": "The random diagonal list specifies eigenvalues only; its diagonal coordinate projectors are not declared physical charges. Random conjugation removes a fixed diagonal representation. Spectral projectors of a particular realized matrix are not extra external symmetry sectors.",
+    "physical_benchmark": "Complete one-scalar SU3 half-BPS degree-six block, with inherited physical radial metric, fixed scalar charge and gauge invariance; real oscillator conjugation squares to +1. This benchmark does not establish the antiunitary class of the one-sixteenth-BPS target.",
+    "commutant_check_indices": [
+      0,
+      1
+    ]
+  },
+  "statistic": {
+    "definition": "Mean of min(gap_i,gap_(i+1))/max(gap_i,gap_(i+1)) over all 126 consecutive-gap pairs of one ordered 128-level spectrum",
+    "threshold_rational": [
+      12,
+      25
+    ],
+    "random_label": "The entire certified statistic interval is strictly above 12/25",
+    "structured_label": "The entire certified statistic interval is strictly below 12/25",
+    "undecidable": "An interval meeting the threshold counts as an error for its reference class; numerical-certificate failure fails the calibration",
+    "selection": "No trimming, fitting, unfolding, omitted eigenvalue, selected bulk window, or post-outcome threshold change"
+  },
+  "acceptance": {
+    "maximum_false_positive_probability": [
+      1,
+      100
+    ],
+    "minimum_power": [
+      9,
+      10
+    ],
+    "one_sided_binomial_alpha_each": [
+      1,
+      40
+    ],
+    "simultaneous_coverage_by_union_bound": [
+      19,
+      20
+    ],
+    "exact_test": "False positives: 40*sum_{j=0}^k binomial(1024,j)*99^(1024-j) <= 100^1024. Misses: 40*sum_{j=0}^k binomial(1024,j)*9^(1024-j) <= 10^1024. Exact integer arithmetic.",
+    "consequence": "At most 4 false positives and at most 83 misses; all 1024 trials remain in each denominator. Both tests must pass.",
+    "sampling_model": "Independent ideal uniform 256-bit seeds, each passed through the frozen deterministic generator, define IID draws in the finite seed ensemble. The OS-entropy seed book is used under this Monte Carlo model. No independence theorem for expanded SHA256 words, equality to continuous GOE/Poisson, or inference for a physical target is claimed.",
+    "maximum_false_positive_count": 4,
+    "maximum_miss_count": 83
+  },
+  "numerical_certificate": {
+    "arithmetic": "IEEE binary64, round-to-nearest for LAPACK/BLAS; explicit outward-rounded error bounds in numeric_certificate.py",
+    "complete_check": "Every eigenvalue, every eigenvector residual, and the entire orthogonality defect are checked; a polar-decomposition and Weyl bound encloses all ordered exact eigenvalues of each dyadic input",
+    "spectral_intervals": "Require all eigenvalue intervals disjoint for the statistical references; propagate them outward to every gap ratio and the mean",
+    "maximum_statistic_interval_width": "1/1000000",
+    "alternate_solver_indices_per_reference": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "exact_basis_change_indices_per_reference": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "basis_change": "B=I+sum over even a of E_(a,a+1), inverse I-sum E_(a,a+1); compare generalized physical matrices B^T A B with metric B^T B, retaining all coordinates",
+    "null_control": "Exact four-dimensional positive-semidefinite matrix with eigenvalues 0,2,2,3; explicitly check the null vector and refuse it as a nondegenerate spacing sample",
+    "corruption_control": "Perturb one returned eigenvalue by 1/1000 while retaining its eigenvector; require its residual/error acceptance check to reject it"
+  },
+  "protected_physical_benchmark": {
+    "input": "algorithms/physical_diagnostic_20261204/half-bps-control.json",
+    "source_metric": [
+      [
+        46080,
+        1920
+      ],
+      [
+        1920,
+        6800
+      ]
+    ],
+    "product_metric": [
+      [
+        5160960,
+        215040
+      ],
+      [
+        215040,
+        277760
+      ]
+    ],
+    "exact_eigenvalues": [
+      40,
+      112
+    ],
+    "spacing_triples": 0,
+    "role": "Physical metric, normalization and complete mixing control only; two levels cannot calibrate level statistics or supply a one-sixteenth-BPS target",
+    "sha256": "5f23d5c55eb12aec932ba65537e524e1824fa2d7d8e3949bef4fef882e15a6c8"
+  },
+  "resource_limits": {
+    "cpu_workers": 1,
+    "cpu_seconds": 600,
+    "artifact_bytes": 268435456,
+    "address_space_bytes": 2147483648
+  },
+  "preservation": "Save every raw spectrum, every input matrix hash, every certified numerical bound, every decision, resource receipt and all unsuccessful trials. Vectors may be regenerated from the frozen inputs instead of stored; a numerical replay must redo all residuals.",
+  "registration_files": [
+    "PLAN.json",
+    "SEEDS.json",
+    "README.md",
+    "NUMERICAL_PROOF.md",
+    "numeric_certificate.py",
+    "run.py",
+    "independent_statistics.py",
+    "exact_residual_audit.py",
+    "requirements.txt"
+  ],
+  "no_target_spectrum": true,
+  "later_gates": "No L-G03, L-G04, large-rank or physical-chaos claim",
+  "public_science_base_commit": "18039d8a5d8ba91807a5bc9922ebef3dcf60e295",
+  "development_validation_split": {
+    "development": "The December4 dataset and December9 audit are historical development data. The old 23/50 operating point and its one-percent failure are preserved unchanged.",
+    "new_operating_point": "12/25 is chosen prospectively to allocate a stricter margin to false positives than to misses, as required by the frozen one-percent false-positive and ten-percent miss criteria. The trial count is fixed at 1024 per reference before drawing any new matrix.",
+    "validation": "Only the fresh seed book in this packet is used for the new finite-sample binomial inference. All outcomes are retained; no threshold adaptation, pilot run, seed search, or optional stopping is permitted.",
+    "selection_is_not_evidence": "The analytic motivation and old data do not prove that the new point meets the error limits; only the preregistered validation tests can do so."
+  },
+  "frozen_scope": {
+    "path": "research-roadmap/history/retired-2026-12-04/legacy/scope.json",
+    "sha256": "dc7050e1dfafaab86c1dd5ed994434e86dc75fcc951303e7b2ac42fa2b02e4a5",
+    "maximum_false_positive_probability": [
+      1,
+      100
+    ],
+    "minimum_power": [
+      9,
+      10
+    ]
+  }
+}

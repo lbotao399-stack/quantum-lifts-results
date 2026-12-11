@@ -1,0 +1,42 @@
+{
+  "schema": "complete-calibration-dataset-v2",
+  "registration_sha": "6590bf3a610bfbfca99759e6752a3eda12ab6c4a",
+  "archives": [
+    {
+      "path": "results-complete.tar.xz",
+      "bytes": 12183152,
+      "sha256": "cdde4e959e0880a1258ec0983ca2a1970de0995b66068fd1efbbf80387576779",
+      "extracts_directory": "results",
+      "files": [
+        {
+          "path": "results/RESULTS.json",
+          "bytes": 37929500,
+          "sha256": "eb6ef4443ff08789f06fd13041fe7a6deaa497894d7cba398d074aba9738753c"
+        },
+        {
+          "path": "results/current_attempt.json",
+          "bytes": 12582,
+          "sha256": "9275681e2d2582630bcb0d888d90212d75e6111f67310bc37ebe8cd39417aaec"
+        },
+        {
+          "path": "results/independent.json",
+          "bytes": 648,
+          "sha256": "f9f4441bfc7839268d964093ca0c47d7db19858c4767e9681b3fd91bfcbed453"
+        },
+        {
+          "path": "results/progress.json",
+          "bytes": 459,
+          "sha256": "c3328c82939ce2e7f094e3caa9db2d4b255795f4c1d7c1108e92434a392fbbcd"
+        },
+        {
+          "path": "results/records.jsonl",
+          "bytes": 20739999,
+          "sha256": "26ad0b80c5c9ca9056551ee70ee12fce6bc7b7b82452fb5bd9192119cef97695"
+        }
+      ]
+    }
+  ],
+  "retains_all_outcomes": true,
+  "extract_command": "tar -xJf results-complete.tar.xz",
+  "archive_roundtrip_verified": true
+}

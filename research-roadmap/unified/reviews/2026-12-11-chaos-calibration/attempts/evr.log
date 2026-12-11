@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/aeeccb0e561b/quantum-lifts-results/research-roadmap/unified/reviews/2026-12-11-chaos-calibration/verify.py", line 273, in <module>
+    audit(args.calibration.resolve(), args.results.resolve(), args.out.resolve())
+  File "/workspace/scratch/aeeccb0e561b/quantum-lifts-results/research-roadmap/unified/reviews/2026-12-11-chaos-calibration/verify.py", line 170, in audit
+    require(exact_error <= fraction(cert["eigenvalue_error_bound"]),
+  File "/workspace/scratch/aeeccb0e561b/quantum-lifts-results/research-roadmap/unified/reviews/2026-12-11-chaos-calibration/verify.py", line 37, in require
+    raise ValueError(message)
+ValueError: complete exact spectral error exceeds published radius
