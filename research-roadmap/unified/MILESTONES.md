@@ -2312,13 +2312,13 @@ Maximum: **6 points**.
 
 ### L-G02
 
-**The chaos-analysis pipeline passes matched controls — 1 points — revoked**
+**The chaos-analysis pipeline passes matched controls — 1 points — met**
 
 **Scored prerequisites:** L-G01.
 
-**Assessment:** The archived numerical reconstruction passes, but its false-positive test uses 1/20 instead of the frozen scope requirement 1/100. At the declared one-sided significance 1/40, the observed one error in 128 trials fails: 40*227*99^127 > 100^128. Even zero errors would fail at this sample count. The prior one-point award is withdrawn; no criterion or weight is changed.
+**Assessment:** The new 1024-trial-per-reference validation was registered before sampling, with threshold 12/25 and the unchanged false-positive limit 1/100 and power requirement 9/10. It records zero false positives and 38 misses, below the exact fixed-sample cutoffs 4 and 83 at one-sided significance 1/40 each. Independent alternate-QR integer review verifies every entry of all 2048 eigensystem residuals and orthogonality defects, all 262144 intervals, 258048 ratios, 254 symmetry edges and both exact binomial tests. Protected physical, null, corruption and exact-basis controls pass. The withdrawn December 4 experiment remains invalid at one percent; this new evidence supports the restored one point without a physical-chaos claim.
 
-**Next calculation:** Prospectively register and independently verify a sufficiently powered fixed-sample calibration using the unchanged false-positive limit 1/100 and power at least 9/10.
+**Next calculation:** Apply the accepted reference controls to complete interacting physical survivor blocks under L-G03; retain the original physical and statistical requirements.
 
 #### Source test L-G02
 
@@ -2338,7 +2338,7 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [chaos_calibration_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/algorithms/chaos_calibration_20261204/RESULTS.md); [chaos_calibration_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md); [chaos_paper](https://arxiv.org/abs/2407.19387v4); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md).
+**Pinned evidence:** [chaos_calibration_20261211](https://github.com/lbotao399-stack/quantum-lifts-results/blob/87f8c77af29996e6e8744e11544f321054e3fc93/algorithms/chaos_calibration_20261211/RESULTS.md); [chaos_calibration_review_20261211](https://github.com/lbotao399-stack/quantum-lifts-results/blob/87f8c77af29996e6e8744e11544f321054e3fc93/research-roadmap/unified/reviews/2026-12-11-chaos-calibration/README.md); [chaos_calibration_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/algorithms/chaos_calibration_20261204/RESULTS.md); [chaos_calibration_review_20261204](https://github.com/lbotao399-stack/quantum-lifts-results/blob/d33c2a61c216dff0e78dd19babb09f831da67356/research-roadmap/unified/reviews/2026-12-04-chaos-calibration-review.md); [chaos_paper](https://arxiv.org/abs/2407.19387v4); [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md).
 
 ### L-G03
 
