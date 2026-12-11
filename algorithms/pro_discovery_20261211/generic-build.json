@@ -1,0 +1,39 @@
+{
+  "destination": "/tmp/quantum-pro-generic-freeze-v3",
+  "files": 30,
+  "source_manifest_sha256": "006a79b90c1067a664993c7733e680855ed9e48a44ffcd5e26b532d72786fb23",
+  "builds": [
+    {
+      "source": "algorithms/pro_discovery_20261211/trace_coefficients_native.cpp",
+      "source_sha256": "6afd59b1b236eaf5017828f947df976728479787c3f2d975e1e430971daef5d7",
+      "output": "algorithms/pro_discovery_20261211/compiled/trace_coefficients_native.so",
+      "output_sha256": "9e44fcd655953382a734ddb0c1df6efe9ee73c90976a4c2f8881c5db901c7a81",
+      "command": [
+        "c++",
+        "-O3",
+        "-std=c++17",
+        "-shared",
+        "-fPIC",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/trace_coefficients_native.cpp",
+        "-o",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/compiled/trace_coefficients_native.so"
+      ]
+    },
+    {
+      "source": "algorithms/pro_discovery_20261211/pure_trace_edges.cpp",
+      "source_sha256": "4ba5877e9e6658c118837684310f5b451bfd3a209d8eea1696743cde84842d0a",
+      "output": "algorithms/pro_discovery_20261211/compiled/pure_trace_edges.so",
+      "output_sha256": "64a94583cf80124b236cd7b031d456fdf55b199500f54ef8d03b2320d3de692a",
+      "command": [
+        "c++",
+        "-O3",
+        "-std=c++17",
+        "-shared",
+        "-fPIC",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/pure_trace_edges.cpp",
+        "-o",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/compiled/pure_trace_edges.so"
+      ]
+    }
+  ]
+}

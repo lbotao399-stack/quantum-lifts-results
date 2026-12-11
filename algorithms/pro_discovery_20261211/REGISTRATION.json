@@ -1,0 +1,55 @@
+{
+  "schema": "prospective-generic-native-discovery-registration-v1",
+  "gate": "F-B06",
+  "task_selected_before_source_freeze": false,
+  "task_input_schema": {
+    "gauge": "SU",
+    "colours": "integer at least3, disclosed only after source publication",
+    "total_dotted_degree": "two integers1<=first<=last<=29, disclosed only after source publication",
+    "theta_degrees": [
+      0,
+      0,
+      0
+    ]
+  },
+  "full_native_domain": "All nonnegative dotted pairs at every total degree in the disclosed closed interval; both conjugation parities, all native lengths fromzero through totaldegree, every allowed derivative mode and every finite-colour trace relation. Dotted exchange and exact rotation representation theory transport all ordinary weights without deleting cochains.",
+  "screen": "Complete finite and stable ordinary-charge characters by two independent colour character algorithms, both conjugation parities and every length. Candidate charge ordering: increasing totaldegree, then increasing absolute dotted-degree difference. Retain all screen rows.",
+  "selection": "For every charge whose negative finite and stable Euler characteristics differ, consider odd native lengths in decreasing order. The complete Cartan degree bound must equal the totaldegree; otherwise this engine leaves its descendant test unresolved and makes no discovery claim there. No class, rank, relation matrix, coefficient coordinate, or expected answer is supplied.",
+  "native_symmetry": "The target uses the exact kernel of conjugation plus identity on a complete integral rotation-highest-weight basis, saturated against both full stable characters. Every full trace residual is checked. Discovery tests unmodified raw invariant contractions and retains only those already satisfying the literal symmetry equations. No idempotent or hash projection is applied.",
+  "maximum_raw_search_trials": 1000000,
+  "maximum_complete_basis_trials": 250000,
+  "random_seeds": "Complete kernel and raw contractions:2026121100+length. Complete finite coefficient frame:43391+colours*prime+number_of_letter_contents. Prime1000003; independent decisive minors use1000033 as well.",
+  "complete_class_certificate": "Full rational native closure in an injective target coefficient frame; independently repeated complete finite/stable characters and every exact frame coefficient; full nonzero Cartan polynomial checked by an independent exterior-coordinate implementation. The uniform stable theorem excludes the entire negative stable image.",
+  "proper_products": "Enumerate every admissible lower pure dotted weight and odd length with both parity contributions accounted. At each block use either zero complete finite character, the full outgoing stable-to-finite injectivity theorem, zero Cartan polynomial on the entire complete source, or exact factorization proving the full outgoing cycle kernel has zero Cartan image. Independently replay every block and the exhaustive domain.",
+  "descendants": "Every possible parent has one smaller dotted degree at the same length. The complete Cartan degree bound must annihilate both entire parent spaces. Pure dotted targets have no parent that adds an odd flavour coordinate. All known-family symmetry and rank equivalences remain in the frozen registry; unresolved intersections fail closed.",
+  "known_families": "Use all436 explicit rules in the authenticated current public registry. Its exhaustive comparison domain is SU(N),N>=5. Any same-gauge or otherwise unresolved intersection stops acceptance. One common nonzero Cartan polynomial must annihilate the entire joint span of boundaries, stable classes, products, descendants and all accepted families.",
+  "quantum": "Under the unchanged pinned pagewise Cartan theorem, enumerate every nonnegative incoming source at orders1 through the smaller dotted degree, retaining all full native spaces and homogeneous correction freedom. All later incoming sources have a negative dotted degree. Every positive outgoing order has three negative flavour degrees. The original rational cochain is formally closed, and its nonzero Cartan value prevents an incoming image at every page.",
+  "stopping": "Stop at the first complete primitive/classical/formal decision with all independent certificates. Retain each failed or unresolved attempt, exception, elapsedtime and deterministic search sequence. Otherwise retain the complete screen and every partial artifact; no points are claimed.",
+  "resources": {
+    "wall_seconds": 3600,
+    "processor_seconds": 14400,
+    "logical_cores": 4,
+    "aggregate_memory_bytes": 17179869184,
+    "aggregate_disk_bytes": 10737418240,
+    "controller_memory_bytes": 1073741824,
+    "worker_memory_bytes": 16106127360,
+    "maximum_mathematical_processes": 1
+  },
+  "enforcement": "Use the frozen algorithms/pro_discovery_20261211/resource_envelope.py. Every producer and decisive reviewer runs inside its one seccomp-restricted worker; the controller and worker address-space caps sum to16GiB. Both exact coefficient libraries are built before task disclosure and pinned by hash. No worker subprocess, network input, recompilation, unlisted source, archived answer, or control output is permitted. The controller polls every0.5seconds, terminates the worker before its reserved CPU is exhausted, and sets a parent-death SIGKILL so no worker can survive unexpected controller death.",
+  "exposure_policy": "EXPOSURES.json is mandatory. The previously discussed SU5 trial is exposed and may not be relabelled as a fresh held-out task or receive a reset clock. A new task is selected only after immutable generic-source publication; the only new input is its group and complete finite window.",
+  "uniform_inputs": {
+    "STABLE_PURE_DOTTED_PROOF.md": "cd15b7d040c7a8673adbb304b164489b4aad864afa53a79cebc7d1cbda1416ba",
+    "CARTAN_IMAGE_THEOREM.md": "ddfc261cd7a3fd319ac564836e0ad952ee26349b2fbbf3337d226f89103e46c1",
+    "NOVELTY_REGISTRY_REVIEW.md": "e1c9786853cd76bd45e24a3228bb194e99316b903ae2b8493f9a73f3b368192b",
+    "registry-review.json": "9f29652193fd410b6777289ecc7fe019ef69fb155ce84f2b64339af5491e7307"
+  },
+  "score_claim": 0,
+  "disclosure_sequence": [
+    "Publish immutable generic source and registration with no task selected.",
+    "Start the one permanent resource envelope on the source-only manifest.",
+    "Run disclose_task.py as the first authenticated stage, supplying only group/rank/complete-degree-window arguments.",
+    "Publish its exact TASK.json bytes prospectively while the same clock continues.",
+    "Run run_trial.py on that authenticated task artifact, with all producers and reviewers inside the same resource envelope.",
+    "Finish the original envelope; never reset the clock or import unlisted case data."
+  ]
+}
