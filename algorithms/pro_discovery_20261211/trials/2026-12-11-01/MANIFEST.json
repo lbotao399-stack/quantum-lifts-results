@@ -1,0 +1,237 @@
+{
+  "schema": "complete-interrupted-trial-archive-v1",
+  "original_workspace": "/tmp/quantum-pro-fresh-trial-20261211-01",
+  "original_receipts_preserved_verbatim": true,
+  "archive": {
+    "path": "workspace.tar.gz",
+    "bytes": 12135,
+    "sha256": "46413715b2c7590695598938c69c03c9b7f8cb2d542280e86bd5194932bfce65",
+    "uncompressed_tar_bytes": 112640,
+    "uncompressed_tar_sha256": "02f0597b1f9232bcf8504712dc5a14559e2a8d0e9ba76500da0f7a60613b712f",
+    "format": "USTAR then gzip level9; sorted complete paths; uid/gid0; empty owner names; tar and gzip timestamps0; original file modes retained"
+  },
+  "inventory": [
+    {
+      "path": "workspace",
+      "mode": 493,
+      "original_mtime_ns": 1796971940062552420,
+      "type": "directory",
+      "bytes": 0
+    },
+    {
+      "path": "workspace/RUNTIME_LOCK",
+      "mode": 420,
+      "original_mtime_ns": 1796971435963748475,
+      "type": "file",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "workspace/TRIAL.json",
+      "mode": 420,
+      "original_mtime_ns": 1796971940062552420,
+      "type": "file",
+      "bytes": 20649,
+      "sha256": "ec99a3db01f0217187003c14e9cb663f282a2c7becc8e81afb93cc838f9b9672"
+    },
+    {
+      "path": "workspace/artifacts",
+      "mode": 493,
+      "original_mtime_ns": 1796971501211842904,
+      "type": "directory",
+      "bytes": 0
+    },
+    {
+      "path": "workspace/artifacts/disclosure",
+      "mode": 493,
+      "original_mtime_ns": 1796971470437698940,
+      "type": "directory",
+      "bytes": 0
+    },
+    {
+      "path": "workspace/artifacts/disclosure/DISCLOSURE.json",
+      "mode": 420,
+      "original_mtime_ns": 1796971470438076675,
+      "type": "file",
+      "bytes": 599,
+      "sha256": "825ded4ee14228f31ed4659bd0df69725f0c5dedfab4527a4240332f5c722d63"
+    },
+    {
+      "path": "workspace/artifacts/disclosure/TASK.json",
+      "mode": 420,
+      "original_mtime_ns": 1796971470437698940,
+      "type": "file",
+      "bytes": 129,
+      "sha256": "61618445651c8dac4b9ba6abc51b56f1d656318dca8439e04527e5f6947f445b"
+    },
+    {
+      "path": "workspace/artifacts/disclosure/runtime-temp",
+      "mode": 493,
+      "original_mtime_ns": 1796971470293572333,
+      "type": "directory",
+      "bytes": 0
+    },
+    {
+      "path": "workspace/artifacts/discovery",
+      "mode": 493,
+      "original_mtime_ns": 1796971709325958792,
+      "type": "directory",
+      "bytes": 0
+    },
+    {
+      "path": "workspace/artifacts/discovery/attempt-001",
+      "mode": 493,
+      "original_mtime_ns": 1796971709325958792,
+      "type": "directory",
+      "bytes": 0
+    },
+    {
+      "path": "workspace/artifacts/discovery/complete-screen.json",
+      "mode": 420,
+      "original_mtime_ns": 1796971709325958792,
+      "type": "file",
+      "bytes": 18563,
+      "sha256": "9ef5ec8efe2a211fe0ae05e02142146025a57396992e4fd9eccbde45fd1782bb"
+    },
+    {
+      "path": "workspace/artifacts/discovery/runtime-temp",
+      "mode": 493,
+      "original_mtime_ns": 1796971501224110882,
+      "type": "directory",
+      "bytes": 0
+    },
+    {
+      "path": "workspace/artifacts/discovery/transcript.jsonl",
+      "mode": 420,
+      "original_mtime_ns": 1796971709326535136,
+      "type": "file",
+      "bytes": 665,
+      "sha256": "5ec2d841d014223dabe0f58dc0d2e7d22d4743646db125aa8ae659dafb198494"
+    },
+    {
+      "path": "workspace/stages",
+      "mode": 493,
+      "original_mtime_ns": 1796971501211842904,
+      "type": "directory",
+      "bytes": 0
+    },
+    {
+      "path": "workspace/stages/001-disclose-task-f7b961c8",
+      "mode": 493,
+      "original_mtime_ns": 1796971470935368736,
+      "type": "directory",
+      "bytes": 0
+    },
+    {
+      "path": "workspace/stages/001-disclose-task-f7b961c8/policy.jsonl",
+      "mode": 420,
+      "original_mtime_ns": 1796971470293572333,
+      "type": "file",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "workspace/stages/001-disclose-task-f7b961c8/run_receipt.json",
+      "mode": 420,
+      "original_mtime_ns": 1796971470935368736,
+      "type": "file",
+      "bytes": 7038,
+      "sha256": "58ed56abf5dfff906eb9fee0ebcaca70e9b58dc815e2d119301c4f8aeb938278"
+    },
+    {
+      "path": "workspace/stages/001-disclose-task-f7b961c8/run_start.json",
+      "mode": 420,
+      "original_mtime_ns": 1796971470282966637,
+      "type": "file",
+      "bytes": 5765,
+      "sha256": "95b1969fadc2c1a67f250705108808862c1c3e421eaac790befdb13f2dd08e09"
+    },
+    {
+      "path": "workspace/stages/001-disclose-task-f7b961c8/stdout.log",
+      "mode": 420,
+      "original_mtime_ns": 1796971470438076675,
+      "type": "file",
+      "bytes": 599,
+      "sha256": "825ded4ee14228f31ed4659bd0df69725f0c5dedfab4527a4240332f5c722d63"
+    },
+    {
+      "path": "workspace/stages/001-disclose-task-f7b961c8/worker_context.json",
+      "mode": 420,
+      "original_mtime_ns": 1796971470293572333,
+      "type": "file",
+      "bytes": 12609,
+      "sha256": "d52d13c93844e147a42eb612f0d10625a12a0a5d13788616fcd3062b5061ee37"
+    },
+    {
+      "path": "workspace/stages/002-complete-native-discovery-96e8ce60",
+      "mode": 493,
+      "original_mtime_ns": 1796971501224110882,
+      "type": "directory",
+      "bytes": 0
+    },
+    {
+      "path": "workspace/stages/002-complete-native-discovery-96e8ce60/policy.jsonl",
+      "mode": 420,
+      "original_mtime_ns": 1796971501224110882,
+      "type": "file",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "workspace/stages/002-complete-native-discovery-96e8ce60/run_start.json",
+      "mode": 420,
+      "original_mtime_ns": 1796971501215526848,
+      "type": "file",
+      "bytes": 5896,
+      "sha256": "99351ef82adb1ad4824cd11078935b1e90c8fc08519a847f0cd005a968d363aa"
+    },
+    {
+      "path": "workspace/stages/002-complete-native-discovery-96e8ce60/stdout.log",
+      "mode": 420,
+      "original_mtime_ns": 1796971709328096935,
+      "type": "file",
+      "bytes": 777,
+      "sha256": "7c945c7be908b3bb47728c799a51e39908b8e9dcdce4f9f6400d2b64e900bfa6"
+    },
+    {
+      "path": "workspace/stages/002-complete-native-discovery-96e8ce60/worker_context.json",
+      "mode": 420,
+      "original_mtime_ns": 1796971501224110882,
+      "type": "file",
+      "bytes": 20479,
+      "sha256": "39367bd8c46d4ba5ac46c74bf9eb1815146e34fa11df44728df19e25263afc05"
+    }
+  ],
+  "file_count": 15,
+  "original_snapshot_file_bytes": 93768,
+  "original_trial_json_sha256": "ec99a3db01f0217187003c14e9cb663f282a2c7becc8e81afb93cc838f9b9672",
+  "original_status": {
+    "status": "finished",
+    "resource_compliant": false,
+    "elapsed_wall_ns": 504075351210,
+    "cpu_seconds_charged_upper_bound": 14071,
+    "source_files_unchanged": true,
+    "artifacts_unchanged": true,
+    "stages": [
+      {
+        "stage": "disclose-task",
+        "identifier": "001-disclose-task-f7b961c8",
+        "status": "accepted",
+        "accepted": true,
+        "exit_code": 0
+      },
+      {
+        "stage": "complete-native-discovery",
+        "identifier": "002-complete-native-discovery-96e8ce60",
+        "status": "reserved",
+        "accepted": false,
+        "exit_code": null
+      }
+    ]
+  },
+  "interruption_provenance": "The controller-session interruption and exit130 are the operator's separately supplied account; no absent worker exit status or discovery run_receipt is synthesized.",
+  "external_interaction_log": "Supplied separately by the root operator; it is not part of the original workspace snapshot and is not invented here.",
+  "verification": "Every original regular file appears exactly once in the archive, all bytes/hashes match, empty directories are retained, and the original workspace is unchanged.",
+  "score_claim": 0,
+  "cohomology_claim": "None"
+}

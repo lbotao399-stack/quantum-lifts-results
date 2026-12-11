@@ -1,9 +1,18 @@
 # Generic native discovery preparation
 
+**Current status, 2026-12-11:** the first prospectively disclosed trial is
+[archived as interrupted](trials/2026-12-11-01/FAILURE.md), with zero F-B06
+credit. Its completed exact screen gives a limited
+[cohomology-existence corollary](trials/2026-12-11-01/SCREEN_RESULT.md).
+No explicit representative, primitive-family certificate or complete lift
+decision was produced.
+
 This directory prepares an unseeded, complete-native pure-dotted discovery
-trial for unchanged gate **F-B06**. It awards **zero points**. No fresh task
-has been selected. The earlier discussed five-colour task is explicitly
-exposed in `EXPOSURES.json` and cannot receive a new held-out clock.
+trial for unchanged gate **F-B06**. It awards **zero points**. At the
+immutable generic-source freeze, no fresh task had been selected; the
+preparation description below records that stage. The earlier discussed
+five-colour task is explicitly exposed in `EXPOSURES.json` and cannot
+receive a new held-out clock.
 
 ## Exact mathematical construction
 
