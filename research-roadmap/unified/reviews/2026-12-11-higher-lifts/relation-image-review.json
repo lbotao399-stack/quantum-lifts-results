@@ -1,0 +1,84 @@
+{
+  "schema": "independent-complete-ordered-relation-image-v1",
+  "passed": true,
+  "reviewer": "chaos_calibration",
+  "reviewer_sha256": "f2e91d98ddc01864fb6bef1cebbd54ab31a9ce497eb7932fa31f7de9c0b47a53",
+  "packet_sha256": "7c6fd27d221531fbbceb637f28352753d0d2cf42b73a31984c758cf7fe36876e",
+  "literal_replay_sha256": "a576f918d49fcbb427f7fa1c63d163ef15dc7693dcddd50a270bf5c69c498339",
+  "frame_sha256": "52c0d60b59d5bd68261284775b1c581327ffc324e06f6d7ec509a70059c86e2d",
+  "frame_review_sha256": "a5ee270b53bbbc9ef9f1d44a619f811c2c8617b3a6af7282ab7073ded7b46934",
+  "native_weight_dotted_first": [
+    6,
+    6,
+    4,
+    4,
+    4
+  ],
+  "full_ordered_coordinates": 59169,
+  "complete_flavour_frame_dimension": 211,
+  "complete_exceptional_recipes": 56,
+  "all_balanced_dotted_components_retained": true,
+  "exact_native_entries_replayed": 11816,
+  "exact_rational_rank": 3,
+  "independent_rows": [
+    1,
+    9,
+    18
+  ],
+  "minor_frame_columns": [
+    0,
+    4,
+    11
+  ],
+  "minor_full_columns": [
+    5782,
+    5000,
+    6276
+  ],
+  "minor": [
+    [
+      "-38400",
+      "-19200",
+      "-24000"
+    ],
+    [
+      "-225600",
+      "-156000",
+      "-64320"
+    ],
+    [
+      "76800",
+      "60000",
+      "8640"
+    ]
+  ],
+  "minor_determinant": "-1692057600000",
+  "homogeneous_dimension": 53,
+  "exact_row_span_residuals_checked": 11816,
+  "exact_homogeneous_residuals_checked": 11183,
+  "row_54_identity": {
+    "independent_rows": [
+      1,
+      9,
+      18
+    ],
+    "coefficients": [
+      "-5/4",
+      "1/2",
+      "3/2"
+    ],
+    "exact_frame_residuals_checked": 211,
+    "residual_nonzeros": 0
+  },
+  "full_homogeneous_free_coordinate_identity": true,
+  "all_residuals_zero": true,
+  "producer_modules_imported": false,
+  "shared_inputs": [
+    "The native Pfaffian path recipes, determinant contraction, marker signs and spectator normalization are shared definitions of the literal and optimized evaluators.",
+    "Completeness beyond the certified injective frame uses the reviewed scalar covariance and whole ordered-relation presentation proofs."
+  ],
+  "scope": "Complete finite-relation image in the full stable ordered flavour-singlet quotient; no raw relation rank, source first-image decision, or higher differential decision.",
+  "processor_nanoseconds": 719485277,
+  "elapsed_nanoseconds": 805979808,
+  "peak_rss_kib": 107312
+}

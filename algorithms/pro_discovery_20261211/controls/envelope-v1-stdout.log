@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/tmp/quantum-pro-generic-freeze-v2/algorithms/pro_discovery_20261211/resource_envelope.py", line 511, in <module>
+    worker(sys.argv[2], int(sys.argv[3]), int(sys.argv[4]), int(sys.argv[5]), sys.argv[6:])
+  File "/tmp/quantum-pro-generic-freeze-v2/algorithms/pro_discovery_20261211/resource_envelope.py", line 291, in worker
+    runpy.run_path(str(script), run_name='__main__')
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/tmp/quantum-pro-generic-freeze-v2/algorithms/pro_discovery_20261211/envelope_control.py", line 11, in <module>
+    import run_trial
+  File "/tmp/quantum-pro-generic-freeze-v2/algorithms/pro_discovery_20261211/run_trial.py", line 21, in <module>
+    from highest_frame import build
+  File "/tmp/quantum-pro-generic-freeze-v2/algorithms/pro_discovery_20261211/highest_frame.py", line 16, in <module>
+    from flint import fmpq_mat, nmod_mat
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 1132, in get_code
+  File "<frozen importlib._bootstrap_external>", line 1190, in get_data
+  File "/tmp/quantum-pro-generic-freeze-v2/algorithms/pro_discovery_20261211/resource_envelope.py", line 264, in audit
+    reject('unregistered-or-archived-input', path)
+  File "/tmp/quantum-pro-generic-freeze-v2/algorithms/pro_discovery_20261211/resource_envelope.py", line 230, in reject
+    raise PermissionError('The frozen trial input policy blocked ' + event + ': ' + str(path))
+PermissionError: The frozen trial input policy blocked unregistered-or-archived-input: /home/agent/.local/lib/python3.12/site-packages/flint/__init__.py

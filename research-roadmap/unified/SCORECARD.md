@@ -108,7 +108,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
 | F-B04 | None | Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio. |
-| F-B06 | None | After the generic engine exists, freeze an unseen SO(11) search window and run one fully logged budgeted discovery trial. |
+| F-B06 | None | Develop a complete native discovery engine whose full certificate fits the unchanged resource bounds, freeze its source before selecting a genuinely unexposed task, and preserve every prior failed attempt. Neither the exposed SU5/SU6 proposals nor the completed SU7 screen may receive a reset clock. |
 | F-E05 | None | Test an admissible higher-level or different-family channel whose target has a nonzero Cartan kernel and compute the full first-page quotient. |
 | F-E06 | None | Search beyond the two excluded unitary windows or use a different gauge family, with both endpoints and every lower correction accounted for. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |

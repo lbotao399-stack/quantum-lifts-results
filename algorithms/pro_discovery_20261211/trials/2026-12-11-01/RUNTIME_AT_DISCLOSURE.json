@@ -1,0 +1,169 @@
+{
+  "affinity_cores": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "aggregate_memory_proof": "Worker threads share one address space; seccomp prohibits worker process creation. Worker and controller hard RLIMIT_AS caps sum to the aggregate bound before the pinned stage CLI is released.",
+  "artifact_files": {
+    "/tmp/quantum-pro-fresh-trial-20261211-01/artifacts/disclosure/DISCLOSURE.json": "825ded4ee14228f31ed4659bd0df69725f0c5dedfab4527a4240332f5c722d63",
+    "/tmp/quantum-pro-fresh-trial-20261211-01/artifacts/disclosure/TASK.json": "61618445651c8dac4b9ba6abc51b56f1d656318dca8439e04527e5f6947f445b"
+  },
+  "cpu_seconds_charged_upper_bound": 7,
+  "dependency_roots": [
+    "/home/agent/.local/lib/python3.12/site-packages"
+  ],
+  "elapsed_wall_ns": 34968249925,
+  "generic_commit": "a91c77792f906b7fc4cad74d48e3c7be2ee3dfdb",
+  "limits": {
+    "aggregate_memory_bytes": 17179869184,
+    "controller_memory_bytes": 1073741824,
+    "cpu_seconds": 14400,
+    "disk_bytes": 10737418240,
+    "maximum_heavy_workers": 1,
+    "monitor_interval_seconds": 0.5,
+    "wall_seconds": 3600,
+    "worker_memory_bytes": 16106127360
+  },
+  "schema": "enforced-fresh-trial-runtime-v1",
+  "score_claim": 0,
+  "source_manifest_sha256": "006a79b90c1067a664993c7733e680855ed9e48a44ffcd5e26b532d72786fb23",
+  "source_pins": {
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/CARTAN_IMAGE_THEOREM.md": "ddfc261cd7a3fd319ac564836e0ad952ee26349b2fbbf3337d226f89103e46c1",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/EXPOSURES.json": "c6d5c4756a99da634acc6187920d72467cb249bd69b420c5439d476002fd0ba0",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/NOVELTY_REGISTRY_REVIEW.md": "e1c9786853cd76bd45e24a3228bb194e99316b903ae2b8493f9a73f3b368192b",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/REGISTRATION.json": "979076113f6cd26760a31fa8565910344bcde372e56ace3057597ed2fc6c12f3",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/STABLE_PURE_DOTTED_PROOF.md": "cd15b7d040c7a8673adbb304b164489b4aad864afa53a79cebc7d1cbda1416ba",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/characters.py": "45f66bc2092632a92e952c3ea3da8622115d90ee8dccee14015eb18d02dbd236",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/compiled/pure_trace_edges.so": "64a94583cf80124b236cd7b031d456fdf55b199500f54ef8d03b2320d3de692a",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/compiled/trace_coefficients_native.so": "9e44fcd655953382a734ddb0c1df6efe9ee73c90976a4c2f8881c5db901c7a81",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/disclose_task.py": "e35efd7ba9becc9e20472f9593c02cce5a038ef90b09dea5514419826534109c",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/edge_coefficients.py": "7a3483501e5bbd09d5fe4824bf2a90480b921dfb05fa2119fb3d5a87a8fb882d",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/envelope_control.py": "076e52a79fd8a1aa37a60e8e3674e4fcc2e2aa0902c4e0a3b65820799d05e9a7",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/highest_frame.py": "0cfd374068e5853bdcff074fb249d52208deaa7a9baeac9d92072706650ce69d",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/lower_cartan.py": "f0be00fff72b5147ac74ea8dab8d6666d2d8ec100632800c3bc4c6f92aee46c0",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/native_coefficients.py": "163b7e00a92ac46f1f6a0cc2c0ea9560136b73bc747caa55ef88a31054e10093",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/native_pure.py": "d75eec40d963c39aeb45d012e21a2ef6103af2c0ba8048de0c099eb2948d379a",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/prepare_source.py": "6578bce0b1154130ffed521aec086eb3a4b71fb1cc6b4f8ca2634c01e2363c5e",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/pure_trace_edges.cpp": "4ba5877e9e6658c118837684310f5b451bfd3a209d8eea1696743cde84842d0a",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/registry-review.json": "9f29652193fd410b6777289ecc7fe019ef69fb155ce84f2b64339af5491e7307",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/resource_envelope.py": "156385a6206cc8ec97366487a2ac9c0176777852613c40ff46fc25777f5faa2d",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/review_cartan.py": "d07b850d46a5d84a03c06a777b5450aee885c3cb5f13a0bb92378fef2fe247c8",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/review_frame.py": "ba776dbe92fd64a52760e4b6eaabcb08582fca47308f16234b2b18233a5ed0b7",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/review_lower.py": "3399567f5fc13bd902afc772c41fadad8554944acda920491a9fea3826d8531a",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/run_trial.py": "1b32da51fd6ae4b1b2497195a712710ab47e456b1239a22c32a347f5e3056128",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/search_cycle.py": "8b73d4444e20dd38827363336424d96995392519730bb529f8d79009330e07be",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/symmetry_kernel.py": "3cf22ece77f0e0d80b8f0fc431c9c7dadaf1ae326ca6e61bebafd01c676115ec",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/trace_coefficients_native.cpp": "6afd59b1b236eaf5017828f947df976728479787c3f2d975e1e430971daef5d7",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/src/exact_dims.py": "8dd059e835f67ee1886744f06fa5bdf5d3fe74bae525b53731c347853ab8528c",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/su_full_jet_census_20261206/cochain_dimensions.py": "01a5b887b45bd69bf1ba2d542ce3d352c7cb9aa796cd85f59606d0ebeb18af08",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/su_full_jet_census_20261206/frontier.py": "47913d31423e6c6bc09a33c9fa651947e1a28e15e4c15a1a10fd34c5f031c0c6",
+    "/tmp/quantum-pro-generic-freeze-v3/algorithms/su_full_jet_census_20261206/review_cochain_dimensions.py": "bfeaac49007e6455b2387bdbac46034f1d490adf47cd592d05237dc29d6a8cab"
+  },
+  "stages": [
+    {
+      "accepted": true,
+      "aggregate_RSS_peak_upper_bound_bytes": 31457280,
+      "aggregate_disk_high_water_bytes": 32128,
+      "aggregate_observed_CPU_high_water_seconds": 0.212795,
+      "command": [
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/disclose_task.py",
+        "--colours",
+        "7",
+        "--minimum-degree",
+        "18",
+        "--maximum-degree",
+        "18",
+        "--out",
+        "/tmp/quantum-pro-fresh-trial-20261211-01/artifacts/disclosure/TASK.json"
+      ],
+      "controller": {
+        "charged_cpu_seconds_upper_bound": 3,
+        "final_RLIMIT_CPU_seconds": 2,
+        "observed_cpu_seconds_at_checkpoint": 0.137253
+      },
+      "controller_cpu_reservation": 60,
+      "exit_code": 0,
+      "identifier": "001-disclose-task-f7b961c8",
+      "maximum_observed_aggregate_RSS_bytes": 28622848,
+      "monotonic_started_ns": 2953679900517,
+      "output_sha256": {
+        "/tmp/quantum-pro-fresh-trial-20261211-01/artifacts/disclosure/DISCLOSURE.json": "825ded4ee14228f31ed4659bd0df69725f0c5dedfab4527a4240332f5c722d63",
+        "/tmp/quantum-pro-fresh-trial-20261211-01/artifacts/disclosure/TASK.json": "61618445651c8dac4b9ba6abc51b56f1d656318dca8439e04527e5f6947f445b"
+      },
+      "policy_blocks": [],
+      "prior_artifacts_unchanged": true,
+      "source_files_unchanged": true,
+      "source_pins": {
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/CARTAN_IMAGE_THEOREM.md": "ddfc261cd7a3fd319ac564836e0ad952ee26349b2fbbf3337d226f89103e46c1",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/EXPOSURES.json": "c6d5c4756a99da634acc6187920d72467cb249bd69b420c5439d476002fd0ba0",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/NOVELTY_REGISTRY_REVIEW.md": "e1c9786853cd76bd45e24a3228bb194e99316b903ae2b8493f9a73f3b368192b",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/REGISTRATION.json": "979076113f6cd26760a31fa8565910344bcde372e56ace3057597ed2fc6c12f3",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/STABLE_PURE_DOTTED_PROOF.md": "cd15b7d040c7a8673adbb304b164489b4aad864afa53a79cebc7d1cbda1416ba",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/characters.py": "45f66bc2092632a92e952c3ea3da8622115d90ee8dccee14015eb18d02dbd236",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/compiled/pure_trace_edges.so": "64a94583cf80124b236cd7b031d456fdf55b199500f54ef8d03b2320d3de692a",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/compiled/trace_coefficients_native.so": "9e44fcd655953382a734ddb0c1df6efe9ee73c90976a4c2f8881c5db901c7a81",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/disclose_task.py": "e35efd7ba9becc9e20472f9593c02cce5a038ef90b09dea5514419826534109c",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/edge_coefficients.py": "7a3483501e5bbd09d5fe4824bf2a90480b921dfb05fa2119fb3d5a87a8fb882d",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/envelope_control.py": "076e52a79fd8a1aa37a60e8e3674e4fcc2e2aa0902c4e0a3b65820799d05e9a7",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/highest_frame.py": "0cfd374068e5853bdcff074fb249d52208deaa7a9baeac9d92072706650ce69d",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/lower_cartan.py": "f0be00fff72b5147ac74ea8dab8d6666d2d8ec100632800c3bc4c6f92aee46c0",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/native_coefficients.py": "163b7e00a92ac46f1f6a0cc2c0ea9560136b73bc747caa55ef88a31054e10093",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/native_pure.py": "d75eec40d963c39aeb45d012e21a2ef6103af2c0ba8048de0c099eb2948d379a",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/prepare_source.py": "6578bce0b1154130ffed521aec086eb3a4b71fb1cc6b4f8ca2634c01e2363c5e",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/pure_trace_edges.cpp": "4ba5877e9e6658c118837684310f5b451bfd3a209d8eea1696743cde84842d0a",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/registry-review.json": "9f29652193fd410b6777289ecc7fe019ef69fb155ce84f2b64339af5491e7307",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/resource_envelope.py": "156385a6206cc8ec97366487a2ac9c0176777852613c40ff46fc25777f5faa2d",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/review_cartan.py": "d07b850d46a5d84a03c06a777b5450aee885c3cb5f13a0bb92378fef2fe247c8",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/review_frame.py": "ba776dbe92fd64a52760e4b6eaabcb08582fca47308f16234b2b18233a5ed0b7",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/review_lower.py": "3399567f5fc13bd902afc772c41fadad8554944acda920491a9fea3826d8531a",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/run_trial.py": "1b32da51fd6ae4b1b2497195a712710ab47e456b1239a22c32a347f5e3056128",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/search_cycle.py": "8b73d4444e20dd38827363336424d96995392519730bb529f8d79009330e07be",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/symmetry_kernel.py": "3cf22ece77f0e0d80b8f0fc431c9c7dadaf1ae326ca6e61bebafd01c676115ec",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/pro_discovery_20261211/trace_coefficients_native.cpp": "6afd59b1b236eaf5017828f947df976728479787c3f2d975e1e430971daef5d7",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/src/exact_dims.py": "8dd059e835f67ee1886744f06fa5bdf5d3fe74bae525b53731c347853ab8528c",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/su_full_jet_census_20261206/cochain_dimensions.py": "01a5b887b45bd69bf1ba2d542ce3d352c7cb9aa796cd85f59606d0ebeb18af08",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/su_full_jet_census_20261206/frontier.py": "47913d31423e6c6bc09a33c9fa651947e1a28e15e4c15a1a10fd34c5f031c0c6",
+        "/tmp/quantum-pro-generic-freeze-v3/algorithms/su_full_jet_census_20261206/review_cochain_dimensions.py": "bfeaac49007e6455b2387bdbac46034f1d490adf47cd592d05237dc29d6a8cab"
+      },
+      "stage": "disclose-task",
+      "status": "accepted",
+      "total_cpu_reservation": 91,
+      "utc_started": "2026-12-11T06:44:30.282321+00:00",
+      "violation": null,
+      "wall_ns": 652745220,
+      "worker_RLIMIT_CPU_seconds": 30,
+      "worker_cpu_seconds": 0.12848700000000002,
+      "worker_cpu_seconds_charged_upper_bound": 1,
+      "worker_handshake": {
+        "RLIMIT_AS": 16106127360,
+        "RLIMIT_CPU": 30,
+        "isolation": {
+          "affinity_changes": "denied",
+          "architecture": "x86_64",
+          "enabled": true,
+          "exec": "denied",
+          "new_processes": "denied",
+          "resource_limit_changes": "denied",
+          "shared_address_space_threads": "allowed"
+        }
+      },
+      "worker_wall_seconds": 30.0,
+      "write_roots": [
+        "/tmp/quantum-pro-fresh-trial-20261211-01/artifacts/disclosure"
+      ]
+    }
+  ],
+  "start_controller": {
+    "charged_cpu_seconds_upper_bound": 3,
+    "final_RLIMIT_CPU_seconds": 2,
+    "observed_cpu_seconds_at_checkpoint": 0.11577099999999999
+  },
+  "started_monotonic_ns": 2919364730967,
+  "started_utc": "2026-12-11T06:43:56.003721+00:00",
+  "status": "open",
+  "task_disclosed_monotonic_ns": 2953679613591,
+  "task_disclosed_utc": "2026-12-11T06:44:30.282047+00:00",
+  "worker_parent_death_signal": "SIGKILL"
+}

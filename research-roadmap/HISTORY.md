@@ -1,5 +1,13 @@
 # Roadmap history
 
+## 2026-12-11 — Complete SO(19) relation image and preserved SU(7) attempt; 66/100 unchanged
+
+- Publish the complete [SO(19) frame and relation evidence](https://github.com/lbotao399-stack/quantum-lifts-results/commit/bf4f4a9fd1859db03824f8299abc54bf31606386) before updating this ledger. Every one of the 59169 ordered coordinates is retained; exact scalar and joint kernels have dimensions 211 and 152. Independent reviewers check every rational raising equation and all 11816 native relation entries.
+- The ordered finite-relation image has exact rank 3, minor determinant -1692057600000, and all 53 homogeneous relation directions. Every complete row-span and homogeneous residual vanishes. This does not assign a rank to the raw 195-to-81 relation complex or decide the full native first image or fifth differential. L-D05 remains partial.
+- Freeze the generic unseeded engine at a91c77792f906b7fc4cad74d48e3c7be2ee3dfdb, start its permanent clock, and disclose the complete SU(7) pure-dotted degree-18 task at 66452b9dbca27f273024f6e29045834646ac939a. The full screen gives finite negative Euler index -1 at (9,9); the uniform stable theorem implies finite odd-length cohomology outside the stable image. No explicit representative, primitivity, Cartan detector or quantum fate follows.
+- Preserve the [interrupted attempt](https://github.com/lbotao399-stack/quantum-lifts-results/commit/f65d6b751c614b18e2115fe5e93420e4847c3340), all failures and interaction records. The frozen full-frame lists require 24930521000 bytes of references alone, exceeding the 16106127360-byte worker cap. The original final resource receipt is false; its outstanding CPU reservation is not reported as measured work. F-B06 remains open and the task is now exposed.
+- Sole score remains **66/100**, **38/67** gates met. No test, weight, prerequisite, cap or resource allowance changes. The requested 75-point endpoint remains unproved.
+
 ## 2026-12-11 — Fresh one-percent calibration; current score 66/100
 
 - Preregister all nine source/input files at `6590bf3a610bfbfca99759e6752a3eda12ab6c4a`, before generating any new reference matrix. Keep the original false-positive limit `1/100`, minimum power `9/10`, numerical and physical controls unchanged. The new operating point is `12/25`, with 1024 independent seed trials per reference.

@@ -488,9 +488,9 @@ Maximum: **23 points**.
 
 **Scored prerequisites:** F-B03, F-C04.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** The prospectively disclosed SU7 degree-18 trial completed its exact character screen but was interrupted after a rigorous allocation bound excluded completion by the frozen implementation within its worker memory cap. It has no explicit primitive-class or complete lift certificate; its original mathematical stage is unaccepted and final resource_compliant is false. The exact negative Euler index is supporting research only. No points.
 
-**Next calculation:** After the generic engine exists, freeze an unseen SO(11) search window and run one fully logged budgeted discovery trial.
+**Next calculation:** Develop a complete native discovery engine whose full certificate fits the unchanged resource bounds, freeze its source before selecting a genuinely unexposed task, and preserve every prior failed attempt. Neither the exposed SU5/SU6 proposals nor the completed SU7 screen may receive a reset clock.
 
 #### Source test F-B06
 
@@ -511,6 +511,8 @@ Maximum: **23 points**.
 **Original protocols:** pro, novelty, certificates.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [su7_degree18_interrupted_discovery_20261211](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f65d6b751c614b18e2115fe5e93420e4847c3340/algorithms/pro_discovery_20261211/trials/2026-12-11-01/README.md).
 
 ### F-B07
 
@@ -1918,9 +1920,9 @@ Maximum: **20 points**.
 
 **Scored prerequisites:** F-A02, F-A03, F-E02.
 
-**Assessment:** The inherited SO19 fifth-page and SO25/SO26 sixth-page survival statements remain scoped inputs. New exact SO19 first-image inventories give 59169 stable ordered coordinates and all ten Taylor types, with four nonzero finite-relation blocks totaling 195->81. The native action and complete first image remain undecided; no fifth differential or final-page result is established.
+**Assessment:** The inherited SO19 fifth-page and SO25/SO26 sixth-page survival statements remain scoped inputs. The complete SO19 ordered target has 59169 coordinates; independently verified scalar and joint invariant frames have dimensions 211 and 152. Every entry of the 56-by-211 finite-relation table passes a separate literal replay; its exact ordered image rank is 3 with 53 homogeneous relation directions. This does not assign a raw 195-to-81 differential rank. The complete native first image, correction freedom and three final-page decisions remain open.
 
-**Next calculation:** Construct the complete native actions in 13->6, 82->25, 10->8 and 90->42, compare the full SO19 first image with their relation span, and retain all homogeneous corrections; prove every final order cutoff before closing the three-target gate.
+**Next calculation:** Compute the complete native first image against the certified three-dimensional ordered relation span; construct its native correction retaining every homogeneous direction, and finish all three named orthogonal targets with complete order cutoffs.
 
 #### Source test L-D05
 
@@ -1940,7 +1942,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [so19_first_image_inventory_20261208](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b0c12cf2cb885e9a8868c970e6e58b5885ae561/algorithms/so19_first_image_20261208/README.md).
+**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [so19_first_image_inventory_20261208](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7b0c12cf2cb885e9a8868c970e6e58b5885ae561/algorithms/so19_first_image_20261208/README.md); [so19_complete_ordered_relation_image_20261211](https://github.com/lbotao399-stack/quantum-lifts-results/blob/bf4f4a9fd1859db03824f8299abc54bf31606386/algorithms/higher_lifts_20261211/README.md).
 
 ### L-D06
 
