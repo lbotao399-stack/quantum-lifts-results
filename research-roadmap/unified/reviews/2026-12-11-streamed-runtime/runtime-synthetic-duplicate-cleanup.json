@@ -1,0 +1,30 @@
+{
+  "allocated_bytes_released": 2149580800,
+  "files": [
+    {
+      "allocated_bytes_before": 1074790400,
+      "archive_integrity_sha256": "1cbc181efa5f5925d11f7a691cd7075327d90743cf75b2f1ab30ef52144275c3",
+      "archive_sha256": "09bd4d3dc294650a2b8f95bcdfaab697865a5d47584de0508c9a636d41fc1753",
+      "archived_path": "algorithms/pro_discovery_streamed_20261211/controls/runtime-v7/workspace/artifacts/sqlite-atomic-stream/zero-filled-stream.bin.gz",
+      "original_path": "/dev/shm/quantum-streamed-runtime-control-v7/artifacts/sqlite-atomic-stream/zero-filled-stream.bin",
+      "original_sha256": "0e5784b2441347f7c1cbfe2ee03dd421ff87c3086fdf0ce280cf26cbcf114462",
+      "original_size": 1074790400,
+      "redundant_original_unlinked": true
+    },
+    {
+      "allocated_bytes_before": 1074790400,
+      "archive_integrity_sha256": "77a80c07fc99d49157c3ff998e6725c94de7af508f518a8805b303811cf6bb56",
+      "archive_sha256": "09bd4d3dc294650a2b8f95bcdfaab697865a5d47584de0508c9a636d41fc1753",
+      "archived_path": "algorithms/pro_discovery_streamed_20261211/controls/runtime-v8/workspace/artifacts/sqlite-atomic-stream/zero-filled-stream.bin.gz",
+      "original_path": "/dev/shm/quantum-streamed-runtime-control-v8/artifacts/sqlite-atomic-stream/zero-filled-stream.bin",
+      "original_sha256": "0e5784b2441347f7c1cbfe2ee03dd421ff87c3086fdf0ce280cf26cbcf114462",
+      "original_size": 1074790400,
+      "redundant_original_unlinked": true
+    }
+  ],
+  "schema": "retained-runtime-synthetic-duplicate-cleanup-v1",
+  "scope": "Only the two fully archived and hash-matched deterministic synthetic zero-file copies were unlinked. All other original files, compressed archives, sources and receipts remain unchanged. This frees shared tmpfs data; it does not change any completed control result.",
+  "score_claim": 0,
+  "task_selected": false,
+  "utc": "2026-12-11T08:09:27.047449+00:00"
+}

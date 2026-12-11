@@ -1,0 +1,26 @@
+{
+  "archive_files": 43,
+  "archive_integrity_sha256": "77a80c07fc99d49157c3ff998e6725c94de7af508f518a8805b303811cf6bb56",
+  "compressed_artifacts": {
+    "/dev/shm/quantum-streamed-runtime-control-v8/artifacts/sqlite-atomic-stream/zero-filled-stream.bin": {
+      "bytes": 1074790400,
+      "decoded_completely": true,
+      "sha256": "0e5784b2441347f7c1cbfe2ee03dd421ff87c3086fdf0ce280cf26cbcf114462"
+    }
+  },
+  "final_cpu_charge": 44,
+  "final_elapsed_wall_ns": 35781219739,
+  "independent_runtime_execution": false,
+  "passed": true,
+  "review_sha256": "204a2405bf8bd44705c8de08d64ddbefa33764e587c1676dbd98071a5c79d2e1",
+  "reviewer_cpu_ns": 3819866831,
+  "reviewer_source_sha256": "8b8ac3536e199bc7943e112f8eb04b007cb532a06e6363a0a8a9b468a2a41c2d",
+  "reviewer_wall_ns": 4157001621,
+  "schema": "runtime-v8-retained-archive-consistency-v1",
+  "scope": "Implementation-author read-only archive/charge consistency check; no controller, worker or quantum task was executed and no production module was imported.",
+  "score_claim": 0,
+  "state_sha256": "1d515efe3632b125dfb3fa256e0460e071a8e9738fe891a0914666cea42e489b",
+  "task_selected": false,
+  "verified_dependency_bytes": 195133213,
+  "verified_dependency_files": 2348
+}

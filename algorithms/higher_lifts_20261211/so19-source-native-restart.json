@@ -1,0 +1,26 @@
+{
+  "status": "authorized_native_restart_after_complete_overlap_control",
+  "checkpoint_path": "algorithms/higher_lifts_20261211/so19-source-prefix-continuation-1-43250.json.gz",
+  "checkpoint_sha256": "da866a6c632152420a09f413b020701da0bff7bcf06d5a41e22274c4a32c39f6",
+  "starting_completed_orbits": 43250,
+  "source_path": "algorithms/higher_lifts_20261211/resume_first_image_native_streamed.py",
+  "source_sha256": "a172e2970de523d6f9549662481de5e155c5ead16c99e99620f8f5c4e85ed91b",
+  "overlap_packet_path": "algorithms/higher_lifts_20261211/so19-native-continuation-overlap-100-streamed.json.gz",
+  "overlap_packet_sha256": "87c1fc76c6ed1df559ad4ca25d82def61c41e30349604da7e007d88f8af28b78",
+  "overlap_review_path": "algorithms/higher_lifts_20261211/so19-native-overlap-review.json",
+  "overlap_review_sha256": "68fd04c46a7c9ec5c97ae309b4fa2e049260cecccdaf097921f24e38ed9bf722",
+  "overlap_log_path": "algorithms/higher_lifts_20261211/so19-native-overlap-streamed-run.log",
+  "overlap_log_sha256": "f92bb4ad6d6264304c10919c45190ebc67217c21d82058a44fd3bcc3f7f763b1",
+  "independent_inventory_path": "algorithms/higher_lifts_20261211/so19-independent-transform-inventory.json.gz",
+  "independent_inventory_sha256": "cd82d6c04fb4dc13c00040133109137459ac1680149e67d5b6d88b01241c71a0",
+  "compiled_binary_expected_sha256": "77a2a884a9517813febdc872e8f35b9d6d5a4666857952b14f33a49c33153f77",
+  "prior_interruption_receipts": [
+    "algorithms/higher_lifts_20261211/so19-source-interruptions.json",
+    "algorithms/higher_lifts_20261211/so19-isolated-loader-interruption.json"
+  ],
+  "output_path": "algorithms/higher_lifts_20261211/so19-complete-first-image-continuation-2.json.gz",
+  "address_space_limit_bytes": 2147483648,
+  "prefix_scope": "All saved source/action rows are authenticated and their 152 sums are recomputed. The earlier 10501-orbit quantum-action replay remains retained. No new prefix source or quantum replay is claimed.",
+  "full_first_image_decision": false,
+  "performance_gate_claim": false
+}

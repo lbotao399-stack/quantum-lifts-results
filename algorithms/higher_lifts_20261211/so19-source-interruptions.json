@@ -1,0 +1,32 @@
+{
+  "status": "two_interrupted_native_source_processes_with_saved_prefix",
+  "processes": [
+    {
+      "exec_session": 63696,
+      "exit_code": 137,
+      "last_saved_completed_orbits": 43250,
+      "saved_processor_seconds": 2284.1779000200004,
+      "last_saved_peak_rss_kib": 873012
+    },
+    {
+      "exec_session": 40130,
+      "exit_code": 137,
+      "saved_overlap_packet": false,
+      "progress_output_emitted": false
+    }
+  ],
+  "files": {
+    "algorithms/higher_lifts_20261211/so19-source-prefix-continuation-1-43250.json.gz": "da866a6c632152420a09f413b020701da0bff7bcf06d5a41e22274c4a32c39f6",
+    "algorithms/higher_lifts_20261211/so19-source-continuation-1-run.log": "78cbbe81851f9590e247a6ade7d49ab584fe26f4d54d42c74422c5f18c25eb13",
+    "algorithms/higher_lifts_20261211/so19-native-overlap-interrupted-run.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "algorithms/higher_lifts_20261211/resume_first_image.py": "d4339c4c442bed62a75eb7e7fb9ecbafa5c60362e2f516989d9567dddc845bb9",
+    "algorithms/higher_lifts_20261211/resume_first_image_native.py": "4d73db93284cbd4369d4020443cecdf82c9a92933d89063b23f90bd55abe869b"
+  },
+  "observed_cause_scope": "Both processes were reported killed with exit 137. No kernel or cgroup cause counter was exposed; host memory pressure is not asserted as a proved cause.",
+  "completed_source_work_preserved_through_orbit": 43250,
+  "uncheckpointed_tail_scope": "The original log is retained. No uncheckpointed tail is represented as completed work.",
+  "full_first_image_decision": false,
+  "performance_gate_claim": false,
+  "cleanup_receipt": "research-roadmap/unified/reviews/2026-12-11-streamed-runtime/runtime-synthetic-duplicate-cleanup.json",
+  "cleanup_receipt_sha256": "398abfb34fafb140eea383a2bce5f1270136ccd69e7074fb85ae9b2d363a7ab6"
+}

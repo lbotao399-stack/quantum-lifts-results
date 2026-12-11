@@ -1,0 +1,60 @@
+{
+  "schema": "so19-native-prefix-and-parallel-interval-boundary-v1",
+  "status": "source_prefix_paused_for_disjoint_interval_completion",
+  "prefix_path": "algorithms/higher_lifts_20261211/so19-source-prefix-continuation-2-68750.json.gz",
+  "prefix_sha256": "29acbcfa418bb69da062c224f1d7a0c5f3a79243d6049b4f05fcd6f7cfe48e35",
+  "prefix_native_status": "complete_parent_inventory_running_native_contractions",
+  "completed_orbits": 68750,
+  "source_path": "algorithms/higher_lifts_20261211/resume_first_image_native_streamed.py",
+  "source_sha256": "a172e2970de523d6f9549662481de5e155c5ead16c99e99620f8f5c4e85ed91b",
+  "original_output_path": "algorithms/higher_lifts_20261211/so19-complete-first-image-continuation-2.json.gz",
+  "original_output_sha256": "29acbcfa418bb69da062c224f1d7a0c5f3a79243d6049b4f05fcd6f7cfe48e35",
+  "log_path": "algorithms/higher_lifts_20261211/so19-source-continuation-2-paused-run.log",
+  "log_sha256": "9fbbe8cbe8982299a279f0990ebb565ad063ea2b4272b9dae1bdf718139c6e5c",
+  "main_process_status": "cooperatively_paused",
+  "main_exec_session": 3635,
+  "main_exit_code": null,
+  "pause_flag": "/tmp/quantum-lifts-higher.pause",
+  "pause_scope": "The inherited pause message says paused_for_isolated_trial, but no discovery trial is running. This pause preserves the main process while exact upper intervals are evaluated.",
+  "uncheckpointed_tail_scope": "A possible tail shorter than 250 completed orbits remains in the paused process. Only the immutable saved prefix is used in the mathematical assembly and resource receipt; no tail coefficient or timing is inferred.",
+  "saved_prefix_processor_seconds": 1056.456471409,
+  "saved_prefix_peak_rss_kib": 1153896,
+  "saved_prefix_contraction_rows": 43399,
+  "saved_prefix_nonzero_sources": 41056,
+  "interval_worker_source_path": "algorithms/higher_lifts_20261211/source_interval_worker.py",
+  "interval_worker_source_sha256": "d6b1c97fa851374206c8aa9589bfdf7e1d0e75d4864ceb20770eb8bd3915c227",
+  "interval_control_path": "algorithms/higher_lifts_20261211/so19-native-interval-overlap-14500-14600.json.gz",
+  "interval_control_sha256": "72f5ac85111c23e46def23f729da4ee3b7e560a63c1df057a10780fd31d81439",
+  "interval_control_review_path": "research-roadmap/unified/reviews/2026-12-11-higher-lifts/source-interval-overlap-review.json",
+  "interval_control_review_sha256": "46cdb5c106bea581b8241e847bc83cfb495a701171495c9cf77660c5b2bb0c52",
+  "interval_control_log_path": "algorithms/higher_lifts_20261211/so19-native-interval-overlap-run.log",
+  "interval_control_log_sha256": "867595ecd4b9791ce3461c213958dce6992cefad740de624ee75a13083ceb8e0",
+  "workers": [
+    {
+      "interval_start": 65000,
+      "interval_stop": 87000,
+      "exec_session": 91227,
+      "address_space_limit_bytes": 2147483648,
+      "output_path": "algorithms/higher_lifts_20261211/so19-native-interval-65000-87000.json.gz",
+      "log_path": "/tmp/higher-lifts-native-interval-65000-87000.log",
+      "native_work": "/tmp/higher-lifts-native-interval-65000-87000"
+    },
+    {
+      "interval_start": 87000,
+      "interval_stop": 109393,
+      "exec_session": 16688,
+      "address_space_limit_bytes": 2147483648,
+      "output_path": "algorithms/higher_lifts_20261211/so19-native-interval-87000-109393.json.gz",
+      "log_path": "/tmp/higher-lifts-native-interval-87000-109393.log",
+      "native_work": "/tmp/higher-lifts-native-interval-87000-109393"
+    }
+  ],
+  "required_exact_overlap": [
+    65000,
+    68750
+  ],
+  "assembly_requirements": "Authenticate complete interval packets and every source version. Compare every duplicate main/interval row and zero-action classification. Deduplicate only exact matches. Cover every orbit 0 through 109392, sum all 152 coordinates, reconstruct all 59169 coefficients and run independent final review.",
+  "complete_first_image_constructed": false,
+  "higher_differential_decision": false,
+  "performance_gate_claim": false
+}

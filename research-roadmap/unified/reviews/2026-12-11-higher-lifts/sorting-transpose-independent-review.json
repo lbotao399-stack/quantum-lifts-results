@@ -1,0 +1,70 @@
+{
+  "schema": "independent-sorting-transpose-control-review-v1",
+  "passed": true,
+  "reviewer": "/root",
+  "control_sha256": "277baa4eb582cad3f622f581ae85af0c881adeb4de2c3b94ff0e340c2a41313c",
+  "reviewer_source_sha256": "d3b174e50fc57dc18e08c76967e699d35500f544bebe9a681d68fac24410b641",
+  "cases": [
+    {
+      "name": "complete_full_weight_counterexample_contents",
+      "sources": 8,
+      "parents": 7,
+      "entries": 12
+    },
+    {
+      "name": "two_identical_even_parity_odd_traces",
+      "sources": 1,
+      "parents": 3,
+      "entries": 3
+    },
+    {
+      "name": "distinct_odd_trace_lengths",
+      "sources": 6,
+      "parents": 19,
+      "entries": 31
+    },
+    {
+      "name": "mixed_dotted_even_traces",
+      "sources": 9,
+      "parents": 8,
+      "entries": 12
+    },
+    {
+      "name": "repeated_odd_letter_termination",
+      "sources": 2,
+      "parents": 2,
+      "entries": 2
+    },
+    {
+      "name": "repeated_odd_parity_trace_contents",
+      "sources": 1,
+      "parents": 1,
+      "entries": 1
+    },
+    {
+      "name": "pure_bilinear_spectators",
+      "sources": 12,
+      "parents": 30,
+      "entries": 120
+    }
+  ],
+  "complete_totals": {
+    "sources": 39,
+    "parents": 70,
+    "entries": 181
+  },
+  "exact_counterexample_coefficient": "-1",
+  "producer_control_imported": false,
+  "shared_primitives": [
+    "native canonicalization",
+    "unchanged forward tree_split",
+    "native classical q"
+  ],
+  "general_completeness_established_by_finite_tests": false,
+  "structural_proof_review": "The active comparison-event inverse and all earlier sorted spectator words exhaust every possible nonzero forward term; final forward evaluation supplies its full coefficient.",
+  "higher_page_decision": false,
+  "score_claim": 0,
+  "processor_nanoseconds": 246593861,
+  "elapsed_nanoseconds": 249270354,
+  "peak_rss_kib": 56720
+}

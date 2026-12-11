@@ -1,0 +1,963 @@
+{
+  "schema": "so19-native-next-page-domain-inventory-v1",
+  "status": "exact_domain_inventory",
+  "passed_inherited_character_crosscheck": true,
+  "colours": 19,
+  "power": 10,
+  "source_order": 5,
+  "character_table_input_sha256": "b307f6c1c7394014c9eacac6bcc3a9df229c792c687cb09b48e7a643111bc797",
+  "accepted_character_review_sha256": "11eb105f1e9fda5c61b23f632412fcd0d720ff4238e0de98909d943adeca6c2b",
+  "complete_second_jet_species": [
+    [
+      0,
+      0,
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      0,
+      0,
+      [
+        0,
+        2
+      ]
+    ],
+    [
+      0,
+      0,
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      0,
+      1,
+      [
+        0
+      ]
+    ],
+    [
+      0,
+      1,
+      [
+        1
+      ]
+    ],
+    [
+      0,
+      1,
+      [
+        2
+      ]
+    ],
+    [
+      0,
+      2,
+      []
+    ],
+    [
+      1,
+      0,
+      [
+        0
+      ]
+    ],
+    [
+      1,
+      0,
+      [
+        1
+      ]
+    ],
+    [
+      1,
+      0,
+      [
+        2
+      ]
+    ],
+    [
+      1,
+      1,
+      []
+    ],
+    [
+      2,
+      0,
+      []
+    ]
+  ],
+  "grade_four": {
+    "weight_dotted_first": [
+      6,
+      6,
+      4,
+      4,
+      4
+    ],
+    "raw_first_jet_length": 24,
+    "raw_excess_one_length": 23,
+    "whole_balanced_first_jet_relation_dimension": 74454,
+    "whole_balanced_excess_one_relation_dimension": 258050,
+    "excess_one_relations_by_second_jet": [
+      [
+        [
+          0,
+          0,
+          [
+            0,
+            1
+          ]
+        ],
+        908
+      ],
+      [
+        [
+          0,
+          0,
+          [
+            0,
+            2
+          ]
+        ],
+        908
+      ],
+      [
+        [
+          0,
+          0,
+          [
+            1,
+            2
+          ]
+        ],
+        908
+      ],
+      [
+        [
+          0,
+          1,
+          [
+            0
+          ]
+        ],
+        11041
+      ],
+      [
+        [
+          0,
+          1,
+          [
+            1
+          ]
+        ],
+        11041
+      ],
+      [
+        [
+          0,
+          1,
+          [
+            2
+          ]
+        ],
+        11041
+      ],
+      [
+        [
+          0,
+          2,
+          []
+        ],
+        57543
+      ],
+      [
+        [
+          1,
+          0,
+          [
+            0
+          ]
+        ],
+        11041
+      ],
+      [
+        [
+          1,
+          0,
+          [
+            1
+          ]
+        ],
+        11041
+      ],
+      [
+        [
+          1,
+          0,
+          [
+            2
+          ]
+        ],
+        11041
+      ],
+      [
+        [
+          1,
+          1,
+          []
+        ],
+        73994
+      ],
+      [
+        [
+          2,
+          0,
+          []
+        ],
+        57543
+      ]
+    ],
+    "first_jet_invariant_counts": {
+      "scalar_singlet_balanced_dotted_dimension": 301,
+      "full_spin_flavour_singlet_dimension": 81,
+      "all_twelve_Weyl_terms": [
+        {
+          "weight": [
+            6,
+            6,
+            4,
+            4,
+            4
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 74454
+        },
+        {
+          "weight": [
+            6,
+            6,
+            4,
+            5,
+            3
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 65834
+        },
+        {
+          "weight": [
+            6,
+            6,
+            5,
+            3,
+            4
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 65834
+        },
+        {
+          "weight": [
+            6,
+            6,
+            5,
+            5,
+            2
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 49886
+        },
+        {
+          "weight": [
+            6,
+            6,
+            6,
+            3,
+            3
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 52719
+        },
+        {
+          "weight": [
+            6,
+            6,
+            6,
+            4,
+            2
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 45090
+        },
+        {
+          "weight": [
+            7,
+            5,
+            4,
+            4,
+            4
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 61197
+        },
+        {
+          "weight": [
+            7,
+            5,
+            4,
+            5,
+            3
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 54197
+        },
+        {
+          "weight": [
+            7,
+            5,
+            5,
+            3,
+            4
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 54197
+        },
+        {
+          "weight": [
+            7,
+            5,
+            5,
+            5,
+            2
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 41069
+        },
+        {
+          "weight": [
+            7,
+            5,
+            6,
+            3,
+            3
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 43419
+        },
+        {
+          "weight": [
+            7,
+            5,
+            6,
+            4,
+            2
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 37071
+        }
+      ]
+    },
+    "excess_one_invariant_counts": {
+      "scalar_singlet_balanced_dotted_dimension": 1013,
+      "full_spin_flavour_singlet_dimension": 195,
+      "all_twelve_Weyl_terms": [
+        {
+          "weight": [
+            6,
+            6,
+            4,
+            4,
+            4
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 258050
+        },
+        {
+          "weight": [
+            6,
+            6,
+            4,
+            5,
+            3
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 228373
+        },
+        {
+          "weight": [
+            6,
+            6,
+            5,
+            3,
+            4
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 228373
+        },
+        {
+          "weight": [
+            6,
+            6,
+            5,
+            5,
+            2
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 173351
+        },
+        {
+          "weight": [
+            6,
+            6,
+            6,
+            3,
+            3
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 183053
+        },
+        {
+          "weight": [
+            6,
+            6,
+            6,
+            4,
+            2
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 156695
+        },
+        {
+          "weight": [
+            7,
+            5,
+            4,
+            4,
+            4
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 214310
+        },
+        {
+          "weight": [
+            7,
+            5,
+            4,
+            5,
+            3
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 189763
+        },
+        {
+          "weight": [
+            7,
+            5,
+            5,
+            3,
+            4
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 189763
+        },
+        {
+          "weight": [
+            7,
+            5,
+            5,
+            5,
+            2
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 144141
+        },
+        {
+          "weight": [
+            7,
+            5,
+            6,
+            3,
+            3
+          ],
+          "sign": -1,
+          "raw_relation_dimension": 152192
+        },
+        {
+          "weight": [
+            7,
+            5,
+            6,
+            4,
+            2
+          ],
+          "sign": 1,
+          "raw_relation_dimension": 130299
+        }
+      ]
+    },
+    "all_ten_Taylor_types": [
+      {
+        "ordinary_gauge_partition": [
+          5,
+          5,
+          5,
+          2,
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "Taylor_diagram": [
+          9,
+          6,
+          3,
+          3,
+          3
+        ],
+        "multiplicity": 1,
+        "LR_tableaux_reading_words": [
+          [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            1,
+            2,
+            3
+          ]
+        ],
+        "finite_relation_dimensions": {
+          "24": 0,
+          "23": 0
+        }
+      },
+      {
+        "ordinary_gauge_partition": [
+          5,
+          5,
+          4,
+          2,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "Taylor_diagram": [
+          9,
+          7,
+          3,
+          3,
+          2
+        ],
+        "multiplicity": 1,
+        "LR_tableaux_reading_words": [
+          [
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            1,
+            2,
+            3
+          ]
+        ],
+        "finite_relation_dimensions": {
+          "24": 0,
+          "23": 0
+        }
+      },
+      {
+        "ordinary_gauge_partition": [
+          6,
+          5,
+          5,
+          2,
+          2,
+          2,
+          1,
+          1
+        ],
+        "Taylor_diagram": [
+          8,
+          6,
+          3,
+          3,
+          3,
+          1
+        ],
+        "multiplicity": 1,
+        "LR_tableaux_reading_words": [
+          [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        ],
+        "finite_relation_dimensions": {
+          "24": 6,
+          "23": 13
+        }
+      },
+      {
+        "ordinary_gauge_partition": [
+          5,
+          4,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "Taylor_diagram": [
+          9,
+          8,
+          3,
+          3,
+          1
+        ],
+        "multiplicity": 1,
+        "LR_tableaux_reading_words": [
+          [
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            2,
+            1,
+            3,
+            2,
+            3
+          ]
+        ],
+        "finite_relation_dimensions": {
+          "24": 0,
+          "23": 0
+        }
+      },
+      {
+        "ordinary_gauge_partition": [
+          6,
+          5,
+          4,
+          2,
+          2,
+          2,
+          2,
+          1
+        ],
+        "Taylor_diagram": [
+          8,
+          7,
+          3,
+          3,
+          2,
+          1
+        ],
+        "multiplicity": 1,
+        "LR_tableaux_reading_words": [
+          [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            2,
+            3
+          ]
+        ],
+        "finite_relation_dimensions": {
+          "24": 0,
+          "23": 0
+        }
+      },
+      {
+        "ordinary_gauge_partition": [
+          6,
+          6,
+          5,
+          2,
+          2,
+          2,
+          1
+        ],
+        "Taylor_diagram": [
+          7,
+          6,
+          3,
+          3,
+          3,
+          2
+        ],
+        "multiplicity": 1,
+        "LR_tableaux_reading_words": [
+          [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "finite_relation_dimensions": {
+          "24": 25,
+          "23": 82
+        }
+      },
+      {
+        "ordinary_gauge_partition": [
+          4,
+          4,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "Taylor_diagram": [
+          9,
+          9,
+          3,
+          3
+        ],
+        "multiplicity": 1,
+        "LR_tableaux_reading_words": [
+          [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_relation_dimensions": {
+          "24": 0,
+          "23": 0
+        }
+      },
+      {
+        "ordinary_gauge_partition": [
+          6,
+          4,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "Taylor_diagram": [
+          8,
+          8,
+          3,
+          3,
+          1,
+          1
+        ],
+        "multiplicity": 1,
+        "LR_tableaux_reading_words": [
+          [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            2,
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_relation_dimensions": {
+          "24": 0,
+          "23": 0
+        }
+      },
+      {
+        "ordinary_gauge_partition": [
+          6,
+          6,
+          4,
+          2,
+          2,
+          2,
+          2
+        ],
+        "Taylor_diagram": [
+          7,
+          7,
+          3,
+          3,
+          2,
+          2
+        ],
+        "multiplicity": 1,
+        "LR_tableaux_reading_words": [
+          [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "finite_relation_dimensions": {
+          "24": 8,
+          "23": 10
+        }
+      },
+      {
+        "ordinary_gauge_partition": [
+          6,
+          6,
+          6,
+          2,
+          2,
+          2
+        ],
+        "Taylor_diagram": [
+          6,
+          6,
+          3,
+          3,
+          3,
+          3
+        ],
+        "multiplicity": 1,
+        "LR_tableaux_reading_words": [
+          [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            3
+          ]
+        ],
+        "finite_relation_dimensions": {
+          "24": 42,
+          "23": 90
+        }
+      }
+    ],
+    "native_classical_relation_rank": null,
+    "native_Q0_closed_correction_dimension": null,
+    "ordered_recipe_kernel_dimension_is_not_native_kernel_dimension": true
+  },
+  "lower_whole_domains": [
+    {
+      "grade": 3,
+      "weight_dotted_first": [
+        7,
+        7,
+        3,
+        3,
+        3
+      ],
+      "first_jet_length": 23,
+      "excess_one_length": 22,
+      "first_jet_relation_dimension": 0,
+      "excess_one_relation_dimension": 0,
+      "first_jet_ghost_requirement": 14,
+      "first_jet_ghost_capacity": 12,
+      "minimum_first_ghosts_in_excess_one_word": 12,
+      "excess_one_first_ghost_capacity": 10,
+      "proof": "Remove the 20 determinant edges. At most three single first-ghost paths per dotted species remain; other paths contain at most twice their ordinary-edge count in first ghosts. A unique second jet removes at most two dotted slots. Both strict whole-weight deficits exclude all finite relations."
+    },
+    {
+      "grade": 2,
+      "weight_dotted_first": [
+        8,
+        8,
+        2,
+        2,
+        2
+      ],
+      "first_jet_length": 22,
+      "excess_one_length": 21,
+      "first_jet_relation_dimension": 0,
+      "excess_one_relation_dimension": 0,
+      "first_jet_ghost_requirement": 16,
+      "first_jet_ghost_capacity": 10,
+      "minimum_first_ghosts_in_excess_one_word": 14,
+      "excess_one_first_ghost_capacity": 8,
+      "proof": "Remove the 20 determinant edges. At most three single first-ghost paths per dotted species remain; other paths contain at most twice their ordinary-edge count in first ghosts. A unique second jet removes at most two dotted slots. Both strict whole-weight deficits exclude all finite relations."
+    }
+  ],
+  "actual_entering_columns_generated": false,
+  "actual_entering_column_counts": null,
+  "column_inventory_interface": "entering_columns(complete_upper_raw_support, complete_lower_raw_support, grade)",
+  "projections_applied": false,
+  "native_Q0_or_Q1_executed": false,
+  "next_page_decision": false,
+  "scope": "Exact induced-character sums and complete native domain rules. Counts are dimensions of finite specialization kernels, not differential ranks or homogeneous cohomology dimensions. Actual entering columns await complete raw dual supports.",
+  "processor_nanoseconds": 630260270,
+  "elapsed_nanoseconds": 697535774,
+  "peak_rss_kib": 18980,
+  "reviewer_sha256": "a47a2a47414e229de7192af4562b9f79964ab1c8495c6b7cff947c6800da3a43",
+  "inverse_incidence_source_sha256": "a9d2364450a10dfdcc9f4f34106995afb6d3e492b7e4e23e67db36ccc8aa21af"
+}
