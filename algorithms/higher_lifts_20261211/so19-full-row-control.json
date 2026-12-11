@@ -1,0 +1,16 @@
+{
+  "status": "passed_complete_native_row_control",
+  "frame_sha256": "52c0d60b59d5bd68261284775b1c581327ffc324e06f6d7ec509a70059c86e2d",
+  "direct_packet_sha256": "cf1dfa5eefa2db6e4c2f75f47b0480ee07c4b38c7277615574246a2713a2036c",
+  "controls": [
+    {
+      "native_row": 1,
+      "complete_coordinate_count": 59169,
+      "nonzero_residuals": 0,
+      "coefficient_sha256": "9ebf527efa52a429a4328cec754eceb18d53b942aa37148473ae28e0ff4cbb66"
+    }
+  ],
+  "direct_packet_scope": "Development control. The native constructor received tuple-normalization and domain-guard edits during the direct run; neither changes these original tuple-valued row inputs. This is not a frozen performance measurement.",
+  "cpu_seconds": 1.332561321,
+  "verifier_sha256": "d8f59035b761da0e2b58e7cad46940acc7585375b24c0bfee8f8f942332b82ec"
+}
