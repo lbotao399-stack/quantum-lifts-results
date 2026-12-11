@@ -1,0 +1,90 @@
+{
+  "schema": "independent-streamed-runtime-v4-receipt-review-v1",
+  "passed_receipt_authentication": true,
+  "full_envelope_approval": false,
+  "new_task_executed": false,
+  "production_controller_or_helper_imported": false,
+  "control_review_sha256": "82b28a8cd113318b0d9f9c61c798321e52dd75be8d514422e4445bbc650221e8",
+  "source_manifest_sha256": "75c3305aec52f791e3d9a7270c7644420979cca11229a901aaf356b82170f22b",
+  "final_state_sha256": "3f8c6535626d808fb443ac58dfcbff2c6ea07561602dd1961f49d6c3213a3332",
+  "frozen_source_snapshots": {
+    "algorithms/pro_discovery_streamed_20261211/dependency_manifest.py": "55d3b3cc66a81e47b594d090e27957c96e40bee381dc75bdb8ccaee0e2c6584e",
+    "algorithms/pro_discovery_streamed_20261211/resource_envelope.py": "4417728ee09648d51166b642d4bb49f044640175744d2b84e4234652cf151108",
+    "algorithms/pro_discovery_streamed_20261211/runtime_probe.py": "6308711e3288013f1daadfaa772cdbd6165aa48e1d7b84ef890863c75b65c065",
+    "runtime_controls.py": "be2acb4db603459a4c4f7b839976f5ec83f94b619b4180fd9d4824d9b4c1a3e1"
+  },
+  "current_source_matches_control": {
+    "algorithms/pro_discovery_streamed_20261211/dependency_manifest.py": true,
+    "algorithms/pro_discovery_streamed_20261211/resource_envelope.py": true,
+    "algorithms/pro_discovery_streamed_20261211/runtime_probe.py": true,
+    "runtime_controls.py": true
+  },
+  "independently_verified_package_files": 2348,
+  "independently_verified_package_bytes": 195133213,
+  "package_file_counts": {
+    "numpy": 415,
+    "scipy": 1427,
+    "flint": 115,
+    "psutil": 18,
+    "charset_normalizer": 23,
+    "_distutils_hack": 350
+  },
+  "actual_dependency_roots_checked": true,
+  "actual_current_interpreter_checked": true,
+  "stages": [
+    {
+      "stage": "complete-dependency-import",
+      "status": "accepted",
+      "worker_charge": 2,
+      "controller_charge": 5,
+      "artifacts_verified": 1
+    },
+    {
+      "stage": "stdin-cancel",
+      "status": "cancelled",
+      "worker_charge": 1,
+      "controller_charge": 5,
+      "artifacts_verified": 1
+    },
+    {
+      "stage": "signal-cancel",
+      "status": "cancelled",
+      "worker_charge": 1,
+      "controller_charge": 5,
+      "artifacts_verified": 1
+    }
+  ],
+  "total_charged_cpu_seconds": 27,
+  "retained_failed_controls": [
+    {
+      "version": "runtime-v1",
+      "state_sha256": "fb5981dbcf253a0153813926560788b8449009b2d340ee5720d3659659f79f40",
+      "resource_compliant": true,
+      "stage_statuses": [
+        "blocked-input"
+      ]
+    },
+    {
+      "version": "runtime-v2",
+      "state_sha256": "fc4998ca9ea608a14b94a4bc50fde2d92d6527e65d32e304f03528d46f8af8e0",
+      "resource_compliant": true,
+      "stage_statuses": [
+        "blocked-input",
+        "cancelled"
+      ]
+    },
+    {
+      "version": "runtime-v3",
+      "state_sha256": "e62c3b41c769248246b9a893b3f00fe5e6f9d7e88c97bea2317f34e57f0ae022",
+      "resource_compliant": false,
+      "stage_statuses": [
+        "accepted",
+        "reserved"
+      ]
+    }
+  ],
+  "scope": "Read-only source/receipt and full installed-file authentication. Static runtime guarantees are assessed separately; successful generic controls are not an end-to-end discovery certificate.",
+  "reviewer_sha256": "64c09315a7ab6c896daa8c223a5ff8a88a4683f570aba083902a6dec897050dc",
+  "processor_nanoseconds": 1519715765,
+  "elapsed_nanoseconds": 3396006830
+}

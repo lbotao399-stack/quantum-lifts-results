@@ -1,0 +1,156 @@
+{
+  "schema": "independent-streamed-runtime-v8-receipt-review-v1",
+  "passed_receipt_authentication": true,
+  "new_task_executed": false,
+  "production_controller_or_helper_imported": false,
+  "control_review_sha256": "204a2405bf8bd44705c8de08d64ddbefa33764e587c1676dbd98071a5c79d2e1",
+  "archive_integrity_sha256": "77a80c07fc99d49157c3ff998e6725c94de7af508f518a8805b303811cf6bb56",
+  "source_manifest_sha256": "cfeea0908f75e3f942a8aec54cf973bbe6fe55e9695dbce1f9c83c78e937f6b6",
+  "final_state_sha256": "1d515efe3632b125dfb3fa256e0460e071a8e9738fe891a0914666cea42e489b",
+  "frozen_source_snapshots": {
+    "algorithms/pro_discovery_streamed_20261211/allocation.py": "4122b8d0dba61d0da8343e686203dda4fe5c0deca4335537bb962440a9cbc70b",
+    "algorithms/pro_discovery_streamed_20261211/dependency_manifest.py": "2cef8ba542bf92f229507639a416b24009a814619bec03a18c828256a470690e",
+    "algorithms/pro_discovery_streamed_20261211/resource_envelope.py": "e2e8f38b53c7c278c1cacce08c12d88b9ef787a2c1db828d2dcd1bf6cdf2ab72",
+    "algorithms/pro_discovery_streamed_20261211/runtime_controls.py": "7b6bd70173f2f215a962084b94a98d54292379bf8465f8b56d05abed6add0ebb",
+    "algorithms/pro_discovery_streamed_20261211/runtime_probe.py": "feba143a48993c0ee9b2965c0cd4f6fa51259269497a904b589bce9be99910a3",
+    "algorithms/pro_discovery_streamed_20261211/storage.py": "d07f25508260a101995ea84c439bbe958c6a66159c846014dd9779372ad2711a",
+    "runtime_controls.py": "7b6bd70173f2f215a962084b94a98d54292379bf8465f8b56d05abed6add0ebb"
+  },
+  "current_source_matches_control": {
+    "algorithms/pro_discovery_streamed_20261211/allocation.py": true,
+    "algorithms/pro_discovery_streamed_20261211/dependency_manifest.py": true,
+    "algorithms/pro_discovery_streamed_20261211/resource_envelope.py": true,
+    "algorithms/pro_discovery_streamed_20261211/runtime_controls.py": true,
+    "algorithms/pro_discovery_streamed_20261211/runtime_probe.py": true,
+    "algorithms/pro_discovery_streamed_20261211/storage.py": true,
+    "runtime_controls.py": true
+  },
+  "independently_verified_package_files": 2348,
+  "independently_verified_package_bytes": 195133213,
+  "package_file_counts": {
+    "numpy": 415,
+    "scipy": 1427,
+    "flint": 115,
+    "psutil": 18,
+    "charset_normalizer": 23,
+    "_distutils_hack": 350
+  },
+  "actual_dependency_roots_checked": true,
+  "actual_current_interpreter_checked": true,
+  "archive_files_verified": 43,
+  "complete_uncompressed_artifact_bytes_verified": 1074790400,
+  "stages": [
+    {
+      "stage": "complete-dependency-import",
+      "status": "accepted",
+      "worker_charge": 1,
+      "controller_charge": 5
+    },
+    {
+      "stage": "retained-worker-failure",
+      "status": "failed",
+      "worker_charge": 1,
+      "controller_charge": 5
+    },
+    {
+      "stage": "stdin-cancel",
+      "status": "cancelled",
+      "worker_charge": 1,
+      "controller_charge": 5
+    },
+    {
+      "stage": "signal-cancel",
+      "status": "cancelled",
+      "worker_charge": 1,
+      "controller_charge": 5
+    },
+    {
+      "stage": "sqlite-atomic-stream",
+      "status": "accepted",
+      "worker_charge": 2,
+      "controller_charge": 6
+    }
+  ],
+  "controller_invocations_checked": 7,
+  "total_charged_cpu_seconds": 44,
+  "retained_earlier_controls": [
+    {
+      "version": 1,
+      "state_sha256": "fb5981dbcf253a0153813926560788b8449009b2d340ee5720d3659659f79f40",
+      "status": "finished",
+      "resource_compliant": true,
+      "stage_statuses": [
+        "blocked-input"
+      ]
+    },
+    {
+      "version": 2,
+      "state_sha256": "fc4998ca9ea608a14b94a4bc50fde2d92d6527e65d32e304f03528d46f8af8e0",
+      "status": "finished",
+      "resource_compliant": true,
+      "stage_statuses": [
+        "blocked-input",
+        "cancelled"
+      ]
+    },
+    {
+      "version": 3,
+      "state_sha256": "e62c3b41c769248246b9a893b3f00fe5e6f9d7e88c97bea2317f34e57f0ae022",
+      "status": "finished",
+      "resource_compliant": false,
+      "stage_statuses": [
+        "accepted",
+        "reserved"
+      ]
+    },
+    {
+      "version": 4,
+      "state_sha256": "3f8c6535626d808fb443ac58dfcbff2c6ea07561602dd1961f49d6c3213a3332",
+      "status": "finished",
+      "resource_compliant": true,
+      "stage_statuses": [
+        "accepted",
+        "cancelled",
+        "cancelled"
+      ]
+    },
+    {
+      "version": 5,
+      "state_sha256": "2561e1edb39ec4455823fce6369c6201bdbda95a82d94430a149d11c9bc35ff9",
+      "status": "finished",
+      "resource_compliant": true,
+      "stage_statuses": [
+        "accepted",
+        "cancelled",
+        "cancelled"
+      ]
+    },
+    {
+      "version": 6,
+      "state_sha256": "3aab8e6c38fcc08d5a054f9d63f2af2e1bcdefe54ab0a65e1cff89b22502b14c",
+      "status": "open",
+      "resource_compliant": null,
+      "stage_statuses": [
+        "refused"
+      ]
+    },
+    {
+      "version": 7,
+      "state_sha256": "1f5b51a7b451336d56f9560b16dee6fc2aca211cb261324e30a6802c25f0d765",
+      "status": "finished",
+      "resource_compliant": true,
+      "stage_statuses": [
+        "accepted",
+        "failed",
+        "cancelled",
+        "cancelled",
+        "accepted"
+      ]
+    }
+  ],
+  "mathematical_gate_claim": false,
+  "scope": "Read-only full source, installed-file, archive, compressed output, reservation, and receipt authentication. Static guarantees apply to the pinned trusted engine; no hostile-native sandbox or end-to-end discovery success is asserted.",
+  "reviewer_sha256": "795bda84cf24ab0e09e14293a0eddd4ea0c28a1045e67477e69a816d5488fa87",
+  "processor_nanoseconds": 5875865598,
+  "elapsed_nanoseconds": 10792853796
+}
