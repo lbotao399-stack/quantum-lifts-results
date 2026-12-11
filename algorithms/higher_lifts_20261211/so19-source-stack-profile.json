@@ -1,0 +1,972 @@
+{
+  "status": "passed_profiled_source_window",
+  "checkpoint_path": "algorithms/higher_lifts_20261211/so19-source-profile-checkpoint.json.gz",
+  "checkpoint_sha256": "7c2124bd5cdb5eabdb6054965b5f0eb747c0b6a7284d92894d836bc5c12fb93c",
+  "row_offset": 7059,
+  "row_count": 50,
+  "source_snapshot_before": {
+    "algorithms/higher_lifts_20261211/first_image_frame.py": "64878f4ab4ff103a6531b08fb7e419d4cfdc33a3325436a9fdbcf96f09f2eb1a",
+    "algorithms/higher_lifts_20261211/relations.py": "d0174065905b0689374fc5354bc8eedc17e3e9afeefebf0d5051da923b0ed411",
+    "algorithms/native_solver_20261204/so11_algebra.py": "14f30319584c1c590cc7ccbad6ed86373b2ec62a7b029d1b48aa61683f50b54e",
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/orthogonal_glueball_adjoint_replay.py": "b36caded4b114003200ba714fd74bdbe9500cb5bd727c2ea5429de45aecc6bb0",
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/orthogonal_glueball_first_pair.py": "eeb6d6d3acb94df435bbac3424c695abcd82156c569e2c9aa37be5676f553033",
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/orthogonal_glueball_second_pair.py": "d863434ae42be1970b3963297ccbf38a6100f12c40bba3cf5457953b31aae92b",
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/rank_four_lowered_replay.py": "d897f950a969e0ea3ab6d8cf4406df021e9d7ef3d749b8ca67c1dc297d21299a",
+    "algorithms/structural_reduction_20261204/cyclic_relations.py": "3382b643ea79c19da54bacd1b9f1c7c47fe4239d24a6b879b3b3f408f9a5682f",
+    "algorithms/structural_reduction_20261204/dressed_relations.py": "10d03e22966cefbd9d0eee9b9f6235c61d3eeb7192395318bd5f9df52ea63cb2",
+    "algorithms/structural_reduction_20261204/linear.py": "e456e8e97fd7773069b01aed2ef33241f6c20b52bf9705bf6021cb6e9552a09e",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q1d_exact.py": "ff16e187f31f63888550ad2e2caabc81bf2b6c96a6046b093430da84c643e739",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/quantum_j18.py": "28b06bfbac95bbcd8d53b82cf9b5905b5f098690980af67c677d2b1da4e4b8e4"
+  },
+  "source_snapshot_after": {
+    "algorithms/higher_lifts_20261211/first_image_frame.py": "64878f4ab4ff103a6531b08fb7e419d4cfdc33a3325436a9fdbcf96f09f2eb1a",
+    "algorithms/higher_lifts_20261211/relations.py": "d0174065905b0689374fc5354bc8eedc17e3e9afeefebf0d5051da923b0ed411",
+    "algorithms/native_solver_20261204/so11_algebra.py": "14f30319584c1c590cc7ccbad6ed86373b2ec62a7b029d1b48aa61683f50b54e",
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/orthogonal_glueball_adjoint_replay.py": "b36caded4b114003200ba714fd74bdbe9500cb5bd727c2ea5429de45aecc6bb0",
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/orthogonal_glueball_first_pair.py": "eeb6d6d3acb94df435bbac3424c695abcd82156c569e2c9aa37be5676f553033",
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/orthogonal_glueball_second_pair.py": "d863434ae42be1970b3963297ccbf38a6100f12c40bba3cf5457953b31aae92b",
+    "algorithms/orthogonal_extremal_first_20261203/native_inputs/rank_four_lowered_replay.py": "d897f950a969e0ea3ab6d8cf4406df021e9d7ef3d749b8ca67c1dc297d21299a",
+    "algorithms/structural_reduction_20261204/cyclic_relations.py": "3382b643ea79c19da54bacd1b9f1c7c47fe4239d24a6b879b3b3f408f9a5682f",
+    "algorithms/structural_reduction_20261204/dressed_relations.py": "10d03e22966cefbd9d0eee9b9f6235c61d3eeb7192395318bd5f9df52ea63cb2",
+    "algorithms/structural_reduction_20261204/linear.py": "e456e8e97fd7773069b01aed2ef33241f6c20b52bf9705bf6021cb6e9552a09e",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q1d_exact.py": "ff16e187f31f63888550ad2e2caabc81bf2b6c96a6046b093430da84c643e739",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/quantum_j18.py": "28b06bfbac95bbcd8d53b82cf9b5905b5f098690980af67c677d2b1da4e4b8e4"
+  },
+  "profile_source_snapshot_before": {
+    "algorithms/higher_lifts_20261211/profile_source_stack.py": "750b345881fa25fb2848d280f38bcabe46978d1d5f58a65e83a750da3bb19411",
+    "algorithms/higher_lifts_20261211/source_acceleration.py": "a9fa80b17bbc185d601010bb6f8b5ef722cea7e2bbeccaeb522f812e49e17c59"
+  },
+  "profile_source_snapshot_after": {
+    "algorithms/higher_lifts_20261211/profile_source_stack.py": "750b345881fa25fb2848d280f38bcabe46978d1d5f58a65e83a750da3bb19411",
+    "algorithms/higher_lifts_20261211/source_acceleration.py": "a9fa80b17bbc185d601010bb6f8b5ef722cea7e2bbeccaeb522f812e49e17c59"
+  },
+  "actual_source_coefficients": [
+    "-189000",
+    "210000",
+    "67200",
+    "-1142400",
+    "378000",
+    "-840000",
+    "-378000",
+    "-336000",
+    "-1545600",
+    "840000",
+    "-873600",
+    "-84000",
+    "100800",
+    "-235200",
+    "252000",
+    "-470400",
+    "-33600",
+    "470400",
+    "-504000",
+    "1881600",
+    "504000",
+    "67200",
+    "470400",
+    "-1041600",
+    "2083200",
+    "33600",
+    "-134400",
+    "30542400/11",
+    "-3780000/11",
+    "-3628800/11",
+    "2419200/11",
+    "-61084800/11",
+    "7560000/11",
+    "14515200/11",
+    "-7560000/11",
+    "-22377600/11",
+    "-140918400/11",
+    "3024000",
+    "32054400/11",
+    "-10584000/11",
+    "5443200/11",
+    "-1545600",
+    "193200",
+    "184800",
+    "-121800",
+    "3091200",
+    "-386400",
+    "-739200",
+    "386400",
+    "1142400"
+  ],
+  "mismatches": [],
+  "processor_seconds_with_profiler": 45.956620181000005,
+  "wall_seconds_with_profiler": 62.24948738199964,
+  "peak_rss_kib": 206912,
+  "source_coefficient_cache": {
+    "complete_word": {
+      "hits": 0,
+      "misses": 2563,
+      "maximum_entries": 32768,
+      "current_entries": 2563
+    },
+    "signed_representative": {
+      "hits": 295,
+      "misses": 2268,
+      "maximum_entries": 32768,
+      "current_entries": 2268
+    },
+    "negative_stabilizer_queries": 0
+  },
+  "functions": [
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.sum>",
+      "primitive_calls": 626416,
+      "total_calls": 4165581,
+      "own_seconds": 3.1392151220000004,
+      "cumulative_seconds": 59.39131947800001
+    },
+    {
+      "file": "algorithms/higher_lifts_20261211/profile_source_stack.py",
+      "line": 44,
+      "function": "<genexpr>",
+      "primitive_calls": 2613,
+      "total_calls": 2613,
+      "own_seconds": 0.036503107,
+      "cumulative_seconds": 57.262117502
+    },
+    {
+      "file": "algorithms/higher_lifts_20261211/source_acceleration.py",
+      "line": 30,
+      "function": "word_value",
+      "primitive_calls": 2563,
+      "total_calls": 2563,
+      "own_seconds": 0.09294062,
+      "cumulative_seconds": 57.217690719000004
+    },
+    {
+      "file": "algorithms/higher_lifts_20261211/source_acceleration.py",
+      "line": 24,
+      "function": "representative_value",
+      "primitive_calls": 2268,
+      "total_calls": 2268,
+      "own_seconds": 0.027685476,
+      "cumulative_seconds": 45.584507874
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 155,
+      "function": "coefficient",
+      "primitive_calls": 2268,
+      "total_calls": 2268,
+      "own_seconds": 0.053828882,
+      "cumulative_seconds": 45.474616690000005
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 125,
+      "function": "_product_with_spectators",
+      "primitive_calls": 2268,
+      "total_calls": 2268,
+      "own_seconds": 0.426520208,
+      "cumulative_seconds": 41.945802668000006
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 60,
+      "function": "mul",
+      "primitive_calls": 17831,
+      "total_calls": 17831,
+      "own_seconds": 7.360335045,
+      "cumulative_seconds": 39.239383816
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 119,
+      "function": "_literal_product",
+      "primitive_calls": 2268,
+      "total_calls": 4155,
+      "own_seconds": 0.06312683300000001,
+      "cumulative_seconds": 26.46208152
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 613,
+      "function": "forward",
+      "primitive_calls": 4297345,
+      "total_calls": 4297345,
+      "own_seconds": 4.354365557,
+      "cumulative_seconds": 18.760335740000002
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/quantum_j18.py",
+      "line": 27,
+      "function": "so_canon",
+      "primitive_calls": 55380,
+      "total_calls": 55380,
+      "own_seconds": 1.025772291,
+      "cumulative_seconds": 12.470392007000001
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 150,
+      "function": "coefficient_orbit",
+      "primitive_calls": 2563,
+      "total_calls": 2563,
+      "own_seconds": 2.3012078160000002,
+      "cumulative_seconds": 11.515984142
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 51,
+      "function": "compatible",
+      "primitive_calls": 7610493,
+      "total_calls": 7610493,
+      "own_seconds": 5.920925755000001,
+      "cumulative_seconds": 10.728294388
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py",
+      "line": 16,
+      "function": "canon_word",
+      "primitive_calls": 681168,
+      "total_calls": 681168,
+      "own_seconds": 3.860733735,
+      "cumulative_seconds": 7.906846061
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 742,
+      "function": "_mul",
+      "primitive_calls": 3337105,
+      "total_calls": 3337105,
+      "own_seconds": 3.5808799390000003,
+      "cumulative_seconds": 7.5833035
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 627,
+      "function": "reverse",
+      "primitive_calls": 1158399,
+      "total_calls": 1158399,
+      "own_seconds": 1.41760597,
+      "cumulative_seconds": 6.030017555000001
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 117,
+      "function": "natural_leading_terms",
+      "primitive_calls": 50,
+      "total_calls": 50,
+      "own_seconds": 0.092433201,
+      "cumulative_seconds": 4.972159381
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 317,
+      "function": "_from_coprime_ints",
+      "primitive_calls": 5462049,
+      "total_calls": 5462049,
+      "own_seconds": 3.56208106,
+      "cumulative_seconds": 4.752018694
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 710,
+      "function": "_add",
+      "primitive_calls": 2118639,
+      "total_calls": 2118639,
+      "own_seconds": 2.14238372,
+      "cumulative_seconds": 4.296139763
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.isinstance>",
+      "primitive_calls": 7443449,
+      "total_calls": 7443449,
+      "own_seconds": 1.99834576,
+      "cumulative_seconds": 3.9032239250000003
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 70,
+      "function": "finish",
+      "primitive_calls": 2268,
+      "total_calls": 2268,
+      "own_seconds": 0.026966534,
+      "cumulative_seconds": 3.395948594
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+      "line": 26,
+      "function": "is_ferm",
+      "primitive_calls": 8334212,
+      "total_calls": 8334212,
+      "own_seconds": 2.3655524480000003,
+      "cumulative_seconds": 3.3801288940000003
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 186,
+      "function": "__new__",
+      "primitive_calls": 3144702,
+      "total_calls": 3144702,
+      "own_seconds": 2.699364581,
+      "cumulative_seconds": 3.300818231
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 56,
+      "function": "<genexpr>",
+      "primitive_calls": 4014354,
+      "total_calls": 4014354,
+      "own_seconds": 2.656502778,
+      "cumulative_seconds": 3.172519282
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py",
+      "line": 31,
+      "function": "<genexpr>",
+      "primitive_calls": 1924368,
+      "total_calls": 1924368,
+      "own_seconds": 0.9962220890000001,
+      "cumulative_seconds": 2.293458939
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py",
+      "line": 37,
+      "function": "canon_multi",
+      "primitive_calls": 55380,
+      "total_calls": 55380,
+      "own_seconds": 0.39814156300000003,
+      "cumulative_seconds": 1.9368586190000001
+    },
+    {
+      "file": "<frozen abc>",
+      "line": 117,
+      "function": "__instancecheck__",
+      "primitive_calls": 3146004,
+      "total_calls": 3146004,
+      "own_seconds": 0.928191669,
+      "cumulative_seconds": 1.9048781650000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method __new__ of type object at 0x12a90b0>",
+      "primitive_calls": 8606751,
+      "total_calls": 8606751,
+      "own_seconds": 1.7832043750000002,
+      "cumulative_seconds": 1.7832043750000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method math.gcd>",
+      "primitive_calls": 9123770,
+      "total_calls": 9123770,
+      "own_seconds": 1.411385452,
+      "cumulative_seconds": 1.411385452
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py",
+      "line": 12,
+      "function": "word_parity",
+      "primitive_calls": 340584,
+      "total_calls": 340584,
+      "own_seconds": 0.212902053,
+      "cumulative_seconds": 1.352569096
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.len>",
+      "primitive_calls": 9648356,
+      "total_calls": 9648356,
+      "own_seconds": 1.204681605,
+      "cumulative_seconds": 1.204681605
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/quantum_j18.py",
+      "line": 31,
+      "function": "<genexpr>",
+      "primitive_calls": 1591596,
+      "total_calls": 1591596,
+      "own_seconds": 0.577277495,
+      "cumulative_seconds": 1.07582061
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 72,
+      "function": "<genexpr>",
+      "primitive_calls": 505764,
+      "total_calls": 505764,
+      "own_seconds": 0.406817134,
+      "cumulative_seconds": 1.075218614
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _abc._abc_instancecheck>",
+      "primitive_calls": 3146004,
+      "total_calls": 3146004,
+      "own_seconds": 0.9766531150000001,
+      "cumulative_seconds": 0.976686496
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/cyclic_relations.py",
+      "line": 17,
+      "function": "trace",
+      "primitive_calls": 155,
+      "total_calls": 155,
+      "own_seconds": 0.32182113900000003,
+      "cumulative_seconds": 0.9537942930000001
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py",
+      "line": 13,
+      "function": "<genexpr>",
+      "primitive_calls": 836928,
+      "total_calls": 836928,
+      "own_seconds": 0.40833742300000003,
+      "cumulative_seconds": 0.8983172920000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'bit_count' of 'int' objects>",
+      "primitive_calls": 2319880,
+      "total_calls": 2319880,
+      "own_seconds": 0.5180964680000001,
+      "cumulative_seconds": 0.5180964680000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'items' of 'dict' objects>",
+      "primitive_calls": 1714912,
+      "total_calls": 1714912,
+      "own_seconds": 0.40673273600000004,
+      "cumulative_seconds": 0.40673273600000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.sorted>",
+      "primitive_calls": 879660,
+      "total_calls": 879660,
+      "own_seconds": 0.34176822700000004,
+      "cumulative_seconds": 0.349937329
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'bit_length' of 'int' objects>",
+      "primitive_calls": 1703546,
+      "total_calls": 1703546,
+      "own_seconds": 0.34378413500000005,
+      "cumulative_seconds": 0.34378413500000005
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'append' of 'list' objects>",
+      "primitive_calls": 1326280,
+      "total_calls": 1326280,
+      "own_seconds": 0.341328891,
+      "cumulative_seconds": 0.341328891
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 169,
+      "function": "<genexpr>",
+      "primitive_calls": 768900,
+      "total_calls": 768900,
+      "own_seconds": 0.247097808,
+      "cumulative_seconds": 0.247097808
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 971,
+      "function": "__bool__",
+      "primitive_calls": 1151864,
+      "total_calls": 1151864,
+      "own_seconds": 0.23872662600000003,
+      "cumulative_seconds": 0.23872662600000003
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 77,
+      "function": "inverse_natural_trace",
+      "primitive_calls": 3,
+      "total_calls": 3,
+      "own_seconds": 0.009993722,
+      "cumulative_seconds": 0.176039505
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/__init__.py",
+      "line": 609,
+      "function": "__missing__",
+      "primitive_calls": 1271729,
+      "total_calls": 1271729,
+      "own_seconds": 0.17028310700000002,
+      "cumulative_seconds": 0.17028310700000002
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 168,
+      "function": "<genexpr>",
+      "primitive_calls": 1230240,
+      "total_calls": 1230240,
+      "own_seconds": 0.162676235,
+      "cumulative_seconds": 0.162676235
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 114,
+      "function": "<genexpr>",
+      "primitive_calls": 507,
+      "total_calls": 507,
+      "own_seconds": 0.153751058,
+      "cumulative_seconds": 0.15382193100000002
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'get' of 'dict' objects>",
+      "primitive_calls": 508546,
+      "total_calls": 508546,
+      "own_seconds": 0.13006483400000002,
+      "cumulative_seconds": 0.13006483400000002
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/__init__.py",
+      "line": 595,
+      "function": "__init__",
+      "primitive_calls": 25667,
+      "total_calls": 25667,
+      "own_seconds": 0.083781388,
+      "cumulative_seconds": 0.104093221
+    },
+    {
+      "file": "algorithms/higher_lifts_20261211/source_acceleration.py",
+      "line": 26,
+      "function": "<genexpr>",
+      "primitive_calls": 72666,
+      "total_calls": 72666,
+      "own_seconds": 0.031600904,
+      "cumulative_seconds": 0.05485535800000001
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 161,
+      "function": "<genexpr>",
+      "primitive_calls": 61512,
+      "total_calls": 61512,
+      "own_seconds": 0.036575464,
+      "cumulative_seconds": 0.036575464
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 12,
+      "function": "_native",
+      "primitive_calls": 2616,
+      "total_calls": 2616,
+      "own_seconds": 0.031741307,
+      "cumulative_seconds": 0.031741307
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 801,
+      "function": "__pow__",
+      "primitive_calls": 6305,
+      "total_calls": 6305,
+      "own_seconds": 0.019174207000000002,
+      "cumulative_seconds": 0.029783776
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'index' of 'tuple' objects>",
+      "primitive_calls": 56700,
+      "total_calls": 56700,
+      "own_seconds": 0.023254454,
+      "cumulative_seconds": 0.023254454
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.min>",
+      "primitive_calls": 6222,
+      "total_calls": 6222,
+      "own_seconds": 0.020344469,
+      "cumulative_seconds": 0.020344469
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/collections/__init__.py",
+      "line": 669,
+      "function": "update",
+      "primitive_calls": 25667,
+      "total_calls": 25667,
+      "own_seconds": 0.009639064000000001,
+      "cumulative_seconds": 0.020311833
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method math.prod>",
+      "primitive_calls": 2268,
+      "total_calls": 2268,
+      "own_seconds": 0.007945463,
+      "cumulative_seconds": 0.015627835
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.all>",
+      "primitive_calls": 4536,
+      "total_calls": 4536,
+      "own_seconds": 0.007057766,
+      "cumulative_seconds": 0.011407591
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py",
+      "line": 42,
+      "function": "<lambda>",
+      "primitive_calls": 63336,
+      "total_calls": 63336,
+      "own_seconds": 0.008169102000000001,
+      "cumulative_seconds": 0.008169102000000001
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 164,
+      "function": "<genexpr>",
+      "primitive_calls": 15019,
+      "total_calls": 15019,
+      "own_seconds": 0.0048460180000000005,
+      "cumulative_seconds": 0.007682372000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _collections._count_elements>",
+      "primitive_calls": 2268,
+      "total_calls": 2268,
+      "own_seconds": 0.006789238,
+      "cumulative_seconds": 0.006789238
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'count' of 'tuple' objects>",
+      "primitive_calls": 10476,
+      "total_calls": 10476,
+      "own_seconds": 0.0061452040000000005,
+      "cumulative_seconds": 0.0061452040000000005
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'values' of 'dict' objects>",
+      "primitive_calls": 2268,
+      "total_calls": 2268,
+      "own_seconds": 0.005132625,
+      "cumulative_seconds": 0.005132625
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 156,
+      "function": "<genexpr>",
+      "primitive_calls": 18234,
+      "total_calls": 18234,
+      "own_seconds": 0.0036030280000000003,
+      "cumulative_seconds": 0.0036030280000000003
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method math.factorial>",
+      "primitive_calls": 12751,
+      "total_calls": 12751,
+      "own_seconds": 0.002836354,
+      "cumulative_seconds": 0.002836354
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 129,
+      "function": "<genexpr>",
+      "primitive_calls": 13031,
+      "total_calls": 13031,
+      "own_seconds": 0.002619047,
+      "cumulative_seconds": 0.002619047
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 138,
+      "function": "<genexpr>",
+      "primitive_calls": 9072,
+      "total_calls": 9072,
+      "own_seconds": 0.002583568,
+      "cumulative_seconds": 0.002583568
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method math.comb>",
+      "primitive_calls": 6305,
+      "total_calls": 6305,
+      "own_seconds": 0.002217539,
+      "cumulative_seconds": 0.002217539
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'clear' of 'dict' objects>",
+      "primitive_calls": 1236,
+      "total_calls": 1236,
+      "own_seconds": 0.002034774,
+      "cumulative_seconds": 0.002034774
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/dressed_relations.py",
+      "line": 139,
+      "function": "<genexpr>",
+      "primitive_calls": 9072,
+      "total_calls": 9072,
+      "own_seconds": 0.001766257,
+      "cumulative_seconds": 0.001766257
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 110,
+      "function": "<genexpr>",
+      "primitive_calls": 1016,
+      "total_calls": 1016,
+      "own_seconds": 0.0008919080000000001,
+      "cumulative_seconds": 0.0008919080000000001
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.any>",
+      "primitive_calls": 50,
+      "total_calls": 50,
+      "own_seconds": 0.000177996,
+      "cumulative_seconds": 0.000634703
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 130,
+      "function": "<genexpr>",
+      "primitive_calls": 822,
+      "total_calls": 822,
+      "own_seconds": 0.000258498,
+      "cumulative_seconds": 0.000519494
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 123,
+      "function": "<genexpr>",
+      "primitive_calls": 1250,
+      "total_calls": 1250,
+      "own_seconds": 0.000361555,
+      "cumulative_seconds": 0.00045670700000000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'match' of 're.Pattern' objects>",
+      "primitive_calls": 50,
+      "total_calls": 50,
+      "own_seconds": 0.00044666300000000003,
+      "cumulative_seconds": 0.00044666300000000003
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 397,
+      "function": "numerator",
+      "primitive_calls": 2036,
+      "total_calls": 2036,
+      "own_seconds": 0.000412463,
+      "cumulative_seconds": 0.000412463
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/cyclic_relations.py",
+      "line": 26,
+      "function": "<genexpr>",
+      "primitive_calls": 3092,
+      "total_calls": 3092,
+      "own_seconds": 0.000409209,
+      "cumulative_seconds": 0.000409209
+    },
+    {
+      "file": "algorithms/higher_lifts_20261211/profile_source_stack.py",
+      "line": 42,
+      "function": "<genexpr>",
+      "primitive_calls": 1555,
+      "total_calls": 1555,
+      "own_seconds": 0.000387822,
+      "cumulative_seconds": 0.000387822
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 912,
+      "function": "__eq__",
+      "primitive_calls": 50,
+      "total_calls": 50,
+      "own_seconds": 0.000269043,
+      "cumulative_seconds": 0.000339499
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.max>",
+      "primitive_calls": 155,
+      "total_calls": 155,
+      "own_seconds": 0.000287828,
+      "cumulative_seconds": 0.000287828
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 401,
+      "function": "denominator",
+      "primitive_calls": 2036,
+      "total_calls": 2036,
+      "own_seconds": 0.00027847900000000004,
+      "cumulative_seconds": 0.00027847900000000004
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'add' of 'set' objects>",
+      "primitive_calls": 508,
+      "total_calls": 508,
+      "own_seconds": 0.00019341400000000002,
+      "cumulative_seconds": 0.00019341400000000002
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 92,
+      "function": "<genexpr>",
+      "primitive_calls": 104,
+      "total_calls": 104,
+      "own_seconds": 0.00014520400000000001,
+      "cumulative_seconds": 0.000165286
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method builtins.next>",
+      "primitive_calls": 52,
+      "total_calls": 52,
+      "own_seconds": 6.9689e-05,
+      "cumulative_seconds": 0.000150839
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'group' of 're.Match' objects>",
+      "primitive_calls": 224,
+      "total_calls": 224,
+      "own_seconds": 0.000117441,
+      "cumulative_seconds": 0.000117441
+    },
+    {
+      "file": "algorithms/native_solver_20261204/so11_algebra.py",
+      "line": 129,
+      "function": "<genexpr>",
+      "primitive_calls": 355,
+      "total_calls": 355,
+      "own_seconds": 8.272600000000001e-05,
+      "cumulative_seconds": 0.000106705
+    },
+    {
+      "file": "algorithms/structural_reduction_20261204/cyclic_relations.py",
+      "line": 25,
+      "function": "<genexpr>",
+      "primitive_calls": 310,
+      "total_calls": 310,
+      "own_seconds": 7.6433e-05,
+      "cumulative_seconds": 7.6433e-05
+    },
+    {
+      "file": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/fractions.py",
+      "line": 410,
+      "function": "__str__",
+      "primitive_calls": 50,
+      "total_calls": 50,
+      "own_seconds": 5.7715000000000006e-05,
+      "cumulative_seconds": 5.7715000000000006e-05
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+      "line": 60,
+      "function": "Q_letter",
+      "primitive_calls": 1,
+      "total_calls": 1,
+      "own_seconds": 2.4187e-05,
+      "cumulative_seconds": 3.6157e-05
+    },
+    {
+      "file": "<frozen abc>",
+      "line": 121,
+      "function": "__subclasscheck__",
+      "primitive_calls": 4,
+      "total_calls": 7,
+      "own_seconds": 2.8450000000000003e-06,
+      "cumulative_seconds": 3.3381000000000004e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<built-in method _abc._abc_subclasscheck>",
+      "primitive_calls": 4,
+      "total_calls": 7,
+      "own_seconds": 3.0536e-05,
+      "cumulative_seconds": 3.1347e-05
+    },
+    {
+      "file": "~",
+      "line": 0,
+      "function": "<method 'disable' of '_lsprof.Profiler' objects>",
+      "primitive_calls": 1,
+      "total_calls": 1,
+      "own_seconds": 2.3063000000000003e-05,
+      "cumulative_seconds": 2.3063000000000003e-05
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+      "line": 51,
+      "function": "theta_sign",
+      "primitive_calls": 2,
+      "total_calls": 2,
+      "own_seconds": 4.218e-06,
+      "cumulative_seconds": 6.321e-06
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+      "line": 22,
+      "function": "admissible",
+      "primitive_calls": 7,
+      "total_calls": 7,
+      "own_seconds": 2.1340000000000002e-06,
+      "cumulative_seconds": 2.7950000000000003e-06
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+      "line": 71,
+      "function": "<genexpr>",
+      "primitive_calls": 8,
+      "total_calls": 8,
+      "own_seconds": 1.7130000000000002e-06,
+      "cumulative_seconds": 1.7130000000000002e-06
+    },
+    {
+      "file": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+      "line": 56,
+      "function": "<genexpr>",
+      "primitive_calls": 3,
+      "total_calls": 3,
+      "own_seconds": 7.71e-07,
+      "cumulative_seconds": 7.71e-07
+    }
+  ],
+  "scope": "Cold prescribed source window with profiling overhead. The full native polynomial and every source coefficient are retained. No first-image or performance-gate claim."
+}
