@@ -1,0 +1,115 @@
+{
+  "schema": "f4-higher-inventory-exact-review-v1",
+  "passed": true,
+  "input_driver_sha256": "cbf069d374134adbf3a051f74f43b594ec06773538fa5aa4e3a7de52753d2dbe",
+  "new_inputs_sha256": {
+    "order3.json": "a82a226ca28d6d0029465695372124d144492d6564c94f2ca20d8435408c5cfb",
+    "order4.json": "0581471ae137f29ea980c83622362b246a417a593c8be527ac8124ea4525a171"
+  },
+  "whole_correction_slots": [
+    {
+      "incoming_order": 3,
+      "correction_order": 0,
+      "charge_dotted_first": [
+        4,
+        4,
+        3,
+        3,
+        3
+      ],
+      "length": 16,
+      "whole_source_dimension": 5584247
+    },
+    {
+      "incoming_order": 3,
+      "correction_order": 1,
+      "charge_dotted_first": [
+        5,
+        5,
+        2,
+        2,
+        2
+      ],
+      "length": 15,
+      "whole_source_dimension": 663400
+    },
+    {
+      "incoming_order": 3,
+      "correction_order": 2,
+      "charge_dotted_first": [
+        6,
+        6,
+        1,
+        1,
+        1
+      ],
+      "length": 14,
+      "whole_source_dimension": 23895
+    },
+    {
+      "incoming_order": 4,
+      "correction_order": 0,
+      "charge_dotted_first": [
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "length": 17,
+      "whole_source_dimension": 16449134
+    },
+    {
+      "incoming_order": 4,
+      "correction_order": 1,
+      "charge_dotted_first": [
+        4,
+        4,
+        3,
+        3,
+        3
+      ],
+      "length": 16,
+      "whole_source_dimension": 5584247
+    },
+    {
+      "incoming_order": 4,
+      "correction_order": 2,
+      "charge_dotted_first": [
+        5,
+        5,
+        2,
+        2,
+        2
+      ],
+      "length": 15,
+      "whole_source_dimension": 663400
+    },
+    {
+      "incoming_order": 4,
+      "correction_order": 3,
+      "charge_dotted_first": [
+        6,
+        6,
+        1,
+        1,
+        1
+      ],
+      "length": 14,
+      "whole_source_dimension": 23895
+    }
+  ],
+  "inherited_kernel_shape": [
+    239,
+    5
+  ],
+  "inherited_kernel_rank_over_rationals": 5,
+  "inherited_kernel_sha256": "62e6a5a5cfbb1043eb9cd74be5dd54f3317fbe3657e2c7a07401012502754e72",
+  "independent_branching_reviewer_sha256": "b340cb0b18ea87dc744fbacf581f7267ad6ad7d559ed82abea4b4dca62db409c",
+  "independent_branching_exit_code": 0,
+  "dimension_scope": "Fresh exact replay of inherited Weyl engine plus independent full Schur branching; not a second independent colour-character implementation",
+  "extension_scope": "The integral kernel rank and tensor inventory are replayed; the full marked-map Gram identities remain the explicitly cited existing evidence",
+  "third_differential_status": "open",
+  "fourth_differential_status": "open",
+  "score_claim": 0
+}

@@ -1,0 +1,352 @@
+{
+  "schema": "f4-seventh-complete-higher-source-inventory-v1",
+  "arithmetic": "exact integers and rational numbers",
+  "scientific_scope": "Complete adjacent cochain dimensions; no differential rank, class representative, positive lift or new gate claim",
+  "input_source_commit": "ee4585bc41bc4fd8e2e06567b2e6139b019ab47a",
+  "input_driver_sha256": "cbf069d374134adbf3a051f74f43b594ec06773538fa5aa4e3a7de52753d2dbe",
+  "input_engines": [
+    {
+      "path": "character_backend/b2_schur_complex.py",
+      "source_commit": "3b30b8ff242977debd90581c12f4a767d7875c6c",
+      "source_path": "reviews/independent-f4/sixth-glueball-classical-rank/b2_schur_complex.py",
+      "sha256": "24adfafd5d6d3354aa278ec82e23be19e680bc271439be17a24ad279da64343c"
+    },
+    {
+      "path": "character_backend/f4_singlet_characters.py",
+      "source_commit": "3b30b8ff242977debd90581c12f4a767d7875c6c",
+      "source_path": "reviews/independent-f4/sixth-glueball-classical-rank/f4_singlet_characters.py",
+      "sha256": "df4a47b6e39c5e7dc109eed97d17a2127f15e33e89b6e91b3e9947df11f8637b"
+    }
+  ],
+  "record": {
+    "power": 7,
+    "order": 4,
+    "native_charge_dotted_first": [
+      3,
+      3,
+      4,
+      4,
+      4
+    ],
+    "source_length": 17,
+    "all_spin_flavour_singlet_taylor_types": [
+      {
+        "taylor_partition": [
+          5,
+          5,
+          3,
+          3,
+          1,
+          1
+        ],
+        "branching_multiplicity": 1,
+        "highest_weight_dotted_first": [
+          5,
+          5,
+          4,
+          2,
+          2
+        ],
+        "shifted_highest_weight": [
+          9,
+          9,
+          0,
+          -2,
+          -2
+        ],
+        "cochain_dimensions_by_length": {
+          "16": 9481801,
+          "17": 2510208,
+          "18": 298787
+        },
+        "selected_by_full_taylor_ward_identity": false
+      },
+      {
+        "taylor_partition": [
+          5,
+          4,
+          3,
+          3,
+          2,
+          1
+        ],
+        "branching_multiplicity": 1,
+        "highest_weight_dotted_first": [
+          5,
+          4,
+          4,
+          3,
+          2
+        ],
+        "shifted_highest_weight": [
+          9,
+          8,
+          0,
+          -1,
+          -2
+        ],
+        "cochain_dimensions_by_length": {
+          "16": 14371360,
+          "17": 3960331,
+          "18": 484199
+        },
+        "selected_by_full_taylor_ward_identity": false
+      },
+      {
+        "taylor_partition": [
+          5,
+          3,
+          3,
+          3,
+          3,
+          1
+        ],
+        "branching_multiplicity": 1,
+        "highest_weight_dotted_first": [
+          5,
+          3,
+          4,
+          3,
+          3
+        ],
+        "shifted_highest_weight": [
+          9,
+          7,
+          0,
+          -1,
+          -1
+        ],
+        "cochain_dimensions_by_length": {
+          "16": 2992684,
+          "17": 852200,
+          "18": 108034
+        },
+        "selected_by_full_taylor_ward_identity": false
+      },
+      {
+        "taylor_partition": [
+          6,
+          5,
+          3,
+          3,
+          1
+        ],
+        "branching_multiplicity": 1,
+        "highest_weight_dotted_first": [
+          6,
+          5,
+          3,
+          2,
+          2
+        ],
+        "shifted_highest_weight": [
+          10,
+          9,
+          -1,
+          -2,
+          -2
+        ],
+        "cochain_dimensions_by_length": {
+          "16": 13626700,
+          "17": 3363926,
+          "18": 372597
+        },
+        "selected_by_full_taylor_ward_identity": false
+      },
+      {
+        "taylor_partition": [
+          4,
+          4,
+          3,
+          3,
+          2,
+          2
+        ],
+        "branching_multiplicity": 1,
+        "highest_weight_dotted_first": [
+          4,
+          4,
+          4,
+          4,
+          2
+        ],
+        "shifted_highest_weight": [
+          8,
+          8,
+          0,
+          0,
+          -2
+        ],
+        "cochain_dimensions_by_length": {
+          "16": 3299071,
+          "17": 969917,
+          "18": 127363
+        },
+        "selected_by_full_taylor_ward_identity": false
+      },
+      {
+        "taylor_partition": [
+          4,
+          3,
+          3,
+          3,
+          3,
+          2
+        ],
+        "branching_multiplicity": 1,
+        "highest_weight_dotted_first": [
+          4,
+          3,
+          4,
+          4,
+          3
+        ],
+        "shifted_highest_weight": [
+          8,
+          7,
+          0,
+          0,
+          -1
+        ],
+        "cochain_dimensions_by_length": {
+          "16": 1154738,
+          "17": 349252,
+          "18": 46491
+        },
+        "selected_by_full_taylor_ward_identity": false
+      },
+      {
+        "taylor_partition": [
+          6,
+          4,
+          3,
+          3,
+          2
+        ],
+        "branching_multiplicity": 1,
+        "highest_weight_dotted_first": [
+          6,
+          4,
+          3,
+          3,
+          2
+        ],
+        "shifted_highest_weight": [
+          10,
+          8,
+          -1,
+          -1,
+          -2
+        ],
+        "cochain_dimensions_by_length": {
+          "16": 12023234,
+          "17": 3088597,
+          "18": 354883
+        },
+        "selected_by_full_taylor_ward_identity": false
+      },
+      {
+        "taylor_partition": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "branching_multiplicity": 1,
+        "highest_weight_dotted_first": [
+          3,
+          3,
+          4,
+          4,
+          4
+        ],
+        "shifted_highest_weight": [
+          7,
+          7,
+          0,
+          0,
+          0
+        ],
+        "cochain_dimensions_by_length": {
+          "16": 88602,
+          "17": 29305,
+          "18": 4707
+        },
+        "selected_by_full_taylor_ward_identity": true
+      },
+      {
+        "taylor_partition": [
+          6,
+          3,
+          3,
+          3,
+          3
+        ],
+        "branching_multiplicity": 1,
+        "highest_weight_dotted_first": [
+          6,
+          3,
+          3,
+          3,
+          3
+        ],
+        "shifted_highest_weight": [
+          10,
+          7,
+          -1,
+          -1,
+          -1
+        ],
+        "cochain_dimensions_by_length": {
+          "16": 2069149,
+          "17": 546285,
+          "18": 64687
+        },
+        "selected_by_full_taylor_ward_identity": false
+      },
+      {
+        "taylor_partition": [
+          6,
+          6,
+          3,
+          3
+        ],
+        "branching_multiplicity": 1,
+        "highest_weight_dotted_first": [
+          6,
+          6,
+          2,
+          2,
+          2
+        ],
+        "shifted_highest_weight": [
+          10,
+          10,
+          -2,
+          -2,
+          -2
+        ],
+        "cochain_dimensions_by_length": {
+          "16": 3303827,
+          "17": 779113,
+          "18": 84329
+        },
+        "selected_by_full_taylor_ward_identity": false
+      }
+    ],
+    "full_singlet_dimensions_by_length": {
+      "16": 62411166,
+      "17": 16449134,
+      "18": 1946077
+    }
+  },
+  "progress_sha256": "71abd867f8d4696cfc42fb092b0496e78ab90ae9f753e63d3ce646f7e4946f10",
+  "resource_record": {
+    "wall_ns": 1672414022,
+    "processor_ns": 1662750851,
+    "peak_process_RSS_kib": 41612
+  },
+  "score_claim": 0
+}

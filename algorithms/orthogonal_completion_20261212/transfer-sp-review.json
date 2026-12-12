@@ -1,0 +1,88 @@
+{
+  "passed": true,
+  "purpose": "Post-trial direct Sp5 verification; no new discovery or score credit.",
+  "compile_exit_code": 0,
+  "review_exit_code": 0,
+  "review_stdout": "relation domain 0 1 2 3928 93 0 34776 d7f05c297b525b10f2c59955f0c9bc96d06454611b4b1e57034d5abf525c7e09\nrelation domain 0 2 2 7218 115 36984 7941 7932e9409d7f1ceefa8f91f7b00c742b9b3128662e0cc75596f9adec884b23cd\nrelation domain 1 1 2 1187 171 0 24194 1e378fa92363b37a5754e203bcf2887d0c27333f8d1da382ab5ecef362b6c624\nrelation domain 1 2 2 4701 526 0 18766 76f8c05de600429631fdd76396662c1b27d9da9b01610742b9a78a71347d12d8\n{'passed': True, 'signs': {'splits': 50, 'odd_substitutions': 76, 'orientation': [1, 1, -1, -1]}, 'character': True, 'domain_checks': [{'active': 3429, 'independent_highest': 93, 'complete_boundary': True}, {'active': 5964, 'independent_highest': 115, 'complete_boundary': False}, {'active': 1151, 'independent_highest': 171, 'complete_boundary': False}, {'active': 4529, 'independent_highest': 526, 'complete_boundary': False}], 'complete_incoming': [116, 199], 'pairing': -792, 'pfaffian_count': 135, 'full_terminal_rank': 14, 'second_target': [12, 4, 4, 4, 8], 'all_formal_pages': True, 'proof': 'SP.md'}\n",
+  "review_stderr": "start 01 dom 3928 highest 93 at 4683751\nexpanded 6305149\nout 0 34776 8614745\nstart 02 dom 7218 highest 115 at 9499525\nexpanded 12851056\nout 36984 7941 15317281\nstart 11 dom 1187 highest 171 at 16048827\nexpanded 16539107\nout 0 24194 17838934\nstart 12 dom 4701 highest 526 at 18408328\nexpanded 21445448\nout 0 18766 27623334\n",
+  "review_sha256": "44d1fcd5b45be9fb1af106af5c4ec33b07e8fbf206739b62da3753d13cc19d25",
+  "archived_review_sha256": "44d1fcd5b45be9fb1af106af5c4ec33b07e8fbf206739b62da3753d13cc19d25",
+  "scientific_bytes_identical": true,
+  "direct_review": {
+    "all_formal_pages": true,
+    "character": true,
+    "complete_incoming": [
+      116,
+      199
+    ],
+    "domain_checks": [
+      {
+        "active": 3429,
+        "complete_boundary": true,
+        "independent_highest": 93
+      },
+      {
+        "active": 5964,
+        "complete_boundary": false,
+        "independent_highest": 115
+      },
+      {
+        "active": 1151,
+        "complete_boundary": false,
+        "independent_highest": 171
+      },
+      {
+        "active": 4529,
+        "complete_boundary": false,
+        "independent_highest": 526
+      }
+    ],
+    "full_terminal_rank": 14,
+    "pairing": -792,
+    "passed": true,
+    "pfaffian_count": 135,
+    "proof": "SP.md",
+    "second_target": [
+      12,
+      4,
+      4,
+      4,
+      8
+    ],
+    "signs": {
+      "odd_substitutions": 76,
+      "orientation": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "splits": 50
+    }
+  },
+  "single_cpu": 0,
+  "elapsed_ns_including_compilation": 34196410224,
+  "compiler": "g++ (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\n\n",
+  "rebuilt_library_sha256": "24cdb0f9ac99c56f1eea9fbc0a67c324883a299dcbc4a9bd211c1ffb573408ef",
+  "projection_applied": false,
+  "operations": [
+    "Full signed path contractions",
+    "Complete raising-equation kernels",
+    "Independent symmetric-group characters",
+    "Integer minor determinants",
+    "Complete native residual and boundary functional substitutions"
+  ],
+  "pins": {
+    "algorithms/transfer_20261212/paths.cpp": "1fde863e4e06c7512ce39f96fd90735258b3bb54281cf87a23cb4a08604215be",
+    "algorithms/transfer_20261212/stage.py": "bdfb608de279cb9b22437f5ac2cc0fd4026ef0d25183ca50ccd381b792522a34",
+    "algorithms/transfer_20261212/sp.py": "11b3b2ef931d47cd86dbaca617d0442e154d88dec66d9c3bdf25806f39a4ec9f",
+    "algorithms/transfer_20261212/characters.py": "a109fb226b3c0a1d86d36647cc9951946b38d5633dd5bf6fe5ec5aa6a884c880",
+    "algorithms/transfer_20261212/symbolic_target.py": "3bc6b05334e639d560763c15fba72a8bd0c95ff3c9f77fbece5017018d2001e7",
+    "algorithms/transfer_20261212/validation.py": "3f1dc4e2b839ec1f3a0f5bc5edeaf785a113ccc902cfedd73d0b943a2068d3b9",
+    "algorithms/transfer_20261212/orientation.py": "ed77afdeb8d09bf68abfea4308eda3860da8a8da494dc66e84a508cebeb3e94f",
+    "algorithms/orthogonal_completion_20261212/replay_transfer_sp.py": "11ecc3e5e7b1eaecf4e5584f82602d9b24fc661adf61e3fc6aa442de43af30ff",
+    "algorithms/transfer_20261212/trials/2/artifacts/disclosure/TASK.json": "2de848cbd4829aa3d35f263e56295aece6568b7c8483da7bc481739ba7721037",
+    "algorithms/transfer_20261212/trials/2/artifacts/generation/certificate.json": "5b55a2c7bc6a1cef7e5fe48246ec97c4bf2ddd09fab4daa466c183811911e277",
+    "algorithms/transfer_20261212/trials/2/artifacts/review/review.json": "44d1fcd5b45be9fb1af106af5c4ec33b07e8fbf206739b62da3753d13cc19d25"
+  }
+}

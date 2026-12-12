@@ -1,0 +1,70 @@
+{
+  "correction": {
+    "complete_original_coefficients": 1739328032,
+    "complete_original_matrices": 378,
+    "decimal_upper_total_cpu_ns": 2877845223003,
+    "free_coefficients": 27492,
+    "historical_cross_machine_comparison": true,
+    "historical_reference_cpu_seconds": "122733.06",
+    "native_minor_mod_1000033": 926115,
+    "normalized_chart_entries": 988116718,
+    "peak_upper_bytes": 713457664,
+    "rank": 50147,
+    "raw_invocations": 340,
+    "recorded_total_cpu_ns": 2877845222911,
+    "recorded_zero_residuals": 300921,
+    "redundant_equations": 50160,
+    "reference_peak_lower_bytes": 7782006784,
+    "selected_equations": 50147,
+    "variables": 77639
+  },
+  "evidence_commit": "ee4585bc41bc4fd8e2e06567b2e6139b019ab47a",
+  "limitation": "The recorded implementations use projections. No projection-free performance ratio is measured by these archived trials or by this audit.",
+  "new_score_points_awarded": 0,
+  "new_timing_experiment": false,
+  "orthogonal": {
+    "complete_first_entries": 257,
+    "finite_third": "25920",
+    "orbit_rows": 1841,
+    "raw_third": "-17280",
+    "third_differential": "8640"
+  },
+  "panel": {
+    "archive_sha256": "3d905b785dbb891751e4c25254554e02ea453dba89cb1f13475807f62eb3c2f4",
+    "archived_successes": 33,
+    "groups": {
+      "SO11": {
+        "candidate_cpu_ns": 3659752000,
+        "candidate_memory_upper_bytes": 21266432,
+        "complete_recorded_runs": 12,
+        "cpu_slack_at_factor_100_ns": 535725923000,
+        "memory_slack_at_factor_10_bytes": 34115584,
+        "reference_cpu_ns": 901701123000,
+        "reference_memory_lower_bytes": 246779904
+      },
+      "SU3": {
+        "candidate_cpu_ns": 2088758000,
+        "candidate_memory_upper_bytes": 27570176,
+        "complete_recorded_runs": 9,
+        "cpu_slack_at_factor_100_ns": 21593309000,
+        "memory_slack_at_factor_10_bytes": 938160128,
+        "reference_cpu_ns": 230469109000,
+        "reference_memory_lower_bytes": 1213861888
+      },
+      "Sp3": {
+        "candidate_cpu_ns": 720403000,
+        "candidate_memory_upper_bytes": 18116608,
+        "complete_recorded_runs": 9,
+        "cpu_slack_at_factor_100_ns": 337100016000,
+        "memory_slack_at_factor_10_bytes": 1156763648,
+        "reference_cpu_ns": 409140316000,
+        "reference_memory_lower_bytes": 1337929728
+      }
+    },
+    "retained_earlier_candidate_runs": 3,
+    "scored_comparison_runs": 30
+  },
+  "projection_construction_executed": false,
+  "schema": "independent-historical-performance-review-v1",
+  "solver_executed": false
+}

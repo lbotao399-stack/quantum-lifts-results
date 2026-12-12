@@ -1,0 +1,19 @@
+{
+  "schema": "f4-higher-input-calculation-registration-v1",
+  "registered_before_calculation": true,
+  "base_commit": "ee4585bc41bc4fd8e2e06567b2e6139b019ab47a",
+  "purpose": "Construct all native third- and fourth-page inputs left open by the completed seventh-power second-page calculation",
+  "group": "F4",
+  "power": 7,
+  "orders": [3, 4],
+  "required_domain": "Every spin and flavour singlet Taylor type at the full native charges, with the three adjacent lengths and their branching multiplicities; preserve every correction type inherited at orders one and two",
+  "prospective_exact_checks": [
+    "Order three has charges (4,4;3,3,3), source length 16 and a single degree-two letter in each source word",
+    "Order four has charges (3,3;4,4,4), source length 17 and a single degree-two letter in each source word",
+    "The Taylor type whose shifted highest weight is (7,7;0,0,0) is (4,4,3,3,3) at order three and (3,3,3,3,3,3) at order four",
+    "Every branching multiplicity is a nonnegative integer",
+    "Independent alternating-polynomial characters must match all branching coefficients"
+  ],
+  "scope_limit": "Dimensions alone establish neither a nonzero differential nor the rank of any map. No new gate is claimed for this inventory.",
+  "score_claim": 0
+}

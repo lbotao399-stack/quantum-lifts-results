@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "baseline_main": "2f866a3dcecd739dc787a1879327c1d21d1b403e",
+  "reviewed_heads": [
+    "15da754de5c0db94a3d17b5f3c6d97e69915efb5",
+    "ee4585bc41bc4fd8e2e06567b2e6139b019ab47a"
+  ],
+  "merged_main": "3bbbc3a42ef58bb0efa63d948e3db650acd47380",
+  "unchanged_policy_keys": [
+    "rubric_version",
+    "total_points",
+    "gate_count",
+    "source_test_count",
+    "baseline_commit",
+    "baseline_score",
+    "protocols",
+    "caps"
+  ],
+  "all_gate_identity_scope_weight_dependency_fields_unchanged": true,
+  "unchanged_file_sha256": {
+    "research-roadmap/unified/source-tests.json": "de8e218b594962a11060e4aa543a55b1d908ceb48165859a01c7df93c1afcb38",
+    "research-roadmap/unified/source-mapping.json": "0ce35d5623acc754833b803f8d3053a2cda56f1cf0bc5d1ed59e6153fac3dade",
+    "research-roadmap/unified/score.py": "a20170ebdf5728bc987860e31e4c530d07f9621fe8fed83ad16ace442700c752"
+  },
+  "accepted_transitions": [
+    {
+      "gate": "F-B04",
+      "before": "open",
+      "after": "met",
+      "points": 1
+    },
+    {
+      "gate": "F-B05",
+      "before": "open",
+      "after": "met",
+      "points": 1
+    },
+    {
+      "gate": "F-B06",
+      "before": "open",
+      "after": "met",
+      "points": 3
+    },
+    {
+      "gate": "F-B07",
+      "before": "open",
+      "after": "met",
+      "points": 1
+    },
+    {
+      "gate": "L-C07",
+      "before": "open",
+      "after": "met",
+      "points": 1
+    },
+    {
+      "gate": "F-C06",
+      "before": "open",
+      "after": "met",
+      "points": 1
+    },
+    {
+      "gate": "L-F05",
+      "before": "open",
+      "after": "met",
+      "points": 1
+    },
+    {
+      "gate": "L-D04",
+      "before": "partial",
+      "after": "met",
+      "points": 1
+    }
+  ],
+  "before": 66,
+  "after": 76,
+  "accepted_prior_points": 10,
+  "audit_and_new_inventory_points": 0,
+  "met_gates": 46,
+  "gate_count": 67,
+  "all_original_scientific_tests": 90,
+  "self_test_rejected_corruptions": [
+    "changed weight",
+    "duplicate gate",
+    "unsubstantiated d4 award",
+    "lost original test",
+    "silent budget relaxation",
+    "prerequisite cycle"
+  ],
+  "self_test_score_controls": [
+    0,
+    69,
+    79,
+    89,
+    100
+  ]
+}
