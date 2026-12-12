@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "purpose": "Independent archived-polynomial and raw-source audit; no new family credit.",
+  "rodrigues_polynomials_checked": 11,
+  "quartic_power_coefficients_checked": 21,
+  "complete_detector_matrix_entries_checked": 121,
+  "all_thirty_raw_source_pairing_entries_checked": 330,
+  "exact_matrix_determinant": "22500224416093730861470562862371477573224575064242429378464751030188257731749234482413759751202412769678668136794911759896575677686181792808835744056294896600853058859700915876816437332198535162096919773184/29528844509010940981487574925704670221441976835581802000030567409723176404980896309074254179588273652447613506055095173516071405267891587038792938159273377914972036339946726002381183207035064697265625",
+  "same_family_pairs": 30,
+  "distinct_family_pairs_at_same_rank": 135,
+  "distinct_family_pairs_at_different_ranks": 270,
+  "representative": "Apply native h directly to the complete finite sum of source_coefficients[i] R_i; no intervening flavour operation.",
+  "projection_applied": false,
+  "all_higher_lifts_remain_unknown": true,
+  "shared_mathematical_inputs": [
+    "Complete symmetric determinantal syzygy theorem and the descended path functional.",
+    "Inherited explicit detector polynomial identities from CONGRUENCE.md and README.md.",
+    "Full product, descendant and old-family exclusions in EXCLUSIONS.md."
+  ],
+  "pins": {
+    "algorithms/orthogonal_completion_20261212/check_multiplicity_pairings.py": "313fa62e58786a8977bd9b66123900ed2c7b30a1dfef84fe2041a17b5b446f07",
+    "algorithms/orthogonal_multiplicity_20261212/members.json": "cf556487dfe03bdd6b62da0ac5680254068d0c6a5ec6f92602243257b7ace443",
+    "algorithms/orthogonal_multiplicity_20261212/CONGRUENCE.md": "fb5be7ec778be1ced38b6f1bdc4409c789ca64e414bca18ea5790a723030eadb",
+    "algorithms/orthogonal_multiplicity_20261212/SYZYGIES.md": "a5ed85f2b5e866b6e5134fae41f5350f7c4f63c6a59ae6accda69dd3908891fe",
+    "algorithms/orthogonal_multiplicity_20261212/EXCLUSIONS.md": "cd957b8d8d2fb539a5d89e5591984ce04c94ffbb4adda2ac37ec48c3214bdfdf",
+    "algorithms/orthogonal_multiplicity_20261212/README.md": "de98e8b6f8ac23b7d523b52e1132db80c7f0a2768074f5868525774043a6eabb"
+  }
+}

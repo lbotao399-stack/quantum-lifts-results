@@ -1,0 +1,232 @@
+{
+  "ancillary_positive_loss_prediction": "failed and retained",
+  "input_sha256": {
+    "README.md": "f65c117f8466a21bd2902039322859d3272ea7c6b5347c220c03852e3b112261",
+    "REGISTRATION.md": "604fc57e35c824242a64f4b13af2d3bd3b973fb1320a41eb5d89398850291e82",
+    "associativity.json": "977bf253d17be528ac3661395d63cbf47da545eb8f9f0b263c9a97b602ca6adf",
+    "products.json": "01a2a6fe363ad04cc6fa549eaa8109837899b13e553c5b2d0cda41a4738606be",
+    "receipt.json": "7dab99158471ac4c58b178dc0c5470a3ef3636aec26ac4f8886c284f8edfba54",
+    "review.json": "8e55993fa3b9cfb2c2476fa34ae33388b3d103c439d66f12337e450edb79026b",
+    "review.py": "3bb88dddc87da91368f4cb2ffd3686ef810636b0b411f978bf794ca8ff446cd6",
+    "sectors.json": "7860d4c6a9441107fb9fe1eb60f01a3389987d200c9934893872e8cc7261852c"
+  },
+  "native_reviewer_cpu_seconds": 0.425305,
+  "native_reviewer_elapsed_ns": 426805324,
+  "native_reviewer_exit": 0,
+  "native_reviewer_maxrss_linux_kib": 18472,
+  "native_reviewer_stdout_sha256": "8e55993fa3b9cfb2c2476fa34ae33388b3d103c439d66f12337e450edb79026b",
+  "registration_commit": "ca24e177ba511dc069f24ebbb59e200e9e6b4dca",
+  "reviewed_packet_commit": "ee4585bc41bc4fd8e2e06567b2e6139b019ab47a",
+  "reviewer_sha256": "e351b150c8ad4feef1d90c24822dadbd8a601f56db0dc8db2eb3601a00c39cf5",
+  "scientific_acceptance": "L-F05 accepted for the registered complete SU4 Schur window only",
+  "separate_exact_checks": {
+    "BC_product_coefficients": [
+      "0",
+      "1"
+    ],
+    "associativity": {
+      "all": 454,
+      "nonzero": 329
+    },
+    "determinant_integer_terms": [
+      [
+        [
+          0,
+          1,
+          5
+        ],
+        2
+      ],
+      [
+        [
+          0,
+          2,
+          4
+        ],
+        5
+      ],
+      [
+        [
+          0,
+          4,
+          2
+        ],
+        -5
+      ],
+      [
+        [
+          0,
+          5,
+          1
+        ],
+        -2
+      ],
+      [
+        [
+          1,
+          0,
+          5
+        ],
+        -2
+      ],
+      [
+        [
+          1,
+          2,
+          3
+        ],
+        4
+      ],
+      [
+        [
+          1,
+          3,
+          2
+        ],
+        -4
+      ],
+      [
+        [
+          1,
+          5,
+          0
+        ],
+        2
+      ],
+      [
+        [
+          2,
+          0,
+          4
+        ],
+        -5
+      ],
+      [
+        [
+          2,
+          1,
+          3
+        ],
+        -4
+      ],
+      [
+        [
+          2,
+          3,
+          1
+        ],
+        4
+      ],
+      [
+        [
+          2,
+          4,
+          0
+        ],
+        5
+      ],
+      [
+        [
+          3,
+          1,
+          2
+        ],
+        4
+      ],
+      [
+        [
+          3,
+          2,
+          1
+        ],
+        -4
+      ],
+      [
+        [
+          4,
+          0,
+          2
+        ],
+        5
+      ],
+      [
+        [
+          4,
+          2,
+          0
+        ],
+        -5
+      ],
+      [
+        [
+          5,
+          0,
+          1
+        ],
+        2
+      ],
+      [
+        [
+          5,
+          1,
+          0
+        ],
+        -2
+      ]
+    ],
+    "physical_two_state_determinant": "127008000",
+    "physical_two_state_gram": [
+      [
+        "30240",
+        "-12600"
+      ],
+      [
+        "-12600",
+        "9450"
+      ]
+    ],
+    "products": {
+      "all": 151,
+      "nonzero": 127
+    },
+    "survivor_dimensions": [
+      [
+        1,
+        0,
+        1,
+        1,
+        2,
+        1,
+        3
+      ],
+      [
+        0,
+        1,
+        1,
+        2,
+        2,
+        4,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "vandermonde_sign": -1
+  }
+}

@@ -1,0 +1,1469 @@
+{
+  "scope": "Read-only routing from archived characters and certified exclusions; no new cohomology calculation.",
+  "selection_rule": "Minimum sum of all finite-colour cochains in the full source, middle and target ordinary charges, both conjugation parities and every letter length.",
+  "weight_order": [
+    "n_plus",
+    "n_minus",
+    "theta_1",
+    "theta_2",
+    "theta_3"
+  ],
+  "raw_level_counts": {
+    "29": 72,
+    "30": 84
+  },
+  "raw_source_charge_orbits": 22,
+  "not_present_in_later_Taylor_arrow_inventory": [
+    [
+      1,
+      0,
+      9,
+      2,
+      2
+    ]
+  ],
+  "later_second_order_arrows": 21,
+  "Cartan_excluded_arrows": 3,
+  "remaining_rotation_arrows": 18,
+  "ordered_candidates": [
+    {
+      "source": [
+        2,
+        0,
+        8,
+        2,
+        2
+      ],
+      "first_correction_charge": [
+        3,
+        1,
+        7,
+        1,
+        1
+      ],
+      "target": [
+        4,
+        2,
+        6,
+        0,
+        0
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        188949,
+        246998,
+        28534
+      ],
+      "stable_trace_dimensions": [
+        3345492,
+        2673780,
+        192096
+      ],
+      "complete_finite_chain_size": 464481,
+      "excluded_by_Cartan_certificate": true,
+      "raw_charge_orbit_size": 6
+    },
+    {
+      "source": [
+        1,
+        0,
+        8,
+        3,
+        2
+      ],
+      "first_correction_charge": [
+        2,
+        1,
+        7,
+        2,
+        1
+      ],
+      "target": [
+        3,
+        2,
+        6,
+        1,
+        0
+      ],
+      "level": 29,
+      "finite_dimensions": [
+        104319,
+        306334,
+        94147
+      ],
+      "stable_trace_dimensions": [
+        1951629,
+        3481129,
+        661354
+      ],
+      "complete_finite_chain_size": 504800,
+      "excluded_by_Cartan_certificate": true,
+      "raw_charge_orbit_size": 12
+    },
+    {
+      "source": [
+        1,
+        1,
+        8,
+        2,
+        2
+      ],
+      "first_correction_charge": [
+        2,
+        2,
+        7,
+        1,
+        1
+      ],
+      "target": [
+        3,
+        3,
+        6,
+        0,
+        0
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        355979,
+        348608,
+        35787
+      ],
+      "stable_trace_dimensions": [
+        6408627,
+        3829590,
+        243964
+      ],
+      "complete_finite_chain_size": 740374,
+      "excluded_by_Cartan_certificate": true,
+      "raw_charge_orbit_size": 3
+    },
+    {
+      "source": [
+        1,
+        0,
+        7,
+        4,
+        2
+      ],
+      "first_correction_charge": [
+        2,
+        1,
+        6,
+        3,
+        1
+      ],
+      "target": [
+        3,
+        2,
+        5,
+        2,
+        0
+      ],
+      "level": 29,
+      "finite_dimensions": [
+        245809,
+        894075,
+        373935
+      ],
+      "stable_trace_dimensions": [
+        4484037,
+        9581670,
+        2411616
+      ],
+      "complete_finite_chain_size": 1513819,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 12
+    },
+    {
+      "source": [
+        2,
+        0,
+        7,
+        3,
+        2
+      ],
+      "first_correction_charge": [
+        3,
+        1,
+        6,
+        2,
+        1
+      ],
+      "target": [
+        4,
+        2,
+        5,
+        1,
+        0
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        629878,
+        1155589,
+        243989
+      ],
+      "stable_trace_dimensions": [
+        10712708,
+        11595000,
+        1479490
+      ],
+      "complete_finite_chain_size": 2029456,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 12
+    },
+    {
+      "source": [
+        1,
+        0,
+        7,
+        3,
+        3
+      ],
+      "first_correction_charge": [
+        2,
+        1,
+        6,
+        2,
+        2
+      ],
+      "target": [
+        3,
+        2,
+        5,
+        1,
+        1
+      ],
+      "level": 29,
+      "finite_dimensions": [
+        349336,
+        1435558,
+        803764
+      ],
+      "stable_trace_dimensions": [
+        6253438,
+        15100431,
+        5090751
+      ],
+      "complete_finite_chain_size": 2588658,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 6
+    },
+    {
+      "source": [
+        1,
+        0,
+        6,
+        5,
+        2
+      ],
+      "first_correction_charge": [
+        2,
+        1,
+        5,
+        4,
+        1
+      ],
+      "target": [
+        3,
+        2,
+        4,
+        3,
+        0
+      ],
+      "level": 29,
+      "finite_dimensions": [
+        379069,
+        1522191,
+        727576
+      ],
+      "stable_trace_dimensions": [
+        6771153,
+        15714238,
+        4462990
+      ],
+      "complete_finite_chain_size": 2628836,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 12
+    },
+    {
+      "source": [
+        1,
+        1,
+        7,
+        3,
+        2
+      ],
+      "first_correction_charge": [
+        2,
+        2,
+        6,
+        2,
+        1
+      ],
+      "target": [
+        3,
+        3,
+        5,
+        1,
+        0
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        1188321,
+        1631977,
+        305821
+      ],
+      "stable_trace_dimensions": [
+        20527495,
+        16612046,
+        1878721
+      ],
+      "complete_finite_chain_size": 3126119,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 6
+    },
+    {
+      "source": [
+        2,
+        0,
+        6,
+        4,
+        2
+      ],
+      "first_correction_charge": [
+        3,
+        1,
+        5,
+        3,
+        1
+      ],
+      "target": [
+        4,
+        2,
+        4,
+        2,
+        0
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        1290919,
+        2818057,
+        772672
+      ],
+      "stable_trace_dimensions": [
+        21145193,
+        26668828,
+        4348698
+      ],
+      "complete_finite_chain_size": 4881648,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 12
+    },
+    {
+      "source": [
+        2,
+        0,
+        5,
+        5,
+        2
+      ],
+      "first_correction_charge": [
+        3,
+        1,
+        4,
+        4,
+        1
+      ],
+      "target": [
+        4,
+        2,
+        3,
+        3,
+        0
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        1640086,
+        3779772,
+        1119496
+      ],
+      "stable_trace_dimensions": [
+        26461210,
+        34994302,
+        6132924
+      ],
+      "complete_finite_chain_size": 6539354,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 6
+    },
+    {
+      "source": [
+        1,
+        0,
+        6,
+        4,
+        3
+      ],
+      "first_correction_charge": [
+        2,
+        1,
+        5,
+        3,
+        2
+      ],
+      "target": [
+        3,
+        2,
+        4,
+        2,
+        1
+      ],
+      "level": 29,
+      "finite_dimensions": [
+        716365,
+        3496196,
+        2537189
+      ],
+      "stable_trace_dimensions": [
+        12340973,
+        34712353,
+        14945664
+      ],
+      "complete_finite_chain_size": 6749750,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 12
+    },
+    {
+      "source": [
+        1,
+        1,
+        6,
+        4,
+        2
+      ],
+      "first_correction_charge": [
+        2,
+        2,
+        5,
+        3,
+        1
+      ],
+      "target": [
+        3,
+        3,
+        4,
+        2,
+        0
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        2435927,
+        3978659,
+        967669
+      ],
+      "stable_trace_dimensions": [
+        40517673,
+        38205446,
+        5520609
+      ],
+      "complete_finite_chain_size": 7382255,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 6
+    },
+    {
+      "source": [
+        2,
+        0,
+        6,
+        3,
+        3
+      ],
+      "first_correction_charge": [
+        3,
+        1,
+        5,
+        2,
+        2
+      ],
+      "target": [
+        4,
+        2,
+        4,
+        1,
+        1
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        1835948,
+        4533084,
+        1665898
+      ],
+      "stable_trace_dimensions": [
+        29518903,
+        42078613,
+        9194284
+      ],
+      "complete_finite_chain_size": 8034930,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 6
+    },
+    {
+      "source": [
+        1,
+        0,
+        5,
+        5,
+        3
+      ],
+      "first_correction_charge": [
+        2,
+        1,
+        4,
+        4,
+        2
+      ],
+      "target": [
+        3,
+        2,
+        3,
+        3,
+        1
+      ],
+      "level": 29,
+      "finite_dimensions": [
+        909876,
+        4685095,
+        3670418
+      ],
+      "stable_trace_dimensions": [
+        15440902,
+        45534342,
+        21065900
+      ],
+      "complete_finite_chain_size": 9265389,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 6
+    },
+    {
+      "source": [
+        1,
+        1,
+        5,
+        5,
+        2
+      ],
+      "first_correction_charge": [
+        2,
+        2,
+        4,
+        4,
+        1
+      ],
+      "target": [
+        3,
+        3,
+        3,
+        3,
+        0
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        3094594,
+        5335253,
+        1401471
+      ],
+      "stable_trace_dimensions": [
+        50702115,
+        50128981,
+        7784579
+      ],
+      "complete_finite_chain_size": 9831318,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 3
+    },
+    {
+      "source": [
+        1,
+        1,
+        6,
+        3,
+        3
+      ],
+      "first_correction_charge": [
+        2,
+        2,
+        5,
+        2,
+        2
+      ],
+      "target": [
+        3,
+        3,
+        4,
+        1,
+        1
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        3463956,
+        6398659,
+        2085714
+      ],
+      "stable_trace_dimensions": [
+        56556980,
+        60272070,
+        11669526
+      ],
+      "complete_finite_chain_size": 11948329,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 3
+    },
+    {
+      "source": [
+        1,
+        0,
+        5,
+        4,
+        4
+      ],
+      "first_correction_charge": [
+        2,
+        1,
+        4,
+        3,
+        3
+      ],
+      "target": [
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      "level": 29,
+      "finite_dimensions": [
+        1211130,
+        6708152,
+        5959566
+      ],
+      "stable_trace_dimensions": [
+        20185817,
+        63846309,
+        33432057
+      ],
+      "complete_finite_chain_size": 13878848,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 6
+    },
+    {
+      "source": [
+        2,
+        0,
+        5,
+        4,
+        3
+      ],
+      "first_correction_charge": [
+        3,
+        1,
+        4,
+        3,
+        2
+      ],
+      "target": [
+        4,
+        2,
+        3,
+        2,
+        1
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        3108121,
+        8723062,
+        3930557
+      ],
+      "stable_trace_dimensions": [
+        48326427,
+        77491983,
+        20605532
+      ],
+      "complete_finite_chain_size": 15761740,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 12
+    },
+    {
+      "source": [
+        2,
+        0,
+        4,
+        4,
+        4
+      ],
+      "first_correction_charge": [
+        3,
+        1,
+        3,
+        3,
+        3
+      ],
+      "target": [
+        4,
+        2,
+        2,
+        2,
+        2
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        4142922,
+        12518544,
+        6402413
+      ],
+      "stable_trace_dimensions": [
+        63228667,
+        108769510,
+        32748828
+      ],
+      "complete_finite_chain_size": 23063879,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 2
+    },
+    {
+      "source": [
+        1,
+        1,
+        5,
+        4,
+        3
+      ],
+      "first_correction_charge": [
+        2,
+        2,
+        4,
+        3,
+        2
+      ],
+      "target": [
+        3,
+        3,
+        3,
+        2,
+        1
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        5862997,
+        12306888,
+        4917128
+      ],
+      "stable_trace_dimensions": [
+        92578941,
+        110974039,
+        26143479
+      ],
+      "complete_finite_chain_size": 23087013,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 6
+    },
+    {
+      "source": [
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "first_correction_charge": [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "target": [
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      "level": 30,
+      "finite_dimensions": [
+        7813738,
+        17656603,
+        8006091
+      ],
+      "stable_trace_dimensions": [
+        121115069,
+        155743168,
+        41541268
+      ],
+      "complete_finite_chain_size": 33476432,
+      "excluded_by_Cartan_certificate": false,
+      "raw_charge_orbit_size": 1
+    }
+  ],
+  "selected": {
+    "source": [
+      1,
+      0,
+      7,
+      4,
+      2
+    ],
+    "first_correction_charge": [
+      2,
+      1,
+      6,
+      3,
+      1
+    ],
+    "target": [
+      3,
+      2,
+      5,
+      2,
+      0
+    ],
+    "level": 29,
+    "finite_dimensions": [
+      245809,
+      894075,
+      373935
+    ],
+    "stable_trace_dimensions": [
+      4484037,
+      9581670,
+      2411616
+    ],
+    "complete_finite_chain_size": 1513819,
+    "excluded_by_Cartan_certificate": false,
+    "raw_charge_orbit_size": 12
+  },
+  "selected_full_cochains": [
+    {
+      "weight": [
+        1,
+        0,
+        7,
+        4,
+        2
+      ],
+      "lengths": [
+        {
+          "length": 0,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 1,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 2,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 3,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 4,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 5,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 6,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 7,
+          "finite": {
+            "negative": 345,
+            "positive": 369,
+            "total": 714
+          },
+          "stable": {
+            "negative": 904,
+            "positive": 972,
+            "total": 1876
+          }
+        },
+        {
+          "length": 8,
+          "finite": {
+            "negative": 3852,
+            "positive": 3803,
+            "total": 7655
+          },
+          "stable": {
+            "negative": 15864,
+            "positive": 15739,
+            "total": 31603
+          }
+        },
+        {
+          "length": 9,
+          "finite": {
+            "negative": 15419,
+            "positive": 15416,
+            "total": 30835
+          },
+          "stable": {
+            "negative": 102323,
+            "positive": 102307,
+            "total": 204630
+          }
+        },
+        {
+          "length": 10,
+          "finite": {
+            "negative": 31472,
+            "positive": 31787,
+            "total": 63259
+          },
+          "stable": {
+            "negative": 336792,
+            "positive": 341818,
+            "total": 678610
+          }
+        },
+        {
+          "length": 11,
+          "finite": {
+            "negative": 37046,
+            "positive": 36444,
+            "total": 73490
+          },
+          "stable": {
+            "negative": 639820,
+            "positive": 628022,
+            "total": 1267842
+          }
+        },
+        {
+          "length": 12,
+          "finite": {
+            "negative": 24187,
+            "positive": 25072,
+            "total": 49259
+          },
+          "stable": {
+            "negative": 663458,
+            "positive": 687836,
+            "total": 1351294
+          }
+        },
+        {
+          "length": 13,
+          "finite": {
+            "negative": 9254,
+            "positive": 8616,
+            "total": 17870
+          },
+          "stable": {
+            "negative": 395001,
+            "positive": 372648,
+            "total": 767649
+          }
+        },
+        {
+          "length": 14,
+          "finite": {
+            "negative": 1274,
+            "positive": 1453,
+            "total": 2727
+          },
+          "stable": {
+            "negative": 85775,
+            "positive": 94758,
+            "total": 180533
+          }
+        }
+      ],
+      "totals": {
+        "finite": 245809,
+        "stable": 4484037
+      },
+      "existing_exact_charge_certificate": null
+    },
+    {
+      "weight": [
+        2,
+        1,
+        6,
+        3,
+        1
+      ],
+      "lengths": [
+        {
+          "length": 0,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 1,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 2,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 3,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 4,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 5,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 6,
+          "finite": {
+            "negative": 1506,
+            "positive": 1540,
+            "total": 3046
+          },
+          "stable": {
+            "negative": 2692,
+            "positive": 2872,
+            "total": 5564
+          }
+        },
+        {
+          "length": 7,
+          "finite": {
+            "negative": 16423,
+            "positive": 16363,
+            "total": 32786
+          },
+          "stable": {
+            "negative": 43637,
+            "positive": 43466,
+            "total": 87103
+          }
+        },
+        {
+          "length": 8,
+          "finite": {
+            "negative": 63447,
+            "positive": 65232,
+            "total": 128679
+          },
+          "stable": {
+            "negative": 255439,
+            "positive": 267969,
+            "total": 523408
+          }
+        },
+        {
+          "length": 9,
+          "finite": {
+            "negative": 126844,
+            "positive": 123280,
+            "total": 250124
+          },
+          "stable": {
+            "negative": 818905,
+            "positive": 793306,
+            "total": 1612211
+          }
+        },
+        {
+          "length": 10,
+          "finite": {
+            "negative": 131267,
+            "positive": 135058,
+            "total": 266325
+          },
+          "stable": {
+            "negative": 1375401,
+            "positive": 1423537,
+            "total": 2798938
+          }
+        },
+        {
+          "length": 11,
+          "finite": {
+            "negative": 79730,
+            "positive": 78349,
+            "total": 158079
+          },
+          "stable": {
+            "negative": 1398808,
+            "positive": 1373181,
+            "total": 2771989
+          }
+        },
+        {
+          "length": 12,
+          "finite": {
+            "negative": 24419,
+            "positive": 24499,
+            "total": 48918
+          },
+          "stable": {
+            "negative": 728924,
+            "positive": 734044,
+            "total": 1462968
+          }
+        },
+        {
+          "length": 13,
+          "finite": {
+            "negative": 3031,
+            "positive": 3087,
+            "total": 6118
+          },
+          "stable": {
+            "negative": 159000,
+            "positive": 160489,
+            "total": 319489
+          }
+        }
+      ],
+      "totals": {
+        "finite": 894075,
+        "stable": 9581670
+      },
+      "existing_exact_charge_certificate": null
+    },
+    {
+      "weight": [
+        3,
+        2,
+        5,
+        2,
+        0
+      ],
+      "lengths": [
+        {
+          "length": 0,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 1,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 2,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 3,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 4,
+          "finite": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          },
+          "stable": {
+            "negative": 0,
+            "positive": 0,
+            "total": 0
+          }
+        },
+        {
+          "length": 5,
+          "finite": {
+            "negative": 724,
+            "positive": 681,
+            "total": 1405
+          },
+          "stable": {
+            "negative": 1012,
+            "positive": 948,
+            "total": 1960
+          }
+        },
+        {
+          "length": 6,
+          "finite": {
+            "negative": 7084,
+            "positive": 8012,
+            "total": 15096
+          },
+          "stable": {
+            "negative": 12716,
+            "positive": 15616,
+            "total": 28332
+          }
+        },
+        {
+          "length": 7,
+          "finite": {
+            "negative": 30244,
+            "positive": 28525,
+            "total": 58769
+          },
+          "stable": {
+            "negative": 81123,
+            "positive": 75997,
+            "total": 157120
+          }
+        },
+        {
+          "length": 8,
+          "finite": {
+            "negative": 54074,
+            "positive": 56277,
+            "total": 110351
+          },
+          "stable": {
+            "negative": 216904,
+            "positive": 231025,
+            "total": 447929
+          }
+        },
+        {
+          "length": 9,
+          "finite": {
+            "negative": 55589,
+            "positive": 55119,
+            "total": 110708
+          },
+          "stable": {
+            "negative": 362406,
+            "positive": 358362,
+            "total": 720768
+          }
+        },
+        {
+          "length": 10,
+          "finite": {
+            "negative": 30092,
+            "positive": 29708,
+            "total": 59800
+          },
+          "stable": {
+            "negative": 332753,
+            "positive": 330346,
+            "total": 663099
+          }
+        },
+        {
+          "length": 11,
+          "finite": {
+            "negative": 8002,
+            "positive": 8139,
+            "total": 16141
+          },
+          "stable": {
+            "negative": 161816,
+            "positive": 164112,
+            "total": 325928
+          }
+        },
+        {
+          "length": 12,
+          "finite": {
+            "negative": 811,
+            "positive": 854,
+            "total": 1665
+          },
+          "stable": {
+            "negative": 32927,
+            "positive": 33553,
+            "total": 66480
+          }
+        }
+      ],
+      "totals": {
+        "finite": 373935,
+        "stable": 2411616
+      },
+      "existing_exact_charge_certificate": null
+    }
+  ],
+  "negative_charge_predecessor": [
+    0,
+    -1,
+    8,
+    5,
+    3
+  ],
+  "negative_charge_successor": [
+    4,
+    3,
+    4,
+    1,
+    -1
+  ],
+  "full_chain_has_exactly_three_nonnegative_charges": true,
+  "positive_second_differential_established": false,
+  "classical_source_page_established": false,
+  "first_page_survival_established": false,
+  "solver_executed": false,
+  "projection_construction_executed": false,
+  "new_timing_experiment": false,
+  "new_score_points_awarded": 0,
+  "input_sha256": {
+    "su3-cochains.csv.gz": "d1d3f5641a155f8c17a1c3fce16036594217088689bbeafd24f009e8fa40cc37",
+    "su3-degree11-complete.json": "40e551d2b3988daa041f63c071a52fa5b79cd04205a205333020f4c2884a5733",
+    "su3-taylor-page-indices.json": "d58e51b8c79eb7bbd2b0c770581092435720ebfca906e8be6cff438a7966be6e",
+    "su3-graviton-page-bounds.json": "386c94b8fae098afdf3d27a1a19988877a6b625ce70877ce10279d28772080c3",
+    "su3-two-degree14-rotations-charges.json": "938a02ad945b0f2f58e5487540bd13065d2ea4e2def8e1cdf578b058a994356b"
+  }
+}

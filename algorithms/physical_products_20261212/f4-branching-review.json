@@ -1,0 +1,515 @@
+{
+  "dimension_scope": "Independent branching and weighted arithmetic only; F4 colour character values are inherited and not independently recomputed here",
+  "higher_bare_kernel_exclusion": "At every correction stage a j+1-letter contraction has at most j+2 flavour slots, less than 3j for every j>=2",
+  "method": "Jacobi--Trudi complete homogeneous polynomials times a flavour alternant; strictly decreasing coefficient extraction",
+  "records": [
+    {
+      "all_correction_slots": [
+        {
+          "correction_order": 0,
+          "excess_degree": 1,
+          "length": 14,
+          "native_charge_dotted_first": [
+            6,
+            6,
+            1,
+            1,
+            1
+          ],
+          "total_taylor_degree": 15
+        }
+      ],
+      "all_taylor_types": [
+        {
+          "multiplicity": 1,
+          "shape": [
+            9,
+            6
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            8,
+            6,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            7,
+            6,
+            2
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            6,
+            6,
+            3
+          ]
+        }
+      ],
+      "full_singlet_dimensions_by_length_arithmetic_check": {
+        "13": 93168,
+        "14": 23895,
+        "15": 2959
+      },
+      "input_sha256": "aaa41e46c58be3afa3c362ea59bdfddb92e82f708223e210c6ad8288c116fdcb",
+      "order": 1,
+      "two_row_schur_monomials": 28
+    },
+    {
+      "all_correction_slots": [
+        {
+          "correction_order": 0,
+          "excess_degree": 1,
+          "length": 15,
+          "native_charge_dotted_first": [
+            5,
+            5,
+            2,
+            2,
+            2
+          ],
+          "total_taylor_degree": 16
+        },
+        {
+          "correction_order": 1,
+          "excess_degree": 1,
+          "length": 14,
+          "native_charge_dotted_first": [
+            6,
+            6,
+            1,
+            1,
+            1
+          ],
+          "total_taylor_degree": 15
+        }
+      ],
+      "all_taylor_types": [
+        {
+          "multiplicity": 1,
+          "shape": [
+            8,
+            8
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            8,
+            7,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            8,
+            6,
+            2
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            8,
+            5,
+            3
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            7,
+            7,
+            1,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            7,
+            6,
+            2,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            7,
+            5,
+            3,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            6,
+            6,
+            2,
+            2
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            6,
+            5,
+            3,
+            2
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            5,
+            5,
+            3,
+            3
+          ]
+        }
+      ],
+      "full_singlet_dimensions_by_length_arithmetic_check": {
+        "14": 2558557,
+        "15": 663400,
+        "16": 79101
+      },
+      "input_sha256": "e6947c0cbb224a8fc355afb6be805d0422d16304829761cb99661f0b106da9ca",
+      "order": 2,
+      "two_row_schur_monomials": 146
+    },
+    {
+      "all_correction_slots": [
+        {
+          "correction_order": 0,
+          "excess_degree": 1,
+          "length": 16,
+          "native_charge_dotted_first": [
+            4,
+            4,
+            3,
+            3,
+            3
+          ],
+          "total_taylor_degree": 17
+        },
+        {
+          "correction_order": 1,
+          "excess_degree": 1,
+          "length": 15,
+          "native_charge_dotted_first": [
+            5,
+            5,
+            2,
+            2,
+            2
+          ],
+          "total_taylor_degree": 16
+        },
+        {
+          "correction_order": 2,
+          "excess_degree": 1,
+          "length": 14,
+          "native_charge_dotted_first": [
+            6,
+            6,
+            1,
+            1,
+            1
+          ],
+          "total_taylor_degree": 15
+        }
+      ],
+      "all_taylor_types": [
+        {
+          "multiplicity": 1,
+          "shape": [
+            7,
+            7,
+            3
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            7,
+            6,
+            3,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            7,
+            5,
+            3,
+            2
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            7,
+            4,
+            3,
+            3
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            6,
+            6,
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            6,
+            5,
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            6,
+            4,
+            3,
+            3,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            5,
+            5,
+            3,
+            2,
+            2
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            5,
+            4,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            4,
+            4,
+            3,
+            3,
+            3
+          ]
+        }
+      ],
+      "full_singlet_dimensions_by_length_arithmetic_check": {
+        "15": 21346195,
+        "16": 5584247,
+        "17": 658486
+      },
+      "input_sha256": "a82a226ca28d6d0029465695372124d144492d6564c94f2ca20d8435408c5cfb",
+      "order": 3,
+      "two_row_schur_monomials": 320
+    },
+    {
+      "all_correction_slots": [
+        {
+          "correction_order": 0,
+          "excess_degree": 1,
+          "length": 17,
+          "native_charge_dotted_first": [
+            3,
+            3,
+            4,
+            4,
+            4
+          ],
+          "total_taylor_degree": 18
+        },
+        {
+          "correction_order": 1,
+          "excess_degree": 1,
+          "length": 16,
+          "native_charge_dotted_first": [
+            4,
+            4,
+            3,
+            3,
+            3
+          ],
+          "total_taylor_degree": 17
+        },
+        {
+          "correction_order": 2,
+          "excess_degree": 1,
+          "length": 15,
+          "native_charge_dotted_first": [
+            5,
+            5,
+            2,
+            2,
+            2
+          ],
+          "total_taylor_degree": 16
+        },
+        {
+          "correction_order": 3,
+          "excess_degree": 1,
+          "length": 14,
+          "native_charge_dotted_first": [
+            6,
+            6,
+            1,
+            1,
+            1
+          ],
+          "total_taylor_degree": 15
+        }
+      ],
+      "all_taylor_types": [
+        {
+          "multiplicity": 1,
+          "shape": [
+            6,
+            6,
+            3,
+            3
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            6,
+            5,
+            3,
+            3,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            6,
+            4,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            6,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            5,
+            5,
+            3,
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            5,
+            4,
+            3,
+            3,
+            2,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            5,
+            3,
+            3,
+            3,
+            3,
+            1
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            4,
+            4,
+            3,
+            3,
+            2,
+            2
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "multiplicity": 1,
+          "shape": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      ],
+      "full_singlet_dimensions_by_length_arithmetic_check": {
+        "16": 62411166,
+        "17": 16449134,
+        "18": 1946077
+      },
+      "input_sha256": "0581471ae137f29ea980c83622362b246a417a593c8be527ac8124ea4525a171",
+      "order": 4,
+      "two_row_schur_monomials": 336
+    }
+  ],
+  "remaining_effective_orders": [
+    3,
+    4
+  ],
+  "reviewer_sha256": "b340cb0b18ea87dc744fbacf581f7267ad6ad7d559ed82abea4b4dca62db409c",
+  "score_claim": 0
+}

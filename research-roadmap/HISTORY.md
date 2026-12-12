@@ -1,5 +1,13 @@
 # Roadmap history
 
+## 2026-12-12 — Independently integrate 76 points and compute the next complete lift inputs
+
+The [independent review](unified/reviews/2026-12-12-score-integration/README.md) authenticates all eight original gains in PR15 and PR16. Both are merged: default-branch score 66 becomes **76/100**, with **46/67** gates met. This integration earns no additional research points. All original tests, weights, scopes, prerequisites, resource limits and ceilings are unchanged. Historical failed attempts and the failed ancillary physical norm-loss prediction remain recorded.
+
+The new [complete F4 third- and fourth-order inventories](../algorithms/f4_higher_inventory_20261212/README.md) give adjacent dimensions `(21346195,5584247,658486)` and `(62411166,16449134,1946077)`. Every correction domain has exactly one second jet; bare kernels of order at least two vanish termwise. The induced maps still require the full classical/first-kernel chains, both homogeneous dual directions, and both first-correction compatibility rows whose composed rank is unknown. Independent branching calculations and exact kernel rank checks pass. No new differential rank is claimed.
+
+The [SU3 routing calculation](../algorithms/performance_completion_20261212/SECOND_DIFFERENTIAL.md) identifies the smallest remaining complete charge chain in the stored inventory, with dimensions `245809+894075+373935=1513819`. All three classical quotients and the induced second map remain open. No new score is awarded for these input calculations. The [95-point continuation](unified/CONTINUE_TO_95.md) records the concrete remaining calculations and the unchanged positive-map/frontier requirements.
+
 ## 2026-12-12 — Three new primitive discoveries under one frozen solver, 76/100
 
 The [three prospective discovery trials](algorithms/transfer_20261212/README.md) earn F-B07 (+1). A single frozen solver and three unseen tasks gave two inequivalent orthogonal channels at SO(50) and SO(82) with joint determinant $-1/28$, and one Sp(5) parent at $j=32$ with pairing $-792$. The Sp(5) highest multiplicity is exactly $69-19-49=1$. All three survive the complete formal perturbative order tests under the stated page hypotheses. The overall elapsed time was 79888582649 ns. This completes the five-point advance from 71 with unchanged tests and weights.

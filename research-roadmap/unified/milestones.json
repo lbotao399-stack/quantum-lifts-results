@@ -419,7 +419,9 @@
       "scope": "Each of the three fixed performance-panel tasks.",
       "status": "met",
       "evidence": [
-        "panel_cold_comparison_20261212"
+        "panel_cold_comparison_20261212",
+        "performance_independent_review_20261212",
+        "score_integration_review_20261212"
       ],
       "receipts": [
         {
@@ -428,6 +430,13 @@
           "path": "algorithms/full_panel_evidence_20261212/results.json",
           "exit_code": 0,
           "independent_review": "The independent scientific verifiers ran within the process-tree clocks. All 240 SU3 assignments, both complete jet quotients and the SO11 chain and pairing agree. The archive replay checks stage receipts, source hashes, artifacts, medians and resident peaks. The earlier SO11 candidate and the two missing-document failures remain visible."
+        },
+        {
+          "command": "python -B algorithms/performance_completion_20261212/audit.py --output algorithms/performance_completion_20261212/review.json",
+          "commit": "2f7e6519e1ec44210b48e5326112531ac422198a",
+          "path": "algorithms/performance_completion_20261212/review.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f7e6519e1ec44210b48e5326112531ac422198a/algorithms/performance_completion_20261212/README.md"
         }
       ],
       "assessment": "All three complete tasks pass the tenfold CPU and no-memory-increase tests. Across 21 eligible references and nine selected candidate runs the reference and candidate CPU medians in ns are 409140316000 and 720403000 for Sp3, 230469109000 and 2088758000 for SU3, 901701123000 and 3659752000 for SO11. The native results remain (1607,1081,1), (825,1037,34,33,1), and 8640.",
@@ -447,7 +456,9 @@
       "scope": "The same three fixed tasks and complete outputs as B04.",
       "status": "met",
       "evidence": [
-        "panel_hundredfold_20261212"
+        "panel_hundredfold_20261212",
+        "performance_independent_review_20261212",
+        "score_integration_review_20261212"
       ],
       "receipts": [
         {
@@ -456,6 +467,13 @@
           "path": "algorithms/full_panel_evidence_20261212/results.json",
           "exit_code": 0,
           "independent_review": "The independent scientific verifiers ran within the process-tree clocks. All 240 SU3 assignments, both complete jet quotients and the SO11 chain and pairing agree. The archive replay checks stage receipts, source hashes, artifacts, medians and resident peaks. The earlier SO11 candidate and the two missing-document failures remain visible. The packed SO11 program uses four bits per letter and a two-row determinant table, retaining the full byte-identical orbit and certificate files."
+        },
+        {
+          "command": "python -B algorithms/performance_completion_20261212/audit.py --output algorithms/performance_completion_20261212/review.json",
+          "commit": "2f7e6519e1ec44210b48e5326112531ac422198a",
+          "path": "algorithms/performance_completion_20261212/review.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f7e6519e1ec44210b48e5326112531ac422198a/algorithms/performance_completion_20261212/README.md"
         }
       ],
       "assessment": "The same three comparisons meet 100 times the candidate CPU median with margins of 337100016000, 21593309000 and 535725923000 ns. The minimum observed reference individual RSS and maximum candidate kernel peak in bytes are 1337929728 and 18116608, 1213861888 and 27570176, 246779904 and 21266432. Even these conservative bounds clear factors of 73, 44 and 11.",
@@ -476,7 +494,9 @@
       "status": "met",
       "evidence": [
         "su7_degree18_interrupted_discovery_20261211",
-        "so32_native_pro_discovery_20261212"
+        "so32_native_pro_discovery_20261212",
+        "orthogonal_independent_review_20261212",
+        "score_integration_review_20261212"
       ],
       "receipts": [
         {
@@ -485,6 +505,13 @@
           "path": "algorithms/orthogonal_first_relation_20261212/trial/TRIAL.json",
           "exit_code": 0,
           "independent_review": "Source freeze 317bdec5e8ce1798203d49ba7a9aa8f36b13f310, prospective task ad72dee9d962a735f141b8f8237967e91f540848. Independent signed matching on 33 colours gives -1680836627910202702254802206720000, the same rational coefficient after assignment factors. Rechecked 108 dominant weights, 3128 transpositions, twelve native rules, every product length split and every order. Separate engines share the stated formal theorems. Earlier unitary history retained."
+        },
+        {
+          "command": "python -B algorithms/orthogonal_completion_20261212/check_first_relation.py",
+          "commit": "2f7e6519e1ec44210b48e5326112531ac422198a",
+          "path": "algorithms/orthogonal_completion_20261212/first-relation-review.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f7e6519e1ec44210b48e5326112531ac422198a/algorithms/orthogonal_completion_20261212/README.md"
         }
       ],
       "assessment": "After the preserved failed SU(7) trial, a fresh SO(32) search found a primitive reflection-even class at (27,3,3;0,0), Y=32, j=66. Its stable derivative coefficient is 8237496670576588800. All product, descendant and prior-family exclusions hold jointly. Terminal targets give zero induced ranks at orders 1, 2 and 3, with all higher and incoming orders excluded under the stated formal page hypotheses. All stages passed within 3690642272 ns and 18 charged CPU seconds.",
@@ -505,7 +532,9 @@
       "scope": "Three distinct post-baseline primitive fortuitous families, across at least two of the SU, SO, Sp or exceptional gauge series.",
       "status": "met",
       "evidence": [
-        "three_transfer_20261212"
+        "three_transfer_20261212",
+        "transfer_independent_review_20261212",
+        "score_integration_review_20261212"
       ],
       "receipts": [
         {
@@ -514,6 +543,13 @@
           "path": "algorithms/transfer_20261212/decision.json",
           "exit_code": 0,
           "independent_review": "Both orthogonal screens were rebuilt independently on 261 and 645 dominant weights, with exact quartic subtraction, joint inverse pairing and order checks. Sp(5) used independent matching recursion, integer transposed minors, conjugate characters and all sign tests. All three timed reviews passed. A separate replay regenerated the scientific bytes exactly. No code or task choice changed after disclosure."
+        },
+        {
+          "command": "python -B algorithms/orthogonal_completion_20261212/check_transfer_batch.py",
+          "commit": "2f7e6519e1ec44210b48e5326112531ac422198a",
+          "path": "algorithms/orthogonal_completion_20261212/transfer-batch-review.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f7e6519e1ec44210b48e5326112531ac422198a/algorithms/orthogonal_completion_20261212/TRANSFER_REVIEW.md"
         }
       ],
       "assessment": "The frozen SO(50), SO(82), Sp(5) batch found two distinct transverse types with unit inverse-column pairings and the Sp(5) parent (9,2,2;1,1) at length thirteen. The latter gives 1 ≤ multiplicity ≤ 69−19−49 = 1 and incoming quotient 315−116−199 = 0. Each class survives all formal orders under the inherited hypotheses. All three elapsed clocks together span 79888582649 ns, with CPU bounded by 126 seconds including copies.",
@@ -785,7 +821,9 @@
       "evidence": [
         "distributed_maps",
         "coupled_solver",
-        "su3_g2_low_memory_20261212"
+        "su3_g2_low_memory_20261212",
+        "performance_independent_review_20261212",
+        "score_integration_review_20261212"
       ],
       "next_action": "Use these exact resources as the memory control while extending whole physical levels for L-C10.",
       "id": "L-C07",
@@ -806,6 +844,13 @@
           "path": "algorithms/low_memory_correction_20261212/summary.json",
           "exit_code": 0,
           "independent_review": "The restart checks all three interruption checkpoints, all 100 stage digests, all four solution digests and the exact free coordinates. Replayed signed local Ward identities, the historical logs, exceptional-group certificates and all twelve G2 columns. First registration 053b3f735539419ed26960f7198c02655196ab21. Failed input run and retry registration d4cffaa3222442fad41d068c506bba3f8e464e32."
+        },
+        {
+          "command": "python -B algorithms/performance_completion_20261212/audit.py --output algorithms/performance_completion_20261212/review.json",
+          "commit": "2f7e6519e1ec44210b48e5326112531ac422198a",
+          "path": "algorithms/performance_completion_20261212/review.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f7e6519e1ec44210b48e5326112531ac422198a/algorithms/performance_completion_20261212/README.md"
         }
       ],
       "assessment": "At SU3 the complete peak bound is 713457664 bytes against 7782006784, with total CPU 2083.459799931 s including the failed attempt against 122733.06 s. The historical baseline is on different hardware. All 100307 rows are covered by equal rank and augmented rank 50147. G2 gives 2359296 vs 63520768 bytes and 2310144 vs 30457856 bytes with processor time reduced in both tests."
@@ -1065,7 +1110,9 @@
       "scope": "Ten post-baseline families, each with at least three inequivalent rank/charge members.",
       "status": "met",
       "evidence": [
-        "orthogonal_simultaneous_multiplicity_20261212"
+        "orthogonal_simultaneous_multiplicity_20261212",
+        "orthogonal_independent_review_20261212",
+        "score_integration_review_20261212"
       ],
       "receipts": [
         {
@@ -1074,6 +1121,13 @@
           "path": "algorithms/orthogonal_multiplicity_20261212/receipt.json",
           "exit_code": 0,
           "independent_review": "Registry ca518b856f9595e513084544b56e8ea67b3616c6. The independent polynomial Laplacian calculation reproduced all 363 rational entries of the Legendre interpolation matrices, their inverse pairings, 435 pair classifications and 66 shifts. The proof uses the symmetric determinantal resolution and the signed cofactor test for the full identity space. The odd-factor product bound on the third row is 21, below 41. Variable changes intertwine the traceless projections. No charge subdivisions, rank specializations, control or alternative representatives add a family."
+        },
+        {
+          "command": "python -B algorithms/orthogonal_completion_20261212/check_multiplicity_pairings.py",
+          "commit": "2f7e6519e1ec44210b48e5326112531ac422198a",
+          "path": "algorithms/orthogonal_completion_20261212/multiplicity-pairing-review.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f7e6519e1ec44210b48e5326112531ac422198a/algorithms/orthogonal_completion_20261212/README.md"
         }
       ],
       "assessment": "All ten families coexist at each common highest weight (N−71,41,41;0,0), Y=N+10, N=150,152,154. Their joint pairing after excluding stable classes, boundaries, descendants, all products and earlier families is the identity at each dimension. The full eleven-channel test includes one uncounted control. This certifies thirty classical members. Their lift status remains unknown in every case. Under the stated page hypotheses only orders 1, 3, 5, 7 and 9 remain possible.",
@@ -1515,7 +1569,9 @@
         "r007_all_order",
         "f1_tower",
         "mixed_orthogonal",
-        "su4_schur_products_20261212"
+        "su4_schur_products_20261212",
+        "physical_products_independent_review_20261212",
+        "score_integration_review_20261212"
       ],
       "next_action": "Extend to a sector allowing marked corrections. The present table concerns only the specified protected subring.",
       "id": "L-F05",
@@ -1535,6 +1591,13 @@
           "path": "algorithms/schur_products_20261212/receipt.json",
           "exit_code": 0,
           "independent_review": "Registered at ca24e177ba511dc069f24ebbb59e200e9e6b4dca. Independent Fierz recursion, Weyl dimensions and exact determinants reproduce 3697 Wick entries, 358 classical source columns and 1148 product/bra checks. The proof uses the complete marked contraction bound, protected scalar vacua and the Schur three-point Ward identity. This does not fix unprotected products or a generic subtraction scheme."
+        },
+        {
+          "command": "python -B algorithms/physical_products_20261212/verify.py",
+          "commit": "2f7e6519e1ec44210b48e5326112531ac422198a",
+          "path": "algorithms/physical_products_20261212/review.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f7e6519e1ec44210b48e5326112531ac422198a/algorithms/physical_products_20261212/README.md"
         }
       ],
       "assessment": "In the registered SU(4) window of 28 charges, 116 finite cochains modulo 86 boundaries give 30 survivors. All 151 ordered products and 454 triples are matched in the transported Schur frame. Three distinct pair predictions and the triple survive, with squared norms 720, 1260, 9450 and 75600. The ancillary norm-loss prediction failed and is retained. No positive lift is inferred."
@@ -1735,11 +1798,12 @@
         "su3_degree_eleven_level22",
         "su3_narrow_second_sources",
         "su3_complete_degree_eleven_and_third_order_window",
-        "su3_second_reverse_ward_and_narrow_survival"
+        "su3_second_reverse_ward_and_narrow_survival",
+        "su3_second_complete_charge_routing_20261212"
       ],
       "receipts": [],
-      "assessment": "Every three-colour second differential through physical level 28 vanishes. At levels 29 and 30 the charge and Cartan tests leave 72 and 84 ordinary degree-fourteen to degree-twelve pairs before the additional symmetry restrictions. A positive second differential remains open.",
-      "next_action": "Test an admissible higher-level or different-family channel whose target has a nonzero Cartan kernel and compute the full first-page quotient.",
+      "assessment": "Every three-colour second differential through physical level 28 vanishes. At levels 29 and 30 the charge and Cartan tests leave 72 and 84 ordinary degree-fourteen to degree-twelve pairs before the additional symmetry restrictions. A positive second differential remains open. The smallest remaining complete level29 chain in the stored arrow inventory has finite-colour cochain totals 245809,894075,373935. Its three classical quotients and second-page rank are unresolved.",
+      "next_action": "Construct full native constraints without projections for the level29 dotted-first charges (1,0,7,4,2),(2,1,6,3,1),(3,2,5,2,0), retaining all 1513819 finite-colour cochains by length, all homogeneous first corrections and complete endpoint page quotients. No positive map follows from these dimensions.",
       "id": "F-E05",
       "track": "E",
       "points": 2,
@@ -1761,11 +1825,12 @@
         "unitary_fourth_through27",
         "unitary_bmn_complete_sources",
         "unitary_complete_level20",
-        "su3_degree_ten_level21"
+        "su3_degree_ten_level21",
+        "f4_complete_higher_inventory_20261212"
       ],
       "receipts": [],
-      "assessment": "All 31 admissible SU3 fourth-order charge maps through level 30 vanish. All SU4 fourth-order maps through level 28 also vanish. The positive undeformed-N4 fourth differential remains open.",
-      "next_action": "Search beyond the two excluded unitary windows or use a different gauge family, with both endpoints and every lower correction accounted for.",
+      "assessment": "All 31 admissible SU3 fourth-order charge maps through level 30 vanish. All SU4 fourth-order maps through level 28 also vanish. The positive undeformed-N4 fourth differential remains open. The complete F4 seventh-power higher-order inventories now give source dimensions 5584247 and 16449134. Bare higher kernels vanish on every correction slot by literal slot counting, but the full induced third and fourth maps remain unknown; the gate remains open.",
+      "next_action": "Resolve the F4 third-order target survival by the full augmented row-space test (658486+2) by 5584247, then construct the complete fourth-order correction chain and certify a nonzero page map if one exists. Retain every finite relation and homogeneous correction; no score for a zero answer.",
       "id": "F-E06",
       "track": "E",
       "points": 3,
@@ -1796,9 +1861,12 @@
         "f4_sextic_scalar_casimir_75",
         "f4_three_mixed_dotted_spin_kernels",
         "f4_three_symmetric26_mixed_blocks_20261207",
-        "f4_seventh_extension_20261212"
+        "f4_seventh_extension_20261212",
+        "f4_seventh_independent_review_20261212",
+        "score_integration_review_20261212",
+        "f4_complete_higher_inventory_20261212"
       ],
-      "next_action": "Determine the incoming third and then fourth differentials. Second-page survival alone gives no all-order or physical conclusion.",
+      "next_action": "Compute the complete third-order classical/first-kernel chain on the 5584247-dimensional source, retaining both compatibility rows and both homogeneous dual directions; then, if the target survives, compute the fourth-order chain on the 16449134-dimensional source. These inputs and the second-page zero do not decide either induced map.",
       "id": "L-D04",
       "track": "E",
       "points": 1,
@@ -1816,6 +1884,13 @@
           "path": "algorithms/f4_seventh_extension_20261212/receipt.json",
           "exit_code": 0,
           "independent_review": "The integer Gram construction sums 76018121 full and 36155987 spectator row pairs. It annihilates the five integral columns exactly and gives ranks 234,149,152,3,5 at 1000003 and 1000033. Independent highest-weight checks cover 122349 scalar and 2396984 ghost words. The explicit second-page quotient and Ward signs received a separate proof review. A fresh replay split disjoint labels across two cores and reproduced the complete receipt byte for byte."
+        },
+        {
+          "command": "python -B algorithms/physical_products_20261212/f4_archive.py",
+          "commit": "2f7e6519e1ec44210b48e5326112531ac422198a",
+          "path": "algorithms/physical_products_20261212/f4-archive-review.json",
+          "exit_code": 0,
+          "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f7e6519e1ec44210b48e5326112531ac422198a/algorithms/physical_products_20261212/F4_REVIEW.md"
         }
       ],
       "assessment": "At j=42 the exact first Ward identity extends over all ten source types and all four correction types. Dimension 239, scalar restriction rank 152, differentiated-scalar rank 234 and spectator rank at least 149 give 3 ≤ dim k(ker D) ≤ 239−149−87 = 3. Every incoming d2 pairing with S^7 vanishes. The statement covers 584301 cycles before the E2 quotient and 20936 homogeneous corrections."
