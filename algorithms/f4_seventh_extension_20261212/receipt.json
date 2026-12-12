@@ -1,0 +1,97 @@
+{
+  "input_commit": "c778cd7c3ceb72ad8082d791b2aee5f0df082164",
+  "input_sha256": "2246b69a5339fbeccecbdbe9551dbe863b161ac347077cf0c24eafd91c6af26b",
+  "quotient_character_input": "../f4_complete_source_20261124/seventh_ward_complete_inventory.json",
+  "scalar_types": 53,
+  "scalar_copies": 202,
+  "active_types": 35,
+  "dimension": 239,
+  "scalar_bracket_nullity": 87,
+  "scalar_quotient_copies": {
+    "0000": 1,
+    "0002": 1,
+    "0003": 1,
+    "0004": 1,
+    "0005": 1,
+    "0006": 1,
+    "0013": 1,
+    "0020": 2,
+    "0021": 1,
+    "0022": 2,
+    "0040": 1,
+    "0110": 1,
+    "0111": 1,
+    "0112": 1,
+    "0200": 2,
+    "0201": 1,
+    "0202": 1,
+    "1010": 1,
+    "1011": 2,
+    "1012": 2,
+    "1013": 1,
+    "1021": 1,
+    "1101": 2,
+    "1102": 1,
+    "1110": 1,
+    "1111": 1,
+    "2000": 1,
+    "2001": 1,
+    "2002": 2,
+    "2003": 1,
+    "2004": 1,
+    "2011": 1,
+    "2020": 1,
+    "3001": 1,
+    "3010": 1
+  },
+  "seed_upper_bound_primes": [
+    1009,
+    1048571
+  ],
+  "seed_reconstruction_primes": [
+    1009,
+    1048571,
+    1048573,
+    1048423,
+    1048391,
+    1048549,
+    1048559,
+    1048447,
+    1048517
+  ],
+  "integer_seed_max_bits": 159,
+  "scalar_raw": {
+    "files": 574,
+    "rows": 122349,
+    "sha256": "4ac1c49c50c8498d0509f5a37599992dc60e76dcb3ac82a903b10480ed079f24"
+  },
+  "ghost_raw": {
+    "files": 539,
+    "rows": 2396984,
+    "sha256": "49ff7cc4e0aa500ee38fef2a2448c5ee45418f6175559318adf6e63e75eabb04"
+  },
+  "highest_weight_tests": [
+    "qx highest_weight_files 574 words 122349",
+    "qy highest_weight_files 539 words 2396984"
+  ],
+  "row_selection_prime": 1009,
+  "solver": [
+    "dimension 239 scalar_rank 152",
+    "full_constraints 1704 exact_rank 234 rank_k_on_kernel_at_least 3 restricted_rank_at_least 149"
+  ],
+  "independent_gram": [
+    "active_outputs 52 full_row_pairs 76018121 spectator_row_pairs 36155987",
+    "integer_gram_times_kernel 0 rational_rank_k 152",
+    "prime rank_D rank_W rank_k rank_kK rank_K",
+    "1000003 234 149 152 3 5",
+    "1000033 234 149 152 3 5"
+  ],
+  "sha256": {
+    "colour.dat": "b4d929bdeb9fd9ad61a566a9f3424a80c06e76b3a6f94e45f645905ccafeb654",
+    "extra.dat": "9420651135481c0ce99681864b263702f2371bc007102c5988a5264ed2af870b",
+    "full.txt": "4bf9d9ae227da3594feb82e27ac686a0a8cd92e40654f8c5e420f4896239dd44",
+    "exact_result.txt": "5a26a83c27cafc36d53521742611d3c5798142400c48585e5668d778ec798717",
+    "gram_result.txt": "488ddf7448c42351a7067eba99687a609546a19314fed0ba16f9e1709a023c7a",
+    "kernel.txt": "62e6a5a5cfbb1043eb9cd74be5dd54f3317fbe3657e2c7a07401012502754e72"
+  }
+}
