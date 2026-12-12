@@ -484,13 +484,13 @@ Maximum: **23 points**.
 
 ### F-B06
 
-**A Pro-budget new discovery and complete lift decision — 3 points — open**
+**A Pro-budget new discovery and complete lift decision — 3 points — met**
 
 **Scored prerequisites:** F-B03, F-C04.
 
-**Assessment:** The prospectively disclosed SU7 degree-18 trial completed its exact character screen but was interrupted after a rigorous allocation bound excluded completion by the frozen implementation within its worker memory cap. It has no explicit primitive-class or complete lift certificate; its original mathematical stage is unaccepted and final resource_compliant is false. The exact negative Euler index is supporting research only. No points.
+**Assessment:** After the preserved failed SU(7) trial, a fresh SO(32) search found a primitive reflection-even class at (27,3,3;0,0), Y=32, j=66. Its stable derivative coefficient is 8237496670576588800. All product, descendant and prior-family exclusions hold jointly. Terminal targets give zero induced ranks at orders 1, 2 and 3, with all higher and incoming orders excluded under the stated formal page hypotheses. All stages passed within 3690642272 ns and 18 charged CPU seconds.
 
-**Next calculation:** Develop a complete native discovery engine whose full certificate fits the unchanged resource bounds, freeze its source before selecting a genuinely unexposed task, and preserve every prior failed attempt. Neither the exposed SU5/SU6 proposals nor the completed SU7 screen may receive a reset clock.
+**Next calculation:** For F-B07, register a new three-family batch across two gauge series with one frozen solver before disclosure. Do not reuse this task.
 
 #### Source test F-B06
 
@@ -512,7 +512,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
 
-**Pinned evidence:** [su7_degree18_interrupted_discovery_20261211](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f65d6b751c614b18e2115fe5e93420e4847c3340/algorithms/pro_discovery_20261211/trials/2026-12-11-01/README.md).
+**Pinned evidence:** [su7_degree18_interrupted_discovery_20261211](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f65d6b751c614b18e2115fe5e93420e4847c3340/algorithms/pro_discovery_20261211/trials/2026-12-11-01/README.md); [so32_native_pro_discovery_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c491e636377248e326fafee6b13d3756ad138d12/algorithms/orthogonal_first_relation_20261212/README.md).
 
 ### F-B07
 
@@ -1485,13 +1485,13 @@ Maximum: **13 points**.
 
 ### L-F05
 
-**Quantum products predict lifts beyond undressed classes — 1 points — open**
+**Quantum products predict lifts beyond undressed classes — 1 points — met**
 
 **Scored prerequisites:** F-C02, F-D02.
 
-**Assessment:** Matched formal product machinery and specific product consequences exist; the complete physically matched product table does not.
+**Assessment:** In the registered SU(4) window of 28 charges, 116 finite cochains modulo 86 boundaries give 30 survivors. All 151 ordered products and 454 triples are matched in the transported Schur frame. Three distinct pair predictions and the triple survive, with squared norms 720, 1260, 9450 and 75600. The ancillary norm-loss prediction failed and is retained. No positive lift is inferred.
 
-**Next calculation:** Build one finite physically matched product table from fully specified generators.
+**Next calculation:** Extend to a sector allowing marked corrections. The present table concerns only the specified protected subring.
 
 #### Source test L-F05
 
@@ -1511,7 +1511,7 @@ Maximum: **13 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [r007_all_order](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-r007-all-order/ALL_ORDER_PROOF.md); [f1_tower](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-su3-f1-tower/ALL_ORDER_PROOF.md); [mixed_orthogonal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f05b289fc69fb5f65bd8286c09060156a554f23d/reviews/orthogonal-mixed-lifts/README.md).
+**Pinned evidence:** [r007_all_order](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-r007-all-order/ALL_ORDER_PROOF.md); [f1_tower](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-su3-f1-tower/ALL_ORDER_PROOF.md); [mixed_orthogonal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/f05b289fc69fb5f65bd8286c09060156a554f23d/reviews/orthogonal-mixed-lifts/README.md); [su4_schur_products_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/91ae417f3a49b0a3e72e0d7912352ccb0f619124/algorithms/schur_products_20261212/README.md).
 
 ### L-F06
 

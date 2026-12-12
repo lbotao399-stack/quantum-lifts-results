@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-12 — A registered orthogonal primitive and the protected product table, 70/100
+
+- [SO(32) certificate](https://github.com/lbotao399-stack/quantum-lifts-results/commit/c491e636377248e326fafee6b13d3756ad138d12) earns F-B06 (+3). Source 317bdec5e8ce1798203d49ba7a9aa8f36b13f310 preceded disclosure ad72dee9d962a735f141b8f8237967e91f540848. All three accepted stages used one permanent clock. The selected level-66 trace class survives all formal orders under the proof's hypotheses. Count one discovery. The interrupted SU(7) attempt remains failed.
+- [SU(4) physical products](https://github.com/lbotao399-stack/quantum-lifts-results/commit/91ae417f3a49b0a3e72e0d7912352ccb0f619124) earn L-F05 (+1). The 28-charge registration ca24e177ba511dc069f24ebbb59e200e9e6b4dca precedes computation. All four lift predictions hold. The ancillary positive norm-loss prediction is false and remains in the record.
+- 66 + 3 + 1 = 70. All 90 tests, weights, ceilings and the initial baseline are unchanged. The two new gates bring the number met to 40 of 67. No family splitting, transfer-batch or positive higher-page claim.
+
 ## 2026-12-11 — Complete SO(19) relation image and preserved SU(7) attempt; 66/100 unchanged
 
 - Publish the complete [SO(19) frame and relation evidence](https://github.com/lbotao399-stack/quantum-lifts-results/commit/bf4f4a9fd1859db03824f8299abc54bf31606386) before updating this ledger. Every one of the 59169 ordered coordinates is retained; exact scalar and joint kernels have dimensions 211 and 152. Independent reviewers check every rational raising equation and all 11816 native relation entries.

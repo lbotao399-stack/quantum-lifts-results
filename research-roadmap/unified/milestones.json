@@ -2,7 +2,7 @@
   "schema_version": 1,
   "benchmark": "lbt-unified-research",
   "rubric_version": "1.0",
-  "assessment_date": "2026-12-11",
+  "assessment_date": "2026-12-12",
   "timezone": "Asia/Shanghai",
   "owner": "lbt",
   "purpose": "lbt 试图测试利用 GPT 的刷题能力进行一些探索。 One active score for the combined research programme.",
@@ -453,13 +453,22 @@
     {
       "title": "A Pro-budget new discovery and complete lift decision",
       "scope": "One previously unknown primitive fortuitous class in undeformed N4, with SO(11) the default first target.",
-      "status": "open",
+      "status": "met",
       "evidence": [
-        "su7_degree18_interrupted_discovery_20261211"
+        "su7_degree18_interrupted_discovery_20261211",
+        "so32_native_pro_discovery_20261212"
       ],
-      "receipts": [],
-      "assessment": "The prospectively disclosed SU7 degree-18 trial completed its exact character screen but was interrupted after a rigorous allocation bound excluded completion by the frozen implementation within its worker memory cap. It has no explicit primitive-class or complete lift certificate; its original mathematical stage is unaccepted and final resource_compliant is false. The exact negative Euler index is supporting research only. No points.",
-      "next_action": "Develop a complete native discovery engine whose full certificate fits the unchanged resource bounds, freeze its source before selecting a genuinely unexposed task, and preserve every prior failed attempt. Neither the exposed SU5/SU6 proposals nor the completed SU7 screen may receive a reset clock.",
+      "receipts": [
+        {
+          "command": "python3 -B algorithms/orthogonal_first_relation_20261212/verify_archive.py",
+          "commit": "c491e636377248e326fafee6b13d3756ad138d12",
+          "path": "algorithms/orthogonal_first_relation_20261212/trial/TRIAL.json",
+          "exit_code": 0,
+          "independent_review": "Source freeze 317bdec5e8ce1798203d49ba7a9aa8f36b13f310, prospective task ad72dee9d962a735f141b8f8237967e91f540848. Independent signed matching on 33 colours gives -1680836627910202702254802206720000, the same rational coefficient after assignment factors. Rechecked 108 dominant weights, 3128 transpositions, twelve native rules, every product length split and every order. Separate engines share the stated formal theorems. Earlier unitary history retained."
+        }
+      ],
+      "assessment": "After the preserved failed SU(7) trial, a fresh SO(32) search found a primitive reflection-even class at (27,3,3;0,0), Y=32, j=66. Its stable derivative coefficient is 8237496670576588800. All product, descendant and prior-family exclusions hold jointly. Terminal targets give zero induced ranks at orders 1, 2 and 3, with all higher and incoming orders excluded under the stated formal page hypotheses. All stages passed within 3690642272 ns and 18 charged CPU seconds.",
+      "next_action": "For F-B07, register a new three-family batch across two gauge series with one frozen solver before disclosure. Do not reuse this task.",
       "id": "F-B06",
       "track": "B",
       "points": 3,
@@ -1452,13 +1461,14 @@
     {
       "title": "Quantum products predict lifts beyond undressed classes",
       "scope": "A complete finite set of nonscalar survivor generators and all their products in a frozen charge window.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "r007_all_order",
         "f1_tower",
-        "mixed_orthogonal"
+        "mixed_orthogonal",
+        "su4_schur_products_20261212"
       ],
-      "next_action": "Build one finite physically matched product table from fully specified generators.",
+      "next_action": "Extend to a sector allowing marked corrections. The present table concerns only the specified protected subring.",
       "id": "L-F05",
       "track": "D",
       "points": 1,
@@ -1469,8 +1479,16 @@
         "F-C02",
         "F-D02"
       ],
-      "receipts": [],
-      "assessment": "Matched formal product machinery and specific product consequences exist; the complete physically matched product table does not."
+      "receipts": [
+        {
+          "command": "cd algorithms/schur_products_20261212/ && python3 -B replay.py",
+          "commit": "91ae417f3a49b0a3e72e0d7912352ccb0f619124",
+          "path": "algorithms/schur_products_20261212/receipt.json",
+          "exit_code": 0,
+          "independent_review": "Registered at ca24e177ba511dc069f24ebbb59e200e9e6b4dca. Independent Fierz recursion, Weyl dimensions and exact determinants reproduce 3697 Wick entries, 358 classical source columns and 1148 product/bra checks. The proof uses the complete marked contraction bound, protected scalar vacua and the Schur three-point Ward identity. This does not fix unprotected products or a generic subtraction scheme."
+        }
+      ],
+      "assessment": "In the registered SU(4) window of 28 charges, 116 finite cochains modulo 86 boundaries give 30 survivors. All 151 ordered products and 454 triples are matched in the transported Schur frame. Three distinct pair predictions and the triple survive, with squared norms 720, 1260, 9450 and 75600. The ancillary norm-loss prediction failed and is retained. No positive lift is inferred."
     },
     {
       "title": "S-duality makes successful new operator-level predictions",
