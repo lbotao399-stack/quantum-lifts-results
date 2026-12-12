@@ -1,5 +1,17 @@
 # Roadmap history
 
+## 2026-12-12 — Ten simultaneous orthogonal multiplicities, 71/100
+
+- [Prospective registry](https://github.com/lbotao399-stack/quantum-lifts-results/commit/ca518b856f9595e513084544b56e8ea67b3616c6) and [proof, exact representatives and review](https://github.com/lbotao399-stack/quantum-lifts-results/commit/718f7e59601b4886b0b0ddd2b350e918a6ec5f8b) earn F-C06 (+1). Each of the ten irreducible tensor contractions survives in the primitive quotient at each of SO(150), SO(152) and SO(154). The common charge at fixed N is (N−71,41,41;0,0), Y=N+10.
+- Independent three-variable differentiation reproduced all 363 entries, the identity pairings and all 435 member comparisons. The additional control is uncounted. All thirty lift fields remain unknown. Under the formal hypotheses, odd terminal trace length excludes twenty orders and Cartan injectivity excludes sixteen more, leaving orders 1, 3, 5, 7 and 9.
+- 70 + 1 = **71/100**, with **41/67** gates met. The three new gates together add five points since the 66/100 assessment. All original tests, weights, prerequisites, ceilings and the baseline are unchanged.
+
+## 2026-12-12 — A registered orthogonal primitive and the protected product table, 70/100
+
+- [SO(32) certificate](https://github.com/lbotao399-stack/quantum-lifts-results/commit/c491e636377248e326fafee6b13d3756ad138d12) earns F-B06 (+3). Source 317bdec5e8ce1798203d49ba7a9aa8f36b13f310 preceded disclosure ad72dee9d962a735f141b8f8237967e91f540848. All three accepted stages used one permanent clock. The selected level-66 trace class survives all formal orders under the proof's hypotheses. Count one discovery. The interrupted SU(7) attempt remains failed.
+- [SU(4) physical products](https://github.com/lbotao399-stack/quantum-lifts-results/commit/91ae417f3a49b0a3e72e0d7912352ccb0f619124) earn L-F05 (+1). The 28-charge registration ca24e177ba511dc069f24ebbb59e200e9e6b4dca precedes computation. All four lift predictions hold. The ancillary positive norm-loss prediction is false and remains in the record.
+- 66 + 3 + 1 = 70. All 90 tests, weights, ceilings and the initial baseline are unchanged. The two new gates bring the number met to 40 of 67. No family splitting, transfer-batch or positive higher-page claim.
+
 ## 2026-12-11 — Complete SO(19) relation image and preserved SU(7) attempt; 66/100 unchanged
 
 - Publish the complete [SO(19) frame and relation evidence](https://github.com/lbotao399-stack/quantum-lifts-results/commit/bf4f4a9fd1859db03824f8299abc54bf31606386) before updating this ledger. Every one of the 59169 ordered coordinates is retained; exact scalar and joint kernels have dimensions 211 and 152. Independent reviewers check every rational raising equation and all 11816 native relation entries.
