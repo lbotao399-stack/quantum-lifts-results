@@ -417,11 +417,21 @@
     {
       "title": "Tenfold end-to-end CPU reduction",
       "scope": "Each of the three fixed performance-panel tasks.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio.",
+      "status": "met",
+      "evidence": [
+        "panel_cold_comparison_20261212"
+      ],
+      "receipts": [
+        {
+          "command": "python3 -B algorithms/full_panel_evidence_20261212/check.py",
+          "commit": "938389b789c4771dcfb18840eb51d5c751e380db",
+          "path": "algorithms/full_panel_evidence_20261212/results.json",
+          "exit_code": 0,
+          "independent_review": "The independent scientific verifiers ran within the process-tree clocks. All 240 SU3 assignments, both complete jet quotients and the SO11 chain and pairing agree. The archive replay checks stage receipts, source hashes, artifacts, medians and resident peaks. The earlier SO11 candidate and the two missing-document failures remain visible."
+        }
+      ],
+      "assessment": "All three complete tasks pass the tenfold CPU and no-memory-increase tests. Across 21 eligible references and nine selected candidate runs the reference and candidate CPU medians in ns are 409140316000 and 720403000 for Sp3, 230469109000 and 2088758000 for SU3, 901701123000 and 3659752000 for SO11. The native results remain (1607,1081,1), (825,1037,34,33,1), and 8640.",
+      "next_action": "Retain whole-process comparisons and independent scientific verification on future changes.",
       "id": "F-B04",
       "track": "B",
       "points": 1,
@@ -435,11 +445,21 @@
     {
       "title": "Hundredfold CPU and tenfold memory reduction",
       "scope": "The same three fixed tasks and complete outputs as B04.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks.",
+      "status": "met",
+      "evidence": [
+        "panel_hundredfold_20261212"
+      ],
+      "receipts": [
+        {
+          "command": "python3 -B algorithms/full_panel_evidence_20261212/check.py",
+          "commit": "938389b789c4771dcfb18840eb51d5c751e380db",
+          "path": "algorithms/full_panel_evidence_20261212/results.json",
+          "exit_code": 0,
+          "independent_review": "The independent scientific verifiers ran within the process-tree clocks. All 240 SU3 assignments, both complete jet quotients and the SO11 chain and pairing agree. The archive replay checks stage receipts, source hashes, artifacts, medians and resident peaks. The earlier SO11 candidate and the two missing-document failures remain visible. The packed SO11 program uses four bits per letter and a two-row determinant table, retaining the full byte-identical orbit and certificate files."
+        }
+      ],
+      "assessment": "The same three comparisons meet 100 times the candidate CPU median with margins of 337100016000, 21593309000 and 535725923000 ns. The minimum observed reference individual RSS and maximum candidate kernel peak in bytes are 1337929728 and 18116608, 1213861888 and 27570176, 246779904 and 21266432. Even these conservative bounds clear factors of 73, 44 and 11.",
+      "next_action": "Apply the reduced-memory algorithms to whole uncompleted levels under a separately frozen frontier comparison.",
       "id": "F-B05",
       "track": "B",
       "points": 1,
@@ -483,11 +503,21 @@
     {
       "title": "Pro-budget discovery transfers beyond one problem",
       "scope": "Three distinct post-baseline primitive fortuitous families, across at least two of the SU, SO, Sp or exceptional gauge series.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching.",
+      "status": "met",
+      "evidence": [
+        "three_transfer_20261212"
+      ],
+      "receipts": [
+        {
+          "command": "cd algorithms/transfer_20261212 && python3 -B audit_result.py && python3 -B verify_archive.py --replay",
+          "commit": "9b8414b65d42cbdb82474ddb18e6238b7afefb88",
+          "path": "algorithms/transfer_20261212/decision.json",
+          "exit_code": 0,
+          "independent_review": "Both orthogonal screens were rebuilt independently on 261 and 645 dominant weights, with exact quartic subtraction, joint inverse pairing and order checks. Sp(5) used independent matching recursion, integer transposed minors, conjugate characters and all sign tests. All three timed reviews passed. A separate replay regenerated the scientific bytes exactly. No code or task choice changed after disclosure."
+        }
+      ],
+      "assessment": "The frozen SO(50), SO(82), Sp(5) batch found two distinct transverse types with unit inverse-column pairings and the Sp(5) parent (9,2,2;1,1) at length thirteen. The latter gives 1 ≤ multiplicity ≤ 69−19−49 = 1 and incoming quotient 315−116−199 = 0. Each class survives all formal orders under the inherited hypotheses. All three elapsed clocks together span 79888582649 ns, with CPU bounded by 126 seconds including copies.",
+      "next_action": "Test whether the exact Sp(5) multiplicity and order-one incoming exclusion persist at higher ranks with a uniform proof. The selected orthogonal witnesses are not complete level counts.",
       "id": "F-B07",
       "track": "B",
       "points": 1,
@@ -751,12 +781,13 @@
     {
       "title": "Peak memory improves by a factor of at least ten",
       "scope": "The complete SU3 production correction solve, followed by one exceptional-group task.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "distributed_maps",
-        "coupled_solver"
+        "coupled_solver",
+        "su3_g2_low_memory_20261212"
       ],
-      "next_action": "Measure baseline peak memory and identify when full maps can be replaced by exact action queries.",
+      "next_action": "Use these exact resources as the memory control while extending whole physical levels for L-C10.",
       "id": "L-C07",
       "track": "B",
       "points": 1,
@@ -768,8 +799,16 @@
         "L-C03",
         "L-C05"
       ],
-      "receipts": [],
-      "assessment": "No complete production receipt establishes this reduction."
+      "receipts": [
+        {
+          "command": "After pinned preparation as in README.md, python3 -B review.py and python3 -B g2_replay.py",
+          "commit": "36c3687a4b1380a510e32a28eb8a69761909c450",
+          "path": "algorithms/low_memory_correction_20261212/summary.json",
+          "exit_code": 0,
+          "independent_review": "The restart checks all three interruption checkpoints, all 100 stage digests, all four solution digests and the exact free coordinates. Replayed signed local Ward identities, the historical logs, exceptional-group certificates and all twelve G2 columns. First registration 053b3f735539419ed26960f7198c02655196ab21. Failed input run and retry registration d4cffaa3222442fad41d068c506bba3f8e464e32."
+        }
+      ],
+      "assessment": "At SU3 the complete peak bound is 713457664 bytes against 7782006784, with total CPU 2083.459799931 s including the failed attempt against 122733.06 s. The historical baseline is on different hardware. All 100307 rows are covered by equal rank and augmented rank 50147. G2 gives 2359296 vs 63520768 bytes and 2310144 vs 30457856 bytes with processor time reduced in both tests."
     },
     {
       "title": "Group and charges alone drive a complete discovery run",
@@ -1743,7 +1782,7 @@
     {
       "title": "The F4 seventh-power second differential is decided",
       "scope": "All admissible second-page sources of the level-42 seventh-power target.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
         "f4_withdrawal",
         "discussion",
@@ -1756,9 +1795,10 @@
         "f4_sixth_cartan_power_mixed_ward",
         "f4_sextic_scalar_casimir_75",
         "f4_three_mixed_dotted_spin_kernels",
-        "f4_three_symmetric26_mixed_blocks_20261207"
+        "f4_three_symmetric26_mixed_blocks_20261207",
+        "f4_seventh_extension_20261212"
       ],
-      "next_action": "Solve the remaining mixed-ghost blocks and test the prescribed scalar-bracket functional on the intersection with the remaining marked-scalar image.",
+      "next_action": "Determine the incoming third and then fourth differentials. Second-page survival alone gives no all-order or physical conclusion.",
       "id": "L-D04",
       "track": "E",
       "points": 1,
@@ -1769,8 +1809,16 @@
         "F-A02",
         "F-A03"
       ],
-      "receipts": [],
-      "assessment": "The sextic scalar blocks have exact mixed ranks 25 of 27 and 64 of 65. Dotted spin removes one more fifth Cartan-power coefficient. At most 3397 homogeneous coefficients remain. The two marked-row bounds are 9839 and 14904. The complete inhomogeneous marked-scalar intersection and the second differential are open. An independent December 7 implementation also checks the three ranks 13,23,23 already included in this bound; it earns no extra rank subtraction or point."
+      "receipts": [
+        {
+          "command": "cd algorithms/f4_seventh_extension_20261212 && python3 -B replay.py \"$(mktemp -d)\"",
+          "commit": "b1bb6034a4afe03bf0152396d9c674d6d145ed5c",
+          "path": "algorithms/f4_seventh_extension_20261212/receipt.json",
+          "exit_code": 0,
+          "independent_review": "The integer Gram construction sums 76018121 full and 36155987 spectator row pairs. It annihilates the five integral columns exactly and gives ranks 234,149,152,3,5 at 1000003 and 1000033. Independent highest-weight checks cover 122349 scalar and 2396984 ghost words. The explicit second-page quotient and Ward signs received a separate proof review. A fresh replay split disjoint labels across two cores and reproduced the complete receipt byte for byte."
+        }
+      ],
+      "assessment": "At j=42 the exact first Ward identity extends over all ten source types and all four correction types. Dimension 239, scalar restriction rank 152, differentiated-scalar rank 234 and spectator rank at least 149 give 3 ≤ dim k(ker D) ≤ 239−149−87 = 3. Every incoming d2 pairing with S^7 vanishes. The statement covers 584301 cycles before the E2 quotient and 20936 homogeneous corrections."
     },
     {
       "title": "The three high-order orthogonal targets reach their final page",

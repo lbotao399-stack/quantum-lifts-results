@@ -1,0 +1,7 @@
+# Run from a fresh copy of this directory. Activate the Python environment first.
+export PYTHONDONTWRITEBYTECODE=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+export PYTHONPATH="$PWD/algorithms/su3_independent_prime_20261118/runtime/work/sp3-native.nosync${PYTHONPATH:+:$PYTHONPATH}"
+if [[ -z "${NUMPY_LIBS:-}" ]]; then
+    NUMPY_LIBS=$(python -B -c 'import importlib.util, pathlib; print(pathlib.Path(importlib.util.find_spec("numpy").origin).parent.parent/"numpy.libs")')
+fi
+export NUMPY_LIBS

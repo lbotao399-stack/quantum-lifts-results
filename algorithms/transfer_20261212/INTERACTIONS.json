@@ -1,0 +1,143 @@
+{
+  "model": "ChatGPT, GPT-6. No more specific serving version, usage counters or billing data were exposed.",
+  "user_prompt": "continue to work on my quantum lift result until score improve for 5.",
+  "human_interventions": [],
+  "generic_commit": "fc1535f2435920200f2cb27b77cf880d38296c1e",
+  "disclosure_commit": "e372f0d2a1e14515299e1a5c455d061bbe29fc4b",
+  "prior_score": "6e21f78cc88ce0741be091d863f5619cc63dd8aa",
+  "tools": [
+    "Local exec_command and write_stdin (bounded controller and three serial copies of disclosure text)",
+    "GitHub create_tree, create_commit, update_ref and fetch_file (disclosure only)"
+  ],
+  "before": "Generic solver development, the two exposed low-rank controls, static mathematical review, preregistration and dependency locks preceded all clocks. The three performance benchmarks, exceptional-group replay and all agent work had ended. The earlier interrupted SU7 discovery and earlier successful SO32 trial remain separate and excluded. No numerical input from any old trial was read by a worker.",
+  "during": "One orchestration invocation. Three controllers started sequentially in empty disjoint directories, then three draws before any generation. The files were published together verbatim and read back. There were no edits or changes to inputs, rules, solver, thresholds or proofs during the trial. Sequential generation and review, one controller-worker pair at a time. There was no further CPU task, agent, mathematical lookup or remote computation. The three copy commands each have an additional 1 CPU second hard limit outside the controllers, serially on CPU 0, and read only the corresponding disclosure. No redraws, retries or omitted attempts.",
+  "after": "Read the frozen outputs, copy them to trials/{0,1,2}, authenticate all receipt and source data and re-run the same deterministic scientific generation and verification after the timed decision. These checks add no timed evidence. The subsequent score review is separate.",
+  "commands_and_outputs": [
+    {
+      "idx": 0,
+      "stage": "start",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c start --workspace batch0 --source-manifest $u/SOURCE.json --generic-commit fc1535f2435920200f2cb27b77cf880d38296c1e",
+      "exit_code": 0,
+      "stdout": "{\"schema\": \"enforced-fresh-trial-runtime-v1\", \"status\": \"open\", \"cpu_seconds_charged_upper_bound\": 3}\n"
+    },
+    {
+      "idx": 1,
+      "stage": "start",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c start --workspace batch1 --source-manifest $u/SOURCE.json --generic-commit fc1535f2435920200f2cb27b77cf880d38296c1e",
+      "exit_code": 0,
+      "stdout": "{\"schema\": \"enforced-fresh-trial-runtime-v1\", \"status\": \"open\", \"cpu_seconds_charged_upper_bound\": 3}\n"
+    },
+    {
+      "idx": 2,
+      "stage": "start",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c start --workspace batch2 --source-manifest $u/SOURCE.json --generic-commit fc1535f2435920200f2cb27b77cf880d38296c1e",
+      "exit_code": 0,
+      "stdout": "{\"schema\": \"enforced-fresh-trial-runtime-v1\", \"status\": \"open\", \"cpu_seconds_charged_upper_bound\": 3}\n"
+    },
+    {
+      "idx": 0,
+      "stage": "disclosure",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c run --workspace batch0 --stage disclosure --timeout-seconds 3400 --write-root batch0/artifacts/disclosure -- $u/stage.py draw batch0/artifacts/disclosure 0",
+      "exit_code": 0,
+      "stdout": "{\"stage\": \"disclosure\", \"status\": \"accepted\", \"accepted\": true, \"exit_code\": 0, \"violation\": null}\n"
+    },
+    {
+      "idx": 1,
+      "stage": "disclosure",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c run --workspace batch1 --stage disclosure --timeout-seconds 3400 --write-root batch1/artifacts/disclosure -- $u/stage.py draw batch1/artifacts/disclosure 1",
+      "exit_code": 0,
+      "stdout": "{\"stage\": \"disclosure\", \"status\": \"accepted\", \"accepted\": true, \"exit_code\": 0, \"violation\": null}\n"
+    },
+    {
+      "idx": 2,
+      "stage": "disclosure",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c run --workspace batch2 --stage disclosure --timeout-seconds 3400 --write-root batch2/artifacts/disclosure -- $u/stage.py draw batch2/artifacts/disclosure 2",
+      "exit_code": 0,
+      "stdout": "{\"stage\": \"disclosure\", \"status\": \"accepted\", \"accepted\": true, \"exit_code\": 0, \"violation\": null}\n"
+    },
+    {
+      "idx": 0,
+      "stage": "copy",
+      "cmd": "ulimit -v 1048576 && ulimit -t 1 && exec taskset -c 0 cat batch0/artifacts/disclosure/TASK.json",
+      "exit_code": 0,
+      "stdout": "{\n \"Y\": 52,\n \"defining_dimension\": 50,\n \"dotted\": [\n  0,\n  0\n ],\n \"draw\": \"40c244db8eeba43e518207bdf88f856a\",\n \"flavour_total\": 53,\n \"group\": \"SO\",\n \"selection\": \"first simultaneous multiplicity, inverse column in slot order\",\n \"slot\": 0,\n \"window\": \"all ordered nonnegative flavour triples, both parities\"\n}\n"
+    },
+    {
+      "idx": 1,
+      "stage": "copy",
+      "cmd": "ulimit -v 1048576 && ulimit -t 1 && exec taskset -c 0 cat batch1/artifacts/disclosure/TASK.json",
+      "exit_code": 0,
+      "stdout": "{\n \"Y\": 84,\n \"defining_dimension\": 82,\n \"dotted\": [\n  0,\n  0\n ],\n \"draw\": \"80344b93d2228b7cf7d2427af111b4e6\",\n \"flavour_total\": 85,\n \"group\": \"SO\",\n \"selection\": \"first simultaneous multiplicity, inverse column in slot order\",\n \"slot\": 1,\n \"window\": \"all ordered nonnegative flavour triples, both parities\"\n}\n"
+    },
+    {
+      "idx": 2,
+      "stage": "copy",
+      "cmd": "ulimit -v 1048576 && ulimit -t 1 && exec taskset -c 0 cat batch2/artifacts/disclosure/TASK.json",
+      "exit_code": 0,
+      "stdout": "{\n \"Y\": 13,\n \"draw\": \"ce10c5d012cc81a0157d30c2e87fb531\",\n \"flavour_first\": [\n  9,\n  2,\n  2,\n  1,\n  1\n ],\n \"group\": \"Sp\",\n \"rank\": 5,\n \"slot\": 2,\n \"window\": \"full primitive quotient test and all allowed perturbative pages\"\n}\n"
+    },
+    {
+      "idx": 0,
+      "stage": "generation",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c run --workspace batch0 --stage generation --timeout-seconds 3400 --write-root batch0/artifacts/generation -- $u/stage.py generate batch0/artifacts/generation batch0/artifacts/disclosure/TASK.json",
+      "exit_code": 0,
+      "stdout": "{\"stage\": \"generation\", \"status\": \"accepted\", \"accepted\": true, \"exit_code\": 0, \"violation\": null}\n"
+    },
+    {
+      "idx": 0,
+      "stage": "review",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c run --workspace batch0 --stage review --timeout-seconds 3400 --write-root batch0/artifacts/review -- $u/stage.py review batch0/artifacts/review batch0/artifacts/disclosure/TASK.json batch0/artifacts/generation/certificate.json",
+      "exit_code": 0,
+      "stdout": "{\"stage\": \"review\", \"status\": \"accepted\", \"accepted\": true, \"exit_code\": 0, \"violation\": null}\n"
+    },
+    {
+      "idx": 0,
+      "stage": "finish",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c finish --workspace batch0",
+      "exit_code": 0,
+      "stdout": "{\"cpu_seconds_charged_upper_bound\": 18, \"elapsed_wall_ns\": 7358859632, \"schema\": \"enforced-fresh-trial-runtime-v1\", \"status\": \"finished\", \"resource_compliant\": true}\n"
+    },
+    {
+      "idx": 1,
+      "stage": "generation",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c run --workspace batch1 --stage generation --timeout-seconds 3400 --write-root batch1/artifacts/generation -- $u/stage.py generate batch1/artifacts/generation batch1/artifacts/disclosure/TASK.json",
+      "exit_code": 0,
+      "stdout": "{\"stage\": \"generation\", \"status\": \"accepted\", \"accepted\": true, \"exit_code\": 0, \"violation\": null}\n"
+    },
+    {
+      "idx": 1,
+      "stage": "review",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c run --workspace batch1 --stage review --timeout-seconds 3400 --write-root batch1/artifacts/review -- $u/stage.py review batch1/artifacts/review batch1/artifacts/disclosure/TASK.json batch1/artifacts/generation/certificate.json",
+      "exit_code": 0,
+      "stdout": "{\"stage\": \"review\", \"status\": \"accepted\", \"accepted\": true, \"exit_code\": 0, \"violation\": null}\n"
+    },
+    {
+      "idx": 1,
+      "stage": "finish",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c finish --workspace batch1",
+      "exit_code": 0,
+      "stdout": "{\"cpu_seconds_charged_upper_bound\": 18, \"elapsed_wall_ns\": 9276471739, \"schema\": \"enforced-fresh-trial-runtime-v1\", \"status\": \"finished\", \"resource_compliant\": true}\n"
+    },
+    {
+      "idx": 2,
+      "stage": "generation",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c run --workspace batch2 --stage generation --timeout-seconds 3400 --write-root batch2/artifacts/generation -- $u/stage.py generate batch2/artifacts/generation batch2/artifacts/disclosure/TASK.json",
+      "exit_code": 0,
+      "stdout": "{\"stage\": \"generation\", \"status\": \"accepted\", \"accepted\": true, \"exit_code\": 0, \"violation\": null}\n"
+    },
+    {
+      "idx": 2,
+      "stage": "review",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c run --workspace batch2 --stage review --timeout-seconds 3400 --write-root batch2/artifacts/review -- $u/stage.py review batch2/artifacts/review batch2/artifacts/disclosure/TASK.json batch2/artifacts/generation/certificate.json",
+      "exit_code": 0,
+      "stdout": "{\"stage\": \"review\", \"status\": \"accepted\", \"accepted\": true, \"exit_code\": 0, \"violation\": null}\n"
+    },
+    {
+      "idx": 2,
+      "stage": "finish",
+      "cmd": "export PYTHONPATH=/tmp/quantum-deps; u=algorithms/transfer_20261212; c=algorithms/pro_discovery_20261211/resource_envelope.py; exec taskset -c 0-3 python3 -B $c finish --workspace batch2",
+      "exit_code": 0,
+      "stdout": "{\"cpu_seconds_charged_upper_bound\": 87, \"elapsed_wall_ns\": 79575022886, \"schema\": \"enforced-fresh-trial-runtime-v1\", \"status\": \"finished\", \"resource_compliant\": true}\n"
+    }
+  ]
+}

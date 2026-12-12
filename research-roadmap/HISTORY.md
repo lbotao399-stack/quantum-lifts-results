@@ -1,5 +1,29 @@
 # Roadmap history
 
+## 2026-12-12 — Three new primitive discoveries under one frozen solver, 76/100
+
+The [three prospective discovery trials](algorithms/transfer_20261212/README.md) earn F-B07 (+1). A single frozen solver and three unseen tasks gave two inequivalent orthogonal channels at SO(50) and SO(82) with joint determinant $-1/28$, and one Sp(5) parent at $j=32$ with pairing $-792$. The Sp(5) highest multiplicity is exactly $69-19-49=1$. All three survive the complete formal perturbative order tests under the stated page hypotheses. The overall elapsed time was 79888582649 ns. This completes the five-point advance from 71 with unchanged tests and weights.
+
+46/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
+
+## 2026-12-12 — Measured three-task CPU and memory reductions, 75/100
+
+The [complete performance panel](algorithms/full_panel_evidence_20261212/README.md) earns F-B04 and F-B05 (+2). The fastest reference median CPU times in nanoseconds for Sp(3), SU(3) and SO(11) are 409140316000, 230469109000 and 901701123000. The improved medians are 720403000, 2088758000 and 3659752000. The corresponding ratios are at least 567, 110 and 246. The conservative peak memory ratios are at least 73, 44 and 11. The SO(11) source calculation still gives $-17280+25920=8640$. The proof file omission and the earlier candidate that missed the stricter memory test are both recorded.
+
+45/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
+
+## 2026-12-12 — F₄ seventh power survives the second differential, 73/100
+
+The [complete F₄ Ward extension](algorithms/f4_seventh_extension_20261212/README.md) proves that the incoming $d_2$ on $S^7$ at $j=42$ is zero. The full and restricted differentiated-scalar kernels have the same three-dimensional image on scalar brackets. The proof covers all 584301 singlet cycles before quotient and every one of the 20936 homogeneous correction directions. Orders three and four remain open. This earns L-D04 (+1). The [additional SU(3) audit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/334ec40ba806b9240245a2ce33330d4a8d799d0d) also verified all 300921 affine residuals, with no extra points.
+
+43/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
+
+## 2026-12-12 — Complete low-memory correction and exceptional replay, 72/100
+
+The [complete R-007 and G2 memory trial](https://github.com/lbotao399-stack/quantum-lifts-results/tree/36c3687a4b1380a510e32a28eb8a69761909c450/algorithms/low_memory_correction_20261212) earns L-C07 (+1). At $SU(3)$ the conservative peak is 713457664 bytes against a historical lower bound of 7782006784 bytes on a different platform. All 27492 free directions remain. After an intentional interruption the restart reproduced the published solution digests. Both G2 comparisons pass the tenfold memory and CPU requirements. The failed first attempt remains visible and charged. The score advances from 71 to 72.
+
+42/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
+
 ## 2026-12-12 — Ten simultaneous orthogonal multiplicities, 71/100
 
 - [Prospective registry](https://github.com/lbotao399-stack/quantum-lifts-results/commit/ca518b856f9595e513084544b56e8ea67b3616c6) and [proof, exact representatives and review](https://github.com/lbotao399-stack/quantum-lifts-results/commit/718f7e59601b4886b0b0ddd2b350e918a6ec5f8b) earn F-C06 (+1). Each of the ten irreducible tensor contractions survives in the primitive quotient at each of SO(150), SO(152) and SO(154). The common charge at fixed N is (N−71,41,41;0,0), Y=N+10.

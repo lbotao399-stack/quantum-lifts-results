@@ -1,0 +1,74 @@
+{
+  "accepted": true,
+  "aggregate_RSS_peak_upper_bound_bytes": 384012288,
+  "aggregate_disk_high_water_bytes": 97469,
+  "aggregate_observed_CPU_high_water_seconds": 36.878534,
+  "command": [
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/stage.py",
+    "review",
+    "batch2/artifacts/review",
+    "batch2/artifacts/disclosure/TASK.json",
+    "batch2/artifacts/generation/certificate.json"
+  ],
+  "controller": {
+    "charged_cpu_seconds_upper_bound": 3,
+    "final_RLIMIT_CPU_seconds": 2,
+    "observed_cpu_seconds_at_checkpoint": 0.26061999999999996
+  },
+  "controller_cpu_reservation": 60,
+  "exit_code": 0,
+  "identifier": "003-review-3d794148",
+  "maximum_observed_aggregate_RSS_bytes": 381407232,
+  "monotonic_started_ns": 9820153701317,
+  "output_sha256": {
+    "/workspace/scratch/b3c36557d2ff/batch2/artifacts/review/review.json": "44d1fcd5b45be9fb1af106af5c4ec33b07e8fbf206739b62da3753d13cc19d25"
+  },
+  "policy_blocks": [],
+  "prior_artifacts_unchanged": true,
+  "source_files_unchanged": true,
+  "source_pins": {
+    "/workspace/scratch/b3c36557d2ff/algorithms/pro_discovery_20261211/resource_envelope.py": "156385a6206cc8ec97366487a2ac9c0176777852613c40ff46fc25777f5faa2d",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/NOVELTY.md": "7c770583aa2f87831ed271e9024fa171365e9308407c49815c4be04f22a6f703",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/REGISTRATION.md": "b259eebbd71c3f93ba6b7e34a900073a2494617e755a262e30779ae32abed57c",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/SO.md": "a9cd10bfb48fccdd86afe12336240b8733303c7aaeb0a1a8293bd77aaaa2b0af",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/SP.md": "a2b527387f31f2cc2306f0d885907952ed123707379565584addd4a2d1bbe3d6",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/build.sh": "0643db7bdb07db8cfb12ab31a65be9c333f30f62eb10ad727015e37a9677e875",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/characters.py": "a109fb226b3c0a1d86d36647cc9951946b38d5633dd5bf6fe5ec5aa6a884c880",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/libpaths.so": "307273cb8d3a483c78b60fc8993cc2001701889ad8009202af49567b881fb8b3",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/manifest.py": "2a110d72a690169f24bfd9ed4d1b8c3c5a9fe4bb7ced2f15dd98e09cb1225f57",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/orientation.py": "ed77afdeb8d09bf68abfea4308eda3860da8a8da494dc66e84a508cebeb3e94f",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/paths.cpp": "1fde863e4e06c7512ce39f96fd90735258b3bb54281cf87a23cb4a08604215be",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/so.py": "375977df80a028ce82fba391a6b6cf4deb44302eec0a8b4450f32a3909332e09",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/so_review.py": "30e7977c846c0191b0365e0e801f2d449c00e706e0a1e69bcdd85d087a7e0ff7",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/sp.py": "11b3b2ef931d47cd86dbaca617d0442e154d88dec66d9c3bdf25806f39a4ec9f",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/stage.py": "bdfb608de279cb9b22437f5ac2cc0fd4026ef0d25183ca50ccd381b792522a34",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/symbolic_target.py": "3bc6b05334e639d560763c15fba72a8bd0c95ff3c9f77fbece5017018d2001e7",
+    "/workspace/scratch/b3c36557d2ff/algorithms/transfer_20261212/validation.py": "3f1dc4e2b839ec1f3a0f5bc5edeaf785a113ccc902cfedd73d0b943a2068d3b9"
+  },
+  "stage": "review",
+  "status": "accepted",
+  "total_cpu_reservation": 13661,
+  "utc_started": "2026-12-12T03:14:13.824544+00:00",
+  "violation": null,
+  "wall_ns": 37307924993,
+  "worker_RLIMIT_CPU_seconds": 13600,
+  "worker_cpu_seconds": 37.108602,
+  "worker_cpu_seconds_charged_upper_bound": 38,
+  "worker_handshake": {
+    "RLIMIT_AS": 16106127360,
+    "RLIMIT_CPU": 13600,
+    "isolation": {
+      "affinity_changes": "denied",
+      "architecture": "x86_64",
+      "enabled": true,
+      "exec": "denied",
+      "new_processes": "denied",
+      "resource_limit_changes": "denied",
+      "shared_address_space_threads": "allowed"
+    }
+  },
+  "worker_wall_seconds": 3400.0,
+  "write_roots": [
+    "/workspace/scratch/b3c36557d2ff/batch2/artifacts/review"
+  ]
+}
