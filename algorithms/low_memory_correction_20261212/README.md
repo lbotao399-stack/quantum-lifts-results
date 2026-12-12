@@ -60,3 +60,15 @@ cmp local-g2.json g2-replay.json
 ~~~
 
 The regenerated first and joint solution arrays are in `work/first_solve_compact` and `work/second_solve_compact`. For a different joint solution, provide a one-dimensional integer NPY array of 27492 residues ordered by `work/second_solve_compact/free_variables.npy`. Run `python -B query.py boundary.npy solution.npy` to produce the 77639 original coordinates in a new file and verify all selected equations.
+
+## Additional all-coordinate audit
+
+After sealing the registered solve and the G2 check, a separate verification regenerated the remaining 50160 evaluations from their native actions, including all 8595 rows of the final target. It concatenated those columns of each incident array with the independently evaluated prefix in original frame order. All **378** uneliminated matrices, comprising **1739328032** coefficients, and all **50** signed source arrays have the production SHA-256 digests. Direct multiplication of the full matrices by the particular and the two shifted solutions gives $3\cdot100307=300921$ zero residuals. This provides a direct check in every original coordinate, independent of the augmented-rank upper bound.
+
+This follow-up is separate from the registered timing table. [Its raw receipts](audit.json.gz.b64) give an upper bound of 498032640 bytes and a CPU charge of 794.38542298 seconds, including a further 120 seconds for the controller and helpers. The combined peak bound is 713457664 bytes, the larger of the two serial bounds. The combined processor charge of 2877.845222911 seconds still meets the historical cap. [Audit summary](audit-summary.json)
+
+~~~sh
+python -B audit_review.py
+bash audit.sh
+python -B audit_review.py --replay
+~~~
