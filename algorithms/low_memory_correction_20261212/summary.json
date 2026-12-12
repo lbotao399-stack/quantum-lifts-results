@@ -1,0 +1,106 @@
+{
+  "SU3": {
+    "all_evaluations": 100307,
+    "augmented_rank": 50147,
+    "chart_entries": 988116718,
+    "free": 27492,
+    "implied": 50160,
+    "native_minor": 926115,
+    "rank": 50147,
+    "selected": 50147,
+    "selected_action_entries": 643186292,
+    "selected_rhs_entries": 50147,
+    "tests": {
+      "first": {
+        "entries": 28311,
+        "free": 10308,
+        "free_variables": "2c9abe719406b019aeac08869feeeb7b85529a671752ec71dbf81396489043e6",
+        "particular": "7471532cfc2ba11e79f524435625876376d8b91290326d87567ce43bd2d2ff33",
+        "shifted_vectors": [
+          "cc640f890290530d6b54179023b51a19ff5d0801917450dc55e3a872cb54d9bb",
+          "fe0174b99a7d6a8753d5bb5911354de2a1d888eaa14c7854dd6ced4c68cd45bb"
+        ],
+        "tested_zero_residuals": 54009
+      },
+      "second": {
+        "entries": 77639,
+        "free": 27492,
+        "free_variables": "a7421e462000b93c18376fbe5eda38c69e1cfa2b8642a7e5034e1824309b0e2d",
+        "particular": "a3f3ea9e9448299610f5313c7a4271184b099850b7696989c5bf8f5ea5dd6f39",
+        "shifted_vectors": [
+          "fcc4ffde26dc02a9170be540f2766f852f8be7e10538c79d4ac9684aaad672d4",
+          "8f719aa6c72d1cbecb3381f75f3663f23ab6842846986f16f82c254addee4b13"
+        ],
+        "tested_zero_residuals": 150441
+      }
+    },
+    "variables": 77639
+  },
+  "accepted": {
+    "charged_ns": 1641697424931,
+    "initial_peak_bound": 577257472,
+    "peak_bound_bytes": 713457664,
+    "peak_phase": "source_compile",
+    "runs": 216,
+    "worker_peak_bytes": 565329920
+  },
+  "cpu_charge_including_rejected_ns": 2083459799931,
+  "exceptional": {
+    "G2": {
+      "columns": 12,
+      "comparisons": {
+        "direct": {
+          "new_max_peak_bytes": 2359296,
+          "new_median_cpu_us": 3993,
+          "passed": true,
+          "reference_median_cpu_us": 251755,
+          "reference_min_peak_bytes": 63520768
+        },
+        "python-check": {
+          "new_max_peak_bytes": 2310144,
+          "new_median_cpu_us": 4079,
+          "passed": true,
+          "reference_median_cpu_us": 74716,
+          "reference_min_peak_bytes": 30457856
+        }
+      },
+      "sha256": {
+        "answer": "9f9a9a6823ca754f550bcd347924bd4e461520059fcbbd39a04ddf618a1201c6",
+        "native": "cef383050769189dc5b331a04e54964b6e13a85d16de49672fd006fee00f870e",
+        "reference": "16196a237bb3561c0898bf51c40d71b8cc4e65fd08d04eccf2fd9a742f3210a3"
+      }
+    },
+    "sha256": {
+      "two-impurity-certificates.zip": "d84c7ae13fade6c92d6c8842f3616c9a7d4a0a4ee394c3998990f9599dd22263",
+      "two-impurity-review.json": "621401866e34f18fcbe1f5772c00df35005a613c0525866b47bb10edcc3ccdd1",
+      "two-impurity-trials.json": "4ff32ca15c680b284f5b107887b270057f996e7d55563de56594a3de129c2bfb"
+    }
+  },
+  "historical": {
+    "cpu": "122733.06",
+    "peak_invocation": "su3-additional-second-7",
+    "phases": {
+      "compilation": "6.91",
+      "dual certificates": "89.72",
+      "elimination": "5400.77",
+      "independent verification": "100.04",
+      "native maps": "114704.11",
+      "native prefix replay": "707.46",
+      "source": "643.11",
+      "source response": "1080.94"
+    },
+    "platform": "Darwin, arm64, Mac16,7, Apple M4 Pro, 25769803776 bytes installed memory",
+    "rss_lower_bytes": 7782006784,
+    "runs": 123,
+    "sha256": "32a18d2dededf602f4606822cf777854b944ea4a6b56cca60f4225769c871015"
+  },
+  "interruption": "intentional interruption after 3 verified checkpoints\n",
+  "rejected": {
+    "charged_ns": 321762375000,
+    "initial_peak_bound": 791416832,
+    "peak_bound_bytes": 822874112,
+    "peak_phase": "native_generate",
+    "runs": 3,
+    "worker_peak_bytes": 779489280
+  }
+}

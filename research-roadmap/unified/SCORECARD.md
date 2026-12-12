@@ -2,26 +2,26 @@
 
 # Current unified research score
 
-**71/100**; raw earned points **71/100**; **41/67** gates met.
+**76/100**; raw earned points **76/100**; **46/67** gates met.
 
 Rubric 1.0 · 2026-12-12 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **26**. Net official change from the fixed baseline: **+26**.
+New scientific gate points after the merger: **31**. Net official change from the fixed baseline: **+31**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
 | Area | Earned | Maximum |
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
-| B · Algorithms and Pro discovery / 算法 | 18 | 23 |
+| B · Algorithms and Pro discovery / 算法 | 22 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 14 | 17 |
 | D · Physical understanding and prediction / 物理 | 11 | 13 |
-| E · Perturbative lifts / 微扰提升 | 11 | 20 |
+| E · Perturbative lifts / 微扰提升 | 12 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **71** | **100** |
+| **Total** | **76** | **100** |
 
 ## High-score thresholds
 
@@ -43,16 +43,16 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-B01](MILESTONES.md#f-b01) | Dimension-complete production input construction | 3 / 3 | met |
 | [F-B02](MILESTONES.md#f-b02) | Lossless distributed assembly | 3 / 3 | met |
 | [F-B03](MILESTONES.md#f-b03) | One reusable complete solver | 1 / 1 | met |
-| [F-B04](MILESTONES.md#f-b04) | Tenfold end-to-end CPU reduction | 0 / 1 | open |
-| [F-B05](MILESTONES.md#f-b05) | Hundredfold CPU and tenfold memory reduction | 0 / 1 | open |
+| [F-B04](MILESTONES.md#f-b04) | Tenfold end-to-end CPU reduction | 1 / 1 | met |
+| [F-B05](MILESTONES.md#f-b05) | Hundredfold CPU and tenfold memory reduction | 1 / 1 | met |
 | [F-B06](MILESTONES.md#f-b06) | A Pro-budget new discovery and complete lift decision | 3 / 3 | met |
-| [F-B07](MILESTONES.md#f-b07) | Pro-budget discovery transfers beyond one problem | 0 / 1 | open |
+| [F-B07](MILESTONES.md#f-b07) | Pro-budget discovery transfers beyond one problem | 1 / 1 | met |
 | [F-B08](MILESTONES.md#f-b08) | A structural algorithmic improvement with a proof | 2 / 2 | met |
 | [L-C03](MILESTONES.md#l-c03) | One certificate format handles three gauge families | 1 / 1 | met |
 | [L-C04](MILESTONES.md#l-c04) | The complete F4 sixth-power source is usable natively | 1 / 1 | met |
 | [L-C05](MILESTONES.md#l-c05) | A solver avoids storing the full dense maps | 1 / 1 | met |
 | [L-C06](MILESTONES.md#l-c06) | Total processor time improves by a factor of at least ten | 1 / 1 | met |
-| [L-C07](MILESTONES.md#l-c07) | Peak memory improves by a factor of at least ten | 0 / 1 | open |
+| [L-C07](MILESTONES.md#l-c07) | Peak memory improves by a factor of at least ten | 1 / 1 | met |
 | [L-C08](MILESTONES.md#l-c08) | Group and charges alone drive a complete discovery run | 1 / 1 | met |
 | [L-C09](MILESTONES.md#l-c09) | The same engine runs across three gauge families | 1 / 1 | met |
 | [L-C10](MILESTONES.md#l-c10) | The improved framework moves the completed frontier | 0 / 1 | open |
@@ -83,7 +83,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-E04](MILESTONES.md#f-e04) | A complete negative second-differential decision | 2 / 2 | met |
 | [F-E05](MILESTONES.md#f-e05) | First positive undeformed-N4 d2 certificate in the stated complex | 0 / 2 | open |
 | [F-E06](MILESTONES.md#f-e06) | First positive undeformed-N4 d4 certificate in the stated complex | 0 / 3 | open |
-| [L-D04](MILESTONES.md#l-d04) | The F4 seventh-power second differential is decided | 0 / 1 | partial |
+| [L-D04](MILESTONES.md#l-d04) | The F4 seventh-power second differential is decided | 1 / 1 | met |
 | [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 0 / 1 | partial |
 | [L-D06](MILESTONES.md#l-d06) | The higher-page engine has no hard-coded order ceiling | 1 / 1 | met |
 | [L-D09](MILESTONES.md#l-d09) | The first incoming order is predicted uniformly for orthogonal powers | 0 / 1 | open |
@@ -107,13 +107,9 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
-| F-B04 | None | Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio. |
 | F-E05 | None | Test an admissible higher-level or different-family channel whose target has a nonzero Cartan kernel and compute the full first-page quotient. |
 | F-E06 | None | Search beyond the two excluded unitary windows or use a different gauge family, with both endpoints and every lower correction accounted for. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
-| F-B05 | F-B04 | Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks. |
-| F-B07 | None | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
-| L-D04 | None | Solve the remaining mixed-ghost blocks and test the prescribed scalar-bracket functional on the intersection with the remaining marked-scalar image. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).

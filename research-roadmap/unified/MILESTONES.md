@@ -427,13 +427,13 @@ Maximum: **23 points**.
 
 ### F-B04
 
-**Tenfold end-to-end CPU reduction — 1 points — open**
+**Tenfold end-to-end CPU reduction — 1 points — met**
 
 **Scored prerequisites:** F-B03.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** All three complete tasks pass the tenfold CPU and no-memory-increase tests. Across 21 eligible references and nine selected candidate runs the reference and candidate CPU medians in ns are 409140316000 and 720403000 for Sp3, 230469109000 and 2088758000 for SU3, 901701123000 and 3659752000 for SO11. The native results remain (1607,1081,1), (825,1037,34,33,1), and 8640.
 
-**Next calculation:** Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio.
+**Next calculation:** Retain whole-process comparisons and independent scientific verification on future changes.
 
 #### Source test F-B04
 
@@ -454,15 +454,17 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
 
+**Pinned evidence:** [panel_cold_comparison_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/938389b789c4771dcfb18840eb51d5c751e380db/algorithms/full_panel_evidence_20261212/README.md).
+
 ### F-B05
 
-**Hundredfold CPU and tenfold memory reduction — 1 points — open**
+**Hundredfold CPU and tenfold memory reduction — 1 points — met**
 
 **Scored prerequisites:** F-B04.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** The same three comparisons meet 100 times the candidate CPU median with margins of 337100016000, 21593309000 and 535725923000 ns. The minimum observed reference individual RSS and maximum candidate kernel peak in bytes are 1337929728 and 18116608, 1213861888 and 27570176, 246779904 and 21266432. Even these conservative bounds clear factors of 73, 44 and 11.
 
-**Next calculation:** Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks.
+**Next calculation:** Apply the reduced-memory algorithms to whole uncompleted levels under a separately frozen frontier comparison.
 
 #### Source test F-B05
 
@@ -481,6 +483,8 @@ Maximum: **23 points**.
 **Original protocols:** performance.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [panel_hundredfold_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/938389b789c4771dcfb18840eb51d5c751e380db/algorithms/full_panel_evidence_20261212/README.md).
 
 ### F-B06
 
@@ -516,13 +520,13 @@ Maximum: **23 points**.
 
 ### F-B07
 
-**Pro-budget discovery transfers beyond one problem — 1 points — open**
+**Pro-budget discovery transfers beyond one problem — 1 points — met**
 
 **Scored prerequisites:** F-B06.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** The frozen SO(50), SO(82), Sp(5) batch found two distinct transverse types with unit inverse-column pairings and the Sp(5) parent (9,2,2;1,1) at length thirteen. The latter gives 1 ≤ multiplicity ≤ 69−19−49 = 1 and incoming quotient 315−116−199 = 0. Each class survives all formal orders under the inherited hypotheses. All three elapsed clocks together span 79888582649 ns, with CPU bounded by 126 seconds including copies.
 
-**Next calculation:** Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching.
+**Next calculation:** Test whether the exact Sp(5) multiplicity and order-one incoming exclusion persist at higher ranks with a uniform proof. The selected orthogonal witnesses are not complete level counts.
 
 #### Source test F-B07
 
@@ -542,6 +546,8 @@ Maximum: **23 points**.
 **Original protocols:** pro, novelty, certificates.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [three_transfer_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/9b8414b65d42cbdb82474ddb18e6238b7afefb88/algorithms/transfer_20261212/README.md).
 
 ### F-B08
 
@@ -696,13 +702,13 @@ Maximum: **23 points**.
 
 ### L-C07
 
-**Peak memory improves by a factor of at least ten — 1 points — open**
+**Peak memory improves by a factor of at least ten — 1 points — met**
 
 **Scored prerequisites:** F-A04, L-C03, L-C05.
 
-**Assessment:** No complete production receipt establishes this reduction.
+**Assessment:** At SU3 the complete peak bound is 713457664 bytes against 7782006784, with total CPU 2083.459799931 s including the failed attempt against 122733.06 s. The historical baseline is on different hardware. All 100307 rows are covered by equal rank and augmented rank 50147. G2 gives 2359296 vs 63520768 bytes and 2310144 vs 30457856 bytes with processor time reduced in both tests.
 
-**Next calculation:** Measure baseline peak memory and identify when full maps can be replaced by exact action queries.
+**Next calculation:** Use these exact resources as the memory control while extending whole physical levels for L-C10.
 
 #### Source test L-C07
 
@@ -722,7 +728,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md).
+**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [su3_g2_low_memory_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/36c3687a4b1380a510e32a28eb8a69761909c450/algorithms/low_memory_correction_20261212/README.md).
 
 ### L-C08
 
@@ -1888,13 +1894,13 @@ Maximum: **20 points**.
 
 ### L-D04
 
-**The F4 seventh-power second differential is decided — 1 points — partial**
+**The F4 seventh-power second differential is decided — 1 points — met**
 
 **Scored prerequisites:** F-A02, F-A03.
 
-**Assessment:** The sextic scalar blocks have exact mixed ranks 25 of 27 and 64 of 65. Dotted spin removes one more fifth Cartan-power coefficient. At most 3397 homogeneous coefficients remain. The two marked-row bounds are 9839 and 14904. The complete inhomogeneous marked-scalar intersection and the second differential are open. An independent December 7 implementation also checks the three ranks 13,23,23 already included in this bound; it earns no extra rank subtraction or point.
+**Assessment:** At j=42 the exact first Ward identity extends over all ten source types and all four correction types. Dimension 239, scalar restriction rank 152, differentiated-scalar rank 234 and spectator rank at least 149 give 3 ≤ dim k(ker D) ≤ 239−149−87 = 3. Every incoming d2 pairing with S^7 vanishes. The statement covers 584301 cycles before the E2 quotient and 20936 homogeneous corrections.
 
-**Next calculation:** Solve the remaining mixed-ghost blocks and test the prescribed scalar-bracket functional on the intersection with the remaining marked-scalar image.
+**Next calculation:** Determine the incoming third and then fourth differentials. Second-page survival alone gives no all-order or physical conclusion.
 
 #### Source test L-D04
 
@@ -1914,7 +1920,7 @@ Maximum: **20 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_seventh_scalar_equations_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/680cbbf09db7226ffdf9291e4ae92a2036ff98e3/algorithms/f4_complete_source_20261124/D04_STATUS.md); [f4_seventh_cubic_quartic_ward](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7632bc393ff58e9719839158bca10cafe31d7a79/algorithms/f4_complete_source_20261124/D04_STATUS.md#symmetric-powers-of-the-26-dimensional-colour-representation); [f4_seventh_marked_scalar_singlet](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6c111e6d2b0f512a8f50d09c4a03953c5122bed0/algorithms/f4_complete_source_20261124/D04_STATUS.md#a-differentiated-scalar-constraint-on-the-singlet); [f4_marked_adjoint_second_pairing](https://github.com/lbotao399-stack/quantum-lifts-results/blob/52a3cf5abfe0decd9d88fd12784b05582e18f82a/algorithms/f4_complete_source_20261124/D04_STATUS.md#the-adjoint-marked-scalar-sector-has-zero-second-pairing); [f4_fifth_ward_and_marked_total_derivatives](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5134a13bc4bd0697d3eabcd3c3162f497a763b27/algorithms/f4_complete_source_20261124/D04_STATUS.md#the-fifth-cartan-power-in-the-mixed-ghost-equation); [f4_seventh_nested_scalar_derivatives](https://github.com/lbotao399-stack/quantum-lifts-results/blob/dd6db25d31f6470823320d5b665512a1878ba0d5/algorithms/f4_complete_source_20261124/D04_STATUS.md#ten-further-marked-derivative-types); [f4_sixth_cartan_power_mixed_ward](https://github.com/lbotao399-stack/quantum-lifts-results/blob/80fc50fd040f0fc062256c13ecc3039305b3f1d3/algorithms/f4_complete_source_20261124/D04_STATUS.md#sixth-cartan-power-in-the-mixed-ward-equation); [f4_sextic_scalar_casimir_75](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b8607dc153c0b323edf8b05303941cbc4cda903e/algorithms/f4_complete_source_20261124/D04_STATUS.md#the-sextic-scalar-at-casimir-75); [f4_three_mixed_dotted_spin_kernels](https://github.com/lbotao399-stack/quantum-lifts-results/blob/bf7f357fbe32a6b7abec13afc0dea696bed933c0/algorithms/f4_complete_source_20261124/D04_STATUS.md#dotted-spin-projection-of-three-mixed-kernels); [f4_three_symmetric26_mixed_blocks_20261207](https://github.com/lbotao399-stack/quantum-lifts-results/blob/61e2c383877e38b5710f2d60a2ca48596e8257de/algorithms/f4_mixed_symmetric_20261207/README.md).
+**Pinned evidence:** [f4_withdrawal](https://github.com/lbotao399-stack/quantum-lifts-results/blob/53462d3102e77eea433207ab1d0fd7e09a8303f6/algorithms/dual_singlets_20261118/f4/j36_source/eight_albert_review/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [f4_seventh_scalar_equations_20261205](https://github.com/lbotao399-stack/quantum-lifts-results/blob/680cbbf09db7226ffdf9291e4ae92a2036ff98e3/algorithms/f4_complete_source_20261124/D04_STATUS.md); [f4_seventh_cubic_quartic_ward](https://github.com/lbotao399-stack/quantum-lifts-results/blob/7632bc393ff58e9719839158bca10cafe31d7a79/algorithms/f4_complete_source_20261124/D04_STATUS.md#symmetric-powers-of-the-26-dimensional-colour-representation); [f4_seventh_marked_scalar_singlet](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6c111e6d2b0f512a8f50d09c4a03953c5122bed0/algorithms/f4_complete_source_20261124/D04_STATUS.md#a-differentiated-scalar-constraint-on-the-singlet); [f4_marked_adjoint_second_pairing](https://github.com/lbotao399-stack/quantum-lifts-results/blob/52a3cf5abfe0decd9d88fd12784b05582e18f82a/algorithms/f4_complete_source_20261124/D04_STATUS.md#the-adjoint-marked-scalar-sector-has-zero-second-pairing); [f4_fifth_ward_and_marked_total_derivatives](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5134a13bc4bd0697d3eabcd3c3162f497a763b27/algorithms/f4_complete_source_20261124/D04_STATUS.md#the-fifth-cartan-power-in-the-mixed-ghost-equation); [f4_seventh_nested_scalar_derivatives](https://github.com/lbotao399-stack/quantum-lifts-results/blob/dd6db25d31f6470823320d5b665512a1878ba0d5/algorithms/f4_complete_source_20261124/D04_STATUS.md#ten-further-marked-derivative-types); [f4_sixth_cartan_power_mixed_ward](https://github.com/lbotao399-stack/quantum-lifts-results/blob/80fc50fd040f0fc062256c13ecc3039305b3f1d3/algorithms/f4_complete_source_20261124/D04_STATUS.md#sixth-cartan-power-in-the-mixed-ward-equation); [f4_sextic_scalar_casimir_75](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b8607dc153c0b323edf8b05303941cbc4cda903e/algorithms/f4_complete_source_20261124/D04_STATUS.md#the-sextic-scalar-at-casimir-75); [f4_three_mixed_dotted_spin_kernels](https://github.com/lbotao399-stack/quantum-lifts-results/blob/bf7f357fbe32a6b7abec13afc0dea696bed933c0/algorithms/f4_complete_source_20261124/D04_STATUS.md#dotted-spin-projection-of-three-mixed-kernels); [f4_three_symmetric26_mixed_blocks_20261207](https://github.com/lbotao399-stack/quantum-lifts-results/blob/61e2c383877e38b5710f2d60a2ca48596e8257de/algorithms/f4_mixed_symmetric_20261207/README.md); [f4_seventh_extension_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b1bb6034a4afe03bf0152396d9c674d6d145ed5c/algorithms/f4_seventh_extension_20261212/README.md).
 
 ### L-D05
 
