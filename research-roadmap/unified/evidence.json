@@ -1655,5 +1655,15 @@
     "review": "Registry ca518b856f9595e513084544b56e8ea67b3616c6. The independent polynomial Laplacian calculation reproduced all 363 rational entries of the Legendre interpolation matrices, their inverse pairings, 435 pair classifications and 66 shifts. The proof uses the symmetric determinantal resolution and the signed cofactor test for the full identity space. The odd-factor product bound on the third row is 21, below 41. Variable changes intertwine the traceless projections. No charge subdivisions, rank specializations, control or alternative representatives add a family.",
     "assessment_basis": "Unchanged unified scientific test F-C06 with prospective inputs, complete scope and independent decisive replay.",
     "accepted_date": "2026-12-12"
+  },
+  "su3_g2_low_memory_20261212": {
+    "title": "Complete SU3 R-007 rank, restart, and G2 peak comparison",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/36c3687a4b1380a510e32a28eb8a69761909c450/algorithms/low_memory_correction_20261212/README.md",
+    "commit": "36c3687a4b1380a510e32a28eb8a69761909c450",
+    "path": "algorithms/low_memory_correction_20261212/README.md",
+    "finding": "At SU3 the complete peak bound is 713457664 bytes against 7782006784, with total CPU 2083.459799931 s including the failed attempt against 122733.06 s. The historical baseline is on different hardware. All 100307 rows are covered by equal rank and augmented rank 50147. G2 gives 2359296 vs 63520768 bytes and 2310144 vs 30457856 bytes with processor time reduced in both tests.",
+    "review": "The restart checks all three interruption checkpoints, all 100 stage digests, all four solution digests and the exact free coordinates. Replayed signed local Ward identities, the historical logs, exceptional-group certificates and all twelve G2 columns. First registration 053b3f735539419ed26960f7198c02655196ab21. Failed input run and retry registration d4cffaa3222442fad41d068c506bba3f8e464e32.",
+    "assessment_basis": "Unchanged unified scientific test L-C07 with prospective inputs, complete scope and independent decisive replay.",
+    "accepted_date": "2026-12-12"
   }
 }

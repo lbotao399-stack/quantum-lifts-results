@@ -751,12 +751,13 @@
     {
       "title": "Peak memory improves by a factor of at least ten",
       "scope": "The complete SU3 production correction solve, followed by one exceptional-group task.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "distributed_maps",
-        "coupled_solver"
+        "coupled_solver",
+        "su3_g2_low_memory_20261212"
       ],
-      "next_action": "Measure baseline peak memory and identify when full maps can be replaced by exact action queries.",
+      "next_action": "Use these exact resources as the memory control while extending whole physical levels for L-C10.",
       "id": "L-C07",
       "track": "B",
       "points": 1,
@@ -768,8 +769,16 @@
         "L-C03",
         "L-C05"
       ],
-      "receipts": [],
-      "assessment": "No complete production receipt establishes this reduction."
+      "receipts": [
+        {
+          "command": "After pinned preparation as in README.md, python3 -B review.py and python3 -B g2_replay.py",
+          "commit": "36c3687a4b1380a510e32a28eb8a69761909c450",
+          "path": "algorithms/low_memory_correction_20261212/summary.json",
+          "exit_code": 0,
+          "independent_review": "The restart checks all three interruption checkpoints, all 100 stage digests, all four solution digests and the exact free coordinates. Replayed signed local Ward identities, the historical logs, exceptional-group certificates and all twelve G2 columns. First registration 053b3f735539419ed26960f7198c02655196ab21. Failed input run and retry registration d4cffaa3222442fad41d068c506bba3f8e464e32."
+        }
+      ],
+      "assessment": "At SU3 the complete peak bound is 713457664 bytes against 7782006784, with total CPU 2083.459799931 s including the failed attempt against 122733.06 s. The historical baseline is on different hardware. All 100307 rows are covered by equal rank and augmented rank 50147. G2 gives 2359296 vs 63520768 bytes and 2310144 vs 30457856 bytes with processor time reduced in both tests."
     },
     {
       "title": "Group and charges alone drive a complete discovery run",

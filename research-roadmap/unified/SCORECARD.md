@@ -2,26 +2,26 @@
 
 # Current unified research score
 
-**71/100**; raw earned points **71/100**; **41/67** gates met.
+**72/100**; raw earned points **72/100**; **42/67** gates met.
 
 Rubric 1.0 · 2026-12-12 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **26**. Net official change from the fixed baseline: **+26**.
+New scientific gate points after the merger: **27**. Net official change from the fixed baseline: **+27**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
 | Area | Earned | Maximum |
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
-| B · Algorithms and Pro discovery / 算法 | 18 | 23 |
+| B · Algorithms and Pro discovery / 算法 | 19 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 14 | 17 |
 | D · Physical understanding and prediction / 物理 | 11 | 13 |
 | E · Perturbative lifts / 微扰提升 | 11 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **71** | **100** |
+| **Total** | **72** | **100** |
 
 ## High-score thresholds
 
@@ -52,7 +52,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-C04](MILESTONES.md#l-c04) | The complete F4 sixth-power source is usable natively | 1 / 1 | met |
 | [L-C05](MILESTONES.md#l-c05) | A solver avoids storing the full dense maps | 1 / 1 | met |
 | [L-C06](MILESTONES.md#l-c06) | Total processor time improves by a factor of at least ten | 1 / 1 | met |
-| [L-C07](MILESTONES.md#l-c07) | Peak memory improves by a factor of at least ten | 0 / 1 | open |
+| [L-C07](MILESTONES.md#l-c07) | Peak memory improves by a factor of at least ten | 1 / 1 | met |
 | [L-C08](MILESTONES.md#l-c08) | Group and charges alone drive a complete discovery run | 1 / 1 | met |
 | [L-C09](MILESTONES.md#l-c09) | The same engine runs across three gauge families | 1 / 1 | met |
 | [L-C10](MILESTONES.md#l-c10) | The improved framework moves the completed frontier | 0 / 1 | open |

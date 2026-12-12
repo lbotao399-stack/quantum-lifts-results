@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-12 — Complete low-memory correction and exceptional replay, 72/100
+
+The [complete R-007 and G2 memory trial](https://github.com/lbotao399-stack/quantum-lifts-results/tree/36c3687a4b1380a510e32a28eb8a69761909c450/algorithms/low_memory_correction_20261212) earns L-C07 (+1). At $SU(3)$ the conservative peak is 713457664 bytes against a historical lower bound of 7782006784 bytes on a different platform. All 27492 free directions remain. After an intentional interruption the restart reproduced the published solution digests. Both G2 comparisons pass the tenfold memory and CPU requirements. The failed first attempt remains visible and charged. The score advances from 71 to 72.
+
+42/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
+
 ## 2026-12-12 — Ten simultaneous orthogonal multiplicities, 71/100
 
 - [Prospective registry](https://github.com/lbotao399-stack/quantum-lifts-results/commit/ca518b856f9595e513084544b56e8ea67b3616c6) and [proof, exact representatives and review](https://github.com/lbotao399-stack/quantum-lifts-results/commit/718f7e59601b4886b0b0ddd2b350e918a6ec5f8b) earn F-C06 (+1). Each of the ten irreducible tensor contractions survives in the primitive quotient at each of SO(150), SO(152) and SO(154). The common charge at fixed N is (N−71,41,41;0,0), Y=N+10.

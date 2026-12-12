@@ -696,13 +696,13 @@ Maximum: **23 points**.
 
 ### L-C07
 
-**Peak memory improves by a factor of at least ten — 1 points — open**
+**Peak memory improves by a factor of at least ten — 1 points — met**
 
 **Scored prerequisites:** F-A04, L-C03, L-C05.
 
-**Assessment:** No complete production receipt establishes this reduction.
+**Assessment:** At SU3 the complete peak bound is 713457664 bytes against 7782006784, with total CPU 2083.459799931 s including the failed attempt against 122733.06 s. The historical baseline is on different hardware. All 100307 rows are covered by equal rank and augmented rank 50147. G2 gives 2359296 vs 63520768 bytes and 2310144 vs 30457856 bytes with processor time reduced in both tests.
 
-**Next calculation:** Measure baseline peak memory and identify when full maps can be replaced by exact action queries.
+**Next calculation:** Use these exact resources as the memory control while extending whole physical levels for L-C10.
 
 #### Source test L-C07
 
@@ -722,7 +722,7 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md).
+**Pinned evidence:** [distributed_maps](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_independent_prime_20261118/README.md); [coupled_solver](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/su3_second_correction_20261118/README.md); [su3_g2_low_memory_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/36c3687a4b1380a510e32a28eb8a69761909c450/algorithms/low_memory_correction_20261212/README.md).
 
 ### L-C08
 
