@@ -520,13 +520,13 @@ Maximum: **23 points**.
 
 ### F-B07
 
-**Pro-budget discovery transfers beyond one problem — 1 points — open**
+**Pro-budget discovery transfers beyond one problem — 1 points — met**
 
 **Scored prerequisites:** F-B06.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** The frozen SO(50), SO(82), Sp(5) batch found two distinct transverse types with unit inverse-column pairings and the Sp(5) parent (9,2,2;1,1) at length thirteen. The latter gives 1 ≤ multiplicity ≤ 69−19−49 = 1 and incoming quotient 315−116−199 = 0. Each class survives all formal orders under the inherited hypotheses. All three elapsed clocks together span 79888582649 ns, with CPU bounded by 126 seconds including copies.
 
-**Next calculation:** Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching.
+**Next calculation:** Test whether the exact Sp(5) multiplicity and order-one incoming exclusion persist at higher ranks with a uniform proof. The selected orthogonal witnesses are not complete level counts.
 
 #### Source test F-B07
 
@@ -546,6 +546,8 @@ Maximum: **23 points**.
 **Original protocols:** pro, novelty, certificates.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [three_transfer_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/9b8414b65d42cbdb82474ddb18e6238b7afefb88/algorithms/transfer_20261212/README.md).
 
 ### F-B08
 

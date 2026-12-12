@@ -2,26 +2,26 @@
 
 # Current unified research score
 
-**75/100**; raw earned points **75/100**; **45/67** gates met.
+**76/100**; raw earned points **76/100**; **46/67** gates met.
 
 Rubric 1.0 · 2026-12-12 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **30**. Net official change from the fixed baseline: **+30**.
+New scientific gate points after the merger: **31**. Net official change from the fixed baseline: **+31**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
 | Area | Earned | Maximum |
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
-| B · Algorithms and Pro discovery / 算法 | 21 | 23 |
+| B · Algorithms and Pro discovery / 算法 | 22 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 14 | 17 |
 | D · Physical understanding and prediction / 物理 | 11 | 13 |
 | E · Perturbative lifts / 微扰提升 | 12 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **75** | **100** |
+| **Total** | **76** | **100** |
 
 ## High-score thresholds
 
@@ -46,7 +46,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-B04](MILESTONES.md#f-b04) | Tenfold end-to-end CPU reduction | 1 / 1 | met |
 | [F-B05](MILESTONES.md#f-b05) | Hundredfold CPU and tenfold memory reduction | 1 / 1 | met |
 | [F-B06](MILESTONES.md#f-b06) | A Pro-budget new discovery and complete lift decision | 3 / 3 | met |
-| [F-B07](MILESTONES.md#f-b07) | Pro-budget discovery transfers beyond one problem | 0 / 1 | open |
+| [F-B07](MILESTONES.md#f-b07) | Pro-budget discovery transfers beyond one problem | 1 / 1 | met |
 | [F-B08](MILESTONES.md#f-b08) | A structural algorithmic improvement with a proof | 2 / 2 | met |
 | [L-C03](MILESTONES.md#l-c03) | One certificate format handles three gauge families | 1 / 1 | met |
 | [L-C04](MILESTONES.md#l-c04) | The complete F4 sixth-power source is usable natively | 1 / 1 | met |
@@ -110,7 +110,6 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | F-E05 | None | Test an admissible higher-level or different-family channel whose target has a nonzero Cartan kernel and compute the full first-page quotient. |
 | F-E06 | None | Search beyond the two excluded unitary windows or use a different gauge family, with both endpoints and every lower correction accounted for. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
-| F-B07 | None | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).

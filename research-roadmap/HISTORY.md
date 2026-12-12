@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-12 — Three new primitive discoveries under one frozen solver, 76/100
+
+The [three prospective discovery trials](algorithms/transfer_20261212/README.md) earn F-B07 (+1). A single frozen solver and three unseen tasks gave two inequivalent orthogonal channels at SO(50) and SO(82) with joint determinant $-1/28$, and one Sp(5) parent at $j=32$ with pairing $-792$. The Sp(5) highest multiplicity is exactly $69-19-49=1$. All three survive the complete formal perturbative order tests under the stated page hypotheses. The overall elapsed time was 79888582649 ns. This completes the five-point advance from 71 with unchanged tests and weights.
+
+46/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
+
 ## 2026-12-12 — Measured three-task CPU and memory reductions, 75/100
 
 The [complete performance panel](algorithms/full_panel_evidence_20261212/README.md) earns F-B04 and F-B05 (+2). The fastest reference median CPU times in nanoseconds for Sp(3), SU(3) and SO(11) are 409140316000, 230469109000 and 901701123000. The improved medians are 720403000, 2088758000 and 3659752000. The corresponding ratios are at least 567, 110 and 246. The conservative peak memory ratios are at least 73, 44 and 11. The SO(11) source calculation still gives $-17280+25920=8640$. The proof file omission and the earlier candidate that missed the stricter memory test are both recorded.
