@@ -1,0 +1,180 @@
+{
+ "Y": 84,
+ "axial_casimir": 9,
+ "conclusion": "formal all-order survival under the stated page hypotheses",
+ "defining_dimension": 82,
+ "detector_rows": [
+  [
+   1,
+   27,
+   1,
+   3
+  ],
+  [
+   3,
+   27,
+   0,
+   3
+  ]
+ ],
+ "determinant": "-1/28",
+ "first_forbidden_order": 8,
+ "flavour_first": [
+  68,
+  10,
+  7,
+  0,
+  0
+ ],
+ "group": "SO",
+ "incoming_orders": [],
+ "j": 170,
+ "machine_order": [
+  0,
+  0,
+  68,
+  10,
+  7
+ ],
+ "outgoing": [
+  {
+   "Y": 84,
+   "flavour_first": [
+    67,
+    9,
+    6,
+    1,
+    1
+   ],
+   "induced_rank": 0,
+   "order": 1,
+   "proof": "polarized finite identity"
+  },
+  {
+   "Y": 83,
+   "flavour_first": [
+    66,
+    8,
+    5,
+    2,
+    2
+   ],
+   "induced_rank": 0,
+   "order": 2,
+   "proof": "odd terminal length"
+  },
+  {
+   "Y": 82,
+   "flavour_first": [
+    65,
+    7,
+    4,
+    3,
+    3
+   ],
+   "induced_rank": 0,
+   "order": 3,
+   "proof": "Cartan separated"
+  },
+  {
+   "Y": 81,
+   "flavour_first": [
+    64,
+    6,
+    3,
+    4,
+    4
+   ],
+   "induced_rank": 0,
+   "order": 4,
+   "proof": "odd terminal length"
+  },
+  {
+   "Y": 80,
+   "flavour_first": [
+    63,
+    5,
+    2,
+    5,
+    5
+   ],
+   "induced_rank": 0,
+   "order": 5,
+   "proof": "Cartan separated"
+  },
+  {
+   "Y": 79,
+   "flavour_first": [
+    62,
+    4,
+    1,
+    6,
+    6
+   ],
+   "induced_rank": 0,
+   "order": 6,
+   "proof": "odd terminal length"
+  },
+  {
+   "Y": 78,
+   "flavour_first": [
+    61,
+    3,
+    0,
+    7,
+    7
+   ],
+   "induced_rank": 0,
+   "order": 7,
+   "proof": "Cartan separated"
+  }
+ ],
+ "paired_column": [
+  0,
+  1
+ ],
+ "pairing_matrix": [
+  [
+   "-2/7",
+   "-3/14"
+  ],
+  [
+   "0",
+   "1/8"
+  ]
+ ],
+ "reflection": "even",
+ "source": {
+  "cubic_exponents": [
+   [
+    2,
+    1,
+    0
+   ],
+   [
+    0,
+    3,
+    0
+   ]
+  ],
+  "cubic_paths": 1,
+  "inverse_column": [
+   "-6",
+   "8"
+  ],
+  "linear_paths": 82,
+  "minor_size": 83,
+  "recipe": "SO.md"
+ },
+ "transverse_degree": 3,
+ "which": 1,
+ "window": {
+  "component_histogram": [
+   569,
+   8,
+   68
+  ],
+  "sha256": "ec368ef8f3f87b6f9f409f86ebb0a9a4e659964dfca05824087c7de3af335bad",
+  "total": 645
+ }
+}
