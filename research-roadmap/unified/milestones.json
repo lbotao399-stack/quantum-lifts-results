@@ -1024,11 +1024,21 @@
     {
       "title": "Ten independent new primitive families",
       "scope": "Ten post-baseline families, each with at least three inequivalent rank/charge members.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Build a family registry with common constructions, three members per family and explicit equivalence exclusions.",
+      "status": "met",
+      "evidence": [
+        "orthogonal_simultaneous_multiplicity_20261212"
+      ],
+      "receipts": [
+        {
+          "command": "cd algorithms/orthogonal_multiplicity_20261212 && python3 -B replay.py",
+          "commit": "718f7e59601b4886b0b0ddd2b350e918a6ec5f8b",
+          "path": "algorithms/orthogonal_multiplicity_20261212/receipt.json",
+          "exit_code": 0,
+          "independent_review": "Registry ca518b856f9595e513084544b56e8ea67b3616c6. The independent polynomial Laplacian calculation reproduced all 363 rational entries of the Legendre interpolation matrices, their inverse pairings, 435 pair classifications and 66 shifts. The proof uses the symmetric determinantal resolution and the signed cofactor test for the full identity space. The odd-factor product bound on the third row is 21, below 41. Variable changes intertwine the traceless projections. No charge subdivisions, rank specializations, control or alternative representatives add a family."
+        }
+      ],
+      "assessment": "All ten families coexist at each common highest weight (N−71,41,41;0,0), Y=N+10, N=150,152,154. Their joint pairing after excluding stable classes, boundaries, descendants, all products and earlier families is the identity at each dimension. The full eleven-channel test includes one uncounted control. This certifies thirty classical members. Their lift status remains unknown in every case. Under the stated page hypotheses only orders 1, 3, 5, 7 and 9 remain possible.",
+      "next_action": "Compute the first induced map on the ten simultaneous directions at a common charge. Resolve lower-page kernels and corrections before higher maps. Maintain separate lift decisions for every member.",
       "id": "F-C06",
       "track": "C",
       "points": 1,

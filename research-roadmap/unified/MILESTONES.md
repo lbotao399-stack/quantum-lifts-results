@@ -1060,13 +1060,13 @@ Maximum: **17 points**.
 
 ### F-C06
 
-**Ten independent new primitive families — 1 points — open**
+**Ten independent new primitive families — 1 points — met**
 
 **Scored prerequisites:** F-C04.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** All ten families coexist at each common highest weight (N−71,41,41;0,0), Y=N+10, N=150,152,154. Their joint pairing after excluding stable classes, boundaries, descendants, all products and earlier families is the identity at each dimension. The full eleven-channel test includes one uncounted control. This certifies thirty classical members. Their lift status remains unknown in every case. Under the stated page hypotheses only orders 1, 3, 5, 7 and 9 remain possible.
 
-**Next calculation:** Build a family registry with common constructions, three members per family and explicit equivalence exclusions.
+**Next calculation:** Compute the first induced map on the ten simultaneous directions at a common charge. Resolve lower-page kernels and corrections before higher maps. Maintain separate lift decisions for every member.
 
 #### Source test F-C06
 
@@ -1088,6 +1088,8 @@ Maximum: **17 points**.
 **Original protocols:** novelty, certificates.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [orthogonal_simultaneous_multiplicity_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/718f7e59601b4886b0b0ddd2b350e918a6ec5f8b/algorithms/orthogonal_multiplicity_20261212/README.md).
 
 ### L-B06
 
