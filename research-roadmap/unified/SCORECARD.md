@@ -2,32 +2,32 @@
 
 # Current unified research score
 
-**66/100**; raw earned points **66/100**; **38/67** gates met.
+**71/100**; raw earned points **71/100**; **41/67** gates met.
 
-Rubric 1.0 · 2026-12-11 · Asia/Shanghai
+Rubric 1.0 · 2026-12-12 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **21**. Net official change from the fixed baseline: **+21**.
+New scientific gate points after the merger: **26**. Net official change from the fixed baseline: **+26**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
 | Area | Earned | Maximum |
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
-| B · Algorithms and Pro discovery / 算法 | 15 | 23 |
-| C · Independent families and frontier / 发现与前沿 | 13 | 17 |
-| D · Physical understanding and prediction / 物理 | 10 | 13 |
+| B · Algorithms and Pro discovery / 算法 | 18 | 23 |
+| C · Independent families and frontier / 发现与前沿 | 14 | 17 |
+| D · Physical understanding and prediction / 物理 | 11 | 13 |
 | E · Perturbative lifts / 微扰提升 | 11 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **66** | **100** |
+| **Total** | **71** | **100** |
 
 ## High-score thresholds
 
 | Ceiling while incomplete | Required gates | Remaining |
 |---:|---|---|
-| 69 | F-B06 | F-B06 |
+| 69 | F-B06 | All met |
 | 79 | F-D04 | All met |
 | 89 | F-C05, F-E05, F-E06 | F-C05, F-E05, F-E06 |
 
@@ -45,7 +45,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-B03](MILESTONES.md#f-b03) | One reusable complete solver | 1 / 1 | met |
 | [F-B04](MILESTONES.md#f-b04) | Tenfold end-to-end CPU reduction | 0 / 1 | open |
 | [F-B05](MILESTONES.md#f-b05) | Hundredfold CPU and tenfold memory reduction | 0 / 1 | open |
-| [F-B06](MILESTONES.md#f-b06) | A Pro-budget new discovery and complete lift decision | 0 / 3 | open |
+| [F-B06](MILESTONES.md#f-b06) | A Pro-budget new discovery and complete lift decision | 3 / 3 | met |
 | [F-B07](MILESTONES.md#f-b07) | Pro-budget discovery transfers beyond one problem | 0 / 1 | open |
 | [F-B08](MILESTONES.md#f-b08) | A structural algorithmic improvement with a proof | 2 / 2 | met |
 | [L-C03](MILESTONES.md#l-c03) | One certificate format handles three gauge families | 1 / 1 | met |
@@ -61,7 +61,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-C03](MILESTONES.md#f-c03) | Exact rank dependence and a complete control column | 3 / 3 | met |
 | [F-C04](MILESTONES.md#f-c04) | One new primitive fortuitous seed | 1 / 1 | met |
 | [F-C05](MILESTONES.md#f-c05) | Raise a complete full-jet frontier by fifty percent | 0 / 1 | open |
-| [F-C06](MILESTONES.md#f-c06) | Ten independent new primitive families | 0 / 1 | open |
+| [F-C06](MILESTONES.md#f-c06) | Ten independent new primitive families | 1 / 1 | met |
 | [L-B06](MILESTONES.md#l-b06) | The existing SU3 and SU4 full-jet frontiers are uniformly certified | 0 / 1 | partial |
 | [L-B07](MILESTONES.md#l-b07) | Unseeded discovery completes two gauge-family level scans | 1 / 1 | met |
 | [L-B08](MILESTONES.md#l-b08) | Autonomous discovery finds a new independent generator family | 1 / 1 | met |
@@ -73,7 +73,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-D04](MILESTONES.md#f-d04) | Twelve successful prospective physical predictions | 1 / 1 | met |
 | [F-D05](MILESTONES.md#f-d05) | A mechanism that proves an unbounded family | 1 / 1 | met |
 | [L-F04](MILESTONES.md#l-f04) | One lifted fortuitous class has an explicit recombining multiplet | 1 / 1 | met |
-| [L-F05](MILESTONES.md#l-f05) | Quantum products predict lifts beyond undressed classes | 0 / 1 | open |
+| [L-F05](MILESTONES.md#l-f05) | Quantum products predict lifts beyond undressed classes | 1 / 1 | met |
 | [L-F06](MILESTONES.md#l-f06) | S-duality makes successful new operator-level predictions | 0 / 1 | partial |
 | [L-F07](MILESTONES.md#l-f07) | A giant-graviton description reproduces a fortuitous result | 1 / 1 | met |
 | [L-F08](MILESTONES.md#l-f08) | One physical mechanism explains and predicts the observed patterns | 0 / 1 | open |
@@ -108,13 +108,11 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
 | F-B04 | None | Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio. |
-| F-B06 | None | Develop a complete native discovery engine whose full certificate fits the unchanged resource bounds, freeze its source before selecting a genuinely unexposed task, and preserve every prior failed attempt. Neither the exposed SU5/SU6 proposals nor the completed SU7 screen may receive a reset clock. |
 | F-E05 | None | Test an admissible higher-level or different-family channel whose target has a nonzero Cartan kernel and compute the full first-page quotient. |
 | F-E06 | None | Search beyond the two excluded unitary windows or use a different gauge family, with both endpoints and every lower correction accounted for. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
 | F-B05 | F-B04 | Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks. |
-| F-B07 | F-B06 | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
-| F-C06 | None | Build a family registry with common constructions, three members per family and explicit equivalence exclusions. |
+| F-B07 | None | Freeze three unseen tasks and one solver commit before disclosure; run the three trials with no target-specific patching. |
 | L-D04 | None | Solve the remaining mixed-ghost blocks and test the prescribed scalar-bracket functional on the intersection with the remaining marked-scalar image. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 

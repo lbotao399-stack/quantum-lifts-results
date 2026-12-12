@@ -1,0 +1,71 @@
+{
+  "model": "ChatGPT, GPT-6. Finer serving identifier, token counts and billing not exposed.",
+  "user_prompt": "continue to work on my quantum lift result until score improve for 5",
+  "human_interventions": [],
+  "orchestrator": "One Code Mode invocation. The first two controller calls below were followed by reading the disclosure artifact verbatim, publishing through GitHub create_file on the research branch, then invoking the last three controller calls. No mathematical input or generated code between stages. No concurrent subagents, GPU, external computation or networked mathematical lookup. The task draw was random, without redraw. All new calculations and independent verification ran inside the three accepted stages.",
+  "tools": [
+    "local exec_command",
+    "GitHub create_file (disclosure only)"
+  ],
+  "activities_before_start": "Generic proof and engine preparation, public inventory review, source-only synthetic tests and publication. Separate SU4 Schur product work had already concluded. All prior failed and exposed unitary attempts are retained by reference in REGISTRATION.md.",
+  "activities_after_finish": "Review the frozen outputs, archive and report. No change to the worker artifacts. The repository score review is separate from the accepted verification.",
+  "generic_commit": "317bdec5e8ce1798203d49ba7a9aa8f36b13f310",
+  "prospective_commit": "ad72dee9d962a735f141b8f8237967e91f540848",
+  "commands": [
+    "python -B algorithms/pro_discovery_20261211/resource_envelope.py start --workspace trial --source-manifest algorithms/orthogonal_first_relation_20261212/SOURCE.json --generic-commit 317bdec5e8ce1798203d49ba7a9aa8f36b13f310",
+    "python -B algorithms/pro_discovery_20261211/resource_envelope.py run --workspace trial --stage disclosure --write-root trial/artifacts/disclosure -- algorithms/orthogonal_first_relation_20261212/disclose.py trial/artifacts/disclosure",
+    "python -B algorithms/pro_discovery_20261211/resource_envelope.py run --workspace trial --stage generation --write-root trial/artifacts/generation -- algorithms/orthogonal_first_relation_20261212/generate.py trial/artifacts/disclosure/TASK.json trial/artifacts/generation",
+    "python -B algorithms/pro_discovery_20261211/resource_envelope.py run --workspace trial --stage review --write-root trial/artifacts/review -- algorithms/orthogonal_first_relation_20261212/review.py trial/artifacts/disclosure/TASK.json trial/artifacts/generation trial/artifacts/review/result.json",
+    "python -B algorithms/pro_discovery_20261211/resource_envelope.py finish --workspace trial"
+  ],
+  "controller_outputs": [
+    {
+      "exit_code": 0,
+      "stdout": {
+        "schema": "enforced-fresh-trial-runtime-v1",
+        "status": "open",
+        "cpu_seconds_charged_upper_bound": 3
+      }
+    },
+    {
+      "exit_code": 0,
+      "stdout": {
+        "stage": "disclosure",
+        "status": "accepted",
+        "accepted": true,
+        "exit_code": 0,
+        "violation": null
+      }
+    },
+    {
+      "exit_code": 0,
+      "stdout": {
+        "stage": "generation",
+        "status": "accepted",
+        "accepted": true,
+        "exit_code": 0,
+        "violation": null
+      }
+    },
+    {
+      "exit_code": 0,
+      "stdout": {
+        "stage": "review",
+        "status": "accepted",
+        "accepted": true,
+        "exit_code": 0,
+        "violation": null
+      }
+    },
+    {
+      "exit_code": 0,
+      "stdout": {
+        "cpu_seconds_charged_upper_bound": 18,
+        "elapsed_wall_ns": 3690642272,
+        "schema": "enforced-fresh-trial-runtime-v1",
+        "status": "finished",
+        "resource_compliant": true
+      }
+    }
+  ]
+}

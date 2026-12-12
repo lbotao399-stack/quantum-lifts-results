@@ -1,0 +1,38 @@
+{
+  "children_cpu_seconds": 13.249551,
+  "largest_child_maxrss_linux_kib": 60924,
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "registration": "ca24e177ba511dc069f24ebbb59e200e9e6b4dca",
+  "runs": [
+    {
+      "elapsed_ns": 12831832492,
+      "exit_code": 0,
+      "script": "produce.py",
+      "stdout_sha256": "361696839f7b98032d73b17b29f19e6ab7f4ac2eba6109cacb50299302cc14ef"
+    },
+    {
+      "elapsed_ns": 419080752,
+      "exit_code": 0,
+      "script": "review.py",
+      "stdout_sha256": "8e55993fa3b9cfb2c2476fa34ae33388b3d103c439d66f12337e450edb79026b"
+    }
+  ],
+  "sha256": {
+    "REGISTRATION.md": "604fc57e35c824242a64f4b13af2d3bd3b973fb1320a41eb5d89398850291e82",
+    "associativity.json": "977bf253d17be528ac3661395d63cbf47da545eb8f9f0b263c9a97b602ca6adf",
+    "produce.py": "a7aac54f3bbff90da12c474a53bec4c860509fe982ce7ce256c1a37fe6437cf8",
+    "products.json": "01a2a6fe363ad04cc6fa549eaa8109837899b13e553c5b2d0cda41a4738606be",
+    "replay.py": "551868115103ac073360ef33a301a7a66102814e16689b9d9131035253333e81",
+    "review.json": "8e55993fa3b9cfb2c2476fa34ae33388b3d103c439d66f12337e450edb79026b",
+    "review.py": "3bb88dddc87da91368f4cb2ffd3686ef810636b0b411f978bf794ca8ff446cd6",
+    "sectors.json": "7860d4c6a9441107fb9fe1eb60f01a3389987d200c9934893872e8cc7261852c"
+  },
+  "sympy": "1.14.0",
+  "verified_files": [
+    "sectors.json",
+    "products.json",
+    "associativity.json",
+    "review.json"
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "task_sha256": "25044da15cb78cbdea6d05ad16e018a1b25c411fcc30ee1c2343676aed39ea1e",
+  "N": 32,
+  "ordinary_weights": 595,
+  "dominant_weights": 108,
+  "attempts": [
+    [
+      [
+        27,
+        3,
+        3
+      ],
+      "8237496670576588800"
+    ]
+  ],
+  "source": {
+    "dotted_first": [
+      0,
+      0,
+      27,
+      3,
+      3
+    ],
+    "Y": 32,
+    "j": 66,
+    "formula": "h D(derivatives) [t^(N+1)] exp(sum_l (-1)^(l-1) t^l Tr_(2 x defining)(sum_i U_i tensor phi^i)^l/(2*l)) at markers zero",
+    "l_range": [
+      1,
+      33
+    ],
+    "marker_basis": [
+      "H",
+      "E",
+      "F"
+    ],
+    "operator_factors": [
+      "G11",
+      "G11 G22 - G12^2",
+      "det(U)"
+    ],
+    "powers": [
+      12,
+      0,
+      3
+    ],
+    "primitive": "First odd trace of each ordered exponential term. Move each initial letter right to reverse by adjacent swaps. For each crossed pair insert the signed divided jet instead, with factor 1/2. Then continue swapping on the unmerged word. See PROOF.md.",
+    "target_vanishes_by_Pfaffian_degree": 32,
+    "stable_probe": [
+      "123",
+      "11",
+      "11",
+      "11",
+      "11",
+      "11",
+      "11",
+      "11",
+      "11",
+      "11",
+      "11",
+      "11",
+      "11",
+      "11",
+      "22",
+      "33"
+    ]
+  },
+  "operator_terms": 702,
+  "stable_Q0_probe": "8237496670576588800",
+  "source_identities": 0,
+  "primitive_projection_rank": 1,
+  "proper_factor_Y_range": [
+    2,
+    30
+  ],
+  "odd_pair_lengths": [
+    16,
+    16
+  ],
+  "odd_pair_max_third_row": 1,
+  "translation_parent_total": 32,
+  "inventory_sha256": "cc3226e504eab9d91815ed36f59bed17980bfcd59a0f45fb5e72e8896a0cc084",
+  "incoming_positive_orders": [],
+  "outgoing": [
+    {
+      "order": 1,
+      "dotted_first": [
+        1,
+        1,
+        26,
+        2,
+        2
+      ],
+      "Y": 32,
+      "max_trace_count": 16,
+      "available_planes": 16,
+      "entire_classical_target_Cartan_injective": true,
+      "induced_rank": 0
+    },
+    {
+      "order": 2,
+      "dotted_first": [
+        2,
+        2,
+        25,
+        1,
+        1
+      ],
+      "Y": 31,
+      "max_trace_count": 15,
+      "available_planes": 16,
+      "entire_classical_target_Cartan_injective": true,
+      "induced_rank": 0
+    },
+    {
+      "order": 3,
+      "dotted_first": [
+        3,
+        3,
+        24,
+        0,
+        0
+      ],
+      "Y": 30,
+      "max_trace_count": 15,
+      "available_planes": 16,
+      "entire_classical_target_Cartan_injective": true,
+      "induced_rank": 0
+    }
+  ],
+  "first_impossible_outgoing": 4,
+  "conclusion": "permanent under the formal page hypotheses of PROOF.md"
+}
