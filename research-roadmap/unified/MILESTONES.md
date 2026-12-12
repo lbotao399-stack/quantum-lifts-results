@@ -427,13 +427,13 @@ Maximum: **23 points**.
 
 ### F-B04
 
-**Tenfold end-to-end CPU reduction — 1 points — open**
+**Tenfold end-to-end CPU reduction — 1 points — met**
 
 **Scored prerequisites:** F-B03.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** All three complete tasks pass the tenfold CPU and no-memory-increase tests. Across 21 eligible references and nine selected candidate runs the reference and candidate CPU medians in ns are 409140316000 and 720403000 for Sp3, 230469109000 and 2088758000 for SU3, 901701123000 and 3659752000 for SO11. The native results remain (1607,1081,1), (825,1037,34,33,1), and 8640.
 
-**Next calculation:** Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio.
+**Next calculation:** Retain whole-process comparisons and independent scientific verification on future changes.
 
 #### Source test F-B04
 
@@ -454,15 +454,17 @@ Maximum: **23 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
 
+**Pinned evidence:** [panel_cold_comparison_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/938389b789c4771dcfb18840eb51d5c751e380db/algorithms/full_panel_evidence_20261212/README.md).
+
 ### F-B05
 
-**Hundredfold CPU and tenfold memory reduction — 1 points — open**
+**Hundredfold CPU and tenfold memory reduction — 1 points — met**
 
 **Scored prerequisites:** F-B04.
 
-**Assessment:** Not yet established under this benchmark. No partial points.
+**Assessment:** The same three comparisons meet 100 times the candidate CPU median with margins of 337100016000, 21593309000 and 535725923000 ns. The minimum observed reference individual RSS and maximum candidate kernel peak in bytes are 1337929728 and 18116608, 1213861888 and 27570176, 246779904 and 21266432. Even these conservative bounds clear factors of 73, 44 and 11.
 
-**Next calculation:** Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks.
+**Next calculation:** Apply the reduced-memory algorithms to whole uncompleted levels under a separately frozen frontier comparison.
 
 #### Source test F-B05
 
@@ -481,6 +483,8 @@ Maximum: **23 points**.
 **Original protocols:** performance.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [panel_hundredfold_20261212](https://github.com/lbotao399-stack/quantum-lifts-results/blob/938389b789c4771dcfb18840eb51d5c751e380db/algorithms/full_panel_evidence_20261212/README.md).
 
 ### F-B06
 

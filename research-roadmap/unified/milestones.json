@@ -417,11 +417,21 @@
     {
       "title": "Tenfold end-to-end CPU reduction",
       "scope": "Each of the three fixed performance-panel tasks.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Freeze the reference driver and measure all end-to-end stages on the same machine before claiming a speed ratio.",
+      "status": "met",
+      "evidence": [
+        "panel_cold_comparison_20261212"
+      ],
+      "receipts": [
+        {
+          "command": "python3 -B algorithms/full_panel_evidence_20261212/check.py",
+          "commit": "938389b789c4771dcfb18840eb51d5c751e380db",
+          "path": "algorithms/full_panel_evidence_20261212/results.json",
+          "exit_code": 0,
+          "independent_review": "The independent scientific verifiers ran within the process-tree clocks. All 240 SU3 assignments, both complete jet quotients and the SO11 chain and pairing agree. The archive replay checks stage receipts, source hashes, artifacts, medians and resident peaks. The earlier SO11 candidate and the two missing-document failures remain visible."
+        }
+      ],
+      "assessment": "All three complete tasks pass the tenfold CPU and no-memory-increase tests. Across 21 eligible references and nine selected candidate runs the reference and candidate CPU medians in ns are 409140316000 and 720403000 for Sp3, 230469109000 and 2088758000 for SU3, 901701123000 and 3659752000 for SO11. The native results remain (1607,1081,1), (825,1037,34,33,1), and 8640.",
+      "next_action": "Retain whole-process comparisons and independent scientific verification on future changes.",
       "id": "F-B04",
       "track": "B",
       "points": 1,
@@ -435,11 +445,21 @@
     {
       "title": "Hundredfold CPU and tenfold memory reduction",
       "scope": "The same three fixed tasks and complete outputs as B04.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Locate the stage controlling total CPU and memory; demonstrate the complete measured reduction on all three tasks.",
+      "status": "met",
+      "evidence": [
+        "panel_hundredfold_20261212"
+      ],
+      "receipts": [
+        {
+          "command": "python3 -B algorithms/full_panel_evidence_20261212/check.py",
+          "commit": "938389b789c4771dcfb18840eb51d5c751e380db",
+          "path": "algorithms/full_panel_evidence_20261212/results.json",
+          "exit_code": 0,
+          "independent_review": "The independent scientific verifiers ran within the process-tree clocks. All 240 SU3 assignments, both complete jet quotients and the SO11 chain and pairing agree. The archive replay checks stage receipts, source hashes, artifacts, medians and resident peaks. The earlier SO11 candidate and the two missing-document failures remain visible. The packed SO11 program uses four bits per letter and a two-row determinant table, retaining the full byte-identical orbit and certificate files."
+        }
+      ],
+      "assessment": "The same three comparisons meet 100 times the candidate CPU median with margins of 337100016000, 21593309000 and 535725923000 ns. The minimum observed reference individual RSS and maximum candidate kernel peak in bytes are 1337929728 and 18116608, 1213861888 and 27570176, 246779904 and 21266432. Even these conservative bounds clear factors of 73, 44 and 11.",
+      "next_action": "Apply the reduced-memory algorithms to whole uncompleted levels under a separately frozen frontier comparison.",
       "id": "F-B05",
       "track": "B",
       "points": 1,

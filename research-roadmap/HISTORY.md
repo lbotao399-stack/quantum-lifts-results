@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-12 — Measured three-task CPU and memory reductions, 75/100
+
+The [complete performance panel](algorithms/full_panel_evidence_20261212/README.md) earns F-B04 and F-B05 (+2). The fastest reference median CPU times in nanoseconds for Sp(3), SU(3) and SO(11) are 409140316000, 230469109000 and 901701123000. The improved medians are 720403000, 2088758000 and 3659752000. The corresponding ratios are at least 567, 110 and 246. The conservative peak memory ratios are at least 73, 44 and 11. The SO(11) source calculation still gives $-17280+25920=8640$. The proof file omission and the earlier candidate that missed the stricter memory test are both recorded.
+
+45/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
+
 ## 2026-12-12 — F₄ seventh power survives the second differential, 73/100
 
 The [complete F₄ Ward extension](algorithms/f4_seventh_extension_20261212/README.md) proves that the incoming $d_2$ on $S^7$ at $j=42$ is zero. The full and restricted differentiated-scalar kernels have the same three-dimensional image on scalar brackets. The proof covers all 584301 singlet cycles before quotient and every one of the 20936 homogeneous correction directions. Orders three and four remain open. This earns L-D04 (+1). The [additional SU(3) audit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/334ec40ba806b9240245a2ce33330d4a8d799d0d) also verified all 300921 affine residuals, with no extra points.
