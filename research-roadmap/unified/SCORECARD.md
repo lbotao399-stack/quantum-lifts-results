@@ -107,8 +107,8 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
-| F-E05 | None | Test an admissible higher-level or different-family channel whose target has a nonzero Cartan kernel and compute the full first-page quotient. |
-| F-E06 | None | Search beyond the two excluded unitary windows or use a different gauge family, with both endpoints and every lower correction accounted for. |
+| F-E05 | None | Construct full native constraints without projections for the level29 dotted-first charges (1,0,7,4,2),(2,1,6,3,1),(3,2,5,2,0), retaining all 1513819 finite-colour cochains by length, all homogeneous first corrections and complete endpoint page quotients. No positive map follows from these dimensions. |
+| F-E06 | None | Resolve the F4 third-order target survival by the full augmented row-space test (658486+2) by 5584247, then construct the complete fourth-order correction chain and certify a nonzero page map if one exists. Retain every finite relation and homogeneous correction; no score for a zero answer. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
