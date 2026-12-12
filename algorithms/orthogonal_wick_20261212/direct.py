@@ -68,7 +68,6 @@ u,v = [variable(i) for i in range(3)],[variable(i+3) for i in range(3)]
 b = [mul(u[i],v[i]) for i in range(3)]
 m1,m2 = variable(6),variable(7)
 a,w = 3,-5
-planes = list(range(3))
 delta = sum(M[0][i]*(M[1][(i+1)%3]*M[2][(i+2)%3]
                     -M[1][(i+2)%3]*M[2][(i+1)%3]) for i in range(3))
 assert delta

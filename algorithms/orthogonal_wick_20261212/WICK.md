@@ -88,6 +88,7 @@ $$
  \qquad B_s\in I\ \text{in first-jet grade }s .
 $$
 For a **lower-page exclusion** one must span all these possible contributions, including every relation and correction. An explicit matching series alone establishes an upper bound on the first hit. No smaller order is excluded by its existence.
+
 ## Multiplicativity and choice of scalar axis
 
 A surviving set of contraction roots is linearly independent. Their

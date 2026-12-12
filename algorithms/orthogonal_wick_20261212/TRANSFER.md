@@ -2,7 +2,7 @@
 
 Use the native $H=\operatorname{diag}(1,-1)$, $E=e_{12}$, $F=e_{21}$
 and six odd-marker order of
-[the original coefficient routine](../structural_uniform_20261204/orthogonal_glueball_first_pair.py).
+[the original coefficient routine](../dual_singlets_20261118/orthogonal_glueball_first_pair.py).
 The scalar letters and $\mathcal T$ are as in [WICK.md](WICK.md).
 Let $A_1,A_2,A_3$ be traceless matrices whose rows of coordinates
 in $H,E,F$ form $M$. Let $B,C$ be the traceless matrices of odd
