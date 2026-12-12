@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-12 — F₄ seventh power survives the second differential, 73/100
+
+The [complete F₄ Ward extension](algorithms/f4_seventh_extension_20261212/README.md) proves that the incoming $d_2$ on $S^7$ at $j=42$ is zero. The full and restricted differentiated-scalar kernels have the same three-dimensional image on scalar brackets. The proof covers all 584301 singlet cycles before quotient and every one of the 20936 homogeneous correction directions. Orders three and four remain open. This earns L-D04 (+1). The [additional SU(3) audit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/334ec40ba806b9240245a2ce33330d4a8d799d0d) also verified all 300921 affine residuals, with no extra points.
+
+43/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
+
 ## 2026-12-12 — Complete low-memory correction and exceptional replay, 72/100
 
 The [complete R-007 and G2 memory trial](https://github.com/lbotao399-stack/quantum-lifts-results/tree/36c3687a4b1380a510e32a28eb8a69761909c450/algorithms/low_memory_correction_20261212) earns L-C07 (+1). At $SU(3)$ the conservative peak is 713457664 bytes against a historical lower bound of 7782006784 bytes on a different platform. All 27492 free directions remain. After an intentional interruption the restart reproduced the published solution digests. Both G2 comparisons pass the tenfold memory and CPU requirements. The failed first attempt remains visible and charged. The score advances from 71 to 72.

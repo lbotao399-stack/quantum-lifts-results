@@ -1752,7 +1752,7 @@
     {
       "title": "The F4 seventh-power second differential is decided",
       "scope": "All admissible second-page sources of the level-42 seventh-power target.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
         "f4_withdrawal",
         "discussion",
@@ -1765,9 +1765,10 @@
         "f4_sixth_cartan_power_mixed_ward",
         "f4_sextic_scalar_casimir_75",
         "f4_three_mixed_dotted_spin_kernels",
-        "f4_three_symmetric26_mixed_blocks_20261207"
+        "f4_three_symmetric26_mixed_blocks_20261207",
+        "f4_seventh_extension_20261212"
       ],
-      "next_action": "Solve the remaining mixed-ghost blocks and test the prescribed scalar-bracket functional on the intersection with the remaining marked-scalar image.",
+      "next_action": "Determine the incoming third and then fourth differentials. Second-page survival alone gives no all-order or physical conclusion.",
       "id": "L-D04",
       "track": "E",
       "points": 1,
@@ -1778,8 +1779,16 @@
         "F-A02",
         "F-A03"
       ],
-      "receipts": [],
-      "assessment": "The sextic scalar blocks have exact mixed ranks 25 of 27 and 64 of 65. Dotted spin removes one more fifth Cartan-power coefficient. At most 3397 homogeneous coefficients remain. The two marked-row bounds are 9839 and 14904. The complete inhomogeneous marked-scalar intersection and the second differential are open. An independent December 7 implementation also checks the three ranks 13,23,23 already included in this bound; it earns no extra rank subtraction or point."
+      "receipts": [
+        {
+          "command": "cd algorithms/f4_seventh_extension_20261212 && python3 -B replay.py \"$(mktemp -d)\"",
+          "commit": "b1bb6034a4afe03bf0152396d9c674d6d145ed5c",
+          "path": "algorithms/f4_seventh_extension_20261212/receipt.json",
+          "exit_code": 0,
+          "independent_review": "The integer Gram construction sums 76018121 full and 36155987 spectator row pairs. It annihilates the five integral columns exactly and gives ranks 234,149,152,3,5 at 1000003 and 1000033. Independent highest-weight checks cover 122349 scalar and 2396984 ghost words. The explicit second-page quotient and Ward signs received a separate proof review. A fresh replay split disjoint labels across two cores and reproduced the complete receipt byte for byte."
+        }
+      ],
+      "assessment": "At j=42 the exact first Ward identity extends over all ten source types and all four correction types. Dimension 239, scalar restriction rank 152, differentiated-scalar rank 234 and spectator rank at least 149 give 3 ≤ dim k(ker D) ≤ 239−149−87 = 3. Every incoming d2 pairing with S^7 vanishes. The statement covers 584301 cycles before the E2 quotient and 20936 homogeneous corrections."
     },
     {
       "title": "The three high-order orthogonal targets reach their final page",
