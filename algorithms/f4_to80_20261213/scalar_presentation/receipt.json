@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "native_cube_dimension": 22100,
+  "native_cube_weight_blocks": 1465,
+  "native_integer_coefficients": 759726,
+  "exact_wedge_equations": 104,
+  "scalar_types": 53,
+  "scalar_columns": 202,
+  "exact_simple_root_equations": 56649,
+  "exact_transfer_equations": 161913,
+  "residual": 0,
+  "maximum_numerator_denominator_bits": [
+    36,
+    39
+  ],
+  "frame_review": {
+    "passed": true,
+    "native_cube_columns": 22100,
+    "weight_blocks": 1465,
+    "native_integer_coefficients": 759726,
+    "independent_pivot_prime": 1000033,
+    "exact_wedge_vector_equations": 104,
+    "frame_sha256": "434513ead6375da6b9e3fa6a933fe13a80d5ae02ed0e43f63f8b4a7a924aaf6b",
+    "reviewer_sha256": "16b44fb1f424d9118e45859c97c252c0854b1536697970fc347ef6bc6b5b0629",
+    "processor_nanoseconds": 4939775351,
+    "scope": "Complete integer exterior-cube coordinates, literal raising words, all rational native wedge evaluations; no projection."
+  },
+  "exact_resource": {
+    "exit_code": 0,
+    "elapsed_nanoseconds": 5538848466,
+    "reported_user_seconds": "5.155325",
+    "reported_system_seconds": "0.33446699999999996",
+    "peak_kib": 131712,
+    "cpu_affinity": [
+      1
+    ]
+  },
+  "published_restore_replay": {
+    "returncode": 0,
+    "elapsed_nanoseconds": 4948148963,
+    "processor_user_seconds": 4.742154,
+    "processor_system_seconds": 0.204641,
+    "peak_kib": 131712
+  },
+  "gate_status_change": false,
+  "score_change": 0,
+  "sha256": {
+    "algorithms/f4_to80_20261213/scalar_presentation/frame.py": "8c58985b0f632579cc8d13ef5f5afa602976f7dea6e583bcc7314edee8737dd4",
+    "algorithms/f4_to80_20261213/scalar_presentation/review_frame.py": "16b44fb1f424d9118e45859c97c252c0854b1536697970fc347ef6bc6b5b0629",
+    "algorithms/f4_to80_20261213/scalar_presentation/prepare.py": "e172922503f49c70d280aa5e890b28c55d7115a41aa2dc691180d7489db4827d",
+    "algorithms/f4_to80_20261213/scalar_presentation/scalar_mod.cpp": "73da032067b099bf3d3153a695fe58f0add291bfb7110aa9d69e746ebbc0d899",
+    "algorithms/f4_to80_20261213/scalar_presentation/scalar_exact.cpp": "b899ddbf3a44fce9869f490db64a93bf4fb39de866539ce2915520b0d6c1e429",
+    "algorithms/f4_to80_20261213/scalar_presentation/reconstruct.py": "c1f2aa88beaee2a0fc0e69ed27ec23a2d7a1c8996dc09e8475fad10cb8bc212d",
+    "algorithms/f4_to80_20261213/scalar_presentation/archive.py": "297d32341888d4de0371f529c0fdafd2b5a5a7577823f55a52b4f84f6004a9f6",
+    "algorithms/f4_to80_20261213/scalar_presentation/data/manifest.json": "da8d143539290f62067ac91f3d693c5a0987079d4d2f0cfa4a61c1efa53e431e"
+  }
+}

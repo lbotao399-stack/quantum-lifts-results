@@ -1,0 +1,558 @@
+{
+  "scope": "Only the two complete simultaneous native deletion maps. No scoring change.",
+  "score_claim": 0,
+  "files": [
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/README.md",
+      "bytes": 6937,
+      "sha256": "5954fef028377c6d772c9cb4cf7c1277f625038131eca9fd7569af05d2872c1f"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/bundle.py",
+      "bytes": 3802,
+      "sha256": "fe9080e231f1cc3bde3d119c87817b1751f0b6f6ebce3ce1c670869329736801"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/exact.json.gz",
+      "bytes": 4817695,
+      "sha256": "3b4fb21072378da3e677e99fbf80389ec639af07f28409a73afc31f60ae50110"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/manifest.json",
+      "bytes": 812213,
+      "sha256": "8c7111596ea814682220a23292d6763ef79d85ecf527c815f7f826e0eb850516"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000003.json.gz",
+      "bytes": 104558,
+      "sha256": "a637690f30557e4bd1b5cdc321f254c8812c278336a4b81b5649a1973ff22a6a"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000033.json.gz",
+      "bytes": 104721,
+      "sha256": "086e4332a8c43be952f9f06fe599f4efe03f73b941f6d0c4eed14d03ef2fdb06"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000037.json.gz",
+      "bytes": 104548,
+      "sha256": "607eda77e1b39da9d609eed3de0b4fca35fdb2500e035736b1b1bdc1a7fe9c26"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000039.json.gz",
+      "bytes": 104439,
+      "sha256": "98a1802bab235811d9133e0ce117b8e8f67d13f41c4419a8d262da418fd6938a"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000081.json.gz",
+      "bytes": 104602,
+      "sha256": "46a0c4d8c0046f15b3eff2433f21e2d2c9cf409b8f3579412383be98e59f9681"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000099.json.gz",
+      "bytes": 104469,
+      "sha256": "3e90482717a7c909f84f660414ecf8e354ce571a10ac69c5f3b9328af6e1cf19"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000117.json.gz",
+      "bytes": 104434,
+      "sha256": "70f13c5b73614f4c9c302f442ebd01c29fd3117dee2afab007ae0489dcaaab16"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000121.json.gz",
+      "bytes": 104588,
+      "sha256": "0b3786d914e6142af21fc27e9f6ee3624e0da54c72797cd8dce72acce4c5e617"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000133.json.gz",
+      "bytes": 104572,
+      "sha256": "0b10730976956fc6a8183841092c94844c6dd9bca8b6b50d7cc0c5ed77768afc"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000151.json.gz",
+      "bytes": 104604,
+      "sha256": "714893a06ccdb3e560edbc257e563dfe6278a6a9baa78b6b53a3721f1d1bdbee"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000159.json.gz",
+      "bytes": 104579,
+      "sha256": "bd8e051b7db1520f5f04b11f0c9061f5e33b90ff840d112726f25d700eb49852"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000171.json.gz",
+      "bytes": 104594,
+      "sha256": "84994633a963b50eb2b99c810f2a376413947431fdbe6dc8bd0dca256bc48aed"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000183.json.gz",
+      "bytes": 104616,
+      "sha256": "fd48ad5031c22182b219126768cd05c169e735e8d7522ce8f857a2c918f670d0"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000187.json.gz",
+      "bytes": 104644,
+      "sha256": "64619018dc2aacd99c32e09506075b5ba808a82e3c7a3973c637c2504d746d8a"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000193.json.gz",
+      "bytes": 104564,
+      "sha256": "03c9696b2bcd94413c7a1f13a0065364350f41015347a46c390add22a1932143"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/map1000199.json.gz",
+      "bytes": 104589,
+      "sha256": "d547c8c9f50771d781623971694d9bf51ef51595bb7a08cc835f745c7fee4bae"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000003.json.gz",
+      "bytes": 683722,
+      "sha256": "bebadb37a9595a6def1d2b3e803b437b43854b8ffb1ad47485c3a59fe151f42e"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000033.json.gz",
+      "bytes": 684886,
+      "sha256": "4cce9cf8689e3ea63e82cb966a8621ff9b385cd9d469b844138397afe3e2d097"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000037.json.gz",
+      "bytes": 684746,
+      "sha256": "e4ac6cecde39cd4b7a09495da98af45e40c7331781d9ad43b2643960dae6f6fd"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000039.json.gz",
+      "bytes": 684473,
+      "sha256": "a52587ae1e3b0f8391543b1cfedf057c613af850c26b06e4f10ae458b99f2231"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000081.json.gz",
+      "bytes": 684761,
+      "sha256": "1585563e07480a473edf0e95874f7d56aec0343ff4365568c0c8580f7b330c68"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000099.json.gz",
+      "bytes": 685159,
+      "sha256": "83f6a97b02c8f03d3262c16252d6a262cbe70733dcb7a8b13e814d611a19ec73"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000117.json.gz",
+      "bytes": 684930,
+      "sha256": "3170edade4195df1109899abb1eb4ff54255d505db37bc0e5780cc40a150ba26"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000121.json.gz",
+      "bytes": 684903,
+      "sha256": "c47d8dde338366bf9ba68ed153fa59272f5ed904d879c03897e24e22436686f5"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000133.json.gz",
+      "bytes": 685098,
+      "sha256": "b3bd409bde98f8293c5bf344ed61151cce3bfbf9fc2e0db2a1eeaca926143c52"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000151.json.gz",
+      "bytes": 685216,
+      "sha256": "fd2eb36fcef77d4abbb27e4481ae53adefeb2e5faa9e9d310a6d8a943e82f913"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000159.json.gz",
+      "bytes": 685234,
+      "sha256": "d09d5e0d47d1600704cae511ece2bd9d7eff6820c85b6c0e19d6e54fb367ec9e"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000171.json.gz",
+      "bytes": 684945,
+      "sha256": "3de9d7ef3e782b596c0901a0633d6fc240ed89dfca4d0cc0f14e9f5b09a778b8"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000183.json.gz",
+      "bytes": 685064,
+      "sha256": "5c664f9c8e3ea24aae603b9da0cc1e96cdb02e973c133dd25bbd83b7bf732c93"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000187.json.gz",
+      "bytes": 685286,
+      "sha256": "31e2ee6058e74c9d75b8e3e8f536ce983a39be505e7c063eb1fc5cf2c26b1910"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000193.json.gz",
+      "bytes": 685036,
+      "sha256": "eebf8eebd9eb8ce91935a8dccaa6a56b467574119eddc6081446d6e87a05e502"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000199.json.gz",
+      "bytes": 684701,
+      "sha256": "6c3954c4109a0c091dd327aded75ab3c08ec3f6ddbfe06798bf127f3388f97e7"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000211.json.gz",
+      "bytes": 685176,
+      "sha256": "deee7e7633059edc795970944d88cb4f6ede880648c417eef4ff74d342c23cec"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000213.json.gz",
+      "bytes": 685401,
+      "sha256": "582e33636cd0f3748243d9abc8c4e82c0f03503ffca44dae6b2f9bac8d13c686"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000231.json.gz",
+      "bytes": 685194,
+      "sha256": "562e4ee891215546c077d4e5fbdfa7c04ad19dfeb84857f5cd9d327ecb7222f7"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000249.json.gz",
+      "bytes": 684764,
+      "sha256": "bf29639bec6b504b8ac59b552402743017833acec1aaba19df4c8d80caa64edd"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000253.json.gz",
+      "bytes": 684861,
+      "sha256": "1b57fceb75e2d474ada57dadd44bfd127cc9476cffc38b10c7118c45c2f4706f"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000273.json.gz",
+      "bytes": 685341,
+      "sha256": "bcada31c643e5c8e3412fd561176929027f3be5a1fbf3ed7a8800d113e88cb67"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000289.json.gz",
+      "bytes": 685295,
+      "sha256": "f864e982024008163efde1dccff19d50109f8288e3467fade7c2e93622ab59b4"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000291.json.gz",
+      "bytes": 685099,
+      "sha256": "8bf06ac46959fde9098aea4b7295a13a03a5b02dce9afab4aa4229796f492b60"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000303.json.gz",
+      "bytes": 685114,
+      "sha256": "3b97b762ea3a73957662c48b002cd34be18f419e80be2fb987fe2c5da7c493d9"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000313.json.gz",
+      "bytes": 684641,
+      "sha256": "253e11ea3133c2b0f3f5c9fcf9c2632911cb89a8a17b38f7dd8ac8f32080a44d"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000333.json.gz",
+      "bytes": 685489,
+      "sha256": "d2fc59af851bc2252fd810e9dbc404330645d380d4f6d739fc77ae284aa0f4b4"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000357.json.gz",
+      "bytes": 685053,
+      "sha256": "e2eb3c55cf8f614fdd3579cca562eebe2d972c06b41715d864fd992df923e832"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000367.json.gz",
+      "bytes": 685006,
+      "sha256": "d0079e92e6a62ffeddf4593509d66cfe3cfb39a9d43f6fd029fd2c513d1f303c"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000381.json.gz",
+      "bytes": 684956,
+      "sha256": "505528d7dae865439ab45a6c133165f958e8cdc4f04ad47398e50ec0cdac2761"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000393.json.gz",
+      "bytes": 685307,
+      "sha256": "fbd88995523bbe872d70832483fcff3ec0c69b36aff3d7429898eb71acb653ee"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/data/target1000397.json.gz",
+      "bytes": 685242,
+      "sha256": "7e23d4eaa736bf6cdaf2d32753bcfc2d371e98d32d23c5ec5f3e24898a3c61e6"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/exact.cpp",
+      "bytes": 5835,
+      "sha256": "10f1d8b8bbf5d5533e552a3e8282c4725a882e1c96afb520aa99ef9c101adc31"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/export.py",
+      "bytes": 4371,
+      "sha256": "9c8b16211234d9d7ff3d525f4a64b517eb6662a11888f3051fe63adb2dd265d6"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/prepare.py",
+      "bytes": 5479,
+      "sha256": "ee09021faadf5c211b103031fe57f025a86e5443b437b63ed664a64c89614c42"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/receipt.json",
+      "bytes": 3951,
+      "sha256": "94b1022bc1231afa0161e04b22711f380f901a5cafd0adcf900277aa444abee0"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/recover_maps.py",
+      "bytes": 3371,
+      "sha256": "db769fb5013c86a5e8ecfbfa7311650b1dc05f2bf6bcaf772c6eab0507a4ce84"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/recover_targets.py",
+      "bytes": 5446,
+      "sha256": "d88bdcbf5cb9fc9186f1fb2de8ee4b6af6195c2ee6bbcb0ea4dca0ba9eb95ee9"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/replay.py",
+      "bytes": 1179,
+      "sha256": "af694054a0f3d6eed23e5baea983fff9069520e39950e6d5e0288d89976b4c99"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/run_modular.py",
+      "bytes": 2161,
+      "sha256": "cbc37a11d1022c0b9735b67d36f5e83f3929ffd3d5dc8d83ba8391d689dab34a"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/simultaneous.cpp",
+      "bytes": 10100,
+      "sha256": "4daed8aa1d973c7e9a75a74a905993f90ad557b197fc9a8074cc57ca72155d1e"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/ghost_deletion/target_seed.cpp",
+      "bytes": 2123,
+      "sha256": "698ca133288bc601349189c6bc2341650f12947be5b726d16169e880e86f76e4"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/README.md",
+      "bytes": 6688,
+      "sha256": "725779bd58207027c1afa1cec4f90fd8432c4524f902d2aef45a12da3b6cec8d"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/bundle.py",
+      "bytes": 3799,
+      "sha256": "f7b34a9dfc40bf56541361386dd84bdd163de8e38cf86292b99212ce79abdf86"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/exact.json.gz",
+      "bytes": 2576859,
+      "sha256": "2102cd4aeaef112bbd4161075aa032d54c90ea3f8055125b71cf244230a21225"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/manifest.json",
+      "bytes": 262536,
+      "sha256": "d550466d57f4751d20fa7b8e7840fc7e64990e2517470affb562444201a16ecc"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000003.json.gz",
+      "bytes": 42230,
+      "sha256": "d22b6f7f18256c13791dede9841c9952c86d894a9013c6c4c917a8829d4aadb2"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000033.json.gz",
+      "bytes": 42364,
+      "sha256": "b48e006e832fa6d8fb70603f846c7d5371fa8590ddaa8afb382761bb5f7ff8d2"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000037.json.gz",
+      "bytes": 42274,
+      "sha256": "b97632fa518a0e3808af35a72bdfc21917ef0f2ff3d2b4606b13bc3679c7109e"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000039.json.gz",
+      "bytes": 42267,
+      "sha256": "7eeed9c6b429f02de2f7ca3165f6893f9176f543f7aa65a85c27bfb34e13b191"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000081.json.gz",
+      "bytes": 42305,
+      "sha256": "9bf2f1e534049d835161dc92140590d8ec8798d4080de3453a292ef656270000"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000099.json.gz",
+      "bytes": 42374,
+      "sha256": "b77e493a423200a1105c0964a0b8d943c95514bafca4e5b8c147d9e71e3d4ca4"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000117.json.gz",
+      "bytes": 42325,
+      "sha256": "602f10d28360770bfbd4558d5db5c8e1778e77e8d7eebc41e19575188306b51f"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000121.json.gz",
+      "bytes": 42319,
+      "sha256": "f93ffc26dc2fa9f4bc65d6b0a444020f356f417345e15d8470e3dc7ed9b26ae0"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000133.json.gz",
+      "bytes": 42334,
+      "sha256": "083b28fe0482c68efa0659c31cb79114a307309612f1a90fde87d3df0a0c881f"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000151.json.gz",
+      "bytes": 42278,
+      "sha256": "d8203551e993e3211050b283b5972994e43c35c59683626dbfcb36d59b1c7f75"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000159.json.gz",
+      "bytes": 42435,
+      "sha256": "1d0522de7143592fed71703120958ee3d833194a5eafdeaa5b63ee31b2ddd45b"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000171.json.gz",
+      "bytes": 42363,
+      "sha256": "e3d3a824f34e7c685f00254495c79ec13d2d62a0d9e9c98986df6235b208db78"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000183.json.gz",
+      "bytes": 42363,
+      "sha256": "8b0e8c04befc8f42bc821d52ceedaeef34fb0bf6fa6f0f547311e750999259e1"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000187.json.gz",
+      "bytes": 42274,
+      "sha256": "ff4e09b9b03308309b82eea5b40322ec72c386332d715603c72a5c66886dbd99"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000193.json.gz",
+      "bytes": 42342,
+      "sha256": "c12a6f582d7e14ce20003e1af1cc8186f429762e055f4b3ed1fa792133d38b88"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/map1000199.json.gz",
+      "bytes": 42353,
+      "sha256": "9c4c1dee76d34ff18d42895b0a75c6549bcf3016d7d50ae430410db4abcf5fdc"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000003.json.gz",
+      "bytes": 19751,
+      "sha256": "cbef311142207eec940b6620d4ffbbfe1895fb39de2751a3293320dbfba1633e"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000033.json.gz",
+      "bytes": 19766,
+      "sha256": "e36a61b87e27cb82e402e2d45ea2b8fbf54600610c0d3d9454c5b6b060f0a33d"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000037.json.gz",
+      "bytes": 19762,
+      "sha256": "a64a19fad519ac9d566212ee8ca318a9c8ec15263e58a2258562d407c1d0878a"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000039.json.gz",
+      "bytes": 19767,
+      "sha256": "6d66f0ac1af0dd283fbffe6cde16f380e19f15c8fdb41666729f5d9c35a89862"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000081.json.gz",
+      "bytes": 19781,
+      "sha256": "43f5de4f7f8cce86349e51de8f6a4842e0e3a1350e98976f90134b18c3f4bb08"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000099.json.gz",
+      "bytes": 19776,
+      "sha256": "d9becf9917be7be79eb5c5e531c2c6b5efb11356f6c00f6c2016f2ff300bd71c"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000117.json.gz",
+      "bytes": 19770,
+      "sha256": "cc19156bd7e29ec766a5d9fdb16677e1775525aa2307eb3176157c32a1b72d56"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000121.json.gz",
+      "bytes": 19782,
+      "sha256": "25ed4a518ba46c3703629bbd919fccfd8868cb8b129010f543740b0e85da329f"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000133.json.gz",
+      "bytes": 19778,
+      "sha256": "4f2b9e70a290531ef868d5553c091dd5eb03addfac04b3706d58fbceb7890f8a"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000151.json.gz",
+      "bytes": 19803,
+      "sha256": "dbe949b22f965e9ec098d9619792e1b9640e1b84e4cbad134591b877e5f2a1f5"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000159.json.gz",
+      "bytes": 19775,
+      "sha256": "1ca21aee14594ae20bb0f3822800c05db95d1b8bd978025bdc35f34fd9fc4eed"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000171.json.gz",
+      "bytes": 19791,
+      "sha256": "994547623d05ba3d98cec76fa4106a84bf0445fccbdf7a5341e3fd2d4a919a5e"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000183.json.gz",
+      "bytes": 19771,
+      "sha256": "74d7e1b26665b748be8a309917ac7c64260d375dd8e1fcf14a828a117913dc5a"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000187.json.gz",
+      "bytes": 19771,
+      "sha256": "4710d40c82b1e51758f1bfc212ad5cd778003e66ffdd3f6cd395c8f323c9c49c"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000193.json.gz",
+      "bytes": 19757,
+      "sha256": "58ff3fe65ef65fdf13c9d053a123d4c9d4b3cfb48e78fe1b999241e60c10ad0b"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/data/target1000199.json.gz",
+      "bytes": 19788,
+      "sha256": "76406172d17891792a671c3ec3bcf3e647333d862ef6df26fc18d0668e5816e0"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/exact.cpp",
+      "bytes": 7313,
+      "sha256": "5a335ad0c386c695f1fd74fb06cab769a3f74bab8c2ba700e2609364c5436579"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/export.py",
+      "bytes": 3990,
+      "sha256": "bb825e1fd6e17138802ce0ca540b1b00ba07ecbc752ba13c1c196d0d3881cef7"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/prepare.py",
+      "bytes": 5732,
+      "sha256": "e3f6407c6e03db32fb0f86373cb8b990f959a2cb914f2fe50dcfb541a8b186ff"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/receipt.json",
+      "bytes": 4397,
+      "sha256": "727ba40373ea200bcc2c38c89cb34af96d88999a97fc4ee22c7552dc6bda0d99"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/recover_maps.py",
+      "bytes": 3375,
+      "sha256": "732b0088a5e3ff1137c14e8c402765cd2ab38453b1d8aa7b432a503405d3d93d"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/recover_targets.py",
+      "bytes": 5479,
+      "sha256": "c0d3015b8d9058fdc5d77b96fcc0ed7558485ce9b481216100716e9490f4804f"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/replay.py",
+      "bytes": 1081,
+      "sha256": "788a5bd28196bbb9c0dacd38ddd27d0f0da2b9c4d2002c2292a5a6a5e9e98243"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/run_modular.py",
+      "bytes": 2173,
+      "sha256": "339b816bd3bcf3af061c855ecd257e33dbbdcad10980b9ca56ad6d2ad9a2cf8d"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/simultaneous.cpp",
+      "bytes": 11255,
+      "sha256": "1e885222dbe7b31bf1ec4851cd0fb72f23ed6be7ff54f71e32ab010cdb51709b"
+    },
+    {
+      "path": "algorithms/physical_to80_20261213/scalar_deletion/target_seed.cpp",
+      "bytes": 2148,
+      "sha256": "14875e70a46110fd29a01fbe81c65748388f6f04da49b418b45b3252efb8bf07"
+    }
+  ],
+  "file_count": 108,
+  "bytes": 33168297,
+  "archive_restores": {
+    "ghost_deletion": {
+      "files": 7710,
+      "all_sha256_matched": true
+    },
+    "scalar_deletion": {
+      "files": 2496,
+      "all_sha256_matched": true
+    }
+  }
+}

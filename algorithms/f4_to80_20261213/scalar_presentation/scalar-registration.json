@@ -1,0 +1,20 @@
+{
+  "scientific_task": "Construct every shape(2,2,2) scalar highest tensor by the complete exterior-cube presentation and all native one-box transfer equations",
+  "frame_sha256": "434513ead6375da6b9e3fa6a933fe13a80d5ae02ed0e43f63f8b4a7a924aaf6b",
+  "types": 53,
+  "required_scalar_columns": 202,
+  "all_first_cube_branches_retained": 5,
+  "all_output_square_branches_retained": 2,
+  "full_transfer_inputs": 104,
+  "first_prime": 1000003,
+  "acceptance": "Every modular upper bound must equal the full character multiplicity; rational candidates require exact seed/power/transfer checks and independence before an exact claim.",
+  "processor_count": 1,
+  "processor_limit_seconds": 900,
+  "elapsed_limit_seconds": 900,
+  "address_space_limit_bytes": 4294967296,
+  "code_sha256": {
+    "prepare.py": "e172922503f49c70d280aa5e890b28c55d7115a41aa2dc691180d7489db4827d",
+    "scalar_mod.cpp": "73da032067b099bf3d3153a695fe58f0add291bfb7110aa9d69e746ebbc0d899"
+  },
+  "score_claim": 0
+}

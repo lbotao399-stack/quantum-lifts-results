@@ -1,0 +1,105 @@
+{
+  "passed": true,
+  "score_claim": 0,
+  "source_types": 53,
+  "source_columns": 202,
+  "target_types": 98,
+  "target_columns": 172,
+  "simultaneous_columns": 2163,
+  "largest_square": 132,
+  "literal_rational_coefficient_equations": 630932,
+  "source_scalar_kernel_sha256": "25475220d5d8fc6bab417e6c12e779fb8bf38594b758f054593b99325af291eb",
+  "complete_frame_sha256": "434513ead6375da6b9e3fa6a933fe13a80d5ae02ed0e43f63f8b4a7a924aaf6b",
+  "map_rational_sha256": "9afc8d490a4e8d17e57f1372a4589f07d037d75fd2314ff8a07bee670cae4462",
+  "raw_deletion_sha256": "9a80d8490f7eab4101f77090c8c25a059e4a5e86ec506e3db921401608e44294",
+  "source_input_sha256": {
+    "bundle.py": "f7b34a9dfc40bf56541361386dd84bdd163de8e38cf86292b99212ce79abdf86",
+    "exact.cpp": "5a335ad0c386c695f1fd74fb06cab769a3f74bab8c2ba700e2609364c5436579",
+    "export.py": "bb825e1fd6e17138802ce0ca540b1b00ba07ecbc752ba13c1c196d0d3881cef7",
+    "prepare.py": "e3f6407c6e03db32fb0f86373cb8b990f959a2cb914f2fe50dcfb541a8b186ff",
+    "recover_maps.py": "732b0088a5e3ff1137c14e8c402765cd2ab38453b1d8aa7b432a503405d3d93d",
+    "recover_targets.py": "c0d3015b8d9058fdc5d77b96fcc0ed7558485ce9b481216100716e9490f4804f",
+    "replay.py": "788a5bd28196bbb9c0dacd38ddd27d0f0da2b9c4d2002c2292a5a6a5e9e98243",
+    "run_modular.py": "339b816bd3bcf3af061c855ecd257e33dbbdcad10980b9ca56ad6d2ad9a2cf8d",
+    "simultaneous.cpp": "1e885222dbe7b31bf1ec4851cd0fb72f23ed6be7ff54f71e32ab010cdb51709b",
+    "target_seed.cpp": "14875e70a46110fd29a01fbe81c65748388f6f04da49b418b45b3252efb8bf07"
+  },
+  "inherited_native_sha256": {
+    "algorithms/f4_seventh_extension_20261212/core.h": "1abd55299af8a525e12540c1ea37d5641eb1ab4925874e459bb953135dfd0392",
+    "algorithms/f4_seventh_extension_20261212/prepare.py": "a6596c07e988bd8a43b2690581c40aabe61cebb2d458b529edae049e5e6ed196",
+    "algorithms/f4_seventh_extension_20261212/native.b64": "ded114d8c36fa4eded68f17c4f0ff5cb93aab6bafaa229646f6af3e1a84f9f6d",
+    "algorithms/f4_to80_20261213/reconstruct.py": "e0835a61719e1a8ed7c32ac2ea5719289fc3cadd3c27168cdbaa7c53d6c97554",
+    "algorithms/physical_to80_20261213/ghost_deletion/prepare.py": "ee09021faadf5c211b103031fe57f025a86e5443b437b63ed664a64c89614c42"
+  },
+  "target_primes": [
+    1000003,
+    1000033,
+    1000037,
+    1000039,
+    1000081,
+    1000099,
+    1000117,
+    1000121,
+    1000133,
+    1000151,
+    1000159,
+    1000171,
+    1000183,
+    1000187,
+    1000193,
+    1000199
+  ],
+  "map_primes": [
+    1000003,
+    1000033,
+    1000037,
+    1000039,
+    1000081,
+    1000099,
+    1000117,
+    1000121,
+    1000133,
+    1000151,
+    1000159,
+    1000171,
+    1000183,
+    1000187,
+    1000193,
+    1000199
+  ],
+  "maximum_map_numerator_denominator_bits": [
+    49,
+    52
+  ],
+  "maximum_target_numerator_denominator_bits": [
+    5,
+    5
+  ],
+  "exact_resources": {
+    "returncode": 0,
+    "wall_seconds": 18.624982345999342,
+    "user_seconds": 18.171633,
+    "system_seconds": 0.44817199999999996,
+    "maximum_resident_kilobytes": 145796,
+    "affinity": [
+      3
+    ],
+    "input_sha256": {
+      "colour.dat": "7fbdeda45a1e989cb12b822594fd84786e8bb8b38cd7607d2e34ec3a0a18fdd3",
+      "casimir.dat": "7f2f9fa215d353681aad5223487214dabd467a22c1c41c27782772e58eb41a96",
+      "source-rational.dat": "415bc4ed4743004db9c8d9b87e621a6c3425d2799bcfe5c3fef57a8f48551e1f",
+      "target-rational.dat": "87ad0146ddceb6c84e4b04cca0bbe5e8c2fbda0236626d906a77e163a6dd3e58",
+      "couplings.dat": "870bfd473a4cf0da15e07ef93ac156afc56f7cbde6f5786f15c13940ae967b2b",
+      "map-rational.dat": "9afc8d490a4e8d17e57f1372a4589f07d037d75fd2314ff8a07bee670cae4462",
+      "frame.dat": "ccddb87702c5b59b82e9a51190c6646114646a15870358ebbefe842fa900f72d",
+      "exact": "c28d5dd3dd4a8d35e2ebf6befe77c53c16f1bdb89480dcb8511a31900524604a"
+    }
+  },
+  "archive_manifest_sha256": "d550466d57f4751d20fa7b8e7840fc7e64990e2517470affb562444201a16ecc",
+  "archives": 33,
+  "archived_files": 2496,
+  "compressed_bytes": 3570448,
+  "archive_restore": "All 2496 file digests matched after restoration to a separate directory.",
+  "initial_reader_failure": "The inherited four-ghost reader correctly rejected a three-colour encoded row before reconstruction. A degree-three, two-branch reader was implemented and all literal equations passed.",
+  "remaining": "Complete S333 highest kernels and full differentiated-scalar/matter system; no induced-map decision."
+}

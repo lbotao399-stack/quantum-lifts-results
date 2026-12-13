@@ -1,0 +1,17 @@
+{
+  "scientific_task": "Construct a complete native exterior-cube coordinate frame and the full scalar one-box transfer without projections",
+  "input_commit": "c8a9e98ff1cbd57646423c81fd3ae1b14c32748d",
+  "method": "Literal lowest-vector equations, raising words, full invertible coordinate matrices, and exact rational evaluation of every exterior-square lowest vector wedged with every colour",
+  "complete_domains": {
+    "exterior_cube_words": 22100,
+    "exterior_cube_summands": [[0,0,0,0],[0,0,0,2],[0,1,0,0],[2,0,0,0],[0,0,2,0]],
+    "exterior_square_summands": [[1,0,0,0],[0,1,0,0]],
+    "requested_native_wedge_vectors": 104
+  },
+  "acceptance": "All 22100 frame columns must be present and independently invertible at every weight. Every rational wedge-coordinate reconstruction must match all native words. Finite-prime pivot choices only select a complete coordinate basis; no projection or omitted summand is permitted.",
+  "elapsed_limit_seconds": 900,
+  "processor_limit_seconds": 900,
+  "address_space_limit_bytes": 4294967296,
+  "processor_count": 1,
+  "score_claim": 0
+}
