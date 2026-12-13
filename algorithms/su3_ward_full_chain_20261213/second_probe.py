@@ -43,8 +43,7 @@ def timeout(*_):
     raise TimeoutError("registered elapsed cap reached")
 
 def serialize_terms(terms):
-    return [[[list((list(l[:2])+[list(l[2])], c)) for l,c in w], str(v)]
-             for w,v in sorted(part.items())] for part in terms]
+    return [[{"word": w, "coefficient": str(v)} for w,v in sorted(part.items())] for part in terms]
 
 def native_assignments(op, probes, arity):
     inputs = set()
