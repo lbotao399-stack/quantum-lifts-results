@@ -40,34 +40,11 @@ of dimension 16449134 decide the next incoming map. A positive fourth
 differential must certify both endpoint pages and every earlier image.
 The ghost-domain result alone earns zero points.
 
-## SU3: finish the remaining three components
+## SU3: five remaining routed second maps
 
-The [new full-column calculation](../../algorithms/su3_to80_20261213/README.md)
-proves that the second differential is zero for source lengths **10, 11
-and 12** in the dotted-first chain
+The registered level-29 chain is completely zero at all lengths and both parities ([PR20](../../algorithms/su3_ward_full_chain_20261213/README.md)). The latest [degree-eleven/twelve continuation](../../algorithms/su3_ward_next_20261213/RESULTS.md) completes the full native Ward identity through twelve active slots, with independent rational checks. Three weight exclusions and six further exclusions using the already proved closed width-three source modules leave five routed orbits. At the two possible length-four source charges the complete classical kernel vanishes by the literal field-strength commutator argument. Thus no length-four source contributes and the Ward bound of twelve suffices at all remaining lengths.
 
-`(1,0;7,4,2) → (2,1;6,3,1) → (3,2;5,2,0)`.
-
-The corresponding target lengths are 9, 10 and 11. The inherited complete
-reverse-Taylor descent and the exhaustive five possible polynomial image
-types exclude the actual target weight; all homogeneous first corrections
-remain. A fresh native five-slot replay checks 2048 colour assignments
-and 12288 rational equations. Source lengths 13 and 14 were already zero.
-
-Only source lengths **7, 8 and 9** remain in this chain. Test the complete
-second reverse-Ward identity through active-slot bounds 10, 9 and 8,
-respectively, with the unchanged native operators and the fully certified
-first-order packet. Register complete symbol domains and resource caps
-before these new evaluations. Preserve any nonzero defect, including its
-source and all four composites. If an identity fails, solve the actual
-native coupled equations; a failed symmetry argument does not decide the
-page map. If it passes, establish the full page descent and exhaustive
-target-weight test before asserting zero.
-
-The complete terminal dimensions `40,19,0` were already known. In
-particular the middle-terminal upper bound 521 in draft PR18 is weaker
-than the existing exact dimension 19. It must not trigger another search
-for a terminal rank already settled by the maximal-length theorem.
+The five remaining source weights are (1,0,5,4,4), (2,0,5,4,3), (2,0,4,4,4), (1,1,5,4,3), (1,1,4,4,4). The three possible nonzero diagram pairs are (5,3,3,3)->(7,5), (4,4,3,3)->(6,6), (4,3,3,3,1)->(6,5,1). Prioritize an actual complete native page-map or closed-source/target argument on these three pairs, preserving all homogeneous corrections and earlier images. A negative result is not a new F-E05 point. Do not rerun the already complete registered chain or another terminal rank.
 
 ## Orthogonal and other eligible gates
 
