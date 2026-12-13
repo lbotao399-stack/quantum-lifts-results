@@ -204,6 +204,9 @@ jobs:
         run: |
           python -B algorithms/f4_matter_extension_20261213/ten_type_compact_review.py --work "$RUNNER_TEMP/f4-coupled-review/control/0008" --weight 0 0 0 8 --output "$RUNNER_TEMP/f4-coupled-review/compact-independent.json"
           python -B algorithms/f4_matter_extension_20261213/review_global_plan.py --output "$RUNNER_TEMP/f4-coupled-review/global-plan-independent.json"
+      - name: Restore complete coefficients using only the frozen archive
+        run: |
+          python -B algorithms/f4_matter_extension_20261213/restore_first_four_certificate.py algorithms/f4_matter_extension_20261213/data/first-four-complete-certificate.tar.gz "$RUNNER_TEMP/f4-coupled-review/archive-restoration" --expand 0008 --elapsed-seconds 300
       - name: Preserve coupled ghost receipts
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
@@ -214,6 +217,9 @@ jobs:
             ${{ runner.temp }}/f4-coupled-review/control/*.json
             ${{ runner.temp }}/f4-coupled-review/ghost-work/*.log
             ${{ runner.temp }}/f4-coupled-review/ghost-work/*.stderr
+            ${{ runner.temp }}/f4-coupled-review/archive-restoration/*.json
+            ${{ runner.temp }}/f4-coupled-review/archive-restoration/*.stdout
+            ${{ runner.temp }}/f4-coupled-review/archive-restoration/*.stderr
           if-no-files-found: error
           retention-days: 14
 

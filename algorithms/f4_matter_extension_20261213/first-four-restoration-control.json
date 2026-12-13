@@ -1,0 +1,93 @@
+{
+  "archive_sha256": "2a50871ce27834668f941347e3e7e943461d682baea7fd4e8edb203764ad2ac3",
+  "every_bundled_file_authenticated": true,
+  "archived_files": 200,
+  "full_spectator_types": 53,
+  "full_spectator_copies": 202,
+  "complete_scalar_copies": 122,
+  "native_expansion": {
+    "input_type": "0008",
+    "scalar_copies": 2,
+    "all_six_exact_dictionaries_equal": true,
+    "all_original_precursor_files_equal": true,
+    "precursor_files": 60,
+    "full_scalar_bytes_equal": true,
+    "full_factored_bytes_equal": true,
+    "full_marked_bytes_equal": true,
+    "scalar_sha256": "9d6a161766b5f23391c66830d0f7985356bc51f5a8285005d9cb205a0c82fd51",
+    "marked_sha256": "092175387de71ee0328bc3443d9350a7ae21f0520ea88e1d42cee2dc03da004f"
+  },
+  "resources": [
+    {
+      "stage": "compile-export_spectator_certificate",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 15469680234,
+      "reported_user_seconds": "4.332452999999999",
+      "reported_system_seconds": "0.774435",
+      "children_peak_resident_kib": 338180
+    },
+    {
+      "stage": "compile-ten_type_scalar",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 30726391832,
+      "reported_user_seconds": "9.450954000000001",
+      "reported_system_seconds": "0.5530200000000001",
+      "children_peak_resident_kib": 396684
+    },
+    {
+      "stage": "compile-ten_type_factored",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 26240208338,
+      "reported_user_seconds": "7.961848999999999",
+      "reported_system_seconds": "0.6034799999999998",
+      "children_peak_resident_kib": 396684
+    },
+    {
+      "stage": "rebuild-all-coefficient-dictionaries",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 14217986164,
+      "reported_user_seconds": "4.602421",
+      "reported_system_seconds": "0.022509000000000112",
+      "children_peak_resident_kib": 396684
+    },
+    {
+      "stage": "generate-0008",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 888353792,
+      "reported_user_seconds": "0.26580099999999973",
+      "reported_system_seconds": "0.01497499999999996",
+      "children_peak_resident_kib": 396684
+    },
+    {
+      "stage": "assemble-0008",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 134246198,
+      "reported_user_seconds": "0.03978900000000252",
+      "reported_system_seconds": "0.0",
+      "children_peak_resident_kib": 396684
+    },
+    {
+      "stage": "factor-0008",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 314802834,
+      "reported_user_seconds": "0.08840000000000003",
+      "reported_system_seconds": "0.011479000000000017",
+      "children_peak_resident_kib": 396684
+    },
+    {
+      "stage": "reconstruct-0008",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 18527058877,
+      "reported_user_seconds": "5.928820999999999",
+      "reported_system_seconds": "0.09454200000000013",
+      "children_peak_resident_kib": 396684
+    }
+  ],
+  "score_credit": 0,
+  "passed": true,
+  "elapsed_nanoseconds": 107338081729,
+  "cpu_nanoseconds": 714808923,
+  "peak_resident_kib": 19664,
+  "elapsed_ceiling_seconds": 900,
+  "resource_scope": "one core,12GiB address space,2GiB single file"
+}
