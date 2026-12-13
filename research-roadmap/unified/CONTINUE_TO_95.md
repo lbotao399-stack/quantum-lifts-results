@@ -1,4 +1,6 @@
-# Continue quantum lifts to 95
+# Historical continuation toward 95
+
+**Superseded by the latest user target of 80:** follow [CONTINUE_TO_80.md](CONTINUE_TO_80.md). This file preserves the earlier plan.
 
 User objective: an independently verified canonical score of at least 95
 under the existing unified rubric. The reviewed score is 76, with 46 of 67

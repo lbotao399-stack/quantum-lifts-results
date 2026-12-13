@@ -4,7 +4,7 @@
 
 **76/100**; raw earned points **76/100**; **46/67** gates met.
 
-Rubric 1.0 · 2026-12-12 · Asia/Shanghai
+Rubric 1.0 · 2026-12-13 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
@@ -107,8 +107,8 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
-| F-E05 | None | Construct full native constraints without projections for the level29 dotted-first charges (1,0,7,4,2),(2,1,6,3,1),(3,2,5,2,0), retaining all 1513819 finite-colour cochains by length, all homogeneous first corrections and complete endpoint page quotients. No positive map follows from these dimensions. |
-| F-E06 | None | Resolve the F4 third-order target survival by the full augmented row-space test (658486+2) by 5584247, then construct the complete fourth-order correction chain and certify a nonzero page map if one exists. Retain every finite relation and homogeneous correction; no score for a zero answer. |
+| F-E05 | None | Decide the remaining source lengths 7,8,9 in the full chain(1,0;7,4,2)->(2,1;6,3,1)->(3,2;5,2,0). Establish complete second reverse-Ward identities through 10,9,8 active slots and their page descent, or solve the complete native coupled equations with all homogeneous corrections and both endpoint quotients. |
+| F-E06 | None | Build every shape (3,3,3) scalar highest tensor and the complete literal marked/matter equations on 30112 ghost-spin coordinates. Solve the full dual extension retaining both old homogeneous freedoms and both compatibility rows. Then, if third-page survival holds, decide the complete fourth-order map with both endpoint pages certified. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 

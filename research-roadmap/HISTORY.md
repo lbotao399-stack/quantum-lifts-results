@@ -1,5 +1,13 @@
 # Roadmap history
 
+## 2026-12-13 — Complete native equation kernels; target 80, score 76 unchanged
+
+The user revised the objective from 95 to 80. The [current continuation](unified/CONTINUE_TO_80.md) retains every original test, weight, dependency, resource rule and ceiling. All 46 earned gates remain unchanged; this round earns zero new points.
+
+Scientific commit `c8a9e98ff1cbd57646423c81fd3ae1b14c32748d` publishes the complete F4 pure-ghost and dotted-spin equations, all 190 scalar types and every ghost multiplicity. Independent rational verification gives 30112 invariant coordinates and classical rank at least `658486−30112=628374`. All 1552 raw files are archived. The full differentiated-scalar/matter extension, both homogeneous dual freedoms and both compatibility rows remain open.
+
+Scientific commit `9a31bb6afbf1a551feb7a153f550a155e856c198` proves zero second differentials for complete source lengths 10,11,12 in the selected SU(3) level 29 chain, including all finite relations and homogeneous corrections. Source lengths 7,8,9 remain. The standalone exact JavaScript ghost replay closes the missing independent artifact in draft PR18. The old middle-terminal dimension is 19; its weaker bound 521 is not new frontier progress.
+
 ## 2026-12-12 — Independently integrate 76 points and compute the next complete lift inputs
 
 The [independent review](unified/reviews/2026-12-12-score-integration/README.md) authenticates all eight original gains in PR15 and PR16. Both are merged: default-branch score 66 becomes **76/100**, with **46/67** gates met. This integration earns no additional research points. All original tests, weights, scopes, prerequisites, resource limits and ceilings are unchanged. Historical failed attempts and the failed ancillary physical norm-loss prediction remain recorded.
