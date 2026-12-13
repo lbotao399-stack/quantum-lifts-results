@@ -1,0 +1,68 @@
+{
+  "schema": "f4-ten-type-independent-scalar-batches-v1",
+  "registration_sha256": "fd7bf2ff57069f321465c9a1be727a4e7b2438bac3870a78278d2801e93fbdae",
+  "input_weight": [
+    0,
+    0,
+    0,
+    8
+  ],
+  "complete_scalar_multiplicity": 2,
+  "requested_columns": [
+    0,
+    2
+  ],
+  "scalar_sha256": "9d6a161766b5f23391c66830d0f7985356bc51f5a8285005d9cb205a0c82fd51",
+  "marked_sha256": "092175387de71ee0328bc3443d9350a7ae21f0520ea88e1d42cee2dc03da004f",
+  "batches": [
+    {
+      "highest_presentations_checked": 20,
+      "second_third_transfer_residual_rows": 0,
+      "first_second_transfer_residual_rows": 0,
+      "first_transfer_reconstructed_coordinates": 7810,
+      "nonzero_marked_rows_compared_in_batch": 60235,
+      "columns": [
+        0,
+        2
+      ],
+      "all_scalar_file_rows": 964,
+      "all_marked_file_rows": 60235,
+      "all_highest_and_both_transfer_equations_passed": true,
+      "complete_literal_marked_coefficients_agree": true
+    }
+  ],
+  "status": "verified_full_type",
+  "complete_scalar_basis_verified": true,
+  "complete_marked_factor_verified": true,
+  "score_credit": 0,
+  "coordinate_independence": {
+    "selected_coordinate_labels": [
+      [
+        1,
+        3670016,
+        246290604621824
+      ],
+      [
+        4,
+        3145729,
+        175921862541312
+      ]
+    ],
+    "full_rational_coordinate_minor": [
+      [
+        "-5292967680",
+        "-103783680"
+      ],
+      [
+        "-3063060",
+        "0"
+      ]
+    ],
+    "exact_rational_determinant": "-317895638860800",
+    "rank": 2,
+    "modular_selection_only": true
+  },
+  "elapsed_nanoseconds": 196122899249,
+  "cpu_nanoseconds": 130670629982,
+  "peak_resident_kib": 434232
+}

@@ -4,7 +4,9 @@ All ten admissible scalar/ghost input types have now been matched against
 the complete marked ghost tensors in the original metric. The calculation
 retains all 18 ghost columns, hence all 1117 original scalar/ghost
 variables. Both implementations recover every original contraction in
-all 52 colours. They compare the sum of **all 171 adjoint output types**.
+all 52 colours. They compare the sum over **all 171 input/output coupling
+pairs**. This is the total across ten inputs, not a count of distinct
+output labels.
 
 The four-ghost highest coordinate for output (1,0,0,6) is the single native
 exterior word **(20,21,45,47)**. Coefficients below use the published native
@@ -88,3 +90,9 @@ selected constants are `data/ten-type-ghost-selected.txt`. Both production
 and independent receipts pin their input and source hashes. The review
 reads only the pinned native Lie algebra, the previously certified
 complete marked ghost archive, and the new factor files.
+
+The stable producer-receipt key `all_adjoint_output_types` stores that
+aggregate count of input/output coupling pairs. Each per-input
+`all_adjoint_output_types` count in the independent receipt counts the
+distinct allowed outputs for that fixed input. No frozen numeric data or
+coefficient has been changed by this clarification.

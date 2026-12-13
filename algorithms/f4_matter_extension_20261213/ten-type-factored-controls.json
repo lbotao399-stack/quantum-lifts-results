@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "all_spectator_types": 53,
+  "all_spectator_copies": 202,
+  "controls": [
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "scalar_copies": 2,
+      "full_native_rows_compared": 60235,
+      "byte_for_byte_equal": true,
+      "native_bytes": 3061637,
+      "native_sha256": "092175387de71ee0328bc3443d9350a7ae21f0520ea88e1d42cee2dc03da004f",
+      "factored_sha256": "2bb7e04a9d59486777a4d5e4459820ff0c0635461b69a68be16d8de18c3cd3c2",
+      "factored_header": [
+        2,
+        988
+      ],
+      "resources": [
+        {
+          "stage": "compile",
+          "exit_code": 0,
+          "elapsed_nanoseconds": 18092369821,
+          "reported_user_seconds": "7.859044",
+          "reported_system_seconds": "1.076284",
+          "peak_resident_kib": 380324
+        },
+        {
+          "stage": "factor",
+          "exit_code": 0,
+          "elapsed_nanoseconds": 214609220,
+          "reported_user_seconds": "0.0765520000000004",
+          "reported_system_seconds": "0.008869000000000016",
+          "peak_resident_kib": 380324
+        },
+        {
+          "stage": "reconstruct",
+          "exit_code": 0,
+          "elapsed_nanoseconds": 12381855320,
+          "reported_user_seconds": "6.097192999999999",
+          "reported_system_seconds": "0.025484000000000062",
+          "peak_resident_kib": 380324
+        }
+      ]
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "scalar_copies": 37,
+      "full_native_rows_compared": 50121,
+      "byte_for_byte_equal": true,
+      "native_bytes": 106271653,
+      "native_sha256": "9632263d2920e10b1073004b9c82321b7f6bc400ae60d927aab3de9aa6eb6308",
+      "factored_sha256": "a8164caff274c35a9579925b7044efa5e715e7553b3912c7cece21b87d430a36",
+      "factored_header": [
+        37,
+        1239
+      ],
+      "resources": [
+        {
+          "stage": "factor",
+          "exit_code": 0,
+          "elapsed_nanoseconds": 169715309,
+          "reported_user_seconds": "0.10317599999999999",
+          "reported_system_seconds": "0.007951999999999999",
+          "peak_resident_kib": 9600
+        },
+        {
+          "stage": "reconstruct",
+          "exit_code": 0,
+          "elapsed_nanoseconds": 74319655649,
+          "reported_user_seconds": "71.894336",
+          "reported_system_seconds": "0.9952700000000001",
+          "peak_resident_kib": 368904
+        }
+      ]
+    }
+  ],
+  "source_sha256": "06e4890baa1cb980ad574fddad0f375477551675865e9f2c81f733ca1ca14a0f",
+  "scope": "Exact complete native inverse controls for2and37scalar copies. Other types require their complete highest/transfer kernels and full marked coupling.",
+  "score_credit": 0
+}

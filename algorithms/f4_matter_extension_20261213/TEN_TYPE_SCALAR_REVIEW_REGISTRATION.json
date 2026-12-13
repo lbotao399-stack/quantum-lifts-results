@@ -1,0 +1,123 @@
+{
+  "registered_utc": "2026-12-13T17:32:20.981343+00:00",
+  "objective": "Independently verify every completed scalar column against all highest presentations, both complete adjacent transfers, and every literal native marked coefficient; use exact rational coordinate minors to prove all columns independent and compare multiplicities with the complete character.",
+  "source_sha256": {
+    "algorithms/f4_matter_extension_20261213/ten_type_scalar_review.py": "8c2cc3b7b81794ec08c41b1492718f5913e396d0b2e928d62e3e1dc8e7a8cec1",
+    "algorithms/f4_matter_extension_20261213/ten_type_native.py": "b72ebab67dbf45ae5fd906f5e7ef830589b3457fdd23a6260bdb89a82cafdd3c",
+    "algorithms/f4_matter_extension_20261213/scalar_pilot_review.py": "2db57919f34b02daf2eb7eff7a68e60888bc7abc120fe7d781d27c93fecd2518",
+    "algorithms/f4_seventh_extension_20261212/native.b64": "ded114d8c36fa4eded68f17c4f0ff5cb93aab6bafaa229646f6af3e1a84f9f6d"
+  },
+  "complete_character_sha256": "bd81985949db2ddb693e39484a44b8a7e74edf580712bc4cf590ec104d85c243",
+  "input_types": [
+    {
+      "highest_weight": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "complete_scalar_multiplicity": 37
+    },
+    {
+      "highest_weight": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "complete_scalar_multiplicity": 2
+    },
+    {
+      "highest_weight": [
+        0,
+        0,
+        1,
+        5
+      ],
+      "complete_scalar_multiplicity": 44
+    },
+    {
+      "highest_weight": [
+        0,
+        0,
+        2,
+        4
+      ],
+      "complete_scalar_multiplicity": 39
+    },
+    {
+      "highest_weight": [
+        0,
+        1,
+        0,
+        4
+      ],
+      "complete_scalar_multiplicity": 118
+    },
+    {
+      "highest_weight": [
+        1,
+        0,
+        1,
+        4
+      ],
+      "complete_scalar_multiplicity": 100
+    },
+    {
+      "highest_weight": [
+        1,
+        0,
+        1,
+        5
+      ],
+      "complete_scalar_multiplicity": 16
+    },
+    {
+      "highest_weight": [
+        1,
+        1,
+        0,
+        4
+      ],
+      "complete_scalar_multiplicity": 51
+    },
+    {
+      "highest_weight": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "complete_scalar_multiplicity": 113
+    },
+    {
+      "highest_weight": [
+        2,
+        0,
+        0,
+        6
+      ],
+      "complete_scalar_multiplicity": 5
+    }
+  ],
+  "complete_scalar_copies": 525,
+  "complete_original_coupled_variables": 1117,
+  "resources": {
+    "cpu_cores": 1,
+    "address_space_bytes": 12884901888,
+    "cpu_seconds": 880,
+    "elapsed_seconds": 900,
+    "column_batch_width": 2
+  },
+  "attempt_scope": "Each separately named review attempt has this fixed cap. Complete input files are hashed before and after; all requested columns are divided into consecutive batches of width2. A partial attempt keeps every completed batch and cannot certify unexamined columns. The original scientific construction budget is unchanged.",
+  "control": "First verify the complete two-copy type(0,0,0,8), comparing every scalar and marked native coordinate through the independent tuple implementation. No C++ producer or recurrence is imported.",
+  "completeness": "The five complete exterior-cube irreducible branches and both complete exterior-square irreducible branches are reconstructed from all native exterior words. All scalar highest equations and both adjacent transfers are checked exactly. An independent full-order rational coordinate minor proves independence; equality with the complete Schur character proves completeness for the stated input type.",
+  "accepted_statuses": [
+    "verified_full_type",
+    "verified_complete_column_batch"
+  ],
+  "full_acceptance": "Every column of all ten types must have a completed authenticated check before all525-copy scalar/marked acceptance. These checks alone make no assertion about the rank or kernel of the full1117-variable coupled marked map.",
+  "old_homogeneous_dual_coordinates_required": 2,
+  "compatibility_rows_required": 2,
+  "score_credit": 0
+}
