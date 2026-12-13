@@ -1,0 +1,27 @@
+{
+  "registered_utc": "2026-12-13T17:08:29.990334+00:00",
+  "objective": "Compute the complete Weyl-invariant Cartan polynomial target, retaining the two-dimensional traceless Cartan and all exterior ghost coordinates, at mixed rotation-highest weight (6,5,1,0,0) and every length1 through12. Determine whether constructed images saturate this independent target bound; assume no dimension in advance.",
+  "Weyl_conjugacy_classes_size_trace_determinant": [
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      3,
+      0,
+      -1
+    ],
+    [
+      2,
+      -1,
+      1
+    ]
+  ],
+  "ghost_mode_rule": "For each nonzero dotted jet, multiply the exterior-character factor 1 + trace*t*x^a*y^b + determinant*t^2*x^(2a)*y^(2b). Retain plus<=7,minus<=5,length<=11.",
+  "scalar_rule": "Exactly one even scalar jet, in the same Cartan standard representation, with every nonnegative dotted degree retained.",
+  "highest_rule": "At fixed total dotted degree eleven, subtract ordinary weight(7,4) from weight(6,5); one flavour1 scalar is already flavour-highest.",
+  "acceptance": "Exact integer Weyl character average and nonnegative highest dimensions; only a Cartan polynomial target bound is claimed. No conclusion about the kernel of the full native restriction without complementary native rank evidence.",
+  "implementation_sha256": "fa866bee9e20310e1421ead2b0df98ec9373360901328626a4c3bfc42df3fa84",
+  "score_change": 0
+}

@@ -1,0 +1,32 @@
+{
+  "registration_sha256": "27be40793240a687f60a364869b326c5571e61722984728e9d5414f6706b7409",
+  "start_utc": "2026-12-13T17:03:15.192149+00:00",
+  "native_arguments": [
+    "SU3",
+    1,
+    0,
+    0,
+    6,
+    5,
+    8,
+    1000003,
+    874747288,
+    "edge"
+  ],
+  "status": "timeout",
+  "stdout": "attempt-001.stdout.part",
+  "stderr": "attempt-001.stderr.txt",
+  "driver_sha256": "4d2f8af9ebbf831a9fddc97a673178b20c3ba26369df2a3748ac4ce17eadb4c6",
+  "binary_sha256": "c5101e42d322c0bd8d216c8636ef685f41dce4f8af1bfc352b58a30bb09d4039",
+  "exit_code": -15,
+  "elapsed_ns": 1800012323127,
+  "user_cpu_seconds": 1760.128231,
+  "system_cpu_seconds": 2.314056,
+  "cumulative_peak_rss_kib": 456092,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "01485e3c15078e0b6067e1435844244c75979260e899987bab785dd81410a85f",
+  "checkpoint": "attempt-001.checkpoint.json",
+  "checkpoint_sha256": "7d616fea4b0daf8be8dd6d0e48369417f01e218745f65f42964898e88283d51e",
+  "checkpoint_stage": "classical_partial",
+  "checkpoint_rank_lower_bound": 2174
+}

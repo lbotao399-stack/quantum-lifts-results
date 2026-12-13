@@ -108,6 +108,15 @@ jobs:
           python -B algorithms/su3_native_continuation_20261213/review_resource_profile.py
           cp algorithms/su3_native_continuation_20261213/review_constructive_minors.json "$RUNNER_TEMP/native-review/"
           cp algorithms/su3_native_continuation_20261213/review_resource_profile.json "$RUNNER_TEMP/native-review/"
+      - name: Verify the two-prime acceptance and selected literal-column controls
+        run: |
+          python -B algorithms/su3_native_continuation_20261213/review_length_seven_acceptance.py
+          python -B algorithms/su3_remaining_orbits_20261213/cartan_polynomial_census.py --verify algorithms/su3_remaining_orbits_20261213/cartan_polynomial_census.json
+          python -B algorithms/su3_remaining_orbits_20261213/review_minor_columns.py --repository native-public
+          python -B algorithms/su3_remaining_orbits_20261213/review_minor_columns_final_pivots.py
+          cp algorithms/su3_native_continuation_20261213/review_length_seven_acceptance.json "$RUNNER_TEMP/native-review/"
+          cp algorithms/su3_remaining_orbits_20261213/review_minor_columns.json "$RUNNER_TEMP/native-review/"
+          cp algorithms/su3_remaining_orbits_20261213/review_minor_columns_final_pivots.json "$RUNNER_TEMP/native-review/"
       - name: Preserve exact review receipts
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
