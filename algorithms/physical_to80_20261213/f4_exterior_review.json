@@ -1,0 +1,202 @@
+{
+  "passed": true,
+  "native_compressed_sha256": "2246b69a5339fbeccecbdbe9551dbe863b161ac347077cf0c24eafd91c6af26b",
+  "elementary_casimir_vectors_checked": 52,
+  "complete_two_slot_inputs_checked": 1326,
+  "literal_two_slot_output_coefficients_checked": 9735,
+  "positive_contravariant_cartan_pivots": [
+    "4",
+    "3",
+    "2/3",
+    "1/2"
+  ],
+  "positive_contravariant_root_lines": 48,
+  "anti_automorphism_pairs_checked": 2704,
+  "records": [
+    {
+      "degree": 3,
+      "exterior_dimension": 22100,
+      "decomposition": [
+        {
+          "highest_weight": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "multiplicity": 1,
+          "dimension": 1,
+          "casimir": 0
+        },
+        {
+          "highest_weight": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "multiplicity": 1,
+          "dimension": 324,
+          "casimir": 26
+        },
+        {
+          "highest_weight": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "multiplicity": 1,
+          "dimension": 19448,
+          "casimir": 54
+        },
+        {
+          "highest_weight": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "multiplicity": 1,
+          "dimension": 1274,
+          "casimir": 36
+        },
+        {
+          "highest_weight": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "multiplicity": 1,
+          "dimension": 1053,
+          "casimir": 40
+        }
+      ],
+      "bracket_kernel": [
+        {
+          "highest_weight": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "multiplicity": 1,
+          "dimension": 19448,
+          "casimir": 54
+        }
+      ],
+      "bracket_rank": 2652
+    },
+    {
+      "degree": 4,
+      "exterior_dimension": 270725,
+      "decomposition": [
+        {
+          "highest_weight": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "multiplicity": 1,
+          "dimension": 324,
+          "casimir": 26
+        },
+        {
+          "highest_weight": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 4096,
+          "casimir": 39
+        },
+        {
+          "highest_weight": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "multiplicity": 1,
+          "dimension": 19448,
+          "casimir": 54
+        },
+        {
+          "highest_weight": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 205751,
+          "casimir": 72
+        },
+        {
+          "highest_weight": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "multiplicity": 1,
+          "dimension": 52,
+          "casimir": 18
+        },
+        {
+          "highest_weight": [
+            1,
+            0,
+            0,
+            2
+          ],
+          "multiplicity": 1,
+          "dimension": 10829,
+          "casimir": 48
+        },
+        {
+          "highest_weight": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "multiplicity": 1,
+          "dimension": 29172,
+          "casimir": 60
+        },
+        {
+          "highest_weight": [
+            2,
+            0,
+            0,
+            0
+          ],
+          "multiplicity": 1,
+          "dimension": 1053,
+          "casimir": 40
+        }
+      ],
+      "bracket_kernel": [
+        {
+          "highest_weight": [
+            0,
+            0,
+            2,
+            1
+          ],
+          "multiplicity": 1,
+          "dimension": 205751,
+          "casimir": 72
+        }
+      ],
+      "bracket_rank": 64974
+    }
+  ],
+  "proof_identity": "Positive contravariant adjoint square of the complete bracket contraction is(18r-Casimir)/2; extend the checked two-slot identity by summing over every pair of exterior slots.",
+  "scope": "Complete native A3 and A4 bracket kernels and their irreducibility; no higher-differential decision."
+}

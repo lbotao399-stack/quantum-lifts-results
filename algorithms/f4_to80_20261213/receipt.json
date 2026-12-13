@@ -1,0 +1,102 @@
+{
+  "exact_paired_dimension": 30112,
+  "scalar_types": 190,
+  "scalar_copies": 16151,
+  "nonzero_ghost_types": 97,
+  "independent_rational_ghost_columns": 182,
+  "full_classical_rank_lower_bound": 628374,
+  "retained_homogeneous_dual_variables": 2,
+  "complete_dual_variable_count_before_matter_equations": 30114,
+  "compatibility_rows_retained": 2,
+  "compatibility_row_rank": "unknown",
+  "gate_status_change": false,
+  "score_change": 0,
+  "independent_review": "algorithms/physical_to80_20261213/F4_REVIEW.md",
+  "archives": "data/manifest.json",
+  "sha256": {
+    "algorithms/f4_seventh_extension_20261212/big.h": "e2fad3db110d8dc7e23fc3c03567e0b93222f89d440f0624e1bf433757c58180",
+    "algorithms/f4_seventh_extension_20261212/core.h": "1abd55299af8a525e12540c1ea37d5641eb1ab4925874e459bb953135dfd0392",
+    "algorithms/f4_seventh_extension_20261212/native.b64": "ded114d8c36fa4eded68f17c4f0ff5cb93aab6bafaa229646f6af3e1a84f9f6d",
+    "algorithms/f4_seventh_extension_20261212/prepare.py": "a6596c07e988bd8a43b2690581c40aabe61cebb2d458b529edae049e5e6ed196",
+    "algorithms/f4_to80_20261213/REGISTRATION.json": "3b9d77f43282deb94ccff746cfae7812ae6213f193a860c79a2fc209f3a35016",
+    "algorithms/f4_to80_20261213/bundle.py": "54e9f3d467df51778e99e9f4a703f830ecdee300e1c519eb6a66d6ec161a90f4",
+    "algorithms/f4_to80_20261213/character.py": "01b885f1d59d11d093abc4703686e96b41c4f3c6a06359c7aadb688f68336b25",
+    "algorithms/f4_to80_20261213/ghost4_exact.cpp": "bab7111490848dc8ee75c556292c70f586743ed70c8efe32db28770a97c4312c",
+    "algorithms/f4_to80_20261213/ghost4_mod.cpp": "055152330ddc650b46a237954797faad0c0b8fcd7596e51da94816e773a83fd8",
+    "algorithms/f4_to80_20261213/prepare_ghost4.py": "5598b62d4335d7962ab8c85b58aacc537650b95a25b8ec570c50bf86b29f7188",
+    "algorithms/f4_to80_20261213/reconstruct.py": "e0835a61719e1a8ed7c32ac2ea5719289fc3cadd3c27168cdbaa7c53d6c97554",
+    "algorithms/f4_to80_20261213/replay.py": "727716d2bb9fa390772252ef32030a42629484cccd343954849fc481793daef8",
+    "algorithms/physical_to80_20261213/F4_REVIEW.md": "45e6aa9d42c21839461cc8c011fd6f0d4415f9272fc7d2542fb041b925487384",
+    "algorithms/physical_to80_20261213/f4_exterior_review.json": "dd1dcb962b98049fc585ce49d0a72bf8bcbaa87c62d1e8bee694cf7add653bf1",
+    "algorithms/physical_to80_20261213/f4_exterior_review.py": "c8bb60ef35ebb1a92339c2b2735f75df1710d9daf00f3f7293c9d3a7cd249236",
+    "algorithms/physical_to80_20261213/f4_ghost4_review.json": "6202a6be22ab274128cb41e7975b756ae44f6e30bb7f0a0b8e56cdfa860696b5",
+    "algorithms/physical_to80_20261213/f4_ghost4_review.py": "3f1debcf9c71e0d9a6b074ae689fb78f62cf4f2a44beef331dae969d8801526f",
+    "algorithms/physical_to80_20261213/f4_schur333.json": "bd81985949db2ddb693e39484a44b8a7e74edf580712bc4cf590ec104d85c243",
+    "algorithms/physical_to80_20261213/f4_schur333.py": "8486869697bcca4214b63a96501a512779abc0f203bd93c5fca6e04d2b7904c8"
+  },
+  "reproduction_input_equality": {
+    "colour.dat": "7fbdeda45a1e989cb12b822594fd84786e8bb8b38cd7607d2e34ec3a0a18fdd3",
+    "types.dat": "31096c256e29e752ce06f9eb88079c5629951e338783dfdc11f333c586ca2462"
+  },
+  "known_attempts": [
+    {
+      "stage": "original timing wrapper",
+      "result": "/usr/bin/time unavailable; no scientific process executed"
+    },
+    {
+      "stage": "two-prime rational reconstruction",
+      "result": "insufficient modulus",
+      "failed_coefficients": 18055
+    },
+    {
+      "stage": "eight-prime rational reconstruction",
+      "result": "all coefficients reconstructed and verified independently"
+    }
+  ],
+  "published_restore_replay": {
+    "restore-resource.json": {
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/babc3d6dfc3f/quantum-lifts-results/algorithms/f4_to80_20261213/bundle.py",
+        "--restore",
+        "--output",
+        "/workspace/scratch/babc3d6dfc3f/f4-published-replay"
+      ],
+      "exit_code": 0,
+      "elapsed_nanoseconds": 239123310,
+      "reported_user_seconds": "0.094983",
+      "reported_system_seconds": "0.143756",
+      "cumulative_children_peak_resident_kib": 23800
+    },
+    "compile-rational-resource.json": {
+      "command": [
+        "g++",
+        "-std=c++17",
+        "-O3",
+        "/workspace/scratch/babc3d6dfc3f/quantum-lifts-results/algorithms/f4_to80_20261213/ghost4_exact.cpp",
+        "-lgmpxx",
+        "-lgmp",
+        "-o",
+        "/workspace/scratch/babc3d6dfc3f/f4-published-replay/ghost4_exact"
+      ],
+      "exit_code": 0,
+      "elapsed_nanoseconds": 3138102819,
+      "reported_user_seconds": "2.360732",
+      "reported_system_seconds": "0.7733869999999999",
+      "cumulative_children_peak_resident_kib": 289052
+    },
+    "rational-verification-resource.json": {
+      "command": [
+        "/workspace/scratch/babc3d6dfc3f/f4-published-replay/ghost4_exact",
+        "exact-seeds.txt"
+      ],
+      "exit_code": 0,
+      "elapsed_nanoseconds": 2451935188,
+      "reported_user_seconds": "2.4340189999999997",
+      "reported_system_seconds": "0.008342000000000072",
+      "cumulative_children_peak_resident_kib": 289052
+    },
+    "exact_verifier_summary": "verified_types 190 nonzero_types 97 exact_paired_kernel_dimension 30112"
+  }
+}
