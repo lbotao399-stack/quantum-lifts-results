@@ -1,0 +1,54 @@
+{
+  "base": "504ca007f421e5991d5d8b78b4e1894a09cdb24c",
+  "objective": "Decide full SU3 level-29 source lengths 7,8,9 without projections; retain every correction and incoming image. A failed Ward identity is not a nonzero page map.",
+  "coordinate": "Focus SU3 only: concurrent branch research/quantum-lift80-native-corrections-20261213 at 1ada33075fda050019f84e80f439f0dc0e3ff7b9 is computing F4 scalar and ghost deletion maps.",
+  "registered_second_symbols": {
+    "flavour_shift": [
+      -2,
+      -1,
+      -2
+    ],
+    "exact_degrees": [
+      {
+        "degree": 8,
+        "pairs": 26,
+        "triples": 432,
+        "pair_inputs": 1664,
+        "triple_inputs": 219904
+      },
+      {
+        "degree": 9,
+        "pairs": 45,
+        "triples": 1089,
+        "pair_inputs": 2880,
+        "triple_inputs": 555328
+      },
+      {
+        "degree": 10,
+        "pairs": 75,
+        "triples": 2372,
+        "pair_inputs": 4800,
+        "triple_inputs": 1210880
+      }
+    ],
+    "inherited_through_7": {
+      "pairs": 18,
+      "triples": 176,
+      "pair_inputs": 1152,
+      "triple_inputs": 89152
+    },
+    "method": "Exact faithful universal tensor tests, first replay against inherited exhaustive domain. Input metric lowering, all output label pairs, graded output polarization; retain four composite coefficient maps on any defect. No projection. Complete universal spanning and determinant from UNIVERSAL_COLOUR.md."
+  },
+  "first_order": {
+    "required_for_source_length_7": 10,
+    "existing_bound": 9,
+    "new_degree_10_single_inputs": 608,
+    "new_degree_10_pair_inputs": 255728,
+    "decision": "Extend and verify the original first-order equations in native SU3; do not extrapolate from the degree-nine coefficients. Second-order tests at degree 10 use only degree-nine P1 coefficients, but source-page descent through 10 also requires first-order extension."
+  },
+  "resources": {
+    "scope": "Non-Pro perturbative calculation, not a performance or discovery-budget claim",
+    "jobs": "Each test uses one CPU, maximum 1800 seconds elapsed and 4 GiB virtual address space; any incomplete or failed receipt retained. CI job cap 35 minutes; exact degrees may be sharded deterministically by input-label index."
+  },
+  "score_change": 0
+}
