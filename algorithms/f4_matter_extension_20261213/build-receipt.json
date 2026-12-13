@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "source_commit": "b8e9d896e97bfe01d2b9591e25e8103d516b0cf4",
+  "input_rational_certificate_sha256": "75c2103c137bc11427a3a3fa388ad89c0406bcec80d9587284e9098369eff98c",
+  "output_sha256": "94beeb117dcfa05263aa99ad6ce9129b465f956e6f44a67fcc53333cf4bf28a4",
+  "output_uncompressed_sha256": "06c0e530edc0167d5950fa16b43d16ca7873c88b5665a3219d70dac967de7057",
+  "output_compressed_bytes": 9485727,
+  "output_uncompressed_bytes": 26979985,
+  "source_sha256": {
+    "algorithms/f4_matter_extension_20261213/marked_ghost.cpp": "c48eaa7069d6c3eaf5f7ee9e2883704f1c3ce5c13b38e7523381ba4cc9bf2627",
+    "algorithms/f4_matter_extension_20261213/build.py": "30afab739fa505577b1c955b5b119eaa1a5aa453217c757493254fa738f7ebcc",
+    "algorithms/f4_to80_20261213/ghost4_exact.cpp": "bab7111490848dc8ee75c556292c70f586743ed70c8efe32db28770a97c4312c",
+    "algorithms/f4_seventh_extension_20261212/core.h": "1abd55299af8a525e12540c1ea37d5641eb1ab4925874e459bb953135dfd0392",
+    "algorithms/f4_seventh_extension_20261212/big.h": "e2fad3db110d8dc7e23fc3c03567e0b93222f89d440f0624e1bf433757c58180"
+  },
+  "measurements": [
+    {
+      "stage": "compile",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 10000247115,
+      "reported_user_seconds": "4.084362",
+      "reported_system_seconds": "0.604704",
+      "children_peak_resident_kib": 303096
+    },
+    {
+      "stage": "build",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 15429722650,
+      "reported_user_seconds": "7.820123",
+      "reported_system_seconds": "0.11420999999999992",
+      "children_peak_resident_kib": 303096
+    }
+  ],
+  "production_summary": "marked_types 190 marked_columns 182 coordinate_rows 685748 nonzero_coefficients 1268459 highest_equations 728",
+  "normalization": "Original inverse trace metric B^{ab}; the stored common denominator includes the factor two in the inherited integer table.",
+  "scope": "Complete marked ghost factors only. Nine-scalar tensors, full matter/marked contraction, both homogeneous changes, and both compatibility rows remain.",
+  "score_credit": 0
+}
