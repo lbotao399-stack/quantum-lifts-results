@@ -1,5 +1,15 @@
 # Roadmap history
 
+## 2026-12-13 — Explicit complete SU3 bases and native F4 marked factors; score 76 unchanged
+
+Scientific commit `910c2455d41af904f44f0ccdf0b2f8bbce7b78ac` publishes the complete two- and nineteen-dimensional SU3 target bases. Their integer Cartan minors have determinants `-663552` and `-84495767949234467194240606666752`. Both primes reproduce the complete native bounds. The old registered level-29 chain is fully zero; the twelve-slot native second Ward identity leaves five source orbits, with target lengths seven through ten still unresolved in this pinned packet. Failed and cancelled native attempts are retained.
+
+The same commit contains all 182 marked F4 ghost factors, every paired input coordinate, and the entire two-copy scalar pilot of type `(0,0,0,8)`. Independent reconstruction agrees on all 60235 marked scalar rows; its exact native minor is `1326476736/21175`. All ten possible input types and their 1117 variables remain coupled in the full output equation. The pilot does not eliminate its two coefficients from that coupled system.
+
+The native-minor implementation has independent exact-entry checks, atomic saved minors, a deliberately incomplete early-stop control, and genuine nonzero Ward-defect exit controls. GitHub runs [49136962158](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/49136962158) and [49136962172](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/49136962172) pass on that immutable scientific commit, including fresh complete coefficient reconstruction.
+
+No score condition, prerequisite, original resource budget or weight changes. The canonical score remains **76/100**, with **46/67 gates met**; the requested 80 has not been reached.
+
 ## 2026-12-13 — Complete native equation kernels; target 80, score 76 unchanged
 
 The user revised the objective from 95 to 80. The [current continuation](unified/CONTINUE_TO_80.md) retains every original test, weight, dependency, resource rule and ceiling. All 46 earned gates remain unchanged; this round earns zero new points.
