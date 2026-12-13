@@ -4,7 +4,7 @@ on:
     branches:
       - research/su3-ward-full-chain-20261213
     paths:
-      - 'algorithms/su3_ward_full_chain_20261213/**'
+      - 'algorithms/su3_ward_full_chain_20261213/second_probe.py'
       - '.github/workflows/su3-full-chain-ward.yml'
 permissions:
   contents: read
@@ -33,10 +33,20 @@ jobs:
             /algorithms/su3_second_reverse_ward_20261207/
             /algorithms/su_full_jet_census_20261206/data/reverse-ward-nine.json
             /algorithms/su_full_jet_census_20261206/data/reverse-ward-nine-native.json
+            /algorithms/su_full_jet_census_20261206/data/ward-separation-degree12.json
+            /algorithms/su_full_jet_census_20261206/data/ward-separation-degree12-review.json
+            /research-roadmap/verification/requirements.txt
             /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/
             /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q1d_exact.py
             /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q2d_exact.py
             /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/upstream/q2bmn.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install pinned dependencies
+        run: python -m pip install -r research-roadmap/verification/requirements.txt
+      - name: Verify compatible degree-12 first-order packet
+        run: python -B algorithms/su3_ward_full_chain_20261213/compatibility.py
       - name: Complete registered degree and mode
         run: python -B algorithms/su3_ward_full_chain_20261213/second_probe.py --degree ${{ matrix.degree }} --mode ${{ matrix.mode }} --output "${RUNNER_TEMP}/ward/receipt.json"
       - name: Preserve full receipts and defects
