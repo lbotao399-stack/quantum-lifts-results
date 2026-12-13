@@ -1,0 +1,53 @@
+{
+  "producer_passed": true,
+  "all_input_types": 10,
+  "all_ghost_columns": 18,
+  "possible_input_variables": 1117,
+  "all_adjoint_output_types": 171,
+  "all_colours_matched_per_type": 52,
+  "input_sha256": "94beeb117dcfa05263aa99ad6ce9129b465f956e6f44a67fcc53333cf4bf28a4",
+  "source_sha256": {
+    "algorithms/f4_matter_extension_20261213/ten_type_ghost_build.py": "a7808d27d0f826e78900e45f9cbff23f5ab05cc7ea82823f42af32a889ac5953",
+    "algorithms/f4_matter_extension_20261213/ten_type_ghost.cpp": "69778d6c7dc0c13c14d3b87775b5610d2fd069c43e578eb46c27a241144a23b5",
+    "algorithms/f4_matter_extension_20261213/scalar_pilot.cpp": "7d69dfbcb90010ab24fad8369962d79af9dcf83e4b1d111946f5b30f10af966d",
+    "algorithms/f4_seventh_extension_20261212/core.h": "1abd55299af8a525e12540c1ea37d5641eb1ab4925874e459bb953135dfd0392",
+    "algorithms/f4_seventh_extension_20261212/big.h": "e2fad3db110d8dc7e23fc3c03567e0b93222f89d440f0624e1bf433757c58180",
+    "algorithms/f4_seventh_extension_20261212/exactscalar.h": "40de0c28ee83a251132cbd042e48c8fe450f6a77f2efc3da2aea65fe49b95954"
+  },
+  "output_sha256": {
+    "ten-type-ghost-all.txt.gz": "630a2c15bfebada354dc552740483ec0bbbbbc6e22c4b3e630d1a80a089603e8",
+    "ten-type-ghost-selected.txt": "91f0ea511709063aa23136b84c4c15678b757692844c45fe5f6354234b5e902f"
+  },
+  "all_uncompressed_sha256": "ddb7af1cb48315b4af41946f8c40d6591aa966ec71f9a853c9fec11d91d6ad22",
+  "all_uncompressed_bytes": 237278,
+  "all_compressed_bytes": 68331,
+  "stages": [
+    {
+      "stage": "native",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 9313598228,
+      "reported_user_seconds": "4.4405030000000005",
+      "reported_system_seconds": "0.056165",
+      "children_peak_resident_kib": 39864
+    },
+    {
+      "stage": "compile",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 19905157375,
+      "reported_user_seconds": "9.507344",
+      "reported_system_seconds": "0.35918399999999995",
+      "children_peak_resident_kib": 374684
+    },
+    {
+      "stage": "produce",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 2793992260,
+      "reported_user_seconds": "1.3566570000000002",
+      "reported_system_seconds": "0.019990000000000008",
+      "children_peak_resident_kib": 374684
+    }
+  ],
+  "elapsed_nanoseconds": 32491271240,
+  "scope": "All literal ghost constants for the complete ten-type output equation. No scalar or coupled rank is asserted.",
+  "score_credit": 0
+}

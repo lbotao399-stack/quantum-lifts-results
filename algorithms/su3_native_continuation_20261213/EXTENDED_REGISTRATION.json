@@ -1,0 +1,128 @@
+{
+  "registered_utc": "2026-12-13T16:58:21.643851+00:00",
+  "baseline": "b8e9d896e97bfe01d2b9591e25e8103d516b0cf4",
+  "purpose": "Select a sufficient native nonzero minor from the unchanged full source, then append all literal Cartan rows. The selected functional rows are certificates for the full original map, never a replacement complex. Stops may leave unevaluated target functionals; all ranks remain only lower bounds until complementary dimension saturation or an exact independent upper bound.",
+  "weights": [
+    [
+      6,
+      5,
+      1,
+      0,
+      0
+    ],
+    [
+      7,
+      5,
+      0,
+      0,
+      0
+    ],
+    [
+      6,
+      6,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      5,
+      4,
+      4
+    ],
+    [
+      2,
+      0,
+      5,
+      4,
+      3
+    ],
+    [
+      2,
+      0,
+      4,
+      4,
+      4
+    ],
+    [
+      1,
+      1,
+      5,
+      4,
+      3
+    ],
+    [
+      1,
+      1,
+      4,
+      4,
+      4
+    ]
+  ],
+  "lengths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "calculations": [
+    "edge",
+    "joint"
+  ],
+  "primes": [
+    1000003,
+    1000033
+  ],
+  "native_source_commit": "0b2e1a6724361fb2666089bfbe0c1a36a23d48a1",
+  "native_source_sha256": {
+    "su2_cartan_kernel.cpp": "dbf93c451502ec920ff36817eda29fe6284965e75b37bf1d8097f16fb3a017af",
+    "unitary_parity.cpp": "b84e5afc7d3164867917d37c653bd425487c45eeec2c743bdbcc3316d9c1185c",
+    "native/sha256.json": "e9b4b27cc87fc4970ea43b65db417227695c90c9569a8d065f7c660bfec8f525",
+    "native/core.h": "99d7f3a7defa28bc7856d805afcdcacee00de886c93d66c89debaf2e1e22f226",
+    "native/levels.h": "ea2d3498ff69cdd3ff8d0ae3abd39db797caab2746555b51b34cb1c9158b4161",
+    "native/batch.h": "e14ebe2d7af80db3eab7ffd4d28e41c51a27d703796169a3afa86ebcbe2edf19",
+    "native/trace.h": "57eaf1989bf2dd2fdd7861a896c0095bae5effd17f20aad940922655ba95d900",
+    "native/q1.h": "4f278a520159d500e5d94ecf5cff512d03e5e976e1f3d511fbf9bbaa43b03ead",
+    "native/linalg.h": "1db225bdc51d3c1fce0647a70b9eb77dcacdd522b7c06bf691eb410b0a338777",
+    "native/engine.cpp": "70696f6615383c3d88e585b69570cd4256145da2db58e222faec29aa21ed12ae",
+    "native/d1.h": "8f67e1241a80a345e168ebe88ae854895c933d66499920ac41aa6936ce553aec"
+  },
+  "new_source_sha256": {
+    "streamed_cartan_minor_goal.cpp": "20734fe81770058b65f4b8f828d293515b6b2f315591c553db3493b68c950ca3",
+    "run_extended.py": "4d2f8af9ebbf831a9fddc97a673178b20c3ba26369df2a3748ac4ce17eadb4c6"
+  },
+  "resources": {
+    "cpu_cores": 1,
+    "cpu_seconds": 1760,
+    "elapsed_seconds": 1800,
+    "address_space_bytes": 6442450944
+  },
+  "acceptance": "Each nonzero determinant proves only a rational rank lower bound. Complete source dimensions must independently match the character. Zero cohomology or zero Cartan kernel is concluded only from saturated complementary ranks and exact native annihilation identities, with independent verification. Full source/correction/page conditions are still required for any page-map claim.",
+  "score_change": 0,
+  "parent_registration_sha256": "104ae0842d8458dd11af0a1109fe486f6df8d286347c78d3e689e4725e78b63c",
+  "minor_goals": {
+    "6-5-1-0-0/3": 20,
+    "6-5-1-0-0/7": 3820,
+    "6-5-1-0-0/8": 2180,
+    "6-5-1-0-0/9": 652
+  },
+  "minor_goal_status": "Prospective stopping criteria for witnessed lower bounds only; no assertion that the proposed orders equal full map ranks. Length3 goal20 deliberately stops early as a control.",
+  "resource_profile_version": "scientific-native-block-v2-1800-seconds",
+  "resource_comparison": {
+    "old_profile": "One core,880 CPU seconds,900 elapsed seconds,6442450944 bytes. Its unsuccessful runs and full costs remain archived.",
+    "new_profile": "One core,1760 CPU seconds,1800 elapsed seconds,6442450944 bytes. This is a separate prospective scientific-run version.",
+    "same_evidence_comparison": "Replay the exact same registered length-three input and seed,compare every mathematical field with data/minor-goal-control-y3/attempt-001.stdout.json and authenticate both registrations; only source/registration hashes and measured timings may differ.",
+    "scoring_limit": "No timed-discovery,optimization,matched-resource,complete-frontier or other score requirement is changed or satisfied by this resource profile. All original benchmark scopes,budgets and failed attempts remain unchanged. These are additional unscored native-map computations."
+  }
+}

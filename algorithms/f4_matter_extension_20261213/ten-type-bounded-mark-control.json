@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "scalar_copies": 2,
+  "column_batch_width": 1,
+  "all_native_marked_rows_compared": 60235,
+  "literal_body_bytes_equal": true,
+  "bounded_source_sha256": "f6ec26f9674cc0d36d2e4463bd08fb4757fc94216d63cf602a0e5e333690223a",
+  "original_output_sha256": "092175387de71ee0328bc3443d9350a7ae21f0520ea88e1d42cee2dc03da004f",
+  "bounded_output_sha256": "0ab55eb34052574b9795ff0c9429519c3a86f70a5926e69e97e06eb1de5a65f8",
+  "resources": [
+    {
+      "stage": "compile",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 16549330565,
+      "reported_user_seconds": "7.465587",
+      "reported_system_seconds": "0.5295219999999999",
+      "peak_resident_kib": 344256
+    },
+    {
+      "stage": "control",
+      "exit_code": 0,
+      "elapsed_nanoseconds": 52149774543,
+      "reported_user_seconds": "25.351208999999997",
+      "reported_system_seconds": "0.28348300000000004",
+      "peak_resident_kib": 344256
+    }
+  ],
+  "score_credit": 0
+}
