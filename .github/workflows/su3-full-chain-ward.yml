@@ -1,0 +1,49 @@
+name: SU3 full-chain rational Ward tests
+on:
+  push:
+    branches:
+      - research/su3-ward-full-chain-20261213
+    paths:
+      - 'algorithms/su3_ward_full_chain_20261213/**'
+      - '.github/workflows/su3-full-chain-ward.yml'
+permissions:
+  contents: read
+jobs:
+  second:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {degree: 5, mode: full}
+          - {degree: 5, mode: probe}
+          - {degree: 7, mode: probe}
+          - {degree: 8, mode: probe}
+          - {degree: 9, mode: probe}
+          - {degree: 10, mode: probe}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /algorithms/su3_ward_full_chain_20261213/
+            /algorithms/su3_to80_20261213/inputs/reverse_ward.py
+            /algorithms/su3_second_reverse_ward_20261207/
+            /algorithms/su_full_jet_census_20261206/data/reverse-ward-nine.json
+            /algorithms/su_full_jet_census_20261206/data/reverse-ward-nine-native.json
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q1d_exact.py
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q2d_exact.py
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/upstream/q2bmn.py
+      - name: Complete registered degree and mode
+        run: python -B algorithms/su3_ward_full_chain_20261213/second_probe.py --degree ${{ matrix.degree }} --mode ${{ matrix.mode }} --output "${RUNNER_TEMP}/ward/receipt.json"
+      - name: Preserve full receipts and defects
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ward-${{ matrix.degree }}-${{ matrix.mode }}
+          path: ${{ runner.temp }}/ward/
+          if-no-files-found: error
+          retention-days: 14
