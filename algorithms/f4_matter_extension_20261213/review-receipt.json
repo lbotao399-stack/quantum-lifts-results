@@ -1,0 +1,3448 @@
+{
+  "passed": true,
+  "input_sha256": "94beeb117dcfa05263aa99ad6ce9129b465f956e6f44a67fcc53333cf4bf28a4",
+  "reviewer_sha256": "dec01b3c3d82a83bed9c1c833eb0dcdf995ef4f81134e7117df407f7feaddb9c",
+  "native_compressed_sha256": "2246b69a5339fbeccecbdbe9551dbe863b161ac347077cf0c24eafd91c6af26b",
+  "original_rational_certificate_sha256": "75c2103c137bc11427a3a3fa388ad89c0406bcec80d9587284e9098369eff98c",
+  "checks": {
+    "ghost_columns": 182,
+    "marked_coordinate_rows": 685748,
+    "nonzero_coefficients": 1268459,
+    "recurrence_rows_checked": 674994,
+    "intermediate_power_rows": 1188845,
+    "second_bracket_rows": 213521,
+    "mixed_bracket_rows": 76717,
+    "spin_rows": 146315
+  },
+  "complete_input_types": 190,
+  "original_domain_dimension_retained": 30112,
+  "old_homogeneous_dual_coordinates_required": 2,
+  "composed_compatibility_rows_required": 2,
+  "records": [
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 11,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 1550,
+      "nonzero_coefficients": 1550,
+      "common_denominator": "9504",
+      "recurrence_rows_checked": 1768,
+      "intermediate_power_rows": 3698,
+      "second_bracket_rows": 344,
+      "mixed_bracket_rows": 103,
+      "spin_rows": 324
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 16,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "scalar_copies": 75,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 18679,
+      "nonzero_coefficients": 18679,
+      "common_denominator": "1152",
+      "recurrence_rows_checked": 19049,
+      "intermediate_power_rows": 43192,
+      "second_bracket_rows": 5891,
+      "mixed_bracket_rows": 1906,
+      "spin_rows": 3650
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "scalar_copies": 97,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 24076,
+      "nonzero_coefficients": 24076,
+      "common_denominator": "145008",
+      "recurrence_rows_checked": 24154,
+      "intermediate_power_rows": 55739,
+      "second_bracket_rows": 7724,
+      "mixed_bracket_rows": 2552,
+      "spin_rows": 4806
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 122,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 18087,
+      "nonzero_coefficients": 18087,
+      "common_denominator": "93420",
+      "recurrence_rows_checked": 17804,
+      "intermediate_power_rows": 41469,
+      "second_bracket_rows": 5738,
+      "mixed_bracket_rows": 1906,
+      "spin_rows": 3650
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "scalar_copies": 63,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 7010,
+      "nonzero_coefficients": 7010,
+      "common_denominator": "25128",
+      "recurrence_rows_checked": 6956,
+      "intermediate_power_rows": 16152,
+      "second_bracket_rows": 1870,
+      "mixed_bracket_rows": 637,
+      "spin_rows": 1459
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "scalar_copies": 37,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 1594,
+      "nonzero_coefficients": 3042,
+      "common_denominator": "10320",
+      "recurrence_rows_checked": 1463,
+      "intermediate_power_rows": 3569,
+      "second_bracket_rows": 323,
+      "mixed_bracket_rows": 103,
+      "spin_rows": 321
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "scalar_copies": 5,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 68,
+      "nonzero_coefficients": 68,
+      "common_denominator": "4",
+      "recurrence_rows_checked": 75,
+      "intermediate_power_rows": 146,
+      "second_bracket_rows": 6,
+      "mixed_bracket_rows": 4,
+      "spin_rows": 16
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 4,
+      "nonzero_coefficients": 4,
+      "common_denominator": "2",
+      "recurrence_rows_checked": 3,
+      "intermediate_power_rows": 8,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 40,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "scalar_copies": 185,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "scalar_copies": 299,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "scalar_copies": 284,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 22918,
+      "nonzero_coefficients": 22918,
+      "common_denominator": "501120",
+      "recurrence_rows_checked": 22103,
+      "intermediate_power_rows": 36475,
+      "second_bracket_rows": 7244,
+      "mixed_bracket_rows": 2552,
+      "spin_rows": 4806
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        4
+      ],
+      "scalar_copies": 141,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        5
+      ],
+      "scalar_copies": 44,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 1064,
+      "nonzero_coefficients": 1064,
+      "common_denominator": "6930",
+      "recurrence_rows_checked": 947,
+      "intermediate_power_rows": 1601,
+      "second_bracket_rows": 157,
+      "mixed_bracket_rows": 58,
+      "spin_rows": 229
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        6
+      ],
+      "scalar_copies": 7,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "scalar_copies": 260,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 51470,
+      "nonzero_coefficients": 102883,
+      "common_denominator": "77280480",
+      "recurrence_rows_checked": 52513,
+      "intermediate_power_rows": 59437,
+      "second_bracket_rows": 20208,
+      "mixed_bracket_rows": 6902,
+      "spin_rows": 10845
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "scalar_copies": 375,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 38612,
+      "nonzero_coefficients": 38612,
+      "common_denominator": "76032",
+      "recurrence_rows_checked": 37705,
+      "intermediate_power_rows": 44084,
+      "second_bracket_rows": 13587,
+      "mixed_bracket_rows": 4890,
+      "spin_rows": 8283
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "scalar_copies": 340,
+      "ghost_columns": 4,
+      "marked_coordinate_rows": 16432,
+      "nonzero_coefficients": 65618,
+      "common_denominator": "319171845749432400",
+      "recurrence_rows_checked": 15463,
+      "intermediate_power_rows": 18111,
+      "second_bracket_rows": 4937,
+      "mixed_bracket_rows": 1906,
+      "spin_rows": 3648
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "scalar_copies": 134,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 3570,
+      "nonzero_coefficients": 10694,
+      "common_denominator": "3380203920",
+      "recurrence_rows_checked": 3188,
+      "intermediate_power_rows": 3814,
+      "second_bracket_rows": 717,
+      "mixed_bracket_rows": 304,
+      "spin_rows": 835
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        4
+      ],
+      "scalar_copies": 39,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 357,
+      "nonzero_coefficients": 1029,
+      "common_denominator": "6160",
+      "recurrence_rows_checked": 287,
+      "intermediate_power_rows": 349,
+      "second_bracket_rows": 33,
+      "mixed_bracket_rows": 15,
+      "spin_rows": 84
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        5
+      ],
+      "scalar_copies": 3,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        6
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "scalar_copies": 166,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "scalar_copies": 155,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 6258,
+      "nonzero_coefficients": 12513,
+      "common_denominator": "869522640",
+      "recurrence_rows_checked": 5748,
+      "intermediate_power_rows": 4814,
+      "second_bracket_rows": 1421,
+      "mixed_bracket_rows": 640,
+      "spin_rows": 1532
+    },
+    {
+      "weight": [
+        0,
+        0,
+        3,
+        2
+      ],
+      "scalar_copies": 53,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 871,
+      "nonzero_coefficients": 871,
+      "common_denominator": "3000",
+      "recurrence_rows_checked": 736,
+      "intermediate_power_rows": 630,
+      "second_bracket_rows": 103,
+      "mixed_bracket_rows": 58,
+      "spin_rows": 235
+    },
+    {
+      "weight": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "scalar_copies": 11,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 41,
+      "nonzero_coefficients": 41,
+      "common_denominator": "2",
+      "recurrence_rows_checked": 28,
+      "intermediate_power_rows": 27,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 13
+    },
+    {
+      "weight": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "scalar_copies": 50,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 1112,
+      "nonzero_coefficients": 3126,
+      "common_denominator": "24040",
+      "recurrence_rows_checked": 1032,
+      "intermediate_power_rows": 585,
+      "second_bracket_rows": 167,
+      "mixed_bracket_rows": 103,
+      "spin_rows": 322
+    },
+    {
+      "weight": [
+        0,
+        0,
+        4,
+        1
+      ],
+      "scalar_copies": 11,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 75,
+      "nonzero_coefficients": 75,
+      "common_denominator": "46",
+      "recurrence_rows_checked": 57,
+      "intermediate_power_rows": 40,
+      "second_bracket_rows": 3,
+      "mixed_bracket_rows": 4,
+      "spin_rows": 27
+    },
+    {
+      "weight": [
+        0,
+        0,
+        4,
+        2
+      ],
+      "scalar_copies": 4,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 1,
+      "nonzero_coefficients": 1,
+      "common_denominator": "2",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 1,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "scalar_copies": 85,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "scalar_copies": 227,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "scalar_copies": 370,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        3
+      ],
+      "scalar_copies": 242,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        4
+      ],
+      "scalar_copies": 118,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 2849,
+      "nonzero_coefficients": 2849,
+      "common_denominator": "49780",
+      "recurrence_rows_checked": 2562,
+      "intermediate_power_rows": 6280,
+      "second_bracket_rows": 591,
+      "mixed_bracket_rows": 225,
+      "spin_rows": 616
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        5
+      ],
+      "scalar_copies": 18,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        6
+      ],
+      "scalar_copies": 3,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "scalar_copies": 300,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 38274,
+      "nonzero_coefficients": 76522,
+      "common_denominator": "2069637216",
+      "recurrence_rows_checked": 38950,
+      "intermediate_power_rows": 63089,
+      "second_bracket_rows": 13844,
+      "mixed_bracket_rows": 4894,
+      "spin_rows": 7999
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "scalar_copies": 451,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 22197,
+      "nonzero_coefficients": 44389,
+      "common_denominator": "16982609184",
+      "recurrence_rows_checked": 21059,
+      "intermediate_power_rows": 34787,
+      "second_bracket_rows": 6748,
+      "mixed_bracket_rows": 2554,
+      "spin_rows": 4837
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "scalar_copies": 303,
+      "ghost_columns": 4,
+      "marked_coordinate_rows": 6713,
+      "nonzero_coefficients": 26837,
+      "common_denominator": "11809104250740768",
+      "recurrence_rows_checked": 6105,
+      "intermediate_power_rows": 10320,
+      "second_bracket_rows": 1532,
+      "mixed_bracket_rows": 640,
+      "spin_rows": 1546
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "scalar_copies": 105,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 974,
+      "nonzero_coefficients": 2908,
+      "common_denominator": "349444600",
+      "recurrence_rows_checked": 822,
+      "intermediate_power_rows": 1443,
+      "second_bracket_rows": 121,
+      "mixed_bracket_rows": 58,
+      "spin_rows": 239
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        4
+      ],
+      "scalar_copies": 17,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 44,
+      "nonzero_coefficients": 44,
+      "common_denominator": "24",
+      "recurrence_rows_checked": 33,
+      "intermediate_power_rows": 62,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 13
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        5
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "scalar_copies": 200,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 8611,
+      "nonzero_coefficients": 8611,
+      "common_denominator": "6016",
+      "recurrence_rows_checked": 8268,
+      "intermediate_power_rows": 9371,
+      "second_bracket_rows": 2246,
+      "mixed_bracket_rows": 968,
+      "spin_rows": 2067
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "scalar_copies": 129,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 1746,
+      "nonzero_coefficients": 5220,
+      "common_denominator": "40843040",
+      "recurrence_rows_checked": 1529,
+      "intermediate_power_rows": 1834,
+      "second_bracket_rows": 268,
+      "mixed_bracket_rows": 141,
+      "spin_rows": 453
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "scalar_copies": 41,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 135,
+      "nonzero_coefficients": 135,
+      "common_denominator": "268",
+      "recurrence_rows_checked": 105,
+      "intermediate_power_rows": 133,
+      "second_bracket_rows": 8,
+      "mixed_bracket_rows": 7,
+      "spin_rows": 39
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scalar_copies": 4,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "scalar_copies": 25,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 167,
+      "nonzero_coefficients": 265,
+      "common_denominator": "96",
+      "recurrence_rows_checked": 152,
+      "intermediate_power_rows": 126,
+      "second_bracket_rows": 11,
+      "mixed_bracket_rows": 10,
+      "spin_rows": 52
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        1
+      ],
+      "scalar_copies": 8,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 5,
+      "nonzero_coefficients": 5,
+      "common_denominator": "2",
+      "recurrence_rows_checked": 3,
+      "intermediate_power_rows": 4,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 2
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        4,
+        0
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "scalar_copies": 171,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 16782,
+      "nonzero_coefficients": 50286,
+      "common_denominator": "38988242328",
+      "recurrence_rows_checked": 16668,
+      "intermediate_power_rows": 38230,
+      "second_bracket_rows": 5203,
+      "mixed_bracket_rows": 1907,
+      "spin_rows": 3664
+    },
+    {
+      "weight": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "scalar_copies": 168,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 6827,
+      "nonzero_coefficients": 20452,
+      "common_denominator": "101157058656",
+      "recurrence_rows_checked": 6387,
+      "intermediate_power_rows": 15374,
+      "second_bracket_rows": 1581,
+      "mixed_bracket_rows": 640,
+      "spin_rows": 1544
+    },
+    {
+      "weight": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "scalar_copies": 122,
+      "ghost_columns": 5,
+      "marked_coordinate_rows": 1362,
+      "nonzero_coefficients": 6686,
+      "common_denominator": "1862168560",
+      "recurrence_rows_checked": 1210,
+      "intermediate_power_rows": 2997,
+      "second_bracket_rows": 221,
+      "mixed_bracket_rows": 103,
+      "spin_rows": 325
+    },
+    {
+      "weight": [
+        0,
+        2,
+        0,
+        3
+      ],
+      "scalar_copies": 26,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 103,
+      "nonzero_coefficients": 122,
+      "common_denominator": "24",
+      "recurrence_rows_checked": 81,
+      "intermediate_power_rows": 219,
+      "second_bracket_rows": 6,
+      "mixed_bracket_rows": 4,
+      "spin_rows": 29
+    },
+    {
+      "weight": [
+        0,
+        2,
+        0,
+        4
+      ],
+      "scalar_copies": 7,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 2,
+      "nonzero_coefficients": 2,
+      "common_denominator": "2",
+      "recurrence_rows_checked": 1,
+      "intermediate_power_rows": 4,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "scalar_copies": 66,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "scalar_copies": 47,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 205,
+      "nonzero_coefficients": 394,
+      "common_denominator": "920",
+      "recurrence_rows_checked": 174,
+      "intermediate_power_rows": 300,
+      "second_bracket_rows": 14,
+      "mixed_bracket_rows": 10,
+      "spin_rows": 58
+    },
+    {
+      "weight": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "scalar_copies": 10,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "scalar_copies": 15,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 7,
+      "nonzero_coefficients": 7,
+      "common_denominator": "2",
+      "recurrence_rows_checked": 6,
+      "intermediate_power_rows": 7,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 2
+    },
+    {
+      "weight": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "scalar_copies": 18,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        1
+      ],
+      "scalar_copies": 4,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        2
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        3,
+        1,
+        0
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 11,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 83,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "scalar_copies": 213,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        3
+      ],
+      "scalar_copies": 233,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 177,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        5
+      ],
+      "scalar_copies": 63,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        6
+      ],
+      "scalar_copies": 14,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        7
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 210,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 39549,
+      "nonzero_coefficients": 39549,
+      "common_denominator": "24672",
+      "recurrence_rows_checked": 41324,
+      "intermediate_power_rows": 66307,
+      "second_bracket_rows": 14562,
+      "mixed_bracket_rows": 4894,
+      "spin_rows": 7951
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "scalar_copies": 497,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 40243,
+      "nonzero_coefficients": 80483,
+      "common_denominator": "6776760",
+      "recurrence_rows_checked": 39544,
+      "intermediate_power_rows": 64420,
+      "second_bracket_rows": 14093,
+      "mixed_bracket_rows": 4894,
+      "spin_rows": 8289
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "scalar_copies": 537,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 22555,
+      "nonzero_coefficients": 67655,
+      "common_denominator": "927062554250592",
+      "recurrence_rows_checked": 21626,
+      "intermediate_power_rows": 35753,
+      "second_bracket_rows": 6997,
+      "mixed_bracket_rows": 2554,
+      "spin_rows": 4808
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "scalar_copies": 311,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 6949,
+      "nonzero_coefficients": 20837,
+      "common_denominator": "18251900551745472",
+      "recurrence_rows_checked": 6399,
+      "intermediate_power_rows": 10786,
+      "second_bracket_rows": 1643,
+      "mixed_bracket_rows": 640,
+      "spin_rows": 1537
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        4
+      ],
+      "scalar_copies": 100,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 1032,
+      "nonzero_coefficients": 3082,
+      "common_denominator": "283296",
+      "recurrence_rows_checked": 892,
+      "intermediate_power_rows": 1540,
+      "second_bracket_rows": 139,
+      "mixed_bracket_rows": 58,
+      "spin_rows": 236
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        5
+      ],
+      "scalar_copies": 16,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 43,
+      "nonzero_coefficients": 43,
+      "common_denominator": "8",
+      "recurrence_rows_checked": 34,
+      "intermediate_power_rows": 59,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 11
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        6
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "scalar_copies": 355,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 28971,
+      "nonzero_coefficients": 28971,
+      "common_denominator": "299544",
+      "recurrence_rows_checked": 28694,
+      "intermediate_power_rows": 32757,
+      "second_bracket_rows": 9949,
+      "mixed_bracket_rows": 3681,
+      "spin_rows": 6333
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "scalar_copies": 401,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 11986,
+      "nonzero_coefficients": 35949,
+      "common_denominator": "11333926837722240",
+      "recurrence_rows_checked": 11231,
+      "intermediate_power_rows": 13259,
+      "second_bracket_rows": 3192,
+      "mixed_bracket_rows": 1300,
+      "spin_rows": 2740
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "scalar_copies": 210,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 2527,
+      "nonzero_coefficients": 7571,
+      "common_denominator": "17733072",
+      "recurrence_rows_checked": 2242,
+      "intermediate_power_rows": 2650,
+      "second_bracket_rows": 474,
+      "mixed_bracket_rows": 225,
+      "spin_rows": 616
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "scalar_copies": 50,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 224,
+      "nonzero_coefficients": 446,
+      "common_denominator": "236",
+      "recurrence_rows_checked": 175,
+      "intermediate_power_rows": 220,
+      "second_bracket_rows": 15,
+      "mixed_bracket_rows": 9,
+      "spin_rows": 61
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        4
+      ],
+      "scalar_copies": 5,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "scalar_copies": 127,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 3099,
+      "nonzero_coefficients": 9271,
+      "common_denominator": "244538640",
+      "recurrence_rows_checked": 3030,
+      "intermediate_power_rows": 2474,
+      "second_bracket_rows": 628,
+      "mixed_bracket_rows": 306,
+      "spin_rows": 781
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        1
+      ],
+      "scalar_copies": 67,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 403,
+      "nonzero_coefficients": 802,
+      "common_denominator": "62160",
+      "recurrence_rows_checked": 340,
+      "intermediate_power_rows": 289,
+      "second_bracket_rows": 37,
+      "mixed_bracket_rows": 25,
+      "spin_rows": 117
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "scalar_copies": 14,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 14,
+      "nonzero_coefficients": 14,
+      "common_denominator": "6",
+      "recurrence_rows_checked": 9,
+      "intermediate_power_rows": 10,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 5
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        3
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        0
+      ],
+      "scalar_copies": 9,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        1
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "scalar_copies": 208,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 30720,
+      "nonzero_coefficients": 30720,
+      "common_denominator": "9120",
+      "recurrence_rows_checked": 30955,
+      "intermediate_power_rows": 70188,
+      "second_bracket_rows": 10793,
+      "mixed_bracket_rows": 3678,
+      "spin_rows": 6341
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "scalar_copies": 384,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 23135,
+      "nonzero_coefficients": 46268,
+      "common_denominator": "21458722572",
+      "recurrence_rows_checked": 22264,
+      "intermediate_power_rows": 52359,
+      "second_bracket_rows": 7108,
+      "mixed_bracket_rows": 2554,
+      "spin_rows": 4836
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "scalar_copies": 398,
+      "ghost_columns": 4,
+      "marked_coordinate_rows": 9525,
+      "nonzero_coefficients": 38080,
+      "common_denominator": "11234996961709128",
+      "recurrence_rows_checked": 8911,
+      "intermediate_power_rows": 21241,
+      "second_bracket_rows": 2513,
+      "mixed_bracket_rows": 968,
+      "spin_rows": 2075
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        3
+      ],
+      "scalar_copies": 160,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 1953,
+      "nonzero_coefficients": 5853,
+      "common_denominator": "17592252000",
+      "recurrence_rows_checked": 1744,
+      "intermediate_power_rows": 4332,
+      "second_bracket_rows": 335,
+      "mixed_bracket_rows": 141,
+      "spin_rows": 447
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        4
+      ],
+      "scalar_copies": 51,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 172,
+      "nonzero_coefficients": 322,
+      "common_denominator": "1440",
+      "recurrence_rows_checked": 140,
+      "intermediate_power_rows": 365,
+      "second_bracket_rows": 15,
+      "mixed_bracket_rows": 7,
+      "spin_rows": 40
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        5
+      ],
+      "scalar_copies": 4,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "scalar_copies": 285,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 11851,
+      "nonzero_coefficients": 23696,
+      "common_denominator": "265091112",
+      "recurrence_rows_checked": 11845,
+      "intermediate_power_rows": 19357,
+      "second_bracket_rows": 3302,
+      "mixed_bracket_rows": 1300,
+      "spin_rows": 2617
+    },
+    {
+      "weight": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "scalar_copies": 297,
+      "ghost_columns": 5,
+      "marked_coordinate_rows": 3528,
+      "nonzero_coefficients": 17611,
+      "common_denominator": "18652112755718400",
+      "recurrence_rows_checked": 3217,
+      "intermediate_power_rows": 5403,
+      "second_bracket_rows": 677,
+      "mixed_bracket_rows": 306,
+      "spin_rows": 842
+    },
+    {
+      "weight": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "scalar_copies": 118,
+      "ghost_columns": 4,
+      "marked_coordinate_rows": 447,
+      "nonzero_coefficients": 1773,
+      "common_denominator": "9960",
+      "recurrence_rows_checked": 379,
+      "intermediate_power_rows": 660,
+      "second_bracket_rows": 44,
+      "mixed_bracket_rows": 25,
+      "spin_rows": 118
+    },
+    {
+      "weight": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "scalar_copies": 23,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 16,
+      "nonzero_coefficients": 16,
+      "common_denominator": "12",
+      "recurrence_rows_checked": 11,
+      "intermediate_power_rows": 22,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 5
+    },
+    {
+      "weight": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "scalar_copies": 90,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 575,
+      "nonzero_coefficients": 1146,
+      "common_denominator": "15420",
+      "recurrence_rows_checked": 537,
+      "intermediate_power_rows": 598,
+      "second_bracket_rows": 75,
+      "mixed_bracket_rows": 46,
+      "spin_rows": 163
+    },
+    {
+      "weight": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "scalar_copies": 32,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 34,
+      "nonzero_coefficients": 34,
+      "common_denominator": "6",
+      "recurrence_rows_checked": 26,
+      "intermediate_power_rows": 30,
+      "second_bracket_rows": 1,
+      "mixed_bracket_rows": 1,
+      "spin_rows": 11
+    },
+    {
+      "weight": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "scalar_copies": 7,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        3,
+        0
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "scalar_copies": 91,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 2557,
+      "nonzero_coefficients": 2557,
+      "common_denominator": "3384",
+      "recurrence_rows_checked": 2548,
+      "intermediate_power_rows": 5837,
+      "second_bracket_rows": 524,
+      "mixed_bracket_rows": 225,
+      "spin_rows": 620
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "scalar_copies": 62,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 446,
+      "nonzero_coefficients": 881,
+      "common_denominator": "16560",
+      "recurrence_rows_checked": 410,
+      "intermediate_power_rows": 997,
+      "second_bracket_rows": 47,
+      "mixed_bracket_rows": 25,
+      "spin_rows": 116
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "scalar_copies": 29,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 25,
+      "nonzero_coefficients": 25,
+      "common_denominator": "4",
+      "recurrence_rows_checked": 20,
+      "intermediate_power_rows": 53,
+      "second_bracket_rows": 1,
+      "mixed_bracket_rows": 1,
+      "spin_rows": 7
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "scalar_copies": 19,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 21,
+      "nonzero_coefficients": 21,
+      "common_denominator": "4",
+      "recurrence_rows_checked": 22,
+      "intermediate_power_rows": 35,
+      "second_bracket_rows": 1,
+      "mixed_bracket_rows": 1,
+      "spin_rows": 7
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "scalar_copies": 8,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        3,
+        0,
+        0
+      ],
+      "scalar_copies": 3,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 77,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 17186,
+      "nonzero_coefficients": 17186,
+      "common_denominator": "88344",
+      "recurrence_rows_checked": 18006,
+      "intermediate_power_rows": 40062,
+      "second_bracket_rows": 5664,
+      "mixed_bracket_rows": 1848,
+      "spin_rows": 3426
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 156,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 23949,
+      "nonzero_coefficients": 23949,
+      "common_denominator": "1401720",
+      "recurrence_rows_checked": 23843,
+      "intermediate_power_rows": 55285,
+      "second_bracket_rows": 7566,
+      "mixed_bracket_rows": 2554,
+      "spin_rows": 4809
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "scalar_copies": 306,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 17796,
+      "nonzero_coefficients": 53382,
+      "common_denominator": "6366787091856",
+      "recurrence_rows_checked": 17390,
+      "intermediate_power_rows": 40500,
+      "second_bracket_rows": 5472,
+      "mixed_bracket_rows": 1907,
+      "spin_rows": 3650
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        3
+      ],
+      "scalar_copies": 186,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 7146,
+      "nonzero_coefficients": 14290,
+      "common_denominator": "47517008",
+      "recurrence_rows_checked": 6805,
+      "intermediate_power_rows": 16297,
+      "second_bracket_rows": 1741,
+      "mixed_bracket_rows": 640,
+      "spin_rows": 1530
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 113,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 1503,
+      "nonzero_coefficients": 4487,
+      "common_denominator": "1749584940",
+      "recurrence_rows_checked": 1363,
+      "intermediate_power_rows": 3329,
+      "second_bracket_rows": 272,
+      "mixed_bracket_rows": 103,
+      "spin_rows": 324
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        5
+      ],
+      "scalar_copies": 17,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 43,
+      "nonzero_coefficients": 43,
+      "common_denominator": "4",
+      "recurrence_rows_checked": 50,
+      "intermediate_power_rows": 94,
+      "second_bracket_rows": 4,
+      "mixed_bracket_rows": 3,
+      "spin_rows": 12
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        6
+      ],
+      "scalar_copies": 5,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 3,
+      "nonzero_coefficients": 3,
+      "common_denominator": "2",
+      "recurrence_rows_checked": 2,
+      "intermediate_power_rows": 6,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 204,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "scalar_copies": 380,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 12600,
+      "nonzero_coefficients": 37794,
+      "common_denominator": "74106657781072",
+      "recurrence_rows_checked": 12135,
+      "intermediate_power_rows": 19870,
+      "second_bracket_rows": 3414,
+      "mixed_bracket_rows": 1300,
+      "spin_rows": 2742
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "scalar_copies": 255,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 3639,
+      "nonzero_coefficients": 10904,
+      "common_denominator": "21827505840",
+      "recurrence_rows_checked": 3371,
+      "intermediate_power_rows": 5616,
+      "second_bracket_rows": 726,
+      "mixed_bracket_rows": 306,
+      "spin_rows": 837
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "scalar_copies": 94,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 471,
+      "nonzero_coefficients": 920,
+      "common_denominator": "785400",
+      "recurrence_rows_checked": 409,
+      "intermediate_power_rows": 703,
+      "second_bracket_rows": 51,
+      "mixed_bracket_rows": 25,
+      "spin_rows": 116
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        4
+      ],
+      "scalar_copies": 15,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        5
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "scalar_copies": 217,
+      "ghost_columns": 5,
+      "marked_coordinate_rows": 4665,
+      "nonzero_coefficients": 23234,
+      "common_denominator": "40968625320",
+      "recurrence_rows_checked": 4588,
+      "intermediate_power_rows": 5128,
+      "second_bracket_rows": 1096,
+      "mixed_bracket_rows": 475,
+      "spin_rows": 1128
+    },
+    {
+      "weight": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "scalar_copies": 126,
+      "ghost_columns": 3,
+      "marked_coordinate_rows": 865,
+      "nonzero_coefficients": 2523,
+      "common_denominator": "6360",
+      "recurrence_rows_checked": 774,
+      "intermediate_power_rows": 912,
+      "second_bracket_rows": 118,
+      "mixed_bracket_rows": 62,
+      "spin_rows": 224
+    },
+    {
+      "weight": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "scalar_copies": 50,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 54,
+      "nonzero_coefficients": 91,
+      "common_denominator": "90",
+      "recurrence_rows_checked": 42,
+      "intermediate_power_rows": 53,
+      "second_bracket_rows": 3,
+      "mixed_bracket_rows": 2,
+      "spin_rows": 14
+    },
+    {
+      "weight": [
+        2,
+        0,
+        2,
+        3
+      ],
+      "scalar_copies": 4,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        2,
+        4
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "scalar_copies": 17,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "scalar_copies": 7,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        4,
+        0
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "scalar_copies": 160,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 9483,
+      "nonzero_coefficients": 9483,
+      "common_denominator": "11472",
+      "recurrence_rows_checked": 9519,
+      "intermediate_power_rows": 21667,
+      "second_bracket_rows": 2627,
+      "mixed_bracket_rows": 967,
+      "spin_rows": 2065
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "scalar_copies": 168,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 3734,
+      "nonzero_coefficients": 3734,
+      "common_denominator": "1876",
+      "recurrence_rows_checked": 3529,
+      "intermediate_power_rows": 8436,
+      "second_bracket_rows": 744,
+      "mixed_bracket_rows": 306,
+      "spin_rows": 840
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "scalar_copies": 129,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 675,
+      "nonzero_coefficients": 1346,
+      "common_denominator": "14632",
+      "recurrence_rows_checked": 613,
+      "intermediate_power_rows": 1489,
+      "second_bracket_rows": 97,
+      "mixed_bracket_rows": 46,
+      "spin_rows": 163
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "scalar_copies": 22,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        4
+      ],
+      "scalar_copies": 5,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "scalar_copies": 89,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 849,
+      "nonzero_coefficients": 1694,
+      "common_denominator": "79284",
+      "recurrence_rows_checked": 852,
+      "intermediate_power_rows": 1382,
+      "second_bracket_rows": 125,
+      "mixed_bracket_rows": 62,
+      "spin_rows": 209
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "scalar_copies": 57,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 74,
+      "nonzero_coefficients": 74,
+      "common_denominator": "36",
+      "recurrence_rows_checked": 65,
+      "intermediate_power_rows": 111,
+      "second_bracket_rows": 5,
+      "mixed_bracket_rows": 3,
+      "spin_rows": 22
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "scalar_copies": 12,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        3
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "scalar_copies": 11,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "scalar_copies": 28,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 45,
+      "nonzero_coefficients": 45,
+      "common_denominator": "104",
+      "recurrence_rows_checked": 51,
+      "intermediate_power_rows": 100,
+      "second_bracket_rows": 4,
+      "mixed_bracket_rows": 2,
+      "spin_rows": 13
+    },
+    {
+      "weight": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "scalar_copies": 6,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "scalar_copies": 3,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 46,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 101,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 7222,
+      "nonzero_coefficients": 7222,
+      "common_denominator": "240",
+      "recurrence_rows_checked": 7226,
+      "intermediate_power_rows": 16697,
+      "second_bracket_rows": 1777,
+      "mixed_bracket_rows": 640,
+      "spin_rows": 1533
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        2
+      ],
+      "scalar_copies": 115,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 2817,
+      "nonzero_coefficients": 2817,
+      "common_denominator": "13992",
+      "recurrence_rows_checked": 2718,
+      "intermediate_power_rows": 6386,
+      "second_bracket_rows": 576,
+      "mixed_bracket_rows": 225,
+      "spin_rows": 614
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        3
+      ],
+      "scalar_copies": 50,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 492,
+      "nonzero_coefficients": 492,
+      "common_denominator": "232",
+      "recurrence_rows_checked": 459,
+      "intermediate_power_rows": 1114,
+      "second_bracket_rows": 57,
+      "mixed_bracket_rows": 25,
+      "spin_rows": 117
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 13,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        5
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 111,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 3490,
+      "nonzero_coefficients": 6972,
+      "common_denominator": "17640",
+      "recurrence_rows_checked": 3679,
+      "intermediate_power_rows": 5822,
+      "second_bracket_rows": 760,
+      "mixed_bracket_rows": 306,
+      "spin_rows": 782
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "scalar_copies": 109,
+      "ghost_columns": 2,
+      "marked_coordinate_rows": 934,
+      "nonzero_coefficients": 1842,
+      "common_denominator": "2640",
+      "recurrence_rows_checked": 882,
+      "intermediate_power_rows": 1440,
+      "second_bracket_rows": 132,
+      "mixed_bracket_rows": 62,
+      "spin_rows": 226
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scalar_copies": 48,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 83,
+      "nonzero_coefficients": 83,
+      "common_denominator": "12",
+      "recurrence_rows_checked": 76,
+      "intermediate_power_rows": 121,
+      "second_bracket_rows": 6,
+      "mixed_bracket_rows": 3,
+      "spin_rows": 22
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        3
+      ],
+      "scalar_copies": 9,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "scalar_copies": 31,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "scalar_copies": 11,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        2
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "scalar_copies": 53,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 640,
+      "nonzero_coefficients": 640,
+      "common_denominator": "396",
+      "recurrence_rows_checked": 690,
+      "intermediate_power_rows": 1460,
+      "second_bracket_rows": 103,
+      "mixed_bracket_rows": 46,
+      "spin_rows": 162
+    },
+    {
+      "weight": [
+        3,
+        1,
+        0,
+        1
+      ],
+      "scalar_copies": 31,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 84,
+      "nonzero_coefficients": 84,
+      "common_denominator": "16",
+      "recurrence_rows_checked": 80,
+      "intermediate_power_rows": 188,
+      "second_bracket_rows": 6,
+      "mixed_bracket_rows": 3,
+      "spin_rows": 22
+    },
+    {
+      "weight": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "scalar_copies": 14,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        1,
+        0,
+        3
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "scalar_copies": 8,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        2,
+        0,
+        0
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 36,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 1209,
+      "nonzero_coefficients": 1209,
+      "common_denominator": "1008",
+      "recurrence_rows_checked": 1461,
+      "intermediate_power_rows": 2806,
+      "second_bracket_rows": 281,
+      "mixed_bracket_rows": 101,
+      "spin_rows": 286
+    },
+    {
+      "weight": [
+        4,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 27,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 481,
+      "nonzero_coefficients": 481,
+      "common_denominator": "72",
+      "recurrence_rows_checked": 494,
+      "intermediate_power_rows": 1112,
+      "second_bracket_rows": 57,
+      "mixed_bracket_rows": 25,
+      "spin_rows": 113
+    },
+    {
+      "weight": [
+        4,
+        0,
+        0,
+        2
+      ],
+      "scalar_copies": 31,
+      "ghost_columns": 1,
+      "marked_coordinate_rows": 64,
+      "nonzero_coefficients": 64,
+      "common_denominator": "96",
+      "recurrence_rows_checked": 59,
+      "intermediate_power_rows": 137,
+      "second_bracket_rows": 5,
+      "mixed_bracket_rows": 2,
+      "spin_rows": 14
+    },
+    {
+      "weight": [
+        4,
+        0,
+        0,
+        3
+      ],
+      "scalar_copies": 3,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 12,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "scalar_copies": 11,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        1,
+        2
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        2,
+        0
+      ],
+      "scalar_copies": 4,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        1,
+        0,
+        0
+      ],
+      "scalar_copies": 5,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        5,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        5,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        5,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 1,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        6,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 0,
+      "marked_coordinate_rows": 0,
+      "nonzero_coefficients": 0,
+      "common_denominator": "1",
+      "recurrence_rows_checked": 0,
+      "intermediate_power_rows": 0,
+      "second_bracket_rows": 0,
+      "mixed_bracket_rows": 0,
+      "spin_rows": 0
+    }
+  ],
+  "elapsed_nanoseconds": 329635316298,
+  "cpu_nanoseconds": 159039854573,
+  "peak_resident_kib": 1311120,
+  "scope": "All marked ghost factors satisfy full native equations and recover all certified input columns. The complete nine-scalar tensors and full differentiated-scalar/matter solve remain open.",
+  "score_credit": 0
+}

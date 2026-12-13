@@ -23,9 +23,22 @@ is exact over the rationals. All 190 scalar types, 16151 scalar copies,
 bracket-Casimir and rational tensor checks are published with all 1552
 input and output files.
 
-The next task is the **full differentiated-scalar and matter map**, not
-another ghost-domain bound. Build complete scalar highest tensors with
-all multiplicities and impose the literal marked equations. Retain both
+All [182 native marked ghost factors](../../algorithms/f4_matter_extension_20261213/README.md)
+are now constructed and independently verified. The [complete scalar pilot](../../algorithms/f4_matter_extension_20261213/PILOT_RESULTS.md)
+constructs both scalar copies of type `(0,0,0,8)` and gives exact marked
+rank two, with native determinant `1326476736/21175`. All 60235 rows pass
+an independent literal reconstruction. This pilot's output `(1,0,0,6)`
+can receive 1117 variables from ten input types. Preserve all of them:
+the two pilot columns cannot be removed before their cross-type
+cancellations are resolved.
+
+The next task is the **full differentiated-scalar and matter map**. Build
+complete scalar highest tensors with all multiplicities and impose the
+literal marked equations. The exact generation through all existing
+shape `(2,2,2)` copies and a full exterior cube reduces the ten-type raw
+seed domain from 710347 to 16576 before the remaining transfer. Complete
+that transfer and the whole coupled output equation, then extend to the
+other output types. Retain both
 homogeneous dual freedoms and both composed compatibility rows. One
 formulation has `30112+2=30114` dual variables. Equivalently retain all
 five old kernel columns as parameters and solve the full family with
@@ -40,34 +53,35 @@ of dimension 16449134 decide the next incoming map. A positive fourth
 differential must certify both endpoint pages and every earlier image.
 The ghost-domain result alone earns zero points.
 
-## SU3: finish the remaining three components
+## SU3: five remaining routed second maps
 
-The [new full-column calculation](../../algorithms/su3_to80_20261213/README.md)
-proves that the second differential is zero for source lengths **10, 11
-and 12** in the dotted-first chain
+The registered level-29 chain is completely zero at all lengths and both parities ([PR20](../../algorithms/su3_ward_full_chain_20261213/README.md)). The latest [degree-eleven/twelve continuation](../../algorithms/su3_ward_next_20261213/RESULTS.md) completes the full native Ward identity through twelve active slots, with independent rational checks. Three weight exclusions and six further exclusions using the already proved closed width-three source modules leave five routed orbits. At the two possible length-four source charges the complete classical kernel vanishes by the literal field-strength commutator argument. Thus no length-four source contributes and the Ward bound of twelve suffices at all remaining lengths.
 
-`(1,0;7,4,2) → (2,1;6,3,1) → (3,2;5,2,0)`.
+The five remaining source weights are (1,0,5,4,4), (2,0,5,4,3), (2,0,4,4,4), (1,1,5,4,3), (1,1,4,4,4). The three possible nonzero diagram pairs are (5,3,3,3)->(7,5), (4,4,3,3)->(6,6), (4,3,3,3,1)->(6,5,1). Prioritize an actual complete native page-map or closed-source/target argument on these three pairs, preserving all homogeneous corrections and earlier images. A negative result is not a new F-E05 point. Do not rerun the already complete registered chain or another terminal rank.
 
-The corresponding target lengths are 9, 10 and 11. The inherited complete
-reverse-Taylor descent and the exhaustive five possible polynomial image
-types exclude the actual target weight; all homogeneous first corrections
-remain. A fresh native five-slot replay checks 2048 colour assignments
-and 12288 rational equations. Source lengths 13 and 14 were already zero.
+The [complete mixed target method](../../algorithms/su3_remaining_orbits_20261213/CARTAN_METHOD.md)
+uses ordinary highest weight `(6,5,1,0,0)`, which contains every copy of
+the three remaining target diagrams. Complete target lengths one through
+six and eleven through twelve have zero Cartan kernel. The new mixed
+length-five and six certificates are
+`2166-442-1724=0` and `5292-1722-3570=0`, independently reproduced at both
+primes. Their [two](../../algorithms/su3_native_continuation_20261213/CLOSED_CLASSES.md)
+and [nineteen](../../algorithms/su3_native_continuation_20261213/CLOSED_SIX.md)
+explicit classes form complete bases. All coefficients and exact Cartan
+determinants are published. Earlier length-four and pure-dotted controls
+remain attributed to their prior public branch.
 
-Only source lengths **7, 8 and 9** remain in this chain. Test the complete
-second reverse-Ward identity through active-slot bounds 10, 9 and 8,
-respectively, with the unchanged native operators and the fully certified
-first-order packet. Register complete symbol domains and resource caps
-before these new evaluations. Preserve any nonzero defect, including its
-source and all four composites. If an identity fails, solve the actual
-native coupled equations; a failed symmetry argument does not decide the
-page map. If it passes, establish the full page descent and exhaustive
-target-weight test before asserting zero.
-
-The complete terminal dimensions `40,19,0` were already known. In
-particular the middle-terminal upper bound 521 in draft PR18 is weaker
-than the existing exact dimension 19. It must not trigger another search
-for a terminal rank already settled by the maximal-length theorem.
+At this pinned checkpoint, target lengths seven through ten remain open.
+Cartan restriction is identically zero on the full cochain spaces at
+length at least nine. The already certified final edge has rank 92;
+a preceding outgoing minor of order 652 would therefore settle length ten
+by `744-652-92=0`. Check the latest branch receipts before another run.
+The selected-native-minor driver retains the complete source and records
+lower bounds only; unused target evaluation functionals never turn a
+partial rank into an exact answer. Preserve every timed-out attempt and
+its recorded cap. Any separate prospective resource profile must include
+a versioned same-evidence comparison and must not change an original
+benchmark budget or earn a performance point.
 
 ## Orthogonal and other eligible gates
 

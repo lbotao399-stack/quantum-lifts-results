@@ -1,0 +1,24 @@
+{
+  "registration_sha256": "a64542ef5c40235287c92702519075b7dfccdec2b888253e22c65a571b65e29e",
+  "start_utc": "2026-12-13T16:46:47.600306+00:00",
+  "native_arguments": [
+    "SU3",
+    1,
+    0,
+    0,
+    6,
+    5,
+    8,
+    1000003,
+    1161622453,
+    "joint"
+  ],
+  "status": "interrupted_during_compilation_before_native_calculation",
+  "stdout": "attempt-001.stdout.part",
+  "stderr": "attempt-001.stderr.txt",
+  "driver_sha256": "521c14ed1f63e2658aaf17bce30c5336f52b79d258e5f72cb50407635a77058d",
+  "stop_observed_utc": "2026-12-13T16:47:06.197745+00:00",
+  "exec_session_exit_code": 130,
+  "math_execution_started": false,
+  "stop_reason": "Switch to separately registered checkpointed native driver after the length-seven timeout. The frozen original driver and timeout receipts remain unchanged."
+}

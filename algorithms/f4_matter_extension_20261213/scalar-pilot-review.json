@@ -1,0 +1,1780 @@
+{
+  "passed": true,
+  "input_weight": [
+    0,
+    0,
+    0,
+    8
+  ],
+  "output_weight": [
+    1,
+    0,
+    0,
+    6
+  ],
+  "complete_scalar_multiplicity": 2,
+  "ghost_multiplicity": 1,
+  "scalar_coordinate_rows": 964,
+  "left_transfer_rows_checked": 1916,
+  "native_marked_rows_compared": 60235,
+  "complete_ghost_factor_recovered_colours": 52,
+  "ghost_highest_colour": 38,
+  "ghost_highest_word": [
+    20,
+    21,
+    45,
+    47
+  ],
+  "ghost_highest_coefficient": "1",
+  "native_two_by_two_minor": [
+    {
+      "row": [
+        1,
+        0,
+        [
+          19,
+          20,
+          45
+        ],
+        [
+          46,
+          47
+        ],
+        [
+          20,
+          21,
+          45,
+          47
+        ]
+      ],
+      "coefficients": [
+        "21835008/77",
+        "1364688/385"
+      ]
+    },
+    {
+      "row": [
+        4,
+        0,
+        [
+          0,
+          19,
+          47
+        ],
+        [
+          20,
+          47
+        ],
+        [
+          20,
+          21,
+          45,
+          47
+        ]
+      ],
+      "coefficients": [
+        "-59292/55",
+        "-729/55"
+      ]
+    }
+  ],
+  "minor_determinant": "1326476736/21175",
+  "complete_pilot_map_rank": 2,
+  "complete_pilot_kernel_dimension": 0,
+  "complete_same_output_routing": [
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "scalar_copies": 37,
+      "ghost_columns": 2,
+      "adjoint_coupling_multiplicity": 1,
+      "possible_input_variables": 74
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "scalar_copies": 2,
+      "ghost_columns": 1,
+      "adjoint_coupling_multiplicity": 1,
+      "possible_input_variables": 2
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        1,
+        5
+      ],
+      "scalar_copies": 44,
+      "ghost_columns": 1,
+      "adjoint_coupling_multiplicity": 1,
+      "possible_input_variables": 44
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        2,
+        4
+      ],
+      "scalar_copies": 39,
+      "ghost_columns": 3,
+      "adjoint_coupling_multiplicity": 1,
+      "possible_input_variables": 117
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        0,
+        4
+      ],
+      "scalar_copies": 118,
+      "ghost_columns": 1,
+      "adjoint_coupling_multiplicity": 1,
+      "possible_input_variables": 118
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        1,
+        4
+      ],
+      "scalar_copies": 100,
+      "ghost_columns": 3,
+      "adjoint_coupling_multiplicity": 1,
+      "possible_input_variables": 300
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        1,
+        5
+      ],
+      "scalar_copies": 16,
+      "ghost_columns": 1,
+      "adjoint_coupling_multiplicity": 1,
+      "possible_input_variables": 16
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        0,
+        4
+      ],
+      "scalar_copies": 51,
+      "ghost_columns": 2,
+      "adjoint_coupling_multiplicity": 1,
+      "possible_input_variables": 102
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 113,
+      "ghost_columns": 3,
+      "adjoint_coupling_multiplicity": 1,
+      "possible_input_variables": 339
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        0,
+        6
+      ],
+      "scalar_copies": 5,
+      "ghost_columns": 1,
+      "adjoint_coupling_multiplicity": 1,
+      "possible_input_variables": 5
+    }
+  ],
+  "possible_same_output_variables": 1117,
+  "complete_raw_seed_inventory": [
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        1379368,
+        558784,
+        351198,
+        218745,
+        82446
+      ],
+      "total": 2590541
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        558784,
+        1379368,
+        881424,
+        558784,
+        558784
+      ],
+      "total": 3937144
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        171064,
+        1099916,
+        699830,
+        441582,
+        699830
+      ],
+      "total": 3112222
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "first_branch_raw_seeds": [
+        29588,
+        558784,
+        351198,
+        218745,
+        558784
+      ],
+      "total": 1717099
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "first_branch_raw_seeds": [
+        2340,
+        171064,
+        104976,
+        63618,
+        276154
+      ],
+      "total": 618152
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "first_branch_raw_seeds": [
+        53,
+        29588,
+        17490,
+        10127,
+        82446
+      ],
+      "total": 139704
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        2340,
+        1306,
+        686,
+        13266
+      ],
+      "total": 17598
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        53,
+        26,
+        12,
+        989
+      ],
+      "total": 1080
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        7546,
+        276154,
+        276154,
+        171094,
+        699830
+      ],
+      "total": 1430778
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        1,
+        5
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        7546,
+        7546,
+        4302,
+        63622
+      ],
+      "total": 83016
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        82446,
+        558784,
+        881424,
+        558784,
+        1379368
+      ],
+      "total": 3460806
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        13266,
+        276154,
+        441582,
+        276154,
+        1099916
+      ],
+      "total": 2107072
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        989,
+        82446,
+        134916,
+        82446,
+        558784
+      ],
+      "total": 859581
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        18,
+        13266,
+        22596,
+        13266,
+        171064
+      ],
+      "total": 220210
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        2,
+        4
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        989,
+        1770,
+        989,
+        29588
+      ],
+      "total": 33336
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        48,
+        13266,
+        38194,
+        22664,
+        276154
+      ],
+      "total": 350326
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        3,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        1342,
+        4302,
+        2428,
+        63622
+      ],
+      "total": 71694
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        48,
+        176,
+        92,
+        7546
+      ],
+      "total": 7862
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        1,
+        989,
+        5840,
+        3314,
+        82446
+      ],
+      "total": 92590
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        4,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        48,
+        376,
+        194,
+        13266
+      ],
+      "total": 13884
+    },
+    {
+      "input_weight": [
+        0,
+        0,
+        4,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        1,
+        6,
+        3,
+        989
+      ],
+      "total": 999
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        0,
+        4
+      ],
+      "first_branch_raw_seeds": [
+        26,
+        17490,
+        29588,
+        17490,
+        134916
+      ],
+      "total": 199510
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        22664,
+        276154,
+        699830,
+        441582,
+        1099916
+      ],
+      "total": 2540146
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        2428,
+        104976,
+        276154,
+        171094,
+        699830
+      ],
+      "total": 1254482
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        92,
+        22664,
+        63622,
+        38194,
+        276154
+      ],
+      "total": 400726
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        2428,
+        7546,
+        4302,
+        63622
+      ],
+      "total": 77898
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        1,
+        4
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        92,
+        336,
+        176,
+        7546
+      ],
+      "total": 8150
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        144,
+        17490,
+        82446,
+        49746,
+        351198
+      ],
+      "total": 501024
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        2,
+        2428,
+        13266,
+        7624,
+        104976
+      ],
+      "total": 128296
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        144,
+        989,
+        518,
+        17490
+      ],
+      "total": 19141
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        92,
+        1342,
+        704,
+        22664
+      ],
+      "total": 24802
+    },
+    {
+      "input_weight": [
+        0,
+        1,
+        3,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        2,
+        48,
+        20,
+        2428
+      ],
+      "total": 2498
+    },
+    {
+      "input_weight": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        3314,
+        82446,
+        351198,
+        218745,
+        558784
+      ],
+      "total": 1214487
+    },
+    {
+      "input_weight": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        194,
+        22664,
+        104976,
+        63618,
+        276154
+      ],
+      "total": 467606
+    },
+    {
+      "input_weight": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        3,
+        3314,
+        17490,
+        10127,
+        82446
+      ],
+      "total": 113380
+    },
+    {
+      "input_weight": [
+        0,
+        2,
+        0,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        194,
+        1306,
+        686,
+        13266
+      ],
+      "total": 15452
+    },
+    {
+      "input_weight": [
+        0,
+        2,
+        0,
+        4
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        3,
+        26,
+        12,
+        989
+      ],
+      "total": 1030
+    },
+    {
+      "input_weight": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        194,
+        2428,
+        1282,
+        22664
+      ],
+      "total": 26568
+    },
+    {
+      "input_weight": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        3,
+        144,
+        61,
+        3314
+      ],
+      "total": 3522
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        171094,
+        699830,
+        1099916,
+        1099916,
+        1099916
+      ],
+      "total": 4170672
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        38194,
+        441582,
+        699830,
+        699830,
+        1099916
+      ],
+      "total": 2979352
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        4302,
+        171094,
+        276154,
+        276154,
+        699830
+      ],
+      "total": 1427534
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        176,
+        38194,
+        63622,
+        63622,
+        276154
+      ],
+      "total": 441768
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        1,
+        4
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        4302,
+        7546,
+        7546,
+        63622
+      ],
+      "total": 83016
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        1,
+        5
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        176,
+        336,
+        336,
+        7546
+      ],
+      "total": 8394
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        5840,
+        134916,
+        351198,
+        351198,
+        881424
+      ],
+      "total": 1724576
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        376,
+        38194,
+        104976,
+        104976,
+        441582
+      ],
+      "total": 690104
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        6,
+        5840,
+        17490,
+        17490,
+        134916
+      ],
+      "total": 175742
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        376,
+        1306,
+        1306,
+        22596
+      ],
+      "total": 25584
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        10,
+        4302,
+        22664,
+        22664,
+        171094
+      ],
+      "total": 220734
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        3,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        376,
+        2428,
+        2428,
+        38194
+      ],
+      "total": 43426
+    },
+    {
+      "input_weight": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        10,
+        92,
+        92,
+        4302
+      ],
+      "total": 4496
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        49746,
+        351198,
+        881424,
+        881424,
+        881424
+      ],
+      "total": 3045216
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        7624,
+        171094,
+        441582,
+        441582,
+        699830
+      ],
+      "total": 1761712
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        518,
+        49746,
+        134916,
+        134916,
+        351198
+      ],
+      "total": 671294
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        0,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        8,
+        7624,
+        22596,
+        22596,
+        104976
+      ],
+      "total": 157800
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        0,
+        4
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        518,
+        1770,
+        1770,
+        17490
+      ],
+      "total": 21548
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        704,
+        38194,
+        171094,
+        171094,
+        441582
+      ],
+      "total": 822668
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        20,
+        7624,
+        38194,
+        38194,
+        171094
+      ],
+      "total": 255126
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        704,
+        4302,
+        4302,
+        38194
+      ],
+      "total": 47502
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        20,
+        176,
+        176,
+        4302
+      ],
+      "total": 4674
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        518,
+        5840,
+        5840,
+        49746
+      ],
+      "total": 61944
+    },
+    {
+      "input_weight": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        20,
+        376,
+        376,
+        7624
+      ],
+      "total": 8396
+    },
+    {
+      "input_weight": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        30,
+        5840,
+        49746,
+        49746,
+        134916
+      ],
+      "total": 240278
+    },
+    {
+      "input_weight": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        704,
+        7624,
+        7624,
+        38194
+      ],
+      "total": 54146
+    },
+    {
+      "input_weight": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        30,
+        518,
+        518,
+        5840
+      ],
+      "total": 6906
+    },
+    {
+      "input_weight": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        20,
+        704,
+        704,
+        7624
+      ],
+      "total": 9052
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        218745,
+        558784,
+        881424,
+        1379368,
+        558784
+      ],
+      "total": 3597105
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        63618,
+        441582,
+        699830,
+        1099916,
+        699830
+      ],
+      "total": 3004776
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        10127,
+        218745,
+        351198,
+        558784,
+        558784
+      ],
+      "total": 1697638
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        0,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        686,
+        63618,
+        104976,
+        171064,
+        276154
+      ],
+      "total": 616498
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "first_branch_raw_seeds": [
+        12,
+        10127,
+        17490,
+        29588,
+        82446
+      ],
+      "total": 139663
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        0,
+        5
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        686,
+        1306,
+        2340,
+        13266
+      ],
+      "total": 17598
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        0,
+        6
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        12,
+        26,
+        53,
+        989
+      ],
+      "total": 1080
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        1282,
+        63618,
+        171094,
+        276154,
+        441582
+      ],
+      "total": 953730
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        38,
+        13150,
+        38194,
+        63622,
+        171094
+      ],
+      "total": 286098
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        1282,
+        4302,
+        7546,
+        38194
+      ],
+      "total": 51324
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        61,
+        10127,
+        49746,
+        82446,
+        218745
+      ],
+      "total": 361125
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        1282,
+        7624,
+        13266,
+        63618
+      ],
+      "total": 85790
+    },
+    {
+      "input_weight": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        61,
+        518,
+        989,
+        10127
+      ],
+      "total": 11695
+    },
+    {
+      "input_weight": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        1758,
+        49746,
+        218745,
+        351198,
+        351198
+      ],
+      "total": 972645
+    },
+    {
+      "input_weight": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        80,
+        13150,
+        63618,
+        104976,
+        171094
+      ],
+      "total": 352918
+    },
+    {
+      "input_weight": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        1758,
+        10127,
+        17490,
+        49746
+      ],
+      "total": 79121
+    },
+    {
+      "input_weight": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        1282,
+        13150,
+        22664,
+        63618
+      ],
+      "total": 100714
+    },
+    {
+      "input_weight": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        80,
+        1282,
+        2428,
+        13150
+      ],
+      "total": 16940
+    },
+    {
+      "input_weight": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        61,
+        1758,
+        3314,
+        10127
+      ],
+      "total": 15260
+    },
+    {
+      "input_weight": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        2310,
+        63618,
+        171094,
+        441582,
+        276154
+      ],
+      "total": 954758
+    },
+    {
+      "input_weight": [
+        3,
+        0,
+        0,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        112,
+        17346,
+        49746,
+        134916,
+        134916
+      ],
+      "total": 337036
+    },
+    {
+      "input_weight": [
+        3,
+        0,
+        0,
+        3
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        2310,
+        7624,
+        22596,
+        38194
+      ],
+      "total": 70724
+    },
+    {
+      "input_weight": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        152,
+        13150,
+        63618,
+        171094,
+        171094
+      ],
+      "total": 419108
+    },
+    {
+      "input_weight": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        2310,
+        13150,
+        38194,
+        63618
+      ],
+      "total": 117272
+    },
+    {
+      "input_weight": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        152,
+        1282,
+        4302,
+        13150
+      ],
+      "total": 18886
+    },
+    {
+      "input_weight": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        1758,
+        17346,
+        49746,
+        49746
+      ],
+      "total": 118596
+    },
+    {
+      "input_weight": [
+        3,
+        1,
+        0,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        152,
+        2310,
+        7624,
+        13150
+      ],
+      "total": 23236
+    },
+    {
+      "input_weight": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "first_branch_raw_seeds": [
+        217,
+        10127,
+        49746,
+        218745,
+        82446
+      ],
+      "total": 361281
+    },
+    {
+      "input_weight": [
+        4,
+        0,
+        0,
+        1
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        2310,
+        13150,
+        63618,
+        38194
+      ],
+      "total": 117272
+    },
+    {
+      "input_weight": [
+        4,
+        0,
+        0,
+        2
+      ],
+      "first_branch_raw_seeds": [
+        0,
+        217,
+        1758,
+        10127,
+        10127
+      ],
+      "total": 22229
+    }
+  ],
+  "source_sha256": "2db57919f34b02daf2eb7eff7a68e60888bc7abc120fe7d781d27c93fecd2518",
+  "native_compressed_sha256": "2246b69a5339fbeccecbdbe9551dbe863b161ac347077cf0c24eafd91c6af26b",
+  "candidate_sha256": {
+    "pilot-marked-0106.txt": "928b7dece07e5f906ce509052acad0cf03ecb6b5053b10fff7bfd02ab2203586",
+    "pilot-marked-1006.txt": "47c1c832b069fd39d4c01f473b41c73f0331f95e64a0f89e1d4ade016a343851",
+    "pilot-marked-0008.txt": "26313eec1919ca44c05321d08a83147045d28d30503d97a2614cae7f4c990e6a",
+    "pilot-scalar.txt": "320ff57bb68c217f760018ea0fcc5254fbd50ff857142468eef7da8893dcbc1a",
+    "pilot-marked-0016.txt": "378f6c31405a32e3692a8ae43276b4edc30b22c0b6f8efcb02ba53ccee9df60f",
+    "pilot-summary.txt": "4ee842352dee2571513804f45dbfe3c626ad449c21962c800fa278a425874661",
+    "pilot-marked-0017.txt": "357221c7649fb63367bc6abc7026f204dcb4bdc3fa57e99c0058bb2ce8cdac2d",
+    "pilot-marked-1008.txt": "a27c2256e3967c0eabdff4a349594b2ba933d7caf2a8db2a127d7da4b099a417"
+  },
+  "elapsed_nanoseconds": 408330580295,
+  "cpu_nanoseconds": 311187466187,
+  "peak_resident_kib": 524392,
+  "scope": "Complete two-variable pilot only. All other types feeding the output remain coupled; the two pilot variables cannot be deleted from the global solve.",
+  "old_homogeneous_dual_coordinates_required": 2,
+  "compatibility_rows_required": 2,
+  "score_credit": 0
+}

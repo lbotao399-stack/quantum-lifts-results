@@ -1,0 +1,24 @@
+{
+  "registered_utc": "2026-12-13T16:14:22Z",
+  "baseline_commit": "b8e9d896e97bfe01d2b9591e25e8103d516b0cf4",
+  "principal_gate": "F-E06",
+  "task": "Construct every literal four-to-three ghost factor needed by the differentiated-scalar equations in the complete third incoming F4 chain, starting from all 182 independently certified rational ghost columns.",
+  "required_outputs": [
+    "Complete rational marked factors for all 190 scalar types, including zero ghost types.",
+    "Exact recovery of the original seed columns through the unchanged trace metric.",
+    "Full native highest-weight presentation checks on the adjoint mark and remaining four exterior ghosts.",
+    "An independent tuple-based rational/integer check and a concrete formula for the full marked-scalar equation."
+  ],
+  "unchanged_inputs": {
+    "rational_ghost_certificate_sha256": "75c2103c137bc11427a3a3fa388ad89c0406bcec80d9587284e9098369eff98c",
+    "native_compressed_sha256": "2246b69a5339fbeccecbdbe9551dbe863b161ac347077cf0c24eafd91c6af26b",
+    "ghost4_exact_cpp_sha256": "bab7111490848dc8ee75c556292c70f586743ed70c8efe32db28770a97c4312c"
+  },
+  "limits": [
+    "The complete nine-scalar highest tensors and their contraction with the marked factors remain required.",
+    "The two old homogeneous dual coordinates and both composed compatibility rows remain free and mandatory.",
+    "No induced third/fourth differential or classical rank follows from the marked factors alone.",
+    "No cochain selection operator or changed native normalization is used."
+  ],
+  "score_credit": 0
+}

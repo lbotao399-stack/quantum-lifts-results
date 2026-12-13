@@ -1,0 +1,31 @@
+{
+  "base": "0100c47ab58e19c0edc7e1e0c68709f28a9c8be4",
+  "branch": "research/su3-ward-next-20261213",
+  "objective": "Test full second reverse Ward symbols at exact total active degrees 11 and 12 using the existing certified degree-12 first Ward coefficients. No positive result presumed.",
+  "scope": "All sorted two- and three-letter Taylor multisets satisfying output flavour nonnegativity; all native colour assignments certified by faithful universal tree/loop evaluations, independent direct-matrix implementation with every output coefficient. No projection.",
+  "domains": {
+    "11": {
+      "pairs": 112,
+      "triples": 4662,
+      "full_pairs": 7168,
+      "full_triples": 2381568,
+      "probe_pairs": 112,
+      "probe_triples": 13930
+    },
+    "12": {
+      "pairs": 164,
+      "triples": 8454,
+      "full_pairs": 10496,
+      "full_triples": 4320768,
+      "probe_pairs": 164,
+      "probe_triples": 25275
+    }
+  },
+  "caps": {
+    "cpu_cores_per_job": 1,
+    "elapsed_seconds_per_job": 1800,
+    "virtual_memory_bytes": 4294967296
+  },
+  "inherited": "PR20 and degree-12 first Ward packet; retain all corrections and earlier-page images. No new score claimed. All failures/defects retained.",
+  "post_test": "If degree 11 passes, full second map exclusion for sources (1,0,6,5,2) and (2,0,6,4,2) follows if full endpoint character audit passes. If degree 12 passes, also (2,0,5,5,2). Otherwise retain nonzero defect and solve actual native coupled equations. Existing F4 branch untouched."
+}
