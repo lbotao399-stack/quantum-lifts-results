@@ -1,0 +1,64 @@
+name: SU3 next complete reverse Ward degrees
+on:
+  push:
+    branches:
+      - research/su3-ward-next-20261213
+    paths:
+      - 'algorithms/su3_ward_next_20261213/**'
+      - '.github/workflows/su3-ward-next.yml'
+permissions:
+  contents: read
+jobs:
+  second:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {degree: 11, engine: second_probe}
+          - {degree: 11, engine: independent_probe}
+          - {degree: 12, engine: second_probe}
+          - {degree: 12, engine: independent_probe}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /algorithms/su3_ward_full_chain_20261213/
+            /algorithms/su3_ward_next_20261213/
+            /algorithms/performance_completion_20261212/second_order_route.json
+            /algorithms/su3_to80_20261213/inputs/reverse_ward.py
+            /algorithms/su3_second_reverse_ward_20261207/
+            /algorithms/su_full_jet_census_20261206/data/reverse-ward-nine.json
+            /algorithms/su_full_jet_census_20261206/data/reverse-ward-nine-native.json
+            /algorithms/su_full_jet_census_20261206/data/ward-separation-degree12.json
+            /algorithms/su_full_jet_census_20261206/data/ward-separation-degree12-review.json
+            /research-roadmap/verification/requirements.txt
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q1d_exact.py
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q2d_exact.py
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/upstream/q2bmn.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install pinned dependencies
+        run: python -m pip install -r research-roadmap/verification/requirements.txt
+      - name: Verify compatible degree-12 first-order packet
+        run: python -B algorithms/su3_ward_full_chain_20261213/compatibility.py
+      - name: Exact registered symbol counts and independent endpoint characters
+        run: |
+          python -B algorithms/su3_ward_next_20261213/domain_audit.py
+          mkdir -p "${RUNNER_TEMP}/ward"
+          python -B algorithms/su3_ward_next_20261213/endpoint_audit.py > "${RUNNER_TEMP}/ward/endpoint.json"
+      - name: Complete registered native degree
+        run: python -B algorithms/su3_ward_next_20261213/${{ matrix.engine }}.py --degree ${{ matrix.degree }} --output "${RUNNER_TEMP}/ward/receipt.json"
+      - name: Preserve full receipts and defects
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: ward-${{ matrix.degree }}-${{ matrix.engine }}
+          path: ${{ runner.temp }}/ward/
+          if-no-files-found: error
+          retention-days: 14
