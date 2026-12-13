@@ -1,0 +1,230 @@
+{
+  "kernel_sha256": "62e6a5a5cfbb1043eb9cd74be5dd54f3317fbe3657e2c7a07401012502754e72",
+  "basis_column_gcds": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+  ],
+  "original_pair_coordinates": 239,
+  "old_kernel_columns": 5,
+  "old_matter_rank": {
+    "1009": 3,
+    "1048571": 3
+  },
+  "processed_types": [
+    {
+      "1009": {
+        "seconds": 0.1662442800000008,
+        "nonzero_native_rows": 1,
+        "trace_rank_lower": 4,
+        "joint_rank_lower": 4
+      },
+      "1048571": {
+        "seconds": 0.16536315600001217,
+        "nonzero_native_rows": 1,
+        "trace_rank_lower": 4,
+        "joint_rank_lower": 4
+      },
+      "label": "0000",
+      "ghost_copies": 1,
+      "scalar_copies": 4
+    },
+    {
+      "1009": {
+        "seconds": 0.2948811340000077,
+        "nonzero_native_rows": 149,
+        "trace_rank_lower": 5,
+        "joint_rank_lower": 5
+      },
+      "1048571": {
+        "seconds": 0.3112634000000014,
+        "nonzero_native_rows": 149,
+        "trace_rank_lower": 5,
+        "joint_rank_lower": 5
+      },
+      "label": "0002",
+      "ghost_copies": 1,
+      "scalar_copies": 9
+    }
+  ],
+  "all_types": false,
+  "score_change": 0,
+  "prime_results": {
+    "1009": {
+      "trace_rank_lower": 5,
+      "joint_rank_lower": 5,
+      "witness": [
+        [
+          [
+            "k",
+            "0000",
+            0,
+            402653192,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            154,
+            906
+          ]
+        ],
+        [
+          [
+            "k",
+            "0000",
+            1,
+            1074135040,
+            0
+          ],
+          [
+            795,
+            582,
+            765,
+            627,
+            377
+          ]
+        ],
+        [
+          [
+            "k",
+            "0000",
+            2,
+            6145,
+            0
+          ],
+          [
+            185,
+            59,
+            322,
+            323,
+            109
+          ]
+        ],
+        [
+          [
+            "S",
+            "0000",
+            4398046779392,
+            3
+          ],
+          [
+            78,
+            399,
+            496,
+            617,
+            63
+          ]
+        ],
+        [
+          [
+            "S",
+            "0002",
+            4295233537,
+            3
+          ],
+          [
+            132,
+            862,
+            301,
+            8,
+            119
+          ]
+        ]
+      ],
+      "determinant_mod_prime": 732
+    },
+    "1048571": {
+      "trace_rank_lower": 5,
+      "joint_rank_lower": 5,
+      "witness": [
+        [
+          [
+            "k",
+            "0000",
+            0,
+            402653192,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            697692,
+            799795
+          ]
+        ],
+        [
+          [
+            "k",
+            "0000",
+            1,
+            1074135040,
+            0
+          ],
+          [
+            161723,
+            135118,
+            125157,
+            947359,
+            294927
+          ]
+        ],
+        [
+          [
+            "k",
+            "0000",
+            2,
+            6145,
+            0
+          ],
+          [
+            168074,
+            367095,
+            984520,
+            900114,
+            416577
+          ]
+        ],
+        [
+          [
+            "S",
+            "0000",
+            4398046779392,
+            3
+          ],
+          [
+            196056,
+            430795,
+            908426,
+            454586,
+            302383
+          ]
+        ],
+        [
+          [
+            "S",
+            "0002",
+            4295233537,
+            3
+          ],
+          [
+            962634,
+            982392,
+            417726,
+            815800,
+            890556
+          ]
+        ]
+      ],
+      "determinant_mod_prime": 15764
+    }
+  },
+  "full_rank_witness_both_primes": true,
+  "run_id": 49142258558,
+  "job_id": 151169677300,
+  "head_sha": "a98c096f0f203038e2a5e861c371757ace8150bf"
+}
