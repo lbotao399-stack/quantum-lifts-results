@@ -1,0 +1,43 @@
+{
+  "scope": "All native two- and three-input symbols with at most five active Taylor slots, all eight input colours, exact rational arithmetic.",
+  "maximum_input_slots": 5,
+  "counts": {
+    "letter_multisets": 5,
+    "inputs": 2048,
+    "2_letter_inputs": 64,
+    "equations": 12288,
+    "nonzero_composite_coefficients": 24576,
+    "composite_0_coefficients": 0,
+    "composite_1_coefficients": 0,
+    "composite_2_coefficients": 12288,
+    "composite_3_coefficients": 12288,
+    "3_letter_inputs": 1984
+  },
+  "nonzero_residuals": 0,
+  "composite_coefficient_sha256": "eb0b5aca48454321ccb48c06fbaf01265a0efea33e6e38b3a5c96a860c378982",
+  "native_input_sha256": {
+    "algorithms/su3_j30_classical_ranks/bmn_return/reverse_ward.py": "8dbe07ccc7c5a3da26b50e46e7cdb35af607bfde766232cd9f4ab9ac4246a390",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q2d_exact.py": "82c3e784224d31ca4b71b8d79775f1c9751b633ee3c5ec8132b598e313115af8",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/upstream/q2bmn.py": "c7cf501e540c80ac89913e60a0832d179e397901ab5e19bfac51303859ed8c69",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q1d_exact.py": "ff16e187f31f63888550ad2e2caabc81bf2b6c96a6046b093430da84c643e739",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/q1.py": "cdcb3b6cef93c8253f65ffe17b3f129a3abba320eae8d881055635c3cae05acb",
+    "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py": "779c524c1283715feb6fe03d50fa8b23d596f04d134d791daa8394524d2a5dc8"
+  },
+  "recovered_native_source_commit": "0b2e1a6724361fb2666089bfbe0c1a36a23d48a1",
+  "inherited_operator_implementation_sha256": "6d775a759471bcc8a1c32f2470182896c4c8a2961644cda86af932753bab4418",
+  "first_order_inputs": {
+    "reverse-ward-nine.json": "9e27d5435511762419ababb1663a20518ea8a7c9325c93f3ab11852e46fbd032",
+    "reverse-ward-nine-native.json": "3c0073c913177b63ac8f0a89a0b91e1b27733738e79efeb816309d83856f8db3"
+  },
+  "resources": {
+    "processor_count": 1,
+    "elapsed_cap_seconds": 180,
+    "elapsed_nanoseconds": 1473885295,
+    "processor_nanoseconds": 737599484,
+    "peak_resident_bytes": 31309824
+  },
+  "projection_constructed": false,
+  "positive_second_differential_claimed": false,
+  "score_change": 0
+}

@@ -1,0 +1,74 @@
+{
+  "reviewed_head": "1a38a0eeb38870d38415a79ce0645cbd1330f1de",
+  "changed_files_read": 21,
+  "input_sha256": {
+    "algorithms/level29_terminal_f4_dual_domain_20261212/ADDITIONAL_MIDDLE_AND_F4_ORBIT.md": "908ce5beaf6b0ade5d9f273976d0f51eeec23cf8124d03eb7aaefd80dd887abd",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/COMPLETE_GHOST_FACTOR.md": "97a83798ec105a0285e44573ed1e5dff7e89dcb190077e050fc08a9d4408d7f0",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/CONTINUATION.md": "6e86f506d6b781334c17577c76d70ec68291046c9e5476164f5b92f57f1210f5",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/MIDDLE_AND_SECOND_TRANSFER.md": "b658f23e6f9489bcfec9ad381f43a48b5e898feb27421f067ffca311a7e3bf48",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/MIXED_AND_TRANSFER.md": "ea7207bcadf99eb6d1150335a6e2192df0d5584617f1dba449d4988192e224a8",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/README.md": "bcb208256ea1ab5b1a39e62606360410baf6e22b0bd6555ce43014d82f4f524a",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/check.py": "1bf294a29e614fe84f8f1d3e426e5a79748e4ddf75cde683f789175b397da0a1",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/complete_ghost_su3.py": "4aee9c62e2ec70f740bb6ef9b634ceffd53e656b39e954dcd275c0e01bf3914e",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/complete_second_transfer_orbit.py": "e769a1a0d9a0bd6f15acf4e8e9085f4bec4242afd9b1506f47a59ccbda057beb",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/f4_chars.cpp": "4ad237799bfef5e5302c8b3e3039f067f2127c1c8fabf127c0573846198688c1",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/full_second_transfer_orbit.py": "8e121d3e3f9ae7ea428f07a33e04db10448aadab7ef35643ebdb074f2bc108cb",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/marked_scalar_su3.py": "4bf7732a9b26fc1027afe3683cad5092df9ed9171047ac2a3c8f1c9f81529420",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/middle_scalar_additional.py": "f2dd4d597ed6e427760aa71b7b601c48a61ebfa2f79946928705c1db7343dbd4",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/middle_terminal_su3.py": "8bc708b94604431d9b26421cbdaac9e5573e071990f70ae1049c0631782380a9",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/mixed_marked_su3.py": "dd59bf40cb0c5c64ba6b1cc020fe9b25dbd97b4f3117ad0407cbfc18019b89c5",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/next_f4.py": "7532214e5bc9747dd4ef73d5bc6d687c816b49c129e782a201b8ba5ccff8b626",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/next_f4_bound.py": "c5fff71548ddb1c8ee293300eae711fc8fe8bc206e0b73d72a4bd3e49a9406d0",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/next_su3.py": "abeb3b7633c638ece2e1f6a5a4ade543ce6d6635654e7c1b023abdbe23df0697",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/review_mixed_su3.py": "02cfebedf37b65bfb4bec7d29c5df7e12883cb35a8a1238a70f8276cc9fe4acb",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/review_su3.js": "6b255c320657d117350a1aea2ea6859ec8cdcc44e4c299b48e70529bd01e7e75",
+    "algorithms/level29_terminal_f4_dual_domain_20261212/second_transfer_extra_f4.py": "7a813f686bab72be1634a413c872d709f898bb02f16f5077c372267917bccf4d"
+  },
+  "unchanged_terminal_python_check": {
+    "exit_status": 0,
+    "rank": 56,
+    "Gram_determinant": 204929208725502799872,
+    "trace_metric_determinant": -3
+  },
+  "unchanged_terminal_javascript_check": {
+    "exit_status": 0,
+    "rows": 56,
+    "columns": 64,
+    "nonzero_entries": 132,
+    "primes": [
+      1000003,
+      1000033
+    ],
+    "ranks": [
+      56,
+      56
+    ]
+  },
+  "complete_F4_augmented_matrix_recomputed": false,
+  "large_scalar_minors_recomputed": false,
+  "claimed_unpublished_full_ghost_javascript_implementation_available": false,
+  "projection_constructed": false,
+  "score_change": 0,
+  "subsequent_complete_ghost_replay": {
+    "complete": true,
+    "implementation": "full_ghost_independent.js",
+    "source_sha256": "5c099012ed723b8e3f19c14316eacc5536026ea00af5e05d352f8c8cafcb2fb2",
+    "receipt": "full_ghost_independent.json",
+    "receipt_sha256": "2fcbee34a48f2b9928bcd0c3cdaa798cba12bfe1dca7a54073fc8bb3599982ab",
+    "complete_dimensions": [
+      2208,
+      4032,
+      1568
+    ],
+    "rational_ranks": [
+      1881,
+      1568,
+      0
+    ],
+    "middle_cohomology": 583,
+    "squared_differential_columns": 6240,
+    "conjugation_columns": 7808,
+    "first_run_receipt": "full_ghost_independent_first_run.json",
+    "vendored_producer_directory": "inputs/pr18"
+  }
+}
