@@ -1,0 +1,186 @@
+{
+  "registered_utc": "2026-12-13T16:46:58.502139+00:00",
+  "objective": "Construct the complete nineteen prospective P*P*A dotted-highest coupling recipes at full mixed weight (6,5,1,0,0), length six. Independently verify every literal native coefficient and test one exact integer Cartan minor. No rank or cohomology dimension assumed.",
+  "seeds": {
+    "P": "Tr(c_(1,0) c_(0,1))",
+    "Aplus": "Tr(phi_1 c_(1,0))",
+    "Aminus": "Tr(phi_1 c_(0,1))"
+  },
+  "recipes": [
+    [
+      0,
+      2,
+      4,
+      0,
+      "minus",
+      2
+    ],
+    [
+      0,
+      3,
+      3,
+      0,
+      "plus",
+      3
+    ],
+    [
+      0,
+      3,
+      3,
+      0,
+      "minus",
+      2
+    ],
+    [
+      0,
+      4,
+      2,
+      0,
+      "plus",
+      3
+    ],
+    [
+      1,
+      1,
+      4,
+      0,
+      "minus",
+      2
+    ],
+    [
+      1,
+      2,
+      3,
+      0,
+      "plus",
+      3
+    ],
+    [
+      1,
+      2,
+      3,
+      0,
+      "minus",
+      2
+    ],
+    [
+      1,
+      2,
+      3,
+      1,
+      "minus",
+      1
+    ],
+    [
+      1,
+      3,
+      2,
+      0,
+      "plus",
+      3
+    ],
+    [
+      1,
+      3,
+      2,
+      1,
+      "plus",
+      2
+    ],
+    [
+      1,
+      3,
+      2,
+      1,
+      "minus",
+      1
+    ],
+    [
+      1,
+      4,
+      1,
+      1,
+      "plus",
+      2
+    ],
+    [
+      2,
+      2,
+      2,
+      0,
+      "plus",
+      3
+    ],
+    [
+      2,
+      2,
+      2,
+      2,
+      "minus",
+      0
+    ],
+    [
+      2,
+      3,
+      1,
+      1,
+      "plus",
+      2
+    ],
+    [
+      2,
+      3,
+      1,
+      2,
+      "plus",
+      1
+    ],
+    [
+      2,
+      3,
+      1,
+      2,
+      "minus",
+      0
+    ],
+    [
+      2,
+      4,
+      0,
+      2,
+      "plus",
+      1
+    ],
+    [
+      3,
+      3,
+      0,
+      2,
+      "plus",
+      1
+    ]
+  ],
+  "pair_rule": "sum_i=0^k (-1)^i binom(k,i) Dplus^(a-i) Dminus^i(P) * Dplus^(b-k+i) Dminus^(k-i)(P)",
+  "scalar_branches": {
+    "plus": "Dplus^n(Aplus), highest weight n+1",
+    "minus": "Dplus^n(Aminus)-Dplus^(n-1)Dminus(Aplus), highest weight n-1"
+  },
+  "coupling_rule": "For pair highest weight m=a+b-2k and scalar highest weight ell, sum_i=0^j (-1)^i binom(j,i) (m-i)! (ell-j+i)! Lower^i(pair) Lower^(j-i)(scalar); j=(m+ell-1)/2. Divide by signed gcd of all resulting coefficients, taking the first lexical coefficient positive. Save the divisor.",
+  "lowering_rule": "Lower c_(a,b,t)=(b+1)c_(a-1,b+1,t) if a>0, otherwise zero; even Leibniz rule on complete traces.",
+  "source_sha256": {
+    "closed_six.py": "68c207221afed9a67d47e242d3cd22a31a62d33014d84d35ae480a14b632d2b4",
+    "closed_classes.py": "c65659b9d62b5820dcdba4877b3aad40c5a0b748de2308acad2093186ac19507"
+  },
+  "prior_inputs_manifest_sha256": "8c437af6177096948b0c08b76875283ef3c8a12e73767417f9bbce01c517538c",
+  "native_letter_path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+  "native_letter_sha256": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5",
+  "minor_selection_prime": 1000003,
+  "resources": {
+    "cpu_seconds": 300,
+    "elapsed_seconds": 360,
+    "address_space_bytes": 3221225472
+  },
+  "acceptance": "All nineteen complete native representatives have zero literal Q0 and dotted raising residual in two independent coefficient implementations; a nonzero exact 19 by 19 Cartan minor, recomputed by both integer Bareiss and rational Gaussian elimination, certifies independence. If rank selection fails, retain a partial negative receipt and claim no exact cohomology dimension.",
+  "scope": "Formal native classes and complete finite-colour polynomial identities only. No physical energy, instanton, chaos or global census claim.",
+  "score_change": 0
+}

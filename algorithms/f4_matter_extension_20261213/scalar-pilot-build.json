@@ -1,0 +1,63 @@
+{
+  "producer_passed": true,
+  "mode": "package_existing",
+  "input_weight": [
+    0,
+    0,
+    0,
+    8
+  ],
+  "scalar_copies": 2,
+  "ghost_copies": 1,
+  "native_input_sha256": {
+    "colour.dat": "b4d929bdeb9fd9ad61a566a9f3424a80c06e76b3a6f94e45f645905ccafeb654",
+    "extra.dat": "9420651135481c0ce99681864b263702f2371bc007102c5988a5264ed2af870b"
+  },
+  "source_sha256": {
+    "algorithms/f4_matter_extension_20261213/scalar_pilot.cpp": "7d69dfbcb90010ab24fad8369962d79af9dcf83e4b1d111946f5b30f10af966d",
+    "algorithms/f4_matter_extension_20261213/scalar_pilot.py": "8460e4c73c8bcaf8a37f16e75b5f5ebc2540ba64dd9acc5ab2dfa163eb3f1f8a",
+    "algorithms/f4_seventh_extension_20261212/core.h": "1abd55299af8a525e12540c1ea37d5641eb1ab4925874e459bb953135dfd0392",
+    "algorithms/f4_seventh_extension_20261212/big.h": "e2fad3db110d8dc7e23fc3c03567e0b93222f89d440f0624e1bf433757c58180",
+    "algorithms/f4_seventh_extension_20261212/exactscalar.h": "40de0c28ee83a251132cbd042e48c8fe450f6a77f2efc3da2aea65fe49b95954",
+    "algorithms/f4_seventh_extension_20261212/prepare.py": "a6596c07e988bd8a43b2690581c40aabe61cebb2d458b529edae049e5e6ed196",
+    "algorithms/f4_seventh_extension_20261212/native.b64": "ded114d8c36fa4eded68f17c4f0ff5cb93aab6bafaa229646f6af3e1a84f9f6d"
+  },
+  "candidate_sha256": {
+    "pilot-scalar.txt": "320ff57bb68c217f760018ea0fcc5254fbd50ff857142468eef7da8893dcbc1a",
+    "pilot-summary.txt": "4ee842352dee2571513804f45dbfe3c626ad449c21962c800fa278a425874661",
+    "pilot-marked-0008.txt": "26313eec1919ca44c05321d08a83147045d28d30503d97a2614cae7f4c990e6a",
+    "pilot-marked-0016.txt": "378f6c31405a32e3692a8ae43276b4edc30b22c0b6f8efcb02ba53ccee9df60f",
+    "pilot-marked-0017.txt": "357221c7649fb63367bc6abc7026f204dcb4bdc3fa57e99c0058bb2ce8cdac2d",
+    "pilot-marked-0106.txt": "928b7dece07e5f906ce509052acad0cf03ecb6b5053b10fff7bfd02ab2203586",
+    "pilot-marked-1006.txt": "47c1c832b069fd39d4c01f473b41c73f0331f95e64a0f89e1d4ade016a343851",
+    "pilot-marked-1008.txt": "a27c2256e3967c0eabdff4a349594b2ba933d7caf2a8db2a127d7da4b099a417"
+  },
+  "archive_sha256": "625f6aa4bbd2e5863767044b384b46b7b90aacfaed6d8fe9a73a0f8c5666f03f",
+  "compressed_bytes": 983603,
+  "measurements": [
+    {
+      "exit_code": 0,
+      "elapsed_nanoseconds": 49162476280,
+      "reported_user_seconds": "31.497332",
+      "reported_system_seconds": "0.6070019999999999",
+      "peak_resident_kib": 276480
+    }
+  ],
+  "summary": [
+    "highest_weight 0008 scalar_copies 2",
+    "branch 0 raw 0 powers 0 right 0",
+    "branch 1 raw 53 powers 1 right 1",
+    "branch 2 raw 26 powers 1 right 0",
+    "branch 3 raw 12 powers 1 right 1",
+    "branch 4 raw 989 powers 33 right 9",
+    "left_input 11 left_rank 9 left_rows 1862",
+    "marked 0008 adjoint_copies 1 rows 3245 rank 2",
+    "marked 0016 adjoint_copies 1 rows 23452 rank 2",
+    "marked 0017 adjoint_copies 1 rows 955 rank 2",
+    "marked 0106 adjoint_copies 1 rows 4761 rank 2",
+    "marked 1006 adjoint_copies 1 rows 60235 rank 2",
+    "marked 1008 adjoint_copies 1 rows 88 rank 1"
+  ],
+  "scope": "Complete two-copy scalar candidates and all native adjoint-coupled marked scalar factors. Full global cross-type equations remain.",
+  "score_credit": 0
+}

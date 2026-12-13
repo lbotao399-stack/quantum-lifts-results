@@ -1,0 +1,49 @@
+{
+  "registration_sha256": "104ae0842d8458dd11af0a1109fe486f6df8d286347c78d3e689e4725e78b63c",
+  "start_utc": "2026-12-13T16:48:57.067621+00:00",
+  "native_arguments": [
+    "SU3",
+    1,
+    0,
+    0,
+    6,
+    5,
+    3,
+    1000003,
+    1070910198,
+    "joint"
+  ],
+  "status": "validated_minor",
+  "stdout": "attempt-001.stdout.json",
+  "stderr": "attempt-001.stderr.txt",
+  "driver_sha256": "20de80a517d9defad6e876245a0cb5cd925552b5af0806aaddf6efbe70c93ad7",
+  "binary_sha256": "c5101e42d322c0bd8d216c8636ef685f41dce4f8af1bfc352b58a30bb09d4039",
+  "exit_code": 0,
+  "elapsed_ns": 141288094,
+  "user_cpu_seconds": 0.0374459999999992,
+  "system_cpu_seconds": 0.0,
+  "cumulative_peak_rss_kib": 456264,
+  "stdout_sha256": "975305d44275740058c1687ba6b61a732f3820b66e66d0cbe2da8d1a27e24bc7",
+  "stderr_sha256": "5e0f5a0fa9657a853982460b0c6c15a5eb5509c635b72e093c4551fd9a35374a",
+  "checkpoint": "attempt-001.checkpoint.json",
+  "checkpoint_sha256": "ad1447b06ac5b69bbbf207e91593985ca2d15de4b4484532c181c0782c2ebcae",
+  "checkpoint_stage": "all_Cartan_rows_added",
+  "checkpoint_rank_lower_bound": 32,
+  "result": {
+    "weight": [
+      6,
+      5,
+      1,
+      0,
+      0
+    ],
+    "length": 3,
+    "prime": 1000003,
+    "cochains": 44,
+    "target_cochains": 488,
+    "outgoing_lower_bound": 21,
+    "classical_functional_sweep_complete": false,
+    "minor_goal": 20,
+    "joint_lower_bound": 32
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "registration_sha256": "2f0e51d9c13da1ae02c54cda993c2211aaba6fa94625e7fbcdf50a46597dc935",
+  "start_utc": "2026-12-13T16:41:55.641529+00:00",
+  "native_arguments": [
+    "SU3",
+    1,
+    0,
+    0,
+    6,
+    5,
+    3,
+    1000003,
+    1070910198,
+    "joint"
+  ],
+  "status": "validated_minor",
+  "stdout": "attempt-001.stdout.json",
+  "stderr": "attempt-001.stderr.txt",
+  "driver_sha256": "a071cfc4122d108e7304a2e53e5499bfa40844f57beb0b474df76ff3ab5da7a1",
+  "binary_sha256": "4a941fd44f9689763b96da727239667ed754337018810809eb02e756fec577f9",
+  "exit_code": 0,
+  "elapsed_ns": 120633636,
+  "user_cpu_seconds": 0.09611099999999695,
+  "system_cpu_seconds": 0.0,
+  "cumulative_peak_rss_kib": 456488,
+  "stdout_sha256": "85066305953871562bea8bc3a67167379c397ea0723e7c34d7ea2ef366d468da",
+  "stderr_sha256": "27e56e439f7a0e423e4cf40c43f22f0a23d0f0b7a81823f972e6780d4e9ea5ab",
+  "checkpoint": "attempt-001.checkpoint.json",
+  "checkpoint_sha256": "944d65c837481f1208873702f4fd1d8a08eec48714b8110ad7e2486f2d8edbe2",
+  "checkpoint_stage": "joint_complete",
+  "checkpoint_rank_lower_bound": 42,
+  "result": {
+    "weight": [
+      6,
+      5,
+      1,
+      0,
+      0
+    ],
+    "length": 3,
+    "prime": 1000003,
+    "cochains": 44,
+    "target_cochains": 488,
+    "outgoing_lower_bound": 42,
+    "joint_lower_bound": 42
+  }
+}

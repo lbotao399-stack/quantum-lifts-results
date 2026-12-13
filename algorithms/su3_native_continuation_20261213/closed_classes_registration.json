@@ -1,0 +1,22 @@
+{
+  "objective": "Construct two explicit full native length-five classes at dotted-first weight(6,5,1,0,0), verify exact closure and highest weight, then test an integer two-column Cartan minor. No independence presumed.",
+  "seed_traces": {
+    "two_letter": "Tr(c_(1,0) c_(0,1))",
+    "three_letter": "Tr(phi_1 c_(1,0) c_(0,1)) - Tr(phi_1 c_(0,1) c_(1,0))"
+  },
+  "recipes": [
+    "sum_i=0^3 (-1)^i binom(3,i) Dplus^(3-i) Dminus^i(two_letter) * Dplus^(i+1) Dminus^(3-i)(three_letter)",
+    "sum_i=0^3 (-1)^i binom(3,i) Dplus^(4-i) Dminus^i(two_letter) * Dplus^i Dminus^(3-i)(three_letter)"
+  ],
+  "relative_translation_rule": "Dplus L_(a,b,t)=(a+1)L_(a+1,b,t); Dminus L_(a,b,t)=(b+1)L_(a,b+1,t)",
+  "prior_literal_inputs": {
+    "source_commit": "1d0e229bdef90bbd69fd89329611846c6ec20768",
+    "source_directory": "algorithms/su3_wide_native_low_20261213/",
+    "files": {
+      "pure.py": "0abece69e4db64def4dfdc63944af6d62ff4255e280ccb1e96cd6595105ad5e2",
+      "mixed.py": "83147350e7217844482443cf2f7079fd0dcb8c441dfc49b633d0632a9e899f31",
+      "review_coefficients.py": "bf9c2f855370a7e2a5d9203104a1b124f42c200a2b441e4762c96b28ccd025c6"
+    }
+  },
+  "scope": "Formal native cohomology only. No physical energy, instanton, chaos, or scoring change."
+}
