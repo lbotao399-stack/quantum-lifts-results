@@ -1,0 +1,418 @@
+{
+  "weight_order": [
+    "n_plus",
+    "n_minus",
+    "theta_1",
+    "theta_2",
+    "theta_3"
+  ],
+  "source_middle_target_charges": [
+    [
+      1,
+      0,
+      7,
+      4,
+      2
+    ],
+    [
+      2,
+      1,
+      6,
+      3,
+      1
+    ],
+    [
+      3,
+      2,
+      5,
+      2,
+      0
+    ]
+  ],
+  "terminal_exact_recovery": [
+    {
+      "charge": [
+        1,
+        0,
+        7,
+        4,
+        2
+      ],
+      "length": 14,
+      "full_native_dimension": 2727,
+      "cycle_traces": [
+        240,
+        0,
+        0
+      ],
+      "classical_and_permanent_dimension": 40,
+      "complete_native_incoming_rank": 2687,
+      "classical_and_permanent_dimensions_by_parity": {
+        "-1": 0,
+        "1": 40
+      },
+      "complete_native_incoming_ranks_by_parity": {
+        "-1": 1274,
+        "1": 1413
+      },
+      "nonzero_class_conjugation_parity": 1,
+      "literal_independent_check": {
+        "complete_diagonal_polynomial_dimension": 240,
+        "literal_invariance_equations": 480,
+        "rational_constraint_rank": 200,
+        "invariant_dimension": 40,
+        "constraint_matrix_sha256": "446e09a086a208492ed709d6cd6e1b4adfa2ccf746e30abff1d4d0f100eefbb7"
+      },
+      "historical_recovery_not_new_discovery": true
+    },
+    {
+      "charge": [
+        2,
+        1,
+        6,
+        3,
+        1
+      ],
+      "length": 13,
+      "full_native_dimension": 6118,
+      "cycle_traces": [
+        112,
+        0,
+        1
+      ],
+      "classical_and_permanent_dimension": 19,
+      "complete_native_incoming_rank": 6099,
+      "classical_and_permanent_dimensions_by_parity": {
+        "-1": 19,
+        "1": 0
+      },
+      "complete_native_incoming_ranks_by_parity": {
+        "-1": 3012,
+        "1": 3087
+      },
+      "nonzero_class_conjugation_parity": -1,
+      "literal_independent_check": {
+        "complete_diagonal_polynomial_dimension": 112,
+        "literal_invariance_equations": 224,
+        "rational_constraint_rank": 93,
+        "invariant_dimension": 19,
+        "constraint_matrix_sha256": "8b290dcc9b76829a49194924982e0866cc1bf9b698169cc7ac9f6adea87d1aa6"
+      },
+      "historical_recovery_not_new_discovery": true
+    },
+    {
+      "charge": [
+        3,
+        2,
+        5,
+        2,
+        0
+      ],
+      "length": 12,
+      "full_native_dimension": 1665,
+      "cycle_traces": [
+        0,
+        0,
+        0
+      ],
+      "classical_and_permanent_dimension": 0,
+      "complete_native_incoming_rank": 1665,
+      "classical_and_permanent_dimensions_by_parity": {
+        "-1": 0,
+        "1": 0
+      },
+      "complete_native_incoming_ranks_by_parity": {
+        "-1": 811,
+        "1": 854
+      },
+      "nonzero_class_conjugation_parity": null,
+      "literal_independent_check": {
+        "complete_diagonal_polynomial_dimension": 0,
+        "literal_invariance_equations": 0,
+        "rational_constraint_rank": 0,
+        "invariant_dimension": 0,
+        "constraint_matrix_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+      },
+      "historical_recovery_not_new_discovery": true
+    }
+  ],
+  "all_possible_polynomial_second_order_image_types": [
+    {
+      "source_diagram": [
+        5,
+        3,
+        3,
+        3
+      ],
+      "target_diagram": [
+        7,
+        5
+      ],
+      "target_rows": 2,
+      "literal_tableaux_coefficient": 0,
+      "independent_Jacobi_Trudi_coefficient": 0,
+      "highest_weight_control": [
+        7,
+        5,
+        0,
+        0,
+        0
+      ],
+      "highest_weight_coefficient_both_implementations": 1
+    },
+    {
+      "source_diagram": [
+        4,
+        4,
+        3,
+        3
+      ],
+      "target_diagram": [
+        6,
+        6
+      ],
+      "target_rows": 2,
+      "literal_tableaux_coefficient": 0,
+      "independent_Jacobi_Trudi_coefficient": 0,
+      "highest_weight_control": [
+        6,
+        6,
+        0,
+        0,
+        0
+      ],
+      "highest_weight_coefficient_both_implementations": 1
+    },
+    {
+      "source_diagram": [
+        4,
+        3,
+        3,
+        3,
+        1
+      ],
+      "target_diagram": [
+        6,
+        5,
+        1
+      ],
+      "target_rows": 3,
+      "literal_tableaux_coefficient": 0,
+      "independent_Jacobi_Trudi_coefficient": 0,
+      "highest_weight_control": [
+        6,
+        5,
+        1,
+        0,
+        0
+      ],
+      "highest_weight_coefficient_both_implementations": 1
+    },
+    {
+      "source_diagram": [
+        3,
+        3,
+        3,
+        3,
+        2
+      ],
+      "target_diagram": [
+        5,
+        5,
+        2
+      ],
+      "target_rows": 3,
+      "literal_tableaux_coefficient": 0,
+      "independent_Jacobi_Trudi_coefficient": 0,
+      "highest_weight_control": [
+        5,
+        5,
+        1,
+        1,
+        0
+      ],
+      "highest_weight_coefficient_both_implementations": 1
+    },
+    {
+      "source_diagram": [
+        3,
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "target_diagram": [
+        5,
+        5,
+        1,
+        1
+      ],
+      "target_rows": 4,
+      "literal_tableaux_coefficient": 0,
+      "independent_Jacobi_Trudi_coefficient": 0,
+      "highest_weight_control": [
+        5,
+        5,
+        2,
+        0,
+        0
+      ],
+      "highest_weight_coefficient_both_implementations": 1
+    }
+  ],
+  "complete_zero_second_differential_columns": [
+    {
+      "source_length": 10,
+      "target_length": 9,
+      "source_full_native_dimensions": {
+        "-1": 31472,
+        "1": 31787
+      },
+      "first_correction_full_native_dimensions": {
+        "-1": 126844,
+        "1": 123280
+      },
+      "first_correction_equation_full_native_dimensions": {
+        "-1": 131267,
+        "1": 135058
+      },
+      "target_full_native_dimensions": {
+        "-1": 55589,
+        "1": 55119
+      },
+      "second_correction_full_native_dimensions": {
+        "-1": 54074,
+        "1": 56277
+      },
+      "second_order_active_triple_bound": 7,
+      "first_correction_active_pair_bound": 6,
+      "source_incoming_first_page_active_pair_bound": 7,
+      "induced_second_differential_rank_each_parity": {
+        "-1": 0,
+        "1": 0
+      },
+      "all_homogeneous_first_corrections_retained": true,
+      "all_finite_colour_relations_retained": true,
+      "complete_classical_dimensions_claimed": false,
+      "proof": "Complete reverse-Taylor descent; exhaustive polynomial image types; actual target weight absent from every type."
+    },
+    {
+      "source_length": 11,
+      "target_length": 10,
+      "source_full_native_dimensions": {
+        "-1": 37046,
+        "1": 36444
+      },
+      "first_correction_full_native_dimensions": {
+        "-1": 131267,
+        "1": 135058
+      },
+      "first_correction_equation_full_native_dimensions": {
+        "-1": 79730,
+        "1": 78349
+      },
+      "target_full_native_dimensions": {
+        "-1": 30092,
+        "1": 29708
+      },
+      "second_correction_full_native_dimensions": {
+        "-1": 55589,
+        "1": 55119
+      },
+      "second_order_active_triple_bound": 6,
+      "first_correction_active_pair_bound": 5,
+      "source_incoming_first_page_active_pair_bound": 6,
+      "induced_second_differential_rank_each_parity": {
+        "-1": 0,
+        "1": 0
+      },
+      "all_homogeneous_first_corrections_retained": true,
+      "all_finite_colour_relations_retained": true,
+      "complete_classical_dimensions_claimed": false,
+      "proof": "Complete reverse-Taylor descent; exhaustive polynomial image types; actual target weight absent from every type."
+    },
+    {
+      "source_length": 12,
+      "target_length": 11,
+      "source_full_native_dimensions": {
+        "-1": 24187,
+        "1": 25072
+      },
+      "first_correction_full_native_dimensions": {
+        "-1": 79730,
+        "1": 78349
+      },
+      "first_correction_equation_full_native_dimensions": {
+        "-1": 24419,
+        "1": 24499
+      },
+      "target_full_native_dimensions": {
+        "-1": 8002,
+        "1": 8139
+      },
+      "second_correction_full_native_dimensions": {
+        "-1": 30092,
+        "1": 29708
+      },
+      "second_order_active_triple_bound": 5,
+      "first_correction_active_pair_bound": 4,
+      "source_incoming_first_page_active_pair_bound": 5,
+      "induced_second_differential_rank_each_parity": {
+        "-1": 0,
+        "1": 0
+      },
+      "all_homogeneous_first_corrections_retained": true,
+      "all_finite_colour_relations_retained": true,
+      "complete_classical_dimensions_claimed": false,
+      "proof": "Complete reverse-Taylor descent; exhaustive polynomial image types; actual target weight absent from every type."
+    }
+  ],
+  "inherited_second_order_Ward_counts": {
+    "letter_multisets": 776,
+    "inputs": 90304,
+    "equations": 1545148,
+    "2_letter_inputs": 1152,
+    "nonzero_composite_coefficients": 3470872,
+    "composite_0_coefficients": 330636,
+    "composite_1_coefficients": 265616,
+    "composite_2_coefficients": 1465996,
+    "composite_3_coefficients": 1408624,
+    "3_letter_inputs": 89152
+  },
+  "fresh_required_five_slot_Ward_counts": {
+    "letter_multisets": 5,
+    "inputs": 2048,
+    "2_letter_inputs": 64,
+    "equations": 12288,
+    "nonzero_composite_coefficients": 24576,
+    "composite_0_coefficients": 0,
+    "composite_1_coefficients": 0,
+    "composite_2_coefficients": 12288,
+    "composite_3_coefficients": 12288,
+    "3_letter_inputs": 1984
+  },
+  "remaining_source_lengths_in_this_chain": [
+    7,
+    8,
+    9
+  ],
+  "source_lengths_13_and_14_previously_decided_zero": true,
+  "projection_constructed": false,
+  "positive_second_differential_claimed": false,
+  "score_change": 0,
+  "input_sha256": {
+    "algorithms/su_full_jet_census_20261206/data/su3-cochains.csv.gz": "d1d3f5641a155f8c17a1c3fce16036594217088689bbeafd24f009e8fa40cc37",
+    "algorithms/su_full_jet_census_20261206/data/su3-maximal-length.json": "8305f4b60783eeba2c5c0d0eb6a37f80fd89b0aa3b4458ed0763946e78d09b92",
+    "algorithms/su_full_jet_census_20261206/maximal_length.py": "1f1e2e8a0679d8894417f51d8e334b3bf0f1580d267a54a8e881fdca0c209083",
+    "algorithms/su_full_jet_census_20261206/README.md": "d816dbd4424ffaa584442a68d56c48c7841c8a6b12a34fd7b911ac5a4ca53eb6",
+    "algorithms/su3_second_reverse_ward_20261207/README.md": "4dd48c253bea229a8ce288af0bd0391a888b50cdf116f7376bbf58ece1fc3b68",
+    "algorithms/su3_second_reverse_ward_20261207/decide_narrow_target.py": "2328c75cc2074b07b871c1af21a282569cf26e3431dc407b8c9a291647e7d849",
+    "algorithms/su3_second_reverse_ward_20261207/data/narrow-target.json": "e623737498a2f4576452447789c40bdc48f3510723e7127662f6ad1c4b255f42",
+    "algorithms/su_full_jet_census_20261206/data/reverse-ward-nine.json": "9e27d5435511762419ababb1663a20518ea8a7c9325c93f3ab11852e46fbd032",
+    "algorithms/su_full_jet_census_20261206/data/reverse-ward-nine-native.json": "3c0073c913177b63ac8f0a89a0b91e1b27733738e79efeb816309d83856f8db3",
+    "algorithms/su3_to80_20261213/ward_five.json": "e07265583fc5cb43b5b8ae01620d91c88ea9d2218d0cf651c7d3c610875253fa",
+    "algorithms/su3_to80_20261213/ward_five.py": "12813365d6d32a8a6994eebe25bc6d392f6ee5b909f45db4b7dd1aadfab6563d",
+    "algorithms/su3_to80_20261213/inputs/reverse_ward.py": "8dbe07ccc7c5a3da26b50e46e7cdb35af607bfde766232cd9f4ab9ac4246a390"
+  }
+}

@@ -1,0 +1,4976 @@
+{
+  "passed": true,
+  "input_sha256": "75c2103c137bc11427a3a3fa388ad89c0406bcec80d9587284e9098369eff98c",
+  "native_compressed_sha256": "2246b69a5339fbeccecbdbe9551dbe863b161ac347077cf0c24eafd91c6af26b",
+  "independent_character_sha256": "bd81985949db2ddb693e39484a44b8a7e74edf580712bc4cf590ec104d85c243",
+  "reviewer_sha256": "3f1debcf9c71e0d9a6b074ae689fb78f62cf4f2a44beef331dae969d8801526f",
+  "prime_moduli_checked": [
+    1000003,
+    1000033,
+    1000037,
+    1000039,
+    1000081,
+    1000099,
+    1000117,
+    1000121
+  ],
+  "modular_log_sha256": {
+    "1000003": "c5138506e492b34dbdad37d7ef35b977c60b09e0769a869ad9bd62ad5842f8ed",
+    "1000033": "c5138506e492b34dbdad37d7ef35b977c60b09e0769a869ad9bd62ad5842f8ed",
+    "1000037": "c5138506e492b34dbdad37d7ef35b977c60b09e0769a869ad9bd62ad5842f8ed",
+    "1000039": "c5138506e492b34dbdad37d7ef35b977c60b09e0769a869ad9bd62ad5842f8ed",
+    "1000081": "c5138506e492b34dbdad37d7ef35b977c60b09e0769a869ad9bd62ad5842f8ed",
+    "1000099": "c5138506e492b34dbdad37d7ef35b977c60b09e0769a869ad9bd62ad5842f8ed",
+    "1000117": "c5138506e492b34dbdad37d7ef35b977c60b09e0769a869ad9bd62ad5842f8ed",
+    "1000121": "c5138506e492b34dbdad37d7ef35b977c60b09e0769a869ad9bd62ad5842f8ed"
+  },
+  "complete_scalar_types": 190,
+  "complete_scalar_copies": 16151,
+  "nonzero_ghost_partner_types": 97,
+  "independent_ghost_columns": 182,
+  "paired_kernel_dimension": 30112,
+  "records": [
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 11,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 1526,
+      "mixed_rows": 103,
+      "spin_rows": 324
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 16,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "scalar_copies": 75,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 28,
+      "simple_power_equations": 4,
+      "reconstructed_words": 18588,
+      "mixed_rows": 1906,
+      "spin_rows": 3670
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "scalar_copies": 97,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 142,
+      "simple_power_equations": 4,
+      "reconstructed_words": 23963,
+      "mixed_rows": 2552,
+      "spin_rows": 4837
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 122,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 188,
+      "simple_power_equations": 4,
+      "reconstructed_words": 17996,
+      "mixed_rows": 1906,
+      "spin_rows": 3670
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "scalar_copies": 63,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 142,
+      "simple_power_equations": 4,
+      "reconstructed_words": 6992,
+      "mixed_rows": 637,
+      "spin_rows": 1467
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "scalar_copies": 37,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 56,
+      "simple_power_equations": 8,
+      "reconstructed_words": 3020,
+      "mixed_rows": 206,
+      "spin_rows": 644
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "scalar_copies": 5,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 3,
+      "simple_power_equations": 4,
+      "reconstructed_words": 68,
+      "mixed_rows": 4,
+      "spin_rows": 16
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 4,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 40,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "scalar_copies": 185,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "scalar_copies": 299,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        3
+      ],
+      "scalar_copies": 284,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 436,
+      "simple_power_equations": 4,
+      "reconstructed_words": 22819,
+      "mixed_rows": 2552,
+      "spin_rows": 4837
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        4
+      ],
+      "scalar_copies": 141,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        5
+      ],
+      "scalar_copies": 44,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 28,
+      "simple_power_equations": 4,
+      "reconstructed_words": 1062,
+      "mixed_rows": 58,
+      "spin_rows": 230
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        6
+      ],
+      "scalar_copies": 7,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "scalar_copies": 260,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 872,
+      "simple_power_equations": 8,
+      "reconstructed_words": 102039,
+      "mixed_rows": 13804,
+      "spin_rows": 21832
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        1
+      ],
+      "scalar_copies": 375,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 714,
+      "simple_power_equations": 4,
+      "reconstructed_words": 38437,
+      "mixed_rows": 4890,
+      "spin_rows": 8337
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "scalar_copies": 340,
+      "independent_rational_kernel_columns": 4,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "seed_bracket_rows": 1744,
+      "simple_power_equations": 16,
+      "reconstructed_words": 65306,
+      "mixed_rows": 7624,
+      "spin_rows": 14677
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        3
+      ],
+      "scalar_copies": 134,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 426,
+      "simple_power_equations": 12,
+      "reconstructed_words": 10676,
+      "mixed_rows": 912,
+      "spin_rows": 2523
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        4
+      ],
+      "scalar_copies": 39,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 27,
+      "simple_power_equations": 12,
+      "reconstructed_words": 1018,
+      "mixed_rows": 45,
+      "spin_rows": 252
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        5
+      ],
+      "scalar_copies": 3,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        6
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        3,
+        0
+      ],
+      "scalar_copies": 166,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        3,
+        1
+      ],
+      "scalar_copies": 155,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 376,
+      "simple_power_equations": 8,
+      "reconstructed_words": 12485,
+      "mixed_rows": 1280,
+      "spin_rows": 3092
+    },
+    {
+      "weight": [
+        0,
+        0,
+        3,
+        2
+      ],
+      "scalar_copies": 53,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 28,
+      "simple_power_equations": 4,
+      "reconstructed_words": 875,
+      "mixed_rows": 58,
+      "spin_rows": 239
+    },
+    {
+      "weight": [
+        0,
+        0,
+        3,
+        3
+      ],
+      "scalar_copies": 11,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 41,
+      "mixed_rows": 0,
+      "spin_rows": 13
+    },
+    {
+      "weight": [
+        0,
+        0,
+        4,
+        0
+      ],
+      "scalar_copies": 50,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 76,
+      "simple_power_equations": 12,
+      "reconstructed_words": 3090,
+      "mixed_rows": 309,
+      "spin_rows": 962
+    },
+    {
+      "weight": [
+        0,
+        0,
+        4,
+        1
+      ],
+      "scalar_copies": 11,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 3,
+      "simple_power_equations": 4,
+      "reconstructed_words": 76,
+      "mixed_rows": 4,
+      "spin_rows": 29
+    },
+    {
+      "weight": [
+        0,
+        0,
+        4,
+        2
+      ],
+      "scalar_copies": 4,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 1,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        6,
+        0
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "scalar_copies": 85,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "scalar_copies": 227,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        2
+      ],
+      "scalar_copies": 370,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        3
+      ],
+      "scalar_copies": 242,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        4
+      ],
+      "scalar_copies": 118,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 77,
+      "simple_power_equations": 4,
+      "reconstructed_words": 2842,
+      "mixed_rows": 225,
+      "spin_rows": 616
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        5
+      ],
+      "scalar_copies": 18,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        6
+      ],
+      "scalar_copies": 3,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "scalar_copies": 300,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 874,
+      "simple_power_equations": 8,
+      "reconstructed_words": 76664,
+      "mixed_rows": 9788,
+      "spin_rows": 16424
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "scalar_copies": 451,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 874,
+      "simple_power_equations": 8,
+      "reconstructed_words": 44241,
+      "mixed_rows": 5108,
+      "spin_rows": 9674
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "scalar_copies": 303,
+      "independent_rational_kernel_columns": 4,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "seed_bracket_rows": 752,
+      "simple_power_equations": 16,
+      "reconstructed_words": 26737,
+      "mixed_rows": 2560,
+      "spin_rows": 6184
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        3
+      ],
+      "scalar_copies": 105,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 84,
+      "simple_power_equations": 12,
+      "reconstructed_words": 2899,
+      "mixed_rows": 174,
+      "spin_rows": 717
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        4
+      ],
+      "scalar_copies": 17,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 44,
+      "mixed_rows": 0,
+      "spin_rows": 13
+    },
+    {
+      "weight": [
+        0,
+        1,
+        1,
+        5
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        0
+      ],
+      "scalar_copies": 200,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 188,
+      "simple_power_equations": 4,
+      "reconstructed_words": 8599,
+      "mixed_rows": 968,
+      "spin_rows": 2069
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "scalar_copies": 129,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 177,
+      "simple_power_equations": 12,
+      "reconstructed_words": 5190,
+      "mixed_rows": 423,
+      "spin_rows": 1359
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        2
+      ],
+      "scalar_copies": 41,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 3,
+      "simple_power_equations": 4,
+      "reconstructed_words": 134,
+      "mixed_rows": 7,
+      "spin_rows": 39
+    },
+    {
+      "weight": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scalar_copies": 4,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        0
+      ],
+      "scalar_copies": 25,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 4,
+      "simple_power_equations": 8,
+      "reconstructed_words": 267,
+      "mixed_rows": 18,
+      "spin_rows": 96
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        1
+      ],
+      "scalar_copies": 8,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 5,
+      "mixed_rows": 0,
+      "spin_rows": 2
+    },
+    {
+      "weight": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        1,
+        4,
+        0
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "scalar_copies": 171,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 564,
+      "simple_power_equations": 12,
+      "reconstructed_words": 49998,
+      "mixed_rows": 5721,
+      "spin_rows": 10995
+    },
+    {
+      "weight": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "scalar_copies": 168,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 426,
+      "simple_power_equations": 12,
+      "reconstructed_words": 20377,
+      "mixed_rows": 1920,
+      "spin_rows": 4632
+    },
+    {
+      "weight": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "scalar_copies": 122,
+      "independent_rational_kernel_columns": 5,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "seed_bracket_rows": 140,
+      "simple_power_equations": 20,
+      "reconstructed_words": 6651,
+      "mixed_rows": 515,
+      "spin_rows": 1617
+    },
+    {
+      "weight": [
+        0,
+        2,
+        0,
+        3
+      ],
+      "scalar_copies": 26,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 4,
+      "simple_power_equations": 8,
+      "reconstructed_words": 120,
+      "mixed_rows": 6,
+      "spin_rows": 36
+    },
+    {
+      "weight": [
+        0,
+        2,
+        0,
+        4
+      ],
+      "scalar_copies": 7,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 2,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        1,
+        0
+      ],
+      "scalar_copies": 66,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "scalar_copies": 47,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 6,
+      "simple_power_equations": 8,
+      "reconstructed_words": 390,
+      "mixed_rows": 20,
+      "spin_rows": 111
+    },
+    {
+      "weight": [
+        0,
+        2,
+        1,
+        2
+      ],
+      "scalar_copies": 10,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "scalar_copies": 15,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 7,
+      "mixed_rows": 0,
+      "spin_rows": 2
+    },
+    {
+      "weight": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        2,
+        2,
+        2
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        0
+      ],
+      "scalar_copies": 18,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        1
+      ],
+      "scalar_copies": 4,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        3,
+        0,
+        2
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        3,
+        1,
+        0
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        0,
+        4,
+        0,
+        0
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 11,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 83,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        2
+      ],
+      "scalar_copies": 213,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        3
+      ],
+      "scalar_copies": 233,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 177,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        5
+      ],
+      "scalar_copies": 63,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        6
+      ],
+      "scalar_copies": 14,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        0,
+        7
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 210,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 188,
+      "simple_power_equations": 4,
+      "reconstructed_words": 39685,
+      "mixed_rows": 4894,
+      "spin_rows": 8215
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "scalar_copies": 497,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 874,
+      "simple_power_equations": 8,
+      "reconstructed_words": 80369,
+      "mixed_rows": 9788,
+      "spin_rows": 16674
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        2
+      ],
+      "scalar_copies": 537,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 1311,
+      "simple_power_equations": 12,
+      "reconstructed_words": 67625,
+      "mixed_rows": 7662,
+      "spin_rows": 14511
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "scalar_copies": 311,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 564,
+      "simple_power_equations": 12,
+      "reconstructed_words": 20858,
+      "mixed_rows": 1920,
+      "spin_rows": 4638
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        4
+      ],
+      "scalar_copies": 100,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 84,
+      "simple_power_equations": 12,
+      "reconstructed_words": 3091,
+      "mixed_rows": 174,
+      "spin_rows": 711
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        5
+      ],
+      "scalar_copies": 16,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 43,
+      "mixed_rows": 0,
+      "spin_rows": 11
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        6
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        0
+      ],
+      "scalar_copies": 355,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 437,
+      "simple_power_equations": 4,
+      "reconstructed_words": 28934,
+      "mixed_rows": 3681,
+      "spin_rows": 6385
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        1
+      ],
+      "scalar_copies": 401,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 978,
+      "simple_power_equations": 12,
+      "reconstructed_words": 35940,
+      "mixed_rows": 3900,
+      "spin_rows": 8274
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        2
+      ],
+      "scalar_copies": 210,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 231,
+      "simple_power_equations": 12,
+      "reconstructed_words": 7598,
+      "mixed_rows": 675,
+      "spin_rows": 1863
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "scalar_copies": 50,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 16,
+      "simple_power_equations": 8,
+      "reconstructed_words": 442,
+      "mixed_rows": 18,
+      "spin_rows": 122
+    },
+    {
+      "weight": [
+        1,
+        0,
+        2,
+        4
+      ],
+      "scalar_copies": 5,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        0
+      ],
+      "scalar_copies": 127,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 231,
+      "simple_power_equations": 12,
+      "reconstructed_words": 9334,
+      "mixed_rows": 918,
+      "spin_rows": 2448
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        1
+      ],
+      "scalar_copies": 67,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 20,
+      "simple_power_equations": 8,
+      "reconstructed_words": 805,
+      "mixed_rows": 50,
+      "spin_rows": 236
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        2
+      ],
+      "scalar_copies": 14,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 14,
+      "mixed_rows": 0,
+      "spin_rows": 5
+    },
+    {
+      "weight": [
+        1,
+        0,
+        3,
+        3
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        0
+      ],
+      "scalar_copies": 9,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        4,
+        1
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "scalar_copies": 208,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 188,
+      "simple_power_equations": 4,
+      "reconstructed_words": 30718,
+      "mixed_rows": 3678,
+      "spin_rows": 6361
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        1
+      ],
+      "scalar_copies": 384,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 652,
+      "simple_power_equations": 8,
+      "reconstructed_words": 46268,
+      "mixed_rows": 5108,
+      "spin_rows": 9672
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "scalar_copies": 398,
+      "independent_rational_kernel_columns": 4,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "seed_bracket_rows": 752,
+      "simple_power_equations": 16,
+      "reconstructed_words": 38076,
+      "mixed_rows": 3872,
+      "spin_rows": 8300
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        3
+      ],
+      "scalar_copies": 160,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 177,
+      "simple_power_equations": 12,
+      "reconstructed_words": 5853,
+      "mixed_rows": 423,
+      "spin_rows": 1341
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        4
+      ],
+      "scalar_copies": 51,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 6,
+      "simple_power_equations": 8,
+      "reconstructed_words": 322,
+      "mixed_rows": 14,
+      "spin_rows": 76
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        5
+      ],
+      "scalar_copies": 4,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "scalar_copies": 285,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 376,
+      "simple_power_equations": 8,
+      "reconstructed_words": 23822,
+      "mixed_rows": 2600,
+      "spin_rows": 5404
+    },
+    {
+      "weight": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "scalar_copies": 297,
+      "independent_rational_kernel_columns": 5,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "seed_bracket_rows": 385,
+      "simple_power_equations": 20,
+      "reconstructed_words": 17611,
+      "mixed_rows": 1530,
+      "spin_rows": 4210
+    },
+    {
+      "weight": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "scalar_copies": 118,
+      "independent_rational_kernel_columns": 4,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "seed_bracket_rows": 40,
+      "simple_power_equations": 16,
+      "reconstructed_words": 1773,
+      "mixed_rows": 100,
+      "spin_rows": 472
+    },
+    {
+      "weight": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "scalar_copies": 23,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 16,
+      "mixed_rows": 0,
+      "spin_rows": 5
+    },
+    {
+      "weight": [
+        1,
+        1,
+        1,
+        4
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        2,
+        0
+      ],
+      "scalar_copies": 90,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 20,
+      "simple_power_equations": 8,
+      "reconstructed_words": 1150,
+      "mixed_rows": 92,
+      "spin_rows": 326
+    },
+    {
+      "weight": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "scalar_copies": 32,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 1,
+      "simple_power_equations": 4,
+      "reconstructed_words": 34,
+      "mixed_rows": 1,
+      "spin_rows": 11
+    },
+    {
+      "weight": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "scalar_copies": 7,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        3,
+        0
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        3,
+        1
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "scalar_copies": 91,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 28,
+      "simple_power_equations": 4,
+      "reconstructed_words": 2559,
+      "mixed_rows": 225,
+      "spin_rows": 620
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "scalar_copies": 62,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 16,
+      "simple_power_equations": 8,
+      "reconstructed_words": 880,
+      "mixed_rows": 50,
+      "spin_rows": 231
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        2
+      ],
+      "scalar_copies": 29,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 25,
+      "mixed_rows": 1,
+      "spin_rows": 7
+    },
+    {
+      "weight": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        0
+      ],
+      "scalar_copies": 19,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 21,
+      "mixed_rows": 1,
+      "spin_rows": 7
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        1
+      ],
+      "scalar_copies": 8,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        2,
+        2,
+        0
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        1,
+        3,
+        0,
+        0
+      ],
+      "scalar_copies": 3,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 77,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 28,
+      "simple_power_equations": 4,
+      "reconstructed_words": 17154,
+      "mixed_rows": 1848,
+      "spin_rows": 3446
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 156,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 142,
+      "simple_power_equations": 4,
+      "reconstructed_words": 23937,
+      "mixed_rows": 2554,
+      "spin_rows": 4837
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "scalar_copies": 306,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 564,
+      "simple_power_equations": 12,
+      "reconstructed_words": 53343,
+      "mixed_rows": 5721,
+      "spin_rows": 11010
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        3
+      ],
+      "scalar_copies": 186,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 284,
+      "simple_power_equations": 8,
+      "reconstructed_words": 14304,
+      "mixed_rows": 1280,
+      "spin_rows": 3076
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 113,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 84,
+      "simple_power_equations": 12,
+      "reconstructed_words": 4490,
+      "mixed_rows": 309,
+      "spin_rows": 975
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        5
+      ],
+      "scalar_copies": 17,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 2,
+      "simple_power_equations": 4,
+      "reconstructed_words": 43,
+      "mixed_rows": 3,
+      "spin_rows": 12
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        6
+      ],
+      "scalar_copies": 5,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 3,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 204,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        1
+      ],
+      "scalar_copies": 380,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 564,
+      "simple_power_equations": 12,
+      "reconstructed_words": 37791,
+      "mixed_rows": 3900,
+      "spin_rows": 8274
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        2
+      ],
+      "scalar_copies": 255,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 231,
+      "simple_power_equations": 12,
+      "reconstructed_words": 10931,
+      "mixed_rows": 918,
+      "spin_rows": 2523
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "scalar_copies": 94,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 20,
+      "simple_power_equations": 8,
+      "reconstructed_words": 923,
+      "mixed_rows": 50,
+      "spin_rows": 227
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        4
+      ],
+      "scalar_copies": 15,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        1,
+        5
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        2,
+        0
+      ],
+      "scalar_copies": 217,
+      "independent_rational_kernel_columns": 5,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "seed_bracket_rows": 385,
+      "simple_power_equations": 20,
+      "reconstructed_words": 23229,
+      "mixed_rows": 2375,
+      "spin_rows": 5665
+    },
+    {
+      "weight": [
+        2,
+        0,
+        2,
+        1
+      ],
+      "scalar_copies": 126,
+      "independent_rational_kernel_columns": 3,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "seed_bracket_rows": 75,
+      "simple_power_equations": 12,
+      "reconstructed_words": 2529,
+      "mixed_rows": 186,
+      "spin_rows": 655
+    },
+    {
+      "weight": [
+        2,
+        0,
+        2,
+        2
+      ],
+      "scalar_copies": 50,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 2,
+      "simple_power_equations": 8,
+      "reconstructed_words": 91,
+      "mixed_rows": 4,
+      "spin_rows": 24
+    },
+    {
+      "weight": [
+        2,
+        0,
+        2,
+        3
+      ],
+      "scalar_copies": 4,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        2,
+        4
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        3,
+        0
+      ],
+      "scalar_copies": 17,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        3,
+        1
+      ],
+      "scalar_copies": 7,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        0,
+        4,
+        0
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        0
+      ],
+      "scalar_copies": 160,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 77,
+      "simple_power_equations": 4,
+      "reconstructed_words": 9483,
+      "mixed_rows": 967,
+      "spin_rows": 2065
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "scalar_copies": 168,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 59,
+      "simple_power_equations": 4,
+      "reconstructed_words": 3733,
+      "mixed_rows": 306,
+      "spin_rows": 840
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        2
+      ],
+      "scalar_copies": 129,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 20,
+      "simple_power_equations": 8,
+      "reconstructed_words": 1342,
+      "mixed_rows": 92,
+      "spin_rows": 326
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "scalar_copies": 22,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        0,
+        4
+      ],
+      "scalar_copies": 5,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "scalar_copies": 89,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 20,
+      "simple_power_equations": 8,
+      "reconstructed_words": 1696,
+      "mixed_rows": 124,
+      "spin_rows": 436
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "scalar_copies": 57,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 1,
+      "simple_power_equations": 4,
+      "reconstructed_words": 74,
+      "mixed_rows": 3,
+      "spin_rows": 22
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "scalar_copies": 12,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        1,
+        3
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        0
+      ],
+      "scalar_copies": 11,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        2,
+        0,
+        0
+      ],
+      "scalar_copies": 28,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 45,
+      "mixed_rows": 2,
+      "spin_rows": 13
+    },
+    {
+      "weight": [
+        2,
+        2,
+        0,
+        1
+      ],
+      "scalar_copies": 6,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        2,
+        2,
+        0,
+        2
+      ],
+      "scalar_copies": 3,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 46,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 101,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 59,
+      "simple_power_equations": 4,
+      "reconstructed_words": 7225,
+      "mixed_rows": 640,
+      "spin_rows": 1541
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        2
+      ],
+      "scalar_copies": 115,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 28,
+      "simple_power_equations": 4,
+      "reconstructed_words": 2826,
+      "mixed_rows": 225,
+      "spin_rows": 618
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        3
+      ],
+      "scalar_copies": 50,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 8,
+      "simple_power_equations": 4,
+      "reconstructed_words": 492,
+      "mixed_rows": 25,
+      "spin_rows": 117
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 13,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        0,
+        5
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 111,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 56,
+      "simple_power_equations": 8,
+      "reconstructed_words": 7010,
+      "mixed_rows": 612,
+      "spin_rows": 1632
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        1
+      ],
+      "scalar_copies": 109,
+      "independent_rational_kernel_columns": 2,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "seed_bracket_rows": 20,
+      "simple_power_equations": 8,
+      "reconstructed_words": 1846,
+      "mixed_rows": 124,
+      "spin_rows": 449
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        2
+      ],
+      "scalar_copies": 48,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 1,
+      "simple_power_equations": 4,
+      "reconstructed_words": 83,
+      "mixed_rows": 3,
+      "spin_rows": 22
+    },
+    {
+      "weight": [
+        3,
+        0,
+        1,
+        3
+      ],
+      "scalar_copies": 9,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        0
+      ],
+      "scalar_copies": 31,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        1
+      ],
+      "scalar_copies": 11,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        2,
+        2
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        0,
+        3,
+        0
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "scalar_copies": 53,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 3,
+      "simple_power_equations": 4,
+      "reconstructed_words": 642,
+      "mixed_rows": 46,
+      "spin_rows": 162
+    },
+    {
+      "weight": [
+        3,
+        1,
+        0,
+        1
+      ],
+      "scalar_copies": 31,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 1,
+      "simple_power_equations": 4,
+      "reconstructed_words": 84,
+      "mixed_rows": 3,
+      "spin_rows": 22
+    },
+    {
+      "weight": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "scalar_copies": 14,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        1,
+        0,
+        3
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        1,
+        1,
+        0
+      ],
+      "scalar_copies": 8,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        1,
+        1,
+        1
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        3,
+        2,
+        0,
+        0
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 36,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 3,
+      "simple_power_equations": 4,
+      "reconstructed_words": 1202,
+      "mixed_rows": 101,
+      "spin_rows": 288
+    },
+    {
+      "weight": [
+        4,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 27,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 3,
+      "simple_power_equations": 4,
+      "reconstructed_words": 482,
+      "mixed_rows": 25,
+      "spin_rows": 113
+    },
+    {
+      "weight": [
+        4,
+        0,
+        0,
+        2
+      ],
+      "scalar_copies": 31,
+      "independent_rational_kernel_columns": 1,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 4,
+      "reconstructed_words": 64,
+      "mixed_rows": 2,
+      "spin_rows": 14
+    },
+    {
+      "weight": [
+        4,
+        0,
+        0,
+        3
+      ],
+      "scalar_copies": 3,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 12,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        1,
+        1
+      ],
+      "scalar_copies": 11,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        1,
+        2
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        0,
+        2,
+        0
+      ],
+      "scalar_copies": 4,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        4,
+        1,
+        0,
+        0
+      ],
+      "scalar_copies": 5,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        5,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        5,
+        0,
+        0,
+        1
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        5,
+        0,
+        1,
+        0
+      ],
+      "scalar_copies": 1,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    },
+    {
+      "weight": [
+        6,
+        0,
+        0,
+        0
+      ],
+      "scalar_copies": 2,
+      "independent_rational_kernel_columns": 0,
+      "independence": "identity on every declared pivot row",
+      "matched_modular_upper_dimensions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "seed_bracket_rows": 0,
+      "simple_power_equations": 0,
+      "reconstructed_words": 0,
+      "mixed_rows": 0,
+      "spin_rows": 0
+    }
+  ],
+  "scope": "Every pure-ghost seed, all reconstructed mixed and spin equations, and rational independence. Full matter/differentiated-scalar Ward equations and higher lift decisions remain open.",
+  "new_score_credit": 0
+}

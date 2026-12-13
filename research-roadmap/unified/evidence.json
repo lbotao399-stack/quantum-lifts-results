@@ -1785,5 +1785,23 @@
     "review": "All lengths and both conjugation parities retained and input hashes recorded. None of the three charges has a complete classical certificate in the latest table. No page survivor, positive differential or ready-to-run solver without projections is claimed. Zero new points.",
     "assessment_basis": "Independent validation or complete supporting calculation under the unchanged unified tests. No extra point for review, integration, dimensions or routing.",
     "accepted_date": "2026-12-12"
+  },
+  "f4_complete_ghost_spin_20261213": {
+    "title": "Complete rational F4 four-ghost and dotted-spin kernel",
+    "commit": "c8a9e98ff1cbd57646423c81fd3ae1b14c32748d",
+    "path": "algorithms/f4_to80_20261213/README.md",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c8a9e98ff1cbd57646423c81fd3ae1b14c32748d/algorithms/f4_to80_20261213/README.md",
+    "finding": "All 190 scalar types/16151 copies pair with 97 nonzero ghost types/182 rational columns to give exact dimension 30112. Full classical rank is at least 658486-30112=628374. Both homogeneous dual freedoms and both composed compatibility rows remain; full differentiated-scalar and matter equations are open. No higher-differential or score claim.",
+    "review": "Independent complete exterior-character determinant and 1152-term Weyl alternant, positive bracket-Casimir identity, tuple rational arithmetic on all 182 columns, and identity coordinate minors. Eight modular upper dimensions equal the rational lower dimensions in every type. All 1552 raw inputs/outputs archived; restored native GMP replay passed.",
+    "score_claim": 0
+  },
+  "su3_complete_second_columns_20261213": {
+    "title": "Three complete SU3 zero second-differential components and independent ghost replay",
+    "commit": "9a31bb6afbf1a551feb7a153f550a155e856c198",
+    "path": "algorithms/su3_to80_20261213/README.md",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a31bb6afbf1a551feb7a153f550a155e856c198/algorithms/su3_to80_20261213/README.md",
+    "finding": "The full second differential vanishes for source lengths 10,11,12 in the ordinary chain(1,0;7,4,2)->(2,1;6,3,1)->(3,2;5,2,0), with every finite relation and homogeneous first correction retained. Only source lengths 7,8,9 remain in this chain. Historical terminal dimensions 40,19,0 are recovered, not new credit.",
+    "review": "Fresh native five-slot Ward replay checks 2048 colour assignments/12288 exact equations. Independent tableaux and Jacobi-Trudi calculations check every possible image type. Literal permutation invariance verifies the terminal dimensions. Standalone BigInt pure-ghost replay gives exact ranks 1881,1568 and checks all 6240 nilpotency/all 7808 conjugation columns.",
+    "score_claim": 0
   }
 }
