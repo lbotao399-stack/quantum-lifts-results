@@ -148,5 +148,5 @@ if __name__=="__main__":
     if not 0<a.seconds<=1800:
         p.error("registered cap is 1800 seconds")
     r=run(a)
-    if r["status"]=="incomplete":
+    if r["status"]!="complete_zero":
         raise SystemExit(1)

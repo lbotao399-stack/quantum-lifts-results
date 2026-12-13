@@ -215,4 +215,4 @@ if __name__=="__main__":
     args=p.parse_args()
     assert 0<args.seconds<=1800
     result=run(args)
-    if result["status"]=="incomplete":raise SystemExit(1)
+    if result["status"]!="complete_zero":raise SystemExit(1)
