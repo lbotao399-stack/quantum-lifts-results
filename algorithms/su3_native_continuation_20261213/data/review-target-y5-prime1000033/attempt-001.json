@@ -1,0 +1,43 @@
+{
+  "registration_sha256": "a64542ef5c40235287c92702519075b7dfccdec2b888253e22c65a571b65e29e",
+  "start_utc": "2026-12-13T16:23:57.506316+00:00",
+  "native_arguments": [
+    "SU3",
+    1,
+    0,
+    0,
+    6,
+    5,
+    5,
+    1000033,
+    3081078464,
+    "joint"
+  ],
+  "status": "validated_minor",
+  "stdout": "attempt-001.stdout.json",
+  "stderr": "attempt-001.stderr.txt",
+  "driver_sha256": "521c14ed1f63e2658aaf17bce30c5336f52b79d258e5f72cb50407635a77058d",
+  "binary_sha256": "99af0241672b2258e4f9e1a3f716ff1d57d19d9072aa3d1f79f6cdc435ad5903",
+  "exit_code": 0,
+  "elapsed_ns": 52875113442,
+  "user_cpu_seconds": 38.548157,
+  "system_cpu_seconds": 0.04126800000000008,
+  "cumulative_peak_rss_kib": 457088,
+  "stdout_sha256": "ee032582997ca2e4966460e5030743bfeea9a13bd91226eb7f2dcc3bb34137c3",
+  "stderr_sha256": "f0a961464fc5632f1f535c3f89fe33197f125ee4456c13b5b3b86b8d08b10457",
+  "result": {
+    "weight": [
+      6,
+      5,
+      1,
+      0,
+      0
+    ],
+    "length": 5,
+    "prime": 1000033,
+    "cochains": 2166,
+    "target_cochains": 5292,
+    "outgoing_lower_bound": 1722,
+    "joint_lower_bound": 1724
+  }
+}

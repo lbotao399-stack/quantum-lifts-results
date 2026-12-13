@@ -1,0 +1,124 @@
+name: Native SU3 and F4 continuation certificates
+
+on:
+  push:
+    paths:
+      - 'algorithms/su3_remaining_orbits_20261213/**'
+      - 'algorithms/su3_native_continuation_20261213/**'
+      - 'algorithms/f4_matter_extension_20261213/**'
+      - 'algorithms/su3_ward_next_20261213/second_probe.py'
+      - 'algorithms/su3_ward_next_20261213/independent_probe.py'
+      - '.github/workflows/native-continuation.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: native-continuation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  su3-independent:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /algorithms/su3_remaining_orbits_20261213/
+            /algorithms/su3_native_continuation_20261213/
+            /algorithms/su3_ward_next_20261213/
+            /algorithms/su3_ward_full_chain_20261213/
+            /algorithms/su3_second_reverse_ward_20261207/
+            /algorithms/su3_to80_20261213/inputs/reverse_ward.py
+            /algorithms/performance_completion_20261212/second_order_route.json
+            /algorithms/su_full_jet_census_20261206/data/su3-cochains.csv.gz
+            /algorithms/su_full_jet_census_20261206/data/reverse-ward-nine.json
+            /algorithms/su_full_jet_census_20261206/data/reverse-ward-nine-native.json
+            /algorithms/su_full_jet_census_20261206/data/ward-separation-degree12.json
+            /algorithms/su_full_jet_census_20261206/data/ward-separation-degree12-review.json
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q1d_exact.py
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q2d_exact.py
+            /algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/upstream/q2bmn.py
+            /research-roadmap/verification/requirements.txt
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: 0b2e1a6724361fb2666089bfbe0c1a36a23d48a1
+          path: native-public
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /algorithms/dual_singlets_20261118/taylor_hooks/unitary_parity.cpp
+            /algorithms/dual_singlets_20261118/taylor_hooks/su2_cartan_kernel.cpp
+            /algorithms/dual_singlets_20261118/taylor_hooks/native/
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install pinned arithmetic dependencies
+        run: python -m pip install -r research-roadmap/verification/requirements.txt
+      - name: Recheck exact endpoint and classical-coefficient arguments
+        run: |
+          mkdir -p "$RUNNER_TEMP/native-review"
+          python -B algorithms/su3_remaining_orbits_20261213/review_pr21_exact.py --verify algorithms/su3_remaining_orbits_20261213/review_pr21_exact.json
+          python -B algorithms/su3_remaining_orbits_20261213/dimension_audit.py --verify algorithms/su3_remaining_orbits_20261213/dimension_receipt.json
+      - name: Require nonzero native defects to fail both real command lines
+        run: python -B algorithms/su3_remaining_orbits_20261213/review_negative_controls.py --output "$RUNNER_TEMP/native-review/ward-exits.json"
+      - name: Independently rebuild the literal native minor and determinants
+        run: python -B algorithms/su3_native_continuation_20261213/review_streaming.py --repository native-public --output "$RUNNER_TEMP/native-review/streamed-minor.json"
+      - name: Preserve exact review receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-su3-review-${{ github.sha }}
+          path: ${{ runner.temp }}/native-review/
+          if-no-files-found: error
+          retention-days: 14
+
+  f4-marked:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /algorithms/f4_matter_extension_20261213/
+            /algorithms/f4_to80_20261213/ghost4_exact.cpp
+            /algorithms/f4_to80_20261213/data/
+            /algorithms/f4_seventh_extension_20261212/core.h
+            /algorithms/f4_seventh_extension_20261212/big.h
+            /algorithms/f4_seventh_extension_20261212/native.b64
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Rebuild all 182 marked factors with the native metric
+        run: |
+          mkdir -p "$RUNNER_TEMP/f4-marked-review"
+          python -B algorithms/f4_matter_extension_20261213/build.py --work "$RUNNER_TEMP/f4-marked-review/work" --output "$RUNNER_TEMP/f4-marked-review/rebuilt.gz" --receipt "$RUNNER_TEMP/f4-marked-review/build.json"
+          python -B - <<'PY'
+          import gzip
+          import os
+          from pathlib import Path
+          original = Path('algorithms/f4_matter_extension_20261213/data/marked-ghosts.txt.gz')
+          rebuilt = Path(os.environ['RUNNER_TEMP']) / 'f4-marked-review/rebuilt.gz'
+          assert gzip.decompress(original.read_bytes()) == gzip.decompress(rebuilt.read_bytes())
+          PY
+      - name: Independently check every marked coordinate and native relation
+        run: python -B algorithms/f4_matter_extension_20261213/review.py --output "$RUNNER_TEMP/f4-marked-review/independent.json"
+      - name: Preserve exact F4 receipts
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: native-f4-marked-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/f4-marked-review/build.json
+            ${{ runner.temp }}/f4-marked-review/independent.json
+            ${{ runner.temp }}/f4-marked-review/work/*.log
+            ${{ runner.temp }}/f4-marked-review/work/*.stderr
+          if-no-files-found: error
+          retention-days: 14
