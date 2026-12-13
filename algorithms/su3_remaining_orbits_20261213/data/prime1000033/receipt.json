@@ -1,0 +1,211 @@
+{
+  "registration_sha256": "930e7ede1bb98d277dbe2a262bbd5c6cf2bbb91f54390aaa4f682d397faefa1d",
+  "driver_sha256": "6cb775698378ff0138ad610639da10d12efc3850734380de9102a6581e0a2448",
+  "prime": 1000033,
+  "attempts": [
+    {
+      "attempt": 1,
+      "length": 1,
+      "native_argv": [
+        1,
+        0,
+        0,
+        6,
+        5,
+        1,
+        1000033,
+        822679662,
+        "SU3"
+      ],
+      "start_utc": "2026-12-13T17:12:17.258590+00:00",
+      "status": "validated",
+      "stdout": "attempt-001-length-1.stdout.json",
+      "stderr": "attempt-001-length-1.stderr.txt",
+      "elapsed_ns": 11737435,
+      "user_cpu_seconds": 0.002371000000000123,
+      "system_cpu_seconds": 0.00243900000000008,
+      "cumulative_peak_rss_kib": 459060,
+      "exit_code": 0,
+      "stdout_sha256": "a6d63e63ad75f778af98c0c74ca4c3372f5154505c828204210f4a6e7f064e30",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "attempt": 2,
+      "length": 2,
+      "native_argv": [
+        1,
+        0,
+        0,
+        6,
+        5,
+        2,
+        1000033,
+        2625875971,
+        "SU3"
+      ],
+      "start_utc": "2026-12-13T17:12:17.271115+00:00",
+      "status": "validated",
+      "stdout": "attempt-002-length-2.stdout.json",
+      "stderr": "attempt-002-length-2.stderr.txt",
+      "elapsed_ns": 29880398,
+      "user_cpu_seconds": 0.009180000000000632,
+      "system_cpu_seconds": 0.0,
+      "cumulative_peak_rss_kib": 459060,
+      "exit_code": 0,
+      "stdout_sha256": "feacf9ed9799dfb46e14fba4dde6918b90a7122f38a2f48bdfacf28643fc35ee",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "attempt": 3,
+      "length": 3,
+      "native_argv": [
+        1,
+        0,
+        0,
+        6,
+        5,
+        3,
+        1000033,
+        2959552136,
+        "SU3"
+      ],
+      "start_utc": "2026-12-13T17:12:17.302100+00:00",
+      "status": "validated",
+      "stdout": "attempt-003-length-3.stdout.json",
+      "stderr": "attempt-003-length-3.stderr.txt",
+      "elapsed_ns": 269529398,
+      "user_cpu_seconds": 0.23004900000000106,
+      "system_cpu_seconds": 0.0040519999999999445,
+      "cumulative_peak_rss_kib": 459060,
+      "exit_code": 0,
+      "stdout_sha256": "fe66805bc6e9223563b62fdf77ad65c31b902aaaff90356cd5ed4054cda16b7c",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "attempt": 4,
+      "length": 12,
+      "native_argv": [
+        1,
+        0,
+        0,
+        6,
+        5,
+        12,
+        1000033,
+        270215972,
+        "SU3"
+      ],
+      "start_utc": "2026-12-13T17:12:17.572681+00:00",
+      "status": "validated",
+      "stdout": "attempt-004-length-12.stdout.json",
+      "stderr": "attempt-004-length-12.stderr.txt",
+      "elapsed_ns": 22868419992,
+      "user_cpu_seconds": 19.218966,
+      "system_cpu_seconds": 0.6014370000000001,
+      "cumulative_peak_rss_kib": 459060,
+      "exit_code": 0,
+      "stdout_sha256": "79f2e68a8a31b3da6d0d4090a697bd6084d19bcdc0bb10c7c70a47aa8f2af290",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "attempt": 5,
+      "length": 11,
+      "native_argv": [
+        1,
+        0,
+        0,
+        6,
+        5,
+        11,
+        1000033,
+        1237341116,
+        "SU3"
+      ],
+      "start_utc": "2026-12-13T17:12:40.442250+00:00",
+      "status": "validated",
+      "stdout": "attempt-005-length-11.stdout.json",
+      "stderr": "attempt-005-length-11.stderr.txt",
+      "elapsed_ns": 291359022524,
+      "user_cpu_seconds": 276.905517,
+      "system_cpu_seconds": 6.288542,
+      "cumulative_peak_rss_kib": 459060,
+      "exit_code": 0,
+      "stdout_sha256": "b977b2b03e3bb4abcb9fe8afc8f95e60cb19bd99a1be41ed4afd5d4c5607c592",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "attempt": 6,
+      "length": 4,
+      "native_argv": [
+        1,
+        0,
+        0,
+        6,
+        5,
+        4,
+        1000033,
+        1960228385,
+        "SU3"
+      ],
+      "start_utc": "2026-12-13T17:17:31.804745+00:00",
+      "status": "cancelled_redundant_length_after_required_tail_completed",
+      "stdout": "attempt-006-length-4.stdout.part",
+      "stderr": "attempt-006-length-4.stderr.txt",
+      "interruption_utc": "2026-12-13T17:19:08.508057+00:00",
+      "wrapper_exit_code": 130,
+      "native_exit_code": null,
+      "native_exit_status_available": false,
+      "cancellation_reason": "Parent requested no duplicate length-four replay. A watcher observed the finalized validated length-eleven receipt, then interrupted the frozen wrapper immediately. The in-memory queue had created the next attempt header; no result from that cancelled attempt is used.",
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "completed": [
+    {
+      "length": 1,
+      "cochains": 0,
+      "incoming": 0,
+      "outgoing": 0,
+      "joint": 0,
+      "classical_upper": 0,
+      "Cartan_kernel_upper": 0
+    },
+    {
+      "length": 2,
+      "cochains": 2,
+      "incoming": 0,
+      "outgoing": 2,
+      "joint": 2,
+      "classical_upper": 0,
+      "Cartan_kernel_upper": 0
+    },
+    {
+      "length": 3,
+      "cochains": 44,
+      "incoming": 2,
+      "outgoing": 42,
+      "joint": 42,
+      "classical_upper": 0,
+      "Cartan_kernel_upper": 0
+    },
+    {
+      "length": 11,
+      "cochains": 98,
+      "incoming": 92,
+      "outgoing": 6,
+      "joint": 6,
+      "classical_upper": 0,
+      "Cartan_kernel_upper": 0
+    },
+    {
+      "length": 12,
+      "cochains": 6,
+      "incoming": 6,
+      "outgoing": 0,
+      "joint": 0,
+      "classical_upper": 0,
+      "Cartan_kernel_upper": 0
+    }
+  ],
+  "whole_pass_completed": false
+}

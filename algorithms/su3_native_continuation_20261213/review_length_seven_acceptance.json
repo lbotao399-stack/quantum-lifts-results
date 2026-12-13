@@ -1,0 +1,78 @@
+{
+  "schema": "su3-length-seven-two-prime-acceptance-v1",
+  "passed": true,
+  "review_source_sha256": "fa29a59e94e21c8a8cfb298e9ad3eef51c11450fc14c7ad7635d6810787bb918",
+  "complete_dimension_receipt_sha256": "8ed348c2d26007f3571979e986a2ed3180cb2554781cce980d2e2173d191e1af",
+  "native_receipts": [
+    {
+      "prime": 1000003,
+      "incoming": {
+        "length": 6,
+        "prime": 1000003,
+        "rank_lower_bound": 3551,
+        "determinant_mod_prime": 784029,
+        "literal_rows": 7436,
+        "complete_source": 5292,
+        "complete_target": 7379,
+        "attempt_sha256": "772cab7a6a121abde038986279df906b9d4f0b4c6fa3c5ec7ea304d23b313413",
+        "result_sha256": "d509a7b4431d06833caf993236fe1303b3c5e4cb8abbdb4e59190f984ba2bb2d",
+        "registration_sha256": "a64542ef5c40235287c92702519075b7dfccdec2b888253e22c65a571b65e29e"
+      },
+      "outgoing": {
+        "length": 7,
+        "prime": 1000003,
+        "rank_lower_bound": 3820,
+        "determinant_mod_prime": 407578,
+        "literal_rows": 5080,
+        "complete_source": 7379,
+        "complete_target": 6006,
+        "attempt_sha256": "10de881e90ae4c56f28902ac33280edfb6b1e6346c1a531f326c3b8c232ce6da",
+        "result_sha256": "a27f9139160354d5088304206150d9c9b354dab959dbb4dcdaa767958cb2d6fe",
+        "registration_sha256": "27be40793240a687f60a364869b326c5571e61722984728e9d5414f6706b7409"
+      }
+    },
+    {
+      "prime": 1000033,
+      "incoming": {
+        "length": 6,
+        "prime": 1000033,
+        "rank_lower_bound": 3551,
+        "determinant_mod_prime": 263516,
+        "literal_rows": 7436,
+        "complete_source": 5292,
+        "complete_target": 7379,
+        "attempt_sha256": "ad0767c3c1d03e8640f337768320ff48970b2db87be878bc0598bf219714b716",
+        "result_sha256": "b560e555e2ff221a6f1d7338f2e12ea36428bcfb3c40f052a755aaba37ebcb5e",
+        "registration_sha256": "a64542ef5c40235287c92702519075b7dfccdec2b888253e22c65a571b65e29e"
+      },
+      "outgoing": {
+        "length": 7,
+        "prime": 1000033,
+        "rank_lower_bound": 3820,
+        "determinant_mod_prime": 821110,
+        "literal_rows": 5080,
+        "complete_source": 7379,
+        "complete_target": 6006,
+        "attempt_sha256": "4eee718beda4a9329492b544d97d944b62cd03e1547fa6d557145ee26741b74f",
+        "result_sha256": "5336efd28a326fa2891a590f09d9ef387350ded5ec15b5ebcd35ac9765c116b1",
+        "registration_sha256": "27be40793240a687f60a364869b326c5571e61722984728e9d5414f6706b7409"
+      }
+    }
+  ],
+  "complete_source_dimension": 7379,
+  "exact_incoming_rank": 3551,
+  "exact_outgoing_rank": 3820,
+  "exact_cohomology_dimension": 8,
+  "exact_Cartan_kernel_dimension": 0,
+  "exact_Cartan_minor_determinant": 369768517790072832,
+  "complete_eight_class_archive_sha256": "d76e4a25ffe330d4dac34f5c1ec223d1d0b668a535388ad1354c739aca6aeda6",
+  "archive_manifest_sha256": "3d26bbdf5ab3e08830e3559bffe379c7eaa0f4a4f6a0f8cd87965066d793c415",
+  "direct_colour_review_sha256": "4a38610de81d7da1a9a5334cbec98fcbac2ec95daf40641c1b0f90c65e16fca0",
+  "inherited_closure_proof": "CLOSED_SEVEN.md: six free-trace closed products plus two full finite-colour primitive descendants, with exact operator intertwining residuals and highest-class lifting.",
+  "two_registered_primes_accepted": [
+    1000003,
+    1000033
+  ],
+  "scope": "Complete length-seven rotation-highest sector(6,5,1,0,0), with all7379 native source coordinates. Other lengths and full differential acceptance remain separate.",
+  "score_change": 0
+}

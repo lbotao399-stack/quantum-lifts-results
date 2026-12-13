@@ -1,0 +1,22 @@
+{
+  "registered_utc": "2026-12-13T18:21:43.201541+00:00",
+  "objective": "Retry complete independent type0104 review with unbounded exact integer text encoding. No arithmetic, source, domain or resource change.",
+  "parent_registration_sha256": "5e5613c9194949fdb2e5d3d57ce18f1b696afbdc15788a71debf04caf4f19d88",
+  "failed_receipt": "ten-type-compact-review-0104.json",
+  "failed_receipt_sha256": "acc06606e743dc572e6906e4db2f3bdcb3059677db39a26138c6ac7dab2ced3d",
+  "failure": "Python default4300-digit integer-to-string limit when recording the exact free-coordinate determinant; before marked and literal-transfer replay.",
+  "environment": {
+    "PYTHONINTMAXSTRDIGITS": "0"
+  },
+  "unchanged_resources": {
+    "cpu_cores": 1,
+    "address_space_bytes": 12884901888,
+    "cpu_seconds": 880,
+    "elapsed_seconds": 900,
+    "transfer_row_batch_width": 64
+  },
+  "fresh_output": "ten-type-compact-review-0104-attempt-002.json",
+  "source_unchanged": true,
+  "all_complete_domains_retained": true,
+  "score_credit": 0
+}

@@ -1,0 +1,66 @@
+{
+  "registered_utc": "2026-12-13T17:21:50.641857+00:00",
+  "task": "Resume complete ten-type native construction after an externally killed dense marked stage; preserve all original variables, rows, failures, and the original overall ceiling.",
+  "original_registered_utc": "2026-12-13T16:55:52Z",
+  "original_manifest_creation_utc": "2026-12-13T17:01:29.433443439Z",
+  "overall_deadline_utc": "2026-12-13T18:01:29.433443+00:00",
+  "resource_ceiling": {
+    "simultaneous_cpu_cores": 1,
+    "per_process_address_space_bytes": 12884901888,
+    "total_elapsed_seconds": 3600,
+    "task_data_bytes": 10737418240,
+    "single_file_bytes": 2147483648
+  },
+  "marked_column_batch_width": 4,
+  "resume_source_sha256": {
+    "ten_type_resume.py": "c2e01914795671ba2954bf3f8c732303631db48543befce6df2804500f1e49f2",
+    "ten_type_mark_bounded.cpp": "f6ec26f9674cc0d36d2e4463bd08fb4757fc94216d63cf602a0e5e333690223a",
+    "ten_type_kernel.py": "236eed295ad7487fa02b166adfc99a24e57c33d9a66bff5566888f0f177adef3",
+    "scalar_pilot.cpp": "7d69dfbcb90010ab24fad8369962d79af9dcf83e4b1d111946f5b30f10af966d"
+  },
+  "original_failed_stage": {
+    "stage": "0024-mark",
+    "exit_code": -9,
+    "resource_stop": null,
+    "elapsed_nanoseconds": 229603423125,
+    "reported_user_seconds": "186.18657199999996",
+    "reported_system_seconds": "5.701104999999998",
+    "children_peak_resident_kib": 4331444
+  },
+  "failure_interpretation": "Exit -9 (external signal9). The driver did not report a configured limit trigger; the cause is not established by its receipt.",
+  "validated_bounded_control": {
+    "passed": true,
+    "scalar_copies": 2,
+    "column_batch_width": 1,
+    "all_native_marked_rows_compared": 60235,
+    "literal_body_bytes_equal": true,
+    "bounded_source_sha256": "f6ec26f9674cc0d36d2e4463bd08fb4757fc94216d63cf602a0e5e333690223a",
+    "original_output_sha256": "092175387de71ee0328bc3443d9350a7ae21f0520ea88e1d42cee2dc03da004f",
+    "bounded_output_sha256": "0ab55eb34052574b9795ff0c9429519c3a86f70a5926e69e97e06eb1de5a65f8",
+    "resources": [
+      {
+        "stage": "compile",
+        "exit_code": 0,
+        "elapsed_nanoseconds": 16549330565,
+        "reported_user_seconds": "7.465587",
+        "reported_system_seconds": "0.5295219999999999",
+        "peak_resident_kib": 344256
+      },
+      {
+        "stage": "control",
+        "exit_code": 0,
+        "elapsed_nanoseconds": 52149774543,
+        "reported_user_seconds": "25.351208999999997",
+        "reported_system_seconds": "0.28348300000000004",
+        "peak_resident_kib": 344256
+      }
+    ],
+    "score_credit": 0
+  },
+  "preservation": "Original stage receipts stay immutable. Successful completed stages are skipped. Completed candidate and transfer files may be losslessly compressed after SHA256 round-trip verification; all scalar and marked rows remain available.",
+  "original_variables": 1117,
+  "complete_scalar_copies": 525,
+  "old_homogeneous_dual_coordinates_required": 2,
+  "compatibility_rows_required": 2,
+  "score_credit": 0
+}

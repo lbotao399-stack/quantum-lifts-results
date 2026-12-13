@@ -1,0 +1,55 @@
+{
+  "registered_utc": "2026-12-13T16:58:04.779474+00:00",
+  "objective": "Test whether two explicit descendants of the inherited finite-colour length-seven (5,5) primitive add two independent Cartan classes to the exact rank-six product family. Retain all coefficients and literal intertwining identities. No eight-class rank is presumed.",
+  "weight": [
+    6,
+    5,
+    1,
+    0,
+    0
+  ],
+  "length": 7,
+  "seed": "algorithms/su_full_jet_census_20261206/data/su3-pure-dotted-primitive.json",
+  "seed_review": "algorithms/su_full_jet_census_20261206/data/su3-pure-dotted-primitive-review.json",
+  "input_sha256": {
+    "algorithms/su_full_jet_census_20261206/data/su3-pure-dotted-primitive.json": "9d3ac1f69bd434c4aff34db85f94cfb44fe241de75e8a9cec251129b65a9b40f",
+    "algorithms/su_full_jet_census_20261206/data/su3-pure-dotted-primitive-review.json": "26725c4657974d3cc9e2fd1bcfcdf503e2b5ec1b014e891db08777db4f4ff0c8",
+    "algorithms/su3_native_continuation_20261213/closed_seven_primitive.py": "20871db668983924be2b6c11e07421efdc29690c35c6f30712075747645a6d35",
+    "algorithms/su3_native_continuation_20261213/closed_seven.json": "034ef3b6113c14cc8f4a8d94d7d83d903a2b842872c1e53239af5942f4416ff4",
+    "algorithms/su3_native_continuation_20261213/review_seven_products.json": "be3c5320efb15f84db8c43c331edb285a580ff33b125ded5e6900bcb66874f13",
+    "algorithms/su3_native_continuation_20261213/closed_classes.py": "c65659b9d62b5820dcdba4877b3aad40c5a0b748de2308acad2093186ac19507",
+    "algorithms/su3_native_continuation_20261213/closed_six.py": "68c207221afed9a67d47e242d3cd22a31a62d33014d84d35ae480a14b632d2b4",
+    "algorithms/su3_native_continuation_20261213/inputs/prior_literal/manifest.json": "8c437af6177096948b0c08b76875283ef3c8a12e73767417f9bbce01c517538c"
+  },
+  "descendants": [
+    "Dplus Dtheta1(seed)",
+    "Dplus Dminus bar_minus(seed) + Dplus^2 bar_plus(seed)"
+  ],
+  "operators": {
+    "Dtheta1": "c_(a,b,0) -> phi_(a,b); phi -> 0, odd Leibniz rule",
+    "bar_minus": "c_(a,b,0) -> phi_(a,b-1) for b>0, else zero; phi ->0, odd Leibniz rule",
+    "bar_plus": "c_(a,b,0) -> phi_(a-1,b) for a>0, else zero; phi ->0, odd Leibniz rule",
+    "Dplus": "letter_(a,b,t) -> (a+1) letter_(a+1,b,t), even Leibniz rule",
+    "Dminus": "letter_(a,b,t) -> (b+1) letter_(a,b+1,t), even Leibniz rule",
+    "raising": "letter_(a,b,t) -> (a+1) letter_(a+1,b-1,t) if b>0, even Leibniz rule"
+  },
+  "normalization": "Clear all denominators, divide by signed coefficient gcd, first lexical coefficient positive; save each scale.",
+  "exact_checks": [
+    "Inherited seed hash and independent finite-colour closure receipt, with all existing seed inputs authenticated",
+    "Both literal coefficient engines agree on native splitting and Cartan coefficients",
+    "For each odd descendant operator, Q0(descendant(seed)) + descendant(Q0seed) = 0 as a complete free-trace coefficient identity",
+    "Raising(descendant(seed)) - descendant(raising(seed)) = 0 as a complete free-trace coefficient identity",
+    "Raised seed has zero exact Cartan polynomial; highest class uses the already certified (5,5) seed module",
+    "An exact integer eight-column Cartan minor, independently evaluated by Bareiss and rational Gaussian elimination"
+  ],
+  "native_letter_path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+  "native_letter_sha256": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5",
+  "minor_selection_prime": 1000003,
+  "resources": {
+    "cpu_seconds": 300,
+    "elapsed_seconds": 360,
+    "address_space_bytes": 3221225472
+  },
+  "acceptance": "Nonzero exact minor establishes H7 at least eight in this rotation-highest-weight block. Closure is inherited from a full finite-colour seed through literal intertwining and preservation of the complete trace-identity ideal. Do not claim free-trace closure, strict highest representatives, full H7 dimension, or any outgoing rank equality without independent complete upper bounds.",
+  "score_change": 0
+}

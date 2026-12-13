@@ -1,0 +1,46 @@
+{
+  "registered_utc": "2026-12-13T18:16:23.603925+00:00",
+  "purpose": "Audit exact implications of the accepted complete three-module Cartan target for the existing SU3-through-30 census. Preserve the entire frozen inventory and unchanged completion criteria. No new native calculation.",
+  "input_sha256": {
+    "algorithms/su3_remaining_orbits_20261213/REVIEW_FIVE_ORBIT_ACCEPTANCE.md": "dc2dcbecf983cf766eb1bff6c12e4ad33e6e0e2113964a64c32b6cc46d962aa3",
+    "algorithms/su3_remaining_orbits_20261213/census_implications.py": "8504301b1b21a1d20b1e084476f37f95299ebe853db22a78b1799747933676f5",
+    "algorithms/su3_remaining_orbits_20261213/complete_two_prime_bounds_20261213.json": "d46452e5ea7a61d87f8999016b85812a030eb7efed338c3268189ea3b710bd72",
+    "algorithms/su3_remaining_orbits_20261213/dimension_receipt.json": "8ed348c2d26007f3571979e986a2ed3180cb2554781cce980d2e2173d191e1af",
+    "algorithms/su3_remaining_orbits_20261213/review_five_orbit_acceptance.json": "6cbada5a2a86b24546199f70a02ea889509b5850dc97672e59a10a6fca9a61ca",
+    "algorithms/su3_ward_full_chain_20261213/route_update.json": "2ab4f754f34221716524b3a078a472ee152744f48c128cbfaf47018b3d12482f",
+    "algorithms/su3_ward_next_20261213/RESULTS.md": "1f8c6ba8068a41ef0e014ee9a62b9a8721a94f6de0eb7ba4e334264980efa468",
+    "algorithms/su3_ward_next_20261213/closed_source_receipt.json": "23215f55afeec52f88cc13302bc318e883044a16730aa7530a80b700c9adecc3",
+    "algorithms/su_full_jet_census_20261206/data/su3-cochains.csv.gz": "d1d3f5641a155f8c17a1c3fce16036594217088689bbeafd24f009e8fa40cc37",
+    "algorithms/su_full_jet_census_20261206/data/su3-degree10-census.json": "ae0a76c91bb3d2ba47ad24403c682120151e6667c24c9c06fe777af8b66c3cac",
+    "algorithms/su_full_jet_census_20261206/data/su3-degree11-complete.json": "40e551d2b3988daa041f63c071a52fa5b79cd04205a205333020f4c2884a5733",
+    "algorithms/su_full_jet_census_20261206/data/su3-degree12-exact-charges.json": "32fd630d375ceb736163be5f27aec3a87629ac107aa6a2c0b6e056c5ce7e55ea",
+    "algorithms/su_full_jet_census_20261206/data/su3-first-order-taylor-review.json": "11cfcc4be539b8f64b542c1065fd585a560070bdfd18e6cb9504bec1ee028259",
+    "algorithms/su_full_jet_census_20261206/data/su3-first-order-taylor.json": "ea81d7844346d1c7f1623413215e2a22e7fc88ffb127462db4b028427b59d193",
+    "algorithms/su_full_jet_census_20261206/data/su3-full-window-hooks.json": "605ecb4cdb7fc3edc0e6aa4ddc28ca60bdc3eb0b731eb4a570ab0c43fb4defd6",
+    "algorithms/su_full_jet_census_20261206/data/su3-graviton-page-bounds.json": "386c94b8fae098afdf3d27a1a19988877a6b625ce70877ce10279d28772080c3",
+    "algorithms/su_full_jet_census_20261206/data/su3-level26-nine-edges.json": "41aabdf1c7daf084b463f6a8102c124f2dff9b39aaba47524d38217825673b6e",
+    "algorithms/su_full_jet_census_20261206/data/su3-taylor-hooks.json": "52b80e9c76ef282ec828ee3e0bfe67fe361dbf976935e9061a3d49828fcb516a",
+    "algorithms/su_full_jet_census_20261206/data/su3-taylor-page-indices.json": "d58e51b8c79eb7bbd2b0c770581092435720ebfca906e8be6cff438a7966be6e",
+    "algorithms/su_full_jet_census_20261206/data/su3-two-degree14-rotations-charges-review.json": "6bea52ec240638feff152447acdf1ab9daafc13f82a8816c8f8a2bcd332f8ae1",
+    "algorithms/su_full_jet_census_20261206/data/su3-two-degree14-rotations-charges.json": "938a02ad945b0f2f58e5487540bd13065d2ea4e2def8e1cdf578b058a994356b",
+    "algorithms/su_full_jet_census_20261206/data/su3-two-degree14-rotations-lengths.json": "a51d698da735c5b6735a102f3df0a808f18c240bc91670042b3602a6db7b382a",
+    "algorithms/su_full_jet_census_20261206/review_rotation_page_indices.py": "92da555de445252c46734744af08332a402aeddbdd709c6dc44249bb6507f93d",
+    "algorithms/su_full_jet_census_20261206/schur_characters.py": "6075ddc55becd9b64446dd984d948826985e54741dad0efc8414cf42a4ba05be",
+    "research-roadmap/unified/source-tests.json": "de8e218b594962a11060e4aa543a55b1d908ceb48165859a01c7df93c1afcb38"
+  },
+  "prospective_checks": [
+    "Recover exactly the previous 6014 complete charge blocks and all their dimensions from the existing known-diagram criterion and native conjugation Euler counts.",
+    "Use separate absolute conjugation Euler bounds plus the exact total39 to fix each of the three new total Taylor multiplicities, without claiming its individual length distribution.",
+    "For all outgoing positive orders from degree12 use the complete degree11-and-lower Cartan injection; retain every incoming image and the pagewise restriction theorem.",
+    "Compare all21 surviving second-order rotation arrows with the disjoint 3+4+9+5 accepted zero batches.",
+    "On each existing first-order arrow retain every old Ward partner and every native length; exclude a complete arrow only if all remaining partner targets are among the three newly Cartan-injective modules.",
+    "Count a whole ordinary charge only when every Taylor summand is known; preserve the complete missing-diagram list for every remaining native charge.",
+    "Do not promote module dimensions to a full frontier, product/translation classification, or score claim."
+  ],
+  "resources": {
+    "cpu_seconds": 120,
+    "elapsed_seconds": 180,
+    "address_space_bytes": 3221225472
+  },
+  "score_change": 0
+}

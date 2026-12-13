@@ -1,0 +1,202 @@
+{
+  "passed": true,
+  "input_sha256": "91f0ea511709063aa23136b84c4c15678b757692844c45fe5f6354234b5e902f",
+  "records": [
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "scalar_copies": 37,
+      "native_ghost_coefficients": [
+        "-1224/43",
+        "441/43"
+      ],
+      "primitive_integer_kernel_vectors_per_scalar_copy": [
+        [
+          49,
+          136
+        ]
+      ],
+      "directions": 37
+    },
+    {
+      "weight": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "scalar_copies": 2,
+      "native_ghost_coefficients": [
+        "1"
+      ],
+      "primitive_integer_kernel_vectors_per_scalar_copy": [],
+      "directions": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        1,
+        5
+      ],
+      "scalar_copies": 44,
+      "native_ghost_coefficients": [
+        "-36/11"
+      ],
+      "primitive_integer_kernel_vectors_per_scalar_copy": [],
+      "directions": 0
+    },
+    {
+      "weight": [
+        0,
+        0,
+        2,
+        4
+      ],
+      "scalar_copies": 39,
+      "native_ghost_coefficients": [
+        "2916/1925",
+        "1467/1925",
+        "-1521/275"
+      ],
+      "primitive_integer_kernel_vectors_per_scalar_copy": [
+        [
+          -163,
+          324,
+          0
+        ],
+        [
+          1183,
+          0,
+          324
+        ]
+      ],
+      "directions": 78
+    },
+    {
+      "weight": [
+        0,
+        1,
+        0,
+        4
+      ],
+      "scalar_copies": 118,
+      "native_ghost_coefficients": [
+        "-216/131"
+      ],
+      "primitive_integer_kernel_vectors_per_scalar_copy": [],
+      "directions": 0
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        4
+      ],
+      "scalar_copies": 100,
+      "native_ghost_coefficients": [
+        "-341355/23608",
+        "15645/23608",
+        "465885/23608"
+      ],
+      "primitive_integer_kernel_vectors_per_scalar_copy": [
+        [
+          149,
+          3251,
+          0
+        ],
+        [
+          4437,
+          0,
+          3251
+        ]
+      ],
+      "directions": 200
+    },
+    {
+      "weight": [
+        1,
+        0,
+        1,
+        5
+      ],
+      "scalar_copies": 16,
+      "native_ghost_coefficients": [
+        "-21/8"
+      ],
+      "primitive_integer_kernel_vectors_per_scalar_copy": [],
+      "directions": 0
+    },
+    {
+      "weight": [
+        1,
+        1,
+        0,
+        4
+      ],
+      "scalar_copies": 51,
+      "native_ghost_coefficients": [
+        "-14",
+        "-118/15"
+      ],
+      "primitive_integer_kernel_vectors_per_scalar_copy": [
+        [
+          -59,
+          105
+        ]
+      ],
+      "directions": 51
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "scalar_copies": 113,
+      "native_ghost_coefficients": [
+        "373171750/29159749",
+        "-245243460/29159749",
+        "-139997060/29159749"
+      ],
+      "primitive_integer_kernel_vectors_per_scalar_copy": [
+        [
+          3503478,
+          5331025,
+          0
+        ],
+        [
+          1999958,
+          0,
+          5331025
+        ]
+      ],
+      "directions": 226
+    },
+    {
+      "weight": [
+        2,
+        0,
+        0,
+        6
+      ],
+      "scalar_copies": 5,
+      "native_ghost_coefficients": [
+        "-1/2"
+      ],
+      "primitive_integer_kernel_vectors_per_scalar_copy": [],
+      "directions": 0
+    }
+  ],
+  "retained_directions": 592,
+  "complete_original_variables": 1117,
+  "remaining_scalar_combinations": 525,
+  "scope": "Explicit null directions of one selected ghost contraction only; all remain in the complete solve.",
+  "score_credit": 0
+}

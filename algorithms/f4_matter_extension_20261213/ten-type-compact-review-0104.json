@@ -1,0 +1,20 @@
+{
+  "schema": "f4-independent-complete-compact-review-v1",
+  "status": "incomplete",
+  "registration_sha256": "5e5613c9194949fdb2e5d3d57ce18f1b696afbdc15788a71debf04caf4f19d88",
+  "input_weight": [
+    0,
+    1,
+    0,
+    4
+  ],
+  "complete_scalar_copies": 118,
+  "plan_checks": [],
+  "literal_transfer_checks": [],
+  "complete_scalar_membership_verified": false,
+  "complete_compact_marked_map_verified": false,
+  "coupled_rank_asserted": false,
+  "score_credit": 0,
+  "failure_type": "ValueError",
+  "failure": "Exceeds the limit (4300 digits) for integer string conversion; use sys.set_int_max_str_digits() to increase the limit"
+}

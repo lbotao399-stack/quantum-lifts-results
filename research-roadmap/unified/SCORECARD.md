@@ -107,8 +107,8 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
-| F-E05 | None | Finish the complete target Cartan-kernel proof at ordinary highest weight (6,5,1,0,0), or the full coupled page maps, on the remaining lengths seven through ten. Use the latest immutable continuation and retain all source corrections and earlier images. Do not rerun the already complete old level-29 chain. A complete zero answer does not satisfy this positive-map gate. |
-| F-E06 | None | Construct and solve the complete coupled ten-type output (1,0,0,6) using every one of its 1117 original input variables, then extend the same exact scalar/matter equations to all 30112 paired coordinates. Reuse the complete scalar tensors only through an exact full presentation. Preserve both old homogeneous dual freedoms and both compatibility rows before deciding the third and fourth maps. |
+| F-E05 | None | Prospectively register a new complete candidate outside the exhausted SU3-through-30 second-order window, then certify both endpoint pages, all earlier images and every homogeneous correction. Do not repeat the now-complete target lengths or old level-29 chain. For the current computational priority, finish the full F4 coupled scalar/matter equation. |
+| F-E06 | None | Read the latest complete type receipts, finish the full coupled ten-type output (1,0,0,6) on every one of its 1117 original variables, and extend the exact equations to all 30112 paired coordinates. Accept a dimension-saturation acceleration only after independent full source-frame and literal selected-entry checks. Preserve both old homogeneous dual freedoms, both compatibility rows and every failed resource profile. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 

@@ -1,0 +1,556 @@
+{
+  "schema": "f4-independent-complete-compact-review-v1",
+  "status": "verified_full_type",
+  "registration_sha256": "5e5613c9194949fdb2e5d3d57ce18f1b696afbdc15788a71debf04caf4f19d88",
+  "input_weight": [
+    0,
+    0,
+    0,
+    8
+  ],
+  "complete_scalar_copies": 2,
+  "plan_checks": [
+    {
+      "spectator_weight": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "all_spectator_copies": 1,
+      "complete_exterior_seed_words": 46,
+      "independently_rebuilt_highest_couplings": 2,
+      "full_marked_seed_rows": 296,
+      "all_four_marked_presentations_passed": true,
+      "every_scalar_column_compared": true
+    },
+    {
+      "spectator_weight": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "all_spectator_copies": 4,
+      "complete_exterior_seed_words": 1,
+      "independently_rebuilt_highest_couplings": 1,
+      "full_marked_seed_rows": 40,
+      "all_four_marked_presentations_passed": true,
+      "every_scalar_column_compared": true
+    },
+    {
+      "spectator_weight": [
+        0,
+        1,
+        1,
+        2
+      ],
+      "all_spectator_copies": 1,
+      "complete_exterior_seed_words": 1,
+      "independently_rebuilt_highest_couplings": 1,
+      "full_marked_seed_rows": 47,
+      "all_four_marked_presentations_passed": true,
+      "every_scalar_column_compared": true
+    },
+    {
+      "spectator_weight": [
+        0,
+        2,
+        0,
+        2
+      ],
+      "all_spectator_copies": 1,
+      "complete_exterior_seed_words": 1,
+      "independently_rebuilt_highest_couplings": 1,
+      "full_marked_seed_rows": 50,
+      "all_four_marked_presentations_passed": true,
+      "every_scalar_column_compared": true
+    },
+    {
+      "spectator_weight": [
+        1,
+        0,
+        1,
+        3
+      ],
+      "all_spectator_copies": 1,
+      "complete_exterior_seed_words": 3,
+      "independently_rebuilt_highest_couplings": 1,
+      "full_marked_seed_rows": 140,
+      "all_four_marked_presentations_passed": true,
+      "every_scalar_column_compared": true
+    },
+    {
+      "spectator_weight": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "all_spectator_copies": 1,
+      "complete_exterior_seed_words": 7,
+      "independently_rebuilt_highest_couplings": 2,
+      "full_marked_seed_rows": 295,
+      "all_four_marked_presentations_passed": true,
+      "every_scalar_column_compared": true
+    }
+  ],
+  "literal_transfer_checks": [
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 2,
+      "plan_offset": 0,
+      "plan": 0,
+      "branch": 0
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 2,
+      "plan_offset": 0,
+      "plan": 0,
+      "branch": 1
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 2,
+      "plan_offset": 0,
+      "plan": 0,
+      "branch": 2
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 2,
+      "plan_offset": 0,
+      "plan": 0,
+      "branch": 3
+    },
+    {
+      "passed": true,
+      "candidate_rows": 265,
+      "possible_transfer_rows": 318,
+      "saved_nonzero_transfer_rows": 294,
+      "literal_preimages_checked": 621,
+      "complete_plan_columns": 2,
+      "plan_offset": 0,
+      "plan": 0,
+      "branch": 4
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 4,
+      "plan_offset": 2,
+      "plan": 1,
+      "branch": 0
+    },
+    {
+      "passed": true,
+      "candidate_rows": 35,
+      "possible_transfer_rows": 30,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 60,
+      "complete_plan_columns": 4,
+      "plan_offset": 2,
+      "plan": 1,
+      "branch": 1
+    },
+    {
+      "passed": true,
+      "candidate_rows": 20,
+      "possible_transfer_rows": 16,
+      "saved_nonzero_transfer_rows": 10,
+      "literal_preimages_checked": 32,
+      "complete_plan_columns": 4,
+      "plan_offset": 2,
+      "plan": 1,
+      "branch": 2
+    },
+    {
+      "passed": true,
+      "candidate_rows": 10,
+      "possible_transfer_rows": 6,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 12,
+      "complete_plan_columns": 4,
+      "plan_offset": 2,
+      "plan": 1,
+      "branch": 3
+    },
+    {
+      "passed": true,
+      "candidate_rows": 308,
+      "possible_transfer_rows": 494,
+      "saved_nonzero_transfer_rows": 491,
+      "literal_preimages_checked": 716,
+      "complete_plan_columns": 4,
+      "plan_offset": 2,
+      "plan": 1,
+      "branch": 4
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 6,
+      "plan": 2,
+      "branch": 0
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 6,
+      "plan": 2,
+      "branch": 1
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 6,
+      "plan": 2,
+      "branch": 2
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 6,
+      "plan": 2,
+      "branch": 3
+    },
+    {
+      "passed": true,
+      "candidate_rows": 675,
+      "possible_transfer_rows": 675,
+      "saved_nonzero_transfer_rows": 606,
+      "literal_preimages_checked": 1606,
+      "complete_plan_columns": 1,
+      "plan_offset": 6,
+      "plan": 2,
+      "branch": 4
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 7,
+      "plan": 3,
+      "branch": 0
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 7,
+      "plan": 3,
+      "branch": 1
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 7,
+      "plan": 3,
+      "branch": 2
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 7,
+      "plan": 3,
+      "branch": 3
+    },
+    {
+      "passed": true,
+      "candidate_rows": 882,
+      "possible_transfer_rows": 679,
+      "saved_nonzero_transfer_rows": 605,
+      "literal_preimages_checked": 2053,
+      "complete_plan_columns": 1,
+      "plan_offset": 7,
+      "plan": 3,
+      "branch": 4
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 8,
+      "plan": 4,
+      "branch": 0
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 8,
+      "plan": 4,
+      "branch": 1
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 8,
+      "plan": 4,
+      "branch": 2
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 1,
+      "plan_offset": 8,
+      "plan": 4,
+      "branch": 3
+    },
+    {
+      "passed": true,
+      "candidate_rows": 579,
+      "possible_transfer_rows": 633,
+      "saved_nonzero_transfer_rows": 561,
+      "literal_preimages_checked": 1371,
+      "complete_plan_columns": 1,
+      "plan_offset": 8,
+      "plan": 4,
+      "branch": 4
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 2,
+      "plan_offset": 9,
+      "plan": 5,
+      "branch": 0
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 2,
+      "plan_offset": 9,
+      "plan": 5,
+      "branch": 1
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 2,
+      "plan_offset": 9,
+      "plan": 5,
+      "branch": 2
+    },
+    {
+      "passed": true,
+      "candidate_rows": 0,
+      "possible_transfer_rows": 0,
+      "saved_nonzero_transfer_rows": 0,
+      "literal_preimages_checked": 0,
+      "complete_plan_columns": 2,
+      "plan_offset": 9,
+      "plan": 5,
+      "branch": 3
+    },
+    {
+      "passed": true,
+      "candidate_rows": 803,
+      "possible_transfer_rows": 639,
+      "saved_nonzero_transfer_rows": 585,
+      "literal_preimages_checked": 1886,
+      "complete_plan_columns": 2,
+      "plan_offset": 9,
+      "plan": 5,
+      "branch": 4
+    }
+  ],
+  "complete_scalar_membership_verified": true,
+  "complete_compact_marked_map_verified": true,
+  "coupled_rank_asserted": false,
+  "score_credit": 0,
+  "kernel_independence": {
+    "free_coordinates": [
+      9,
+      10
+    ],
+    "positive_diagonal_minor": [
+      "9801792",
+      "480480"
+    ],
+    "exact_independence_determinant": "4709565020160",
+    "all_selected_equation_residuals_zero": true,
+    "selected_rows": 9,
+    "kernel_receipt_sha256": "2b542b055ab684c579cac1f5bd9a9040caf9b9fcaf0fcbd8f83b36cebb174400"
+  },
+  "complete_spectator_types": 53,
+  "complete_spectator_copies": 202,
+  "complete_compact_marked_rows": 988,
+  "all_compact_coefficients_equal": true,
+  "global_transfer_checks": [
+    {
+      "branch": 0,
+      "complete_native_rows": 0,
+      "all_scalar_columns": 2,
+      "all_cross_plan_residuals_zero": true
+    },
+    {
+      "branch": 1,
+      "complete_native_rows": 0,
+      "all_scalar_columns": 2,
+      "all_cross_plan_residuals_zero": true
+    },
+    {
+      "branch": 2,
+      "complete_native_rows": 10,
+      "all_scalar_columns": 2,
+      "all_cross_plan_residuals_zero": true
+    },
+    {
+      "branch": 3,
+      "complete_native_rows": 0,
+      "all_scalar_columns": 2,
+      "all_cross_plan_residuals_zero": true
+    },
+    {
+      "branch": 4,
+      "complete_native_rows": 620,
+      "all_scalar_columns": 2,
+      "all_cross_plan_residuals_zero": true
+    }
+  ],
+  "complete_input_sha256": {
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/plans.txt": "8fd55735ebf95b47e2ab4b1ef442d7b6149cc492eace7529173e9d740e4b498b",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/kernel.txt": "3384df925b59f232f7543b9e401d5c7b4a91a5366a9e169073cdf55193cea9cf",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/kernel-receipt.json": "2b542b055ab684c579cac1f5bd9a9040caf9b9fcaf0fcbd8f83b36cebb174400",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/selected.txt": "1568ec62115b0c2ca537cf7ef1e4c3acd8c67f9ca2bf714ba6867056d890f0cf",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/marked-factored.txt": "2bb7e04a9d59486777a4d5e4459820ff0c0635461b69a68be16d8de18c3cd3c2",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-0-0.txt.gz": "dbd2648a3b3bce435623e0951106bfc8b868fdbeeef6cd402ed93b3a97de9ebb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-0-0.txt.gz": "dbd2648a3b3bce435623e0951106bfc8b868fdbeeef6cd402ed93b3a97de9ebb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-0-1.txt.gz": "dbd2648a3b3bce435623e0951106bfc8b868fdbeeef6cd402ed93b3a97de9ebb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-0-1.txt.gz": "dbd2648a3b3bce435623e0951106bfc8b868fdbeeef6cd402ed93b3a97de9ebb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-0-2.txt.gz": "dbd2648a3b3bce435623e0951106bfc8b868fdbeeef6cd402ed93b3a97de9ebb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-0-2.txt.gz": "dbd2648a3b3bce435623e0951106bfc8b868fdbeeef6cd402ed93b3a97de9ebb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-0-3.txt.gz": "dbd2648a3b3bce435623e0951106bfc8b868fdbeeef6cd402ed93b3a97de9ebb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-0-3.txt.gz": "dbd2648a3b3bce435623e0951106bfc8b868fdbeeef6cd402ed93b3a97de9ebb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-0-4.txt.gz": "d2ba5d527787160be8e64f2019f120af1f6fa6f8aaea76c936eec251286f9d05",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-0-4.txt.gz": "6a4be070219566ae2cce583ab695fc6a6b529c83068f661969421496ff175799",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-1-0.txt.gz": "07a2343fd23730c08604b3c73da8f0c10430ff2f30450c4b74d8a3cb5b9a66d3",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-1-0.txt.gz": "07a2343fd23730c08604b3c73da8f0c10430ff2f30450c4b74d8a3cb5b9a66d3",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-1-1.txt.gz": "6c416f88c70438e11a9407b68ca6b13935336aa20bfb135caf874dd2d4ed157f",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-1-1.txt.gz": "07a2343fd23730c08604b3c73da8f0c10430ff2f30450c4b74d8a3cb5b9a66d3",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-1-2.txt.gz": "80d53c53d043417b24e8909eaee13bfc0ac70895d6d6a7c18f6c9c2b5f7599db",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-1-2.txt.gz": "d0ef4b9bad9588ee5115853c8be0b5dcae5b9c4d937264fe78f45f3e723debf8",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-1-3.txt.gz": "51a100084c0afe73124958e7e84f6a3ddda826c3fefbc67f4337cfda73795c7f",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-1-3.txt.gz": "07a2343fd23730c08604b3c73da8f0c10430ff2f30450c4b74d8a3cb5b9a66d3",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-1-4.txt.gz": "c7cff8916bdd11046f60dee7dd51f561c517a3cba437d11c875b9eea1dc145f8",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-1-4.txt.gz": "5a5447ade3d15e50cc4e9df1833a3d3221da92cf27c453721a28e9ef2c387df7",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-2-0.txt.gz": "96b3877077dab9809e049f7815a2211105f4ddc8da6e94c5df64a9657a7ee74b",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-2-0.txt.gz": "96b3877077dab9809e049f7815a2211105f4ddc8da6e94c5df64a9657a7ee74b",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-2-1.txt.gz": "96b3877077dab9809e049f7815a2211105f4ddc8da6e94c5df64a9657a7ee74b",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-2-1.txt.gz": "96b3877077dab9809e049f7815a2211105f4ddc8da6e94c5df64a9657a7ee74b",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-2-2.txt.gz": "96b3877077dab9809e049f7815a2211105f4ddc8da6e94c5df64a9657a7ee74b",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-2-2.txt.gz": "96b3877077dab9809e049f7815a2211105f4ddc8da6e94c5df64a9657a7ee74b",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-2-3.txt.gz": "96b3877077dab9809e049f7815a2211105f4ddc8da6e94c5df64a9657a7ee74b",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-2-3.txt.gz": "96b3877077dab9809e049f7815a2211105f4ddc8da6e94c5df64a9657a7ee74b",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-2-4.txt.gz": "73a6132c5edc6c6aff4d98747d696dc4c011baf5a2f61984db7a836e1b06a83d",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-2-4.txt.gz": "1848c799bca85a1b7b85452b31ecc50b4d6526278aa7e1eedfaeee1d4d724545",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-3-0.txt.gz": "8dcc1e42c6e3627c7fdf89c18baf81c8651a0d230e6adee42cbcf9eaa25899cc",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-3-0.txt.gz": "8dcc1e42c6e3627c7fdf89c18baf81c8651a0d230e6adee42cbcf9eaa25899cc",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-3-1.txt.gz": "8dcc1e42c6e3627c7fdf89c18baf81c8651a0d230e6adee42cbcf9eaa25899cc",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-3-1.txt.gz": "8dcc1e42c6e3627c7fdf89c18baf81c8651a0d230e6adee42cbcf9eaa25899cc",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-3-2.txt.gz": "8dcc1e42c6e3627c7fdf89c18baf81c8651a0d230e6adee42cbcf9eaa25899cc",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-3-2.txt.gz": "8dcc1e42c6e3627c7fdf89c18baf81c8651a0d230e6adee42cbcf9eaa25899cc",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-3-3.txt.gz": "8dcc1e42c6e3627c7fdf89c18baf81c8651a0d230e6adee42cbcf9eaa25899cc",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-3-3.txt.gz": "8dcc1e42c6e3627c7fdf89c18baf81c8651a0d230e6adee42cbcf9eaa25899cc",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-3-4.txt.gz": "eeea0941d258c684b8e2222a82dea153f310f997304ee879a9b62d8f555dda51",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-3-4.txt.gz": "227fbeffa1369a87618243f5277bfce57757d7f8ee869e5479f049ba69709734",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-4-0.txt.gz": "9aad3b34c3063aa07a86d9ed02574d4bf2f1e5d3bf174973e9f5ef45e400d5eb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-4-0.txt.gz": "9aad3b34c3063aa07a86d9ed02574d4bf2f1e5d3bf174973e9f5ef45e400d5eb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-4-1.txt.gz": "9aad3b34c3063aa07a86d9ed02574d4bf2f1e5d3bf174973e9f5ef45e400d5eb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-4-1.txt.gz": "9aad3b34c3063aa07a86d9ed02574d4bf2f1e5d3bf174973e9f5ef45e400d5eb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-4-2.txt.gz": "9aad3b34c3063aa07a86d9ed02574d4bf2f1e5d3bf174973e9f5ef45e400d5eb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-4-2.txt.gz": "9aad3b34c3063aa07a86d9ed02574d4bf2f1e5d3bf174973e9f5ef45e400d5eb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-4-3.txt.gz": "9aad3b34c3063aa07a86d9ed02574d4bf2f1e5d3bf174973e9f5ef45e400d5eb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-4-3.txt.gz": "9aad3b34c3063aa07a86d9ed02574d4bf2f1e5d3bf174973e9f5ef45e400d5eb",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-4-4.txt.gz": "7d40b59ce7c4b8868f3beb7f493701527ff1d441aadbe0af390a1c999ba8aa2f",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-4-4.txt.gz": "9737092ce5e207854882cfa57c6ee24e1811c1e46e1fe1b2dbb4c4ad0bbee9ad",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-5-0.txt.gz": "95a9966e22323582ad5d5c7993e37a052daade427b5bb9fa944b56ec38f76994",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-5-0.txt.gz": "95a9966e22323582ad5d5c7993e37a052daade427b5bb9fa944b56ec38f76994",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-5-1.txt.gz": "95a9966e22323582ad5d5c7993e37a052daade427b5bb9fa944b56ec38f76994",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-5-1.txt.gz": "95a9966e22323582ad5d5c7993e37a052daade427b5bb9fa944b56ec38f76994",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-5-2.txt.gz": "95a9966e22323582ad5d5c7993e37a052daade427b5bb9fa944b56ec38f76994",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-5-2.txt.gz": "95a9966e22323582ad5d5c7993e37a052daade427b5bb9fa944b56ec38f76994",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-5-3.txt.gz": "95a9966e22323582ad5d5c7993e37a052daade427b5bb9fa944b56ec38f76994",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-5-3.txt.gz": "95a9966e22323582ad5d5c7993e37a052daade427b5bb9fa944b56ec38f76994",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/candidate-5-4.txt.gz": "786962ac955f3d32a4b074c2ae4d03e1dc0a3ef1d1f30f207c369e4f5a04dd7a",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/0008/transfer-5-4.txt.gz": "ad1384c50092610069b9ab2bf4ff931ec649c6c97d73697187b893fdbc9ad633",
+    "/workspace/scratch/7bb92351d208/f4-ten-type-full/extra.dat": "9420651135481c0ce99681864b263702f2371bc007102c5988a5264ed2af870b"
+  },
+  "elapsed_nanoseconds": 7413214032,
+  "total_cpu_seconds": "3.243825914",
+  "self_peak_resident_kib": 53376,
+  "children_peak_resident_kib": 114044
+}

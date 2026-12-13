@@ -1,0 +1,49 @@
+{
+  "registered_utc": "2026-12-13T17:56:33.759896+00:00",
+  "objective": "Prepare every highest product candidate from the inherited degree-ten length-seven (5,5) primitive and the complete quadratic graviton multiplet at mixed weight (6,5,1,0,0), length nine. Test exact native closure through the full inherited finite-colour identities; do not presume a nonzero class.",
+  "weight": [
+    6,
+    5,
+    1,
+    0,
+    0
+  ],
+  "length": 9,
+  "seed": "algorithms/su_full_jet_census_20261206/data/su3-pure-dotted-primitive.json",
+  "seed_review": "algorithms/su_full_jet_census_20261206/data/su3-pure-dotted-primitive-review.json",
+  "input_sha256": {
+    "algorithms/su3_remaining_orbits_20261213/length_nine_products.py": "0d153d4882fce986496b82c9957862ad57117135b14517ae30bb7af290477462",
+    "algorithms/su3_native_continuation_20261213/closed_classes.py": "c65659b9d62b5820dcdba4877b3aad40c5a0b748de2308acad2093186ac19507",
+    "algorithms/su3_native_continuation_20261213/inputs/prior_literal/manifest.json": "8c437af6177096948b0c08b76875283ef3c8a12e73767417f9bbce01c517538c",
+    "algorithms/su_full_jet_census_20261206/data/su3-pure-dotted-primitive.json": "9d3ac1f69bd434c4aff34db85f94cfb44fe241de75e8a9cec251129b65a9b40f",
+    "algorithms/su_full_jet_census_20261206/data/su3-pure-dotted-primitive-review.json": "26725c4657974d3cc9e2fd1bcfcdf503e2b5ec1b014e891db08777db4f4ff0c8",
+    "algorithms/su3_remaining_orbits_20261213/cartan_support.json": "2b30f752f8502fe28743d2bca49d877fe93cf5472446467cbb8223eef289ca84"
+  },
+  "candidates": [
+    "primitive * Tr(phi_1 c_(1,0))",
+    "bar_minus(primitive) * Tr(c_(1,0) c_(0,1))"
+  ],
+  "operator": "bar_minus c_(a,b) = phi_(a,b-1) for b>0, zero for b=0 and on scalar letters, with the odd Leibniz sign across all preceding letters of the full trace product.",
+  "complete_product_component_argument": "The primitive has total degree10 and the quadratic multiplet total degree2, so no extra translation is allowed at degree12. The single scalar label lies either in the quadratic factor or in the primitive. The corresponding dotted highest products have spins1*0 and0*1, respectively, with one coupling each. This exhausts this quadratic dressing component; it is not an enumeration of all classical cocycles.",
+  "checks": [
+    "Authenticate all original seed inputs and its independent finite-colour review.",
+    "Retain the complete seed classical and raising residuals.",
+    "For the first product verify Q0(product)=Q0(seed)*quadratic_scalar in two literal engines.",
+    "For the second product verify Q0(product)=-bar_minus(Q0(seed))*quadratic_ghost in two literal engines.",
+    "Verify the corresponding exact raising intertwining identities, without asserting that unreduced raising residuals vanish.",
+    "Verify every term has full native weight(6,5,1,0,0) and length9.",
+    "Compare native Q_letter coefficients on every occurring letter.",
+    "Evaluate full Cartan polynomials in both independent literal engines; retain their identically zero output."
+  ],
+  "native_letter_path": "algorithms/su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py",
+  "native_letter_sha256": "0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5",
+  "resources": {
+    "cpu_seconds": 300,
+    "elapsed_seconds": 360,
+    "address_space_bytes": 3221225472
+  },
+  "normalization": "Use the archived seed with all rational coefficients, clear denominators and divide by signed coefficient gcd, preserving every scale and full representative.",
+  "acceptance": "This stage certifies closed native candidates only. Nontriviality requires a separate complete incoming-image certificate with every original source column retained. A zero Cartan image is not evidence of a nonzero class. Before testing in a highest-cochain frame, construct an explicit highest lift; otherwise use the complete ordinary-weight complex. A sparse dual witness is accepted only after exact checking on every original incoming column.",
+  "trigger": "Construct candidates if the selected-column length-eight run remains below2180 after reaching further target skeletons. Preserve this registration even if no candidate construction becomes necessary.",
+  "score_change": 0
+}
