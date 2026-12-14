@@ -1,0 +1,42 @@
+name: Exact F4 shared ghost row certificate
+on:
+  push:
+    branches:
+      - research/f4-spectator-syzygy-20261213
+    paths:
+      - '.github/workflows/f4-global-ghost-rows.yml'
+      - 'algorithms/f4_spectator_syzygy_20261213/GLOBAL_GHOST_ROW_CERTIFICATE.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  all-original-rows:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - name: Require completed independently checked producer
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run watch 49324627039 --repo "$GITHUB_REPOSITORY" --exit-status --interval 15
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-f4-global-marked-ghost
+          run-id: 49324627039
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/global-ghost
+      - name: Exact row reconstruction
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install python-flint==0.8.0
+          d="$RUNNER_TEMP/global-ghost"
+          "$RUNNER_TEMP/venv/bin/python" -B algorithms/f4_spectator_syzygy_20261213/GLOBAL_GHOST_ROW_CERTIFICATE.py --all "$d/global-ghost-all.txt.gz" --review "$d/global-ghost-review.json" --certificate "$d/global-ghost-rows.jsonl.gz" --receipt "$d/global-ghost-rows-receipt.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-f4-global-ghost-row-certificate
+          path: |
+            ${{ runner.temp }}/global-ghost/global-ghost-rows.jsonl.gz
+            ${{ runner.temp }}/global-ghost/global-ghost-rows-receipt.json
