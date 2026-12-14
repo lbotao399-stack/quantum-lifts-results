@@ -6,6 +6,8 @@ on:
     paths:
       - '.github/workflows/f4-matter-local.yml'
       - 'algorithms/f4_spectator_syzygy_20261213/matter*'
+      - 'algorithms/f4_spectator_syzygy_20261213/three*'
+      - 'algorithms/f4_spectator_syzygy_20261213/THREE_COLUMN_MATTER.md'
 permissions:
   contents: read
 jobs:
@@ -24,6 +26,19 @@ jobs:
           actual=json.load(open(sys.argv[1]))
           expected=json.load(open('algorithms/f4_spectator_syzygy_20261213/matter-local-control.json'))
           assert actual and set(expected)-set(actual)=={'native_blob_sha','native_input_ref','execution'}
+          assert actual=={k:expected[k] for k in actual}
+          print(json.dumps(actual,indent=2))
+          PY
+      - name: Recompute simultaneous matter controls and literal transfer obstruction
+        shell: bash
+        run: |
+          set -euo pipefail
+          node algorithms/f4_spectator_syzygy_20261213/three_column_matter_control.js > "$RUNNER_TEMP/three-column.json"
+          python3 - "$RUNNER_TEMP/three-column.json" <<'PY'
+          import json, sys
+          actual=json.load(open(sys.argv[1]))
+          expected=json.load(open('algorithms/f4_spectator_syzygy_20261213/three-column-matter-control.json'))
+          assert set(expected)-set(actual)=={'native_blob','base','execution'}
           assert actual=={k:expected[k] for k in actual}
           print(json.dumps(actual,indent=2))
           PY
