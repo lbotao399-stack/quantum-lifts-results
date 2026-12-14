@@ -1,0 +1,23 @@
+name: Complete F4 coupled compatibility
+on:
+  push:
+    branches:
+      - research/f4-spectator-syzygy-20261213
+    paths:
+      - '.github/workflows/f4-coupled-compatibility.yml'
+      - 'algorithms/f4_spectator_syzygy_20261213/COUPLED_COMPATIBILITY.py'
+permissions:
+  contents: read
+jobs:
+  rational-compatibility:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replay full row rank and exact RHS compatibility
+        run: python3 -B algorithms/f4_spectator_syzygy_20261213/COUPLED_COMPATIBILITY.py --output "$RUNNER_TEMP/coupled-compatibility.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-f4-coupled-compatibility
+          path: ${{ runner.temp }}/coupled-compatibility.json
