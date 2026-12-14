@@ -75,6 +75,109 @@ int main(){
 def run(*args, **kw):
     return subprocess.run(list(map(str,args)),check=True,**kw)
 
+def full_matter_control(work, top):
+    """An actual original matter row, with a separate literal row generator.
+    All seven active positions are included. Choose b in both scalar
+    triples of the verified extremal control, so nonzero outputs all
+    have the same extremal total scalar weight. This is a single input
+    row test, not an assumption about other rows or unknowns.
+    """
+    from collections import Counter
+    from fractions import Fraction
+    from functools import cache
+    from prepare import read_native
+    data=read_native()
+    br=[[{} for _ in range(52)] for _ in range(52)]
+    for i,j,row in data['brackets']:
+        br[i][j]=dict(row)
+        br[j][i]={k:-v for k,v in row}
+    inv=[(i,j,int(2*Fraction(v))) for i,j,v in data['inverse']]
+    assert all(2*Fraction(v)==int(2*Fraction(v)) for i,j,v in data['inverse'])
+    def word(m):
+        return tuple(i for i in range(52) if m>>i&1)
+    def mask(w):
+        return sum(1<<i for i in w)
+    def signed(w):
+        if len(set(w))!=len(w):
+            return (),0
+        return tuple(sorted(w)),(-1)**sum(x>y for i,x in enumerate(w) for y in w[i+1:])
+    @cache
+    def fan(a,b):
+        result=Counter()
+        for i,j,d in inv:
+            for u,x in br[i][a].items():
+                for v,y in br[j][b].items():
+                    result[u,v]+=d*x*y
+                    result[v,u]+=d*x*y
+        return {k:v for k,v in result.items() if v}
+    def row(a,b,x,y,u,v):
+        out=Counter()
+        def put(c,X,Y,m):
+            X,s=signed(X)
+            Y,t=signed(Y)
+            if not s*t:
+                return
+            for (p,q),f in fan(a,c).items():
+                U,i=signed((p,)+u)
+                V,j=signed((q,)+v)
+                if i*j:
+                    out[mask(X),mask(Y),mask(U),mask(V)]+=m*s*t*f*i*j
+        put(b,x,y,3)
+        for k in range(3):
+            put(x[k],x[:k]+(b,)+x[k+1:],y,1)
+            put(y[k],x,y[:k]+(b,)+y[k+1:],1)
+        return {k:v for k,v in out.items() if v}
+    def eval_old(keys):
+        s=''.join(' '.join(map(str,k))+'\n' for k in keys)
+        result=run('./eval-old','--old',input=s,text=True,capture_output=True).stdout
+        vals=[tuple(map(Fraction,line.split())) for line in result.splitlines()]
+        assert len(vals)==len(keys) and all(len(v)==5 for v in vals)
+        return dict(zip(keys,vals))
+    line=next(x for x in top.splitlines() if x.startswith('TOP '))
+    fields=line.split()
+    assert fields[1:4]==['0040','0020','0103'],fields[:4]
+    X,U,V=map(int,fields[4:7])
+    x,u,v=map(word,(X,U,V))
+    assert len(x)==3 and len(u)==len(v)==5
+    topkey=(X,X,U,V)
+    old_top=eval_old([topkey])[topkey]
+    assert any(old_top),'actual literal extremal input unexpectedly zero'
+    # Complete reverse candidates incident on this actual nonzero old value.
+    # Keep all 52 possible matter colours, three b choices, and 25 deletions.
+    candidates=[]
+    for b in x:
+        for a in range(52):
+            f=fan(a,b)
+            for p in u:
+                for q in v:
+                    if f.get((p,q),0):
+                        candidates.append((a,b,tuple(t for t in u if t!=p),
+                                           tuple(t for t in v if t!=q)))
+    attempts=[]
+    values={}
+    for a,b,u4,v4 in candidates:
+        R=row(a,b,x,x,u4,v4)
+        assert topkey in R
+        assert all(k[:2]==(X,X) for k in R)
+        missing=sorted(set(R)-set(values))
+        if missing:
+            values.update(eval_old(missing))
+        expected=tuple(sum(c*values[k][j] for k,c in R.items()) for j in range(5))
+        source=(a,b,X,X,mask(u4),mask(v4))
+        raw=run('./eval-old','--matter',input=' '.join(map(str,source))+'\n',
+                text=True,capture_output=True).stdout
+        actual=tuple(map(Fraction,raw.split()))
+        assert len(actual)==5 and actual==expected
+        attempts.append({'source':source,'old_words':len(R),'nonzero':any(actual)})
+        if any(actual):
+            return {'source':source,'full_reverse_candidate_count':len(candidates),
+                    'attempts':attempts,'actual_coefficients':list(map(str,actual)),
+                    'literal_row':[[*k,c,*map(str,values[k])] for k,c in sorted(R.items())],
+                    'arithmetic':'2F numerator, all seven positions; all five actual old columns',
+                    'scope':'one full literal native matter source row; no augmented decision'}
+    return {'full_reverse_candidate_count':len(candidates),'attempts':attempts,
+            'scope':'all listed incident rows zero; no augmented decision'}
+
 def main():
     assert __debug__
     sys.set_int_max_str_digits(0)
@@ -141,12 +244,14 @@ def main():
     actual=run('./eval-old','--top-control',capture_output=True,text=True)
     print(actual.stdout,flush=True)
     assert 'ACTUAL_TOP_CONTROL_OK '+label in actual.stdout
+    matter=full_matter_control(work,actual.stdout)
+    print('ACTUAL_MATTER_CONTROL '+json.dumps(matter),flush=True)
     receipt={'kernel_sha256':sha256(Path('kernel.txt').read_bytes()).hexdigest(),
              'original_scalar_recipe_sha256':sha256((OLD/'exactscalar.h').read_bytes()).hexdigest(),
              'literal_scalar_recipe_sha256':sha256(Path('exactscalar.h').read_bytes()).hexdigest(),
              'maximal_support_label':label,'plan':plan,
-             'inputs':inputs,'adjoint_control':control,'actual_old_control':actual.stdout,
-             'scope':'all five old columns; literal top-control only; no full matter solve',
+             'inputs':inputs,'adjoint_control':control,'actual_old_control':actual.stdout,'actual_matter_control':matter,
+             'scope':'all five old columns; actual top and incident matter controls; no full coupled solve',
              'score_change':0}
     Path('old-evaluation-receipt.json').write_text(json.dumps(receipt,indent=2)+'\n')
     print(json.dumps(receipt,indent=2),flush=True)
