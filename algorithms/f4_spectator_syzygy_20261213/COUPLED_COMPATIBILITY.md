@@ -132,10 +132,7 @@ four independent predecessor sets, independently replays the
 integer scalar product-rule checks, and computes the rank minor
 at the two registered primes. The first modular computation and
 the derivative comparison described above were actually executed
-in a separate implementation; the Python CI replay is pending at
-this checkpoint. It writes the full coordinate dictionary, selected
-minor row and column indices, and the nonzero pivot-product
-determinant residues.
+in a separate implementation. The [independent Python CI replay](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/49299349135) completed successfully, reproducing both the rank and every derivative check. The minor determinant residues are 935 modulo 1009 and 815510 modulo 1048571, in its recorded pivot order. All 208 local predecessor row checks and all 2704 Pluecker row checks vanish. The [complete artifact 16759360277](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/49299349135/artifacts/16759360277) preserves the full coordinate dictionary, selected minor row and column indices, and the nonzero pivot-product determinant residues.
 
     python3 -B algorithms/f4_spectator_syzygy_20261213/COUPLED_COMPATIBILITY.py --output /tmp/coupled-compatibility.json
 
