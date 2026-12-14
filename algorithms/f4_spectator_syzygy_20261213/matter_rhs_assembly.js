@@ -1,5 +1,5 @@
 // Native F4 matter RHS pullback: full flavour and signed ghost assembly.
-function verify(data){
+function verify(data,oldInputs=null){
  const N=52,assert=(b,m)=>{if(!b)throw Error(m)},br=Array.from({length:N},()=>Array.from({length:N},()=>[])),D=Array.from({length:N},()=>Array(N).fill(0n)),B=Array.from({length:N},()=>Array(N).fill(0n));
  for(const [a,b,row] of data.brackets){br[a][b]=row.map(([t,v])=>[t,BigInt(v)]);br[b][a]=row.map(([t,v])=>[t,-BigInt(v)])}
  for(const [i,j,v] of data.metric)B[i][j]=BigInt(v);
@@ -60,6 +60,18 @@ function verify(data){
    }
   }return out;
  }
+ if(oldInputs!==null){
+  return oldInputs.map(old=>{
+   assert(old instanceof Map,"expected Map of integer old functional evaluations");
+   for(const [k,v] of old){
+    const words=parse(k);
+    assert(words.length===4&&words.map(w=>w.length).join(",")==="3,3,5,5","old input shape");
+    assert(words.every(w=>w.every(t=>Number.isInteger(t)&&t>=0&&t<N)&&w.every((t,i)=>i===0||w[i-1]<t)),"old input ordering");
+    assert(typeof v==="bigint","old coefficient must be exact BigInt");
+   }
+   return assemble(old);
+  });
+ }
  // Independent literal flavour expansion: all 3*6*6 assignments, all seven active scalar slots.
  // For each surviving complement remove exactly that scalar, never remove a spectator ghost.
  function direct(a,b,x,y,u,v){
@@ -118,4 +130,17 @@ function verify(data){
 const fs=require('node:fs'),zlib=require('node:zlib'),crypto=require('node:crypto'),path=require('node:path');
 const raw=Buffer.from(fs.readFileSync(path.join(__dirname,'../f4_seventh_extension_20261212/native.b64'),'utf8'),'base64');
 if(crypto.createHash('sha256').update(raw).digest('hex')!=='2246b69a5339fbeccecbdbe9551dbe863b161ac347077cf0c24eafd91c6af26b')throw Error('native digest');
-console.log(JSON.stringify(verify(JSON.parse(zlib.gunzipSync(raw).toString('utf8'))),null,2));
+const native=JSON.parse(zlib.gunzipSync(raw).toString('utf8'));
+module.exports={assembleOldColumns:columns=>verify(native,columns)};
+if(require.main===module){
+ if(process.argv.length===2)console.log(JSON.stringify(verify(native),null,2));
+ else if(process.argv.length===4&&process.argv[2]==='--old'){
+  const input=JSON.parse(fs.readFileSync(process.argv[3],'utf8'));
+  const columns=input.map(rows=>{
+   const m=new Map;
+   for(const [k,v] of rows){if(typeof v!=='string'||!/^-?[0-9]+$/.test(v)||m.has(k))throw Error('invalid old coefficient');m.set(k,BigInt(v));}
+   return m;
+  });
+  console.log(JSON.stringify(verify(native,columns).map(m=>[...m].sort((a,b)=>a[0]<b[0]?-1:a[0]>b[0]?1:0).map(([k,v])=>[k,v.toString()]))));
+ }else throw Error('usage: node matter_rhs_assembly.js [--old old-columns.json]');
+}
