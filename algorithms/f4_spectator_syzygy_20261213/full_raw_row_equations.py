@@ -85,11 +85,13 @@ def independent_rows(M):
     # upper and lower rank by reconstructing every row and checking a
     # rational nonsingular minor of the selected literal rows.
     nr,nc=M.nrows(),M.ncols()
+    if nr==0 or nc==0:
+        return [],[],fmpq_mat(0,nc),q(1),nr*nc
     T,rank=M.transpose().rref()
     selected=pivot_columns(T,rank)
     del T
     if rank==0:
-        assert M.is_zero()
+        assert all(not M[i,j] for i in range(nr) for j in range(nc))
         return selected,[],fmpq_mat(0,nc),q(1),nr*nc
     B=fmpq_mat([[M[i,j] for j in range(nc)] for i in selected])
     R,r=B.rref()
@@ -213,6 +215,8 @@ def main():
     assert len(all_outputs)==72
     chosen=all_outputs[args.shard::4] if args.shard is not None else sorted(set(map(tuple,args.control)))
     assert chosen and set(chosen)<=set(all_outputs)
+    # Decide the complete ten-type equation early, not a single input pilot.
+    chosen=sorted(chosen,key=lambda mu:(mu!=(1,0,0,6),mu!=(0,0,0,7),mu))
     args.work.mkdir(parents=True,exist_ok=False)
     args.output.mkdir(parents=True,exist_ok=False)
     counts=stage(args,inputs,routes,types,chosen)
