@@ -1,0 +1,25 @@
+name: Native F4 old dual word evaluation
+on:
+  push:
+    branches:
+      - research/f4-spectator-syzygy-20261213
+    paths:
+      - '.github/workflows/f4-old-dual-evaluation.yml'
+      - 'algorithms/f4_spectator_syzygy_20261213/matter_old_*'
+permissions:
+  contents: read
+jobs:
+  old-dual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore the actual original old columns and check literal evaluation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B algorithms/f4_spectator_syzygy_20261213/matter_old_replay.py --work "$RUNNER_TEMP/old-eval"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          path: ${{ runner.temp }}/old-eval/old-evaluation-receipt.json
