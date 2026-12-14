@@ -1,0 +1,38 @@
+name: Actual F4 coupled spectator rows
+on:
+  push:
+    branches:
+      - research/f4-spectator-syzygy-20261213
+    paths:
+      - '.github/workflows/f4-actual-coupled-rows.yml'
+      - 'algorithms/f4_spectator_syzygy_20261213/ACTUAL_COUPLED_ROWS.py'
+      - 'algorithms/f4_spectator_syzygy_20261213/standard_monomials.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  coupled:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/old-packet
+      - uses: actions/download-artifact@v4
+        with:
+          name: actual-f4-local-block
+          run-id: 49257786131
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/previous
+      - name: Complete literal rows and exact coupled equations
+        run: |
+          python3 -B algorithms/f4_spectator_syzygy_20261213/ACTUAL_COUPLED_ROWS.py --packet "$RUNNER_TEMP/old-packet" --local "$RUNNER_TEMP/previous/local-block-receipt.json" --work "$RUNNER_TEMP/coupled"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: actual-f4-coupled-rows
+          path: ${{ runner.temp }}/coupled/coupled-receipt.json
