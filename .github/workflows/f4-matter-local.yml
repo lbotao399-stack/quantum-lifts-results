@@ -8,6 +8,8 @@ on:
       - 'algorithms/f4_spectator_syzygy_20261213/matter*'
       - 'algorithms/f4_spectator_syzygy_20261213/three*'
       - 'algorithms/f4_spectator_syzygy_20261213/THREE_COLUMN_MATTER.md'
+      - 'algorithms/f4_spectator_syzygy_20261213/column*'
+      - 'algorithms/f4_spectator_syzygy_20261213/COLUMN_COVARIANCE.md'
 permissions:
   contents: read
 jobs:
@@ -40,5 +42,17 @@ jobs:
           expected=json.load(open('algorithms/f4_spectator_syzygy_20261213/three-column-matter-control.json'))
           assert set(expected)-set(actual)=={'native_blob','base','execution'}
           assert actual=={k:expected[k] for k in actual}
+          print(json.dumps(actual,indent=2))
+          PY
+      - name: Recompute complete column covariance and normal-equation controls
+        shell: bash
+        run: |
+          set -euo pipefail
+          node algorithms/f4_spectator_syzygy_20261213/column_covariance_control.js > "$RUNNER_TEMP/column-covariance.json"
+          python3 - "$RUNNER_TEMP/column-covariance.json" <<'PY'
+          import json, sys
+          actual=json.load(open(sys.argv[1]))
+          expected=json.load(open('algorithms/f4_spectator_syzygy_20261213/column-covariance-control.json'))
+          assert actual==expected
           print(json.dumps(actual,indent=2))
           PY
