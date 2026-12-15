@@ -7,7 +7,7 @@ let seed=123456789n;
 function value(){seed=(1664525n*seed+1013904223n)&0xffffffffn;return seed%17n-8n}
 let cfg=0,coeff=0,residual=0,cancellation=0;
 for(let trial=0;trial<96;trial++){
-  let selected=Object.keys(ghost).filter((x,i)=>(i+trial)%3!==0);
+  let selected=["0006","0008","0015","0024","0104","1014","1015","1104","2004","2006"].filter((x,i)=>(i+trial)%3!==0);
   let c=1+trial%4,n=2+trial%7;
   let ks=selected.map((x,i)=>{let d=1+(i+trial)%7,s=1+(i+2*trial)%5,g=ghost[x].length;return {d,s,g,v:Array.from({length:d*c},()=>Array.from({length:s},value)),a:Array.from({length:n},()=>Array.from({length:d},value)),G:ghost[x],z:Array.from({length:s},()=>Array.from({length:g},value))}});
   for(let t=0;t<c;t++)for(let i=0;i<n;i++){
