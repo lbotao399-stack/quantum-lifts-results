@@ -1,0 +1,146 @@
+name: F4 resume complete integer certified raw equations
+on:
+  push:
+    branches:
+      - research/f4-spectator-syzygy-20261213
+    paths:
+      - '.github/workflows/f4-resume-raw-row-equations.yml'
+      - 'algorithms/f4_spectator_syzygy_20261213/resume_raw_row_equations.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  complete-output-equations:
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+        subshard: [0, 1, 2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-f4-global-marked-ghost
+          run-id: 49324627039
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/row-equations
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-f4-global-ghost-row-certificate
+          run-id: 49325101649
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/row-equations
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-f4-global-factored-coupled
+          run-id: 49374644248
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/row-equations
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-factored-independent-review
+          run-id: 49399303037
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/row-equations
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-raw-row-equations-${{ matrix.shard }}
+          run-id: 49421613032
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/previous-equations
+      - name: Exact selection and original-row reconstruction
+        env:
+          SHARD: ${{ matrix.shard }}
+          SUBSHARD: ${{ matrix.subshard }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/row-equations"
+          cd "$d"
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install python-flint==0.8.0
+          python3 -B "$GITHUB_WORKSPACE/algorithms/f4_seventh_extension_20261212/prepare.py"
+          ulimit -v 12582912
+          ulimit -f 2097152
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" "$RUNNER_TEMP/venv/bin/python" -B "$GITHUB_WORKSPACE/algorithms/f4_spectator_syzygy_20261213/resume_raw_row_equations.py" --ghost global-ghost-all.txt.gz --rows global-ghost-rows.jsonl.gz --extra extra.dat --matrix global-factored-coupled.txt.gz --full-review factored-full-review.json --shard "$SHARD" --subshard "$SUBSHARD" --previous "$RUNNER_TEMP/previous-equations" --recovery "$GITHUB_WORKSPACE/algorithms/f4_spectator_syzygy_20261213/raw-row-recovery-manifest.json" --work "$d/stage" --output "$d/equations" 2> >(tee "$d/row-equations.log" >&2)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resumed-raw-equations-${{ matrix.shard }}-${{ matrix.subshard }}
+          path: |
+            ${{ runner.temp }}/row-equations/equations/
+            ${{ runner.temp }}/row-equations/row-equations.log
+
+  combine:
+    needs: complete-output-equations
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: resumed-raw-equations-*
+          path: ${{ runner.temp }}/all-equations
+      - name: Check complete output coverage and archived packet hashes
+        shell: bash
+        run: |
+          python3 - "$RUNNER_TEMP/all-equations" <<'PY'
+          import hashlib, json, sys
+          from pathlib import Path
+          root=Path(sys.argv[1])
+          def sha(p):
+              h=hashlib.sha256()
+              with p.open("rb") as f:
+                  for b in iter(lambda:f.read(2**20),b""): h.update(b)
+              return h.hexdigest()
+          expected=set()
+          outputs={}
+          jobs=set()
+          recovered=set()
+          computed=set()
+          counts=dict(original_equations=0,independent_literal_equations=0,reconstruction_checks=0,factor_rows=0)
+          review=None
+          for p in sorted(root.rglob("receipt.json")):
+              r=json.loads(p.read_text())
+              assert r["passed"]
+              job=(r["shard"],r["subshard"])
+              assert job not in jobs
+              jobs.add(job)
+              assert r["matrix_sha256"]=="c224afe781a2139903282f93e179bf5601779bfae25091a5064a21ef32a3f8b1"
+              if review is None: review=r["full_review_sha256"]
+              assert review==r["full_review_sha256"]
+              a={tuple(x) for x in r["all_output_labels"]}
+              if expected: assert a==expected
+              expected=a
+              restored={tuple(x) for x in r["recovered"]}
+              new={tuple(x) for x in r["computed"]}
+              assert not restored & new and not (restored|new) & set(outputs)
+              recovered|=restored
+              computed|=new
+              local={}
+              for v in r["output_receipts"]:
+                  key=tuple(v["output"])
+                  assert key not in local
+                  label="".join(map(str,key))
+                  rec=json.loads((p.parent/(label+".receipt.json")).read_text())
+                  assert rec["passed"] and rec["output"]==v["output"]
+                  assert rec["factor_rows"]==v["factor_rows"]
+                  assert rec["equations_sha256"]==v["equations_sha256"]==sha(p.parent/(label+".equations.jsonl.gz"))
+                  for k in counts: counts[k]+=rec[k]
+                  local[key]=v
+              assert set(local)==restored|new=={tuple(x) for x in r["outputs"]}
+              outputs.update(local)
+          assert jobs=={(i,j) for i in range(4) for j in range(3)}
+          assert len(expected)==72 and set(outputs)==expected
+          assert len(recovered)==27 and len(computed)==45
+          assert counts["factor_rows"]==6818346
+          result=dict(passed=True,scope="Complete raw original equations, before scalar transfer and matter",outputs=len(outputs),recovered=len(recovered),computed=len(computed),**counts,score_credit=0,full_review_sha256=review,output_receipts=[outputs[x] for x in sorted(outputs)])
+          Path("resumed-equations-review.json").write_text(json.dumps(result,indent=2)+"\n")
+          print(json.dumps(result))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resumed-equations-review
+          path: resumed-equations-review.json
