@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "scope": "Complete factored homogeneous matter restriction in the original raw highest cube coordinates; old RHS and augmented solve not checked",
+  "counts": {
+    "presentation_rows": 121583,
+    "presentation_positions": 2747471,
+    "seed_positions": 3834514,
+    "pair_rows": 26459,
+    "factor_positions": 716051,
+    "nonzero_factor_positions": 228968,
+    "raw_paired_positions": 4975162,
+    "blocks": 5141,
+    "raw_columns": 126002,
+    "raw_paired_columns": 294994,
+    "final_paired_columns": 30112
+  },
+  "active_types": 97,
+  "complete_matter_source_types": 160,
+  "matter_source_types_outside_terminal_scalar": [
+    [
+      0,
+      0,
+      5,
+      0
+    ]
+  ],
+  "packet_sha256": "41bf757649cd7178b87d76e5ca33644ec924ffccfb538d0235564c2fd1fd58af",
+  "native_sha256": "2246b69a5339fbeccecbdbe9551dbe863b161ac347077cf0c24eafd91c6af26b",
+  "score_credit": 0,
+  "workflow_run": 49579279449,
+  "workflow_job": 152665877537,
+  "workflow_head": "086a6c957fd33e54b9cdb7c96cf625bc8cfd7cca",
+  "artifact_id": 16899282643,
+  "artifact_digest": "sha256:a20ef22d1b331c3039f252325c21270bdf98d53062713a5f2e94b5ca6cf33513",
+  "artifact_size": 2638020,
+  "source_git_blobs": {
+    "full_matter_seeds.cpp": "ebd78badf4c5b7885e310c310936468fd03ad745",
+    "full_matter_seeds_review.py": "a202ec7820407a555e640205ae2d857f2f8027cd"
+  }
+}
