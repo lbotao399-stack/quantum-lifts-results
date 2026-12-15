@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "scope": "complete 0042 literal matter system, all five actual old columns, no differentiated-scalar or global membership claim",
+  "score_credit": 0,
+  "workflow_run": 49630333823,
+  "workflow_job": 152849366494,
+  "workflow_head": "c58859c729dea4cf579c59c151399bc458790cf8",
+  "artifact_id": 16920929717,
+  "artifact_digest": "sha256:3958c850e25dc5b835b45771dcb4ff944d1e36bee05d170a05e623600f5aeb09",
+  "artifact_size": 189567,
+  "kernel_sha256": "62e6a5a5cfbb1043eb9cd74be5dd54f3317fbe3657e2c7a07401012502754e72",
+  "ghost_word": [
+    19,
+    29,
+    45,
+    46
+  ],
+  "scalar_raw_ordered_words": 7176,
+  "scalar_standard_words": 525,
+  "ward_source_counts": [
+    [
+      4122,
+      329
+    ],
+    [
+      4122,
+      329
+    ],
+    [
+      2022,
+      174
+    ],
+    [
+      2808,
+      195
+    ]
+  ],
+  "ward_rank": 521,
+  "literal_matter_rows": 64,
+  "independent_split_rows": 2704,
+  "polynomial_row_checks": 1091,
+  "distinct_old_words": 64,
+  "old_word_terms": 526,
+  "nonzero_rhs_rows": 64,
+  "left_rank": 523,
+  "augmented_rank": 523,
+  "independent_modular_ranks": {
+    "1000003": 523,
+    "1000033": 523,
+    "1048571": 523
+  },
+  "full_free_coordinates": [
+    518,
+    523,
+    525,
+    526,
+    527,
+    528,
+    529
+  ],
+  "old_constraints": [],
+  "exact_full_residual_checks": 7637,
+  "elapsed_seconds": "31.42",
+  "peak_resident_kib": 372504,
+  "exit_status": 0,
+  "independence": "Independent root-list enumeration agrees with all raw and standard word counts; native replay independently constructs the full split map and polynomial Ward rows; forward and reverse fan sums agree, sharing the authenticated old-word evaluator; all seven exact kernel columns and modular ranks independently checked."
+}
