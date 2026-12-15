@@ -1,0 +1,73 @@
+{
+  "final_launcher_binary_sha256": "c596b2e441dcdbcecc88158ebbfb8351f326d515f02b34867b33821b604b86e2",
+  "final_launcher_path": "/workspace/scratch/5464ebb5158b/runs/pro-known-sp3-launcher-02",
+  "final_source_pins": {
+    "discovery_driver.py": "e4a855e601e4e0452ef6f08d05d121c8dbb509d88d191e67f07bbabbb2248aea",
+    "pro_control_driver.py": "5e8b89185df8ad6137da7d48533f5cafa302c0d329be094f88cc4817fd980d7c",
+    "pro_prepare.py": "157677d9a4e950a7f263ad4c57eab64f67487f3c8dcb82ff9e482f8666e3ccc7",
+    "pro_resource_controls.py": "e2b094cb001da5bd29d9596b6f8240cd4b2e16e08a15996c37173b6e62b78bec",
+    "pro_resource_launcher.c": "83f7a237fa2638b86db0faaeb8b94f8d8062d5094e2a87ff9fa9a7619475ff06",
+    "pro_runtime.py": "3efd8b6d0d85f0542ed986ed8c9ece972c055697630ae64f05747d5334c7a9a0",
+    "quantum_native.py": "9e63c6e1f681f113d5831726f8997ef78ec56f3e98e577c42bbf20d42aa9a7f2"
+  },
+  "formal_limits": {
+    "CPU_hard_allocation_seconds": 14060,
+    "memory_hard_upper_bytes": 15183380480,
+    "root_tmpfs_bytes": 16777216,
+    "supervisor_AS_bytes": 134217728,
+    "supervisor_hard_deadline_seconds": 3580,
+    "task_data_hard_upper_bytes": 9144631296,
+    "wall_watchdog_seconds": 3540,
+    "worker_AS_bytes": 10737418240,
+    "workspace_tmpfs_bytes": 4294967296
+  },
+  "formal_registration": "Still required; pro-input-spec-draft.json and PRO_REGISTRATION_TEMPLATE.json cannot be executed as accepted formal input",
+  "known_controls": [
+    {
+      "aggregate_cpu_ns": 5249354000,
+      "id": "known_sp3_negative",
+      "imported_modules": 459,
+      "input_manifest_sha256": "bc152ed057743bb880c3e1b1dd1d0eb206e70c9591bcc73a1ea112b6f02ff47a",
+      "mapped_files": 76,
+      "outcome": "complete_negative",
+      "output_tar_sha256": "249ed79e6c6e6cbbe71e20d911891f1d10cf8b576f8b0a89560c2f5b1203133f",
+      "status": "passed_outer_inner_scientific_and_end_authentication",
+      "target_or_new_rank_computation": false,
+      "wall_ns": 5499676338
+    },
+    {
+      "aggregate_cpu_ns": 10499414000,
+      "id": "known_sp3_quantum",
+      "imported_modules": 460,
+      "input_manifest_sha256": "0a1ccfacbbc4fd319806ee02f3daa6c2165c83b1d1afc1acd7c6bf4fa8a853a6",
+      "mapped_files": 76,
+      "outcome": "known_sp3_quantum_control",
+      "output_tar_sha256": "aaad6d89d3a1640c6ec24838327a3879efad23926decd005948ef5247da1f520",
+      "status": "passed_outer_inner_scientific_and_end_authentication",
+      "target_or_new_rank_computation": false,
+      "wall_ns": 10501920304
+    }
+  ],
+  "memory_definition": "two-process simultaneous RSS plus both private tmpfs; not exact cgroup/physical peak; external unmapped readonly-file cache and kernel slab excluded",
+  "new_rank_target_calculations": 0,
+  "prior_attempt_boundary": "Earlier unbounded Sp4 planning remains in history; no target-specific numerical output was produced or imported. All contained mathematical controls use already known Sp3 inputs.",
+  "rejected_controls": [
+    {
+      "id": "withdrawn_known_sp3_acceptance",
+      "path": "rejected/withdrawn_known_sp3_acceptance.json",
+      "status": "rejected_retracted_zero_credit"
+    },
+    {
+      "id": "withdrawn_dependency_acceptance",
+      "path": "rejected/withdrawn_dependency_acceptance.json",
+      "status": "rejected_retracted_zero_credit"
+    }
+  ],
+  "schema": "pro-runtime-reviewed-controls-v1",
+  "scientific_points_awarded": 0,
+  "status": "known_controls_passed_fresh_target_not_started",
+  "synthetic_controls": 10,
+  "validated_dependency_bytes": 250434243,
+  "validated_dependency_file_count": 2708,
+  "validated_dependency_manifest_sha256": "51642a5f92633583c64d90ce1ef60d9ab4558cc2e53b6062446dd1ea4951426d"
+}

@@ -1,0 +1,86 @@
+{
+  "aggregate_cpu_ns": 34553472000,
+  "artifacts": [
+    {
+      "bytes": 3622,
+      "path": "trials/attempt-01/EXPOSED_TOOL_LOG.json",
+      "sha256": "81c9a2a23ce5e26f5060bf1e7940e888f6ff95842bcd2166f2a1b16ba9eb26a2"
+    },
+    {
+      "bytes": 1128,
+      "path": "trials/attempt-01/LAUNCHER_BUILD.json",
+      "sha256": "9fb4faa429d2f8912b9797872323a44c08483d7264b0df7ba50dcfe868a7b7f3"
+    },
+    {
+      "bytes": 1624,
+      "path": "trials/attempt-01/RESOURCE_RECEIPT.json",
+      "sha256": "171bca4b2f07a1c703b2bbf1c1c20f088f850c5299cc5344ecee120317083ffc"
+    },
+    {
+      "bytes": 128271,
+      "path": "trials/attempt-01/RUNTIME_RESULT.json",
+      "sha256": "76e7068bfdcf3e6cb22cd457ba6be698a5089e3747fdad654aa5b0c8e9445c38"
+    },
+    {
+      "bytes": 2601,
+      "path": "trials/attempt-01/SCIENTIFIC_RESULT.json",
+      "sha256": "daffb772cabb8b37a66bf11faffb042dbb9bc8a9439c16b77fa69cd73f4dbd20"
+    },
+    {
+      "bytes": 254,
+      "path": "trials/attempt-01/STARTED.json",
+      "sha256": "3872e6e88c081a24509a5524c8499f32e9d087f8c55564c7ea737fa3f1f634c3"
+    },
+    {
+      "bytes": 59490,
+      "path": "trials/attempt-01/failed_complete_output.tar.gz",
+      "sha256": "c561b10cdfcbffe09e21d19c9dd7fe23079d27e03eb0e89550efdaab4e28ad86"
+    },
+    {
+      "bytes": 275295,
+      "path": "trials/attempt-01/frozen_input.tar.gz",
+      "sha256": "bf412d9948670af21b5d96dea011eff3c33da0e6fc3e2c504863911ac0fd4da3"
+    },
+    {
+      "bytes": 12252,
+      "path": "trials/attempt-01/input-manifest.json",
+      "sha256": "3a6bc10cac7326f83018b56d6b42d124f64c01fc41c86c887a6b59a868d63799"
+    },
+    {
+      "bytes": 17156,
+      "path": "trials/attempt-01/preparation-spec.json",
+      "sha256": "b5baed93ae547897fc6c7b95f1b3910599b9c53415a65a6c99734b0e82b027ed"
+    }
+  ],
+  "completed_scientific_result": false,
+  "elapsed_ns": 34538667380,
+  "failure": "Unable to allocate 704. GiB for an array with shape (308274, 306511) and data type int64",
+  "failure_site": "full_weight_frame attempted the full dense native evaluation table before any complete target cohomology result. The operating-system address-space bound prevented the allocation.",
+  "failure_type": "MemoryError",
+  "future_attempt_rule": "Preserve this failure. Generic source improvements may be developed on prior known controls, but no target basis, dimension, rank, frame, relation, candidate, correction or answer from this attempt is an input to a fresh later trial.",
+  "input_seal_commit": "2becb0f49b3a9b3208a885d6d6019bfbce95c96c",
+  "partial_target_outputs_reusable": false,
+  "primitive_or_quantum_candidate_discovered": false,
+  "raw_archive_sha256": "eebeb1e50969cddaa6d151e9c111c6cc1da061208ca01d7b0769f679c4d0c965",
+  "registration_commit": "9f7e9ba1af2d1aff9e760878cd22449aedc1248f",
+  "resource_enforcement_violation": false,
+  "schema": "fresh-pro-attempt-result-v1",
+  "scientific_points_awarded": 0,
+  "source_commit": "b4e200f8a5182be33f95513a633fc38538c60253",
+  "status": "failed_not_accepted",
+  "task": {
+    "control_only": false,
+    "first_identity_reduction": true,
+    "group": "Sp",
+    "input_kind": "group_and_complete_charges_only",
+    "length": 11,
+    "rank": 4,
+    "weight_dot_first": [
+      1,
+      1,
+      7,
+      2,
+      2
+    ]
+  }
+}

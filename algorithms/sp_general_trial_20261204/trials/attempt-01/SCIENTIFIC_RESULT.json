@@ -1,0 +1,28 @@
+{
+  "completed_stages": [
+    {
+      "group": "Sp",
+      "length": 11,
+      "rank": 4,
+      "stage": "authenticated source-only task",
+      "wall_ns_from_driver_start": 66306420,
+      "weight": [
+        1,
+        1,
+        7,
+        2,
+        2
+      ]
+    }
+  ],
+  "decisive_check_passed": false,
+  "driver_wall_ns": 31771919683,
+  "failure": "Unable to allocate 704. GiB for an array with shape (308274, 306511) and data type int64",
+  "failure_type": "MemoryError",
+  "formal_perturbative_scope_only": true,
+  "outcome": "incomplete",
+  "physical_or_instanton_claim": false,
+  "scientific_points_awarded": 0,
+  "scientific_status": "unknown",
+  "traceback": "Traceback (most recent call last):\n  File \"/engine/algorithms/sp_general_trial_20261204/discovery_driver.py\", line 122, in run\n    packet = construct(rank, weight, length, workdir / 'primitive', reviewed_family_provider,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/engine/algorithms/sp_general_trial_20261204/primitive.py\", line 172, in construct\n    target = cache.compute(weight, length)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/engine/algorithms/sp_general_trial_20261204/primitive.py\", line 134, in compute\n    result = run_complete(self.rank, tuple(weight), length, directory,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/engine/algorithms/sp_general_trial_20261204/classical.py\", line 146, in run_complete\n    result = build_complex(rank, weight, length, workdir, space_factory=space_factory,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/engine/algorithms/sp_general_trial_20261204/classical.py\", line 54, in build_complex\n    spaces = {degree_length: space_factory(rank, weight, degree_length, workdir, checkpoint)\n                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/engine/algorithms/sp_general_trial_20261204/native_space.py\", line 260, in __init__\n    table, self.frame = self.frame_builder(self.rows, rank, self.weight, length, workdir,\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/engine/algorithms/sp_general_trial_20261204/weight_space.py\", line 71, in full_weight_frame\n    table = np.zeros((len(rows), dimension), np.int64)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nnumpy._core._exceptions._ArrayMemoryError: Unable to allocate 704. GiB for an array with shape (308274, 306511) and data type int64\n"
+}
