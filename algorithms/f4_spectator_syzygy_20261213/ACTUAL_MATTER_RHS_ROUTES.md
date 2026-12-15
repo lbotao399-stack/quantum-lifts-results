@@ -91,7 +91,7 @@ from the pinned kernel and native colour weights, compares two
 different root reflection routines and verifies Weyl dimensions.
 Every one of the 5141 original blocks is written with the same-column
 and spectator-replacement old type lists for each of the five
-columns. The Python replay must authenticate the original kernel
+columns. The native replay in run [49605268720](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/49605268720) must authenticate the original kernel
 hash (62e6a5a5cfbb1043eb9cd74be5dd54f3317fbe3657e2c7a07401012502754e72)
 and recover the counts above; the local decode checked XZ CRC, not
 SHA-256. The portable native replay is separately recorded.
@@ -101,7 +101,7 @@ SHA-256. The portable native replay is separately recorded.
 Use these exact term lists in the complete highest-coordinate
 contraction of the actual matter pullback. In particular the 616
 first-column values need no expensive old-word transport, but
-remain as literal zero RHS entries in the coupled equation. The
+remain as literal zero RHS entries in the coupled equation. The 85646-coordinate accounting is on the 97 ghost-active types of the terminal presentation. Any matter RHS outside that presentation must still be proved zero by the actual Ward identities or included as additional compatibility conditions. This route calculation does not establish that compatibility. The
 remaining old contributions need actual rational coefficient
 evaluation; the route tables do not replace that step. Combine
 with the independently accepted homogeneous matter factors and
