@@ -11,7 +11,8 @@ from pathlib import Path
 from hashlib import sha256
 import argparse,json,sys
 
-DONE={(0,0,4,2),(0,2,0,4),(0,1,3,1),(2,0,0,6),(0,2,2,0),(1,0,3,2)}
+DONE={(0,0,4,2),(0,2,0,4),(0,1,3,1),(2,0,0,6),(0,2,2,0),(1,0,3,2),
+      (1,1,1,3),(0,0,3,3),(0,0,0,8)}
 PIN='75c2103c137bc11427a3a3fa388ad89c0406bcec80d9587284e9098369eff98c'
 def records(path):
     raw=path.read_bytes()
@@ -33,7 +34,7 @@ def plan(path):
         if r['kernel_dim'] and t not in DONE:
             n=pair_count(t)
             pending.append((n*r['kernel_dim'],n,t,r['kernel_dim'],r['scalar_copies']))
-    assert len(pending)==91
+    assert len(pending)==88
     # A type is indivisible for scheduling purposes: retain every column.
     return [{'type':''.join(map(str,t)),'weight':t,'pair_count':n,'columns':k,'scalar_copies':s}
             for _,n,t,k,s in sorted(pending)]
