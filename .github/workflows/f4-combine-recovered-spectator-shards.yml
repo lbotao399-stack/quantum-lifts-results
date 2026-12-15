@@ -1,0 +1,59 @@
+name: F4 assemble completed 0112 and 1102 native spectator shards
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-combine-recovered-spectator-shards.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assemble:
+    strategy:
+      fail-fast: false
+      matrix:
+        label: ['0112','1102']
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Authenticate each original ZIP and exact worker receipt
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LABEL: ${{ matrix.label }}
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          manifest="$p/assembled-shard-pins-$LABEL.json"
+          mkdir "$RUNNER_TEMP/shards"
+          for i in 0 1 2 3; do
+            id=$(jq -r ".recs[$i].artifact_id" "$manifest")
+            sha=$(jq -r ".recs[$i].artifact_sha256" "$manifest")
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/shard.zip"
+            echo "$sha  $RUNNER_TEMP/shard.zip" | sha256sum -c -
+            dest="$RUNNER_TEMP/shards/spectator-$LABEL-$i"
+            mkdir "$dest"
+            unzip -q "$RUNNER_TEMP/shard.zip" -d "$dest"
+            diff -u <(jq -S ".recs[$i].receipt" "$manifest") <(jq -S . "$dest/receipt.json")
+            rm "$RUNNER_TEMP/shard.zip"
+          done
+      - name: Reconstruct complete output packet with corrected combiner
+        env:
+          LABEL: ${{ matrix.label }}
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          git fetch --depth=1 origin c0605202ab73fad0efe965ed48d8a1679d5f56de
+          git show "FETCH_HEAD:$p/spectator_shard_recovery.py" > "$RUNNER_TEMP/original-worker.py"
+          python3 -B "$p/combine_spectator_shards.py" --label "$LABEL" --input "$RUNNER_TEMP/shards" --output "$RUNNER_TEMP/assembled" --worker "$RUNNER_TEMP/original-worker.py"
+          python3 - "$p/assembled-shard-pins-$LABEL.json" "$RUNNER_TEMP/assembled/receipt.json" <<'PY'
+          import sys,json
+          p,r=map(lambda f:json.load(open(f)),sys.argv[1:])
+          assert r["passed"] and r["output"]==list(map(int,p["output"]))
+          for k in ("original_equations","independent_literal_equations","reconstruction_checks"):
+              assert r[k]==p["sums"][k]
+          print("Independent pinned receipt totals agree.")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-spectator-${{ matrix.label }}
+          path: ${{ runner.temp }}/assembled
