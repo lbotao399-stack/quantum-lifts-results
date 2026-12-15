@@ -48,7 +48,7 @@ def main():
     result=dict(passed=True,output=mu,factor_rows=recs[0]["full_factor_rows"],spectator_records=records,
                 equations_sha256=digest(dest),**counts)
     path=a.output/(a.label+".receipt.json");path.write_text(json.dumps(result,indent=2)+"\n")
-    audited=audit_packet(path,result)
+    audited=audit_packet(path,dict(output=mu,equations_sha256=result['equations_sha256'],**counts))
     assert audited["equations_sha256"]==result["equations_sha256"]
     summary=dict(passed=True,output=mu,matrix_sha256=recs[0]["matrix_sha256"],
                  full_review_sha256=recs[0]["full_review_sha256"],source_sha256=digest(a.worker),
