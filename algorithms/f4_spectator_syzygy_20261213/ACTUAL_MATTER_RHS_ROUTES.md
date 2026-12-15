@@ -91,10 +91,10 @@ from the pinned kernel and native colour weights, compares two
 different root reflection routines and verifies Weyl dimensions.
 Every one of the 5141 original blocks is written with the same-column
 and spectator-replacement old type lists for each of the five
-columns. The native replay in run [49605268720](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/49605268720) must authenticate the original kernel
+columns. The native replay in run [49605268720](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/49605268720) successfully authenticated the original kernel
 hash (62e6a5a5cfbb1043eb9cd74be5dd54f3317fbe3657e2c7a07401012502754e72)
-and recover the counts above; the local decode checked XZ CRC, not
-SHA-256. The portable native replay is separately recorded.
+and recovered the counts above; the local decode checked XZ CRC, not
+SHA-256. The portable native replay passed completely. Its permanent [acceptance receipt](actual-matter-rhs-routes-accepted.json) pins the complete [route table artifact](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/49605268720/artifacts/16909414276).
 
 ## Next calculation
 
