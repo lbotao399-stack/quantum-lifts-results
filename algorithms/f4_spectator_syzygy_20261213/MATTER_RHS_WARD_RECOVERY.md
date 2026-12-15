@@ -118,11 +118,17 @@ direct archives. Only if this passes does it execute the five
 interrupted types, with independent complete original-row residual
 and fresh-prime rank verification. The separately recorded
 nonbenchmark profile is four concurrent workers, 90 minutes per
-worker, 12 GiB address-space cap, 2 GiB file cap. The plan passed.
-The native archive comparison and production recovery are not yet
-accepted at this checkpoint. The workflow head predates the newly
-committed independent character count assertion, so the logged counts
-must also be checked against that receipt before acceptance.
+worker, 12 GiB address-space cap, 2 GiB file cap. The plan and native archive control both passed. All 10816 native
+fan covariance identities, 4100 Ward rows and 32345 independently
+archived original RHS coefficient comparisons passed. All three
+native standard source, predecessor and highest multiplicity counts
+agree with the independent character receipt; the 33 directly
+specified source values per column reproduce all 6469 original rows.
+See [accepted control](matter-ward-archive-accepted.json) and the
+[authenticated artifact](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/49675334835/artifacts/16941314403).
+The five production recovery jobs are running or queued, not yet
+accepted. The comparison uses previously directly evaluated values
+on the 33 generator words, rather than re-evaluating the old transport.
 
 If the partial 1202 or 1121 artifacts contain an assembled RHS, use
 them for a second full original-row comparison, not as independent
