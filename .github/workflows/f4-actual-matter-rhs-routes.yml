@@ -1,0 +1,22 @@
+name: Actual F4 matter RHS exact route replay
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-actual-matter-rhs-routes.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Independently authenticate and reconstruct every actual RHS route
+        run: |
+          set -euo pipefail
+          python3 -B algorithms/f4_spectator_syzygy_20261213/matter_rhs_routes.py --output "$RUNNER_TEMP/matter-rhs-routes.json"
+          sha256sum "$RUNNER_TEMP/matter-rhs-routes.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exact-actual-matter-rhs-routes
+          path: ${{ runner.temp }}/matter-rhs-routes.json
