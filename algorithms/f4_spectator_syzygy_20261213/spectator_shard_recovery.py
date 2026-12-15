@@ -97,7 +97,7 @@ def main():
     assert args.label in registry
     # The second attempt has at least as many complete log entries for
     # each still-missing label. Its archive is the pinned input.
-    records=registry[args.label][1]["records"]
+    records=registry[args.label][-1]["records"]
     prior=recovered(args.partial,records,args.label,args.shard)
     args.work.mkdir(parents=True,exist_ok=False)
     args.output.mkdir(parents=True,exist_ok=False)
