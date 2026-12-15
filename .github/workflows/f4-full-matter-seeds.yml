@@ -1,0 +1,48 @@
+name: Complete F4 native matter seed coefficients
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-full-matter-seeds.yml']
+permissions:
+  contents: read
+jobs:
+  complete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construct all native matter restriction factors and verify independently
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          p="$root/algorithms/f4_spectator_syzygy_20261213"
+          d="$RUNNER_TEMP/full-matter"
+          mkdir -p "$d"
+          python3 -m pip install python-flint
+          python3 - "$p/full-scalar-character-control.json" > "$d/plan.txt" <<'PY'
+          import json,sys
+          x=sorted(json.load(open(sys.argv[1]))['inputs'],key=lambda z:z['weight'])
+          assert len(x)==190
+          print(len(x))
+          for z in x: print(*z['weight'],z['raw'],z['final'],z['ghost'])
+          PY
+          cd "$d"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          taskset -c "$core" python3 -B "$root/algorithms/f4_seventh_extension_20261212/prepare.py"
+          taskset -c "$core" g++ -std=c++17 -O3 "$p/full_matter_seeds.cpp" -lgmpxx -lgmp -o matter
+          taskset -c "$core" ./matter plan.txt 2> >(tee production.log >&2) | gzip -1 > matter-seeds.txt.gz
+          taskset -c "$core" python3 -B "$p/full_matter_seeds_review.py" --packet matter-seeds.txt.gz --output receipt.json
+          sha256sum matter-seeds.txt.gz receipt.json plan.txt > pins.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-matter-seed-packet
+          path: |
+            ${{ runner.temp }}/full-matter/matter-seeds.txt.gz
+            ${{ runner.temp }}/full-matter/receipt.json
+            ${{ runner.temp }}/full-matter/plan.txt
+            ${{ runner.temp }}/full-matter/pins.txt
+            ${{ runner.temp }}/full-matter/production.log
