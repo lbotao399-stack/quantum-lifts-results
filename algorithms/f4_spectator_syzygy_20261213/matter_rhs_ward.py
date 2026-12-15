@@ -47,6 +47,13 @@ def presentation(m,t,matter):
     free=[i for i in range(len(basis)) if i not in piv]
     # Original ordered source rows, including all nonstandard determinants.
     expansions=[{ix[k]:v for k,v in straighten_row(m,q).items()} for q in matter]
+    # Independent full character count of this literal weight and all Ward
+    # predecessor weights; also certify completeness of the row relations.
+    char=json.loads(Path(__file__).with_name('matter-ward-character-control.json').read_text())
+    rec=next(r for r in char['records'] if tuple(r['weight'])==tuple(-x for x in t))
+    assert len(basis)==rec['standard'] and len(matter)==rec['ordered']
+    assert sorted(counts)==sorted(rec['ward_predecessors'])
+    assert len(free)==rec['free'],(t,len(free),rec['free'])
     return basis,rows,piv,free,expansions,counts
 
 def reconstruct(basis,rows,piv,free,expansions,values):
