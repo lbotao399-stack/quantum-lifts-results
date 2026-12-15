@@ -6,11 +6,10 @@ matching successful solve log entries are recoverable.
 import argparse, gzip, json
 from collections import defaultdict
 from pathlib import Path
-from fractions import Fraction
 import full_raw_row_equations as old
 import padic_raw_row_equations as solver
 
-def recovered(path, logs, label):
+def recovered(path, logs, label, shard):
     allowed={v["spectator"]:v for v in logs}
     assert len(allowed)==len(logs)
     result={}
@@ -30,7 +29,7 @@ def recovered(path, logs, label):
                 assert len(d)==a["det_length"] and d[-32:]==a["det_tail"] and d!="0"
                 assert v["reconstruction_checks"]==a["rows"]*a["columns"]
                 assert i not in result
-                result[i]=v
+                if i%4==shard: result[i]=v
     except (EOFError, gzip.BadGzipFile):
         # The exact artifact ZIP hash is checked before extraction. Only
         # finished JSON lines also present in the successful solve log survive.
@@ -99,7 +98,7 @@ def main():
     # The second attempt has at least as many complete log entries for
     # each still-missing label. Its archive is the pinned input.
     records=registry[args.label][1]["records"]
-    prior=recovered(args.partial,records,args.label)
+    prior=recovered(args.partial,records,args.label,args.shard)
     args.work.mkdir(parents=True,exist_ok=False)
     args.output.mkdir(parents=True,exist_ok=False)
     counts=old.stage(args,inputs,routes,types,[mu])
