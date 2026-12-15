@@ -11,6 +11,7 @@ from collections import defaultdict
 from functools import cache
 from itertools import permutations
 from flint import nmod_mat
+import matter_rhs_ward
 
 # Every type here has precisely one certified ghost column. Do not run
 # this driver on any multi-column type without generalizing the system.
@@ -124,7 +125,7 @@ def main():
         assert len(set(pp))==len(pp)
         counts.append([raw_triple_count(source),len(pp)])
         for q in pp:append(ward(q,e),[0]*5,['ward',e,q])
-    ward_rank=len(eliminate(rows));assert ward_rank==N-expected_scalar
+    ward_piv=eliminate(rows);ward_rank=len(ward_piv);assert ward_rank==N-expected_scalar
     matter=sorted(all_matter(target))
     assert len(matter)==len(set(matter))==expected_matter
     S=split_rows();assert S==independent_split()
@@ -151,35 +152,25 @@ def main():
     run(sys.executable,OLD/'prepare.py')
     run('g++','-O3','-std=c++17','-I',OLD,HERE/'matter_old_evaluator.cpp',
         '-lgmpxx','-lgmp','-o','eval-old')
-    # Expand the exact certified highest ghost vector in every literal row,
-    # accumulating all old words before evaluation. No type is omitted.
-    rr=[]; queries=[]
-    for i,j,x,y in matter:
-        z={}
-        for (u,v),f in tensor.items():
-            for key,t in row(i,j,x,y,u,v).items():add(z,key,f*t)
-            queries.append((i,j,mask(x),mask(y),mask(u),mask(v)))
-        rr.append(z)
-    keys=sorted(set().union(*(set(z) for z in rr)))
-    receipt.update({'distinct_old_words':len(keys),'old_word_terms':sum(map(len,rr)),
-                    'literal_forward_queries':len(queries),'status':'actual_rhs_pending'})
-    save();print('TYPE_RHS_PLAN',len(keys),len(queries),flush=True)
+    # Evaluate the known actual covector on literal Ward row generators,
+    # reconstruct every original RHS and replay the complete Ward rows.
     def evaluate(mode,keys):
+        if not keys:return []
         raw=run('./eval-old',mode,input=''.join(' '.join(map(str,k))+'\n' for k in keys),
                 text=True,capture_output=True,timeout=2100).stdout
         vals=[tuple(map(Fraction,s.split())) for s in raw.splitlines()]
         assert len(vals)==len(keys) and all(len(v)==5 for v in vals)
         return vals
-    oldvals=dict(zip(keys,evaluate('--old',keys)))
-    rhs=[sum_row(z,oldvals) for z in rr]
+    rhs,oldvals,ward_rhs=matter_rhs_ward.compute(sys.modules[__name__],target,matter,tensor,evaluate)
+    receipt.update({'ward_rhs':ward_rhs,'distinct_old_words':len(oldvals),
+                    'old_word_terms':ward_rhs['old_word_terms'],
+                    'literal_forward_queries':ward_rhs['literal_forward_queries'],
+                    'status':'actual_rhs_assembled'})
     receipt['actual_rhs']=[[str(v) for v in z] for z in rhs]
-    receipt['old_word_values']=[[list(k),list(map(str,oldvals[k]))] for k in keys]
-    receipt['status']='actual_rhs_assembled';save()
-    forward=evaluate('--matter',queries);fs=list(tensor.values());m=len(fs)
-    for i,z in enumerate(rhs):
-        assert z==tuple(sum(fs[k]*forward[i*m+k][j] for k in range(m)) for j in range(5))
+    receipt['old_word_values']=[[list(k),list(map(str,oldvals[k]))] for k in sorted(oldvals)]
+    save()
     for z,r,q in zip(raw_rows,rhs,matter):append(z,[4*v for v in r],['matter',q])
-    piv=eliminate(rows);free=[i for i in range(N+5) if i not in piv]
+    piv=eliminate([*ward_piv.values(),*rows[sum(x[1] for x in counts):]]);free=[i for i in range(N+5) if i not in piv]
     witnesses=[]
     for f in free:
         v={f:Fraction(1)}
