@@ -18,6 +18,9 @@ import time
 
 from first_image_inventory import (compact_digest, reconstruct_inventory,
                                    require, word_from_json)
+from first_image_provenance import (authenticate as authenticate_provenance,
+                                    check_prefix_arithmetic,
+                                    reauthenticate as reauthenticate_provenance)
 
 
 HERE = Path(__file__).resolve().parent
@@ -87,10 +90,14 @@ def residual(first, second):
 
 def verify(image_path, joint_path, flavour_path, relations_path):
     began, cpu = time.monotonic_ns(), time.process_time_ns()
-    image = read(image_path)
+    reviewer_snapshot = {name: digest(HERE / name) for name in (
+        'verify_first_image.py', 'first_image_inventory.py', 'first_image_provenance.py')}
+    image_bytes = image_path.read_bytes()
+    image = json.loads(gzip.decompress(image_bytes) if image_path.suffix == '.gz' else image_bytes)
     require(image['status'] == 'complete_native_first_image',
             'Wait for complete_native_first_image before running this verifier')
-    image_hash = digest(image_path)
+    image_hash = sha256(image_bytes).hexdigest()
+    del image_bytes
     joint, flavour, relations = map(read, (joint_path, flavour_path, relations_path))
     joint_review_path = HERE / 'joint-frame-review.json'
     relation_review_path = HERE / 'relation-image-review.json'
@@ -156,6 +163,7 @@ def verify(image_path, joint_path, flavour_path, relations_path):
     require(image['source_permutation_characters'] == {
         'scalar_determinant_degree': 5, 'dotted_determinant_degree': 5},
         'The orbit reuse has the wrong source determinant characters')
+    provenance, saved_prefixes, provenance_files = authenticate_provenance(ROOT, image)
 
     def progress(stage, **values):
         pause = Path('/tmp/quantum-lifts-higher.pause')
@@ -175,6 +183,9 @@ def verify(image_path, joint_path, flavour_path, relations_path):
         require(coverage[key] == image[key], 'The independent complete inventory differs: ' + key)
     require(image['completed_quantum_action_orbits'] == coverage['quantum_action_orbit_count'],
             'The native quantum-action orbit pass was not completed')
+    provenance['independent_saved_prefix_arithmetic'] = check_prefix_arithmetic(
+        image, groups, saved_prefixes)
+    del saved_prefixes
     values = {index: Fraction(0) for index in coordinates}
     last_parent, nonzero_sources = None, 0
     weight_entries = 0
@@ -238,14 +249,20 @@ def verify(image_path, joint_path, flavour_path, relations_path):
     require(digest(image_path) == image_hash, 'The completed source packet changed during its review')
     for name, expected in after.items():
         require(digest(ROOT / name) == expected, 'A recorded producer source changed during review: ' + name)
-    return dict(schema='independent-complete-first-image-arithmetic-coverage-v1',
+    reauthenticate_provenance(ROOT, provenance_files)
+    require(reviewer_snapshot == {name: digest(HERE / name) for name in reviewer_snapshot},
+            'An independent reviewer source changed during execution')
+    return dict(schema='independent-complete-first-image-arithmetic-coverage-v2',
         passed=True, reviewer='chaos_calibration',
         reviewer_sha256=digest(Path(__file__).resolve()),
         inventory_reviewer_sha256=digest(HERE / 'first_image_inventory.py'),
+        provenance_reviewer_sha256=digest(HERE / 'first_image_provenance.py'),
+        reviewer_snapshot=reviewer_snapshot,
         first_image_packet_sha256=image_hash,
         joint_frame_sha256=JOINT_HASH, joint_frame_review_sha256=JOINT_REVIEW_HASH,
         relation_packet_sha256=digest(relations_path), relation_review_sha256=RELATION_REVIEW_HASH,
         covariance_proof_sha256=COVARIANCE_HASH, source_snapshot=after,
+        continuation_provenance=provenance,
         source_parameters={'N': 19, 'p': 10, 'r': 5},
         complete_joint_coordinates=152, complete_scalar_coordinates=211,
         complete_ordered_coordinates=59169, independently_rebuilt_coverage=coverage,
@@ -279,7 +296,7 @@ def verify(image_path, joint_path, flavour_path, relations_path):
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--image', type=Path, default=DATA / 'so19-complete-first-image.json.gz')
+    parser.add_argument('--image', type=Path, default=DATA / 'so19-complete-first-image-continuation-1.json.gz')
     parser.add_argument('--joint', type=Path, default=DATA / 'so19-joint-frame.json.gz')
     parser.add_argument('--flavour', type=Path, default=DATA / 'so19-flavour-frame-efficient.json.gz')
     parser.add_argument('--relations', type=Path, default=DATA / 'so19-complete-relation-image.json.gz')
