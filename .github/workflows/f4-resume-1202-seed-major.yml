@@ -1,0 +1,41 @@
+name: F4 corrected seed-major 1202 affine membership
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-resume-1202-seed-major.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - name: Authenticate and reuse complete existing artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/f4-resume
+          cd /tmp/f4-resume
+          for i in 16961971322 16887151104 16899282643; do
+            gh api --hostname github.com repos/${GITHUB_REPOSITORY}/actions/artifacts/$i/zip > github-actions-artifact-$i.zip
+          done
+          sha256sum -c <<'EOF'
+          2e3ab22f84fd11ed74d36dea1cb37a88336900d331d9434c61b9906cd82119fe  github-actions-artifact-16961971322.zip
+          b7ef659710d3d8923e0603571903428103c8499346c97eca4e3a1699dc417519  github-actions-artifact-16887151104.zip
+          a20ef22d1b331c3039f252325c21270bdf98d53062713a5f2e94b5ca6cf33513  github-actions-artifact-16899282643.zip
+          EOF
+      - name: Run exact calculation with complete archived inputs
+        run: |
+          python -m pip install sympy python-flint
+          cd algorithms/f4_spectator_syzygy_20261213
+          python resume_1202_seed_major.py /tmp/f4-resume | tee /tmp/f4-resume/homogeneous.json
+          python -u resume_1202_affine_complete.py /tmp/f4-resume/github-actions-artifact-16961971322.zip /tmp/f4-resume/affine.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: f4-resume-1202-seed-major-receipt
+          path: |
+            /tmp/f4-resume/*.json
+            /tmp/f4-resume/*.json.gz
