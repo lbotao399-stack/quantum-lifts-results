@@ -21,6 +21,8 @@ int main(int argc,char** argv) {
     string extra;assert(input&&!(input>>extra));
     ofstream out(argv[2]);assert(out);
     out<<"BRIDGE1202 29\n";
+    out<<"PLAN "<<plans.size()<<" "<<width<<" "<<k<<"\n";
+    for(int i=0;i<int(plans.size());++i){auto& p=plans[i];out<<i<<" "<<str(p.type.wt)<<" "<<p.type.copies<<" "<<p.couplings<<" "<<p.offset<<" "<<p.width<<"\n";}
     for(int b=0;b<5;b++){
         out<<"L "<<b<<" "<<q3[b].lo.size();
         for(auto& [m,v]:q3[b].lo)out<<" "<<m<<" "<<v;
