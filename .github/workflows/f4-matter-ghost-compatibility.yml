@@ -26,6 +26,9 @@ jobs:
           assert a['certificate_verified']
           assert a['ghost_bracket_image_matter_dimension']==2236342
           assert a['exterior_order_checks']==1698
+          assert a['native_spin_singlet_matter_invariants']==1395888
+          assert a['native_raw_matter_invariants']==6938988
+          assert a['native_complete_ghost_paired_matter_coordinates'] is not None
           print({k:v for k,v in a.items() if k!='rows'})
           PY
       - uses: actions/upload-artifact@v4
