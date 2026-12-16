@@ -87,8 +87,10 @@ mandatory.
 
 ## Exact dimension accounting and independent controls
 
-The full matter scalar/marked colour module is the complete
+The complete spanning matter scalar/marked colour presentation is the
 two-determinant standard module times the ordered adjoint pair.
+The presentation is not a free basis of the native seven-scalar module;
+inter-mark flavour relations are accounted for separately below.
 Its colour character and all 160 highest multiplicities were
 already independently certified in matter-ward-character-control.json.
 For the eight first ghosts at dotted counts (4,4), the colour
@@ -107,7 +109,7 @@ alternant checks both ghost multiplicities at every one of the
 integer arithmetic. The following counts were obtained in a
 local JavaScript calculation:
 
-| Complete gauge-invariant matter domain | Dimension |
+| Complete gauge-invariant marked presentation | Dimension |
 |---|---:|
 | Dotted weight zero before spin equations | 11554367 |
 | Dotted singlets before pure/mixed ghost equations | 2321988 |
@@ -121,9 +123,36 @@ ghost types respectively. The old 85646 value is the accepted
 complete active matter pairing from ACTUAL_MATTER_RHS_ROUTES.md;
 the portable audit also checks it directly against every multiplicity
 in the SHA-256-authenticated complete rational ghost certificate.
-The image dimension follows by annihilator duality and exact
-semisimplicity; the rows are not asserted to be independent
-individual native bracket columns. No new lift rank is claimed.
+The presentation image dimension follows by annihilator duality and
+exact semisimplicity. These are presentation dimensions, not native
+cochain dimensions or independent individual native bracket columns.
+
+### Native flavour relations
+
+The seven first scalars in the matter source have colour Schur shape
+(3,2,2): the flavour representation dual to the matter second jet
+is the fundamental times a determinant power. The marked spanning
+presentation has an additional (2,2,2,1) summand by Pieri, before
+multiplying both by the adjoint matter colour. The latter is the
+complete inter-mark flavour relation module, with character
+
+    e1 (e3 e4 - e2 e5).
+
+The actual matter colour character is therefore
+
+    e1 [e1 (e3^2 - e2 e4) - e3 e4 + e2 e5].
+
+This identity uses no map that selects a subspace of cochains. The
+independent local character calculation gives exact native colour
+dimension 218061389520, with 159 highest types. Its raw dotted
+weight-zero gauge singlet dimension is 6938988; the actual dotted
+singlet dimension is 1395888. Thus 926100 of the 2321988 presentation
+singlets are inter-mark relations, not additional native equations.
+The portable audit also computes the native ghost-paired dimension
+and the corresponding bracket-image dimension using the complete
+authenticated ghost multiplicities. The proofs above hold for all
+literal spanning words and hence respect the full native quotient.
+No new lift rank is claimed.
 
 The separate exterior multiplication control checks associativity
 and the exchange sign on all three dotted bracket cases, using
@@ -139,8 +168,9 @@ Reproduce from repository root:
     python3 -B algorithms/f4_to80_20261213/bundle.py --restore --output /tmp/f4-ghost-compatibility
     node algorithms/f4_spectator_syzygy_20261213/matter_ghost_compatibility.js /tmp/f4-ghost-compatibility/exact-kernels.json
 
-The local executed character computation used the inherited matter
-character and previously accepted paired total; the direct exact
+The local executed character computation independently reproduced
+the marked and native matter characters and the ghost character;
+the post-ghost paired presentation total is inherited; the direct exact
 ghost-certificate cross-check is registered separately for CI.
 The local sign control was executed independently of the
 character calculation. Neither is an independent recalculation
