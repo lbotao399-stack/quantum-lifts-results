@@ -1,4 +1,4 @@
-name: F4 1202 complete native-coordinate bridge v2
+name: F4 1202 complete native-coordinate bridge v3
 on:
   push:
     branches: [research/f4-spectator-syzygy-20261213]
@@ -43,7 +43,9 @@ jobs:
           ulimit -f 4194304
           core=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
           taskset -c "$core" python "$root/algorithms/f4_seventh_extension_20261212/prepare.py"
-          taskset -c "$core" g++ -O3 -std=c++17 "$p/bridge_1202.cpp" -lgmpxx -lgmp -o bridge
+          sed 's/^int main(int argc,char\*\* argv) {/int inherited_ten_type_main(int argc,char** argv) {/' "$root/algorithms/f4_matter_extension_20261213/ten_type_scalar.cpp" > "$d/bridge_1202_inherited.inc"
+          grep -q '^int inherited_ten_type_main(' "$d/bridge_1202_inherited.inc"
+          taskset -c "$core" g++ -O3 -std=c++20 -I"$d" -I"$root/algorithms/f4_matter_extension_20261213" "$p/bridge_1202.cpp" -lgmpxx -lgmp -o bridge
           taskset -c "$core" ./bridge kernel.txt bridge.txt 2>&1 | tee bridge.log
           taskset -c "$core" python -u "$p/bridge_1202_review.py" "$d"
       - uses: actions/upload-artifact@v4
