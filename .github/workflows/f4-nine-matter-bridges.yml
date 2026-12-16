@@ -1,0 +1,121 @@
+name: F4 nine complete paired-coordinate matter bridges
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-nine-matter-bridges.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - label: '0204'
+            ns: 7
+            kernel: 16886151184
+            kernel_hash: '03bda929a6015b0a3cfb52a90a86acbfcd0f6b1c85b0928f614a3d397ae3e2a0'
+            matter: 16924170292
+            matter_hash: '0296df04b3215cd505377fcfe7dcf44dbca93d36aef7efcf00b6bf6615127ad0'
+          - label: '0131'
+            ns: 8
+            kernel: 16887325800
+            kernel_hash: 'dffa242390a094cf9b16cdaef0e2ef658d436b1cb6f6b1c4b669fb7addf77cfb'
+            matter: 16922966977
+            matter_hash: '1921ae1d99cf9df5db79570464ad6c54d1e2d5a27636eaf738baefc353e85240'
+          - label: '0220'
+            ns: 15
+            kernel: 16887115877
+            kernel_hash: 'a527b514c794e8f47b8d718d12167c4a72de4003bdd685a51726561278b852b7'
+            matter: 16923657690
+            matter_hash: '87654413b7d7784812c87b63cff3e3864a88d24ef3db999b0b33bed8ef29a9ad'
+          - label: '1032'
+            ns: 14
+            kernel: 16886121182
+            kernel_hash: '5bf8b863ba39b56d63d0a9a9e7691259541517375bd53ebdedb4b934b3b0bdf0'
+            matter: 16923326642
+            matter_hash: 'f401f2e5754c1997481f63eeb0083ba22c5d81b0874940da9ee56e2d9d6bae61'
+          - label: '1113'
+            ns: 23
+            kernel: 16886635815
+            kernel_hash: '41ce9766c4f9eb552554d19d683c6e3577837c04866a4b38dd8c1097d1469339'
+            matter: 16937710671
+            matter_hash: '4439295d3044f65e8052c00231f066b7909259ea92ed88c887eeb73199eec58f'
+          - label: '0033'
+            ns: 11
+            kernel: 16886620609
+            kernel_hash: '9e7404725e52703407139313bc586586dac26af0c4c34dfe3ecaed0a1d49aebc'
+            matter: 16935876385
+            matter_hash: '04fe08dbb38859e6ed7a7e6d11826af51088a543c8dd2c4458f7125f7a3df92f'
+          - label: '1121'
+            ns: 32
+            kernel: 16887331349
+            kernel_hash: '29882b07eba97ca03737f4a28d859e9a23fe20a4241c4bdff3e7dece47fe32a6'
+            matter: 16959596618
+            matter_hash: 'ed995e1029b0272b6afd8cd77d05a9f4cb950810db637e60cc31df08790acf18'
+          - label: '0114'
+            ns: 17
+            kernel: 16884634746
+            kernel_hash: '85ce0d0053ce544cfd5db6d28c60713f9b6934edc3f41992989ec4e4e974f6db'
+            matter: 16958817871
+            matter_hash: 'c4738fd4d5b8bbf6c406647c0e61d36e15ae37ba401904197b3361a5a27f48fd'
+          - label: '0041'
+            ns: 11
+            kernel: 16885054854
+            kernel_hash: 'e086ab3cce98857aae979dc27b56f7adf4e6755fa302b2f1c32743d1fcdc113f'
+            matter: 16952953146
+            matter_hash: '3871fce14c33055850a4a9e8850da3ecf443bf33baff3d9c6a6be702456f2b83'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Authenticate native archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LABEL: ${{ matrix.label }}
+          KERNEL: ${{ matrix.kernel }}
+          MATTER: ${{ matrix.matter }}
+          KERNEL_HASH: ${{ matrix.kernel_hash }}
+          MATTER_HASH: ${{ matrix.matter_hash }}
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/bridge"
+          mkdir -p "$d"
+          cd "$d"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$KERNEL/zip" > scalar.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$MATTER/zip" > matter.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16899282643/zip" > factor.zip
+          printf '%s  scalar.zip\n%s  matter.zip\n%s  factor.zip\n' "$KERNEL_HASH" "$MATTER_HASH" a20ef22d1b331c3039f252325c21270bdf98d53062713a5f2e94b5ca6cf33513 | sha256sum -c -
+          unzip -p scalar.zip "$LABEL/kernel.txt" > kernel.txt
+          unzip -p scalar.zip "$LABEL/plans.txt" > plans.txt
+          unzip -l scalar.zip
+          unzip -l matter.zip
+      - name: Complete native paired bridge
+        env:
+          LABEL: ${{ matrix.label }}
+          NS: ${{ matrix.ns }}
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          p="$root/algorithms/f4_spectator_syzygy_20261213"
+          d="$RUNNER_TEMP/bridge"
+          python -m pip install sympy python-flint
+          cd "$d"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          taskset -c "$core" python "$root/algorithms/f4_seventh_extension_20261212/prepare.py"
+          sed 's/^int main(int argc,char\*\* argv) {/int inherited_ten_type_main(int argc,char** argv) {/' "$root/algorithms/f4_matter_extension_20261213/ten_type_scalar.cpp" > "$d/bridge_1202_inherited.inc"
+          taskset -c "$core" g++ -O3 -std=c++20 -I"$d" -I"$root/algorithms/f4_matter_extension_20261213" "$p/bridge_all_single.cpp" -lgmpxx -lgmp -o bridge
+          taskset -c "$core" ./bridge kernel.txt bridge.txt "$LABEL" "$NS" 2>&1 | tee bridge.log
+          taskset -c "$core" python -u "$p/bridge_all_single_review.py" "$d" "$LABEL" "$NS"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: paired-matter-bridge-${{ matrix.label }}
+          path: |
+            ${{ runner.temp }}/bridge/bridge.txt
+            ${{ runner.temp }}/bridge/bridge.log
+            ${{ runner.temp }}/bridge/bridge-receipt.json
