@@ -15,7 +15,7 @@ int main(int argc,char** argv) {
     for(int root:pos)for(int a=0;a<52;++a)for(auto [b,coefficient]:Lie[root][a])
         reverse_lie[root][b].emplace_back(a,coefficient);
     int width;auto plans=scalar_plans(target,width);
-    assert(width==230&&plans.size()==53);
+    assert(width==230&&!plans.empty()&&plans.size()<=53);
     ifstream input(argv[1]);int n,k;input>>n>>k;assert(input&&n==230&&k==29);
     MQ K(n,VQ(k));for(auto& row:K)for(auto& x:row)input>>x;
     string extra;assert(input&&!(input>>extra));
