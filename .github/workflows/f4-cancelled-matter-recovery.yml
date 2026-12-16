@@ -1,0 +1,101 @@
+name: F4 four canceled native matter columns recovery
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-cancelled-matter-recovery.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  rhs:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        label: ['1104','0024']
+        column: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - name: Exact factor recovery with independent full ghost Gram control
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          python3 -m py_compile algorithms/f4_spectator_syzygy_20261213/{recover_cancelled_matter,generalized_matter_affine,review_cancelled_matter}.py
+          python3 -B algorithms/f4_to80_20261213/bundle.py --restore --output "$RUNNER_TEMP/ghost"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/recover_cancelled_matter.py --label "${{ matrix.label }}" --column "${{ matrix.column }}" --packet "$RUNNER_TEMP/packet" --ghost-cert "$RUNNER_TEMP/ghost/exact-kernels.json" --work "$RUNNER_TEMP/recovery"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovered-rhs-${{ matrix.label }}-${{ matrix.column }}
+          path: |
+            ${{ runner.temp }}/recovery/type-matter-receipt.json
+            ${{ runner.temp }}/recovery/evaluator-failure.txt
+  affine:
+    needs: rhs
+    if: always()
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        label: ['1104','0024']
+        column: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: recovered-rhs-${{ matrix.label }}-${{ matrix.column }}
+          path: ${{ runner.temp }}/recovery
+      - run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          mkdir "$RUNNER_TEMP/affine"
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/generalized_matter_affine.py "$RUNNER_TEMP/recovery/type-matter-receipt.json" "$RUNNER_TEMP/affine/type-matter-receipt.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovered-affine-${{ matrix.label }}-${{ matrix.column }}
+          path: ${{ runner.temp }}/affine/type-matter-receipt.json
+          if-no-files-found: error
+  review:
+    needs: affine
+    if: always()
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        label: ['1104','0024']
+        column: [0,1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: recovered-affine-${{ matrix.label }}-${{ matrix.column }}
+          path: ${{ runner.temp }}/affine
+      - run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/review_cancelled_matter.py "$RUNNER_TEMP/affine" "$RUNNER_TEMP/review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovered-review-${{ matrix.label }}-${{ matrix.column }}
+          path: ${{ runner.temp }}/review.json
+          if-no-files-found: error
