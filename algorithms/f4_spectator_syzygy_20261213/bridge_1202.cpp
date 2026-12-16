@@ -1,9 +1,7 @@
 // Exact coordinate identification, not an operator restricting the cochain space.
 // Select an invertible set of literal metric coefficient evaluations on the
 // entire previously certified 29-column scalar transfer basis.
-#define main inherited_ten_type_main
-#include "../f4_matter_extension_20261213/ten_type_scalar.cpp"
-#undef main
+#include "bridge_1202_inherited.inc"
 
 long long height_key(W a) {
     long long h=0;for(int i=0;i<4;++i)for(int j=0;j<4;++j)h+=(long long)H[i][j]*a[i];
