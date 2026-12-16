@@ -128,7 +128,7 @@ H=mat([[paired[i,j] for j in hom] for i in range(ns)])
 P=mat([[paired[i,j] for j in old] for i in range(ns)])
 B=mat([[O[i,j] for j in old] for i in range(5)])
 assert H.rank()==len(hom)
-assert mat([[paired[i,j] for j in range(len(W))] for i in range(ns)]+serial(O)).rank()==len(W)
+assert mat([[paired[i,j] for j in range(len(W))] for i in range(ns)]+[[O[i,j] for j in range(O.ncols())] for i in range(O.nrows())]).rank()==len(W)
 # Complete original raw factor matrix, in seed-major ordering.
 ll=(root/'kernel.txt').read_text().splitlines()
 width,k=map(int,ll.pop(0).split());assert k==ns
