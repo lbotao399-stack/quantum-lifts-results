@@ -1,0 +1,93 @@
+{
+  "workflow_run": 49835258957,
+  "source_commit": "eb479cbf6e869328397f3c9d8660a7c05b379154",
+  "scope": "Complete remaining three previously solved matter-coordinate bridges, no differential or score credit",
+  "verified_jobs": [
+    {
+      "label": "2006",
+      "terminal": [
+        2,
+        0,
+        0,
+        6
+      ],
+      "scalar_coordinates": 5,
+      "native_standard_coordinates": 2380,
+      "homogeneous_dimension": 2,
+      "factor_rank": 3,
+      "factor_rows": 9,
+      "factor_homogeneous_zero_checks": 18,
+      "original_residual_checks": 36631,
+      "ghost_contravariant_norm": "10",
+      "job_id": 153553816609,
+      "artifact_id": 17017932447,
+      "artifact_digest": "sha256:2a0b42537d1d1b69665e5b0b00f1b185f95a5c814b6095acf135f18e1269a5c2",
+      "status": "complete_single_ghost_coordinate_bridge",
+      "additional_exact_row_checks": 64,
+      "bridge_literal_independent_rows": 5,
+      "score_credit": 0
+    },
+    {
+      "label": "0042",
+      "terminal": [
+        0,
+        0,
+        4,
+        2
+      ],
+      "scalar_coordinates": 4,
+      "native_standard_coordinates": 525,
+      "homogeneous_dimension": 2,
+      "factor_rank": 2,
+      "factor_rows": 8,
+      "factor_homogeneous_zero_checks": 16,
+      "original_residual_checks": 7637,
+      "ghost_contravariant_norm": "1",
+      "job_id": 153553817125,
+      "artifact_id": 17016064489,
+      "artifact_digest": "sha256:d8dedc0fbae1c95ec1bab382a6b80c86a982244c19279b3fba10de74ae0212b4",
+      "status": "complete_single_ghost_coordinate_bridge",
+      "additional_exact_row_checks": 64,
+      "bridge_literal_independent_rows": 4,
+      "score_credit": 0
+    },
+    {
+      "label": "0008",
+      "terminal": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "scalar_coordinates": 2,
+      "native_standard_coordinates": 5046,
+      "homogeneous_dimension": 1,
+      "factor_rank": 1,
+      "factor_rows": 8,
+      "factor_homogeneous_zero_checks": 8,
+      "original_residual_checks": 79218,
+      "ghost_contravariant_norm": "35",
+      "job_id": 153553817357,
+      "artifact_id": 17017014463,
+      "artifact_digest": "sha256:5404a6aa4464a02aef471b310cc46362e3f15e78c00861a3e6f0dd725285fc3a",
+      "status": "complete_single_ghost_coordinate_bridge",
+      "additional_exact_row_checks": 64,
+      "bridge_literal_independent_rows": 2,
+      "score_credit": 0
+    }
+  ],
+  "totals": {
+    "scalar_coordinates": 11,
+    "native_standard_coordinates": 7951,
+    "homogeneous_dimension": 5,
+    "factor_homogeneous_zero_checks": 42,
+    "original_residual_checks": 123486,
+    "additional_exact_row_checks": 192,
+    "bridge_literal_independent_rows": 11
+  },
+  "all_thirteen_matter_types_bridged": true,
+  "all_thirteen_scalar_homogeneous_dimension": 79,
+  "all_thirteen_paired_scalar_coordinates": 178,
+  "remaining": "All unsolved matter types, global differentiated-scalar coupling and both composed compatibility rows; both homogeneous old parameters retained.",
+  "score_credit": 0
+}
