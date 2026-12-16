@@ -12,6 +12,7 @@ from functools import cache
 from itertools import permutations
 from flint import nmod_mat
 import matter_rhs_ward
+import matter_rhs_factor
 
 # Every type here has precisely one certified ghost column. Do not run
 # this driver on any multi-column type without generalizing the system.
@@ -150,7 +151,9 @@ def main():
     Path('full.txt').write_bytes((OLD/'full.txt').read_bytes())
     for d in ('exact','qx'):copytree(packet/d,work/d)
     run(sys.executable,OLD/'prepare.py')
-    run('g++','-O3','-std=c++17','-I',OLD,HERE/'matter_old_evaluator.cpp',
+    factor=os.environ.get('F4_FACTOR_RHS')=='1'
+    evaluator='matter_factor_evaluator.cpp' if factor else 'matter_old_evaluator.cpp'
+    run('g++','-O3','-std=c++17','-I',OLD,HERE/evaluator,
         '-lgmpxx','-lgmp','-o','eval-old')
     # Evaluate the known actual covector on literal Ward row generators,
     # reconstruct every original RHS and replay the complete Ward rows.
@@ -161,7 +164,7 @@ def main():
         vals=[tuple(map(Fraction,s.split())) for s in raw.splitlines()]
         assert len(vals)==len(keys) and all(len(v)==5 for v in vals)
         return vals
-    rhs,oldvals,ward_rhs=matter_rhs_ward.compute(sys.modules[__name__],target,matter,tensor,evaluate)
+    rhs,oldvals,ward_rhs=(matter_rhs_factor if factor else matter_rhs_ward).compute(sys.modules[__name__],target,matter,tensor,evaluate)
     receipt.update({'ward_rhs':ward_rhs,'distinct_old_words':len(oldvals),
                     'old_word_terms':ward_rhs['old_word_terms'],
                     'literal_forward_queries':ward_rhs['literal_forward_queries'],
