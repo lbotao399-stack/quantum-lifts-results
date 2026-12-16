@@ -175,7 +175,7 @@ def serial_mat(a):
     return [[str(a[i,j]) for j in range(a.ncols())] for i in range(a.nrows())]
 result={'status':'complete_1202_scalar_coordinate_bridge',
  'scope':'one complete matter type; global differentiated-scalar and composed compatibility equations remain open',
- 'bridge_literal_independent_rows':len(A.rows()),'additional_exact_row_checks':len(extra),
+ 'bridge_literal_independent_rows':A.nrows(),'additional_exact_row_checks':len(extra),
  'ghost_contravariant_norm':str(norm),
  'coordinate_basis_change':serial_mat(T),
  'all_14_native_paired_witnesses':serial_mat(paired),
