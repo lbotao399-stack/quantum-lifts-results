@@ -1,7 +1,7 @@
 // Exact full highest-tensor reconstruction from each complete A4 seed.
 // No cochain is projected or selected. The complete original pair basis
 // is counted and every nonzero native coefficient is checked in all rows.
-function transportGhost(data,cert,labels){
+function transportGhost(data,cert,labels,includeTensors=false){
  const assert=(v,s)=>{if(!v)throw Error(s)},N=52,base=N**4;
  const B=Array.from({length:N},()=>Array(N).fill(0n)),D=Array.from({length:N},()=>Array(N).fill(0)),br=Array.from({length:N},()=>Array.from({length:N},()=>[]));
  const gcd=(a,b)=>{if(a<0n)a=-a;if(b<0n)b=-b;while(b){let t=a%b;a=b;b=t;}return a;};
@@ -127,13 +127,28 @@ function transportGhost(data,cert,labels){
      }
      gram.push(tensors.map(([Y,e])=>{let z=0n;for(const [p,x] of C)z+=x*(Y.get(p)||0n);return Q(z,d*e);}));
    }
+   // A second contraction, independent of the sparse dual-row expansion:
+   // match opposite multisets of individual weights and compute the
+   // entire exterior determinant directly for each possible pair.
+   const wkey=(u,neg)=>u.map(i=>key(w[i].map(x=>neg?-x:x))).sort().join(";");
+   const groups2=tensors.map(([Z])=>{let G=new Map;for(const [p,x] of Z){let [U,V]=split(p),u=dec(U,4),v=dec(V,4),K=wkey(u,false)+"/"+wkey(v,false);if(!G.has(K))G.set(K,[]);G.get(K).push([U,V,x]);}return G;});
+   const mc=new Map;function met(U,V){let K=pkey(U,V);if(!mc.has(K))mc.set(K,wedgeMetric(dec(U,4),dec(V,4)));return mc.get(K);}
+   let determinantChecks=0;
+   for(let i=0;i<k;i++)for(let j=0;j<k;j++){
+     let [Z,d]=tensors[i],e=tensors[j][1],z=0n;
+     for(const [p,x] of Z){let [U,V]=split(p),[u,s]=mirror(dec(U,4)),[v,t]=mirror(dec(V,4)),a=enc(u),b=enc(v);
+       for(const [c,f,y] of groups2[j].get(wkey(u,true)+"/"+wkey(v,true))||[]){z+=x*y*BigInt(s*t)*met(a,c)*met(b,f);determinantChecks++;}
+     }
+     assert(qs(Q(z,d*e))===qs(gram[i][j]),"independent exterior determinant Gram");
+   }
    assert(gram.every((row,i)=>row.every((x,j)=>qs(x)===qs(gram[j][i]))),"Gram symmetry");
    const det=A=>A.length?A[0].reduce((s,x,j)=>qa(s,qm(qi(j%2?-1:1),qm(x,det(A.slice(1).map(r=>r.filter((_,i)=>i!==j)))))),qz):qi(1);
    let minors=gram.map((_,i)=>det(gram.slice(0,i+1).map(r=>r.slice(0,i+1))));
    assert(minors.every(x=>x[0]>0n),"positive Gram");
    result.push({label,pair_words:pairCount,columns:k,nonzero_tensor_terms:termCounts,
      full_literal_row_contributions_checked:rowChecks,all_literal_residuals_zero:true,all_archived_seed_columns_equal:true,
-     transport:transportCounts,common_denominators:normDens,complete_gram:gram.map(r=>r.map(qs)),leading_minor_determinants:minors.map(qs),metric_expansion_contributions:contractions,score_credit:0});
+     transport:transportCounts,common_denominators:normDens,complete_gram:gram.map(r=>r.map(qs)),leading_minor_determinants:minors.map(qs),metric_expansion_contributions:contractions,independent_determinant_pair_checks:determinantChecks,score_credit:0});
+   if(includeTensors)result[result.length-1].literal_tensors=tensors.map(([Z,d])=>[...Z].sort((a,b)=>a[0]-b[0]).map(([p,x])=>{let [u,v]=split(p);return [dec(u,4),dec(v,4),qs(Q(x,d))];}));
  }
  return {highest_weight:coords(alpha),highest_word:high,lowest_word:low,highest_line_pairing:String(norm),casimir:c2(alpha),records:result};
 }
@@ -142,6 +157,6 @@ if(typeof require!=="undefined"&&typeof module!=="undefined"&&require.main===mod
  const raw=Buffer.from(fs.readFileSync(path.join(__dirname,"../f4_seventh_extension_20261212/native.b64"),"utf8"),"base64"),zip=fs.readFileSync(path.join(__dirname,"../f4_to80_20261213/data/exact.json.gz"));
  const hash=x=>crypto.createHash("sha256").update(x).digest("hex");
  if(hash(raw)!=="2246b69a5339fbeccecbdbe9551dbe863b161ac347077cf0c24eafd91c6af26b"||hash(zip)!=="c6c9808e23a8b6feb14a11ea3840e442848d9972502dcf5cb93f77f78c13e33e")throw Error("input hash");
- const labels=process.argv.slice(2);if(!labels.length)throw Error("labels required");
- console.log(JSON.stringify(transportGhost(JSON.parse(zlib.gunzipSync(raw)),JSON.parse(JSON.parse(zlib.gunzipSync(zip))["exact-kernels.json"]),labels),null,2));
+ const includeTensors=process.argv.includes("--tensor"),labels=process.argv.slice(2).filter(x=>x!=="--tensor");if(!labels.length)throw Error("labels required");
+ console.log(JSON.stringify(transportGhost(JSON.parse(zlib.gunzipSync(raw)),JSON.parse(JSON.parse(zlib.gunzipSync(zip))["exact-kernels.json"]),labels,includeTensors),null,2));
 }
