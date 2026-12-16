@@ -3,7 +3,8 @@ All 1117 native paired variables are retained. The three local homogeneous
 coordinates are auxiliary unknowns, not a projection. The three old parameters
 are the prescribed scale and both old homogeneous directions.
 """
-import argparse, gzip, hashlib, json, math, zipfile
+import argparse, gzip, hashlib, json, math, zipfile, sys
+sys.set_int_max_str_digits(0)
 from fractions import Fraction as F
 from pathlib import Path
 from flint import fmpq, fmpq_mat, nmod_mat
@@ -95,7 +96,7 @@ def main():
     assert n==1117
     with archive(a.archives,"scalar") as z:
         raw=member(z,"literal-equations.jsonl.gz")
-        assert sha(raw)=="cdf513e1528c18d234d1d206cfbff6c35fe583656694619d1d92a64135cd45"
+        assert sha(raw)=="cdf513e1528c18d234d1d206cfbff6f8c35fe583656694619d1d92a64135cd45"
         records=[json.loads(l) for l in gzip.decompress(raw).splitlines()]
     assert len(records)==569
     A=[];R=[]
