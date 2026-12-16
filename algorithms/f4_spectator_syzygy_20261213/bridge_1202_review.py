@@ -60,6 +60,9 @@ def checked_dual(w):
 
 ls=iter((root/'bridge.txt').read_text().splitlines())
 assert next(ls)=='BRIDGE1202 29'
+plan=read_zip(16887151104,'1202/plans.txt').decode().splitlines()
+assert next(ls)=='PLAN '+plan[0]
+for line in plan[1:]:assert next(ls)==line
 low=[]
 labels=[(0,0,0,0),(0,0,0,2),(0,1,0,0),(2,0,0,0),(0,0,2,0)]
 for b in range(5):
@@ -167,7 +170,7 @@ assert all(not out[i,j] for i in range(50) for j in range(9))
 H=Mat([[paired[i,j] for j in range(9)] for i in range(29)])
 assert H.rank()==9 and C.rank()==20
 family=json.loads(Path(__file__).with_name('actual-old-affine-family.json').read_text())
-F=Mat([family['particular_for_ratio'],*family['old_homogeneous_basis']]).transpose()
+F=Mat([list(map(Q,v)) for v in [family['particular_for_ratio'],*family['old_homogeneous_basis']]]).transpose()
 assert F.rank()==3
 P=Mat([[paired[i,j] for j in range(9,14)] for i in range(29)])
 PF=P*F
