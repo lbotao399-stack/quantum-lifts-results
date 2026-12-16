@@ -2,7 +2,7 @@ name: F4 full 1006 affine coupling
 on:
   push:
     branches: [research/f4-spectator-syzygy-20261213]
-    paths: ['.github/workflows/f4-1006-affine-coupling.yml']
+    paths: ['.github/workflows/f4-1006-affine-coupling.yml', 'algorithms/f4_spectator_syzygy_20261213/coupled_1006_affine.py']
   workflow_dispatch:
 permissions:
   contents: read
