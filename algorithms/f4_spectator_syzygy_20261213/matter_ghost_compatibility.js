@@ -28,15 +28,31 @@ let raw=0n,sing=0n,rows=[];
 for(let x of matter.records){let k=enc(x.weight),u=ha.get(k)||0,v=hs.get(k)||0;check(alternant(rawGhost,x.weight)===u);check(alternant(spin,x.weight)===v);raw+=BigInt(x.free)*BigInt(u);sing+=BigInt(x.free)*BigInt(v);rows.push({type:x.type,matter_copies:x.free,raw_ghost_copies:u,spin_ghost_copies:v})}
 check(raw===11554367n&&sing===2321988n&&route.all_highest_paired_coordinates===85646);
 check(rows.filter(x=>x.spin_ghost_copies).length===117&&rows.filter(x=>x.raw_ghost_copies).length===134);
-let post=BigInt(route.all_highest_paired_coordinates),certificate_verified=false;
+// The marked determinant presentation is spanning, not free: Pieri
+// adds (2,2,2,1) to the actual seven-scalar shape (3,2,2).
+// Check the original character and all inter-mark flavour relations by
+// exact Schur-character subtraction, without applying any cochain map.
+const sub=(A,B)=>{let C=new Map(A);for(let [k,x] of B)add(C,k,-x);return C};
+const present=conv(sub(conv(ext[3],ext[3]),conv(ext[2],ext[4])),conv(ext[1],ext[1]));
+const extra=conv(sub(conv(ext[3],ext[4]),conv(ext[2],ext[5])),ext[1]);
+const native=sub(present,extra),hp=highest(present),he=highest(extra),hn=highest(native);
+check(hp.size===160&&hn.size===159&&he.size===149);
+check(rows.every(x=>hp.get(enc(matter.records.find(y=>y.type===x.type).weight))===x.matter_copies));
+check([...hn.values()].every(x=>x>0)&&[...he.values()].every(x=>x>0));
+const pair=(A,B)=>[...A].reduce((s,[k,x])=>s+BigInt(x)*BigInt(B.get(k)||0),0n);
+const nativeRaw=pair(hn,ha),nativeSpin=pair(hn,hs);
+check(total(native)===218061389520n&&total(extra)===131913680080n);
+check(nativeRaw===6938988n&&nativeSpin===1395888n);
+check(raw-nativeRaw===pair(he,ha)&&sing-nativeSpin===pair(he,hs));
+let post=BigInt(route.all_highest_paired_coordinates),certificate_verified=false,nativePost=null;
 if(process.argv[2]){
  const data=fs.readFileSync(process.argv[2]);check(crypto.createHash('sha256').update(data).digest('hex')==='75c2103c137bc11427a3a3fa388ad89c0406bcec80d9587284e9098369eff98c');
  let c=JSON.parse(data);check(c.all_rational_reconstructions_succeeded&&c.records.length===190);
  let g=new Map(c.records.map(x=>[x.weight.join(''),x]));
  check(g.size===190&&c.records.reduce((s,x)=>s+x.kernel_dim*x.scalar_copies,0)===30112);
- let n=0n,active=0;
- for(let x of rows){let v=g.get(x.type)?.kernel_dim||0;check(v<=x.spin_ghost_copies);x.complete_ghost_copies=v;n+=BigInt(v)*BigInt(x.matter_copies);if(v)active++}
- check(active===97&&n===post);certificate_verified=true;
+ let n=0n,active=0;nativePost=0n;
+ for(let x of rows){let v=g.get(x.type)?.kernel_dim||0;check(v<=x.spin_ghost_copies);x.complete_ghost_copies=v;x.native_matter_copies=hn.get(enc(matter.records.find(y=>y.type===x.type).weight))||0;n+=BigInt(v)*BigInt(x.matter_copies);nativePost+=BigInt(v)*BigInt(x.native_matter_copies);if(v)active++}
+ check(active===97&&n===post&&nativePost<=post);certificate_verified=true;
 }
 // An ordered colour word is an exterior word; duplicate colour is zero.
 // With at most three additional colours per species, three gap positions
@@ -50,5 +66,5 @@ for(let k=0;k<2;k++){let S=Array.from({length:n[k]},(_,i)=>4*i+3),N=4*n[k]+3,b=4
 for(let B of choices)for(let p=0;p<N;p++){let lhs=mul(w([p]),mul(w(B),w(S))),rhs=mul(mul(w([p]),w(B)),w(S)),alt=mul(w(B),mul(w([p]),w(S)));if(alt)alt[1]*=(-1)**B.length;check(JSON.stringify(lhs)===JSON.stringify(rhs)&&JSON.stringify(lhs)===JSON.stringify(alt));c++;if(lhs)nonzero++;else zero++}
 counts.push(c);count+=c}sign_cases.push({type:typ,checks:counts})}
 check(count===1698&&nonzero===798&&zero===900);
-let out={scope:'Full matter source: ghost compatibility is a row identity, not a differential rank',raw_ghost_dimension:String(total(rawGhost)),spin_ghost_dimension:String(total(spin)),raw_ghost_highest_types:ha.size,spin_ghost_highest_types:hs.size,weyl_elements:queue.length,weyl_coefficient_checks:2*rows.length,raw_matter_invariants:Number(raw),spin_singlet_matter_invariants:Number(sing),complete_ghost_paired_matter_coordinates:Number(post),ghost_bracket_image_matter_dimension:Number(sing-post),dotted_nonsinglet_matter_dimension:Number(raw-sing),certificate_verified,exterior_order_checks:count,exterior_nonzero:nonzero,exterior_zero:zero,sign_cases,rows,score_credit:0};
+let out={scope:'Full matter source: ghost compatibility is a row identity, not a differential rank',raw_ghost_dimension:String(total(rawGhost)),spin_ghost_dimension:String(total(spin)),raw_ghost_highest_types:ha.size,spin_ghost_highest_types:hs.size,weyl_elements:queue.length,weyl_coefficient_checks:2*rows.length,raw_matter_invariants:Number(raw),spin_singlet_matter_invariants:Number(sing),complete_ghost_paired_matter_coordinates:Number(post),ghost_bracket_image_matter_dimension:Number(sing-post),dotted_nonsinglet_matter_dimension:Number(raw-sing),native_matter_colour_dimension:String(total(native)),native_raw_matter_invariants:Number(nativeRaw),native_spin_singlet_matter_invariants:Number(nativeSpin),native_complete_ghost_paired_matter_coordinates:nativePost===null?null:Number(nativePost),native_ghost_bracket_image_matter_dimension:nativePost===null?null:Number(nativeSpin-nativePost),certificate_verified,exterior_order_checks:count,exterior_nonzero:nonzero,exterior_zero:zero,sign_cases,rows,score_credit:0};
 console.log(JSON.stringify(out,null,2));
