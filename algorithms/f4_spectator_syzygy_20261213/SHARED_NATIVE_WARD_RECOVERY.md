@@ -89,3 +89,88 @@ new gate points or merge.
 ## Accepted archive control
 
 The new workflow's archive-control job 154133505096 passed: 320 independent exact rank comparisons and 20,000 exact original-row checks in the committed control, followed by the complete native 0008 Ward rank 546 (3,941 row updates, maximum active support eight) and all 7,495 archived original RHS comparisons. The authenticated prior receipt SHA-256 is `830a4eb22110254307661d03e6bdcebfa66e96328623f90e1bd440d2e2d4771e`. [Control artifact 17092481480](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50002973773/artifacts/17092481480). The three larger native Ward jobs have started; none has yet produced an accepted result. No score credit.
+
+
+## Continuation checkpoint — 2026-12-17 09:50 UTC
+
+All three previously pending complete Ward presentations finished.
+[Independent native review run 50023190754](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50023190754)
+regenerates the complete literal rows, verifies their ordered SHA-256,
+and independently establishes the modular lower bounds at 1000037
+against the full character upper bounds. Exact rational ranks and
+kernel dimensions are thus established for these native Ward domains:
+
+| Type | Native Ward rows | Exact rank | Free coordinates | Original-row residual checks |
+|---|---:|---:|---:|---:|
+| 0015 | 315401 | 142287 | 92 | 1577005 |
+| 1014 | 190148 | 93564 | 187 | 950740 |
+| 0024 | 37107 | 18328 | 56 | 185535 |
+| Total | 542656 | 254179 | 335 | 2713280 |
+
+The independent C++ integer implementation differs from the producer
+in arithmetic, storage and pivot tie order, but shares the native row
+generator and character inventory. Its 480 generic rank comparisons
+passed. The complete ordered rows contain 2404256 nonzero coefficients.
+All hashes, artifacts and job references are pinned in
+[the completed receipt](shared-native-ward-completed-receipt.json).
+These results replace the prospective numbers above, but do not
+establish the actual matter RHS or a higher differential.
+
+The [seven-column campaign](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50022505944)
+covers the remaining previously unstarted literal ghost columns:
+1014/2, 2004/0–2, 0104/0 and 0006/0–1. It reuses the 1014 Ward
+archive and shares one presentation between columns of each new type.
+The 0006 producer completed: 655728 native columns, 1553204 Ward rows,
+rank 655647, 81 free coordinates, 2293386 ordered matter rows and
+7766020 exact original-row residual checks. Its separate modular
+review is still outstanding. The 0104 elimination failed at the
+12 GiB address-space limit during incidence insertion after pivot
+410000; no complete archive was produced. The 2004 presentation and
+1014/2 RHS remained active at this checkpoint. The four RHS workers of
+50002973773 also remained active. Do not duplicate those jobs.
+The four workers of 49985265836 (1104/0–1 and 0024/0–1) reached the
+14400-second factor-evaluation cap; their partial archives are not
+accepted RHS. The first five old blocks were zero, but no nonzero
+active block was completed. Do not repeat the same recurrence profile
+without a mathematical or algorithmic change.
+
+## Complete-coordinate multi-copy affine assembler
+
+The new coupled_1006_all_affine.py keeps all 1117 original coordinates.
+For every incident literal ghost column it uses the full ghost Gram
+contraction on the scalar-copy coordinates, including all off-diagonal
+entries. It adjoins all local homogeneous coordinates and the complete
+local admissible old-coordinate basis. Five exact equations for each
+column equate its old-coordinate vector with the same global
+three-parameter prescribed affine family, retaining both original
+homogeneous directions. No local particular old solution is frozen.
+The --require-complete flag rejects a manifest missing any of the 18
+incident columns. This is an invertible-coordinate and equation
+presentation, not a restriction of the native domain.
+
+[Run 50024202513](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50024202513)
+passed all 32 synthetic controls across the eight actual full Gram
+matrices (784 particular and 1064 homogeneous residual checks).
+Controls include obstruction of the prescribed scale, restriction of
+one homogeneous direction, and complete old obstruction.
+The actual existing three accepted matter bridges were then assembled
+with 25 auxiliary coordinates (10 homogeneous, 15 old basis), all
+1117 native coordinates, three global old parameters and 607 rows.
+The producer and separately implemented integer reviewer agree:
+fixed and augmented rank 191, fixed-old kernel dimension 951, old
+admissibility dimension three. All 577257 homogeneous and 1821
+old-parametric integer residuals vanished. The rank increase
+191-176=15 is exactly the added local-old identification variables,
+not a new scientific rank or lift. Independent arithmetic uses the
+same authenticated coefficient archives. The complete original
+three-column result is recovered without choosing either homogeneous
+direction. Actual multi-ghost bridges are still missing, so the
+32 synthetic controls do not certify their scientific RHS.
+
+Next: recover the actual nonzero RHS blocks, address 0104 incidence
+fill with a different exact ordering or storage strategy, reuse the
+accepted Ward archives, and feed complete independently reviewed
+column receipts into the all-column assembler. Keep both composed
+compatibility rows in the eventual global augmented solve. The
+already completed SU3 level-29/30 zero chain in PR22 must not be
+repeated. No ledger change or gate credit; canonical main 76/100.
