@@ -49,17 +49,9 @@ def main():
             wards.append({ix[k]:v for k,v in z.items()})
             labels.append(['ward',e,q])
     assert len(wards)==sum(x[1] for x in rec['ward_source_counts'])
-    piv=echelon(sorted(wards,key=len));assert len(piv)==expected_rank
-    free=[j for j in range(N) if j not in piv];s=len(free);assert s==expected_free
-    fi={j:i for i,j in enumerate(free)}
-    W={j:[fmpq(i==fi[j]) for i in range(s)] for j in free}
-    for j,row in sorted(piv.items(),reverse=True):
-        v=[fmpq(0)]*s
-        for k,t0 in row.items():
-            if k==j:continue
-            for i,x in enumerate(W[k]):
-                if x:v[i]-=t0*x
-        W[j]=v
+    from ward_kernel_reconstruct import solve
+    free,W,ward_modular_receipt=solve(wards,N,expected_rank)
+    s=len(free);assert s==expected_free
     assert len(W)==N
     def apply(row):
         v=[fmpq(0)]*s
@@ -117,7 +109,7 @@ def main():
     rec.update(status='complete_exact_type_system',left_rank=expected_rank+left_rank,
         augmented_rank=expected_rank+rank,reduced_augmented_rank=rank,reduced_left_rank=left_rank,
         independent_reduced_modular_ranks=ranks,independent_reduced_left_modular_ranks=left_ranks,
-        exact_ward_basis_residuals=len(wards)*s,full_free_coordinates=fullfree,
+        ward_modular_reconstruction=ward_modular_receipt,exact_ward_basis_residuals=len(wards)*s,full_free_coordinates=fullfree,
         old_constraints=constraints,
         all_old_homogeneous_and_admissible_directions=[list(map(str,v)) for j,v in zip(redfree,old_vectors) if j>=s],
         all_kernel_witnesses=witnesses,nonzero_rhs_rows=sum(any(fmpq(x) for x in row) for row in rec['actual_rhs']),
