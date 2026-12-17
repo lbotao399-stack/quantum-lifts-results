@@ -19,7 +19,7 @@ def main():
     a=p.parse_args()
     target=tuple(map(int,a.label));j=a.column
     pairs,ng,ns=WANTED[a.label]
-    assert (a.label,j) in {('0015',0),('1014',0),('1014',1),('0024',0),('0024',1),('0024',2)}
+    assert (a.label,j) in {('0015',0),('1014',0),('1014',1),('1014',2),('0024',0),('0024',1),('0024',2)}
     cache=a.cache.resolve()
     packet=a.packet.resolve();work=a.work.resolve()
     cert=m.load_ghost_record(a.ghost_cert,target)
