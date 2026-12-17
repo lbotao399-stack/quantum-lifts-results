@@ -51,7 +51,7 @@ def main():
     Path('full.txt').write_bytes((m.OLD/'full.txt').read_bytes())
     for k in ('exact','qx'):copytree(packet/k,work/k)
     m.run(sys.executable,m.OLD/'prepare.py')
-    m.run('g++','-O3','-std=c++17','-I',m.OLD,m.HERE/'matter_factor_evaluator.cpp','-lgmpxx','-lgmp','-o','eval-old')
+    m.run('g++','-O3','-std=c++17','-I',m.OLD,m.HERE/'matter_factor_evaluator_bounded.cpp','-lgmpxx','-lgmp','-o','eval-old')
     def exact_eliminate(rows):
         pp=echelon(sorted(rows,key=len))
         return {i:{k:F(str(x)) for k,x in row.items()} for i,row in pp.items()}
