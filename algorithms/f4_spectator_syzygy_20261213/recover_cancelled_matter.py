@@ -17,7 +17,7 @@ def main():
     a=p.parse_args()
     target=tuple(map(int,a.label));j=a.column
     pairs,ng,ns,nm,nf=WANTED[a.label]
-    assert 0<=j<2
+    assert 0<=j<ng
     packet=a.packet.resolve();work=a.work.resolve()
     cert=m.load_ghost_record(a.ghost_cert,target)
     assert cert['kernel_dim']==ng and cert['scalar_copies']==ns
