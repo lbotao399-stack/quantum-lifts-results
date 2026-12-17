@@ -1,0 +1,93 @@
+name: F4 complete 1015 paired-coordinate matter bridge
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-1015-paired-bridge.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - label: '1015'
+            ns: 16
+            kernel: 16862619781
+            kernel_hash: '74668ec3dfadc5cbd175627b951ba71daabe4f5b5e211c20ab09030d8fcd09df'
+            matter: 17071676523
+            matter_hash: '8a852096b00ad849866114b834a46a6d7cee765da9bd10b8fb5c8e260be2b292'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Authenticate native archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LABEL: ${{ matrix.label }}
+          KERNEL: ${{ matrix.kernel }}
+          MATTER: ${{ matrix.matter }}
+          KERNEL_HASH: ${{ matrix.kernel_hash }}
+          MATTER_HASH: ${{ matrix.matter_hash }}
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/bridge"
+          mkdir -p "$d"
+          cd "$d"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$KERNEL/zip" > scalar.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$MATTER/zip" > matter.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16899282643/zip" > factor.zip
+          printf '%s  scalar.zip\n%s  matter.zip\n%s  factor.zip\n' "$KERNEL_HASH" "$MATTER_HASH" a20ef22d1b331c3039f252325c21270bdf98d53062713a5f2e94b5ca6cf33513 | sha256sum -c -
+          python3 - <<'PY'
+          import zipfile,json,hashlib,pathlib
+          with zipfile.ZipFile('scalar.zip') as z:
+              def read(name):
+                  paths=[p for p in z.namelist() if p.rsplit('/',1)[-1]==name]
+                  assert len(paths)==1, paths
+                  return z.read(paths[0])
+              kr=json.loads(read('kernel-receipt.json'))
+              K=read('kernel.txt'); P=read('plans.txt'); S=read('selected.txt')
+              assert kr['passed'] and hashlib.sha256(K).hexdigest()==kr['kernel_sha256']
+              assert hashlib.sha256(S).hexdigest()==kr['selected_sha256']
+              pathlib.Path('kernel.txt').write_bytes(K)
+              pathlib.Path('plans.txt').write_bytes(P)
+          PY
+          unzip -l scalar.zip
+          unzip -l matter.zip
+      - name: Complete native paired bridge
+        env:
+          LABEL: ${{ matrix.label }}
+          NS: ${{ matrix.ns }}
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          p="$root/algorithms/f4_spectator_syzygy_20261213"
+          d="$RUNNER_TEMP/bridge"
+          python -m pip install sympy python-flint
+          cd "$d"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          taskset -c "$core" python "$root/algorithms/f4_seventh_extension_20261212/prepare.py"
+          sed 's/^int main(int argc,char\*\* argv) {/int inherited_ten_type_main(int argc,char** argv) {/' "$root/algorithms/f4_matter_extension_20261213/ten_type_scalar.cpp" > "$d/bridge_1202_inherited.inc"
+          taskset -c "$core" g++ -O3 -std=c++20 -I"$d" -I"$root/algorithms/f4_matter_extension_20261213" "$p/bridge_all_single.cpp" -lgmpxx -lgmp -o bridge
+          taskset -c "$core" ./bridge kernel.txt bridge.txt "$LABEL" "$NS" 2>&1 | tee bridge.log
+          taskset -c "$core" python -u "$p/bridge_all_single_review.py" "$d" "$LABEL" "$NS"
+          python3 - <<'PY'
+          import json
+          r=json.load(open('bridge-receipt.json'))
+          assert r['terminal']==[1,0,1,5] and r['native_standard_coordinates']==15511
+          assert r['scalar_coordinates']==16 and r['homogeneous_dimension']==7
+          assert r['old_rank']==5 and r['ghost_contravariant_norm']=='1575/2'
+          assert r['original_residual_checks']==495468
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: paired-matter-bridge-${{ matrix.label }}
+          path: |
+            ${{ runner.temp }}/bridge/bridge.txt
+            ${{ runner.temp }}/bridge/bridge.log
+            ${{ runner.temp }}/bridge/bridge-receipt.json
