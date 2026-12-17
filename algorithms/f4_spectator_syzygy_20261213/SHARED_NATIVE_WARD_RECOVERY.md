@@ -174,3 +174,86 @@ column receipts into the all-column assembler. Keep both composed
 compatibility rows in the eventual global augmented solve. The
 already completed SU3 level-29/30 zero chain in PR22 must not be
 repeated. No ledger change or gate credit; canonical main 76/100.
+
+
+## Continuation — December 17, 2026, 11:40 UTC
+
+Both additional complete native Ward producers in run
+[50022505944](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50022505944)
+now finished. Their exact rational triangular presentations and original-row
+checks were emitted before artifact upload:
+
+| Type | Native columns | Ward rows | Producer rank | Free | Original-row checks | Ordered matter rows |
+|---|---:|---:|---:|---:|---:|---:|
+| 0006 | 655728 | 1553204 | 655647 | 81 | 7766020 | 2293386 |
+| 2004 | 291599 | 602546 | 291348 | 251 | 3012730 | 987329 |
+| Total | 947327 | 2155750 | 946995 | 332 | 10778750 | 3280715 |
+
+Full ordered row digests:
+- 0006: `67b67cccd8c78305c1ccaec225c7630bace21aaaaba3efb8434275df3cd0e1ff`
+  ([artifact 17102061089](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50022505944/artifacts/17102061089),
+  zip SHA256 `4e0810dc69814d2db8f87a6629d89815a10df31c4abcba848281e3ec2f6bdd46`).
+- 2004: `af31a60257e193520ac9641a479fa2a0c87c328054f436e22191ad92cfc0bcdc`
+  ([artifact 17102398742](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50022505944/artifacts/17102398742),
+  zip SHA256 `6e50c0170d935b3846f83f0439ec948ff3cc0873accbfa7b93c4021f39ab38ea`).
+
+The 0104 producer failed at 410000 pivots, 404983 active rows and
+peak row support 555. Its peak resident memory was 12503300 KiB.
+Character accounting requires all 438860 native columns, 981527
+Ward equations, 318 free coordinates (rank 438542), and 1511316
+ordered matter rows. These are prospective checks, not a computed rank.
+
+### Exact streaming tail
+
+The new `ward_stream_tail.py` takes the complete incidence-elimination
+prefix through 390000 pivots, then frees the incidence data structure.
+Every remaining row is processed exactly once, reducing it in the
+actual insertion order of the newly stored pivots. A nonzero residual
+is normalized at an uneliminated column and stored as a new pivot.
+A zero residual is discarded only after exact elimination. Thus at
+every step the span of the retained pivot equations and unprocessed
+residual equations equals the original row space over the rationals.
+The new pivot has zero coefficients at every prior pivot column,
+so reverse insertion order reconstructs every original unknown from
+the original free coordinates. This is exact row equivalence and
+never a restriction of the native domain. Every original Ward row
+is subsequently checked by the existing native reconstruction.
+
+Only one residual row at a time is allowed to acquire new fill in
+the tail. The original residual rows are released as they are read.
+This removes the simultaneous live-row incidence fill responsible
+for the previous failure. It does not bound coefficient bit growth,
+the number of rational operations, or the size of the retained
+pivots; a resource failure remains possible.
+
+The exact control job in [run 50044001628](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50044001628)
+passed 1140 independent exact rank comparisons and 85500 exact
+original-row residual checks at four different switching boundaries
+([artifact 17109458409](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50044001628/artifacts/17109458409)).
+A separate local Fraction implementation of the same algorithm,
+checked against dense rational elimination, passed 1104 rank
+comparisons, including 394 cases with both a nonempty prefix and
+tail, and reconstructed all 3832 free-coordinate unit kernel vectors
+with 39028 exact original-row residuals. The reproduction driver
+`review_stream_tail_dense.py` checks those counts against the committed
+producer; this driver has not separately run in CI yet.
+
+The separate nonbenchmark workflow runs the independent integer
+rank review on 0006 and 2004 using the ordered digests above, and
+the complete 0104 recovery after the successful control. At this
+checkpoint those three native jobs remain active. No completed
+actual RHS from them is asserted. The other active RHS jobs are
+not duplicated; four earlier capped 1104/0024 columns still need
+a different factor-evaluation method.
+
+PR22 already reports the independently reviewed zero decision
+for all 21 SU3 second-order rotation orbits through level 30,
+including the old level-29 charge chain. It remains open and
+stacked below this branch; no duplicate SU3 calculation, merge
+or additional positive-differential claim is made.
+
+Canonical score 76/100. Full actual affine membership across all
+18 incident columns, the 30112-coordinate global system, both old
+homogeneous dual directions and both composed compatibility rows,
+and the fourth-order decision remain mandatory. No gate or ledger
+change.
