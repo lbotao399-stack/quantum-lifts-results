@@ -4,7 +4,7 @@
   "canonical_main_score": 76,
   "score_credit": 0,
   "producer_run": 50002973773,
-  "producer_commit": "5a55fa9e5d19397d520132183cd7f6a446e1d7eb",
+  "producer_commit": "13bad7779e30b79ebff1e4ef0f7e6299ffbace99",
   "records": [
     {
       "label": "0015",
@@ -69,9 +69,38 @@
   "independent_integer_review": {
     "run": 50023190754,
     "commit": "444c38cff2f00ede1d6c44cc2f485eb66d470539",
-    "status": "registered, native independent modular results pending",
+    "status": "passed all three complete native rows and ranks",
     "generic_local_exact_rank_comparisons": 480,
-    "nontrivial_elimination_controls": 418
+    "nontrivial_elimination_controls": 418,
+    "prime": 1000037,
+    "original_nonzero_coefficients": 2404256,
+    "shared_inputs": "same native row generator and independently established character inventory; separate C++ modular arithmetic and pivot tie order",
+    "records": [
+      {
+        "label": "0015",
+        "rank": 142287,
+        "nonzeros": 1395820,
+        "updates": 12121816,
+        "artifact": 17101286421,
+        "sha256": "e3d757011bf970ea513c5f587db73a58aa05afd8042f6a6d3fcdbeb995c17a3e"
+      },
+      {
+        "label": "1014",
+        "rank": 93564,
+        "nonzeros": 862070,
+        "updates": 13478513,
+        "artifact": 17102155180,
+        "sha256": "94cd9d081e5af006e74406adf2f9363ecb5534c72ee80796c189bf2b3dcb1ba3"
+      },
+      {
+        "label": "0024",
+        "rank": 18328,
+        "nonzeros": 146366,
+        "updates": 659062,
+        "artifact": 17099209928,
+        "sha256": "2cde1ab19f0ac02786c1992c0671906e652065d2e78a07c7a90c852aae7e8e5a"
+      }
+    ]
   },
   "new_final_column_campaign": {
     "run": 50022505944,
@@ -107,10 +136,60 @@
       ]
     ],
     "status": "executing; no completed matter system yet",
-    "profile": "nonbenchmark; 250-minute Ward jobs; 360-minute single-column recovery jobs; one core and 12 GiB address-space limit"
+    "profile": "nonbenchmark; 250-minute Ward jobs; 360-minute single-column recovery jobs; one core and 12 GiB address-space limit",
+    "ward_0006": {
+      "standard": 655728,
+      "rows": 1553204,
+      "rank": 655647,
+      "free": 81,
+      "matter": 2293386,
+      "updates": 42693264,
+      "peak": 218,
+      "row_sha256": "67b67cccd8c78305c1ccaec225c7630bace21aaaaba3efb8434275df3cd0e1ff",
+      "artifact": 17102061089,
+      "artifact_sha256": "4e0810dc69814d2db8f87a6629d89815a10df31c4abcba848281e3ec2f6bdd46",
+      "job": 154199279378,
+      "elapsed_seconds": 472.46,
+      "peak_kib": 8897304,
+      "exact_row_residual_checks": 7766020,
+      "review": "producer exact rational; separate native modular review pending"
+    },
+    "ward_0104": {
+      "status": "failed MemoryError",
+      "peak_kib": 12503300,
+      "elapsed_seconds": 210.1,
+      "job": 154199279909
+    }
   },
   "other_pending_runs": [
-    49985265836,
     50002973773
-  ]
+  ],
+  "failed_rhs_run": {
+    "run": 49985265836,
+    "status": "four 14400-second timeouts in factor evaluation, not accepted",
+    "columns": [
+      [
+        "1104",
+        0
+      ],
+      [
+        "1104",
+        1
+      ],
+      [
+        "0024",
+        0
+      ],
+      [
+        "0024",
+        1
+      ]
+    ],
+    "partial_artifacts": [
+      17101021382,
+      17100893548,
+      17100687632,
+      17100943409
+    ]
+  }
 }
