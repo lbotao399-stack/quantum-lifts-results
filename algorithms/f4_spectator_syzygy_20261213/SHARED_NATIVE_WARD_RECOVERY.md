@@ -85,3 +85,7 @@ coupling, both composed compatibility rows and the full fourth-order
 chain remain unresolved. The old registered SU3 level-29 chain was
 already decided zero; do not repeat it. No ledger changes, projections,
 new gate points or merge.
+
+## Accepted archive control
+
+The new workflow's archive-control job 154133505096 passed: 320 independent exact rank comparisons and 20,000 exact original-row checks in the committed control, followed by the complete native 0008 Ward rank 546 (3,941 row updates, maximum active support eight) and all 7,495 archived original RHS comparisons. The authenticated prior receipt SHA-256 is `830a4eb22110254307661d03e6bdcebfa66e96328623f90e1bd440d2e2d4771e`. [Control artifact 17092481480](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50002973773/artifacts/17092481480). The three larger native Ward jobs have started; none has yet produced an accepted result. No score credit.
