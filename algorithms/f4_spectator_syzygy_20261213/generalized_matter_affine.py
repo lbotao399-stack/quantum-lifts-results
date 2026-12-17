@@ -63,21 +63,40 @@ def main():
     print('WARD_RESIDUALS',len(wards)*s,flush=True)
     S=m.split_rows();assert S==m.independent_split()
     matter=sorted(m.all_matter(t));assert len(matter)==rec['literal_matter_rows']==len(rec['actual_rhs'])
-    left=[];R=[];original=list(wards)
-    for (i,j,x,y),rhs in zip(matter,rec['actual_rhs'],strict=True):
-        raw={}
-        for z,v in S[52*i+j].items():m.canonical_add(raw,(x,y,z),v)
-        z=m.strow(raw);assert m.poly(z)==m.poly(raw)
-        row={ix[k]:v for k,v in z.items()}
-        left.append(row)
-        R.append(apply(row)+[-4*fmpq(v) for v in rhs])
-        original.append(dict(row,**{}) | {N+k:-4*fmpq(v) for k,v in enumerate(rhs) if fmpq(v)})
-        labels.append(['matter',(i,j,x,y)])
-    cp=echelon([{j:v for j,v in enumerate(row) if v} for row in R])
-    rank=len(cp);left_rank=sum(j<s for j in cp)
+    # Stream every full reduced row into exact elimination. Preserve the
+    # entire original system for the final native residual checks.
+    from array import array
+    original=list(wards)
     primes=(1000003,1000033,1000037,1048571)
-    ranks={str(p):modrank(R,p) for p in primes}
-    left_ranks={str(p):modrank([row[:s] for row in R],p) for p in primes}
+    modular={p:[] for p in primes}
+    def reduced_rows():
+        for ii,((i,j,x,y),rhs) in enumerate(zip(matter,rec['actual_rhs'],strict=True)):
+            raw={}
+            for z,v in S[52*i+j].items():m.canonical_add(raw,(x,y,z),v)
+            z=m.strow(raw);assert m.poly(z)==m.poly(raw)
+            row={ix[k]:v for k,v in z.items()}
+            rr=apply(row)+[-4*fmpq(v) for v in rhs]
+            original.append(dict(row) | {N+k:-4*fmpq(v) for k,v in enumerate(rhs) if fmpq(v)})
+            labels.append(['matter',(i,j,x,y)])
+            for p in primes:
+                if modular[p] is None:continue
+                if any(int(v.denominator)%p==0 for v in rr):
+                    modular[p]=None
+                    continue
+                modular[p].append(array('I',(int(v.numerator)*pow(int(v.denominator),-1,p)%p for v in rr)))
+            yield {j:v for j,v in enumerate(rr) if v}
+    cp=echelon(reduced_rows())
+    assert len(original)==len(wards)+len(matter)
+    rank=len(cp);left_rank=sum(j<s for j in cp)
+    ranks={};left_ranks={}
+    for p in primes:
+        rr=modular.pop(p)
+        if rr is None:
+            ranks[str(p)]=left_ranks[str(p)]=None
+        else:
+            assert len(rr)==len(matter)
+            ranks[str(p)]=nmod_mat([list(row) for row in rr],p).rank()
+            left_ranks[str(p)]=nmod_mat([list(row[:s]) for row in rr],p).rank()
     assert max(v for v in ranks.values() if v is not None)==rank
     assert max(v for v in left_ranks.values() if v is not None)==left_rank
     redfree=[j for j in range(s+5) if j not in cp]
@@ -87,7 +106,7 @@ def main():
         v=[fmpq(i==j) for i in range(s+5)]
         for k,row in sorted(cp.items(),reverse=True):
             v[k]=-sum(t0*v[l] for l,t0 in row.items() if l!=k)
-        assert all(sum(a*b for a,b in zip(row,v))==0 for row in R)
+        # The full original residual check below implies every substituted row residual.
         x=[sum(a*b for a,b in zip(W[i],v[:s])) for i in range(N)]+v[s:]
         assert all(x[k]==(k==fullfree[len(witnesses)]) for k in fullfree)
         assert all(not sum(fmpq(str(t0))*x[k] for k,t0 in row.items()) for row in original)
@@ -118,7 +137,8 @@ def main():
         prescribed_affine_constraints=[[str(x) for x in row] for row in C],
         prescribed_affine_kernel=[[str(x) for x in row] for row in AF],
         prescribed_nonzero_scale_survives=any(row[0] for row in AF))
-    a.output.write_text(json.dumps(rec,indent=2)+'\n')
+    with a.output.open('w') as out:
+        json.dump(rec,out,separators=(',',':'));out.write('\n')
     print('GENERAL_AFFINE_COMPLETE',rec['left_rank'],rec['augmented_rank'],len(witnesses),
           rec['exact_full_residual_checks'],rec['prescribed_nonzero_scale_survives'],flush=True)
 if __name__=='__main__':main()
