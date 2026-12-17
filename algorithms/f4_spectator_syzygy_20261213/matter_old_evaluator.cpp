@@ -74,7 +74,12 @@ void load(Block& b){
 // Evaluate one summand of a *known covector* on two literal words.
 // This is scalar-valued transport, never an operator selecting cochains.
 VQ extremal_eval(Extremal& a,Pair p,int n){
- auto it=a.memo.find(p);if(it!=a.memo.end())return it->second;
+ auto it=a.memo.find(p);if(it!=a.memo.end()){
+#ifdef FACTOR_BOUNDED_MEMO
+   if(it->second.empty())return VQ(n); // exact zero, no allocated rational slots
+#endif
+   return it->second;
+ }
  VQ out(n);W beta=wt(p[0]);W delta=a.alpha+beta;
  if(delta==W{}){
    ZZ f=0;for(auto&[m,s]:a.hi)f+=ZZ(s)*metric(p[0],m);
@@ -93,7 +98,15 @@ VQ extremal_eval(Extremal& a,Pair p,int n){
      });
    }
  }
- a.memo.emplace(p,out);return out;
+ #ifdef FACTOR_BOUNDED_MEMO
+ // The cache is disposable: every entry is a deterministic exact evaluation.
+ // No references to entries survive recursive calls (the return type is VQ).
+ if(a.memo.size()>=min<size_t>(500000,2000000/max(1,n)))a.memo.clear();
+ if(!nz(out))a.memo.emplace(p,VQ{});else a.memo.emplace(p,out);
+#else
+ a.memo.emplace(p,out);
+#endif
+ return out;
 }
 VQ high(vector<Extremal>& a,Pair p,int n){
  VQ out(n);for(auto&x:a)plusq(out,extremal_eval(x,p,n),1);return out;
