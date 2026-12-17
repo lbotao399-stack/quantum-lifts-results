@@ -1,0 +1,106 @@
+name: F4 three canceled 0015 and 1014 complete matter columns
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-0015-1014-bounded-recovery.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  archive-control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: f4-multi-matter-0008
+          run-id: 49654199365
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/previous
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          python3 -B algorithms/f4_spectator_syzygy_20261213/ward_kernel_reconstruct.py
+          F4_BOUNDED_FACTOR=1 python3 -B algorithms/f4_spectator_syzygy_20261213/matter_rhs_factor.py --packet "$RUNNER_TEMP/packet" --archive "$RUNNER_TEMP/previous" --work "$RUNNER_TEMP/control" --label 0008
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bounded-factor-archive-control
+          path: ${{ runner.temp }}/control/factor-control.json
+          if-no-files-found: error
+  matter:
+    needs: archive-control
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - {label: '0015', column: 0}
+          - {label: '1014', column: 0}
+          - {label: '1014', column: 1}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - name: Complete bounded factor RHS and full native inventory
+        timeout-minutes: 180
+        env:
+          F4_FACTOR_TIMEOUT: '10200'
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          p=algorithms/f4_spectator_syzygy_20261213
+          python3 -m py_compile "$p"/{recover_0015_1014_matter,generalized_matter_affine,review_0015_1014_matter}.py
+          python3 -B algorithms/f4_to80_20261213/bundle.py --restore --output "$RUNNER_TEMP/ghost"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B "$p/recover_0015_1014_matter.py" --label "${{ matrix.label }}" --column "${{ matrix.column }}" --packet "$RUNNER_TEMP/packet" --ghost-cert "$RUNNER_TEMP/ghost/exact-kernels.json" --work "$RUNNER_TEMP/recovery"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovered-rhs-${{ matrix.label }}-${{ matrix.column }}
+          path: |
+            ${{ runner.temp }}/recovery/type-matter-receipt.json
+            ${{ runner.temp }}/recovery/evaluator-failure.txt
+      - name: Complete affine solve
+        timeout-minutes: 120
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          mkdir "$RUNNER_TEMP/affine"
+          /usr/bin/time -v taskset -c "$core" python3 -B "$p/generalized_matter_affine.py" "$RUNNER_TEMP/recovery/type-matter-receipt.json" "$RUNNER_TEMP/affine/type-matter-receipt.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovered-affine-${{ matrix.label }}-${{ matrix.column }}
+          path: ${{ runner.temp }}/affine/type-matter-receipt.json
+      - name: Independent direct full native rank and residual review
+        timeout-minutes: 55
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          ulimit -v 12582912
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B "$p/review_0015_1014_matter.py" "$RUNNER_TEMP/affine" "$RUNNER_TEMP/review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovered-review-${{ matrix.label }}-${{ matrix.column }}
+          path: ${{ runner.temp }}/review.json
+          if-no-files-found: error
