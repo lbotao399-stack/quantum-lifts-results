@@ -27,3 +27,30 @@ The new C++ source `matter_factor_evaluator_batch.cpp` implements the above algo
 The 0104 streaming Ward job 154273439890 in run 50044001628 was cancelled at 17:38:57 UTC after reaching 428601 pivots and 13759168 tail row updates, with maximum residual support 6989 at its last log checkpoint. It did not emit a complete rational presentation; the independently established target rank 438542 remains a target for this calculation, not an observed rank. Its earlier incidence implementation failed at the memory cap. Do not repeat the same streaming-tail strategy without a material change.
 
 At the status lookup the distinct 0024/2, 0015/0 and 0006/1 RHS jobs remained active. PR22 already contains the complete level-29 SU3 chain and negative through-level-30 second-differential window. Do not duplicate them. The full 18-column F4 output, global 30112-coordinate coupling, both homogeneous dual directions, both composed compatibility rows and fourth-order membership remain mandatory. No merge, score change, physical claim or ledger modification.
+
+## Actual native 0024/0 completion — December 17, 2026, 19:45 UTC
+
+The new batch evaluator has now completed **all 57,674 ordered matter rows and all five old columns** for type (0,0,2,4), ghost column 0. The full factor/forward comparison uses 1,254 distinct factored queries, 56 generator queries and 2,911,922 literal expansion terms. The 35 old additive blocks are complete. [Run 50117317044](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50117317044), [full immutable RHS artifact 17155076880](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50117317044/artifacts/17155076880), zip SHA256 `2aa45327a332edbc2fec04af7cda48fe8e1b856d200a415bc9e1e8224a1398b2`. Peak evaluator RSS recorded in the final block log is 685388 KiB. The log records 116 batch calls, 209827733 node visits, 8285995974 propagation edges and maximum layer 407893. This is an actual completed RHS, not a benchmark speedup or lift decision.
+
+The independently executed [direct archive reviewer](review_batch_rhs_archive.py) does not use the triangular Ward presentation at all. It separately enumerates the complete ordered native matter domain from all 22,100 triples and 2,704 ordered mark pairs, converts each of the five full columns to common-denominator integers, then checks the literal determinant-exchange and four-slot alternating relations directly on archived values. It differentiates the raw colour words using every simple-root action on both marks and all six determinant slots; it never substitutes a pivot equation. Its exact results are:
+
+- 6,550 common-denominator integer block-sum comparisons, including all 35 pinned block hashes;
+- 288,370 exchange checks, 52,740 four-slot alternating checks, 185,535 original Ward residual checks, and 280 generator value checks;
+- 56,898 nonzero ordered rows and 253,278 nonzero coefficients; all five actual RHS columns are integral (common denominator one).
+
+The [executed independent receipt](batch-rhs-0024-0-independent-review.json) pins the complete archive and JSON receipt. Local execution used the native summary independently decoded from the pinned compressed input in JavaScript (same native brackets and weights; distinct arithmetic and row verification). The Python reviewer also accepts the original authenticated compressed native archive directly. Reproduce from repository root after downloading the named artifact ZIP:
+
+```sh
+python3 -B algorithms/f4_spectator_syzygy_20261213/review_batch_rhs_archive.py \
+    batch-rhs-0024-0.zip \
+    algorithms/f4_seventh_extension_20261212/native.b64 \
+    review.json
+```
+
+The script and executed receipt were fetched back with exact Git blob hashes `31be6ec122bcf922dc93415bd762e24557b88696` and `a3586874f414caad467d780c5e4df123e8435c8c`, equal to the local files. This independent review authenticates the archived generator values and all literal RHS relations, not a second independent Casimir evaluation of the generator values themselves; the batch evaluator's earlier archived native control remains the direct comparison of that recurrence.
+
+The full scalar system for this column has 63,611 native scalar coordinates, 147,335 Ward equations, and 57,674 matter equations. Its affine solve is still executing; 63,572 is the required scalar Ward rank, not an accepted rank from this affine job. Separate exact residual and direct modular rank review remain mandatory.
+
+After confirming previous indexed 0024/2 and both 1014/0–1 recoveries failed, the distinct failed columns 0024/1, 0024/2, 1014/0 and 1014/1 have been registered in [run 50141654542](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50141654542) at commit `2dc8f9204908792faabf2551c6cb4de24d264347`, reusing their complete verified native Ward archives under the unchanged separate nonbenchmark profile. No duplicate of the active 0024/0 affine solve or 0015/0 recovery. The former 0006/1 job also failed; the larger types and 0104 Ward reconstruction still need completion. PR22 already contains the complete negative registered SU3 chain; no new SU3 scan is needed for that chain.
+
+Canonical score remains 76/100; no gate or ledger changes. Complete all incident matter columns, both homogeneous dual directions, both composed compatibility equations, global augmented membership and the fourth-order chain before any relevant gate credit. No projections or physical claims.
