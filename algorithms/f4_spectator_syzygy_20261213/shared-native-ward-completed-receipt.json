@@ -1,0 +1,116 @@
+{
+  "scope": "Completed full native RHS Ward presentations only; actual matter RHS and affine membership still pending",
+  "date_utc": "2026-12-17",
+  "canonical_main_score": 76,
+  "score_credit": 0,
+  "producer_run": 50002973773,
+  "producer_commit": "5a55fa9e5d19397d520132183cd7f6a446e1d7eb",
+  "records": [
+    {
+      "label": "0015",
+      "standard": 142379,
+      "rows": 315401,
+      "rank": 142287,
+      "free": 92,
+      "matter": 483850,
+      "updates": 11380818,
+      "peak": 292,
+      "row_sha256": "e209e9a8de42591ec7d7c0a33cf1448ad6145f0af47d1826a44e24244db348a4",
+      "artifact": 17092715490,
+      "artifact_sha256": "99cae7eb54bba97e1f4e3efc36042786edb659b8616f3577b52f401487e3a76e",
+      "job": 154134119494,
+      "elapsed_seconds": 242.17,
+      "peak_kib": 2681776,
+      "exact_row_residual_checks": 1577005
+    },
+    {
+      "label": "1014",
+      "standard": 93751,
+      "rows": 190148,
+      "rank": 93564,
+      "free": 187,
+      "matter": 312444,
+      "updates": 17995667,
+      "peak": 617,
+      "row_sha256": "9af20e53eb17f7abf34f3b48a576bfb921b6aecf969ff3f2a86853713c3a1931",
+      "artifact": 17092973021,
+      "artifact_sha256": "1875dbf7fc3a0af16201a39c98d7aecc32a7b2f7c2aee97aec373ed6843069a7",
+      "job": 154134119543,
+      "elapsed_seconds": 872.84,
+      "peak_kib": 4284052,
+      "exact_row_residual_checks": 950740
+    },
+    {
+      "label": "0024",
+      "standard": 18384,
+      "rows": 37107,
+      "rank": 18328,
+      "free": 56,
+      "matter": 57674,
+      "updates": 671922,
+      "peak": 129,
+      "row_sha256": "c2ae8500bf1b0812d238f3dfa6dadddb180fc31a876252779999d50392c8b9e7",
+      "artifact": 17092221761,
+      "artifact_sha256": "6ea3a45da1e3f2625c7994135e9e4c25b1d13b90ea7d5ad33a96d595b09b00f7",
+      "job": 154134119610,
+      "elapsed_seconds": 21.95,
+      "peak_kib": 223952,
+      "exact_row_residual_checks": 185535
+    }
+  ],
+  "totals": {
+    "standard": 254514,
+    "ward_rows": 542656,
+    "rank": 254179,
+    "free": 335,
+    "exact_row_residual_checks": 2713280
+  },
+  "independent_character_inventory_blob": "4f4c8336dc9db3541b5f366c0f35a8988083b300",
+  "independent_integer_review": {
+    "run": 50023190754,
+    "commit": "444c38cff2f00ede1d6c44cc2f485eb66d470539",
+    "status": "registered, native independent modular results pending",
+    "generic_local_exact_rank_comparisons": 480,
+    "nontrivial_elimination_controls": 418
+  },
+  "new_final_column_campaign": {
+    "run": 50022505944,
+    "commit": "bc8968b2465385fcefe35c2649aa685881fce9b2",
+    "columns": [
+      [
+        "1014",
+        2
+      ],
+      [
+        "2004",
+        0
+      ],
+      [
+        "2004",
+        1
+      ],
+      [
+        "2004",
+        2
+      ],
+      [
+        "0104",
+        0
+      ],
+      [
+        "0006",
+        0
+      ],
+      [
+        "0006",
+        1
+      ]
+    ],
+    "status": "executing; no completed matter system yet",
+    "profile": "nonbenchmark; 250-minute Ward jobs; 360-minute single-column recovery jobs; one core and 12 GiB address-space limit"
+  },
+  "other_pending_runs": [
+    49985265836,
+    50002973773
+  ]
+}
