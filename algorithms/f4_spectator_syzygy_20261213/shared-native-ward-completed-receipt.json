@@ -158,7 +158,8 @@
       "status": "failed MemoryError",
       "peak_kib": 12503300,
       "elapsed_seconds": 210.1,
-      "job": 154199279909
+      "job": 154199279897,
+      "failure": "incidence set insertion during exact elimination, after pivot 410000; no Ward artifact"
     }
   },
   "other_pending_runs": [
@@ -190,6 +191,41 @@
       17100893548,
       17100687632,
       17100943409
+    ]
+  },
+  "multicopy_affine_control": {
+    "run": 50024202513,
+    "commit": "7d17d2ecef4ce492efba134deb83d83ea3865dc9",
+    "status": "all controls and independent native three-column shared-old review passed",
+    "synthetic_cases": 32,
+    "synthetic_particular_checks": 784,
+    "synthetic_homogeneous_checks": 1064,
+    "native_coordinates": 1117,
+    "auxiliary_coordinates": 25,
+    "old_parameter_coordinates": 3,
+    "rows": 607,
+    "fixed_rank": 191,
+    "augmented_rank": 191,
+    "homogeneous_dimension": 951,
+    "admissible_old_dimension": 3,
+    "exact_homogeneous_residuals": 577257,
+    "exact_old_parametric_residuals": 1821,
+    "complete_columns": 3,
+    "required_columns": 18,
+    "independent_prime": 1000037,
+    "artifacts": [
+      {
+        "id": 17100417909,
+        "sha256": "ae1dec84a4e0eb23a531ab7d06d573d3faecb806e0da235afc9435340962e43c"
+      },
+      {
+        "id": 17102090785,
+        "sha256": "aa74d92a6d9c11266f7033cfa4090c118ed5696bb447e3c65037998c6af01268"
+      },
+      {
+        "id": 17102151775,
+        "sha256": "38f1aeb397185caecd8d640114ac9bb1c40cf1fea63f6fdfd16ccdb4e6199b09"
+      }
     ]
   }
 }
