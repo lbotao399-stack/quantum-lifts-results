@@ -1,4 +1,4 @@
-name: F4 1015 exact failed RHS recovery and affine review
+name: F4 1015 complete modular-reconstructed affine review
 on:
   push:
     branches: [research/f4-spectator-syzygy-20261213]
@@ -7,42 +7,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  rhs:
-    runs-on: ubuntu-latest
-    timeout-minutes: 120
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          name: f4-1006-remaining-1015-0
-          run-id: 49887747410
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/failed
-      - uses: actions/download-artifact@v4
-        with:
-          name: old-dual-word-receipt
-          run-id: 49238080514
-          github-token: ${{ github.token }}
-          path: ${{ runner.temp }}/packet
-      - name: Exact factor recovery with independent full ghost Gram control
-        run: |
-          set -euo pipefail
-          python3 -m pip install python-flint==0.8.0
-          python3 -B algorithms/f4_to80_20261213/bundle.py --restore --output "$RUNNER_TEMP/ghost"
-          ulimit -v 12582912
-          ulimit -f 2097152
-          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
-          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/resume_1015_rhs.py --previous "$RUNNER_TEMP/failed/type-matter-receipt.json" --packet "$RUNNER_TEMP/packet" --ghost-cert "$RUNNER_TEMP/ghost/exact-kernels.json" --work "$RUNNER_TEMP/recovery"
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: f4-1015-recovered-rhs
-          path: |
-            ${{ runner.temp }}/recovery/type-matter-receipt.json
-            ${{ runner.temp }}/recovery/ghost-gram.json
-            ${{ runner.temp }}/recovery/evaluator-failure.txt
   affine:
-    needs: rhs
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -50,6 +15,8 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: f4-1015-recovered-rhs
+          run-id: 49912365540
+          github-token: ${{ github.token }}
           path: ${{ runner.temp }}/recovery
       - run: |
           set -euo pipefail
@@ -57,6 +24,7 @@ jobs:
           ulimit -v 12582912
           ulimit -f 2097152
           core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          python3 -B algorithms/f4_spectator_syzygy_20261213/ward_kernel_reconstruct.py
           mkdir "$RUNNER_TEMP/affine"
           /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/resume_1015_affine.py "$RUNNER_TEMP/recovery/type-matter-receipt.json" "$RUNNER_TEMP/affine/type-matter-receipt.json"
       - uses: actions/upload-artifact@v4
