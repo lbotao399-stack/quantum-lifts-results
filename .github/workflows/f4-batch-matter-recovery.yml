@@ -46,7 +46,10 @@ jobs:
       max-parallel: 4
       matrix:
         include:
-          - {label: '0024', column: 0}
+          - {label: '0024', column: 1}
+          - {label: '0024', column: 2}
+          - {label: '1014', column: 0}
+          - {label: '1014', column: 1}
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
