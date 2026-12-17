@@ -257,3 +257,22 @@ Canonical score 76/100. Full actual affine membership across all
 homogeneous dual directions and both composed compatibility rows,
 and the fourth-order decision remain mandatory. No gate or ledger
 change.
+
+
+## Continuation — December 17, 2026, 13:37 UTC
+
+Both independent native modular reviews passed in [run 50044001628](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50044001628). The [accepted receipt](ward-0006-2004-independent-accepted.json) pins both ordered row digests and review artifacts. At prime 1000037, the independent ranks equal the complete character upper bounds: 655647 and 291348. The exact rational ranks follow, retaining all 81 and 251 homogeneous directions. Together the reviews replay 2155750 equations, 10134871 nonzero coefficients and 76272545 modular row updates. The producer checked 10778750 original-row rational residuals. The independent arithmetic shares the authenticated native row generator and character inventory. The 0104 streaming recovery remains active.
+
+All four RHS workers in run 50002973773 failed at the step or factor cap. In particular 0024/2 exhausted 14469.03 CPU seconds with peak RSS 471208 KiB, without completing a nonzero-support old block. Block 0006 has 61 mark nodes and 284 transitions. Failed archive 17111769159 retains the five completed zero blocks and exact input. This failure does not establish an obstruction. Do not duplicate active 1014/2, 2004 or 0006 workers in run 50022505944.
+
+### Exact sparse exterior metric join
+
+For an ordered exterior word, its pairing with a second word is the determinant of their native metric submatrix. Enumerate the nonzero entries of each first-word row, choosing distinct second indices. On appending an index, multiply by minus one for each previously selected index larger than it. Sum all products at the same second-word mask. This is the complete Leibniz determinant grouped by mask; a mask without a matching has identically zero determinant. The F4 native metric has a unique opposite-root partner for every non-Cartan root and a four-dimensional Cartan block.
+
+The new evaluator replaces the terminal seed scan by this exact matching join and retains every seed coefficient. At every nonterminal inner Casimir node, the original integral root coefficients multiply child values, which are summed before division by the common denominator. The recurrence is unchanged over Q. Bounded partial memo eviction replaces simultaneous cache clearing, with larger entry caps and the same external memory limit. No speedup or bounded coefficient growth is claimed.
+
+The independent BigInt [generic determinant control](review_indexed_metric.js) passed 108224 exact comparisons against a recursive Laplace determinant on 32 deterministic sparse seven-by-seven matrices, including 16144 nonzero pairings and 507 cancellations, at all exterior degrees zero through five. The C++ native control registers all 22100 triple words and 20000 deterministic quintuple words, with all possible Cartan completions and complete opposite-root support.
+
+[Run 50066937958](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50066937958) first compares the complete archived 0008 RHS and additive block sums, then runs the native metric control, then attempts the previously failed 0024/2 full RHS, affine solve and independent native review using the certified Ward archive. All 57674 original rows and five old values (288370 rational RHS entries) remain. This is a separate nonbenchmark profile with the original 12 GiB address-space cap, one production core and the same factor cap. At this checkpoint the archive control is executing; the C++ control and full RHS are not yet accepted.
+
+PR22 already reports the complete negative level-29/30 SU3 second-order window including the original specified charge chain. Do not duplicate it or count it as a positive differential. Canonical main remains 76/100. Full ten-type affine assembly, global 30112 native coordinates, both homogeneous dual directions, both composed compatibility rows and fourth-order membership remain mandatory. No projections, ledger changes, merges or gate credit.
