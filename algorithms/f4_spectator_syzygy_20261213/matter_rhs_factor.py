@@ -48,7 +48,7 @@ def compute(m,t,matter,tensor,evaluate=None):
     inp += ['F '+' '.join(map(str,k)) for k in keys]
     inp += ['M %d %d %d %d'%(m.mask(x),m.mask(y),a,b) for a,b,x,y in queries]
     print('FACTORED_RHS_PLAN',len(basis),len(rows),len(free),len(matter),len(tensor),len(keys),incidences,flush=True)
-    z=m.run('./eval-old','--factor',input='\n'.join(inp)+'\n',text=True,capture_output=True,timeout=5400)
+    z=m.run('./eval-old','--factor',input='\n'.join(inp)+'\n',text=True,capture_output=True,timeout=int(os.environ.get('F4_FACTOR_TIMEOUT','5400')))
     print(z.stderr,flush=True)
     assert 'FACTOR_HIGHEST' in z.stderr and 'FACTOR_QUERIES' in z.stderr
     vals=[tuple(map(F,s.split())) for s in z.stdout.splitlines()]
