@@ -91,7 +91,7 @@ def control(packet,archive,work,label):
     Path('full.txt').write_bytes((m.OLD/'full.txt').read_bytes())
     for d in ('exact','qx'):copytree(packet/d,work/d)
     m.run(sys.executable,m.OLD/'prepare.py')
-    m.run('g++','-O3','-std=c++17','-I',m.OLD,m.HERE/'matter_factor_evaluator.cpp','-lgmpxx','-lgmp','-o','eval-old')
+    m.run('g++','-O3','-std=c++17','-I',m.OLD,m.HERE/('matter_factor_evaluator_bounded.cpp' if os.environ.get('F4_BOUNDED_FACTOR')=='1' else 'matter_factor_evaluator.cpp'),'-lgmpxx','-lgmp','-o','eval-old')
     tensor={(tuple(u),tuple(v)):F(z) for u,v,z in a['ghost']['tensor']}
     t=tuple(-v for v in a['terminal']);matter=sorted(m.all_matter(t))
     assert len(matter)==a['literal_matter_rows']
