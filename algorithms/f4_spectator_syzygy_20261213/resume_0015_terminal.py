@@ -55,22 +55,22 @@ def control():
         n=70
         terminal=[[F(rng.randrange(-17,18),rng.randrange(1,9)) for _ in range(5)] for i in range(22)]
         edges={i:[(rng.randrange(i+1,n),F(rng.randrange(-9,10),rng.randrange(1,8))) for j in range(12)] for i in range(n-22)}
-        # Independent forward propagation from each source.
+        # Reverse exact recurrence once per disjoint terminal sum.
+        result=[[F(0)]*5 for i in range(n-22)]
+        for part in range(PARTS):
+            vals=[[F(0)]*5 for i in range(n)]
+            for i in range(22):
+                if i%PARTS==part:vals[n-22+i]=terminal[i][:]
+            for i in range(n-23,-1,-1):
+                vals[i]=[sum(c*vals[j][k] for j,c in edges[i]) for k in range(5)]
+                for k in range(5):result[i][k]+=vals[i][k]
+        # Independent forward propagation from every source.
         for start in range(n-22):
             coeff=[F(0)]*n;coeff[start]=F(1)
             for i in range(start,n-22):
                 for j,c in edges[i]:coeff[j]+=coeff[i]*c
             expected=[sum(coeff[n-22+i]*terminal[i][k] for i in range(22)) for k in range(5)]
-            # Reverse exact recurrence, separately for each disjoint terminal sum.
-            result=[F(0)]*5
-            for part in range(PARTS):
-                vals=[[F(0)]*5 for i in range(n)]
-                for i in range(22):
-                    if i%PARTS==part:vals[n-22+i]=terminal[i][:]
-                for i in range(n-23,start-1,-1):
-                    vals[i]=[sum(c*vals[j][k] for j,c in edges[i]) for k in range(5)]
-                for k in range(5):result[k]+=vals[start][k]
-            assert result==expected
+            assert result[start]==expected
             checks+=5
     print('TERMINAL_PARTITION_EXACT_CONTROL',checks,flush=True)
 
