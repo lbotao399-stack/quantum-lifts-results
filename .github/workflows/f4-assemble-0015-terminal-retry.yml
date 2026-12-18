@@ -1,0 +1,75 @@
+name: F4 0015 full authenticated terminal assembly retry
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-assemble-0015-terminal-retry.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-ward-0015
+          run-id: 50002973773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/native-ward
+      - name: Verify complete disjoint terminal sum and all other accepted contributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          root=algorithms/f4_spectator_syzygy_20261213
+          mkdir "$RUNNER_TEMP/parts" "$RUNNER_TEMP/shards"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17185858287/zip" > "$RUNNER_TEMP/failed.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/50307547791/artifacts?per_page=100" > "$RUNNER_TEMP/terminal-artifacts.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/50218928571/artifacts?per_page=100" > "$RUNNER_TEMP/previous-artifacts.json"
+          jq -e '[.artifacts[] | select(.name|startswith("terminal-0015-1013-"))] | length == 11' "$RUNNER_TEMP/terminal-artifacts.json"
+          jq -e '[.artifacts[] | select((.name|startswith("resume-0015-")) and .name!="resume-0015-1013")] | length == 14' "$RUNNER_TEMP/previous-artifacts.json"
+          jq -r '.artifacts[] | select(.name|startswith("terminal-0015-1013-")) | [.id,.digest,.name] | @tsv' "$RUNNER_TEMP/terminal-artifacts.json" |
+          while IFS=$'\t' read -r id digest name; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$name.zip"
+            printf '%s  %s\n' "${digest#sha256:}" "$RUNNER_TEMP/$name.zip" | sha256sum -c -
+            unzip -q "$RUNNER_TEMP/$name.zip" -d "$RUNNER_TEMP/parts/$name"
+            mv "$RUNNER_TEMP/$name.zip" "$RUNNER_TEMP/github-actions-artifact-$id.zip"
+          done
+          jq -r '.artifacts[] | select((.name|startswith("resume-0015-")) and .name!="resume-0015-1013") | [.id,.digest,.name] | @tsv' "$RUNNER_TEMP/previous-artifacts.json" |
+          while IFS=$'\t' read -r id digest name; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$name.zip"
+            printf '%s  %s\n' "${digest#sha256:}" "$RUNNER_TEMP/$name.zip" | sha256sum -c -
+            unzip -q "$RUNNER_TEMP/$name.zip" -d "$RUNNER_TEMP/shards/$name"
+          done
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17246412376/zip" > "$RUNNER_TEMP/github-actions-artifact-17246412376.zip"
+          python3 -B "$root/audit_0015_terminal_complete.py" "$RUNNER_TEMP" | tee "$RUNNER_TEMP/complete-terminal-audit.txt"
+          python3 -B "$root/resume_0015_terminal.py" combine "$RUNNER_TEMP/parts" "$RUNNER_TEMP/shards/resume-0015-1013"
+          python3 -m pip install python-flint==0.8.0 sympy
+          python3 -B algorithms/f4_to80_20261213/bundle.py --restore --output "$RUNNER_TEMP/ghost"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B "$root/resume_batch_shards.py" assemble --failed "$RUNNER_TEMP/failed.zip" --shards "$RUNNER_TEMP/shards" --packet "$RUNNER_TEMP/packet" --ghost-cert "$RUNNER_TEMP/ghost/exact-kernels.json" --cache "$RUNNER_TEMP/native-ward/ward.gz" --work "$RUNNER_TEMP/recovery"
+          (cd "$RUNNER_TEMP/recovery" && zip -q -r "$RUNNER_TEMP/local-rhs.zip" type-matter-receipt.json factor-checkpoints)
+          /usr/bin/time -v taskset -c "$core" python3 -B "$root/review_batch_rhs_archive.py" "$RUNNER_TEMP/local-rhs.zip" algorithms/f4_seventh_extension_20261212/native.b64 "$RUNNER_TEMP/review.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reviewed-0015-terminal-assembly-retry
+          path: |
+            ${{ runner.temp }}/recovery/type-matter-receipt.json
+            ${{ runner.temp }}/recovery/factor-checkpoints
+            ${{ runner.temp }}/review.json
+            ${{ runner.temp }}/complete-terminal-audit.txt
+            ${{ runner.temp }}/terminal-artifacts.json
+            ${{ runner.temp }}/previous-artifacts.json
+            ${{ runner.temp }}/shards/resume-0015-1013/shard.json
+          if-no-files-found: error
