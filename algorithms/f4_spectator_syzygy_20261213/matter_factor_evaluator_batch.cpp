@@ -119,7 +119,62 @@ void read_tensor(){
 #include <cassert>
 #include <map>
 #include <unordered_map>
+#include "exact_spill_frontier.h"
+// Identical normalized integer transport with bounded pending state count.
+// The exact coefficient sum is combined across all spilled runs before
+// a height is processed.  Strict root-height descent guarantees completeness.
+static VQ spill_batch_extremal(Extremal& a,const vector<pair<Pair,QQ>>& input,int n,size_t cap){
+    ZZ common=1;
+    vector<pair<Pair,QQ>> starts;
+    for(const auto& [p,c]:input){
+        const auto& scale=scale_at(a,wt(p[0]));
+        if(!scale.possible||c==0)continue;
+        QQ x=c/scale.denominator;
+        ZZ d=x.get_den();
+        mpz_lcm(common.get_mpz_t(),common.get_mpz_t(),d.get_mpz_t());
+        starts.emplace_back(p,move(x));
+    }
+    ExactSpillFrontier frontier(cap);
+    for(const auto& [p,x]:starts){
+        ZZ d=x.get_den();assert(common%d==0);
+        long long h=ht(a.alpha+wt(p[0]));assert(h>=0);
+        frontier.add(h,{p[0],p[1]},x.get_num()*(common/d));
+    }
+    VZ total(n);size_t visits=0,edges=0,terminal=0;
+    frontier.drain([&](long long h,const ExactSpillFrontier::Key& key,const ZZ& c){
+        Pair p{M(key[0]),M(key[1])};
+        ++visits;const auto& scale=scale_at(a,wt(p[0]));assert(scale.possible);
+        assert(h==ht(a.alpha+wt(p[0])));
+        if(scale.terminal){
+            assert(h==0);++terminal;
+            VZ v=extremal_integer(a,p,n);
+            if(!v.empty())for(int j=0;j<n;j++)total[j]+=c*v[j];
+            return;
+        }
+        assert(h>0);
+        for(int k=0;k<24;k++)if(scale.multiplier[k]!=0){
+            int e=pos[k],f=neg[k];long long next=h-ht(w[e]);assert(next>=0&&next<h);
+            ZZ base=c*scale.multiplier[k]*(-D[e][f]);
+            raising(p[0],f,[&](M x,int i){
+                raising(p[1],e,[&](M y,int j){
+                    if(i&&j){frontier.add(next,{x,y},base*(i*j));++edges;}
+                });
+            });
+        }
+    });
+    VQ out(n);
+    for(int j=0;j<n;j++){out[j]=QQ(total[j],common);out[j].canonicalize();}
+    cerr<<"SPILL_GHOST "<<starts.size()<<" "<<visits<<" "<<edges<<" "<<terminal
+        <<" PEAK "<<frontier.peak<<" RUNS "<<frontier.spills<<" MERGES "<<frontier.merges
+        <<" WRITTEN "<<frontier.written<<" READ "<<frontier.read<<"\n";
+    return out;
+}
 static VQ batch_extremal(Extremal& a, const vector<pair<Pair,QQ>>& input,int n){
+    if(const char* s=getenv("F4_SPILL_FRONTIER")){
+        char* end=nullptr;unsigned long cap=strtoul(s,&end,10);
+        assert(end&&*end==0&&cap>0);
+        return spill_batch_extremal(a,input,n,cap);
+    }
     using Layer=unordered_map<Pair,ZZ,PairHash>;
     map<long long,Layer,greater<long long>> layers;
     ZZ common=1;
