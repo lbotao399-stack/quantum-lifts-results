@@ -1,0 +1,136 @@
+name: F4 completed 1014 column zero native affine critical path
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-1014-column0-affine.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-ward-1014
+          run-id: 50002973773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/native-ward
+      - name: Independently authenticate all disjoint additive contributions and assemble literal RHS
+        env:
+          GH_TOKEN: ${{ github.token }}
+          F4_1014_COLUMN: '0'
+        run: |
+          set -euo pipefail
+          root=algorithms/f4_spectator_syzygy_20261213
+          mkdir "$RUNNER_TEMP/archives" "$RUNNER_TEMP/shards"
+          for id in $(python3 -B -c 'import sys; sys.path.insert(0,"algorithms/f4_spectator_syzygy_20261213"); from audit_1014_complete_column0 import PINS; print(*PINS)'); do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/archives/github-actions-artifact-$id.zip"
+          done
+          python3 -B "$root/audit_1014_complete_column0.py" "$RUNNER_TEMP/archives" > "$RUNNER_TEMP/audit.json"
+          jq -e '.full_sum_sha256=="c9b79e5c2e8c26b2496140d97f93af633d6c6a6aca3875d8d9b53349289b7897" and .block_entries==959350 and .shard_sum_checks==411150 and .full_sum_checks==27410' "$RUNNER_TEMP/audit.json"
+          for id in $(jq -r '.groups[]' "$RUNNER_TEMP/audit.json"); do
+            unzip -q "$RUNNER_TEMP/archives/github-actions-artifact-$id.zip" -d "$RUNNER_TEMP/shards/$id"
+          done
+          python3 -m pip install python-flint==0.8.0 sympy
+          python3 -B algorithms/f4_to80_20261213/bundle.py --restore --output "$RUNNER_TEMP/ghost"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B "$root/resume_batch_1014.py" assemble --failed "$RUNNER_TEMP/archives/github-actions-artifact-17176159689.zip" --shards "$RUNNER_TEMP/shards" --packet "$RUNNER_TEMP/packet" --ghost-cert "$RUNNER_TEMP/ghost/exact-kernels.json" --cache "$RUNNER_TEMP/native-ward/ward.gz" --work "$RUNNER_TEMP/recovery"
+          printf '%s  %s\n' c9b79e5c2e8c26b2496140d97f93af633d6c6a6aca3875d8d9b53349289b7897 "$RUNNER_TEMP/recovery/factor-checkpoints/stdout.txt" | sha256sum -c -
+          (cd "$RUNNER_TEMP/recovery" && zip -q -r "$RUNNER_TEMP/local-rhs.zip" type-matter-receipt.json factor-checkpoints)
+          /usr/bin/time -v taskset -c "$core" python3 -B "$root/review_batch_rhs_archive.py" "$RUNNER_TEMP/local-rhs.zip" algorithms/f4_seventh_extension_20261212/native.b64 "$RUNNER_TEMP/review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-1014-0-native-rhs
+          path: |
+            ${{ runner.temp }}/recovery/type-matter-receipt.json
+            ${{ runner.temp }}/recovery/factor-checkpoints
+            ${{ runner.temp }}/review.json
+            ${{ runner.temp }}/audit.json
+          if-no-files-found: error
+  scalar:
+    needs: assemble
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: reviewed-1014-0-native-rhs
+          path: ${{ runner.temp }}/rhs
+      - name: Complete exact scalar Ward presentation for all coordinates
+        timeout-minutes: 330
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/scalar_incidence_affine.py prepare "$RUNNER_TEMP/rhs/recovery/type-matter-receipt.json" "$RUNNER_TEMP/scalar-ward.gz"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scalar-ward-1014-exact
+          path: ${{ runner.temp }}/scalar-ward.gz
+          if-no-files-found: error
+  affine:
+    needs: [assemble, scalar]
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: reviewed-1014-0-native-rhs
+          path: ${{ runner.temp }}/rhs
+      - uses: actions/download-artifact@v4
+        with:
+          name: scalar-ward-1014-exact
+          path: ${{ runner.temp }}/scalar
+      - name: Full native affine solve retaining all five old coordinates
+        timeout-minutes: 330
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/bounded_scalar_affine.py affine --receipt "$RUNNER_TEMP/rhs/recovery/type-matter-receipt.json" --cache "$RUNNER_TEMP/scalar/scalar-ward.gz" --output "$RUNNER_TEMP/affine.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-1014-0-affine
+          path: ${{ runner.temp }}/affine.json
+          if-no-files-found: error
+  review:
+    needs: affine
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-1014-0-affine
+          path: ${{ runner.temp }}/affine
+      - name: Independent full original equation residual and modular rank review
+        timeout-minutes: 330
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/review_scalar_incidence_affine.py "$RUNNER_TEMP/affine/affine.json" "$RUNNER_TEMP/review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-1014-0-affine
+          path: ${{ runner.temp }}/review.json
+          if-no-files-found: error
