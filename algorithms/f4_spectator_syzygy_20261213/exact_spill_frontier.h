@@ -29,6 +29,7 @@ public:
  ExactSpillFrontier(const ExactSpillFrontier&)=delete;
  ExactSpillFrontier& operator=(const ExactSpillFrontier&)=delete;
  void add(long long h,Key key,const Z& x){
+   if(draining)assert(h<active_height);
    if(x==0)return;
    auto& L=memory[h];auto [it,fresh]=L.try_emplace(key,x);
    if(fresh){++pending;peak=std::max(peak,pending);}
@@ -36,9 +37,10 @@ public:
    if(pending>=cap)flush();
  }
  template<class Fn> void drain(Fn fn){
+   assert(!draining);draining=true;
    flush();
    while(!runs.empty()){
-     auto it=runs.begin();long long h=it->first;
+     auto it=runs.begin();long long h=it->first;active_height=h;
      auto files=std::move(it->second);runs.erase(it);
      // All subsequent additions have smaller height.  Thus all contributions
      // to h are already present, including those spilled in earlier passes.
@@ -57,11 +59,11 @@ public:
      merge(files,[&](const Key& k,const Z& x){fn(h,k,x);});
      flush();
    }
-   assert(pending==0&&memory.empty());
+   assert(pending==0&&memory.empty());draining=false;
  }
 private:
  std::string directory;
- size_t serial=0;
+ size_t serial=0;bool draining=false;long long active_height=0;
  std::map<long long,Layer,std::greater<long long>> memory;
  std::map<long long,std::vector<std::string>,std::greater<long long>> runs;
  std::string new_name(){return directory+"/"+std::to_string(serial++);}
@@ -71,9 +73,9 @@ private:
    assert(mpz_out_raw(f,x.get_mpz_t())>0);++written;
  }
  bool read_record(FILE* f,Key& k,Z& x){
-   size_t n=fread(k.data(),sizeof(k[0]),2,f);
+   size_t n=fread(k.data(),1,sizeof(k[0])*2,f);
    if(n==0){assert(feof(f)&&!ferror(f));return false;}
-   assert(n==2);assert(mpz_inp_raw(x.get_mpz_t(),f)>0);assert(x!=0);++read;return true;
+   assert(n==sizeof(k[0])*2);assert(mpz_inp_raw(x.get_mpz_t(),f)>0);assert(x!=0);++read;return true;
  }
  void flush(){
    for(auto& [h,L]:memory)if(!L.empty()){
