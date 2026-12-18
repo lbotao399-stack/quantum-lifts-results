@@ -163,7 +163,23 @@ def combine(directory,output):
     block=(LABEL+' 3336\n').encode()+raw
     (output/('block-'+LABEL+'.txt')).write_bytes(block)
     (output/'stdout.txt').write_bytes(raw)
-    (output/'stderr.txt').write_text(''.join(logs))
+    # Each partial evaluator reports completion of its own contribution.
+    # Preserve all eleven original records under a distinct tag, then emit
+    # one aggregate completion only AFTER the full disjoint rational sum.
+    # The downstream literal verifier must still require unique full blocks.
+    partial_records=[line for log in logs for line in log.splitlines()
+                     if line.startswith('BLOCK_COMPLETE ')]
+    assert len(partial_records)==PARTS
+    assert all(line.split()[1:3]==[LABEL,'3336'] for line in partial_records)
+    combined_log=''.join(logs)
+    combined_log=combined_log.replace('BLOCK_COMPLETE '+LABEL+' ',
+                                     'TERMINAL_PART_BLOCK_COMPLETE '+LABEL+' ')
+    combined_log+=f'BLOCK_COMPLETE {LABEL} 3336 TERMINAL_PARTS {PARTS} SHA256 {base.sha(block)}\n'
+    assert [line for line in combined_log.splitlines() if line.startswith('BLOCK_COMPLETE ')]==[
+        f'BLOCK_COMPLETE {LABEL} 3336 TERMINAL_PARTS {PARTS} SHA256 {base.sha(block)}']
+    assert [line.removeprefix('TERMINAL_PART_') for line in combined_log.splitlines()
+            if line.startswith('TERMINAL_PART_BLOCK_COMPLETE ')]==partial_records
+    (output/'stderr.txt').write_text(combined_log)
     (output/'input.sha256').write_text(base.INPUT_SHA+'\n')
     rec=dict(group=LABEL,selected=[LABEL],active=base.LABELS,input_sha256=base.INPUT_SHA,
         blocks={LABEL:base.sha(block)},source_sha256=source_hash,exact_sum_checks=16680,
