@@ -1,0 +1,87 @@
+name: F4 complete 0005 shared old ghost weight recurrence
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-0005-shared-weight-batch.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Independent exact control and native compiler admission
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          python3 -B "$p/review_weight_block_ghost.py"
+          PYTHONPATH="$p" python3 -B -c 'from weight_block_0005_restart import patched_source;print(patched_source())' > "$RUNNER_TEMP/weight-batch.cpp"
+          g++ -O2 -std=c++17 -I algorithms/f4_seventh_extension_20261212 -I "$p" -fsyntax-only "$RUNNER_TEMP/weight-batch.cpp"
+  transport:
+    needs: control
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        order: [right,left]
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - name: Complete old 0005 weight blocks in both native 0006 target columns
+        timeout-minutes: 340
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ORDER: ${{ matrix.order }}
+        run: |
+          set -euo pipefail
+          for spec in 17125106720:old0 17150291447:old1 17206987931:failure0 17289786789:failure1; do
+            id=${spec%:*}
+            name=${spec#*:}
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$name.zip"
+          done
+          python3 -m pip install python-flint==0.8.0 sympy
+          df -h "$RUNNER_TEMP"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/weight_block_0005_restart.py run --order "$ORDER" --old0 "$RUNNER_TEMP/old0.zip" --old1 "$RUNNER_TEMP/old1.zip" --failure0 "$RUNNER_TEMP/failure0.zip" --failure1 "$RUNNER_TEMP/failure1.zip" --packet "$RUNNER_TEMP/packet" --work "$RUNNER_TEMP/work" --out "$RUNNER_TEMP/out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shared-weight-0005-${{ matrix.order }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+  compare:
+    needs: transport
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: shared-weight-0005-left
+          path: ${{ runner.temp }}/left
+      - uses: actions/download-artifact@v4
+        with:
+          name: shared-weight-0005-right
+          path: ${{ runner.temp }}/right
+      - name: Exact comparison of every terminal and original query coefficient
+        run: |
+          set -euo pipefail
+          python3 -B algorithms/f4_spectator_syzygy_20261213/weight_block_0005_restart.py compare --left "$RUNNER_TEMP/left" --right "$RUNNER_TEMP/right" --output "$RUNNER_TEMP/independent-review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: shared-weight-0005-accepted
+          path: |
+            ${{ runner.temp }}/right
+            ${{ runner.temp }}/independent-review.json
+          if-no-files-found: error
