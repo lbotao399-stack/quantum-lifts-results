@@ -26,6 +26,23 @@ def patched_source():
         'int main(int argc,char**argv){',
         '''#include "weight_block_0004_compressed.h"
 int main(int argc,char**argv){
+ if(argc==2&&string(argv[1])=="--storage-control"){
+   size_t checks=0;
+   for(int mode=0;mode<4;mode++){
+     VZ v(257);
+     ZZ scale=(ZZ(1)<<4096)+31337;
+     for(int i=0;i<257;i++){
+       if(mode==0||i%11==0)continue;
+       v[i]=ZZ(i*i-12345)*(ZZ(1)<<(i%113));
+       if(mode==1)v[i]*=scale;
+       if(mode==3)v[i]=ZZ(i%2?1:-1);
+     }
+     weight_block_ghost::write_layer("storage-control.zst",v);
+     auto w=weight_block_ghost::read_layer("storage-control.zst",v.size());
+     assert(w==v);checks+=v.size();assert(std::filesystem::remove("storage-control.zst"));
+   }
+   cerr<<"LOSSLESS_LAYER_CONTROL "<<checks<<endl;return 0;
+ }
  if(argc==7&&string(argv[1])=="--weight-ghost"){
    weight_block_ghost::run(argv[2],argv[3],argv[4],argv[5],argv[6]);return 0;
  }''')
