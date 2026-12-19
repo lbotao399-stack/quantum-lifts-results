@@ -387,3 +387,26 @@ For the distinct 0004/0 contribution, all four terminal artifacts from run 50472
 The same local calculation assembled the 33 distinct available old blocks for target column 0, checking 552915 input rational coefficients and all 16755 partial sum entries by two exact arithmetic routes. The partial sum has 13461 nonzero entries and common column denominators (43,1,1,1,1); SHA256 951ce2a736dbc793e955d51320084836db0f0e881ac7c53496c2e762387d1434. This file is explicitly named PARTIAL_NOT_RHS.txt. Exactly two old blocks, 0013 and 0022, remain absent from this sum. It must never be admitted as the full RHS or used to decide membership before the two missing contributions are assembled. The remaining 0004/1 and 0013/0022 terminal recovery jobs were active or queued at lookup; no duplicate native work was registered.
 
 The complete SU3 level-29 chain and through-30 negative window are already decided on PR22. The ten-column coupled F4 result is unchanged. Global third/fourth-order membership, the remaining incident columns, both composed compatibility rows and both homogeneous dual directions remain mandatory. No projection, new SU3 scan, ledger modification, merge, or new score credit; canonical main remains 76/100 (46/67).
+
+
+## Continuation — December 19, 2026, failed 0004/1 terminal and lossless weight-layer recovery
+
+The 0004/1 part 2 job 155736138984 in run 50472309185 has now timed out after 340 minutes; the actual job log identifies the native evaluator as the timed-out step, not a compiler failure or a mathematical obstruction. Its failure artifact 17322714865 has reported ZIP SHA256 f92541086334db4504b739a4125e40ef29edd3f3a212cc42f36728e9d1c87d78. Parts 0,1,3 of this column succeeded, but cannot be admitted as its full block. The 0013/0 parts 0,1,2 and 0022/0 parts 2,3 have succeeded; remaining parts are active. Column-1 0013/0022 jobs in run 50506158962 are active or queued. No active native case is duplicated.
+
+To assess a different exact recovery, I independently enumerated every five-element exterior word among the 52 adjoint weight slots and computed the same 6817 weight multiplicities by a separate descending-degree character recurrence. Both calculations agree in every weight, with 2598960 words. Convolution with the opposite complementary weight gives the exact complete ordered native pair capacities and largest single-weight pair blocks:
+ 
+| Old block | Ordered pairs | Largest weight block |
+|---|---:|---:|
+| 0004 | 714245234 | 13468900 |
+| 0005 | 173961728 | 3141520 |
+| 0006 | 28496394 | 732736 |
+| 0013 | 327873254 | 5673820 |
+| 0022 | 106587902 | 2390116 |
+
+These are exact capacity counts, not measured resource costs or lift ranks. Reproduction: `python3 -B algorithms/f4_spectator_syzygy_20261213/review_weight_capacity_0004.py` (19a419ec2ea055ad7638be943b035bfd0dc5eb8c). The complete enumeration was executed separately in JavaScript; Python reproduction remains to be confirmed.
+
+The larger 0004 weight inventory motivates a lossless disk encoding, not a new subspace. For each exact integer layer with entries v, store its positive common gcd g (one if all entries vanish), and every signed integer v/g in original order. Restore every entry by multiplication by g before any root-action contraction. The original weight denominator and recurrence multipliers are unchanged. A streaming zstd envelope is used only for disk storage. Source: [compressed layer evaluator](weight_block_0004_compressed.h) (2af7ef8e66823a1194b6a836e59632d36ce8f976), [native driver with round-trip checks](weight_block_0004_restart.py) (8fb69e0b65b2c7ee0a458a3eb18d3f7d17ccdade).
+
+The [new registered run 50531187102](https://github.com/lbotao399-stack/quantum-lifts-results/actions/runs/50531187102), commit e3e61d820343e71effeaa10db2bee8ff3b09719a, uses the same one-CPU, 12 GiB and 340-minute bounds. It requires the independent capacity audit, compiled exact storage round trips, both complete contraction orders and agreement on all 14 terminal coefficients and 33510 literal coefficients. Both target tensors are evaluated by the shared recurrence: column 0 is an independent control against the already accepted terminal-sum hash 01c10f1c7d22822a7958aca2707fca0e74b74b208e6628f0486f66f30cd0c307, not new progress credit. The failed column 1 is the production target. All 3351 literal queries and five old coordinates remain in each column. Compression effectiveness, native production, and the comparison remain unverified; both contraction orders still share the original native equations.
+
+The complete level-29 SU3 chain and through-30 negative window already vanish on PR22; no repeat scan. Ten-column F4 coupled feasibility is unchanged, with eight outstanding incident columns, both composed compatibility rows and both original homogeneous dual directions still required for global third-order membership. Fourth-order membership remains open. Canonical main is 76/100 (46/67); no projection, ledger modification, merge or score credit.
