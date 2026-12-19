@@ -1,0 +1,5 @@
+# Specific even-order follow-up
+
+The [initial orthogonal registration](REGISTRATION.md) includes the full reflection-even terminal search. A dimension comparison of regular pencil invariants and the ordered image has since isolated a one-dimensional possible excess at defining dimension 17 and weight $(6,6;4,4,4)$. This comparison precedes the test below. It does not prove the existence of a class. No corrected second pairing has yet been calculated here.
+
+Use the native first-order action and all homogeneous freedoms for the complete weight. Test the source at length 23, the intermediate correction at weight $(7,7;3,3,3)$ and length 22, and the target at $(8,8;2,2,2)$ and length 22. Compare all earlier images, including correction freedom from stable cycles and finite identities. The Taylor type of interest has rows $(6,6,3,3,3,3)$ before the two steps. If successful, check the uniform continuations with larger $p$ at $N=p+7$ and nonterminal extensions with a direct three-input action. A bare three-input term is excluded by the one-second-jet bound on the terminal chain itself. Retain unsuccessful tests.
