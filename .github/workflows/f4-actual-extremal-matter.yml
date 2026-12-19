@@ -1,0 +1,37 @@
+name: Complete actual F4 extremal matter equations
+on:
+  push:
+    branches:
+      - research/f4-spectator-syzygy-20261213
+    paths:
+      - '.github/workflows/f4-actual-extremal-matter.yml'
+      - 'algorithms/f4_spectator_syzygy_20261213/ACTUAL_EXTREMAL_MATTER.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  extremal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/old-packet
+      - name: Install independent modular rank checker
+        run: python3 -m pip install python-flint==0.8.0
+      - name: Exact native extremal system, all old parameters
+        shell: bash
+        run: |
+          set -euo pipefail
+          ulimit -v 12582912
+          ulimit -f 2097152
+          /usr/bin/time -v python3 -B algorithms/f4_spectator_syzygy_20261213/ACTUAL_EXTREMAL_MATTER.py --packet "$RUNNER_TEMP/old-packet" --work "$RUNNER_TEMP/extremal"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: f4-actual-extremal-matter
+          path: ${{ runner.temp }}/extremal/extremal-receipt.json

@@ -1,0 +1,55 @@
+name: F4 complete shared-old multi-copy affine assembly control
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-1006-multicopy-affine.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install python-flint==0.6.0
+      - name: Test every actual Gram with all old-affine constraint cases
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          python -m py_compile "$p"/{coupled_1006_all_affine,review_coupled_1006_all_affine,control_multicopy_affine}.py
+          python -B "$p/control_multicopy_affine.py" --output "$RUNNER_TEMP/multicopy-control.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: multicopy-affine-controls
+          path: ${{ runner.temp }}/multicopy-control.json
+          if-no-files-found: error
+      - name: Actual three accepted matter bridges in the complete shared-old coordinates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          mkdir "$RUNNER_TEMP/archives"
+          for id in 16875687754 17017014463 17017932447 17077518177; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/archives/$id.zip"
+          done
+          python -B "$p/coupled_1006_all_affine.py" --archives "$RUNNER_TEMP/archives" --manifest "$p/1006-multicopy-control-manifest.json" --control --output "$RUNNER_TEMP/affine-receipt.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 1006-multicopy-affine-control
+          path: ${{ runner.temp }}/affine-receipt.json
+          if-no-files-found: error
+      - name: Independent complete augmented integer rank and residual check
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          python -B "$p/review_coupled_1006_all_affine.py" --archives "$RUNNER_TEMP/archives" --manifest "$p/1006-multicopy-control-manifest.json" --certificate "$RUNNER_TEMP/affine-receipt.json" --output "$RUNNER_TEMP/independent-review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 1006-multicopy-affine-independent
+          path: ${{ runner.temp }}/independent-review.json
+          if-no-files-found: error

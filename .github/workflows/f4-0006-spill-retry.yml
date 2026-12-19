@@ -1,0 +1,55 @@
+name: F4 0006 failed block bounded exact spill retry
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-0006-spill-retry.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          g++ -O2 -std=c++17 algorithms/f4_spectator_syzygy_20261213/review_exact_spill_frontier.cpp -lgmpxx -lgmp -o "$RUNNER_TEMP/spill-control"
+          cd "$RUNNER_TEMP"
+          ./spill-control
+  retry:
+    needs: control
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - name: Recover only failed 0006/0 block 0005
+        timeout-minutes: 340
+        env:
+          GH_TOKEN: ${{ github.token }}
+          F4_0006_COLUMN: '0'
+          F4_SPILL_FRONTIER: '100000'
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17125106720/zip" > "$RUNNER_TEMP/failed.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17206987931/zip" > "$RUNNER_TEMP/prior-failure.zip"
+          printf '%s  %s\n' 44cfebbb6b8a7614e8b6681f64ff8b7c1afcb5065331abad58d0848fe6f816a7 "$RUNNER_TEMP/prior-failure.zip" | sha256sum -c -
+          unzip -p "$RUNNER_TEMP/prior-failure.zip" stderr.txt | grep 'GNU MP: Cannot reallocate memory'
+          python3 -m pip install python-flint==0.8.0 sympy
+          df -h "$RUNNER_TEMP"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/resume_batch_0006.py shard --failed "$RUNNER_TEMP/failed.zip" --packet "$RUNNER_TEMP/packet" --work "$RUNNER_TEMP/work" --out "$RUNNER_TEMP/out" --group 0005
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resume-0006-0-0005-spill
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error

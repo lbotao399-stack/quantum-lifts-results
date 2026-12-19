@@ -1,0 +1,73 @@
+name: F4 full factored coupled differentiated-scalar coefficients
+on:
+  push:
+    branches:
+      - research/f4-spectator-syzygy-20261213
+    paths:
+      - '.github/workflows/f4-global-factored-coupled.yml'
+      - 'algorithms/f4_spectator_syzygy_20261213/global_factored_coupled*'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  full-coupled-factored:
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-f4-global-marked-ghost
+          run-id: 49324627039
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/global-factored
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-f4-global-ghost-row-certificate
+          run-id: 49325101649
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/global-factored
+      - name: Prepare exact selected original equations
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libgmp-dev
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install python-flint==0.8.0
+          root="$GITHUB_WORKSPACE"
+          d="$RUNNER_TEMP/global-factored"
+          cd "$d"
+          "$RUNNER_TEMP/venv/bin/python" -B "$root/algorithms/f4_spectator_syzygy_20261213/global_raw_coupled_review.py" prepare --ghost global-ghost-all.txt.gz --rows global-ghost-rows.jsonl.gz --output selected-input.txt
+          python3 -B "$root/algorithms/f4_seventh_extension_20261212/prepare.py"
+          g++ -std=c++17 -O3 "$root/algorithms/f4_spectator_syzygy_20261213/global_factored_coupled.cpp" -lgmpxx -lgmp -o global-factored-coupled
+      - name: Compute every native scalar factor
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/global-factored"
+          ulimit -v 12582912
+          ulimit -f 2097152
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" ./global-factored-coupled selected-input.txt 2> >(tee factored-producer.log >&2) | gzip -n > global-factored-coupled.txt.gz
+          sha256sum global-factored-coupled.txt.gz
+      - name: Independent exact replay of every scalar factor
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/global-factored"
+          ulimit -v 12582912
+          ulimit -f 2097152
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          script="$GITHUB_WORKSPACE/algorithms/f4_spectator_syzygy_20261213/global_factored_coupled_review.py"
+          python="$RUNNER_TEMP/venv/bin/python"
+          /usr/bin/time -v taskset -c "$core" "$python" -B "$script" --ghost global-ghost-all.txt.gz --rows global-ghost-rows.jsonl.gz --extra extra.dat --matrix global-factored-coupled.txt.gz --output factored-full-review.json 2> >(tee factored-review.log >&2)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-f4-global-factored-coupled
+          path: |
+            ${{ runner.temp }}/global-factored/global-factored-coupled.txt.gz
+            ${{ runner.temp }}/global-factored/factored-full-review.json
+            ${{ runner.temp }}/global-factored/factored-producer.log
+            ${{ runner.temp }}/global-factored/factored-review.log

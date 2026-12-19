@@ -1,0 +1,100 @@
+name: F4 0006 two newly failed column-1 blocks disjoint terminal recovery
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-resume-0006-terminal-column1.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact independent recurrence controls for both terminal counts
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          F4_0006_COLUMN=0 F4_TARGET_BLOCK=0004 python3 -B "$p/resume_0006_terminal.py" control
+          F4_0006_COLUMN=0 F4_TARGET_BLOCK=0013 python3 -B "$p/resume_0006_terminal.py" control
+  terminal:
+    needs: control
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        case:
+          - {column: 1, label: '0013', old: 17150291447, timeout: 17312474549}
+          - {column: 1, label: '0022', old: 17150291447, timeout: 17315398307}
+        part: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - name: Authenticate failed inputs and evaluate every literal query in the selected terminal sum
+        timeout-minutes: 340
+        env:
+          GH_TOKEN: ${{ github.token }}
+          F4_0006_COLUMN: ${{ matrix.case.column }}
+          F4_TARGET_BLOCK: ${{ matrix.case.label }}
+          PART: ${{ matrix.part }}
+          OLD_ID: ${{ matrix.case.old }}
+          TIMEOUT_ID: ${{ matrix.case.timeout }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$OLD_ID/zip" > "$RUNNER_TEMP/failed.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$TIMEOUT_ID/zip" > "$RUNNER_TEMP/timeout.zip"
+          python3 -m pip install python-flint==0.8.0 sympy
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/resume_0006_terminal.py shard --failed "$RUNNER_TEMP/failed.zip" --timeout "$RUNNER_TEMP/timeout.zip" --packet "$RUNNER_TEMP/packet" --work "$RUNNER_TEMP/work" --out "$RUNNER_TEMP/out" --part "$PART"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: terminal-0006-${{ matrix.case.column }}-${{ matrix.case.label }}-${{ matrix.part }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+  combine:
+    needs: [control, terminal]
+    if: always() && needs.control.result == 'success'
+    strategy:
+      fail-fast: false
+      matrix:
+        case:
+          - {column: 1, label: '0013'}
+          - {column: 1, label: '0022'}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and sum every disjoint contribution
+        env:
+          GH_TOKEN: ${{ github.token }}
+          F4_0006_COLUMN: ${{ matrix.case.column }}
+          F4_TARGET_BLOCK: ${{ matrix.case.label }}
+        run: |
+          set -euo pipefail
+          mkdir "$RUNNER_TEMP/parts"
+          prefix="terminal-0006-$F4_0006_COLUMN-$F4_TARGET_BLOCK-"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" > "$RUNNER_TEMP/artifacts.json"
+          jq -e --arg prefix "$prefix" '[.artifacts[] | select(.name|startswith($prefix))] | length == 4' "$RUNNER_TEMP/artifacts.json"
+          jq -r --arg prefix "$prefix" '.artifacts[] | select(.name|startswith($prefix)) | [.id,.digest,.name] | @tsv' "$RUNNER_TEMP/artifacts.json" |
+          while IFS=$'\t' read -r id digest name; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$name.zip"
+            printf '%s  %s\n' "${digest#sha256:}" "$RUNNER_TEMP/$name.zip" | sha256sum -c -
+            unzip -q "$RUNNER_TEMP/$name.zip" -d "$RUNNER_TEMP/parts/$name"
+          done
+          python3 -B algorithms/f4_spectator_syzygy_20261213/resume_0006_terminal.py combine "$RUNNER_TEMP/parts" "$RUNNER_TEMP/complete"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: recovered-0006-${{ matrix.case.column }}-${{ matrix.case.label }}
+          path: ${{ runner.temp }}/complete
+          if-no-files-found: error

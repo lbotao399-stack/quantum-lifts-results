@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "scope": "Native receipt cross-accounting and independent exact integer substitution controls; not a native assembled matrix rank",
+  "raw_packet": {
+    "source_blob": "e1a78d424de0253abbd0301adc4191f63ddd91de",
+    "groups": 41,
+    "original_equations": 2163,
+    "selected_literal_equations": 569,
+    "reconstruction_checks": 398199
+  },
+  "scalar_character": {
+    "source_blob": "f4977cfb099c8231d7b5ecd97de5c55ef000becf",
+    "width": 5208,
+    "final_copies": 525,
+    "ghost_columns": 18,
+    "original_paired_variables": 1117,
+    "raw_paired_variables": 10852
+  },
+  "new_kernel_run": 49510859144,
+  "completed_kernel_types": [
+    {
+      "label": "1014",
+      "columns": 1063,
+      "rank": 963,
+      "kernel": 100,
+      "replay_positions": 1023669
+    },
+    {
+      "label": "1015",
+      "columns": 181,
+      "rank": 165,
+      "kernel": 16,
+      "replay_positions": 29865
+    },
+    {
+      "label": "1104",
+      "columns": 482,
+      "rank": 431,
+      "kernel": 51,
+      "replay_positions": 207742
+    },
+    {
+      "label": "2004",
+      "columns": 979,
+      "rank": 866,
+      "kernel": 113,
+      "replay_positions": 847814
+    },
+    {
+      "label": "2006",
+      "columns": 33,
+      "rank": 28,
+      "kernel": 5,
+      "replay_positions": 924
+    }
+  ],
+  "new_kernel_totals": {
+    "columns": 2738,
+    "rank": 2453,
+    "kernel": 285,
+    "replay_positions": 2110014
+  },
+  "substitution_control": {
+    "configurations": 96,
+    "exact_coefficient_checks": 43026,
+    "exact_full_residual_checks": 1192,
+    "signed_cross_input_cancellations": 3289
+  },
+  "score_credit": 0
+}

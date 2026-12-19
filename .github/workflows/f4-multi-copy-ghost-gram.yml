@@ -1,0 +1,42 @@
+name: F4 exact multi-copy ghost Gram coupling
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-multi-copy-ghost-gram.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  gram:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        label: ['1104','0024','0008','2006']
+    steps:
+      - uses: actions/checkout@v4
+      - name: Actual complete native pairing
+        env:
+          LABEL: ${{ matrix.label }}
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          python3 -B algorithms/f4_to80_20261213/bundle.py --restore --output "$RUNNER_TEMP/ghost"
+          ulimit -v 12582912
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/paired_ghost_gram.py --ghost-cert "$RUNNER_TEMP/ghost/exact-kernels.json" --label "$LABEL" --output "$RUNNER_TEMP/gram.json"
+          python3 - "$RUNNER_TEMP/gram.json" "$LABEL" <<'PY'
+          import json,sys
+          r=json.load(open(sys.argv[1]))
+          label=sys.argv[2]
+          if label in ("0008","2006"):
+              assert r["complete_gram"]==[[{"0008":"35","2006":"10"}[label]]]
+          assert r["columns"]=={"1104":2,"0024":3,"0008":1,"2006":1}[label]
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: f4-paired-gram-${{ matrix.label }}
+          path: ${{ runner.temp }}/gram.json
+          if-no-files-found: error

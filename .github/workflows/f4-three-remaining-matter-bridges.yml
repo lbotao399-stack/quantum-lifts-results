@@ -1,0 +1,160 @@
+name: F4 three remaining complete matter coordinate bridges
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-three-remaining-matter-bridges.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - label: '0042'
+            ns: 4
+            kernel: 0
+            kernel_hash: 'lookup-authenticated-sibling'
+            matter: 16920929717
+            matter_hash: '3958c850e25dc5b835b45771dcb4ff944d1e36bee05d170a05e623600f5aeb09'
+          - label: '0008'
+            ns: 2
+            kernel: 0
+            kernel_hash: 'repository-archive'
+            matter: 16935180013
+            matter_hash: '30a85b9779d87d922495f83da290e98ad783723f100e089a0e8a7380197fd210'
+          - label: '2006'
+            ns: 5
+            kernel: 16863714280
+            kernel_hash: '8166d224df393d1406932f473afa3729bde0349129a6efc93801b2c9e8189bd9'
+            matter: 16921814406
+            matter_hash: '9d78bbb0cd518d55cc831faaf5f24296feb49ab11aef2a7d92ce1e3ada7212e2'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Authenticate native archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LABEL: ${{ matrix.label }}
+          KERNEL: ${{ matrix.kernel }}
+          MATTER: ${{ matrix.matter }}
+          KERNEL_HASH: ${{ matrix.kernel_hash }}
+          MATTER_HASH: ${{ matrix.matter_hash }}
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          d="$RUNNER_TEMP/bridge"
+          mkdir -p "$d"
+          cd "$d"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$MATTER/zip" > matter.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16899282643/zip" > factor.zip
+          printf '%s  matter.zip\n%s  factor.zip\n' "$MATTER_HASH" a20ef22d1b331c3039f252325c21270bdf98d53062713a5f2e94b5ca6cf33513 | sha256sum -c -
+          if [ "$LABEL" = 0008 ]; then
+            tar -xzf "$root/algorithms/f4_matter_extension_20261213/data/first-four-complete-certificate.tar.gz" inputs/0008/kernel.txt inputs/0008/plans.txt
+            mv inputs/0008/{kernel,plans}.txt .
+            printf '%s  kernel.txt\n%s  plans.txt\n' 3384df925b59f232f7543b9e401d5c7b4a91a5366a9e169073cdf55193cea9cf 8fd55735ebf95b47e2ab4b1ef442d7b6149cc492eace7529173e9d740e4b498b | sha256sum -c -
+          else
+            if [ "$LABEL" = 0042 ]; then
+              run=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16887151104" --jq '.workflow_run.id')
+              gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run/artifacts?per_page=100" > siblings.json
+              read -r KERNEL KERNEL_HASH < <(jq -r '.artifacts[]|select(.name=="global-literal-scalar-0042")|[.id,(.digest|sub("^sha256:";""))]|@tsv' siblings.json)
+              test -n "$KERNEL_HASH"
+            fi
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$KERNEL/zip" > scalar.zip
+            printf '%s  scalar.zip\n' "$KERNEL_HASH" | sha256sum -c -
+            python3 - <<'PY'
+          import zipfile,json,hashlib,pathlib
+          with zipfile.ZipFile('scalar.zip') as z:
+              def read(name):
+                  paths=[p for p in z.namelist() if p.rsplit('/',1)[-1]==name]
+                  assert len(paths)==1, paths
+                  return z.read(paths[0])
+              kr=json.loads(read('kernel-receipt.json'))
+              K=read('kernel.txt'); P=read('plans.txt'); S=read('selected.txt')
+              assert kr['passed'] and hashlib.sha256(K).hexdigest()==kr['kernel_sha256']
+              assert hashlib.sha256(S).hexdigest()==kr['selected_sha256']
+              pathlib.Path('kernel.txt').write_bytes(K)
+              pathlib.Path('plans.txt').write_bytes(P)
+              pathlib.Path('kernel-receipt.json').write_text(json.dumps(kr))
+          PY
+          fi
+          unzip -l matter.zip
+          sha256sum kernel.txt plans.txt
+      - name: Complete native paired bridge
+        env:
+          LABEL: ${{ matrix.label }}
+          NS: ${{ matrix.ns }}
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          p="$root/algorithms/f4_spectator_syzygy_20261213"
+          d="$RUNNER_TEMP/bridge"
+          python -m pip install sympy python-flint
+          cd "$d"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          taskset -c "$core" python "$root/algorithms/f4_seventh_extension_20261212/prepare.py"
+          sed 's/^int main(int argc,char\*\* argv) {/int inherited_ten_type_main(int argc,char** argv) {/' "$root/algorithms/f4_matter_extension_20261213/ten_type_scalar.cpp" > "$d/bridge_1202_inherited.inc"
+          taskset -c "$core" g++ -O3 -std=c++20 -I"$d" -I"$root/algorithms/f4_matter_extension_20261213" "$p/bridge_all_single.cpp" -lgmpxx -lgmp -o bridge
+          taskset -c "$core" ./bridge kernel.txt bridge.txt "$LABEL" "$NS" 2>&1 | tee bridge.log
+          if [ "$LABEL" = 0042 ]; then
+            taskset -c "$core" python "$root/algorithms/f4_to80_20261213/bundle.py" --restore --output "$d/ghost"
+            PYTHONPATH="$p" taskset -c "$core" python - <<'PY'
+          import json,zipfile,pathlib
+          from fractions import Fraction as F
+          import ACTUAL_TYPE_MATTER as m
+          a=pathlib.Path('matter.zip')
+          with zipfile.ZipFile(a) as z:
+              pp=[p for p in z.namelist() if p.endswith('extremal-receipt.json')]
+              assert len(pp)==1
+              v=json.loads(z.read(pp[0]))
+          assert v['status']=='complete_exact_extremal_system'
+          assert v['scalar_standard_words']==525 and v['ward_rank']==521
+          assert v['left_rank']==v['augmented_rank']==523
+          assert v['exact_full_residual_checks']==7637
+          t=(0,0,4,2);u=tuple(v['ghost_word'])
+          T,info=m.make_ghost(t,m.load_ghost_record(pathlib.Path('ghost/exact-kernels.json'),t),1)
+          assert set(T)=={(u,u)}
+          scale=T[u,u]; assert scale
+          N=525
+          oldrows=[{j:F(x) for j,x in r} for r in v['original_rows']]
+          oldW=[{j:F(x) for j,x in w} for w in v['all_kernel_witnesses']]
+          assert all(not sum(x*w.get(j,0) for j,x in r.items()) for r in oldrows for w in oldW)
+          # The archived extremal tensor was u tensor u. Multiplication by
+          # the certified ghost seed coefficient scales its RHS and the
+          # scalar part of every old particular lift, but leaves all
+          # homogeneous directions and all old coefficients unchanged.
+          for r in oldrows:
+              for j in list(r):
+                  if j>=N:r[j]*=scale
+          for w in oldW:
+              if any(w.get(j,0) for j in range(N,N+5)):
+                  for j in list(w):
+                      if j<N:w[j]*=scale
+          assert all(not sum(x*w.get(j,0) for j,x in r.items()) for r in oldrows for w in oldW)
+          assert all(w.get(j,0)==(i==k) for i,w in enumerate(oldW) for k,j in enumerate(v['full_free_coordinates']))
+          v.update(status='complete_exact_type_system',terminal=list(t),ghost=info,
+                   original_rows=[[[j,str(x)] for j,x in sorted(r.items())] for r in oldrows],
+                   all_kernel_witnesses=[[[j,str(x)] for j,x in sorted(w.items())] for w in oldW],
+                   actual_rhs=[[str(F(x)*scale) for x in r] for r in v['actual_rhs']])
+          a.rename('extremal-original.zip')
+          with zipfile.ZipFile(a,'w',zipfile.ZIP_DEFLATED) as z:
+              z.writestr('type-matter-receipt.json',json.dumps(v))
+          pathlib.Path('extremal-normalization.json').write_text(json.dumps({'ghost_scale':str(scale),'original_residual_checks':7637,'normalized_residual_checks':7637,'preserved_old_columns':5,'preserved_homogeneous_columns':2},indent=2))
+          PY
+          fi
+          taskset -c "$core" python -u "$p/bridge_all_single_review.py" "$d" "$LABEL" "$NS"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: paired-matter-bridge-${{ matrix.label }}
+          path: |
+            ${{ runner.temp }}/bridge/bridge.txt
+            ${{ runner.temp }}/bridge/bridge.log
+            ${{ runner.temp }}/bridge/bridge-receipt.json
+            ${{ runner.temp }}/bridge/extremal-normalization.json
+            ${{ runner.temp }}/bridge/kernel-receipt.json

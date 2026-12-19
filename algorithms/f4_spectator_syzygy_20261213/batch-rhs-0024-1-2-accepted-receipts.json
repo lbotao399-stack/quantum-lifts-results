@@ -1,0 +1,101 @@
+{
+  "scope": "Complete all three 0024 RHS columns; two new independently reviewed columns; no affine membership claim",
+  "review_run": 50163742854,
+  "producer_run": 50141654542,
+  "records": [
+    {
+      "job": 154693304912,
+      "review_artifact": 17167921096,
+      "rhs_artifact": 17165766933,
+      "receipt": {
+        "scope": "Independent direct integer review of complete literal RHS, not affine membership",
+        "archive_sha256": "85f04a0f9ac0379f7bfb7ffd36179c01516033d6d3d2aac977bc4691729312e1",
+        "receipt_sha256": "da7522cd0e3c2e4e5b0f035764043813093b8856458572012554d005c543833c",
+        "terminal": [
+          0,
+          0,
+          2,
+          4
+        ],
+        "ghost_column": 1,
+        "old_columns": 5,
+        "ordered_rows": 57674,
+        "rhs_coefficients": 288370,
+        "block_count": 35,
+        "block_sum_checks": 6550,
+        "swap_checks": 288370,
+        "plucker_checks": 52740,
+        "ward_checks": 185535,
+        "ward_predecessor_counts": [
+          11779,
+          11779,
+          9202,
+          4347
+        ],
+        "generator_checks": 280,
+        "denominator_bits": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nonzero_rhs_rows": 56898,
+        "nonzero_rhs_coefficients": 253278,
+        "batch_transport_calls": 116,
+        "batch_node_visits": 209756009,
+        "batch_edges": 8283961722,
+        "max_layer": 407893,
+        "score_credit": 0
+      }
+    },
+    {
+      "job": 154693304454,
+      "review_artifact": 17167291038,
+      "rhs_artifact": 17163473731,
+      "receipt": {
+        "scope": "Independent direct integer review of complete literal RHS, not affine membership",
+        "archive_sha256": "76e19fa3c01a1fe7b1cba88e91e38519a7a5d6293eb53a016b8a29ae0a07870b",
+        "receipt_sha256": "86987c2115ba6c331f73c3b39d7c85634f1b9028622bb2c398d95b4be13eeab4",
+        "terminal": [
+          0,
+          0,
+          2,
+          4
+        ],
+        "ghost_column": 2,
+        "old_columns": 5,
+        "ordered_rows": 57674,
+        "rhs_coefficients": 288370,
+        "block_count": 35,
+        "block_sum_checks": 6550,
+        "swap_checks": 288370,
+        "plucker_checks": 52740,
+        "ward_checks": 185535,
+        "ward_predecessor_counts": [
+          11779,
+          11779,
+          9202,
+          4347
+        ],
+        "generator_checks": 280,
+        "denominator_bits": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "nonzero_rhs_rows": 56898,
+        "nonzero_rhs_coefficients": 253278,
+        "batch_transport_calls": 116,
+        "batch_node_visits": 208403075,
+        "batch_edges": 8223411091,
+        "max_layer": 399122,
+        "score_credit": 0
+      }
+    }
+  ],
+  "prior_column0": "batch-rhs-0024-0-independent-review.json",
+  "score_credit": 0
+}

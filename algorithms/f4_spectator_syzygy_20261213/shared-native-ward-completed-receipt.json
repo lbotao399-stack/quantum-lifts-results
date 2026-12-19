@@ -1,0 +1,231 @@
+{
+  "scope": "Completed full native RHS Ward presentations only; actual matter RHS and affine membership still pending",
+  "date_utc": "2026-12-17",
+  "canonical_main_score": 76,
+  "score_credit": 0,
+  "producer_run": 50002973773,
+  "producer_commit": "13bad7779e30b79ebff1e4ef0f7e6299ffbace99",
+  "records": [
+    {
+      "label": "0015",
+      "standard": 142379,
+      "rows": 315401,
+      "rank": 142287,
+      "free": 92,
+      "matter": 483850,
+      "updates": 11380818,
+      "peak": 292,
+      "row_sha256": "e209e9a8de42591ec7d7c0a33cf1448ad6145f0af47d1826a44e24244db348a4",
+      "artifact": 17092715490,
+      "artifact_sha256": "99cae7eb54bba97e1f4e3efc36042786edb659b8616f3577b52f401487e3a76e",
+      "job": 154134119494,
+      "elapsed_seconds": 242.17,
+      "peak_kib": 2681776,
+      "exact_row_residual_checks": 1577005
+    },
+    {
+      "label": "1014",
+      "standard": 93751,
+      "rows": 190148,
+      "rank": 93564,
+      "free": 187,
+      "matter": 312444,
+      "updates": 17995667,
+      "peak": 617,
+      "row_sha256": "9af20e53eb17f7abf34f3b48a576bfb921b6aecf969ff3f2a86853713c3a1931",
+      "artifact": 17092973021,
+      "artifact_sha256": "1875dbf7fc3a0af16201a39c98d7aecc32a7b2f7c2aee97aec373ed6843069a7",
+      "job": 154134119543,
+      "elapsed_seconds": 872.84,
+      "peak_kib": 4284052,
+      "exact_row_residual_checks": 950740
+    },
+    {
+      "label": "0024",
+      "standard": 18384,
+      "rows": 37107,
+      "rank": 18328,
+      "free": 56,
+      "matter": 57674,
+      "updates": 671922,
+      "peak": 129,
+      "row_sha256": "c2ae8500bf1b0812d238f3dfa6dadddb180fc31a876252779999d50392c8b9e7",
+      "artifact": 17092221761,
+      "artifact_sha256": "6ea3a45da1e3f2625c7994135e9e4c25b1d13b90ea7d5ad33a96d595b09b00f7",
+      "job": 154134119610,
+      "elapsed_seconds": 21.95,
+      "peak_kib": 223952,
+      "exact_row_residual_checks": 185535
+    }
+  ],
+  "totals": {
+    "standard": 254514,
+    "ward_rows": 542656,
+    "rank": 254179,
+    "free": 335,
+    "exact_row_residual_checks": 2713280
+  },
+  "independent_character_inventory_blob": "4f4c8336dc9db3541b5f366c0f35a8988083b300",
+  "independent_integer_review": {
+    "run": 50023190754,
+    "commit": "444c38cff2f00ede1d6c44cc2f485eb66d470539",
+    "status": "passed all three complete native rows and ranks",
+    "generic_local_exact_rank_comparisons": 480,
+    "nontrivial_elimination_controls": 418,
+    "prime": 1000037,
+    "original_nonzero_coefficients": 2404256,
+    "shared_inputs": "same native row generator and independently established character inventory; separate C++ modular arithmetic and pivot tie order",
+    "records": [
+      {
+        "label": "0015",
+        "rank": 142287,
+        "nonzeros": 1395820,
+        "updates": 12121816,
+        "artifact": 17101286421,
+        "sha256": "e3d757011bf970ea513c5f587db73a58aa05afd8042f6a6d3fcdbeb995c17a3e"
+      },
+      {
+        "label": "1014",
+        "rank": 93564,
+        "nonzeros": 862070,
+        "updates": 13478513,
+        "artifact": 17102155180,
+        "sha256": "94cd9d081e5af006e74406adf2f9363ecb5534c72ee80796c189bf2b3dcb1ba3"
+      },
+      {
+        "label": "0024",
+        "rank": 18328,
+        "nonzeros": 146366,
+        "updates": 659062,
+        "artifact": 17099209928,
+        "sha256": "2cde1ab19f0ac02786c1992c0671906e652065d2e78a07c7a90c852aae7e8e5a"
+      }
+    ]
+  },
+  "new_final_column_campaign": {
+    "run": 50022505944,
+    "commit": "bc8968b2465385fcefe35c2649aa685881fce9b2",
+    "columns": [
+      [
+        "1014",
+        2
+      ],
+      [
+        "2004",
+        0
+      ],
+      [
+        "2004",
+        1
+      ],
+      [
+        "2004",
+        2
+      ],
+      [
+        "0104",
+        0
+      ],
+      [
+        "0006",
+        0
+      ],
+      [
+        "0006",
+        1
+      ]
+    ],
+    "status": "executing; no completed matter system yet",
+    "profile": "nonbenchmark; 250-minute Ward jobs; 360-minute single-column recovery jobs; one core and 12 GiB address-space limit",
+    "ward_0006": {
+      "standard": 655728,
+      "rows": 1553204,
+      "rank": 655647,
+      "free": 81,
+      "matter": 2293386,
+      "updates": 42693264,
+      "peak": 218,
+      "row_sha256": "67b67cccd8c78305c1ccaec225c7630bace21aaaaba3efb8434275df3cd0e1ff",
+      "artifact": 17102061089,
+      "artifact_sha256": "4e0810dc69814d2db8f87a6629d89815a10df31c4abcba848281e3ec2f6bdd46",
+      "job": 154199279378,
+      "elapsed_seconds": 472.46,
+      "peak_kib": 8897304,
+      "exact_row_residual_checks": 7766020,
+      "review": "producer exact rational; separate native modular review pending"
+    },
+    "ward_0104": {
+      "status": "failed MemoryError",
+      "peak_kib": 12503300,
+      "elapsed_seconds": 210.1,
+      "job": 154199279897,
+      "failure": "incidence set insertion during exact elimination, after pivot 410000; no Ward artifact"
+    }
+  },
+  "other_pending_runs": [
+    50002973773
+  ],
+  "failed_rhs_run": {
+    "run": 49985265836,
+    "status": "four 14400-second timeouts in factor evaluation, not accepted",
+    "columns": [
+      [
+        "1104",
+        0
+      ],
+      [
+        "1104",
+        1
+      ],
+      [
+        "0024",
+        0
+      ],
+      [
+        "0024",
+        1
+      ]
+    ],
+    "partial_artifacts": [
+      17101021382,
+      17100893548,
+      17100687632,
+      17100943409
+    ]
+  },
+  "multicopy_affine_control": {
+    "run": 50024202513,
+    "commit": "7d17d2ecef4ce492efba134deb83d83ea3865dc9",
+    "status": "all controls and independent native three-column shared-old review passed",
+    "synthetic_cases": 32,
+    "synthetic_particular_checks": 784,
+    "synthetic_homogeneous_checks": 1064,
+    "native_coordinates": 1117,
+    "auxiliary_coordinates": 25,
+    "old_parameter_coordinates": 3,
+    "rows": 607,
+    "fixed_rank": 191,
+    "augmented_rank": 191,
+    "homogeneous_dimension": 951,
+    "admissible_old_dimension": 3,
+    "exact_homogeneous_residuals": 577257,
+    "exact_old_parametric_residuals": 1821,
+    "complete_columns": 3,
+    "required_columns": 18,
+    "independent_prime": 1000037,
+    "artifacts": [
+      {
+        "id": 17100417909,
+        "sha256": "ae1dec84a4e0eb23a531ab7d06d573d3faecb806e0da235afc9435340962e43c"
+      },
+      {
+        "id": 17102090785,
+        "sha256": "aa74d92a6d9c11266f7033cfa4090c118ed5696bb447e3c65037998c6af01268"
+      },
+      {
+        "id": 17102151775,
+        "sha256": "38f1aeb397185caecd8d640114ac9bb1c40cf1fea63f6fdfd16ccdb4e6199b09"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+name: F4 1202 complete native-coordinate bridge v3
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-1202-native-coordinate-bridge.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - name: Authenticate previously accepted native inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/bridge1202"
+          mkdir -p "$d"
+          cd "$d"
+          for i in 16984163166 16961971322 16887151104 16899282643; do
+            gh api --hostname github.com repos/${GITHUB_REPOSITORY}/actions/artifacts/$i/zip > "$i.zip"
+          done
+          sha256sum -c <<'EOF'
+          e8545f719bfca2d3130f97f9ef52b0c9ff1020ba3177dabf91ca36ac337fde37  16984163166.zip
+          2e3ab22f84fd11ed74d36dea1cb37a88336900d331d9434c61b9906cd82119fe  16961971322.zip
+          b7ef659710d3d8923e0603571903428103c8499346c97eca4e3a1699dc417519  16887151104.zip
+          a20ef22d1b331c3039f252325c21270bdf98d53062713a5f2e94b5ca6cf33513  16899282643.zip
+          EOF
+          unzip -p 16887151104.zip 1202/kernel.txt > kernel.txt
+          echo 'de9a210821f92d26817ec6c228890fea0d365a72947329301e8a12d3cf11b8ed  kernel.txt' | sha256sum -c
+      - name: Exact literal coordinate generation and independent native evaluation
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          p="$root/algorithms/f4_spectator_syzygy_20261213"
+          d="$RUNNER_TEMP/bridge1202"
+          python -m pip install sympy python-flint
+          cd "$d"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          taskset -c "$core" python "$root/algorithms/f4_seventh_extension_20261212/prepare.py"
+          sed 's/^int main(int argc,char\*\* argv) {/int inherited_ten_type_main(int argc,char** argv) {/' "$root/algorithms/f4_matter_extension_20261213/ten_type_scalar.cpp" > "$d/bridge_1202_inherited.inc"
+          grep -q '^int inherited_ten_type_main(' "$d/bridge_1202_inherited.inc"
+          taskset -c "$core" g++ -O3 -std=c++20 -I"$d" -I"$root/algorithms/f4_matter_extension_20261213" "$p/bridge_1202.cpp" -lgmpxx -lgmp -o bridge
+          taskset -c "$core" ./bridge kernel.txt bridge.txt 2>&1 | tee bridge.log
+          taskset -c "$core" python -u "$p/bridge_1202_review.py" "$d"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: f4-1202-native-coordinate-bridge
+          path: |
+            ${{ runner.temp }}/bridge1202/bridge.txt
+            ${{ runner.temp }}/bridge1202/bridge.log
+            ${{ runner.temp }}/bridge1202/bridge-receipt.json

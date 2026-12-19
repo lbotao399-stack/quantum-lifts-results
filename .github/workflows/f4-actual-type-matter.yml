@@ -1,0 +1,44 @@
+name: Complete actual F4 high-weight matter types
+on:
+  push:
+    branches:
+      - research/f4-spectator-syzygy-20261213
+    paths:
+      - '.github/workflows/f4-actual-type-matter.yml'
+      - 'algorithms/f4_spectator_syzygy_20261213/ACTUAL_TYPE_MATTER.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  matter:
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        label: ['0204','0131','2006','0220','1032']
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/old-packet
+      - name: Restore already accepted ghost seeds and install independent rank checker
+        run: |
+          python3 -B algorithms/f4_to80_20261213/bundle.py --restore --output "$RUNNER_TEMP/ghost"
+          python3 -m pip install python-flint==0.8.0
+      - name: Full native matter and all five old coefficients
+        shell: bash
+        run: |
+          set -euo pipefail
+          ulimit -v 12582912
+          ulimit -f 2097152
+          /usr/bin/time -v python3 -B algorithms/f4_spectator_syzygy_20261213/ACTUAL_TYPE_MATTER.py --type '${{ matrix.label }}' --ghost-cert "$RUNNER_TEMP/ghost/exact-kernels.json" --packet "$RUNNER_TEMP/old-packet" --work "$RUNNER_TEMP/type-matter"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: f4-actual-matter-${{ matrix.label }}
+          path: ${{ runner.temp }}/type-matter/type-matter-receipt.json

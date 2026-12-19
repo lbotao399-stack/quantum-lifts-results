@@ -1,0 +1,58 @@
+name: F4 Ward late-stage streaming and independent native review
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-ward-stream-review.yml']
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m pip install python-flint==0.8.0
+          python3 -B algorithms/f4_spectator_syzygy_20261213/ward_stream_tail.py > "$RUNNER_TEMP/control.txt"
+          tail -n 1 "$RUNNER_TEMP/control.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ward-stream-controls
+          path: ${{ runner.temp }}/control.txt
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        label: ['0006','2004']
+    steps:
+      - uses: actions/checkout@v4
+      - name: Independent modular rank against the complete character upper bound
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/review_native_ward_rank.py --label "${{ matrix.label }}" --output "$RUNNER_TEMP/ward-review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ward-review-${{ matrix.label }}
+          path: ${{ runner.temp }}/ward-review.json
+  recovery:
+    needs: control
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - name: Full 0104 Ward equations, bounded-memory streaming tail
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/ward_stream_tail.py --label 0104 --switch 390000 --output "$RUNNER_TEMP/ward.gz"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ward-0104-stream
+          path: ${{ runner.temp }}/ward.gz

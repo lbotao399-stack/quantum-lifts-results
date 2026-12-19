@@ -1,0 +1,109 @@
+name: F4 exact routed factor recovery with durable block checkpoints
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-routed-matter-recovery.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  archive-control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: f4-multi-matter-0008
+          run-id: 49654199365
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/previous
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          python3 -B algorithms/f4_spectator_syzygy_20261213/ward_kernel_reconstruct.py
+          python3 -B algorithms/f4_spectator_syzygy_20261213/matter_rhs_factor_routes.py --packet "$RUNNER_TEMP/packet" --archive "$RUNNER_TEMP/previous" --work "$RUNNER_TEMP/control" --label 0008
+      - uses: actions/upload-artifact@v4
+        with:
+          name: routed-factor-archive-control
+          path: |
+            ${{ runner.temp }}/control/factor-control.json
+            ${{ runner.temp }}/control/factor-checkpoints
+          if-no-files-found: error
+  rhs:
+    needs: archive-control
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        include:
+          - {label: '1104', column: 0}
+          - {label: '1104', column: 1}
+          - {label: '0024', column: 0}
+          - {label: '0024', column: 1}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - name: Complete exact routed factor recovery and durable per-block checkpointing
+        timeout-minutes: 250
+        env:
+          F4_FACTOR_TIMEOUT: '14400'
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          python3 -m py_compile algorithms/f4_spectator_syzygy_20261213/{recover_routed_matter,generalized_matter_affine,review_cancelled_matter}.py
+          python3 -B algorithms/f4_to80_20261213/bundle.py --restore --output "$RUNNER_TEMP/ghost"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/recover_routed_matter.py --label "${{ matrix.label }}" --column "${{ matrix.column }}" --packet "$RUNNER_TEMP/packet" --ghost-cert "$RUNNER_TEMP/ghost/exact-kernels.json" --work "$RUNNER_TEMP/recovery"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recovered-rhs-${{ matrix.label }}-${{ matrix.column }}
+          path: |
+            ${{ runner.temp }}/recovery/type-matter-receipt.json
+            ${{ runner.temp }}/recovery/evaluator-failure.txt
+            ${{ runner.temp }}/recovery/factor-checkpoints
+      - name: Complete affine solve
+        timeout-minutes: 65
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          mkdir "$RUNNER_TEMP/affine"
+          /usr/bin/time -v taskset -c "$core" python3 -B "$p/generalized_matter_affine.py" "$RUNNER_TEMP/recovery/type-matter-receipt.json" "$RUNNER_TEMP/affine/type-matter-receipt.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: routed-affine-${{ matrix.label }}-${{ matrix.column }}
+          path: ${{ runner.temp }}/affine/type-matter-receipt.json
+      - name: Independent direct native rank and residual review
+        timeout-minutes: 35
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          ulimit -v 12582912
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B "$p/review_cancelled_matter.py" "$RUNNER_TEMP/affine" "$RUNNER_TEMP/review.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: routed-review-${{ matrix.label }}-${{ matrix.column }}
+          path: ${{ runner.temp }}/review.json

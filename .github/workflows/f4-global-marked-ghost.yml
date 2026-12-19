@@ -1,0 +1,54 @@
+name: Complete F4 global marked ghost recoupling
+on:
+  push:
+    branches:
+      - research/f4-spectator-syzygy-20261213
+    paths:
+      - '.github/workflows/f4-global-marked-ghost.yml'
+      - 'algorithms/f4_spectator_syzygy_20261213/global_marked_ghost*'
+permissions:
+  contents: read
+jobs:
+  global-native-recoupling:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up exact arithmetic
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libgmp-dev
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install python-flint==0.8.0
+      - name: Produce all native coefficients
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$GITHUB_WORKSPACE"
+          d="$RUNNER_TEMP/global-ghost"
+          mkdir -p "$d"
+          cd "$d"
+          source="$root/algorithms/f4_matter_extension_20261213/data/marked-ghosts.txt.gz"
+          echo "94beeb117dcfa05263aa99ad6ce9129b465f956e6f44a67fcc53333cf4bf28a4  $source" | sha256sum -c -
+          gzip -dc "$source" > marked-ghosts.txt
+          python3 -B "$root/algorithms/f4_seventh_extension_20261212/prepare.py"
+          g++ -std=c++17 -O3 "$root/algorithms/f4_spectator_syzygy_20261213/global_marked_ghost.cpp" -lgmpxx -lgmp -o global-ghost
+          /usr/bin/time -v ./global-ghost marked-ghosts.txt global-ghost-all.txt 2> >(tee producer.log >&2)
+          gzip -n global-ghost-all.txt
+          sha256sum global-ghost-all.txt.gz > producer.sha256
+          cat producer.sha256
+      - name: Independent rational reconstruction and full incidence audit
+        shell: bash
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/global-ghost"
+          "$RUNNER_TEMP/venv/bin/python" -B algorithms/f4_spectator_syzygy_20261213/global_marked_ghost_review.py --all "$d/global-ghost-all.txt.gz" --output "$d/global-ghost-review.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-f4-global-marked-ghost
+          path: |
+            ${{ runner.temp }}/global-ghost/global-ghost-all.txt.gz
+            ${{ runner.temp }}/global-ghost/global-ghost-review.json
+            ${{ runner.temp }}/global-ghost/producer.log
+            ${{ runner.temp }}/global-ghost/producer.sha256

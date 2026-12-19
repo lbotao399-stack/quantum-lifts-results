@@ -1,0 +1,33 @@
+name: F4 1006 exact three-matter coupling with full homogeneous solution
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-1006-three-affine-coupling.yml', 'algorithms/f4_spectator_syzygy_20261213/coupled_1006_three_affine.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install python-flint==0.6.0
+      - name: Authenticate and solve complete fixed-output affine system
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/f4-affine-1006
+          for id in 16875687754 17017014463 17017932447 17077518177; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "/tmp/f4-affine-1006/$id.zip"
+          done
+          python -B algorithms/f4_spectator_syzygy_20261213/coupled_1006_three_affine.py --archives /tmp/f4-affine-1006 --output /tmp/f4-affine-1006/affine-receipt.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 1006-three-affine-membership
+          path: /tmp/f4-affine-1006/affine-receipt.json
+          if-no-files-found: error

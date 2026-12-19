@@ -1,0 +1,123 @@
+name: F4 complete remaining native scalar transfer domain
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-global-literal-scalar-transfer.yml']
+permissions:
+  contents: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Independent exact character replay
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          node "$p/full_scalar_character_control.js" > "$RUNNER_TEMP/character.json"
+          python3 - "$p/full-scalar-character-control.json" "$RUNNER_TEMP/character.json" <<'PY'
+          import json,sys
+          a,b=map(lambda p:json.load(open(p)),sys.argv[1:])
+          assert all(b[k]==v for k,v in a.items() if k!='input_plan_blob')
+          assert len(b['zero_kernel_types'])==21
+          print('All 190 original multiplicities and the full zero-kernel complement verified.')
+          PY
+      - name: Replay archived literal control without changing native source
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          p="$root/algorithms/f4_spectator_syzygy_20261213"
+          q="$root/algorithms/f4_matter_extension_20261213"
+          d="$RUNNER_TEMP/control"
+          mkdir -p "$d"
+          python3 - "$q" <<'PY'
+          import sys,pathlib
+          d=pathlib.Path(sys.argv[1]);s=(d/'ten_type_scalar.cpp').read_text()
+          old='int main(int argc,char** argv)'
+          assert s.count(old)==1
+          (d/'ten_type_scalar_literal_include.cpp').write_text(s.replace(old,'int inherited_ten_type_main(int argc,char** argv)'))
+          PY
+          g++ -std=c++17 -O3 "$p/literal_scalar_transfer.cpp" -lgmpxx -lgmp -o "$d/literal"
+          tar -xzf "$q/data/first-four-complete-certificate.tar.gz" -C "$d" native/colour.dat native/extra.dat inputs/0008/selected.txt inputs/0008/plans.txt
+          cd "$d"
+          cp native/{colour,extra}.dat .
+          ./literal replay 0 0 0 8 2 "$d/inputs/0008" 11 3 | tee "$d/control.log"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: literal-character-control
+          path: |
+            ${{ runner.temp }}/character.json
+            ${{ runner.temp }}/control/control.log
+  solve:
+    needs: [control, complete-ten-kernel]
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        label: ['0042','0000','0204','0007','0131','0220','0033','1032','0041','1210','2200','4002','2005','0114','1113','1202','4001','4000','0130','3101','0203','1121','3012','2022','3100','0040','0122','0211','3003','2111','1023','0002','2000','1201','0005','0032','1031','2110','1120','0003','1200','3010','2013','3001','3011','0004','0202','3002','2102','0113','1112','2021','1030','0121','0023','2001','0200','2100','0031','0201','1103','2101','2003','2020','1010','1100','0120','1022','0020','2012','2002','1110','0013','1111','0110','0112','1013','0022','2011','1020','1101','0021','1102','1021','0111','1011','1012']
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construct and replay exact full scalar transfer kernel
+        env:
+          LABEL: ${{ matrix.label }}
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          p="$root/algorithms/f4_spectator_syzygy_20261213"
+          q="$root/algorithms/f4_matter_extension_20261213"
+          d="$RUNNER_TEMP/literal"
+          mkdir -p "$d/$LABEL"
+          python3 -m pip install python-flint
+          python3 - "$q" <<'PY'
+          import sys,pathlib
+          d=pathlib.Path(sys.argv[1]);s=(d/'ten_type_scalar.cpp').read_text()
+          old='int main(int argc,char** argv)'
+          assert s.count(old)==1
+          (d/'ten_type_scalar_literal_include.cpp').write_text(s.replace(old,'int inherited_ten_type_main(int argc,char** argv)'))
+          PY
+          node "$p/full_scalar_character_control.js" > "$d/character.json"
+          read -r expected width < <(jq -r --arg l "$LABEL" '.inputs[]|select((.weight|map(tostring)|join(""))==$l)|[.final,.raw]|@tsv' "$d/character.json")
+          cd "$d"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          taskset -c "$core" python3 -B "$root/algorithms/f4_seventh_extension_20261212/prepare.py"
+          taskset -c "$core" g++ -std=c++17 -O3 "$p/literal_scalar_transfer.cpp" -lgmpxx -lgmp -o literal
+          digits=("${LABEL:0:1}" "${LABEL:1:1}" "${LABEL:2:1}" "${LABEL:3:1}")
+          taskset -c "$core" ./literal select "${digits[@]}" "$expected" "$d/$LABEL" "$width" 3 2>&1 | tee "$d/$LABEL/select.log"
+          taskset -c "$core" python3 -B "$q/ten_type_kernel.py" "$d/$LABEL"
+          taskset -c "$core" ./literal replay "${digits[@]}" "$expected" "$d/$LABEL" "$width" 3 2>&1 | tee "$d/$LABEL/replay.log"
+          sha256sum "$d/$LABEL/"{plans.txt,selected.txt,kernel.txt,kernel-receipt.json} > "$d/$LABEL/pins.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-literal-scalar-${{ matrix.label }}
+          path: |
+            ${{ runner.temp }}/literal/${{ matrix.label }}/
+            ${{ runner.temp }}/literal/character.json
+
+  complete-ten-kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover authenticated full equation and replay the complete native kernel
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 -m pip install numpy
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16875687754/zip" > "$RUNNER_TEMP/complete.zip"
+          echo "3d5b55a213c0f9d8250f0c886dd669593de3d11186e706f4ce2cfb76a87dd0be  $RUNNER_TEMP/complete.zip" | sha256sum -c -
+          python3 -B algorithms/f4_spectator_syzygy_20261213/ten_type_kernel_independent.py "$RUNNER_TEMP/complete.zip" "$RUNNER_TEMP/kernel"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-ten-type-homogeneous-kernel
+          path: |
+            ${{ runner.temp }}/kernel/native_kernel.txt
+            ${{ runner.temp }}/kernel/native_meta.json
+            ${{ runner.temp }}/kernel/native_replay_receipt.json

@@ -1,0 +1,98 @@
+{
+  "status": "passed",
+  "native_colours": 52,
+  "denominator": "6096384",
+  "trials": 2,
+  "controls": [
+    {
+      "cube": [
+        [
+          [
+            0,
+            4,
+            7
+          ],
+          "1"
+        ]
+      ],
+      "local_rhs_terms": 1,
+      "local_inverse_terms": 19,
+      "complete_rhs_terms": [
+        1,
+        1,
+        1
+      ],
+      "solution_numerator_terms": 6859,
+      "transfer_residual_terms": 14288,
+      "first_transfer_residual": [
+        "0.4.5.34/0.4.7/4.7",
+        "-22733239976214921216"
+      ],
+      "denominator": "226577585153563951104"
+    },
+    {
+      "cube": [
+        [
+          [
+            0,
+            4,
+            8
+          ],
+          "1"
+        ]
+      ],
+      "local_rhs_terms": 1,
+      "local_inverse_terms": 19,
+      "complete_rhs_terms": [
+        1,
+        1,
+        1
+      ],
+      "solution_numerator_terms": 6859,
+      "transfer_residual_terms": 14288,
+      "first_transfer_residual": [
+        "0.4.5.36/0.4.8/4.8",
+        "-31577166242472001536"
+      ],
+      "denominator": "226577585153563951104"
+    }
+  ],
+  "mixed": {
+    "cube": [
+      [
+        [
+          0,
+          4,
+          7
+        ],
+        "1"
+      ],
+      [
+        [
+          0,
+          4,
+          8
+        ],
+        "2"
+      ]
+    ],
+    "local_rhs_terms": 2,
+    "local_inverse_terms": 38,
+    "complete_rhs_terms": [
+      8,
+      8,
+      8
+    ],
+    "solution_numerator_terms": 54872,
+    "transfer_residual_terms": 112784,
+    "first_transfer_residual": [
+      "0.1.4.7/0.4.7/4.8",
+      "123814967727599124480"
+    ],
+    "denominator": "226577585153563951104"
+  },
+  "score_change": 0,
+  "native_blob": "107c54dd3165e16abcce2927cf619b66c1cefa36",
+  "base": "60ae9318392ee2d0c51f047a07799c1b587fcd92",
+  "execution": "exact BigInt; custom gzip decoding with CRC and length check; portable replay authenticates SHA256"
+}

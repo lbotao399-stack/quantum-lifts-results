@@ -1,0 +1,137 @@
+name: F4 remaining 1014 ghost columns full native affine
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-1014-remaining-affine.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  assemble:
+    strategy:
+      fail-fast: false
+      matrix:
+        column: [1,2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-ward-1014
+          run-id: 50002973773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/native-ward
+      - name: Authenticate and independently sum every complete archived contribution
+        env:
+          GH_TOKEN: ${{ github.token }}
+          F4_1014_COLUMN: ${{ matrix.column }}
+        run: |
+          set -euo pipefail
+          root=algorithms/f4_spectator_syzygy_20261213
+          mkdir "$RUNNER_TEMP/archives" "$RUNNER_TEMP/shards"
+          old=$(python3 -B "$root/audit_1014_remaining_columns.py" "$F4_1014_COLUMN" --old)
+          for id in $(python3 -B "$root/audit_1014_remaining_columns.py" "$F4_1014_COLUMN" --pins); do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/archives/github-actions-artifact-$id.zip"
+          done
+          python3 -B "$root/audit_1014_remaining_columns.py" "$F4_1014_COLUMN" "$RUNNER_TEMP/archives" > "$RUNNER_TEMP/audit.json"
+          jq -e '.block_entries==959350 and .shard_sum_checks==411150 and .full_sum_checks==27410' "$RUNNER_TEMP/audit.json"
+          for id in $(jq -r '.groups[]' "$RUNNER_TEMP/audit.json"); do
+            unzip -q "$RUNNER_TEMP/archives/github-actions-artifact-$id.zip" -d "$RUNNER_TEMP/shards/$id"
+          done
+          python3 -m pip install python-flint==0.8.0 sympy
+          python3 -B algorithms/f4_to80_20261213/bundle.py --restore --output "$RUNNER_TEMP/ghost"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B "$root/resume_batch_1014.py" assemble --failed "$RUNNER_TEMP/archives/github-actions-artifact-$old.zip" --shards "$RUNNER_TEMP/shards" --packet "$RUNNER_TEMP/packet" --ghost-cert "$RUNNER_TEMP/ghost/exact-kernels.json" --cache "$RUNNER_TEMP/native-ward/ward.gz" --work "$RUNNER_TEMP/recovery"
+          printf '%s  %s\n' "$(jq -r .full_sum_sha256 "$RUNNER_TEMP/audit.json")" "$RUNNER_TEMP/recovery/factor-checkpoints/stdout.txt" | sha256sum -c -
+          (cd "$RUNNER_TEMP/recovery" && zip -q -r "$RUNNER_TEMP/local-rhs.zip" type-matter-receipt.json factor-checkpoints)
+          /usr/bin/time -v taskset -c "$core" python3 -B "$root/review_batch_rhs_archive.py" "$RUNNER_TEMP/local-rhs.zip" algorithms/f4_seventh_extension_20261212/native.b64 "$RUNNER_TEMP/review.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reviewed-1014-${{ matrix.column }}-audit
+          path: ${{ runner.temp }}/audit.json
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-1014-${{ matrix.column }}-native-rhs
+          path: |
+            ${{ runner.temp }}/recovery/type-matter-receipt.json
+            ${{ runner.temp }}/recovery/factor-checkpoints
+            ${{ runner.temp }}/review.json
+            ${{ runner.temp }}/audit.json
+          if-no-files-found: error
+  affine:
+    needs: assemble
+    if: always() && !cancelled()
+    strategy:
+      fail-fast: false
+      matrix:
+        column: [1,2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: reviewed-1014-${{ matrix.column }}-native-rhs
+          path: ${{ runner.temp }}/rhs
+      - name: Reuse authenticated full scalar kernel and solve all five old coordinates
+        timeout-minutes: 330
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17273033899/zip" > "$RUNNER_TEMP/scalar.zip"
+          printf '%s  %s\n' 83afa29b5ccb4fb1d2951432d3181313507db1450d7f03f55ff98e85a257d907 "$RUNNER_TEMP/scalar.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/scalar.zip" -d "$RUNNER_TEMP/scalar"
+          test -f "$RUNNER_TEMP/scalar/scalar-ward.gz"
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/bounded_scalar_affine.py affine --receipt "$RUNNER_TEMP/rhs/recovery/type-matter-receipt.json" --cache "$RUNNER_TEMP/scalar/scalar-ward.gz" --output "$RUNNER_TEMP/affine.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-1014-${{ matrix.column }}-chart-affine
+          path: ${{ runner.temp }}/affine.json
+          if-no-files-found: error
+  review:
+    needs: affine
+    if: always() && !cancelled()
+    strategy:
+      fail-fast: false
+      matrix:
+        column: [1,2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-1014-${{ matrix.column }}-chart-affine
+          path: ${{ runner.temp }}/affine
+      - name: Independent original row residual and full block rank verification
+        timeout-minutes: 330
+        run: |
+          set -euo pipefail
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/review_block_rank_affine.py "$RUNNER_TEMP/affine/affine.json" "$RUNNER_TEMP/review.json" --ward-rank 235771
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reviewed-1014-${{ matrix.column }}-block-rank-affine
+          path: |
+            ${{ runner.temp }}/review.json
+            ${{ runner.temp }}/review.partial.json
+          if-no-files-found: warn

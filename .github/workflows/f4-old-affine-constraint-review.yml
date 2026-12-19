@@ -1,0 +1,49 @@
+name: F4 exact old affine constraint review
+on:
+  push:
+    branches:
+      - research/f4-spectator-syzygy-20261213
+    paths:
+      - '.github/workflows/f4-old-affine-constraint-review.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/old-packet
+      - uses: actions/download-artifact@v4
+        with:
+          name: f4-factor-review-1121
+          run-id: 49695157865
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/reviews/1121
+      - uses: actions/download-artifact@v4
+        with:
+          name: f4-factor-review-0114
+          run-id: 49695157865
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/reviews/0114
+      - uses: actions/download-artifact@v4
+        with:
+          name: f4-ward-review-0041
+          run-id: 49675334835
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/reviews/0041
+      - name: Exact complete old Ward row map and new compatibility
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B algorithms/f4_spectator_syzygy_20261213/review_old_affine_matter.py --packet "$RUNNER_TEMP/old-packet" --reviews "$RUNNER_TEMP/reviews" --output "$RUNNER_TEMP/old-affine-review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: old-affine-matter-review
+          path: ${{ runner.temp }}/old-affine-review.json
