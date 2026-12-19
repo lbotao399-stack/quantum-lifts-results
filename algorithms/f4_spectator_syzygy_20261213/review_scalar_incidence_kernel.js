@@ -1,0 +1,15 @@
+// Independent exact rational check of incidence-order kernel reconstruction.
+// Integer rows, Fraction-like BigInt pairs, dense rank independent of pivots.
+"use strict";
+const gcd=(a,b)=>{a=a<0n?-a:a;b=b<0n?-b:b;while(b){let t=a%b;a=b;b=t}return a};
+const q=(a,b=1n)=>{if(!a)return [0n,1n];if(b<0n){a=-a;b=-b}let g=gcd(a,b);return [a/g,b/g]};
+const zero=q(0n),one=q(1n),add=(a,b)=>q(a[0]*b[1]+a[1]*b[0],a[1]*b[1]),sub=(a,b)=>q(a[0]*b[1]-a[1]*b[0],a[1]*b[1]),mul=(a,b)=>q(a[0]*b[0],a[1]*b[1]),div=(a,b)=>q(a[0]*b[1],a[1]*b[0]),nonzero=a=>a[0]!==0n;
+function check(x){if(!x)throw Error("control failure")}
+let seed=20261217;function next(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n}
+function denseRank(A,n){let B=A.map(r=>r.slice()),rank=0;for(let j=0;j<n;j++){let k=B.findIndex((r,i)=>i>=rank&&nonzero(r[j]));if(k<0)continue;[B[rank],B[k]]=[B[k],B[rank]];let v=B[rank][j];B[rank]=B[rank].map(x=>div(x,v));for(let i=rank+1;i<B.length;i++){v=B[i][j];if(nonzero(v))B[i]=B[i].map((x,k)=>sub(x,mul(v,B[rank][k])))}rank++}return rank}
+function sparseKernel(A,n){let rows=A.map(r=>new Map(r.flatMap((x,j)=>nonzero(x)?[[j,x]]:[]))),piv=[];while(true){let i=-1;for(let k=0;k<rows.length;k++)if(rows[k].size&&(i<0||rows[k].size<rows[i].size))i=k;if(i<0)break;let inc=k=>rows.reduce((s,r)=>s+Number(r.has(k)),0),r=rows[i],j=[...r.keys()].sort((a,b)=>inc(a)-inc(b)||a-b)[0],v=r.get(j);r=new Map([...r].map(([k,x])=>[k,div(x,v)]));piv.push([j,r]);rows[i]=new Map();for(let a=0;a<rows.length;a++)if(rows[a].has(j)){let c=rows[a].get(j);for(let [k,x] of r){let y=sub(rows[a].get(k)||zero,mul(c,x));if(nonzero(y))rows[a].set(k,y);else rows[a].delete(k)}check(!rows[a].has(j))}}
+let used=new Set(piv.map(x=>x[0])),free=Array.from({length:n},(_,j)=>j).filter(j=>!used.has(j)),V=new Map(free.map((j,k)=>[j,new Map([[k,one]])]));
+for(let [j,r] of piv.slice().reverse()){let out=new Map();for(let [l,c] of r)if(l!==j){check(V.has(l));for(let [k,x] of V.get(l)){let y=sub(out.get(k)||zero,mul(c,x));if(nonzero(y))out.set(k,y);else out.delete(k)}}V.set(j,out)}return {piv,free,V}}
+let tests=0,checks=0,vectors=0,nonmonotone=0,nonintegral=0;
+for(let n=2;n<=18;n++)for(let trial=0;trial<32;trial++){let m=1+next(n+6),A=Array.from({length:m},()=>Array.from({length:n},()=>next(5)<2?q(BigInt(next(13)-6),BigInt(next(5)+1)):zero));if(trial%4===0)A.push(A[0].slice());let {piv,free,V}=sparseKernel(A,n);check(piv.length===denseRank(A,n));tests++;if(piv.some(([j],k)=>k&&j<piv[k-1][0]))nonmonotone++;for(let k=0;k<free.length;k++){vectors++;for(let j=0;j<free.length;j++){let a=V.get(free[j]).get(k)||zero;check(a[0]===BigInt(k===j)&&a[1]===1n)}for(let row of A){let v=zero;for(let j=0;j<n;j++)v=add(v,mul(row[j],V.get(j).get(k)||zero));check(!nonzero(v));checks++}for(let j=0;j<n;j++)if((V.get(j).get(k)||zero)[1]>1n)nonintegral++}}
+const receipt={rank_comparisons:tests,kernel_vectors:vectors,original_residual_checks:checks,nonmonotone_eliminations:nonmonotone,nonintegral_kernel_coefficients:nonintegral};console.log(JSON.stringify(receipt));

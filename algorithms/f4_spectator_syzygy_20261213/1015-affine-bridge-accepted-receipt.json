@@ -1,0 +1,100 @@
+{
+  "scope": "Complete native 1015 matter affine solve and its accepted invertible paired coordinate bridge; not the global F4 third differential",
+  "date_utc": "2026-12-17",
+  "canonical_main_score": 76,
+  "score_credit": 0,
+  "scientific_commit": "83bffe4aaa5698a37c94010e5008b97c72229479",
+  "affine_run": 49953116717,
+  "affine_job": 153969640232,
+  "review_job": 153977179355,
+  "affine_artifact": {
+    "id": 17071676523,
+    "sha256": "8a852096b00ad849866114b834a46a6d7cee765da9bd10b8fb5c8e260be2b292"
+  },
+  "independent_review_artifact": {
+    "id": 17073136431,
+    "sha256": "ce1602c4c4cf3296edb8356b4c3e3dcd695cb7432cc95b88121b567de2f73fb3"
+  },
+  "native_scalar_coordinates": 15511,
+  "ward_rows": 32851,
+  "matter_rows": 8438,
+  "original_rows": 41289,
+  "old_variables": 5,
+  "ward_rank": 15495,
+  "ward_modular_primes": [
+    998244353,
+    999999937
+  ],
+  "ward_homogeneous_dimension": 16,
+  "exact_ward_basis_residuals": 525616,
+  "left_rank": 15504,
+  "augmented_rank": 15504,
+  "fixed_old_homogeneous_dimension": 7,
+  "full_augmented_kernel_dimension": 12,
+  "old_coordinate_rank": 5,
+  "old_constraints": [],
+  "prescribed_nonzero_scale_survives": true,
+  "exact_full_original_residual_checks": 495468,
+  "independent_review": {
+    "prime": 1000037,
+    "full_rows": 41289,
+    "full_columns": 15516,
+    "full_rank": 15504,
+    "full_sparse_eliminations": 103026694,
+    "old_coordinate_rank": 5,
+    "shared_inputs": "Authenticated original coefficient and RHS archives; separate sparse direct modular elimination and native residual implementation"
+  },
+  "bridge": {
+    "commit": "8c5a8f8754ed4ef24f0ab3217f03b45ad782e334",
+    "run": 49968844079,
+    "job": 154021835904,
+    "artifact": 17077518177,
+    "sha256": "a17d091edd64ae9eb82355c534a7c0cf36ab0cd10c6356380dd49aeb5f1d99cd",
+    "status": "complete_single_ghost_coordinate_bridge",
+    "scalar_coordinates": 16,
+    "raw_coordinates": 181,
+    "ghost_contravariant_norm": "1575/2",
+    "old_rank": 5,
+    "homogeneous_dimension": 7,
+    "factor_rank": 9,
+    "factor_rows": 23,
+    "additional_exact_row_checks": 64,
+    "factor_homogeneous_zero_checks": 161,
+    "original_residual_checks": 495468
+  },
+  "new_recovery": {
+    "commit": "5922453629b78f40c97919adafa23aae566f0f94",
+    "run": 49968991086,
+    "columns": [
+      [
+        "0015",
+        0
+      ],
+      [
+        "1014",
+        0
+      ],
+      [
+        "1014",
+        1
+      ]
+    ],
+    "status": "registered and queued/executing, not accepted",
+    "profile": "nonbenchmark; per-column independent workflow stages and retained failed receipts"
+  },
+  "next_coupling": {
+    "commit": "3f5ba979387be573224a9fc696fec394020d1877",
+    "native_variables": 1117,
+    "local_homogeneous_variables": 10,
+    "old_parameters": 3,
+    "scalar_generator_rows": 569,
+    "added_matter_parameterization_rows": 23,
+    "status": "workflow committed, output not yet accepted"
+  },
+  "unresolved": [
+    "Remaining seven incident matter types for output 1006",
+    "Full 30112-variable global differentiated-scalar and matter coupling",
+    "Both composed compatibility rows",
+    "Full third and fourth page decisions"
+  ]
+}

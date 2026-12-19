@@ -1,0 +1,92 @@
+{
+  "native_colours": 52,
+  "degree_two_words": 12090,
+  "commutator_checks": 435240,
+  "complete_transpose_checks": 312,
+  "controls": [
+    {
+      "cube": [
+        [
+          [
+            0,
+            4,
+            7
+          ],
+          "1"
+        ]
+      ],
+      "source_terms": 1,
+      "rhs_terms": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "covariance_checks": 36,
+      "normal_rhs_terms": 136,
+      "all_six_normal_transfers_zero": true,
+      "normal_energy": "24"
+    },
+    {
+      "cube": [
+        [
+          [
+            0,
+            4,
+            8
+          ],
+          "1"
+        ]
+      ],
+      "source_terms": 1,
+      "rhs_terms": [
+        1,
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      "covariance_checks": 36,
+      "normal_rhs_terms": 139,
+      "all_six_normal_transfers_zero": true,
+      "normal_energy": "24"
+    },
+    {
+      "cube": [
+        [
+          [
+            0,
+            4,
+            7
+          ],
+          "1"
+        ],
+        [
+          [
+            0,
+            4,
+            8
+          ],
+          "2"
+        ]
+      ],
+      "source_terms": 8,
+      "rhs_terms": [
+        8,
+        16,
+        16,
+        8,
+        16,
+        8
+      ],
+      "covariance_checks": 36,
+      "normal_rhs_terms": 1067,
+      "all_six_normal_transfers_zero": true,
+      "normal_energy": "3000"
+    }
+  ],
+  "score_change": 0
+}

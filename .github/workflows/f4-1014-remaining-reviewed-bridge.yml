@@ -1,0 +1,138 @@
+name: F4 remaining reviewed 1014 bridges and ten-column coupling
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-1014-remaining-reviewed-bridge.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bridge:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        column: [1, 2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Authenticate full affine archives and reuse the identical scalar bridge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          COLUMN: ${{ matrix.column }}
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          d="$RUNNER_TEMP/bridge"
+          mkdir -p "$d"
+          pins="$root/algorithms/f4_spectator_syzygy_20261213/1014-remaining-block-rank-accepted-receipt.json"
+          cd "$d"
+          for kind in producer review; do
+            id=$(jq -er --argjson c "$COLUMN" --arg k "${kind}_artifact" '.columns[]|select(.column==$c)|.[$k]' "$pins")
+            digest=$(jq -er --argjson c "$COLUMN" --arg k "${kind}_zip_sha256" '.columns[]|select(.column==$c)|.[$k]' "$pins")
+            name="$kind.zip"
+            if [ "$kind" = producer ]; then name=affine.zip; fi
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$name"
+            printf '%s  %s\n' "$digest" "$name" | sha256sum -c -
+          done
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16899282643/zip" > factor.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16863774567/zip" > scalar.zip
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17299176644/zip" > bridge0.zip
+          printf '%s  factor.zip\n%s  scalar.zip\n%s  bridge0.zip\n' a20ef22d1b331c3039f252325c21270bdf98d53062713a5f2e94b5ca6cf33513 c05944be443695819835b47aeb65e74081596edfdf7717eabb1a4244220b223e 7f02085fd81f2c50235975b36e289838e5bd03534e68bf63c3fe8515f06a2dd3 | sha256sum -c -
+          python3 - <<'PY'
+          import zipfile,pathlib,hashlib,json
+          def read(z,name):
+              paths=[p for p in z.namelist() if p.rsplit('/',1)[-1]==name]
+              assert len(paths)==1,(name,paths)
+              return z.read(paths[0])
+          with zipfile.ZipFile('scalar.zip') as z:
+              kr=json.loads(read(z,'kernel-receipt.json'))
+              K=read(z,'kernel.txt'); P=read(z,'plans.txt'); S=read(z,'selected.txt')
+              assert kr['passed'] and hashlib.sha256(K).hexdigest()==kr['kernel_sha256']
+              assert hashlib.sha256(S).hexdigest()==kr['selected_sha256']
+              assert K.splitlines()[0].split()==[b'1063',b'100']
+              assert len(K.splitlines())==1064 and all(len(x.split())==100 for x in K.splitlines()[1:])
+              pathlib.Path('kernel.txt').write_bytes(K)
+              pathlib.Path('plans.txt').write_bytes(P)
+          with zipfile.ZipFile('bridge0.zip') as z:
+              b=json.loads(read(z,'contracted-bridge-receipt.json'))
+              assert b['terminal']==[1,0,1,4] and b['ghost_column']==0
+              assert b['scalar_coordinates']==100 and b['bridge_literal_independent_rows']==100
+              assert b['additional_exact_row_checks']==64 and b['old_rank']==3
+              pathlib.Path('bridge.txt').write_bytes(read(z,'bridge.txt'))
+          PY
+          python3 -B "$root/algorithms/f4_spectator_syzygy_20261213/review_1014_remaining_common_old_family.py"
+      - name: Re-evaluate every literal bridge row on all 21 native witnesses
+        env:
+          COLUMN: ${{ matrix.column }}
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          p="$root/algorithms/f4_spectator_syzygy_20261213"
+          d="$RUNNER_TEMP/bridge"
+          python3 -m pip install sympy python-flint==0.8.0
+          cd "$d"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os;print(min(os.sched_getaffinity(0)))')
+          taskset -c "$core" python3 "$root/algorithms/f4_seventh_extension_20261212/prepare.py"
+          taskset -c "$core" python3 -u "$p/bridge_1014_remaining_reviewed.py" "$d" 1014 100 "$COLUMN"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: contracted-1014-${{ matrix.column }}
+          path: ${{ runner.temp }}/bridge/contracted-bridge-receipt.json
+          if-no-files-found: error
+
+  coupling:
+    needs: bridge
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install python-flint==0.8.0
+      - name: Authenticate ten complete matter bridges and solve every fixed-output equation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          mkdir "$RUNNER_TEMP/archives"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" > "$RUNNER_TEMP/siblings.json"
+          python3 - "$p" "$RUNNER_TEMP" <<'PY'
+          import json,sys,pathlib
+          p,d=map(pathlib.Path,sys.argv[1:])
+          m=json.loads((p/'1006-multicopy-control-manifest.json').read_text())
+          m['scope']='Ten complete incident matter columns with every original fixed-output coordinate and all three old parameters; not complete global membership'
+          entries=[
+              ('0024',0,17186170109,'05694b7c8b335411cef01a8b76f89fd7323b3fed51e7a57c7207fd1d3dcd9e20'),
+              ('0024',1,17184972422,'b60886d1354266392f77829f852f333f9d1cc88fc87c94830a95e1d664c475e7'),
+              ('0024',2,17184449072,'b3b4b4800d9ff29f783e528fce46524256a2f97346ed13619b693c93006c1f9a'),
+              ('0015',0,17288664939,'b2c3d5b1c1a8db699d7a61bba7ac9c9697599afaab13c38e71a3ec7da296d03f'),
+              ('1014',0,17299176644,'7f02085fd81f2c50235975b36e289838e5bd03534e68bf63c3fe8515f06a2dd3')]
+          a=json.loads((d/'siblings.json').read_text())['artifacts']
+          for col in (1,2):
+              x,=[x for x in a if x['name']==f'contracted-1014-{col}']
+              assert x['digest'].startswith('sha256:')
+              entries.append(('1014',col,x['id'],x['digest'][7:]))
+          for label,col,aid,digest in entries:
+              m['columns'].append(dict(label=label,column=col,kind='contracted',artifact=aid,sha256=digest))
+          assert len(m['columns'])==10
+          assert len({(x['label'],x['column']) for x in m['columns']})==10
+          (d/'manifest.json').write_text(json.dumps(m,indent=2)+'\n')
+          PY
+          for id in $(jq -r '.scalar.artifact,.columns[].artifact' "$RUNNER_TEMP/manifest.json"); do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/archives/$id.zip"
+          done
+          ulimit -v 12582912
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          taskset -c "$core" python3 -B "$p/coupled_1006_all_affine.py" --archives "$RUNNER_TEMP/archives" --manifest "$RUNNER_TEMP/manifest.json" --output "$RUNNER_TEMP/affine-receipt.json"
+          taskset -c "$core" python3 -B "$p/review_coupled_1006_all_affine.py" --archives "$RUNNER_TEMP/archives" --manifest "$RUNNER_TEMP/manifest.json" --certificate "$RUNNER_TEMP/affine-receipt.json" --output "$RUNNER_TEMP/independent-review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 1006-ten-column-coupling
+          path: |
+            ${{ runner.temp }}/manifest.json
+            ${{ runner.temp }}/affine-receipt.json
+            ${{ runner.temp }}/independent-review.json
+          if-no-files-found: error

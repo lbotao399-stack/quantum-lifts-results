@@ -1,0 +1,112 @@
+name: F4 authenticated additive restart of complete 0015 RHS
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-resume-0015-additive.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17185858287/zip" > "$RUNNER_TEMP/failed.zip"
+          python3 -B algorithms/f4_spectator_syzygy_20261213/resume_batch_shards.py audit "$RUNNER_TEMP/failed.zip" | tee "$RUNNER_TEMP/audit.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audit-0015-additive
+          path: ${{ runner.temp }}/audit.json
+  shard:
+    needs: audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        group: ['zero','0006','0013','0022','0111','0112','0202','1012','1013','1021','1102','1111','2003','2004','2011']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - name: Complete additive contribution on every native query
+        timeout-minutes: 340
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GROUP: ${{ matrix.group }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17185858287/zip" > "$RUNNER_TEMP/failed.zip"
+          python3 -m pip install python-flint==0.8.0 sympy
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/resume_batch_shards.py shard --failed "$RUNNER_TEMP/failed.zip" --packet "$RUNNER_TEMP/packet" --work "$RUNNER_TEMP/work" --out "$RUNNER_TEMP/out" --group "$GROUP"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resume-0015-${{ matrix.group }}
+          path: ${{ runner.temp }}/out
+          if-no-files-found: error
+  assemble:
+    needs: shard
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          run-id: 49238080514
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/packet
+      - uses: actions/download-artifact@v4
+        with:
+          name: native-ward-0015
+          run-id: 50002973773
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/native-ward
+      - name: Authenticate and sum all 35 contributions; regenerate full literal RHS
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17185858287/zip" > "$RUNNER_TEMP/failed.zip"
+          mkdir -p "$RUNNER_TEMP/shards"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" > "$RUNNER_TEMP/artifacts.json"
+          jq -r '.artifacts[] | select(.name|startswith("resume-0015-")) | [.id,.digest,.name] | @tsv' "$RUNNER_TEMP/artifacts.json" |
+          while IFS=$'\t' read -r id digest name; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/$name.zip"
+            printf '%s  %s\n' "${digest#sha256:}" "$RUNNER_TEMP/$name.zip" | sha256sum -c -
+            unzip -q "$RUNNER_TEMP/$name.zip" -d "$RUNNER_TEMP/shards/$name"
+          done
+          python3 -m pip install python-flint==0.8.0 sympy
+          python3 -B algorithms/f4_to80_20261213/bundle.py --restore --output "$RUNNER_TEMP/ghost"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/resume_batch_shards.py assemble --failed "$RUNNER_TEMP/failed.zip" --shards "$RUNNER_TEMP/shards" --packet "$RUNNER_TEMP/packet" --ghost-cert "$RUNNER_TEMP/ghost/exact-kernels.json" --cache "$RUNNER_TEMP/native-ward/ward.gz" --work "$RUNNER_TEMP/recovery"
+          cd "$RUNNER_TEMP/recovery"
+          zip -q -r "$RUNNER_TEMP/local-rhs.zip" type-matter-receipt.json factor-checkpoints
+          cd "$GITHUB_WORKSPACE"
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/review_batch_rhs_archive.py "$RUNNER_TEMP/local-rhs.zip" algorithms/f4_seventh_extension_20261212/native.b64 "$RUNNER_TEMP/review.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-0015-additive-recovery
+          path: |
+            ${{ runner.temp }}/recovery/type-matter-receipt.json
+            ${{ runner.temp }}/recovery/factor-checkpoints
+            ${{ runner.temp }}/review.json
+            ${{ runner.temp }}/artifacts.json
+          if-no-files-found: error

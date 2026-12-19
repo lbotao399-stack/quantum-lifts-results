@@ -1,0 +1,218 @@
+{
+  "scope": "actual old scalar compatibility up to one common nonzero normalization; invariant literal source traces, no projection",
+  "native_metric_checks": 2704,
+  "particular_ward_checks": 10816,
+  "lowest_lines": [
+    {
+      "label": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "weight_space": 236,
+      "lowering_rows": 498,
+      "rank": 235,
+      "lowest_terms": 206,
+      "free_word": [
+        26,
+        27,
+        33
+      ],
+      "split4_merge_eigenvalue": "-108",
+      "casimir": 0
+    },
+    {
+      "label": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "weight_space": 46,
+      "lowering_rows": 70,
+      "rank": 45,
+      "lowest_terms": 45,
+      "free_word": [
+        17,
+        18,
+        30
+      ],
+      "split4_merge_eigenvalue": "-56",
+      "casimir": 26
+    },
+    {
+      "label": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "weight_space": 18,
+      "lowering_rows": 27,
+      "rank": 17,
+      "lowest_terms": 16,
+      "free_word": [
+        12,
+        15,
+        17
+      ],
+      "split4_merge_eigenvalue": "-36",
+      "casimir": 36
+    },
+    {
+      "label": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "weight_space": 7,
+      "lowering_rows": 8,
+      "rank": 6,
+      "lowest_terms": 7,
+      "free_word": [
+        12,
+        16,
+        17
+      ],
+      "split4_merge_eigenvalue": "-28",
+      "casimir": 40
+    },
+    {
+      "label": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "weight_space": 1,
+      "lowering_rows": 0,
+      "rank": 0,
+      "lowest_terms": 1,
+      "free_word": [
+        11,
+        12,
+        42
+      ],
+      "split4_merge_eigenvalue": "0",
+      "casimir": 54
+    }
+  ],
+  "literal_value_words": [
+    [
+      3,
+      27,
+      28
+    ],
+    [
+      17,
+      18,
+      30
+    ],
+    [
+      0,
+      11,
+      12
+    ]
+  ],
+  "literal_lowest_coefficients": [
+    "-4",
+    "1",
+    "4"
+  ],
+  "trace_matrix": [
+    [
+      "-108",
+      "-18144",
+      "-45864",
+      "-29484"
+    ],
+    [
+      "0",
+      "-471744",
+      "-1651104",
+      "-1179360"
+    ],
+    [
+      "0",
+      "-12265344",
+      "-59439744",
+      "-47174400"
+    ],
+    [
+      "0",
+      "-318898944",
+      "-2139830784",
+      "-1886976000"
+    ]
+  ],
+  "invariant_sources": [
+    {
+      "power": 0,
+      "source_terms": 37084,
+      "remaining_triple_terms": [
+        168,
+        167,
+        167,
+        199
+      ],
+      "cartan_coefficient_numerator": "0"
+    },
+    {
+      "power": 1,
+      "source_terms": 185602,
+      "remaining_triple_terms": [
+        211,
+        212,
+        212,
+        220
+      ],
+      "cartan_coefficient_numerator": "-2926264320"
+    },
+    {
+      "power": 2,
+      "source_terms": 196596,
+      "remaining_triple_terms": [
+        214,
+        224,
+        224,
+        221
+      ],
+      "cartan_coefficient_numerator": "-87787929600"
+    },
+    {
+      "power": 3,
+      "source_terms": 196596,
+      "remaining_triple_terms": [
+        214,
+        224,
+        224,
+        221
+      ],
+      "cartan_coefficient_numerator": "-1802578821120"
+    }
+  ],
+  "branch_values_common_scale": [
+    "-9144576/13",
+    "-129024/13",
+    "186624/13",
+    "-177408/13"
+  ],
+  "literal_prescribed_values_common_scale": [
+    "36578304/13",
+    "-129024/13",
+    "746496/13"
+  ],
+  "compatibility_primitive_relation": [
+    "-1033",
+    "-127008",
+    "28665"
+  ],
+  "compatibility_common_scale": "0",
+  "compatibility_zero": true,
+  "score_credit": 0,
+  "native_blob_sha": "107c54dd3165e16abcce2927cf619b66c1cefa36",
+  "affine_blob_sha": "a4cd7c1137b8111f1c18e5e7e536acbb6fd9ee96",
+  "producer_commit": "6d5d79cd7ba51d90fa6d71f1f17b45dcf63a4c76"
+}

@@ -1,0 +1,55 @@
+name: F4 1015 complete modular-reconstructed affine review
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-1015-affine-recovery.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  affine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: f4-1015-recovered-rhs
+          run-id: 49912365540
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/recovery
+      - run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          ulimit -f 2097152
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          python3 -B algorithms/f4_spectator_syzygy_20261213/ward_kernel_reconstruct.py
+          mkdir "$RUNNER_TEMP/affine"
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/resume_1015_affine.py "$RUNNER_TEMP/recovery/type-matter-receipt.json" "$RUNNER_TEMP/affine/type-matter-receipt.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: f4-1015-complete-affine
+          path: ${{ runner.temp }}/affine/type-matter-receipt.json
+          if-no-files-found: error
+  review:
+    needs: affine
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: f4-1015-complete-affine
+          path: ${{ runner.temp }}/affine
+      - run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/review_1015_affine.py "$RUNNER_TEMP/affine" "$RUNNER_TEMP/review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: f4-1015-independent-review
+          path: ${{ runner.temp }}/review.json
+          if-no-files-found: error

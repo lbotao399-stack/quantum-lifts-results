@@ -1,0 +1,160 @@
+name: F4 complete ten-type differentiated-scalar equation
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-ten-type-complete-equation.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Independent exact character replay
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          node "$p/full_scalar_character_control.js" > "$RUNNER_TEMP/character.json"
+          python3 - "$p/full-scalar-character-control.json" "$RUNNER_TEMP/character.json" <<'PY'
+          import json,sys
+          a,b=map(lambda p:json.load(open(p)),sys.argv[1:])
+          assert all(b[k]==v for k,v in a.items() if k!='input_plan_blob')
+          assert len(b['zero_kernel_types'])==21
+          print('All 190 original multiplicities and the full zero-kernel complement verified.')
+          PY
+      - name: Replay archived literal control without changing native source
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          p="$root/algorithms/f4_spectator_syzygy_20261213"
+          q="$root/algorithms/f4_matter_extension_20261213"
+          d="$RUNNER_TEMP/control"
+          mkdir -p "$d"
+          python3 - "$q" <<'PY'
+          import sys,pathlib
+          d=pathlib.Path(sys.argv[1]);s=(d/'ten_type_scalar.cpp').read_text()
+          old='int main(int argc,char** argv)'
+          assert s.count(old)==1
+          (d/'ten_type_scalar_literal_include.cpp').write_text(s.replace(old,'int inherited_ten_type_main(int argc,char** argv)'))
+          PY
+          g++ -std=c++17 -O3 "$p/literal_scalar_transfer.cpp" -lgmpxx -lgmp -o "$d/literal"
+          tar -xzf "$q/data/first-four-complete-certificate.tar.gz" -C "$d" native/colour.dat native/extra.dat inputs/0008/selected.txt inputs/0008/plans.txt
+          cd "$d"
+          cp native/{colour,extra}.dat .
+          ./literal replay 0 0 0 8 2 "$d/inputs/0008" 11 3 | tee "$d/control.log"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: literal-character-control
+          path: |
+            ${{ runner.temp }}/character.json
+            ${{ runner.temp }}/control/control.log
+  solve:
+    needs: control
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        label: ['0104']
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construct and replay exact full scalar transfer kernel
+        env:
+          LABEL: ${{ matrix.label }}
+        run: |
+          set -euo pipefail
+          root="$PWD"
+          p="$root/algorithms/f4_spectator_syzygy_20261213"
+          q="$root/algorithms/f4_matter_extension_20261213"
+          d="$RUNNER_TEMP/literal"
+          mkdir -p "$d/$LABEL"
+          python3 -m pip install python-flint
+          export PYTHONINTMAXSTRDIGITS=0
+          python3 - "$q" <<'PY'
+          import sys,pathlib
+          d=pathlib.Path(sys.argv[1]);s=(d/'ten_type_scalar.cpp').read_text()
+          old='int main(int argc,char** argv)'
+          assert s.count(old)==1
+          (d/'ten_type_scalar_literal_include.cpp').write_text(s.replace(old,'int inherited_ten_type_main(int argc,char** argv)'))
+          PY
+          node "$p/full_scalar_character_control.js" > "$d/character.json"
+          read -r expected width < <(jq -r --arg l "$LABEL" '.inputs[]|select((.weight|map(tostring)|join(""))==$l)|[.final,.raw]|@tsv' "$d/character.json")
+          cd "$d"
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          taskset -c "$core" python3 -B "$root/algorithms/f4_seventh_extension_20261212/prepare.py"
+          taskset -c "$core" g++ -std=c++17 -O3 "$p/literal_scalar_transfer.cpp" -lgmpxx -lgmp -o literal
+          digits=("${LABEL:0:1}" "${LABEL:1:1}" "${LABEL:2:1}" "${LABEL:3:1}")
+          taskset -c "$core" ./literal select "${digits[@]}" "$expected" "$d/$LABEL" "$width" 3 2>&1 | tee "$d/$LABEL/select.log"
+          taskset -c "$core" python3 -B "$q/ten_type_kernel.py" "$d/$LABEL"
+          taskset -c "$core" ./literal replay "${digits[@]}" "$expected" "$d/$LABEL" "$width" 3 2>&1 | tee "$d/$LABEL/replay.log"
+          sha256sum "$d/$LABEL/"{plans.txt,selected.txt,kernel.txt,kernel-receipt.json} > "$d/$LABEL/pins.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ten-type-remaining-${{ matrix.label }}
+          path: |
+            ${{ runner.temp }}/literal/${{ matrix.label }}/
+            ${{ runner.temp }}/literal/character.json
+  assemble:
+    needs: solve
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ten-type-remaining-0104
+          path: ${{ runner.temp }}/fresh
+      - name: Authenticate completed five scalar archives and full raw equation packet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP"
+          for spec in \
+            '1014 16863774567 c05944be443695819835b47aeb65e74081596edfdf7717eabb1a4244220b223e' \
+            '1015 16862619781 74668ec3dfadc5cbd175627b951ba71daabe4f5b5e211c20ab09030d8fcd09df' \
+            '1104 16863643948 7278e4653470a3667309949c861d26653990e6cf06ecf1c785c0dd7ee87d1a6c' \
+            '2004 16865041783 369d0ea18b52d78895a79e2eae5b70b151314bb523b24940ac29a2bc6d5700d4' \
+            '2006 16863714280 8166d224df393d1406932f473afa3729bde0349129a6efc93801b2c9e8189bd9'; do
+            read -r label id sha <<< "$spec"
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$d/source.zip"
+            echo "$sha  $d/source.zip" | sha256sum -c -
+            mkdir "$d/unzip-$label"
+            unzip -q "$d/source.zip" -d "$d/unzip-$label"
+            src=$(find "$d/unzip-$label" -name kernel.txt -print)
+            test -f "$src"
+            mkdir -p "$d/inputs/$label"
+            cp "$(dirname "$src")/"{plans.txt,selected.txt,kernel.txt,kernel-receipt.json} "$d/inputs/$label/"
+          done
+          src=$(find "$d/fresh" -name kernel.txt -print)
+          test -f "$src"
+          mkdir -p "$d/inputs/0104"
+          cp "$(dirname "$src")/"{plans.txt,selected.txt,kernel.txt,kernel-receipt.json} "$d/inputs/0104/"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16831991186/zip" > "$d/raw.zip"
+          echo "2b370989c164baa1ea718823a30c1e0558194954adb521c36b13bdcf103e5453  $d/raw.zip" | sha256sum -c -
+          mkdir "$d/raw"
+          unzip -q "$d/raw.zip" -d "$d/raw"
+          test -f "$(find "$d/raw" -name 1006.equations.jsonl.gz -print)"
+      - name: Solve complete fixed output with every original variable
+        run: |
+          set -euo pipefail
+          export PYTHONINTMAXSTRDIGITS=0
+          python3 -m pip install python-flint
+          d="$RUNNER_TEMP"
+          p=algorithms/f4_spectator_syzygy_20261213
+          q=algorithms/f4_matter_extension_20261213
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          taskset -c "$core" python3 -B "$p/assemble_ten_type_rows.py" --archive "$q/data/first-four-complete-certificate.tar.gz" --fresh "$d/inputs" --raw "$(find "$d/raw" -name 1006.equations.jsonl.gz -print)" --raw-receipt "$(find "$d/raw" -name 1006.receipt.json -print)" --output "$d/complete"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: complete-ten-type-original-equation
+          path: ${{ runner.temp }}/complete

@@ -1,0 +1,29 @@
+name: F4 independent three-matter coupled affine certificate
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-1006-three-independent.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recheck complete original-coordinate certificate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/three"
+          for id in 16875687754 17017014463 17017932447 17077518177 17077492113; do
+            gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/three/$id.zip"
+          done
+          python3 -B algorithms/f4_spectator_syzygy_20261213/review_coupled_1006_three_affine.py "$RUNNER_TEMP/three" "$RUNNER_TEMP/three-review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 1006-three-independent-integer-review
+          path: ${{ runner.temp }}/three-review.json
+          if-no-files-found: error

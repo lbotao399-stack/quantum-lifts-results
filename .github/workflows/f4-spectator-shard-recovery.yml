@@ -1,0 +1,102 @@
+name: F4 complete missing spectator equation families
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-spectator-shard-recovery.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    strategy:
+      fail-fast: false
+      max-parallel: 10
+      matrix:
+        label: ['0111','0112','1021','1102','1111']
+        shard: [0,1,2,3]
+    runs-on: ubuntu-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-f4-global-marked-ghost
+          run-id: 49324627039
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/row-equations
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-f4-global-ghost-row-certificate
+          run-id: 49325101649
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/row-equations
+      - uses: actions/download-artifact@v4
+        with:
+          name: complete-f4-global-factored-coupled
+          run-id: 49374644248
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/row-equations
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-factored-independent-review
+          run-id: 49399303037
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/row-equations
+      - name: Authenticate interrupted output ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LABEL: ${{ matrix.label }}
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213/spectator-shard-pins.json
+          id=$(jq -r --arg label "$LABEL" '.pins[$label].id' "$p")
+          hash=$(jq -r --arg label "$LABEL" '.pins[$label].digest' "$p" | cut -d: -f2)
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/partial.zip"
+          echo "$hash  $RUNNER_TEMP/partial.zip" | sha256sum -c -
+          unzip -p "$RUNNER_TEMP/partial.zip" "equations/$LABEL.equations.jsonl.gz" > "$RUNNER_TEMP/partial.gz"
+      - name: Reconstruct original spectator domains and solve missing families
+        env:
+          LABEL: ${{ matrix.label }}
+          SHARD: ${{ matrix.shard }}
+        run: |
+          set -euo pipefail
+          d="$RUNNER_TEMP/row-equations"
+          p="$GITHUB_WORKSPACE/algorithms/f4_spectator_syzygy_20261213"
+          cd "$d"
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install python-flint==0.8.0
+          python3 -B "$GITHUB_WORKSPACE/algorithms/f4_seventh_extension_20261212/prepare.py"
+          ulimit -v 12582912
+          ulimit -f 2097152
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" "$RUNNER_TEMP/venv/bin/python" -B "$p/spectator_shard_recovery.py" --ghost global-ghost-all.txt.gz --rows global-ghost-rows.jsonl.gz --extra extra.dat --matrix global-factored-coupled.txt.gz --full-review factored-full-review.json --label "$LABEL" --shard "$SHARD" --partial "$RUNNER_TEMP/partial.gz" --log-receipt "$p/partial-spectator-log-receipt.json" --work "$d/stage" --output "$d/equations"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spectator-${{ matrix.label }}-${{ matrix.shard }}
+          path: ${{ runner.temp }}/row-equations/equations/
+  combine:
+    needs: solve
+    strategy:
+      fail-fast: false
+      matrix:
+        label: ['0111','0112','1021','1102','1111']
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: spectator-${{ matrix.label }}-*
+          path: ${{ runner.temp }}/shards
+      - name: Exact full coverage and packet assembly
+        env:
+          LABEL: ${{ matrix.label }}
+        run: |
+          set -euo pipefail
+          p=algorithms/f4_spectator_syzygy_20261213
+          python3 -B "$p/combine_spectator_shards.py" --label "$LABEL" --input "$RUNNER_TEMP/shards" --output "$RUNNER_TEMP/assembled" --worker "$p/spectator_shard_recovery.py"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: complete-spectator-${{ matrix.label }}
+          path: ${{ runner.temp }}/assembled

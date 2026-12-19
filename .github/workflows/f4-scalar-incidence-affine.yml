@@ -1,0 +1,100 @@
+name: F4 complete scalar incidence affine recovery
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-scalar-incidence-affine.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  scalar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: batch-rhs-0024-0
+          run-id: 50117317044
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/rhs
+      - name: Complete exact scalar Ward presentation (all 63611 columns)
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/scalar_incidence_affine.py prepare "$RUNNER_TEMP/rhs/type-matter-receipt.json" "$RUNNER_TEMP/scalar-ward.gz"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scalar-ward-0024-exact
+          path: ${{ runner.temp }}/scalar-ward.gz
+          if-no-files-found: error
+  affine:
+    needs: scalar
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: batch-rhs-0024-0
+          run-id: 50117317044
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/rhs
+      - uses: actions/download-artifact@v4
+        with:
+          name: scalar-ward-0024-exact
+          path: ${{ runner.temp }}/scalar
+      - name: Complete exact affine solve with all five old columns
+        timeout-minutes: 210
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          ulimit -f 4194304
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/scalar_incidence_affine.py affine "$RUNNER_TEMP/rhs/type-matter-receipt.json" "$RUNNER_TEMP/scalar/scalar-ward.gz" --output "$RUNNER_TEMP/affine.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scalar-incidence-affine-0024-0
+          path: ${{ runner.temp }}/affine.json
+          if-no-files-found: error
+      - name: Independent exact residual and full native modular rank review
+        timeout-minutes: 80
+        run: |
+          set -euo pipefail
+          ulimit -v 12582912
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/review_scalar_incidence_affine.py "$RUNNER_TEMP/affine.json" "$RUNNER_TEMP/review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: scalar-incidence-review-0024-0
+          path: ${{ runner.temp }}/review.json
+          if-no-files-found: error
+  rhs-review:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {column: 1, id: 17165766933}
+          - {column: 2, id: 17163473731}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify complete literal RHS independently
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/${{ matrix.id }}/zip" > "$RUNNER_TEMP/rhs.zip"
+          ulimit -v 12582912
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/review_batch_rhs_archive.py "$RUNNER_TEMP/rhs.zip" algorithms/f4_seventh_extension_20261212/native.b64 "$RUNNER_TEMP/review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: independent-batch-rhs-0024-${{ matrix.column }}
+          path: ${{ runner.temp }}/review.json
+          if-no-files-found: error

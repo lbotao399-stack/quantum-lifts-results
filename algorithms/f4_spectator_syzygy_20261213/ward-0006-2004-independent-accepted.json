@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-17",
+  "run": 50044001628,
+  "scope": "complete native Ward ranks only, not actual RHS or page membership",
+  "reviews": [
+    {
+      "job_id": 154273173585,
+      "exact_rational_dense_rank_controls": 480,
+      "nontrivial_elimination_controls": 418,
+      "label": "0006",
+      "all_original_rows": 1553204,
+      "native_columns": 655728,
+      "exact_row_digest": "67b67cccd8c78305c1ccaec225c7630bace21aaaaba3efb8434275df3cd0e1ff",
+      "original_nonzero_coefficients": 7243718,
+      "modular_prime": 1000037,
+      "independent_modular_rank": 655647,
+      "character_upper_bound": 655647,
+      "exact_rank": 655647,
+      "homogeneous_dimension": 81,
+      "original_ordered_matter_rows": 2293386,
+      "modular_row_updates": 43297014,
+      "max_active_row_support": 233,
+      "shared_inputs": "same native row generator and independent complete character count; separate integer elimination",
+      "score_credit": 0
+    },
+    {
+      "job_id": 154273173710,
+      "exact_rational_dense_rank_controls": 480,
+      "nontrivial_elimination_controls": 418,
+      "label": "2004",
+      "all_original_rows": 602546,
+      "native_columns": 291599,
+      "exact_row_digest": "af31a60257e193520ac9641a479fa2a0c87c328054f436e22191ad92cfc0bcdc",
+      "original_nonzero_coefficients": 2891153,
+      "modular_prime": 1000037,
+      "independent_modular_rank": 291348,
+      "character_upper_bound": 291348,
+      "exact_rank": 291348,
+      "homogeneous_dimension": 251,
+      "original_ordered_matter_rows": 987329,
+      "modular_row_updates": 32975531,
+      "max_active_row_support": 530,
+      "shared_inputs": "same native row generator and independent complete character count; separate integer elimination",
+      "score_credit": 0
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 17110919249,
+      "name": "ward-review-2004",
+      "digest": "sha256:645b675fcbc36cfc76b83d616400bed5fea3150c537956fd94a7fddd517a210a"
+    },
+    {
+      "id": 17109618913,
+      "name": "ward-review-0006",
+      "digest": "sha256:c6169cc6828ab4657a7a3382a266a722382937592d7ee3ff18e192f42c92d1e7"
+    }
+  ],
+  "score_credit": 0
+}

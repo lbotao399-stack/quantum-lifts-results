@@ -1,0 +1,42 @@
+name: Native F4 old dual word evaluation
+on:
+  push:
+    branches:
+      - research/f4-spectator-syzygy-20261213
+    paths:
+      - '.github/workflows/f4-old-dual-evaluation.yml'
+      - 'algorithms/f4_spectator_syzygy_20261213/matter_old_*'
+      - 'algorithms/f4_spectator_syzygy_20261213/old*'
+permissions:
+  contents: read
+jobs:
+  old-dual:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Independent full native exterior word transport replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          node algorithms/f4_spectator_syzygy_20261213/old_word_transport_control.js > "$RUNNER_TEMP/word-transport.json"
+          python3 - "$RUNNER_TEMP/word-transport.json" <<'PY'
+          import json, sys
+          actual=json.load(open(sys.argv[1]))
+          expected=json.load(open('algorithms/f4_spectator_syzygy_20261213/old-word-transport-control.json'))
+          assert set(expected)-set(actual)=={'native_blob_sha','execution'}
+          assert actual=={k:expected[k] for k in actual}
+          print(json.dumps(actual,indent=2))
+          PY
+      - name: Restore every actual original old column and check literal evaluation
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 -B algorithms/f4_spectator_syzygy_20261213/matter_old_replay.py --work "$RUNNER_TEMP/old-eval" --all-inputs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: old-dual-word-receipt
+          path: |
+            ${{ runner.temp }}/old-eval/old-evaluation-receipt.json
+            ${{ runner.temp }}/old-eval/exact
+            ${{ runner.temp }}/old-eval/qx

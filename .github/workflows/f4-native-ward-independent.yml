@@ -1,0 +1,30 @@
+name: Independent complete F4 native Ward rank review
+on:
+  push:
+    branches: [research/f4-spectator-syzygy-20261213]
+    paths: ['.github/workflows/f4-native-ward-independent.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        label: ['0015','1014','0024']
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate complete native rows and independently certify rank
+        run: |
+          set -euo pipefail
+          python3 -m pip install python-flint==0.8.0
+          ulimit -v 12582912
+          core=$(python3 -c 'import os; print(min(os.sched_getaffinity(0)))')
+          /usr/bin/time -v taskset -c "$core" python3 -B algorithms/f4_spectator_syzygy_20261213/review_native_ward_rank.py --label "${{ matrix.label }}" --output "$RUNNER_TEMP/ward-review.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: native-ward-independent-${{ matrix.label }}
+          path: ${{ runner.temp }}/ward-review.json
+          if-no-files-found: error
