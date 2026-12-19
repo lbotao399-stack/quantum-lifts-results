@@ -2,7 +2,7 @@
   "schema_version": 1,
   "benchmark": "lbt-unified-research",
   "rubric_version": "1.0",
-  "assessment_date": "2026-12-13",
+  "assessment_date": "2026-12-20",
   "timezone": "Asia/Shanghai",
   "owner": "lbt",
   "purpose": "lbt 试图测试利用 GPT 的刷题能力进行一些探索。 One active score for the combined research programme.",
@@ -1802,11 +1802,21 @@
         "su3_second_complete_charge_routing_20261212",
         "su3_complete_second_columns_20261213",
         "su3_complete_twelve_slot_second_ward_20261213",
-        "su3_complete_mixed_target_bases_20261213"
+        "su3_complete_mixed_target_bases_20261213",
+        "n4_reverse_ward_and_exact_chain_20261219"
       ],
-      "receipts": [],
-      "assessment": "Every three-colour second differential through physical level 28 vanishes. The selected complete level-29 chain is now zero at all source lengths. The complete twelve-slot reverse-Ward identity and source exclusions leave five routed source orbits into three target diagrams. Complete native mixed target blocks at lengths five and six have Cartan kernel zero and exact cohomology dimensions two and nineteen, with full explicit bases and independent verification. Target lengths seven through ten remain open in this pinned assessment. No positive second differential is certified.",
-      "next_action": "Finish the complete target Cartan-kernel proof at ordinary highest weight (6,5,1,0,0), or the full coupled page maps, on the remaining lengths seven through ten. Use the latest immutable continuation and retain all source corrections and earlier images. Do not rerun the already complete old level-29 chain. A complete zero answer does not satisfy this positive-map gate.",
+      "receipts": [
+        {
+          "command": "cd algorithms/n4_d2_20261219 && python3 -B verify.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/n4_d2_20261219/receipt.json",
+          "sha256": "b73b6a6a9340fb6ba81d097ba9d4fc0e12ea614a751b3c1e99b1a0667c10b34b",
+          "exit_code": 0,
+          "independent_review": "Ordered fan and nested-bracket replay, literal matrix evaluations and the boundary calculation in WARD.md. The native colour operations are shared."
+        }
+      ],
+      "assessment": "Every three-colour second differential through physical level 28 vanishes. The selected complete level-29 chain is now zero at all source lengths. The complete twelve-slot reverse-Ward identity and source exclusions leave five routed source orbits into three target diagrams. Complete native mixed target blocks at lengths five and six have Cartan kernel zero and exact cohomology dimensions two and nineteen, with full explicit bases and independent verification. Target lengths seven through ten remain open in this pinned assessment. No positive second differential is certified. A separate SU(N) control now requires the direct Q2 term for consistency, but the exact corrected differential vanishes. The general reverse Ward identity supplies a Taylor selection rule at arbitrary degree.",
+      "next_action": "Search nonterminal sources with at least three excess Taylor slots and an eligible Cartan-invisible target beyond the three-colour window of PR 22. Keep all finite identities and homogeneous corrections and require a rational nonzero second-page pairing.",
       "id": "F-E05",
       "track": "E",
       "points": 2,
@@ -1904,13 +1914,18 @@
     {
       "title": "The three high-order orthogonal targets reach their final page",
       "scope": "SO19 tenth power, SO25 thirteenth power and SO26 fourteenth power.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
         "discussion",
         "so19_first_image_inventory_20261208",
-        "so19_complete_ordered_relation_image_20261211"
+        "so19_complete_ordered_relation_image_20261211",
+        "n4_reverse_ward_and_exact_chain_20261219",
+        "orthogonal_resolvent_20261219",
+        "orthogonal_first_seventh_20261219",
+        "orthogonal_first_ninth_20261219",
+        "orthogonal_three_hits_review_20261219"
       ],
-      "next_action": "Compute the complete native first image against the certified three-dimensional ordered relation span; construct its native correction retaining every homogeneous direction, and finish all three named orthogonal targets with complete order cutoffs.",
+      "next_action": "Use the three proved first orders as controls for L-D09. They are excluded from its prospective validation set.",
       "id": "L-D05",
       "track": "E",
       "points": 1,
@@ -1938,9 +1953,61 @@
           "independent_review": "research-roadmap/unified/reviews/2026-12-11-higher-lifts/README.md",
           "exit_code": 0,
           "scope": "Complete invariant frames and exact ordered finite-relation rank; no native source first-image or final-page decision."
+        },
+        {
+          "command": "cd algorithms/n4_d2_20261219 && python3 -B verify.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/n4_d2_20261219/receipt.json",
+          "sha256": "b73b6a6a9340fb6ba81d097ba9d4fc0e12ea614a751b3c1e99b1a0667c10b34b",
+          "exit_code": 0,
+          "independent_review": "Ordered fan and nested-bracket replay, literal matrix evaluations and the boundary calculation in WARD.md. The native colour operations are shared."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_descent.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/verification.json",
+          "sha256": "60d0ef6a4aeb5a71c5e34bccdacb33e95b959a0da35d8b1c19f6e040bca277b4",
+          "exit_code": 0,
+          "independent_review": "All nine native first coordinates and the complete ordered vector, congruence dependencies, literal merged-jet replay and trace-log expansion."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_upper.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/upper.json",
+          "sha256": "6ec6f87dce4f21fa54acff4a50d23d9a128d8f967e0ced7748ef56961f3f3ef9",
+          "exit_code": 0,
+          "independent_review": "Native internal cuts and spectator joins, independent paired-variable expansion and reflected-binomial determinant, nine third-order controls. The comparison and product hypotheses are retained."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_first_hit.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/first_hit.json",
+          "sha256": "0e1d273ffa4af2c2f9993f9197643ed5282a753c8f18be3b7f52ffdc3b196ba0",
+          "exit_code": 0,
+          "independent_review": "Full relation bounds and ordered character tests, two first-action calculations, independent moment tests and a rational dual on eleven columns."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_ninth.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/ninth.json",
+          "sha256": "347414b1fe8e9ab959504553edd648bfe640d963282bb405ff3d909716dddf61",
+          "exit_code": 0,
+          "independent_review": "The 26 independent grade-six projections are checked by complete matchings and angular cycles. The possible extra grade-eight kernel is included. Two cut orders give identical integer tables. All six positive tests are independent on the eight and nine remaining columns."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B review_hits.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/ninth.json",
+          "sha256": "347414b1fe8e9ab959504553edd648bfe640d963282bb405ff3d909716dddf61",
+          "exit_code": 0,
+          "independent_review": "Standard-library reconstruction from the raw evaluation arrays. The finite relation proof and raw data are common inputs. Separate raw checks in verify_first_hit.py and verify_ninth.py include direct determinant expansions, alternate sort orders and symbolic moment checks.",
+          "other_sha256": {
+            "first_hit.json": "0e1d273ffa4af2c2f9993f9197643ed5282a753c8f18be3b7f52ffdc3b196ba0",
+            "upper.json": "6ec6f87dce4f21fa54acff4a50d23d9a128d8f967e0ced7748ef56961f3f3ef9"
+          }
         }
       ],
-      "assessment": "The inherited SO19 fifth-page and SO25/SO26 sixth-page survival statements remain scoped inputs. The complete SO19 ordered target has 59169 coordinates; independently verified scalar and joint invariant frames have dimensions 211 and 152. Every entry of the 56-by-211 finite-relation table passes a separate literal replay; its exact ordered image rank is 3 with 53 homogeneous relation directions. This does not assign a raw 195-to-81 differential rank. The complete native first image, correction freedom and three final-page decisions remain open."
+      "assessment": "For SO(19), SO(25) and SO(26) at p = 10, 13 and 14 the Taylor cutoffs p-3 are 7, 10 and 11. In the native defining trace the first incoming maps have orders 7, 9 and 9 with coefficients 73741860864000/17, -2628159921192960000/31 and -15768959527157760000. The Pfaffian combinations eliminate entire trace coefficients. The finite-identity filtration retains all earlier freedoms, including the possible SO(26) grade-eight kernel. Rational duals kill the entire earlier image on 11, 8 and 9 remaining columns. This is a relative perturbative result under the recorded product and comparison hypotheses."
     },
     {
       "title": "The higher-page engine has no hard-coded order ceiling",
@@ -1989,12 +2056,17 @@
     {
       "title": "The first incoming order is predicted uniformly for orthogonal powers",
       "scope": "Every classically nonzero pure-glueball power in SO(N), N at least nine.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "discussion",
-        "orthogonal_d3"
+        "orthogonal_d3",
+        "orthogonal_prospective_orders_20261219",
+        "orthogonal_resolvent_20261219",
+        "orthogonal_first_seventh_20261219",
+        "orthogonal_first_ninth_20261219",
+        "orthogonal_three_hits_review_20261219"
       ],
-      "next_action": "Use the resolved high-order targets to derive and then independently test a rank-dependent mechanism.",
+      "next_action": "Prove the full parameter-dependent bounds and earlier-image exclusions for every admissible power, accounting for exceptional cases. Check the registered first orders at SO(35), SO(40) and SO(47) by full native witnesses.",
       "id": "L-D09",
       "track": "E",
       "points": 1,
@@ -2006,8 +2078,45 @@
         "F-E02",
         "L-D05"
       ],
-      "receipts": [],
-      "assessment": "A first-order family and several third-order cases exist; they do not determine the higher-order pattern."
+      "receipts": [
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_upper.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/upper.json",
+          "sha256": "6ec6f87dce4f21fa54acff4a50d23d9a128d8f967e0ced7748ef56961f3f3ef9",
+          "exit_code": 0,
+          "independent_review": "Native internal cuts and spectator joins, independent paired-variable expansion and reflected-binomial determinant, nine third-order controls. The comparison and product hypotheses are retained."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_first_hit.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/first_hit.json",
+          "sha256": "0e1d273ffa4af2c2f9993f9197643ed5282a753c8f18be3b7f52ffdc3b196ba0",
+          "exit_code": 0,
+          "independent_review": "Full relation bounds and ordered character tests, two first-action calculations, independent moment tests and a rational dual on eleven columns."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_ninth.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/ninth.json",
+          "sha256": "347414b1fe8e9ab959504553edd648bfe640d963282bb405ff3d909716dddf61",
+          "exit_code": 0,
+          "independent_review": "The 26 independent grade-six projections are checked by complete matchings and angular cycles. The possible extra grade-eight kernel is included. Two cut orders give identical integer tables. All six positive tests are independent on the eight and nine remaining columns."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B review_hits.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/ninth.json",
+          "sha256": "347414b1fe8e9ab959504553edd648bfe640d963282bb405ff3d909716dddf61",
+          "exit_code": 0,
+          "independent_review": "Standard-library reconstruction from the raw evaluation arrays. The finite relation proof and raw data are common inputs. Separate raw checks in verify_first_hit.py and verify_ninth.py include direct determinant expansions, alternate sort orders and symbolic moment checks.",
+          "other_sha256": {
+            "first_hit.json": "0e1d273ffa4af2c2f9993f9197643ed5282a753c8f18be3b7f52ffdc3b196ba0",
+            "upper.json": "6ec6f87dce4f21fa54acff4a50d23d9a128d8f967e0ced7748ef56961f3f3ef9"
+          }
+        }
+      ],
+      "assessment": "All SO(N) first Cartan-invisible powers for N at least nine have a proved order bound. Multiplication proves existence for subsequent nonzero powers. The three L-D05 first hits are established. A uniform exclusion of earlier maps and the three frozen held-out validations are outstanding."
     },
     {
       "title": "Almost all perturbative lifts in the frozen region are decided",

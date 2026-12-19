@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — Three first incoming orders raise the unified score to 77
+
+Scientific commit `b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106` completes [L-D05](unified/MILESTONES.md#l-d05). The [SO(19) calculation](../algorithms/orthogonal_descent_20261219/LOWER.md) gives order seven with coefficient `73741860864000/17`. The [SO(25) and SO(26) calculations](../algorithms/orthogonal_descent_20261219/NINTH.md) give order nine with coefficients `-2628159921192960000/31` and `-15768959527157760000`. The Taylor cutoffs are 7, 10 and 11. The [independent matrix review](../algorithms/orthogonal_descent_20261219/review_hits.py) reconstructed all three duals and rejected four altered copies. All six documented commands exited successfully. The [uniform existence proof](../algorithms/orthogonal_descent_20261219/FIRST_INVISIBLE.md) and [held-out registration](../algorithms/orthogonal_descent_20261219/PREDICTIONS.md) leave L-D09 partial.
+
+The [SU(N) control](../algorithms/n4_d2_20261219/README.md) demonstrates a necessary native three-input contribution. The corrected second differential vanishes. No positive second- or fourth-order certificate is inferred. The benchmark and score weights are unchanged. The new score is **77/100**, with **47/67 gates met**.
+
 ## 2026-12-13 — Explicit complete SU3 bases and native F4 marked factors; score 76 unchanged
 
 Scientific commit `910c2455d41af904f44f0ccdf0b2f8bbce7b78ac` publishes the complete two- and nineteen-dimensional SU3 target bases. Their integer Cartan minors have determinants `-663552` and `-84495767949234467194240606666752`. Both primes reproduce the complete native bounds. The old registered level-29 chain is fully zero; the twelve-slot native second Ward identity leaves five source orbits, with target lengths seven through ten still unresolved in this pinned packet. Failed and cancelled native attempts are retained.

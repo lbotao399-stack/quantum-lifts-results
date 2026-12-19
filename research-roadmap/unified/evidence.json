@@ -1835,5 +1835,53 @@
     "path": "algorithms/f4_matter_extension_20261213/PILOT_RESULTS.md",
     "finding": "All 1080 raw highest seeds yield 11 coordinates after the first conditions; the remaining transfer has rank 9, giving the complete 2 scalar copies of type (0,0,0,8). Their native marked map has rank 2 with determinant 1326476736/21175. The complete output (1,0,0,6) can receive 1117 variables from 10 input types; cross-type cancellation is retained and the pilot does not eliminate variables from the global 30112-coordinate solve.",
     "review": "An independently written rational calculation checks every highest and transfer equation, all 60235 native marked rows, the full 52-colour ghost reconstruction and the exact rational minor. The published CI also rebuilds all candidate files before the independent check."
+  },
+  "n4_reverse_ward_and_exact_chain_20261219": {
+    "title": "Arbitrary-jet reverse Ward identity and a correction requiring the three-input kernel",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106/algorithms/n4_d2_20261219/README.md",
+    "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+    "path": "algorithms/n4_d2_20261219/README.md",
+    "finding": "For SU(N), N at least three, Q2 and Q0 Q2 give -4 and -14/3 in literal matrix tests. The full second residual is a classical boundary. All-order Taylor transport gives the terminal cutoff p-3.",
+    "review": "Ordered fan and nested-bracket replay, literal matrix evaluations and the boundary calculation in WARD.md. The native colour operations are shared."
+  },
+  "orthogonal_resolvent_20261219": {
+    "title": "Full orthogonal trace identity and uniform existence of incoming maps",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106/algorithms/orthogonal_descent_20261219/FIRST_INVISIBLE.md",
+    "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+    "path": "algorithms/orthogonal_descent_20261219/FIRST_INVISIBLE.md",
+    "finding": "In the relative complex every classically nonzero Cartan-invisible pure power at N at least nine is hit at some order. The first invisible power is hit by order 2 ceil((N-p-2)/2)-1.",
+    "review": "Native internal cuts and spectator joins, independent paired-variable expansion and reflected-binomial determinant, nine third-order controls. The comparison and product hypotheses are retained."
+  },
+  "orthogonal_first_seventh_20261219": {
+    "title": "First hit of the SO(19) tenth power",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106/algorithms/orthogonal_descent_20261219/LOWER.md",
+    "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+    "path": "algorithms/orthogonal_descent_20261219/LOWER.md",
+    "finding": "The proposed fifth-order source has third obstruction 38556000 on three distinct bilinears times S^8. The actual first incoming order on S^10 is seven with coefficient 73741860864000/17.",
+    "review": "Full relation bounds and ordered character tests, two first-action calculations, independent moment tests and a rational dual on eleven columns."
+  },
+  "orthogonal_first_ninth_20261219": {
+    "title": "First hits at SO(25) and SO(26)",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106/algorithms/orthogonal_descent_20261219/NINTH.md",
+    "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+    "path": "algorithms/orthogonal_descent_20261219/NINTH.md",
+    "finding": "The first incoming order on the thirteenth and fourteenth powers is nine. The native coefficients are -2628159921192960000/31 and -15768959527157760000.",
+    "review": "The 26 independent grade-six projections are checked by complete matchings and angular cycles. The possible extra grade-eight kernel is included. Two cut orders give identical integer tables. All six positive tests are independent on the eight and nine remaining columns."
+  },
+  "orthogonal_three_hits_review_20261219": {
+    "title": "Rational matrix review and altered-packet controls",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106/algorithms/orthogonal_descent_20261219/review_hits.py",
+    "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+    "path": "algorithms/orthogonal_descent_20261219/review_hits.py",
+    "finding": "Three native row identities and three earlier-image annihilators pass. Four altered packets fail.",
+    "review": "Standard-library reconstruction from the raw evaluation arrays. The finite relation proof and raw data are common inputs. Separate raw checks in verify_first_hit.py and verify_ninth.py include direct determinant expansions, alternate sort orders and symbolic moment checks."
+  },
+  "orthogonal_prospective_orders_20261219": {
+    "title": "Prospective first-hit rule and three held-out tests",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9ad884d72f74ff914f00f947030ea87a219680bf/algorithms/orthogonal_descent_20261219/PREDICTIONS.md",
+    "commit": "9ad884d72f74ff914f00f947030ea87a219680bf",
+    "path": "algorithms/orthogonal_descent_20261219/PREDICTIONS.md",
+    "finding": "Predicted orders 15, 17 and 21 at (35,18), (40,21) and (47,24).",
+    "review": "Registration only. Further validation is required."
   }
 }

@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**76/100**; raw earned points **76/100**; **46/67** gates met.
+**77/100**; raw earned points **77/100**; **47/67** gates met.
 
-Rubric 1.0 · 2026-12-13 · Asia/Shanghai
+Rubric 1.0 · 2026-12-20 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **31**. Net official change from the fixed baseline: **+31**.
+New scientific gate points after the merger: **32**. Net official change from the fixed baseline: **+32**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -18,10 +18,10 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | B · Algorithms and Pro discovery / 算法 | 22 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 14 | 17 |
 | D · Physical understanding and prediction / 物理 | 11 | 13 |
-| E · Perturbative lifts / 微扰提升 | 12 | 20 |
+| E · Perturbative lifts / 微扰提升 | 13 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **76** | **100** |
+| **Total** | **77** | **100** |
 
 ## High-score thresholds
 
@@ -84,9 +84,9 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-E05](MILESTONES.md#f-e05) | First positive undeformed-N4 d2 certificate in the stated complex | 0 / 2 | open |
 | [F-E06](MILESTONES.md#f-e06) | First positive undeformed-N4 d4 certificate in the stated complex | 0 / 3 | open |
 | [L-D04](MILESTONES.md#l-d04) | The F4 seventh-power second differential is decided | 1 / 1 | met |
-| [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 0 / 1 | partial |
+| [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 1 / 1 | met |
 | [L-D06](MILESTONES.md#l-d06) | The higher-page engine has no hard-coded order ceiling | 1 / 1 | met |
-| [L-D09](MILESTONES.md#l-d09) | The first incoming order is predicted uniformly for orthogonal powers | 0 / 1 | open |
+| [L-D09](MILESTONES.md#l-d09) | The first incoming order is predicted uniformly for orthogonal powers | 0 / 1 | partial |
 | [L-D10](MILESTONES.md#l-d10) | Almost all perturbative lifts in the frozen region are decided | 0 / 1 | partial |
 | [L-E01](MILESTONES.md#l-e01) | Known protected sectors are rigorously removed from the instanton search | 1 / 1 | met |
 | [L-E02](MILESTONES.md#l-e02) | The instanton normalization machinery passes a physical control | 1 / 1 | met |
@@ -107,7 +107,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
-| F-E05 | None | Finish the complete target Cartan-kernel proof at ordinary highest weight (6,5,1,0,0), or the full coupled page maps, on the remaining lengths seven through ten. Use the latest immutable continuation and retain all source corrections and earlier images. Do not rerun the already complete old level-29 chain. A complete zero answer does not satisfy this positive-map gate. |
+| F-E05 | None | Search nonterminal sources with at least three excess Taylor slots and an eligible Cartan-invisible target beyond the three-colour window of PR 22. Keep all finite identities and homogeneous corrections and require a rational nonzero second-page pairing. |
 | F-E06 | None | Construct and solve the complete coupled ten-type output (1,0,0,6) using every one of its 1117 original input variables, then extend the same exact scalar/matter equations to all 30112 paired coordinates. Reuse the complete scalar tensors only through an exact full presentation. Preserve both old homogeneous dual freedoms and both compatibility rows before deciding the third and fourth maps. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
