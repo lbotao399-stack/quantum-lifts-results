@@ -25,8 +25,28 @@ jobs:
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/17290667488/zip" > review.zip
           gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16899282643/zip" > factor.zip
           printf '%s  affine.zip\n%s  factor.zip\n' c4bbfcf39e548707451b1166346294dac32583bcd3d9198657c1587780fb341c a20ef22d1b331c3039f252325c21270bdf98d53062713a5f2e94b5ca6cf33513 | sha256sum -c -
-          tar -xzf "$root/algorithms/f4_matter_extension_20261213/data/first-four-complete-certificate.tar.gz" inputs/1014/kernel.txt inputs/1014/plans.txt
-          mv inputs/1014/{kernel,plans}.txt .
+          # The 1014 type was completed in the separate five-type literal run, not the first-four archive.
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/16863774567/zip" > scalar.zip
+          printf '%s  scalar.zip\n' c05944be443695819835b47aeb65e74081596edfdf7717eabb1a4244220b223e | sha256sum -c -
+          python3 - <<'PY'
+          import zipfile, pathlib, hashlib, json
+          with zipfile.ZipFile('scalar.zip') as z:
+              def read(name):
+                  paths=[p for p in z.namelist() if p.rsplit('/',1)[-1]==name]
+                  assert len(paths)==1,(name,paths)
+                  return z.read(paths[0])
+              kr=json.loads(read('kernel-receipt.json'))
+              K=read('kernel.txt'); P=read('plans.txt'); S=read('selected.txt')
+              assert kr['passed'] and hashlib.sha256(K).hexdigest()==kr['kernel_sha256']
+              assert hashlib.sha256(S).hexdigest()==kr['selected_sha256']
+              n,k=map(int,K.splitlines()[0].split())
+              assert k==100 and n>=k
+              rows=K.splitlines()[1:]
+              assert len(rows)==n and all(len(x.split())==k for x in rows)
+              pathlib.Path('kernel.txt').write_bytes(K)
+              pathlib.Path('plans.txt').write_bytes(P)
+              print('Authenticated complete 1014 scalar kernel:',n,k,kr['kernel_sha256'])
+          PY
           python3 -B "$root/algorithms/f4_spectator_syzygy_20261213/review_1014_common_old_family.py"
       - name: Full contracted ghost bridge with every native witness
         run: |
