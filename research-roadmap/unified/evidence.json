@@ -2403,5 +2403,21 @@
     "path": "algorithms/n4_current_20261221/README.md",
     "finding": "The maximal shifts of the physical charge through power three of the Yang-Mills coupling give the ordered kernels through Q2 with fixed coefficients.",
     "review": "Conditional on the prescribed normal product, current residue and weak-cusp Ward hypotheses. Lower shifts and higher orders do not follow from this comparison alone."
+  },
+  "g2_radial": {
+    "title": "G2 harmonic source and the indispensable direct kernel",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6701ee2d6b108467ce3ea84225e259f007e8cb3b/algorithms/g2_harmonic_20261221/README.md",
+    "commit": "6701ee2d6b108467ce3ea84225e259f007e8cb3b",
+    "path": "algorithms/g2_harmonic_20261221/README.md",
+    "finding": "At level 36 the free radial representative satisfies Q0 Q2 O0 = -Q0 Q1 O1 nonzero for every first solution. The corrected second differential has rank one.",
+    "review": "The full classical image Gram has rank 21437. A four-row minor separates the three-pair contribution from the three allowed ordered colour tensors of the other signature. The individual terms do not define cohomology classes."
+  },
+  "g2_radial_check": {
+    "title": "Cold Wick projection and adjoint colour check",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6701ee2d6b108467ce3ea84225e259f007e8cb3b/algorithms/g2_harmonic_20261221/receipt.txt",
+    "commit": "6701ee2d6b108467ce3ea84225e259f007e8cb3b",
+    "path": "algorithms/g2_harmonic_20261221/receipt.txt",
+    "finding": "The replay tests all 39069 closure rows and 34070 transpose rows. The determinant of the four displayed residue columns is 91302090, congruent to 87 modulo 251.",
+    "review": "Literal Taylor exchanges and native 14-dimensional colour tensors check the path calculation. The previously pinned lower-image quotient is used for the second-page rank."
   }
 }

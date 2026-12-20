@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — The free radial G2 singlet
+
+The [free Wick projection](../algorithms/g2_harmonic_20261221/README.md) at `6701ee2d6b108467ce3ea84225e259f007e8cb3b` gives a nonzero classical differential on the direct second-order term. A four-row colour determinant has residue 87 modulo 251. Every first correction supplies the opposite differential. This strengthens the existing level-36 result and leaves L-D10 partial at **95/100**.
+
 ## 2026-12-21 — Full SU(3) through 35 and a singlet pair at 36
 
 The [level-34 calculation](../algorithms/su3_window_20261221/level34/README.md) at `7a6788b41d1734d657d490c93f2292479d707ebd` and [level-35 calculation](../algorithms/su3_window_20261221/level35/README.md) at `5af6e810a5307cd27557b1eaadcca23ad252d288` add 36,945,498 and 57,646,806 classical dimensions. All fifteen new second-order destinations are nonempty. Every corrected class vanishes in these channels. The [physical calculation](../algorithms/su3_window_20261221/level35/PARTNERS.md) extends the charge-one matrices under the stated assumptions.
