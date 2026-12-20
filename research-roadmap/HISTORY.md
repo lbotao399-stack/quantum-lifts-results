@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-21 — Full SU(3) through 35 and a singlet pair at 36
+
+The [level-34 calculation](../algorithms/su3_window_20261221/level34/README.md) at `7a6788b41d1734d657d490c93f2292479d707ebd` and [level-35 calculation](../algorithms/su3_window_20261221/level35/README.md) at `5af6e810a5307cd27557b1eaadcca23ad252d288` add 36,945,498 and 57,646,806 classical dimensions. All fifteen new second-order destinations are nonempty. Every corrected class vanishes in these channels. The [physical calculation](../algorithms/su3_window_20261221/level35/PARTNERS.md) extends the charge-one matrices under the stated assumptions.
+
+The [arbitrary-jet current](../algorithms/n4_current_20261221/README.md) at `78f805f18772b1c8a3ec3d541501a376563c9fd3` fixes the maximal shifts through the second kernel. At `2b75da8e06a9f49ef6d42756e2bed1a068eca748` the [level-36 singlet calculation](../algorithms/su3_d1_20261221/README.md) gives a rank-one first differential with source and target multiplicities two and eleven. The complete level-36 quotient and the rest of the census remain open. The score stays **95/100**.
+
 ## 2026-12-21 — SU(3) level 33 and the physical SU(4) window
 
 At `0003c38b2b5690e5c77e47a6b19937b3166e0f15` the [signed rank proof](../algorithms/su3_window_20261221/RANKS.md) gives 23,589,724 additional classical dimensions and 886 outside the stable image. All 1,838 signed ranks at new diagrams agree at [two primes](../algorithms/su3_window_20261221/receipt.txt). The [physical partner calculation](../algorithms/su3_window_20261221/PHYSICAL.md) includes all 33,231 and 14,645 adjacent magnetic rectangles for SU(3) through 33 and SU(4) through 28 respectively. The charge-one maps vanish under the physical assumptions. L-B10, L-D10 and L-E07 remain partial. The unchanged score is 95/100.

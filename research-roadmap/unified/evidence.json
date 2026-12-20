@@ -2363,5 +2363,45 @@
     "path": "algorithms/exceptional_partners_20261220/README.md",
     "finding": "Both incoming and outgoing physical matrices vanish for G2 power three and F4 power five by the partner exclusion.",
     "review": "The finite ranks and radial forms use the specified weak-coupling hypotheses. This exclusion applies only in the indicated channels."
+  },
+  "su3_to35": {
+    "title": "Complete relative SU3 window through 35",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5af6e810a5307cd27557b1eaadcca23ad252d288/algorithms/su3_window_20261221/level35/README.md",
+    "commit": "5af6e810a5307cd27557b1eaadcca23ad252d288",
+    "path": "algorithms/su3_window_20261221/level35/README.md",
+    "finding": "All 158642489 classical dimensions in 87986 nonzero blocks have both image decisions. At levels 34 and 35 all eight and seven corrected second-order targets are nonempty. Every relative differential through this window vanishes under the stated formal hypotheses.",
+    "review": "The rank proof uses signed unit minors, Cartan frames, independent translations and augmented product columns. Seven of the new level-34 physical channels require translation. At level 35 all target Cartan ranks are full."
+  },
+  "su3_to35_check": {
+    "title": "Signed profiles and independent ordered weight audit",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5af6e810a5307cd27557b1eaadcca23ad252d288/algorithms/su3_window_20261221/level35/receipt.txt",
+    "commit": "5af6e810a5307cd27557b1eaadcca23ad252d288",
+    "path": "algorithms/su3_window_20261221/level35/receipt.txt",
+    "finding": "Both prime runs match at 2254 new signed length entries, followed by the signed Weyl audit on all 378252 ordered rows.",
+    "review": "One HECA sample missed a pivot. Replaying every row of the prefix with kernel checks at both primes gave 24917. The final census matched the stored data after decompression."
+  },
+  "su3_to35_physical": {
+    "title": "SU3 physical charge-one matrices through 35",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5af6e810a5307cd27557b1eaadcca23ad252d288/algorithms/su3_window_20261221/level35/PARTNERS.md",
+    "commit": "5af6e810a5307cd27557b1eaadcca23ad252d288",
+    "path": "algorithms/su3_window_20261221/level35/PARTNERS.md",
+    "finding": "There are 45096 adjacent magnetic and 4873 adjacent highest-weight rectangles. Every transferred charge-one coefficient is zero in this range.",
+    "review": "Uses the prior unitary Ward, radial and sector-expansion hypotheses. The range ends before the new length-eleven singlet pairing."
+  },
+  "su3_d1_36": {
+    "title": "SU3 first map on the length-eleven singlets at 36",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2b75da8e06a9f49ef6d42756e2bed1a068eca748/algorithms/su3_d1_20261221/README.md",
+    "commit": "2b75da8e06a9f49ef6d42756e2bed1a068eca748",
+    "path": "algorithms/su3_d1_20261221/README.md",
+    "finding": "The map has rank one on a two-dimensional source and eleven-dimensional target. Its physical energy coefficient at power four is strictly positive on the pair under the current hypotheses.",
+    "review": "Both primes give augmented rank 30912. An independent target functional at 251 has residues 1 and 198 on the two source images. This is a first differential. It makes no claim about the full level-36 perturbative quotient."
+  },
+  "n4_max_shift": {
+    "title": "Physical maximal dotted shift on arbitrary holomorphic jets",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/78f805f18772b1c8a3ec3d541501a376563c9fd3/algorithms/n4_current_20261221/README.md",
+    "commit": "78f805f18772b1c8a3ec3d541501a376563c9fd3",
+    "path": "algorithms/n4_current_20261221/README.md",
+    "finding": "The maximal shifts of the physical charge through power three of the Yang-Mills coupling give the ordered kernels through Q2 with fixed coefficients.",
+    "review": "Conditional on the prescribed normal product, current residue and weak-cusp Ward hypotheses. Lower shifts and higher orders do not follow from this comparison alone."
   }
 }
