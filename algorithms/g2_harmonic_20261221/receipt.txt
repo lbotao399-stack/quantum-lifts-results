@@ -1,0 +1,41 @@
+pinned inputs 31
+Darwin arm64 3.13.2 numpy 2.3.2 python-flint 0.9.0
+compiler Apple clang version 17.0.0 (clang-1700.6.4.2)
+field arithmetic and elimination passed
+elapsed seconds 0.69
+elapsed seconds 0.85
+233 2233 pack 2497310
+233 weighted (2703, 2183) 11.47
+233 multiplied 11.58
+2223 2233 pack 26582915
+2223 22223 pack 5705535
+2223 weighted (20538, 13765) 6.63
+2223 multiplied 19.24
+22222 22223 pack 21433776
+22222 222222 pack 1621886
+22222 weighted (21557, 19273) 6.06
+22222 multiplied 33.0
+normal (21456, 21456) 2a14fe8a2936180467c8c0faf0a136200293dfce651e19be0826192da6bca6b2 118
+elapsed seconds 66.19
+normal rank 21437 dimension 21455
+residual norm in the tableau frame 134
+elapsed seconds 20.93
+projection coefficients ca8b606d3bdfa2f5e32012d586c8f803f23ea7cb3308f9ce93920a39ea6917a0
+zero differential 666 13 39069 1
+zero transpose 666 12 34070 1
+residual norm in the tableau frame 134
+233 (2703, 1) 2693 0950981670c39a2baf5f51d0ef1033a449a3ac8283b93845e9c7635fcc4e44cb
+2223 (20538, 1) 20441 f0426f26d74bba10ba7ffd0b17465865b97d4f1dd0f2a2533efe057905e23008
+22222 (21557, 1) 21480 62fdb0a2a656377a3849eb80fce1b6f7574675f9223372c892dd311c9729848b
+elapsed seconds 111.83
+Taylor exchanges 1890 ordered 222 contractions [-1, 1, 1, -1, -1, 1]
+ordered adjoint path check (196, 2744) (2744, 16) (196, 5) 230 21
+first four rows in the first two-colour channel
+[[171  94  90 245]
+ [172  43 127 200]
+ [170  10  10 176]
+ [  0  55 222 110]]
+representative determinant 91302090 residue 87
+rank of the final split 14
+elapsed seconds 0.85
+G2 j=36 radial Q0 Q2 test passed full
