@@ -3138,12 +3138,19 @@
     {
       "title": "Rank, charge and coupling dependence are resolved",
       "scope": "At least three distinct non-Abelian ranks, three growing-charge blocks per rank and both physical probes.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "chaos_paper",
-        "fortuity_paper"
+        "fortuity_paper",
+        "orientation_freeze_20261220",
+        "orientation_control_20261220",
+        "orientation_blocks_20261220",
+        "orientation_scaling_20261220",
+        "orientation_response_20261220",
+        "orientation_measurements_20261220",
+        "orientation_review_20261220"
       ],
-      "next_action": "Extend the same normalized physical observable along the frozen rank/charge sequence.",
+      "next_action": "Keep the fixed-rank weak limit separate from any claim at simultaneous finite coupling and large rank. The earlier SU3 spacing test remains mixed.",
       "id": "L-G05",
       "track": "G",
       "points": 1,
@@ -3154,18 +3161,49 @@
         "F-D02",
         "L-G04"
       ],
-      "receipts": [],
-      "assessment": "A single registered SU(3) block gives a mixed weak-limit result. Neither the full three-rank charge sequence nor any strong-coupling inference follows from it."
+      "receipts": [
+        {
+          "command": "cd algorithms/orthogonal_probes_20261220 && tmp=$(mktemp -d) && c++ -std=c++17 -O3 selection.cpp -o \"$tmp/selection\" && c++ -std=c++17 -O3 branches.cpp -o \"$tmp/branches\" && \"$tmp/selection\" > \"$tmp/count\" && cmp \"$tmp/count\" selection.txt && \"$tmp/branches\" < \"$tmp/count\" > \"$tmp/checked\" && cmp \"$tmp/checked\" branches.txt && python3 -B -S measure.py && python3 -B -S review.py",
+          "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+          "path": "algorithms/orthogonal_probes_20261220/receipt.txt",
+          "sha256": "8467357fe4e0b80c6de6a738174b9903f5be5dbc043fe69d42316ba489097a52",
+          "exit_code": 0,
+          "independent_review": "The hook-length and adjacent exchange computation does not use rectangular transposition sums. A dot-placement check and magnetic trace recover the two ensembles. Traceless symmetric covariance gives a simultaneous false-positive bound below 1/10000000. A draft minor simplification was corrected. Ward and Wick inputs are shared.",
+          "other_sha256": {
+            "REGISTRATION.md": "95f9d612268c3d4da34267dae974fb40ace08c1c081f7b03b08264123c0c044a",
+            "CONTROL.md": "781c0371c48ccc79d42da9edf97d26f022f156b47fec6f3ee690b4a23c636333",
+            "BLOCKS.md": "0e1595699414a975f93276ae231789d72c39bed354cae4588f97ffb3837fa6ff",
+            "RESPONSE.md": "f1ff9d806077f378bec1c6393142fcf13722bd366d45801d404e846c6dfd819d",
+            "README.md": "6b6be4fd6219f639aac08e908e9fec157af330e20380213f3673c50823ac6969",
+            "TEST.md": "f90d084e77bc2f455f0158ccaba1694efed684f720305d249cd7442d826bcbde",
+            "selection.cpp": "0f19b5dfd2278073c0c8d2743895645d579336f64176fd1ea791f87d6df686a9",
+            "selection.txt": "5655aa14d64de194f309828dbaf849f2a05b61ebad1648f69e2a5d0a662821f9",
+            "branches.cpp": "7fa022aede58cbeabaf193ba71ce8954a39c9b4bbdcd4a41d09389548671f526",
+            "branches.txt": "2cc4d660e0e048938895e832aa9ada3219d4813c6427f85b9b4f74e9c2c8c789",
+            "data.json": "38e248a83d0b73f7b58a2126736608382dc5fed5b4a293d3490f9a38be036077",
+            "measure.py": "aa4d9c42d90fbe9f61a3fa21cd180b0377be91a1fce2232dfafd5cda8b2b6829",
+            "review.py": "5cfaeeac99f9470fbe9305516ea17fa77d692ab41d281fdb0345f72b1f32b06e"
+          }
+        }
+      ],
+      "assessment": "The registered rank pairs 19/20, 22/23 and 25/26 give 54 exact rejections of invariant orientation on three growing charges per rank. The normalized mean contrasts tend to 1/2, 1/2 and 3/10 while the random variance tends to zero. The two original probes coincide in window units here. The angular control supplies another independent probe for k=2 and 3."
     },
     {
       "title": "Fortuity, lifting and chaos are connected by a controlled predictive test",
       "scope": "Complete physical blocks containing classified fortuitous and monotone states, with controlled rank or coupling variation.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "fortuity_paper",
-        "chaos_paper"
+        "chaos_paper",
+        "orientation_response_20261220",
+        "orientation_measurements_20261220",
+        "orientation_review_20261220",
+        "orientation_freeze_20261220",
+        "orientation_control_20261220",
+        "orientation_blocks_20261220",
+        "orientation_scaling_20261220"
       ],
-      "next_action": "Choose a rank/coupling transition with known state fate and derive its observable prediction before measurement.",
+      "next_action": "Do not infer causal effects of fortuity or a level-spacing law from the tested rank changes.",
       "id": "L-G06",
       "track": "G",
       "points": 1,
@@ -3178,8 +3216,32 @@
         "L-F08",
         "L-G05"
       ],
-      "receipts": [],
-      "assessment": "The connection is motivated by primary literature, but no repository calculation tests it physically."
+      "receipts": [
+        {
+          "command": "cd algorithms/orthogonal_probes_20261220 && tmp=$(mktemp -d) && c++ -std=c++17 -O3 selection.cpp -o \"$tmp/selection\" && c++ -std=c++17 -O3 branches.cpp -o \"$tmp/branches\" && \"$tmp/selection\" > \"$tmp/count\" && cmp \"$tmp/count\" selection.txt && \"$tmp/branches\" < \"$tmp/count\" > \"$tmp/checked\" && cmp \"$tmp/checked\" branches.txt && python3 -B -S measure.py && python3 -B -S review.py",
+          "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+          "path": "algorithms/orthogonal_probes_20261220/receipt.txt",
+          "sha256": "8467357fe4e0b80c6de6a738174b9903f5be5dbc043fe69d42316ba489097a52",
+          "exit_code": 0,
+          "independent_review": "The hook-length and adjacent exchange computation does not use rectangular transposition sums. A dot-placement check and magnetic trace recover the two ensembles. Traceless symmetric covariance gives a simultaneous false-positive bound below 1/10000000. A draft minor simplification was corrected. Ward and Wick inputs are shared.",
+          "other_sha256": {
+            "REGISTRATION.md": "95f9d612268c3d4da34267dae974fb40ace08c1c081f7b03b08264123c0c044a",
+            "CONTROL.md": "781c0371c48ccc79d42da9edf97d26f022f156b47fec6f3ee690b4a23c636333",
+            "BLOCKS.md": "0e1595699414a975f93276ae231789d72c39bed354cae4588f97ffb3837fa6ff",
+            "RESPONSE.md": "f1ff9d806077f378bec1c6393142fcf13722bd366d45801d404e846c6dfd819d",
+            "README.md": "6b6be4fd6219f639aac08e908e9fec157af330e20380213f3673c50823ac6969",
+            "TEST.md": "f90d084e77bc2f455f0158ccaba1694efed684f720305d249cd7442d826bcbde",
+            "selection.cpp": "0f19b5dfd2278073c0c8d2743895645d579336f64176fd1ea791f87d6df686a9",
+            "selection.txt": "5655aa14d64de194f309828dbaf849f2a05b61ebad1648f69e2a5d0a662821f9",
+            "branches.cpp": "7fa022aede58cbeabaf193ba71ce8954a39c9b4bbdcd4a41d09389548671f526",
+            "branches.txt": "2cc4d660e0e048938895e832aa9ada3219d4813c6427f85b9b4f74e9c2c8c789",
+            "data.json": "38e248a83d0b73f7b58a2126736608382dc5fed5b4a293d3490f9a38be036077",
+            "measure.py": "aa4d9c42d90fbe9f61a3fa21cd180b0377be91a1fce2232dfafd5cda8b2b6829",
+            "review.py": "5cfaeeac99f9470fbe9305516ea17fa77d692ab41d281fdb0345f72b1f32b06e"
+          }
+        }
+      ],
+      "assessment": "The one disappearing fortuitous direction changes the weighted contrasts by the registered positive amount at all nine transitions. All mixed terms are retained. The unweighted contrast persists and the absolute population effect tends to zero. This delimits the connection to eigenvector statistics under the physical weak-limit hypotheses."
     }
   ],
   "priority_queue": [

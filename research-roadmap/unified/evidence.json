@@ -2267,5 +2267,61 @@
     "path": "algorithms/orthogonal_current_20261220/receipt.txt",
     "finding": "The three native first coefficients are -840, -1650 and -2604, followed by zero, then disappearance. Two count methods agree on 90 multiplicities.",
     "review": "Independent factorial sums, native coefficients including reversal and the original SO7 calibration, spin characters through d=47 and semistandard hook checks passed. The physical argument is separate from the arithmetic."
+  },
+  "orientation_freeze_20261220": {
+    "title": "Fixed rank transitions, three probe tensors and an orientation test",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/48cd4227fa5e1bfe0801a149c23f67fd74ed86c9/algorithms/orthogonal_probes_20261220/REGISTRATION.md",
+    "commit": "48cd4227fa5e1bfe0801a149c23f67fd74ed86c9",
+    "path": "algorithms/orthogonal_probes_20261220/REGISTRATION.md",
+    "finding": "The count selection and finite reference models precede the measurements. Prior inputs are the physical first map, the weak-cusp hypotheses and stable counts.",
+    "review": "The first proposed ordered alternative had an empty one-dot band. It earned no test. See the pre-measurement correction."
+  },
+  "orientation_control_20261220": {
+    "title": "Feasible bands at every k registered before the run",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2977a7b83775c1b9dc80616c1302c0872d793479/algorithms/orthogonal_probes_20261220/CONTROL.md",
+    "commit": "2977a7b83775c1b9dc80616c1302c0872d793479",
+    "path": "algorithms/orthogonal_probes_20261220/CONTROL.md",
+    "finding": "Full perturbation at most 1/128 in window units, simultaneous power one from contrast at least 15/64.",
+    "review": "The correction applies to all 54 comparisons. The prior rank, charge, probe, size, cutoff, orientation null and error budgets did not change."
+  },
+  "orientation_blocks_20261220": {
+    "title": "All physical multiplicities at six ranks and three growing charges per rank",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/BLOCKS.md",
+    "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+    "path": "algorithms/orthogonal_probes_20261220/BLOCKS.md",
+    "finding": "The complete compact blocks have one special length with an extra state at the smaller defining dimension. All others are stable.",
+    "review": "Paired endpoint relations, the separate auxiliary spin character, a stable hook product and a logarithmic derivative check all multiplicities. Physical survival uses the separated Ward test."
+  },
+  "orientation_scaling_20261220": {
+    "title": "Finite test and iterated scaling limit",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/TEST.md",
+    "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+    "path": "algorithms/orthogonal_probes_20261220/TEST.md",
+    "finding": "The three contrasts tend to 1/2, 1/2 and 3/10 for each k. The invariant orientation variance tends to zero.",
+    "review": "Two independent variance bounds hold conditionally on the full joint spectra and symmetries. The preparations grow by two algebraically independent stable invariants. The order of limits is fixed rank first. No spacing or strong-chaos claim."
+  },
+  "orientation_response_20261220": {
+    "title": "Exact mixed three-point amplitudes and their population change",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/RESPONSE.md",
+    "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+    "path": "algorithms/orthogonal_probes_20261220/RESPONSE.md",
+    "finding": "The contrasts on both sides agree. Losing the extra state drops each weighted response by the contrast times (m-h)/(m(m-1)) in the smaller-dimension counts.",
+    "review": "Polarized pairs and individual Wick marks give the response. The two original probes become affine on this spin sector. The right rotation gives a new direction at k=2,3. No matrix entry is removed by the fortuity label."
+  },
+  "orientation_measurements_20261220": {
+    "title": "All registered comparisons and the rank change",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/data.json",
+    "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+    "path": "algorithms/orthogonal_probes_20261220/data.json",
+    "finding": "All 54 exact contrasts exceed 1/5. All 27 declines are strictly positive. The unweighted response persists without the fortuitous state.",
+    "review": "The change of gauge rank has other physical effects. The test establishes the predicted response and the dilution of a single lost state, without causal attribution or extrapolation to black-hole microstates."
+  },
+  "orientation_review_20261220": {
+    "title": "Cold counts and independent branching, insertions and control calculations",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/receipt.txt",
+    "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+    "path": "algorithms/orthogonal_probes_20261220/receipt.txt",
+    "finding": "Both counting algorithms agree. All decisions, shears, protected derivatives and contrasts pass independent checks.",
+    "review": "The hook-length and adjacent exchange computation does not use rectangular transposition sums. A dot-placement check and magnetic trace recover the two ensembles. Traceless symmetric covariance gives a simultaneous false-positive bound below 1/10000000. A draft minor simplification was corrected. Ward and Wick inputs are shared."
   }
 }

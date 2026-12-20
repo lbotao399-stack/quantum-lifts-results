@@ -2415,13 +2415,13 @@ Maximum: **6 points**.
 
 ### L-G05
 
-**Rank, charge and coupling dependence are resolved — 1 points — open**
+**Rank, charge and coupling dependence are resolved — 1 points — met**
 
 **Scored prerequisites:** F-D02, L-G04.
 
-**Assessment:** A single registered SU(3) block gives a mixed weak-limit result. Neither the full three-rank charge sequence nor any strong-coupling inference follows from it.
+**Assessment:** The registered rank pairs 19/20, 22/23 and 25/26 give 54 exact rejections of invariant orientation on three growing charges per rank. The normalized mean contrasts tend to 1/2, 1/2 and 3/10 while the random variance tends to zero. The two original probes coincide in window units here. The angular control supplies another independent probe for k=2 and 3.
 
-**Next calculation:** Extend the same normalized physical observable along the frozen rank/charge sequence.
+**Next calculation:** Keep the fixed-rank weak limit separate from any claim at simultaneous finite coupling and large rank. The earlier SU3 spacing test remains mixed.
 
 #### Source test L-G05
 
@@ -2442,17 +2442,17 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4); [fortuity_paper](https://arxiv.org/abs/2402.10129v3).
+**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4); [fortuity_paper](https://arxiv.org/abs/2402.10129v3); [orientation_freeze_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/48cd4227fa5e1bfe0801a149c23f67fd74ed86c9/algorithms/orthogonal_probes_20261220/REGISTRATION.md); [orientation_control_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2977a7b83775c1b9dc80616c1302c0872d793479/algorithms/orthogonal_probes_20261220/CONTROL.md); [orientation_blocks_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/BLOCKS.md); [orientation_scaling_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/TEST.md); [orientation_response_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/RESPONSE.md); [orientation_measurements_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/data.json); [orientation_review_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/receipt.txt).
 
 ### L-G06
 
-**Fortuity, lifting and chaos are connected by a controlled predictive test — 1 points — open**
+**Fortuity, lifting and chaos are connected by a controlled predictive test — 1 points — met**
 
 **Scored prerequisites:** L-B09, L-D09, L-F08, L-G05.
 
-**Assessment:** The connection is motivated by primary literature, but no repository calculation tests it physically.
+**Assessment:** The one disappearing fortuitous direction changes the weighted contrasts by the registered positive amount at all nine transitions. All mixed terms are retained. The unweighted contrast persists and the absolute population effect tends to zero. This delimits the connection to eigenvector statistics under the physical weak-limit hypotheses.
 
-**Next calculation:** Choose a rank/coupling transition with known state fate and derive its observable prediction before measurement.
+**Next calculation:** Do not infer causal effects of fortuity or a level-spacing law from the tested rank changes.
 
 #### Source test L-G06
 
@@ -2472,4 +2472,4 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [fortuity_paper](https://arxiv.org/abs/2402.10129v3); [chaos_paper](https://arxiv.org/abs/2407.19387v4).
+**Pinned evidence:** [fortuity_paper](https://arxiv.org/abs/2402.10129v3); [chaos_paper](https://arxiv.org/abs/2407.19387v4); [orientation_response_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/RESPONSE.md); [orientation_measurements_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/data.json); [orientation_review_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/receipt.txt); [orientation_freeze_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/48cd4227fa5e1bfe0801a149c23f67fd74ed86c9/algorithms/orthogonal_probes_20261220/REGISTRATION.md); [orientation_control_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2977a7b83775c1b9dc80616c1302c0872d793479/algorithms/orthogonal_probes_20261220/CONTROL.md); [orientation_blocks_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/BLOCKS.md); [orientation_scaling_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/TEST.md).

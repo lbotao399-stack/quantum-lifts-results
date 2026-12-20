@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — Eigenvector statistics across six ranks give 95
+
+The [rank comparison](../algorithms/orthogonal_probes_20261220/REGISTRATION.md) at `48cd4227fa5e1bfe0801a149c23f67fd74ed86c9` and [corrected ordered bands](../algorithms/orthogonal_probes_20261220/CONTROL.md) at `2977a7b83775c1b9dc80616c1302c0872d793479` precede the full measurement in `e69be3b7c0aa80102d62757fdb8cd44116093296`. The [physical states](../algorithms/orthogonal_probes_20261220/BLOCKS.md), [marked correlators](../algorithms/orthogonal_probes_20261220/RESPONSE.md) and [matched inference](../algorithms/orthogonal_probes_20261220/TEST.md) resolve three charges at each of six ranks. The [independent checks](../algorithms/orthogonal_probes_20261220/receipt.txt) bound the family false-positive probability below one in ten million. The ordered reference has power one.
+
+[L-G05](unified/MILESTONES.md#l-g05) and [L-G06](unified/MILESTONES.md#l-g06) raise the unchanged score to **95/100**, with **62/67 gates met**. The orientation and population results concern the stated fixed-rank weak limits. The mixed spacing result at three colours remains unchanged.
+
 ## 2026-12-20 — Three new physical rank transitions give 93
 
 The [registration](../algorithms/orthogonal_current_20261220/REGISTRATION.md) at `803a12603165b628020a1a043bce4daa2c99f1bf` preceded the held-out tests. Commit `c661932e26f2910288a0431e8b03c62ebe6cf4c7` derives the [finite identity quotient](../algorithms/orthogonal_current_20261220/IDENTITIES.md), [ordered contact](../algorithms/orthogonal_current_20261220/PAIR.md) and [physical and instanton decisions](../algorithms/orthogonal_current_20261220/PHYSICAL.md). The native coefficients at levels 86, 90 and 94 are -840, -1650 and -2604 in the first colours. Each vanishes one colour later, with a separate physical survival proof. The class is absent at one further colour. [Both computations](../algorithms/orthogonal_current_20261220/receipt.txt) give the registered results.

@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**93/100**; raw earned points **93/100**; **60/67** gates met.
+**95/100**; raw earned points **95/100**; **62/67** gates met.
 
 Rubric 1.0 · 2026-12-20 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **48**. Net official change from the fixed baseline: **+48**.
+New scientific gate points after the merger: **50**. Net official change from the fixed baseline: **+50**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -20,8 +20,8 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | D · Physical understanding and prediction / 物理 | 12 | 13 |
 | E · Perturbative lifts / 微扰提升 | 19 | 20 |
 | F · Physical instanton programme / 非微扰 | 6 | 8 |
-| G · Physical chaos programme / 混沌 | 4 | 6 |
-| **Total** | **93** | **100** |
+| G · Physical chaos programme / 混沌 | 6 | 6 |
+| **Total** | **95** | **100** |
 
 ## High-score thresholds
 
@@ -100,8 +100,8 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-G02](MILESTONES.md#l-g02) | The chaos-analysis pipeline passes matched controls | 1 / 1 | met |
 | [L-G03](MILESTONES.md#l-g03) | Two physical probes are fully computed on usable survivor blocks | 1 / 1 | met |
 | [L-G04](MILESTONES.md#l-g04) | A finite-block chaos test has reproducible statistical conclusions | 1 / 1 | met |
-| [L-G05](MILESTONES.md#l-g05) | Rank, charge and coupling dependence are resolved | 0 / 1 | open |
-| [L-G06](MILESTONES.md#l-g06) | Fortuity, lifting and chaos are connected by a controlled predictive test | 0 / 1 | open |
+| [L-G05](MILESTONES.md#l-g05) | Rank, charge and coupling dependence are resolved | 1 / 1 | met |
+| [L-G06](MILESTONES.md#l-g06) | Fortuity, lifting and chaos are connected by a controlled predictive test | 1 / 1 | met |
 
 ## Next calculations
 
