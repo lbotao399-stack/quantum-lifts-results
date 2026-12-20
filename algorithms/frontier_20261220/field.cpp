@@ -72,15 +72,24 @@ static inline float reduce1(float x, float p) {
   y = y > p / 2 ? y - p : y;
   return y < -p / 2 ? y + p : y;
 }
-static void small(View c, View a, View b, int alpha) {
-  // Called only with k <= 1024.
-  for (int i = 0; i < c.m; i++)
-    for (int j = 0; j < c.n; j++) {
-      int q = 0;
-      for (int l = 0; l < a.n; l++)
-        q += a[i][l] * b[l][j];
-      c[i][j] = centre(c[i][j] + alpha * mod(q));
+static void small(View c, View a, View b, int f) {
+  // Reduce only a completed accumulator. Its absolute value before
+  // the final scalar is <= 1024 * 125^2.
+  alignas(64) int x[128];
+  for (int i = 0; i < c.m; i++) {
+    for (int j = 0; j < c.n; j += 128) {
+      int n = min(128, c.n - j);
+      fill_n(x, n, 0);
+      for (int k = 0; k < a.n; k++) {
+        int u = a[i][k];
+        if (u)
+          for (int l = 0; l < n; l++)
+            x[l] += u * b[k][j + l];
+      }
+      for (int l = 0; l < n; l++)
+        c[i][j + l] = centre(c[i][j + l] + f * mod(x[l]));
     }
+  }
 }
 void addmul(View c, View a, View b, int factor) {
   assert(a.m == c.m && b.n == c.n && a.n == b.m);
@@ -89,14 +98,14 @@ void addmul(View c, View a, View b, int factor) {
   if (!m || !n || !k || !factor)
     return;
   operations += 2. * m * n * k;
-  if (k <= 1024 && (Int(m) * n * k <= 6000 || min(m, n) <= 2)) {
+  if (k <= 1024 && (Int(m) * n * k <= 3500 || min(m, n) <= 1 || k <= 2)) {
     small(c, a, b, factor);
     return;
   }
   // Centered input, at most 1024 signed products before reduction.
   constexpr int block = 1024, tile = 1536;
   const int M = min(tile, m), N = min(tile, n), K = min(block, k);
-  Buffer<float> mem(M * K + K * N + M * N);
+  static Buffer<float> mem(tile * (2 * block + tile));
   float *u = mem.data(), *v = u + M * K, *w = v + N * K;
   float p = P;
   int sg = (factor == 1 || factor == -1) ? factor : 1;
@@ -150,7 +159,7 @@ static void solve(View t, View x, bool lower, bool unit) {
     return;
   }
   const int block = min(320, x.n);
-  Vec mem(n * block);
+  static Vec mem(64 * 320);
   for (int z = 0; z < x.n; z += block) {
     int l = min(block, x.n - z);
     for (int i = 0; i < n; i++)
@@ -253,7 +262,9 @@ void Factor::panel(int i, int j, int h, int w, bool sample) {
     panel(i + r, j + a, h - r, w - a, sample);
     return;
   }
-  Buffer<int> tmp(h * w);
+  static Buffer<int> tmp;
+  if (int(tmp.size()) < h * w)
+    tmp.resize(h * w);
   for (int a = 0; a < h; a++)
     for (int b = 0; b < w; b++)
       tmp[a * w + b] = A[i + a][j + b];

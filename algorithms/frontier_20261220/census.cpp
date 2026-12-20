@@ -21,6 +21,19 @@ void primary(Paths &p) {
       finish(n, 0);
       continue;
     }
+    // For SU(3) the last split surjects when the scalar quotient
+    // vanishes. Use this only when no kernel class has to be saved.
+    if (fold && y == d - 1 && info.at(p.t).terminal == 0) {
+      int n = size_of(p.spaces(y)), m = size_of(p.spaces(d));
+      assert(n >= old.rank + m);
+      if (n == old.rank + m) {
+        head(p, y, n, m, 0);
+        finish(0, 0);
+        head(p, d, m, 0, 0);
+        finish(0, 0);
+        break;
+      }
+    }
     Filter current(op, y, old.pivots);
     int h = current.free.size(), n = size_of(current.domain);
     assert(h == n - old.rank - current.rank);
@@ -41,6 +54,7 @@ void primary(Paths &p) {
         printf("(S%d,P%d) ", q.data.stable, q.data.generated);
     } else
       finish(0, 0);
+    op.prune(y);
     current.thin();
     old = std::move(current);
   }
@@ -74,6 +88,7 @@ void alternate(Paths &p) {
       if (q.data.stable < h)
         printf("(S%d,H%d) ", q.data.stable, h);
     }
+    op.prune(y);
     current = std::move(next);
     incoming = std::move(M);
     prev = rank;

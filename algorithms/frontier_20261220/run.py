@@ -2,6 +2,7 @@
 
 import argparse
 import hashlib
+import gzip
 import os
 from pathlib import Path
 import platform
@@ -84,7 +85,20 @@ def versions(group):
         files += [
             shared / s for s in ["colour.py", "data/su3.json.gz", "data/su3.csv.gz"]
         ]
-        files += [ROOT / s for s in ["verify_su.py", "unitary.py"]]
+        files += [
+            ROOT / s
+            for s in [
+                "verify_su.py",
+                "unitary.py",
+                "incidence.cpp",
+                "cartan.cpp",
+                "maps.cpp",
+                "extra.py",
+                "verify_product.cpp",
+                "relations.py",
+                "cartan.py",
+            ]
+        ]
     for f in files:
         print(
             hashlib.sha256(f.read_bytes()).hexdigest(),
@@ -136,6 +150,76 @@ def replay(tmp, group, cap, prime, subset=()):
     return path
 
 
+def review_su(tmp, record):
+    py = [sys.executable, "-B", "-u"]
+    from extra import prepare, lower
+
+    for name in ("incidence", "verify_product", "cartan", "maps"):
+        d = tmp / ("incidence" if name in ("incidence", "verify_product") else "cartan")
+        if name in ("incidence", "cartan"):
+            d.mkdir()
+        call(
+            [
+                CXX,
+                "-std=c++17",
+                "-O3",
+                "-Wall",
+                ROOT / (name + ".cpp"),
+                *(tmp / (u + ".o") for u in UNITS if u != "census"),
+                *LIBS,
+                "-o",
+                name,
+            ],
+            d,
+        )
+        if name == "incidence":
+            call([*py, ROOT / "tables.py", "SU3", 32, 239, 1, "tables"], d)
+            call([d / name, "tables"], d)
+        elif name == "verify_product":
+            call(
+                [
+                    tmp / "census",
+                    "tables",
+                    "filtered",
+                    "rows",
+                    "CCCBB",
+                    "DCBBB",
+                    "DCCBA",
+                ],
+                d,
+            )
+            prepare(d, d / "rows")
+            call([d / name, "tables", "parents"], d)
+        elif name == "maps":
+            lower(d)
+            call([d / name, "tables", "lower", "maps.txt"], d)
+            call([*py, ROOT / "relations.py"], d)
+        else:
+            call(
+                [
+                    *py,
+                    ROOT / "cartan.py",
+                    "tables",
+                    "HDD",
+                    "GED",
+                    "FBBBB",
+                    "EDDB",
+                    "DCCBB",
+                    "CCCBB",
+                    "CCBBBA",
+                    "CBBBBAA",
+                ],
+                d,
+            )
+            call([d / name, "tables"], d)
+            raw = (d / "routes").read_bytes()
+            output = ROOT / "data" / "su3-32-cartan.jsonl.gz"
+            if record:
+                output.write_bytes(gzip.compress(raw, mtime=0))
+            assert gzip.decompress(output.read_bytes()) == raw
+            print(output.name, hashlib.sha256(raw).hexdigest(), flush=True)
+
+
 def main():
     if not __debug__:
         raise RuntimeError("enable assertions")
@@ -166,6 +250,8 @@ def main():
 
             subset = controls()
         b = replay(d, group, cap, 239, subset)
+        if group == "SU3":
+            review_su(d, args.record)
         generate(group, cap, a, b, args.record)
         call([*py, "-S", ROOT / "audit.py", group, cap], d)
         if group == "G2":

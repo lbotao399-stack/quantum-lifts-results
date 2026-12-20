@@ -43,6 +43,20 @@ static void pieces(Splits &op, const Shape &w, const Shape &l, Visitor visit) {
       break;
     }
   assert(b);
+  // Retain the exact sum by destination and common prefix operator.
+  // Never keep an incomplete entry when the cache is full.
+  pair<Shape, Shape> id{w, l};
+  if (b > 2) {
+    auto row = op.cache.find(id);
+    if (row != op.cache.end()) {
+      for (auto &q : row->second)
+        visit(q.dst, q.src, 1, q.prefix.view(), q.tail.view());
+      return;
+    }
+  }
+  vector<Splits::Packet> packets;
+  bool storing = b > 2;
+  size_t bytes = 0;
   Shape r = remove_one(w, b), v = l;
   for (int k : r)
     v = remove_one(v, k);
@@ -61,6 +75,7 @@ static void pieces(Splits &op, const Shape &w, const Shape &l, Visitor visit) {
     auto &[s, a] = key;
     if (i > 1 && !hi.count(key))
       continue;
+    map<Head, Mat> bucket;
     for (auto &[head, F] : p.pull(s, a, w, b)) {
       if (!F.E.any())
         continue;
@@ -89,13 +104,10 @@ static void pieces(Splits &op, const Shape &w, const Shape &l, Visitor visit) {
             auto it = tool.find({q, c, g});
             if (it == tool.end())
               continue;
-            auto H = one(u, d, which(s, u));
-            View A = single(H, s, a, d, h);
-            if (!A.any())
-              continue;
-            Mat C = mm(it->second.D, F.E);
-            if (C.any())
-              visit(x->second, src, z, A, C.view());
+            auto &C = bucket[{u, d, h}];
+            if (!C.m)
+              C = Mat(it->second.D.m, F.E.n);
+            addmul(C, it->second.D, F.E, z);
           } else {
             const auto &tool = p.pull(s, a, l, i);
             auto it = tool.find({u, d, h});
@@ -105,13 +117,40 @@ static void pieces(Splits &op, const Shape &w, const Shape &l, Visitor visit) {
             auto jt = tool2.find({q, c, g});
             if (jt == tool2.end())
               continue;
-            Mat C = mm(it->second.D, mm(jt->second.D, F.E));
-            if (C.any())
-              visit(hi.at(key), src, z, View{}, C.view());
+            auto &C = bucket[{s, a, -1}];
+            if (!C.m)
+              C = Mat(it->second.D.m, F.E.n);
+            addmul(C, it->second.D, mm(jt->second.D, F.E), z);
           }
         }
       }
     }
+    for (auto &[head, C] : bucket)
+      if (C.any()) {
+        auto &[u, d, h] = head;
+        auto x = hi.at({u, d});
+        View A{};
+        Handle f;
+        if (h >= 0) {
+          f = one(u, d, which(s, u));
+          A = single(f, s, a, d, h);
+          if (!A.any())
+            continue;
+        }
+        visit(x, src, 1, A, C.view());
+        if (storing) {
+          bytes += size_t(A.m) * A.n + C.size();
+          if (bytes + op.bytes > (size_t(160) << 20)) {
+            packets.clear();
+            storing = false;
+          } else
+            packets.push_back({x, src, Mat(A), std::move(C)});
+        }
+      }
+  }
+  if (storing) {
+    op.cache.emplace(id, std::move(packets));
+    op.bytes += bytes;
   }
 }
 

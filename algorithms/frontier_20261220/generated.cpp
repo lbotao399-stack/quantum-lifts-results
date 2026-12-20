@@ -107,12 +107,11 @@ Generated::Generated(Paths &p, int y, const Dims &space, int h,
   int used = 0;
   data.X = zeros(space, 0);
   Mat pairing(h, 0);
-  Mat full;
+  vector<Mat> columns;
   vector<Item> imports;
   // The second route appends all generated columns to the actual
   // unreduced incoming matrix, without using the primary pivots.
-  if (independent)
-    full = *B;
+
   auto append = [&](const Item &route, int low, int high) {
     auto &[n, s, b, m, k] = route;
     if (low == high)
@@ -121,7 +120,7 @@ Generated::Generated(Paths &p, int y, const Dims &space, int h,
     Matrices src = load(input, m, low, high), dst = zeros(space, high - low);
     multiply(input, p, m, n, k, src, dst);
     if (independent) {
-      full = hcat(full, gather(dst));
+      columns.push_back(gather(dst));
       for (int j = low; j < high; j++)
         imports.emplace_back(n, s, b, j, k);
       return;
@@ -157,6 +156,15 @@ Generated::Generated(Paths &p, int y, const Dims &space, int h,
       break;
   }
   if (independent) {
+    Mat full(B->m, B->n + imports.size());
+    full.col(0, B->n).assign(*B);
+    int off = B->n;
+    for (auto &block : columns) {
+      full.col(off, block.n).assign(block);
+      off += block.n;
+    }
+    assert(off == full.n);
+    columns.clear();
     Factor f{Mat(full)};
     Vec chosen;
     for (int j : f.cols)

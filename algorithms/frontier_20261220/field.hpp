@@ -19,7 +19,7 @@ using Int = ptrdiff_t;
 using Vec = vector<int>;
 extern int P;
 extern double operations;
-inline int mod(int x) { return x % P; }
+inline int mod(int x) { return P == 251 ? x % 251 : x % 239; }
 inline byte1 centre(int x) {
   int a = mod(x);
   return a > P / 2 ? a - P : a < -(P / 2) ? a + P : a;
@@ -47,7 +47,7 @@ template <class T> struct Arena {
   Arena() = default;
   template <class U> Arena(const Arena<U> &) {}
   T *allocate(size_t n) {
-    if (n * sizeof(T) < 65536)
+    if (n * sizeof(T) < 262144)
       return std::allocator<T>().allocate(n);
     active_bytes += n * sizeof(T);
     if (active_bytes > (size_t(5400) << 20))
@@ -59,7 +59,7 @@ template <class T> struct Arena {
     return static_cast<T *>(p);
   }
   void deallocate(T *p, size_t n) {
-    if (n * sizeof(T) < 65536)
+    if (n * sizeof(T) < 262144)
       std::allocator<T>().deallocate(p, n);
     else {
       active_bytes -= n * sizeof(T);

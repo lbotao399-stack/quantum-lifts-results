@@ -50,6 +50,30 @@ inline Matrices zeros(const Dims &d, int k) {
 using DoubleKey = tuple<Shape, int, Shape, int, int>;
 struct Splits {
   Paths &paths;
+  struct Packet {
+    Position dst, src;
+    Mat prefix, tail;
+  };
+  map<pair<Shape, Shape>, vector<Packet>> cache;
+  size_t bytes = 0;
+  void prune(int y) {
+    for (auto it = paths.parts.begin(); it != paths.parts.end();) {
+      const Shape &w = get<2>(it->first);
+      if (degree(paths.t) - degree(w) + len(w) < y)
+        it = paths.parts.erase(it);
+      else
+        ++it;
+    }
+    for (auto it = cache.begin(); it != cache.end();) {
+      const auto &w = it->first.first;
+      if (degree(paths.t) - degree(w) + len(w) < y) {
+        for (auto &q : it->second)
+          bytes -= q.prefix.size() + q.tail.size();
+        it = cache.erase(it);
+      } else
+        ++it;
+    }
+  }
   map<DoubleKey, Mat> doubles;
   Splits(Paths &q) : paths(q) {}
   const Mat &first_pair(const Shape &s, int a, const Shape &v, int c, int k);
