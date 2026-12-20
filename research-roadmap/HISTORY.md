@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-20 — Physical current on the second differential
+
+At `c8bcba04599833d7ef4f746b33a6806305764e6d` the [current calculation](../algorithms/g2_current_20261220/CURRENT.md) and [two jet tests](../algorithms/g2_current_20261220/JETS.md) fix the second obstruction on the $G_2$ singlet under the stated physical hypotheses. The [separation argument](../algorithms/g2_current_20261220/README.md#excluding-a-second-incoming-column) gives the first positive radial coefficient as an exact ratio of four free Gram determinants. The [receipt](../algorithms/g2_current_20261220/receipt.txt) includes the four duals, all ordered jet checks and the independent colour tests. The determinants remain unevaluated. F-E05 already counts the formal result. The score stays at **95/100**.
+
 ## 2026-12-20 — Eigenvector statistics across six ranks give 95
 
 The [rank comparison](../algorithms/orthogonal_probes_20261220/REGISTRATION.md) at `48cd4227fa5e1bfe0801a149c23f67fd74ed86c9` and [corrected ordered bands](../algorithms/orthogonal_probes_20261220/CONTROL.md) at `2977a7b83775c1b9dc80616c1302c0872d793479` precede the full measurement in `e69be3b7c0aa80102d62757fdb8cd44116093296`. The [physical states](../algorithms/orthogonal_probes_20261220/BLOCKS.md), [marked correlators](../algorithms/orthogonal_probes_20261220/RESPONSE.md) and [matched inference](../algorithms/orthogonal_probes_20261220/TEST.md) resolve three charges at each of six ranks. The [independent checks](../algorithms/orthogonal_probes_20261220/receipt.txt) bound the family false-positive probability below one in ten million. The ordered reference has power one.

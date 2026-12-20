@@ -4,6 +4,8 @@ Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://gith
 
 **Current unified score on December 20, 2026 is [95/100](research-roadmap/unified/SCORECARD.md), with 62/67 gates met.** The [physical orthogonal probe comparison](algorithms/orthogonal_probes_20261220/README.md) earns L-G05 and L-G06 (+2). All 54 comparisons reject random orientation relative to the two preparations. The response persists when one fortuitous state disappears. Its population effect tends to zero in the iterated weak limit.
 
+**Physical $G_2$ current at $j=36$.** In the [local normal-product and Ward prescription](algorithms/g2_current_20261220/CURRENT.md), the [two-loop supercharge obstruction](algorithms/g2_current_20261220/README.md) is $[g_{\rm YM}^3]Q_{\rm induced}[O_0]=-[Q_2O_0+Q_1O_1]/(256\pi^3)\ne0$. Its [radial bound](algorithms/g2_current_20261220/README.md#physical-pair) first increases at power six. The expression uses the full free Gram determinants. This comparison adds no points.
+
 **The December 20 assessment recorded 93/100, with 60/67 gates met.** The [orthogonal physical current](algorithms/orthogonal_current_20261220/README.md) earns L-F08 (+1). Three prospective tests reproduce first-order pairing, all-order survival and disappearance at successive dimensions.
 
 **The December 20 assessment recorded 92/100, with 59/67 gates met.** The [physical R-007 current](algorithms/instanton_current_20261220/README.md) and [independent calculation](algorithms/instanton_current_20261220/DRESSINGS.md) earn L-E04, L-E05 and L-E06 (+3). Both charge-one primary matrices vanish, with all 126 entries per flavour component included.
