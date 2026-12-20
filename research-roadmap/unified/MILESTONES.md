@@ -1585,13 +1585,13 @@ Maximum: **13 points**.
 
 ### L-F08
 
-**One physical mechanism explains and predicts the observed patterns — 1 points — open**
+**One physical mechanism explains and predicts the observed patterns — 1 points — met**
 
 **Scored prerequisites:** L-B09, L-D09, L-E06, L-F04.
 
-**Assessment:** Several exact mechanisms and strong clues exist; a single physically validated predictive account is not established.
+**Assessment:** The finite determinant gives a primitive at the last two colours and its current residue distinguishes first-order pairing from survival. Three registered transitions and the exact coefficients agree. The even partner is protected against a physical instanton map by the scalar test and the current insertion under the stated assumptions.
 
-**Next calculation:** Compare independently certified patterns only after operator matching, and record falsifiable predictions before calculations.
+**Next calculation:** Use the proved transition as a controlled test of physical probes. No large-rank or black-hole extrapolation follows.
 
 #### Source test L-F08
 
@@ -1611,7 +1611,7 @@ Maximum: **13 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md); [fortuity_paper](https://arxiv.org/abs/2402.10129v3).
+**Pinned evidence:** [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md); [fortuity_paper](https://arxiv.org/abs/2402.10129v3); [rank_current_freeze_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/803a12603165b628020a1a043bce4daa2c99f1bf/algorithms/orthogonal_current_20261220/REGISTRATION.md); [rank_current_identities_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c661932e26f2910288a0431e8b03c62ebe6cf4c7/algorithms/orthogonal_current_20261220/IDENTITIES.md); [rank_current_pair_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c661932e26f2910288a0431e8b03c62ebe6cf4c7/algorithms/orthogonal_current_20261220/PAIR.md); [rank_current_physical_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c661932e26f2910288a0431e8b03c62ebe6cf4c7/algorithms/orthogonal_current_20261220/PHYSICAL.md); [rank_current_controls_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c661932e26f2910288a0431e8b03c62ebe6cf4c7/algorithms/orthogonal_current_20261220/receipt.txt).
 
 ## E · Perturbative lifts / 微扰提升
 

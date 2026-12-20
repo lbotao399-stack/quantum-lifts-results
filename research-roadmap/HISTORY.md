@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — Three new physical rank transitions give 93
+
+The [registration](../algorithms/orthogonal_current_20261220/REGISTRATION.md) at `803a12603165b628020a1a043bce4daa2c99f1bf` preceded the held-out tests. Commit `c661932e26f2910288a0431e8b03c62ebe6cf4c7` derives the [finite identity quotient](../algorithms/orthogonal_current_20261220/IDENTITIES.md), [ordered contact](../algorithms/orthogonal_current_20261220/PAIR.md) and [physical and instanton decisions](../algorithms/orthogonal_current_20261220/PHYSICAL.md). The native coefficients at levels 86, 90 and 94 are -840, -1650 and -2604 in the first colours. Each vanishes one colour later, with a separate physical survival proof. The class is absent at one further colour. [Both computations](../algorithms/orthogonal_current_20261220/receipt.txt) give the registered results.
+
+[L-F08](unified/MILESTONES.md#l-f08) raises the unchanged score to **93/100**, with **60/67 gates met**. This result is confined to the stated domain with the fixed-rank weak-coupling limit taken first.
+
 ## 2026-12-20 — Two physical calculations of the charge-one R-007 matrix raise the score to 92
 
 Commit `6b677a09c929df66d1c13eec0e5a7ea301d7c888` completes [L-E04](unified/MILESTONES.md#l-e04), [L-E05](unified/MILESTONES.md#l-e05) and [L-E06](unified/MILESTONES.md#l-e06). The [chiral mark on the microscopic current](../algorithms/instanton_current_20261220/INSERTION.md) treats the action, measure, size faces, current contacts and full endpoint mixing together under the stated physical assumptions. Both [matrices on perturbative cohomology](../algorithms/instanton_current_20261220/README.md) are zero. The [separate scalar calculation](../algorithms/instanton_current_20261220/DRESSINGS.md) uses a rank bound of 563410040. The [checks](../algorithms/instanton_current_20261220/receipt.txt) include the corrected exterior count, both weight computations and the radial and Cartan tests.

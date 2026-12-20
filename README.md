@@ -2,7 +2,9 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
-**Current unified score on December 20, 2026 is [92/100](research-roadmap/unified/SCORECARD.md), with 59/67 gates met.** The [physical R-007 current](algorithms/instanton_current_20261220/README.md) and [independent calculation](algorithms/instanton_current_20261220/DRESSINGS.md) earn L-E04, L-E05 and L-E06 (+3). Both charge-one primary matrices vanish, with all 126 entries per flavour component included.
+**Current unified score on December 20, 2026 is [93/100](research-roadmap/unified/SCORECARD.md), with 60/67 gates met.** The [orthogonal physical current](algorithms/orthogonal_current_20261220/README.md) earns L-F08 (+1). Three prospective tests reproduce first-order pairing, all-order survival and disappearance at successive dimensions.
+
+**The December 20 assessment recorded 92/100, with 59/67 gates met.** The [physical R-007 current](algorithms/instanton_current_20261220/README.md) and [independent calculation](algorithms/instanton_current_20261220/DRESSINGS.md) earn L-E04, L-E05 and L-E06 (+3). Both charge-one primary matrices vanish, with all 126 entries per flavour component included.
 
 **The December 20 assessment recorded 89/100, with 56/67 gates met.** The [two SU(3) physical probes and matched test](algorithms/physical_probes_20261220/README.md) earn L-G03 and L-G04 (+2). The complete 143-level sector rejects the structured model locally and the random model over twenty gaps. The registered result is mixed or inconclusive in the fixed-rank weak limit.
 

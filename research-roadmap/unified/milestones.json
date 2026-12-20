@@ -1893,13 +1893,18 @@
     {
       "title": "One physical mechanism explains and predicts the observed patterns",
       "scope": "Fortuity, rank dependence, perturbative first-hit orders and at least one physical instanton decision.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "discussion",
         "np_open",
-        "fortuity_paper"
+        "fortuity_paper",
+        "rank_current_freeze_20261220",
+        "rank_current_identities_20261220",
+        "rank_current_pair_20261220",
+        "rank_current_physical_20261220",
+        "rank_current_controls_20261220"
       ],
-      "next_action": "Compare independently certified patterns only after operator matching, and record falsifiable predictions before calculations.",
+      "next_action": "Use the proved transition as a controlled test of physical probes. No large-rank or black-hole extrapolation follows.",
       "id": "L-F08",
       "track": "D",
       "points": 1,
@@ -1912,8 +1917,30 @@
         "L-E06",
         "L-F04"
       ],
-      "receipts": [],
-      "assessment": "Several exact mechanisms and strong clues exist; a single physically validated predictive account is not established."
+      "receipts": [
+        {
+          "command": "cd algorithms/orthogonal_current_20261220 && c++ -std=c++17 -O3 counts.cpp -o counts && c++ -std=c++17 -O3 alternate.cpp -o alternate && ./counts > table && cmp table counts.txt && ./alternate < counts.txt && python3 -B -S verify.py && python3 -B -S review.py",
+          "commit": "c661932e26f2910288a0431e8b03c62ebe6cf4c7",
+          "path": "algorithms/orthogonal_current_20261220/receipt.txt",
+          "sha256": "54f4734e03e381e8a0e47d8d83ce1a3aee01a43ed0ac4dd6ace7cfc717d4a4f5",
+          "exit_code": 0,
+          "independent_review": "Independent factorial sums, native coefficients including reversal and the original SO7 calibration, spin characters through d=47 and semistandard hook checks passed. The physical argument is separate from the arithmetic.",
+          "other_sha256": {
+            "REGISTRATION.md": "38f4048c0d6346953b31f7083b5a4aaad0776609e8685f2323f76edf45a9b024",
+            "IDENTITIES.md": "cace609fd2fd719a7b9ac08a86824a49988f5ac9c6246de069b205867bda9247",
+            "PAIR.md": "562f52913a76b1a9c1c965d3db7019c1474c9a74a376d02219c104a05028c3e5",
+            "PHYSICAL.md": "57a9ecf80bcd22eea79e46dfb451b7833a60d238785572cbb3dbe6ad187f87b8",
+            "README.md": "40df1b6f776fd33f5ed07bdf69734c4f04b2e93de432fc93c7e5850872994e3d",
+            "counts.cpp": "8e266accbab35b66c9e0c401d424f503c06e1c53460a04da7d9349295b66b61a",
+            "counts.txt": "41804acfedb614313de57211f15dfe96c8fbbbf456ca4509ee4357d8ad2c0afe",
+            "alternate.cpp": "0852dcbe52848023dcfed25bfc15b6c6590da379080ca1af207d02eced74bcda",
+            "data.json": "b8a019ea024521a0ee981e18205725a87894a616da491df41217faf03e86d47e",
+            "verify.py": "4d2ffad9856a3ff980fbe12cf5544825257bad1c8ed0b1e89b9bd17ff809fe7a",
+            "review.py": "e213d4ad795b9ba517adee64d8084586a07b77377edc44a69599e986b01278f9"
+          }
+        }
+      ],
+      "assessment": "The finite determinant gives a primitive at the last two colours and its current residue distinguishes first-order pairing from survival. Three registered transitions and the exact coefficients agree. The even partner is protected against a physical instanton map by the scalar test and the current insertion under the stated assumptions."
     },
     {
       "title": "A uniform first-differential lift family",

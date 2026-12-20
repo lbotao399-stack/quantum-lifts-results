@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**92/100**; raw earned points **92/100**; **59/67** gates met.
+**93/100**; raw earned points **93/100**; **60/67** gates met.
 
 Rubric 1.0 · 2026-12-20 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **47**. Net official change from the fixed baseline: **+47**.
+New scientific gate points after the merger: **48**. Net official change from the fixed baseline: **+48**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -17,11 +17,11 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | A · Scientific foundation / 可信基础 | 13 | 13 |
 | B · Algorithms and Pro discovery / 算法 | 23 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 16 | 17 |
-| D · Physical understanding and prediction / 物理 | 11 | 13 |
+| D · Physical understanding and prediction / 物理 | 12 | 13 |
 | E · Perturbative lifts / 微扰提升 | 19 | 20 |
 | F · Physical instanton programme / 非微扰 | 6 | 8 |
 | G · Physical chaos programme / 混沌 | 4 | 6 |
-| **Total** | **92** | **100** |
+| **Total** | **93** | **100** |
 
 ## High-score thresholds
 
@@ -76,7 +76,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-F05](MILESTONES.md#l-f05) | Quantum products predict lifts beyond undressed classes | 1 / 1 | met |
 | [L-F06](MILESTONES.md#l-f06) | S-duality makes successful new operator-level predictions | 0 / 1 | partial |
 | [L-F07](MILESTONES.md#l-f07) | A giant-graviton description reproduces a fortuitous result | 1 / 1 | met |
-| [L-F08](MILESTONES.md#l-f08) | One physical mechanism explains and predicts the observed patterns | 0 / 1 | open |
+| [L-F08](MILESTONES.md#l-f08) | One physical mechanism explains and predicts the observed patterns | 1 / 1 | met |
 | [F-E01](MILESTONES.md#f-e01) | A uniform first-differential lift family | 2 / 2 | met |
 | [F-E02](MILESTONES.md#f-e02) | Three certified orthogonal third-differential targets | 4 / 4 | met |
 | [F-E03](MILESTONES.md#f-e03) | Formal all-order survival with every allowed source controlled | 2 / 2 | met |
