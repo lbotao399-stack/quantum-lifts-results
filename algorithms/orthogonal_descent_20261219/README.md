@@ -6,6 +6,12 @@ For every $N\ge9$ the first Cartan-invisible power of $S=\operatorname{Tr}_N(\la
 * [Three prospective predictions](PREDICTIONS.md) and [exact rational row certificates through defining dimension 34](upper.json). The latter include the native weights in the order of the displayed grades, before any rescaling of the leading row.
 * Run `python3 -B verify_upper.py` with SymPy 1.14 in addition to the dependencies below. The replay compares the native action on 3864 internal examples and 128 joins. It checks the Pauli contractions and rational Jacobian, reconstructs all row combinations independently and matches the nine third-order controls. Exit status 0.
 
+## Later powers and a fourth differential
+
+The [two reciprocal determinants](ALL_POWERS.md) prove the bound $2\lceil(N-p-2)/2\rceil-1$ at **every** $N/2<p<N-2$. [Exact integer and rational replay](power_bounds.txt) checks 576 matrices and [the three registered upper bounds](power_bounds.json). Run `python3 -B -S check_all_powers.py` from this directory.
+
+Equality is false. The [first incoming order is four](../so_d4_20261220/README.md) throughout $N\ge17$, $p=N-7$. At $SO(17)$ the native coefficient is $-14400$. The prediction of five is retained in [the original record](PREDICTIONS.md). A uniform theorem for the first order remains open.
+
 ## First incoming orders at SO(25) and SO(26)
 
 In the same defining trace and odd-trace primitive convention,
