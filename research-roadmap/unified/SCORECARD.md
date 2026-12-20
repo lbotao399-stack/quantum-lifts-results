@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**83/100**; raw earned points **83/100**; **50/67** gates met.
+**84/100**; raw earned points **84/100**; **51/67** gates met.
 
 Rubric 1.0 · 2026-12-20 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **38**. Net official change from the fixed baseline: **+38**.
+New scientific gate points after the merger: **39**. Net official change from the fixed baseline: **+39**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -18,10 +18,10 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | B · Algorithms and Pro discovery / 算法 | 22 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 15 | 17 |
 | D · Physical understanding and prediction / 物理 | 11 | 13 |
-| E · Perturbative lifts / 微扰提升 | 18 | 20 |
+| E · Perturbative lifts / 微扰提升 | 19 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **83** | **100** |
+| **Total** | **84** | **100** |
 
 ## High-score thresholds
 
@@ -86,7 +86,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-D04](MILESTONES.md#l-d04) | The F4 seventh-power second differential is decided | 1 / 1 | met |
 | [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 1 / 1 | met |
 | [L-D06](MILESTONES.md#l-d06) | The higher-page engine has no hard-coded order ceiling | 1 / 1 | met |
-| [L-D09](MILESTONES.md#l-d09) | The first incoming order is predicted uniformly for orthogonal powers | 0 / 1 | partial |
+| [L-D09](MILESTONES.md#l-d09) | The first incoming order is predicted uniformly for orthogonal powers | 1 / 1 | met |
 | [L-D10](MILESTONES.md#l-d10) | Almost all perturbative lifts in the frozen region are decided | 0 / 1 | partial |
 | [L-E01](MILESTONES.md#l-e01) | Known protected sectors are rigorously removed from the instanton search | 1 / 1 | met |
 | [L-E02](MILESTONES.md#l-e02) | The instanton normalization machinery passes a physical control | 1 / 1 | met |

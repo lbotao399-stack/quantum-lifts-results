@@ -1979,5 +1979,37 @@
     "path": "algorithms/su_windows_20261220/receipt.txt",
     "finding": "The two cold passes cover 424 and 325 diagrams. Separate prime-239 replays cover 128 and 102 subdiagrams and a further overlapping set of 50. The two initial failures and their resolutions remain visible.",
     "review": "The independent dense elimination builds full matrices, reverses incoming colour edges and tests all generating columns without the primary pivots. It shares the Chevalley construction, split signs and Taylor and multiplication formulas. All block and product checks pass."
+  },
+  "orthogonal_power_new_registration": {
+    "title": "Prospective replacement rule and three new held-out powers",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c88b631de52dccebb61c0721303876af8136483a/algorithms/power_rule_20261220/REGISTRATION.md",
+    "commit": "c88b631de52dccebb61c0721303876af8136483a",
+    "path": "algorithms/power_rule_20261220/REGISTRATION.md",
+    "finding": "After failure of the earlier odd-only formula, fixes the polynomial rank rule, marked row extraction and first orders 5, 5 and 7 for SO(53), SO(62) and SO(73).",
+    "review": "These three rank and power pairs are outside the development and public calibration data. The previous predictions of 15, 17 and 21 are retained as upper bounds only."
+  },
+  "orthogonal_power_rule_20261220": {
+    "title": "First incoming order from finite univariate polynomials at fixed N-p-2",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6f30947896b998c2203d1250a064f833d1790062/algorithms/power_rule_20261220/RULE.md",
+    "commit": "6f30947896b998c2203d1250a064f833d1790062",
+    "path": "algorithms/power_rule_20261220/RULE.md",
+    "finding": "For every defining dimension at least nine the classical and Cartan tests dispose of both outer ranges. Otherwise a finite family of polynomials independent of d=2p-N gives the generic first order at fixed c=N-p-2 and every exceptional integer d by a divisor test.",
+    "review": "The path bound limits the remaining gaugino pairs to 2r-c+3 after extraction of all bare mixed paths. Polynomial row factors vanish automatically for missing small ranks. Complete terminal equations and all lower grades give both implications. The upper termination bound is the earlier reciprocal determinant theorem."
+  },
+  "orthogonal_power_marked_20261220": {
+    "title": "Marked resolvent, exact chains and full earlier-image exclusion",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6f30947896b998c2203d1250a064f833d1790062/algorithms/power_rule_20261220/MARKED.md",
+    "commit": "6f30947896b998c2203d1250a064f833d1790062",
+    "path": "algorithms/power_rule_20261220/MARKED.md",
+    "finding": "The registered tests give first orders five at SO(53) power 45 and SO(62) power 53 and seven at SO(73) power 62. The same proof gives order 5 at c=6 for all d and c=7 for d at least 3, and order 7 at c=9 for d at least 3.",
+    "review": "Even earlier relation ranks 5, 2 and 13 exhaust the congruence bounds. All remaining odd directions have independent leading ordered tests. The three marked minors have strictly one-signed nonzero forward differences from the respective origins. The witnesses contain native factorials and the full sorting primitive."
+  },
+  "orthogonal_power_tests_20261220": {
+    "title": "Cofactors, direct trace calculations and every exceptional parameter in the first four families",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6f30947896b998c2203d1250a064f833d1790062/algorithms/power_rule_20261220/receipt.txt",
+    "commit": "6f30947896b998c2203d1250a064f833d1790062",
+    "path": "algorithms/power_rule_20261220/receipt.txt",
+    "finding": "Both methods match all 210 entries and the 22 native row coefficients, including the undivided determinant pairings. Direct core polynomials agree with 13128 adjacent exchanges and both projections. At c=3 the only candidate d=1 has unchanged ranks 35 and 35.",
+    "review": "Independent series products, alternant multiplicities, exterior products and cofactor checks use no producer imports. The two routes share the analytic trace, Ward and plane identities. The general algorithm can be expensive at large deficit."
   }
 }

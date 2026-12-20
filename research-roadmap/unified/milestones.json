@@ -2203,7 +2203,7 @@
     {
       "title": "The first incoming order is predicted uniformly for orthogonal powers",
       "scope": "Every classically nonzero pure-glueball power in SO(N), N at least nine.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
         "discussion",
         "orthogonal_d3",
@@ -2214,9 +2214,13 @@
         "orthogonal_three_hits_review_20261219",
         "so_positive_fourth_20261220",
         "so_positive_fourth_review_20261220",
-        "orthogonal_general_upper_20261220"
+        "orthogonal_general_upper_20261220",
+        "orthogonal_power_new_registration",
+        "orthogonal_power_rule_20261220",
+        "orthogonal_power_marked_20261220",
+        "orthogonal_power_tests_20261220"
       ],
-      "next_action": "Derive a corrected first-order rule with complete earlier-image exclusions. Retain the failure and use three new cases excluded from development for validation.",
+      "next_action": "Use the proved rule to simplify the remaining large-deficit cases. Keep the separate physical comparison and instanton prerequisites of L-F08 explicit.",
       "id": "L-D09",
       "track": "E",
       "points": 1,
@@ -2272,9 +2276,48 @@
           "sha256": "08414af3b008bc83ef753898aeb0bf7cb2b30e7d7b3c87eddb55248c7864d9ae",
           "exit_code": 0,
           "independent_review": "576 exact coefficient matrices agree with both reciprocity reductions and the leading minors. The registered orders 15, 17 and 21 have only been established as upper bounds."
+        },
+        {
+          "command": "cd algorithms/power_rule_20261220 && python3 -B -S marked.py",
+          "commit": "6f30947896b998c2203d1250a064f833d1790062",
+          "path": "algorithms/power_rule_20261220/receipt.txt",
+          "sha256": "b42e79d60529c56b60450a9c3337221b8cfbd50a3c84cb1721e75838e6b73673",
+          "exit_code": 0,
+          "independent_review": "Even earlier relation ranks 5, 2 and 13 exhaust the congruence bounds. All remaining odd directions have independent leading ordered tests. The three marked minors have strictly one-signed nonzero forward differences from the respective origins. The witnesses contain native factorials and the full sorting primitive.",
+          "other_sha256": {
+            "marked.py": "17b20502f7674165e73daeeceeddbea6d505a07295227bf579f528894b79e2f6",
+            "tests.json": "a8870508d77d183a700be3dc35600c38f04ad7e8b826c15dfdc138cba1320792",
+            "MARKED.md": "47752b6aa27ccbd979cab49a562a8ccbacf908fc3048b6f152bcf96ebb80ae3a"
+          }
+        },
+        {
+          "command": "cd algorithms/power_rule_20261220 && python3 -B -S review.py",
+          "commit": "6f30947896b998c2203d1250a064f833d1790062",
+          "path": "algorithms/power_rule_20261220/receipt.txt",
+          "sha256": "b42e79d60529c56b60450a9c3337221b8cfbd50a3c84cb1721e75838e6b73673",
+          "exit_code": 0,
+          "independent_review": "Independent series products, alternant multiplicities, exterior products and cofactor checks use no producer imports. The two routes share the analytic trace, Ward and plane identities. The general algorithm can be expensive at large deficit.",
+          "other_sha256": {
+            "review.py": "82a434918ed71d69970f2b63f6d66278d3cf4c7d8a4e53afc3cfa07c978b55ea",
+            "tests.json": "a8870508d77d183a700be3dc35600c38f04ad7e8b826c15dfdc138cba1320792"
+          }
+        },
+        {
+          "command": "cd algorithms/power_rule_20261220 && python3 -B -S check_cores.py && python3 -B family.py 1 2 3 4",
+          "commit": "6f30947896b998c2203d1250a064f833d1790062",
+          "path": "algorithms/power_rule_20261220/receipt.txt",
+          "sha256": "b42e79d60529c56b60450a9c3337221b8cfbd50a3c84cb1721e75838e6b73673",
+          "exit_code": 0,
+          "independent_review": "The path bound limits the remaining gaugino pairs to 2r-c+3 after extraction of all bare mixed paths. Polynomial row factors vanish automatically for missing small ranks. Complete terminal equations and all lower grades give both implications. The upper termination bound is the earlier reciprocal determinant theorem.",
+          "other_sha256": {
+            "check_cores.py": "575979810fdd1d73ca8e9983fdac0b3b893c82f0eb3213552b3f5889655b23f7",
+            "cores.py": "9aa41142fff8ce8bf004d5380a2508d80df29b83c234808e466a4ffae8eecea9",
+            "family.py": "4daba83e6b1edee5a42bc7f3e7674086300a598439806a2423f07c41db1056d0",
+            "RULE.md": "18a4121363b3505538c48fb9873f7ad14e3f5789089428dc082431053d292e71"
+          }
         }
       ],
-      "assessment": "The prospective odd-only first-hit rule fails at SO(17), p=10, and for all N at least 17 with p=N-7. Their first order is four. The general formula is proved as an upper bound for every invisible nonzero power. The three registered bounds of 15, 17 and 21 are not first-order validations. No points for the failed rule."
+      "assessment": "A polynomial rule gives the first incoming order for every classically nonzero orthogonal pure power at defining dimension at least nine, including all exceptional integers by a finite test at fixed deficit. The three separately registered native witnesses have first orders 5, 5 and 7, with the complete earlier-image argument. The old odd-only rule remains false and its three upper bounds are excluded from validation."
     },
     {
       "title": "Almost all perturbative lifts in the frozen region are decided",

@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — The orthogonal first-order rule raises the score to 84
+
+Scientific commit `6f30947896b998c2203d1250a064f833d1790062` proves [L-D09](unified/MILESTONES.md#l-d09). The [fixed-deficit theorem](../algorithms/power_rule_20261220/RULE.md) gives an exact univariate test for each order and a finite rule for the exceptional set at every deficit. The [marked determinant](../algorithms/power_rule_20261220/MARKED.md) and [independent replay](../algorithms/power_rule_20261220/receipt.txt) establish all three orders predicted in `c88b631de52dccebb61c0721303876af8136483a`. They also give closed first orders on three infinite ranges.
+
+The earlier odd-only proposal failed and its three upper bounds are excluded from credit. The unchanged rubric gives **84/100**, with **51/67 gates met**.
+
 ## 2026-12-20 — The complete three- and four-colour census raises the score to 83
 
 Scientific commit `9c758df6a3c6fa7387c848e04d3b55734cdb25fe` completes [L-B06](unified/MILESTONES.md#l-b06). The [native census](../algorithms/su_windows_20261220/README.md) resolves all 172,270 three-colour blocks through level 30 and 121,682 four-colour blocks through 28. The [four-colour calculation](../algorithms/su_windows_20261220/FOUR.md) proves rank eight of the stable products in a nine-dimensional multiplicity space. Its six weights constitute one previously reported multiplet.
