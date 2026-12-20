@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — First incoming fourth differential raises the score to 82
+
+Scientific commit `4362451ed8f5f533d163c9520a8f08e6c1d16a35` completes [F-E06](unified/MILESTONES.md#f-e06). At SO(17) the [level-60 chain](../algorithms/so_d4_20261220/README.md) gives `-14400` times the tenth pure power. The [proof](../algorithms/so_d4_20261220/PROOF.md) keeps both independent earlier directions and every homogeneous correction. The [native and shear replays](../algorithms/so_d4_20261220/receipt.txt) agree on all fifteen rational entries. The result concerns the relative supercharge differential in undeformed N=4 SYM.
+
+The first order four holds for all defining dimensions at least 17 and powers seven below that dimension. The [prospective odd-only rule](../algorithms/orthogonal_descent_20261219/PREDICTIONS.md) is false. Commit `aa1ec69865f6b67c7f9da526424d70ea29109df4` proves a [uniform upper bound](../algorithms/orthogonal_descent_20261219/ALL_POWERS.md) with no first-hit credit for L-D09. The unchanged rubric gives **82/100**, with **49/67 gates met**. The old synthetic missing-receipt check only set this gate to met, which now does nothing. It now empties the receipt list on the damaged test copy. The old and new calculators give byte-identical ordinary output for this ledger. No validation rule, source test, threshold or score function changed.
+
 ## 2026-12-20 — A positive second differential at G2 raises the score to 79
 
 Scientific commit `d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2` completes [F-E05](unified/MILESTONES.md#f-e05). At level 36 the [length-thirteen singlet](../algorithms/g2_d2_20261219/README.md) is nonzero on the second page and has nonzero second differential. The [kernel calculation](../algorithms/g2_d2_20261219/KERNEL.md) derives the relative coefficient `-672/5`. The [characteristic-zero proof](../algorithms/g2_d2_20261219/RANKS.md) eliminates all homogeneous choices and proves saturation of the classical target image. The weighted direct and iterated terms give `18 + 130 = 148` modulo 251 on the first rational dual. Both terms are essential. The separate length-eleven classical multiplicity is zero.

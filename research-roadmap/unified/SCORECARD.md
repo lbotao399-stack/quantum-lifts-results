@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**79/100**; raw earned points **79/100**; **48/67** gates met.
+**82/100**; raw earned points **82/100**; **49/67** gates met.
 
 Rubric 1.0 · 2026-12-20 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **34**. Net official change from the fixed baseline: **+34**.
+New scientific gate points after the merger: **37**. Net official change from the fixed baseline: **+37**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -18,10 +18,10 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | B · Algorithms and Pro discovery / 算法 | 22 | 23 |
 | C · Independent families and frontier / 发现与前沿 | 14 | 17 |
 | D · Physical understanding and prediction / 物理 | 11 | 13 |
-| E · Perturbative lifts / 微扰提升 | 15 | 20 |
+| E · Perturbative lifts / 微扰提升 | 18 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **79** | **100** |
+| **Total** | **82** | **100** |
 
 ## High-score thresholds
 
@@ -29,7 +29,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 |---:|---|---|
 | 69 | F-B06 | All met |
 | 79 | F-D04 | All met |
-| 89 | F-C05, F-E05, F-E06 | F-C05, F-E06 |
+| 89 | F-C05, F-E05, F-E06 | F-C05 |
 
 ## All scored gates
 
@@ -82,7 +82,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-E03](MILESTONES.md#f-e03) | Formal all-order survival with every allowed source controlled | 2 / 2 | met |
 | [F-E04](MILESTONES.md#f-e04) | A complete negative second-differential decision | 2 / 2 | met |
 | [F-E05](MILESTONES.md#f-e05) | First positive undeformed-N4 d2 certificate in the stated complex | 2 / 2 | met |
-| [F-E06](MILESTONES.md#f-e06) | First positive undeformed-N4 d4 certificate in the stated complex | 0 / 3 | open |
+| [F-E06](MILESTONES.md#f-e06) | First positive undeformed-N4 d4 certificate in the stated complex | 3 / 3 | met |
 | [L-D04](MILESTONES.md#l-d04) | The F4 seventh-power second differential is decided | 1 / 1 | met |
 | [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 1 / 1 | met |
 | [L-D06](MILESTONES.md#l-d06) | The higher-page engine has no hard-coded order ceiling | 1 / 1 | met |
@@ -107,7 +107,6 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
-| F-E06 | None | Construct and solve the complete coupled ten-type output (1,0,0,6) using every one of its 1117 original input variables, then extend the same exact scalar/matter equations to all 30112 paired coordinates. Reuse the complete scalar tensors only through an exact full presentation. Preserve both old homogeneous dual freedoms and both compatibility rows before deciding the third and fourth maps. |
 | F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 

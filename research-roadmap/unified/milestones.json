@@ -1860,7 +1860,7 @@
     {
       "title": "First positive undeformed-N4 d4 certificate in the stated complex",
       "scope": "One new nonzero d4 in the same relative holomorphic complex and conventions used by the repository.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "unitary_fourth_through27",
         "unitary_bmn_complete_sources",
@@ -1869,11 +1869,40 @@
         "f4_complete_higher_inventory_20261212",
         "f4_complete_ghost_spin_20261213",
         "f4_complete_marked_factors_20261213",
-        "f4_complete_scalar_pilot_20261213"
+        "f4_complete_scalar_pilot_20261213",
+        "orthogonal_fourth_registration_20261219",
+        "orthogonal_fourth_source_20261219",
+        "so_positive_fourth_20261220",
+        "so_positive_fourth_review_20261220"
       ],
-      "receipts": [],
-      "assessment": "All registered unitary fourth-order maps remain zero. The complete F4 ghost/spin kernel has dimension 30112. All 182 native differentiated-scalar ghost factors are now constructed and independently verified. The entire two-copy scalar type (0,0,0,8) has native marked rank two, with exact determinant 1326476736/21175, but its output couples to 1117 possible variables across ten types. The full global scalar/matter solve, both homogeneous dual freedoms, both composed compatibility rows and higher endpoint pages remain open. No gate credit.",
-      "next_action": "Construct and solve the complete coupled ten-type output (1,0,0,6) using every one of its 1117 original input variables, then extend the same exact scalar/matter equations to all 30112 paired coordinates. Reuse the complete scalar tensors only through an exact full presentation. Preserve both old homogeneous dual freedoms and both compatibility rows before deciding the third and fourth maps.",
+      "receipts": [
+        {
+          "command": "cd algorithms/so_d4_20261220 && python3 -B -S -u verify.py",
+          "commit": "4362451ed8f5f533d163c9520a8f08e6c1d16a35",
+          "path": "algorithms/so_d4_20261220/receipt.txt",
+          "sha256": "41c989b851c481094b6c0690eb1eab5f96dbfec438ad78be625f12956c2fa891",
+          "exit_code": 0,
+          "independent_review": "The complete lower relation quotient has two directions with independent grade-two images. The six shifts, congruences and path bound include every homogeneous correction. The active-slot count, endpoint nontriviality and comparison assumptions are in the proof.",
+          "other_sha256": {
+            "PROOF.md": "818fe25c20a5850d7f289f9ae1965901e77fe6ab27637e750a7415704435780b",
+            "verify.py": "a9100dc074d347d6a88c843768774540dc1fcc8794e14d3f9009bfeccf9a8912"
+          }
+        },
+        {
+          "command": "cd algorithms/so_d4_20261220 && python3 -B -S -u native.py",
+          "commit": "4362451ed8f5f533d163c9520a8f08e6c1d16a35",
+          "path": "algorithms/so_d4_20261220/receipt.txt",
+          "sha256": "41c989b851c481094b6c0690eb1eab5f96dbfec438ad78be625f12956c2fa891",
+          "exit_code": 0,
+          "independent_review": "The second method imports only the original letter and pair operations. It uses 2718 native pair actions, 7464 word values and 18504 adjacent checks. The first checks 13232 shear values and 79 exact row specializations. The methods share the terminal and projection proof.",
+          "other_sha256": {
+            "PROOF.md": "818fe25c20a5850d7f289f9ae1965901e77fe6ab27637e750a7415704435780b",
+            "native.py": "a02b876b8bfb6be37a74aa10830369c281af02e4430b4e20bc0c50718468843a"
+          }
+        }
+      ],
+      "assessment": "At SO(17), j=60, the length-23 source of weight (6,6;4,4,4) and S^10 both survive to page four. The four-step chain gives -14400 times the pure target. The full earlier identity space after projection has at most two directions and their ordered images have minor 1/1536. Two exact methods agree on all 15 coefficients. The theorem extends to every N at least 17 with p=N-7. These are relative supercharge orders under the stated hypotheses. The separate coupled F4 computation remains open.",
+      "next_action": "Use the fourth-order family to test the full earlier-image exclusion for general orthogonal powers. Keep the F4 matter sector separate.",
       "id": "F-E06",
       "track": "E",
       "points": 3,
@@ -2091,9 +2120,12 @@
         "orthogonal_resolvent_20261219",
         "orthogonal_first_seventh_20261219",
         "orthogonal_first_ninth_20261219",
-        "orthogonal_three_hits_review_20261219"
+        "orthogonal_three_hits_review_20261219",
+        "so_positive_fourth_20261220",
+        "so_positive_fourth_review_20261220",
+        "orthogonal_general_upper_20261220"
       ],
-      "next_action": "Prove the full parameter-dependent bounds and earlier-image exclusions for every admissible power, accounting for exceptional cases. Check the registered first orders at SO(35), SO(40) and SO(47) by full native witnesses.",
+      "next_action": "Derive a corrected first-order rule with complete earlier-image exclusions. Retain the failure and use three new cases excluded from development for validation.",
       "id": "L-D09",
       "track": "E",
       "points": 1,
@@ -2141,9 +2173,17 @@
             "first_hit.json": "0e1d273ffa4af2c2f9993f9197643ed5282a753c8f18be3b7f52ffdc3b196ba0",
             "upper.json": "6ec6f87dce4f21fa54acff4a50d23d9a128d8f967e0ced7748ef56961f3f3ef9"
           }
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B -S check_all_powers.py",
+          "commit": "aa1ec69865f6b67c7f9da526424d70ea29109df4",
+          "path": "algorithms/orthogonal_descent_20261219/power_bounds.txt",
+          "sha256": "08414af3b008bc83ef753898aeb0bf7cb2b30e7d7b3c87eddb55248c7864d9ae",
+          "exit_code": 0,
+          "independent_review": "576 exact coefficient matrices agree with both reciprocity reductions and the leading minors. The registered orders 15, 17 and 21 have only been established as upper bounds."
         }
       ],
-      "assessment": "All SO(N) first Cartan-invisible powers for N at least nine have a proved order bound. Multiplication proves existence for subsequent nonzero powers. The three L-D05 first hits are established. A uniform exclusion of earlier maps and the three frozen held-out validations are outstanding."
+      "assessment": "The prospective odd-only first-hit rule fails at SO(17), p=10, and for all N at least 17 with p=N-7. Their first order is four. The general formula is proved as an upper bound for every invisible nonzero power. The three registered bounds of 15, 17 and 21 are not first-order validations. No points for the failed rule."
     },
     {
       "title": "Almost all perturbative lifts in the frozen region are decided",

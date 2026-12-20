@@ -1907,5 +1907,45 @@
     "path": "algorithms/g2_d2_20261219/receipt.txt",
     "finding": "The independent weighted direct and iterated pairings on the first dual are 18 and 130 modulo 251. Their sum is 148. Each separate term fails closure in 41313 coordinates.",
     "review": "Direct adjoint tensors and tableau permutations match the full arrays. Exact rational local tests cover 1932 inputs. A separate split and transpose checks all four duals on 347938 columns each. The two evaluations share the declared cochain frames."
+  },
+  "orthogonal_fourth_registration_20261219": {
+    "title": "Prospective orthogonal terminal search",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b0ab5c136704f8279777dfff9eb470f7069bcaa2/algorithms/orthogonal_descent_20261219/REGISTRATION.md",
+    "commit": "b0ab5c136704f8279777dfff9eb470f7069bcaa2",
+    "path": "algorithms/orthogonal_descent_20261219/REGISTRATION.md",
+    "finding": "Includes both positive second and fourth differentials in the full reflection-even orthogonal terminal complex.",
+    "review": "The source has only one second jet. All higher bare kernels are excluded by the active-slot count."
+  },
+  "orthogonal_fourth_source_20261219": {
+    "title": "Specific SO(17) source before testing its second obstruction",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d6919140920ae3cc386b6fc51d8777b9d0666dd0/algorithms/orthogonal_descent_20261219/EVEN_TEST.md",
+    "commit": "d6919140920ae3cc386b6fc51d8777b9d0666dd0",
+    "path": "algorithms/orthogonal_descent_20261219/EVEN_TEST.md",
+    "finding": "Registers the length-23 weight (6,6;4,4,4) and the intermediate length-22 test. The possible excess dimension was known.",
+    "review": "The second obstruction is removable. The earlier orthogonal registration includes the fourth map."
+  },
+  "so_positive_fourth_20261220": {
+    "title": "First incoming fourth differential in SO(N) for p=N-7 and N at least 17",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/4362451ed8f5f533d163c9520a8f08e6c1d16a35/algorithms/so_d4_20261220/README.md",
+    "commit": "4362451ed8f5f533d163c9520a8f08e6c1d16a35",
+    "path": "algorithms/so_d4_20261220/README.md",
+    "finding": "At SO(17), level 60, the unscaled determinant primitive has d4 equal to -14400 times the tenth pure power. The grade-three corrections use 5 times the difference of the two stated finite relations.",
+    "review": "The complete lower relation quotient has two directions with independent grade-two images. The six shifts, congruences and path bound include every homogeneous correction. The active-slot count, endpoint nontriviality and comparison assumptions are in the proof."
+  },
+  "so_positive_fourth_review_20261220": {
+    "title": "SO(17) literal jet calculation and shear replay",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/4362451ed8f5f533d163c9520a8f08e6c1d16a35/algorithms/so_d4_20261220/receipt.txt",
+    "commit": "4362451ed8f5f533d163c9520a8f08e6c1d16a35",
+    "path": "algorithms/so_d4_20261220/receipt.txt",
+    "finding": "All 15 rational entries agree. The earlier minor is 1/1536. Adding the difference of the first two divided rows over 24 to the third leaves 1/72 on the pure target.",
+    "review": "The second method imports only the original letter and pair operations. It uses 2718 native pair actions, 7464 word values and 18504 adjacent checks. The first checks 13232 shear values and 79 exact row specializations. The methods share the terminal and projection proof."
+  },
+  "orthogonal_general_upper_20261220": {
+    "title": "Incoming order bound at every orthogonal power",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/aa1ec69865f6b67c7f9da526424d70ea29109df4/algorithms/orthogonal_descent_20261219/ALL_POWERS.md",
+    "commit": "aa1ec69865f6b67c7f9da526424d70ea29109df4",
+    "path": "algorithms/orthogonal_descent_20261219/ALL_POWERS.md",
+    "finding": "The reciprocal coefficient matrices are invertible for every admissible c and d. The proposed first order remains an upper bound at every invisible nonzero power. Equality fails at SO(17), p=10, and along its fourth-order family.",
+    "review": "576 exact coefficient matrices agree with both reciprocity reductions and the leading minors. The registered orders 15, 17 and 21 have only been established as upper bounds."
   }
 }
