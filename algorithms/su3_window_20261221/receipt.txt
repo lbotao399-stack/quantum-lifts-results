@@ -1,0 +1,141 @@
+2026-12-21 Asia/Shanghai, SU(3) through 33 and SU(4) physical through 28
+Parent 7270537cd565c073ed9dabc11a782b89b992cff0
+Darwin arm64, Python 3.13.2, NumPy 2.3.2, python-flint 0.9.0
+Apple clang 17.0.0 (clang-1700.6.4.2) with Accelerate
+Reproduction from algorithms/su3_window_20261221
+  python3 -B -u replay.py
+The included inputs already carry the three-colour ranks through 32 and the
+four-colour classical window. No performance gate is being claimed.
+
+Executed in stages, all following final commands exited 0.
+  replay.compile_tools(work)
+  replay.rank(work,33,251)
+  replay.cartan(work,33)
+  cumulative child CPU 2623.019 s, highest child RSS 1864155136 bytes
+  116 signed new rows, 6 full-row controls, 2784 Cartan rows
+  Separate 239 run on the 58 new diagrams in both signs
+  2473.66 user + 33.96 system s, maximum RSS 1899642880 bytes
+  peak footprint 2602600800 bytes
+  Rebuilt 239 table by tables.py SU3 33 239 1 table, byte comparison, and
+  CHECK=1 ../bounds table DDD GDD FDCA
+  6.72 user + 0.45 system s, maximum RSS 149291008 bytes
+  replay.finish(work,33,True) then replay.finish(work,33,False)
+  20.69 user + 0.53 system s, maximum RSS 544817152 bytes
+  17.97 user + 0.30 system s, maximum RSS 512770048 bytes
+
+The 239 audit was compiled from the development source with the same
+arithmetic, packet order, project_rhs and selection rules. It disabled the
+split cache directly, used -mcpu=native and a 1850 MiB matrix allocation
+guard, and logged allocation failures. The distributed solver pre-fills
+the cache budget, uses the shared 5400 MiB guard and exits on such a failure.
+There were zero allocation failures in either completed prime run.
+Both runs checked all 1838 signed length values. The 239 node order is
+reversed. The frame algorithm is shared. Separately the old elimination
+with explicit generators checked 104 of the 116 signed new rows at 251.
+The other twelve signed rows also agree with earlier packet trials.
+Independent saturation, native counts and Ward hypotheses are in RANKS.md
+and PHYSICAL.md.
+
+Development failures retained here
+  Full generator attempt exhausted memory on FCCAAA FCCBA FDBBA FDBAAA
+  EDCAAA EDCBA. None of their partial generator rows is an input.
+  Intermediate packet attempt exceeded its cap on EDCBA at both signs
+  at CPU 835.55 and 963.02 s. Last-incidence release and avoiding cache
+  copies allowed a fresh run at both signs and then both primes.
+
+Intermediate SHA256 in the run directories
+Signed rank stdout is normalized by retaining row lines before elapsed
+and sorting by diagram and sign, with final LF per line.
+f47932c5040dab0018c37fdd44dae10eaa218b52199d9d43c903fbc086aceca1 251/table
+6de220f371da325152f49581dec2db62ff134fcd6ebcb9d88025d730330d1d1d 251/ranks
+8a330b3154db457bf6fa6c1843ee3a9719379cbb226bf51b353737e4c4cd0b9a 251/controls
+f1b848fcc6e9c4a0358673dd48ce5e507d9b40326856e1fcad45da70dd29171b 239/table
+6de220f371da325152f49581dec2db62ff134fcd6ebcb9d88025d730330d1d1d 239/ranks
+8a330b3154db457bf6fa6c1843ee3a9719379cbb226bf51b353737e4c4cd0b9a 239/controls
+7cea6f6b6047981a05a996b38ae6406f014e42df1a5d7a45bb51dd43f2094267 cart/table
+739e2a844905d0629c1c0c2f9e37039a72c2472435670e84e7fdd6315ab20481 four/table
+
+Final checks
+Matching signed lengths at 251 and 239 1838
+outside stable BBBBBAAA 7 -1 1
+outside stable CCCBBA 7 -1 28
+ order 1 BBBBBBA 7 0 Cartan 0
+outside stable GDDA 10 -1 58
+ order 1 FCCBA 10 0 Cartan 0
+ order 2 EBBBBA 9 65 Cartan 65
+outside stable GDDA 11 1 36
+ order 1 FCCBA 11 0 Cartan 0
+ order 2 EBBBBA 10 12 Cartan 12
+Power-sum expansion and Weyl audit 279174 native rows 3f1ff322822c8d9a4b58eec90ad91ac26b669139328486688d926385219076da
+3 61 candidates 23 with a nonempty destination
+SU 3 harmonic dimensions 64050185 native summands 64808
+magnetic nonzero spaces 53047 adjacent blocks 33231 rectangular entries 810833837582
+compact highest nonzero spaces 5873 adjacent blocks 3663 rectangular entries 542925833
+4 3 candidates 1 with a nonempty destination
+SU 4 harmonic dimensions 18092279 native summands 29684
+magnetic nonzero spaces 25624 adjacent blocks 14645 rectangular entries 98029276893
+compact highest nonzero spaces 3302 adjacent blocks 1982 rectangular entries 94013932
+
+Output SHA256 after decompression where applicable
+b5697676847362d2f70238d8c729cabf03f914f3b16435f4a39a2b4fb98699b7 data/four-columns.txt 14309
+b5f0ec4e556df23cb679c342af3cccd31e6ce0e178efdde9aa6dcfbf5ab57468 data/partners.csv 2072
+c832193b848647837611af3a761ae3447d80da1102394ea935f5fe579a0092f0 data/physical-su3.csv.gz 3838536
+fc260f14b2808b512ce13d24f26e9d23954c9ddb47982c231545dd4016453b9e data/physical-su4.csv.gz 1793798
+d7a679bc16f94bf6d1d5f7e280e27a5eefe377b3a8f1ee888e8c2a55401effdf data/su3-33-cartan.jsonl.gz 1596529
+b2bc559994fb446fa970d6f668d170f60d2130f9990a3a912c041556e0f701b0 data/su3-33-summary.json 19844
+3f1ff322822c8d9a4b58eec90ad91ac26b669139328486688d926385219076da data/su3-33.csv.gz 16101032
+5ef4d5fd15ee0d68fbc4352adaa38935687e71c5829e0a1d127b01ed0fb3398b data/su3-33.json.gz 963736
+
+Reproduction source and input SHA256, paths relative to algorithms
+af9c5580fd67863b283159f215448cf714c046023f747c2396eda17bf9a51ec4 frontier_20261220/arithmetic.cpp
+6247fe1c89d1753910dce0c1657f2a21aa7b94c51390e3f94c5b1f6103f45883 frontier_20261220/audit.py
+5e02211cfb2b2add11f19a21688f4dee273e9b4dca768f80880763cbf7ecf366 frontier_20261220/cartan.cpp
+7059223b6a5d08b3cbac10833f3c7975a8ab75f42eabf5fd2b8948bf1ce619bb frontier_20261220/cartan.py
+378cef768b1e46516156821ba5f7a5b7b2e1d7572deeb01024ec3339f368cfc3 frontier_20261220/census.cpp
+9a4dedcc1686015c31fd4e61b2af7694586c30de2e3477f8bd045e682e912647 frontier_20261220/census.hpp
+ceec8c491985973bd1478226158a99ae8a6077d6c331eb9e36b2fda93ca2b655 frontier_20261220/data/su3-32-239.json
+e125ed872eaa513e5a854224269056b80d023b914f4d1c1225cba92aa95925c7 frontier_20261220/data/su3-32-cartan.jsonl.gz
+cba50e24a3bc7bec57eb625e047fe6cb33d83a24efc906ad9db36a9c7bf6e0b9 frontier_20261220/data/su3-32-summary.json
+baaed159234ee70460755361c89f3e24e02b32a951df79e5d6b8dadc8a2119e9 frontier_20261220/data/su3-32.csv.gz
+9bc3dabd5a308324d0a49aa8e24798bc787f0ab70d2f35d76daebe428b505aaa frontier_20261220/data/su3-32.json.gz
+2a55cba5680d38e84ad3f036bab4a30ce465d1ed0f241107c376c2e623755b57 frontier_20261220/dense.py
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e frontier_20261220/differential.cpp
+2daa075f80398cf02d2eaf04f517dd4ec13b4cfc06d4869a4d41cd8c962099c4 frontier_20261220/extra.py
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce frontier_20261220/field.cpp
+3f04f3dc5a2a5b0050a253a8627188409975662c7a8484be0c036554d65b0e9f frontier_20261220/field.hpp
+18dca0d04bc710e27f810cb0c101fa4cefd3bfb2a27b9330157d396527fea3bb frontier_20261220/g2_control.py
+86368a23083de17c96aa428db0d6ff3239ec5f422b6f26da3b86033b0da514df frontier_20261220/generated.cpp
+c6791d448ee6b3c8f5b4b395f5b720f668ecb0b9a1d400b4a64e5760ccbc1776 frontier_20261220/incidence.cpp
+a89fc8fcf366ecb05c8db837006d172e91ebd01a3678b42fec343fecf27e47a3 frontier_20261220/manifest.py
+287660d8538afe4c8decdcf300aa11e265d5655e17576ebe414de7edaa5e2fa4 frontier_20261220/maps.cpp
+f148afc6e45b194a1bdfcb25089f53ac3c1268a8b4a11f7c059ba4517cef71a4 frontier_20261220/native_counts.py
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 frontier_20261220/paths.hpp
+c9c1704b2976e4e96de26969fcb3d131404b6133de3d10f936baa191aab4c516 frontier_20261220/prefix.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 frontier_20261220/products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 frontier_20261220/rank.cpp
+5d86852c92ed474fa1f2c0bb7cead1a1cf4d6d3f425ec401dd91a6afc60a264c frontier_20261220/rank.hpp
+9d3d5f45f041f507d0cec259ccad49774ffd801e37567b936a492ef220b8e5af frontier_20261220/reference.py
+3712e8a8a3d71a13eec7e1777e44ff12b634182d4ca39714b89a31db04949584 frontier_20261220/relations.py
+3a857bf2e37333ce479931392106fd4c3f1b204f87c0e8ac10d8482fe9982cb8 frontier_20261220/results.py
+415a12d6a0b40e162f5bff71a566e181573241d5c004ffca1580c8493e9d7e08 frontier_20261220/run.py
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b frontier_20261220/slots.cpp
+db36e4052a575a37de765ce54419318e5d82223ec4ccf4673f1571f067a915aa frontier_20261220/tables.py
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe frontier_20261220/tail.cpp
+990dcf667230bac990c7fa4481e5e60598f3c47e2711d09030c5bf2b6fc5ce5b frontier_20261220/tail.hpp
+bdaac1701b7d0c1b947e6e5fd518c97750de8fa9fa4216b7ee29de41a90ac704 frontier_20261220/targets.py
+ec5201888f6ceaa8e73c2010e2def7a4d6f4de1e0c5e9724dad9a8e01e46a3da frontier_20261220/unitary.py
+220cd9ed306c587ab9a8dc0798eba571b47c76f95439d6ecdf29b47721cbbcda frontier_20261220/verify_product.cpp
+cdd9bb64140826da10aa460782cdd5a470ce11f46976f6c517e5dfdd9897acef frontier_20261220/verify_su.py
+eb3cc60767dd1ee78d2b63a91649d8b2eeaad91bc4c26ee3aff6bf32772b9a65 su3_window_20261221/flow.cpp
+11695b26eb1354896c1394bcf42eda72a1bc975b1d35710fe57a1bf9ba04771d su3_window_20261221/physical.py
+b32721ff46d5802c05afd57489f4b6fcfd775e241eb8157b9fd4a7a09df99fe1 su3_window_20261221/replay.py
+22ab81b7f7988bb892456bd3abbd7b4238e44bcb1309448612f713c8b274f723 su3_window_20261221/s4.cpp
+8ed9b887b6c7ce1adf88ac5d2ccb79c69a994f3f88523d848dd8743d32660377 su3_window_20261221/s4.py
+e77f41d7dbacda855d061dfdb6dccab318611599f54534381d83839239674ef7 su3_window_20261221/solve.cpp
+a02ace663ce66afa32d39b3575e1499683efdf73f7eebcb0b84561cdf72556ee su3_window_20261221/window.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+1f872f8eb01d4ae69f2643eb87cdf6b952d78acec40b57b1d83fe723cbe10de0 su_windows_20261220/colour.py
+1810d98a1ff8333b060a2978216a788d202c4ee15fa8fbdad83ebb21ca415344 su_windows_20261220/data/su3.csv.gz
+cd86d6a7a3ce8d8829713429e4e891300ca029b440d72e3cd939061623d26448 su_windows_20261220/data/su4.csv.gz
+ba7f249611e6f5bb0eaff50ef2f3d8e643397a42de365a54121e49a26d049d76 su_windows_20261220/data/su4.json.gz
+7a8a97169ff04c535616ca6121fb8815c56eede3306df1bfa0d1510b11c8c9a5 su_windows_20261220/review.py
