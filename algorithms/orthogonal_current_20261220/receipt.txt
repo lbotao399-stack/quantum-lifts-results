@@ -1,0 +1,68 @@
+Apple clang version 17.0.0 (clang-1700.6.4.2)
+Python 3.13.2
+All commands run in algorithms/orthogonal_current_20261220 on the registered base
+803a12603165b628020a1a043bce4daa2c99f1bf
+File digests including native pair inputs in this checkout
+cace609fd2fd719a7b9ac08a86824a49988f5ac9c6246de069b205867bda9247  IDENTITIES.md
+562f52913a76b1a9c1c965d3db7019c1474c9a74a376d02219c104a05028c3e5  PAIR.md
+57a9ecf80bcd22eea79e46dfb451b7833a60d238785572cbb3dbe6ad187f87b8  PHYSICAL.md
+40df1b6f776fd33f5ed07bdf69734c4f04b2e93de432fc93c7e5850872994e3d  README.md
+38f4048c0d6346953b31f7083b5a4aaad0776609e8685f2323f76edf45a9b024  REGISTRATION.md
+0852dcbe52848023dcfed25bfc15b6c6590da379080ca1af207d02eced74bcda  alternate.cpp
+8e266accbab35b66c9e0c401d424f503c06e1c53460a04da7d9349295b66b61a  counts.cpp
+e213d4ad795b9ba517adee64d8084586a07b77377edc44a69599e986b01278f9  review.py
+4d2ffad9856a3ff980fbe12cf5544825257bad1c8ed0b1e89b9bd17ff809fe7a  verify.py
+41804acfedb614313de57211f15dfe96c8fbbbf456ca4509ee4357d8ad2c0afe  counts.txt
+b8a019ea024521a0ee981e18205725a87894a616da491df41217faf03e86d47e  data.json
+0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5  ../su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py
+779c524c1283715feb6fe03d50fa8b23d596f04d134d791daa8394524d2a5dc8  ../su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py
+cdcb3b6cef93c8253f65ffe17b3f129a3abba320eae8d881055635c3cae05acb  ../su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/q1.py
+ff16e187f31f63888550ad2e2caabc81bf2b6c96a6046b093430da84c643e739  ../su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-protected/q1d_exact.py
+2f6eec344293f03f4fc76bbd021186da98f792e92396032a34a5b8ed18e49a88  ../so7_recombination_20261204/calibration_receipt.json
+e566835cfba546376d8944f7410506db14ef03175aa0434eeb8ee2479425cb12  ../orthogonal_descent_20261219/FIRST.md
+746c82c18bf590508717a5bbbd0ada1a248e93f3f939c1f63a2e43117b247603  ../instanton_current_20261220/INSERTION.md
+aa12e09ccf5bb7facf24c697b02ffdde039499ecb847affd4c0232b30c892444  ../su3_primary_20261220/WARD.md
+Each shell command below is required. Report first failing exit code.
+Development: alternate.cpp initially collided with the type trait std::extent. Renamed the array size. A preview piped to head ended on a closed stdout. The unpiped replay follows.
++ c++ -std=c++17 -Wall -Wextra -O3 counts.cpp -o ../../../rankshift.nosync/counts
++ c++ -std=c++17 -Wall -Wextra -O3 alternate.cpp -o ../../../rankshift.nosync/alternate
++ ../../../rankshift.nosync/counts
++ cmp ../../../rankshift.nosync/table counts.txt
++ ../../../rankshift.nosync/alternate
+alternate multiplicities verified 90
++ python3 -B -S verify.py
+odd triples through 47 314
+(3, 3, 3) 7 1 2 [3, 3, 5] 1 -60
+(3, 3, 3) 8 1 2 [4, 3, 5] 0 0
+(3, 3, 3) 9 1 2 [4, 2, 5] 0 None
+(7, 3, 3) 11 2 3 [44, 122, 266] 1 -108
+(7, 3, 3) 12 2 3 [46, 122, 266] 0 0
+(7, 3, 3) 13 2 3 [46, 121, 266] 0 None
+(5, 5, 3) 11 2 3 [26, 70, 163] 1 -126
+(5, 5, 3) 12 2 3 [28, 70, 163] 0 0
+(5, 5, 3) 13 2 3 [28, 69, 163] 0 None
+(33, 7, 3) 41 3 4 [5193070, 39250705, 116699568] 1 -840
+(33, 7, 3) 42 3 4 [5193073, 39250705, 116699568] 0 0
+(33, 7, 3) 43 3 4 [5193073, 39250704, 116699568] 0 None
+(31, 9, 5) 43 3 4 [93652395, 970912395, 4405659489] 1 -1650
+(31, 9, 5) 44 3 4 [93652398, 970912395, 4405659489] 0 0
+(31, 9, 5) 45 3 4 [93652398, 970912394, 4405659489] 0 None
+(29, 11, 7) 45 3 4 [966389401, 11884948440, 69766406680] 1 -2604
+(29, 11, 7) 46 3 4 [966389404, 11884948440, 69766406680] 0 0
+(29, 11, 7) 47 3 4 [966389404, 11884948439, 69766406680] 0 None
++ python3 -B -S review.py
+SO7 quadratic calibration compact ML -10 native LM 20
+7 words 270 contact 10 -4 value -138240 mixed 2304 ratio -60
+8 words 270 contact 12 -4 value 0 mixed 2304 ratio 0
+(3, 3, 3) terms 54 21 denominator 144 numerator 8640
+41 words 270 contact 78 -4 value -35805832330554661105192842711883780106800752230400000 mixed 42625990869707929887134336561766404889048514560000 ratio -840
+42 words 270 contact 80 -4 value 0 mixed 42625990869707929887134336561766404889048514560000 ratio 0
+(33, 7, 3) terms 4618 2266 denominator 2664124429356745617945896035110400305565532160000 numerator 2237864520659666319074552669492736256675047014400000
+43 words 270 contact 82 -4 value 9104694909476435450198707417961934794784768000000000 mixed -5517996914834203303150731768461778663505920000000 ratio -1650
+44 words 270 contact 84 -4 value 0 mixed -5517996914834203303150731768461778663505920000000 ratio 0
+(31, 9, 5) terms 12148 7357 denominator 172437403588568853223460367764430583234560000000 numerator 284521715921138607818709606811310462337024000000000
+45 words 270 contact 86 -4 value -8468448302217284444830240468887017562077921280000000 mixed 3252092281957482505695176831369822412472320000000 ratio -2604
+46 words 270 contact 88 -4 value 0 mixed 3252092281957482505695176831369822412472320000000 ratio 0
+(29, 11, 7) terms 24020 16350 denominator 50813941905585664151487137990153475194880000000 numerator 132319504722145069450472507326359649407467520000000
++ set +x
+Exit status 0
