@@ -1,0 +1,605 @@
+SU(3), R-007 channel, 20 December 2026 Asia/Shanghai
+Registration 4deb92670b0c7efa3f2ea6f563a198ee81cc7a6e
+macOS arm64, Apple Accelerate, GMP, Python 3.13, NumPy 2.3.2, python-flint 0.9.0
+Apple clang version 17.0.0 (clang-1700.6.4.2)
+Assertions enabled. The path primtest3.nosync denotes the fresh scratch directory.
+
+python3 -B -u run.py --scratch primtest3.nosync
+run primtest3.nosync python3 -B -u census.py
+all lower diagrams 424 nonstable primary multiplicities [('BBBBB', 7, -1, 24, 1), ('GDD', 10, -1, 30, 1)]
+[7, 6, 2, 7, 21239, 3798, 17184, 257, 257, 257, 1, 1] [('EBBBB', 1, 1)]
+[7, 5, 0, 10, 2896, 1073, 1822, 1, 0, 0, 1, 0] [('GDD', 1, 0)]
+[7, 5, 1, 9, 28311, 10076, 18003, 232, 232, 232, 13, 13] [('FCCB', 13, 13)]
+[7, 4, 2, 9, 63983, 32144, 31230, 609, 609, 609, 8, 8] [('EBBBB', 8, 8)]
+[4, 3, 0, 9, 162, 91, 70, 1, 1, 1, 1, 1] [('DDD', 1, 1)]
+[4, 3, 2, 7, 1464, 783, 655, 26, 25, 25, 1, 0] [('BBBBB', 1, 0)]
+full compact sectors [[42725, 8251, 34206, 268, 268, 268, 1, 1], [100623, 34206, 65857, 560, 559, 559, 14, 13], [130080, 65857, 63579, 644, 643, 643, 8, 8], [2710, 991, 1699, 20, 20, 20, 0, 0], [3147, 1699, 1421, 27, 26, 26, 2, 1], [1888, 1421, 465, 2, 2, 2, 0, 0]]
+census 853 rows 0c32fbdaa6ce178e8bcba35838beaff49b0bc8497f635b7a074bc94672064ea3
+run primtest3.nosync python3 -B -u review.py
+172270 native blocks 201 with excess 441
+native compact and primary counts 30
+run primtest3.nosync python3 -B -u singletons.py
+adjoints {'derivative': 5406, 'substitute': 2526, 'append': 2880}
+tableaux {'GDD': [25025, '1/18'], 'FCCB': [35035, '1/96'], 'EBBBB': [5005, '1/216'], 'BBBBB': [42, '1/900']}
+homogeneous freedom, multiplets and ten flavour weights checked
+run primtest3.nosync python3 -B -u return_test.py
+(2, '+') {((2, '-'), (3, '+'), (3, '-')): 4, ((2, '+'), (3, '-'), (3, '-')): -1}
+(2, '-') {((3, '+'), (3, '-')): 19, ((3, '-'), (3, '+')): -1}
+(3, '+') {((3, '-'),): 60}
+(3, '-') {(): 240}
+24 orders, full return 1920
+run primtest3.nosync c++ -O3 -std=c++20 -I frontier_20261220 -c field.cpp prefix.cpp tail.cpp differential.cpp products.cpp rank.cpp slots.cpp
+run primtest3.nosync c++ -O3 -std=c++20 -I frontier_20261220 anchors.cpp field.o prefix.o tail.o differential.o products.o rank.o slots.o -framework Accelerate -o anchors
+run primtest3.nosync c++ -O3 -std=c++20 -I frontier_20261220 form.cpp field.o prefix.o tail.o differential.o products.o rank.o -framework Accelerate -o form
+run primtest3.nosync c++ -O3 -std=c++20 lines.cpp -o lines
+run rational python3 -B -u rbuild.py
+run rational c++ -O3 -std=c++20 include lib qpanel.cpp -framework Accelerate -lgmpxx -lgmp -o qpanel
+run primtest3.nosync python3 -B -u cartan.py tables FCCB EBBBB
+run primtest3.nosync anchors tables
+run primtest3.nosync python3 -B -u parent.py --solve
+common denominator 2687385600
+terms 848 pairing 1
+input 12224 0a154ac43af4927a819e9ce3435fdf80c44b780447d6742713418d6745cc0d50
+(1, 0) 5893 be8c04f47bfb6e8a84d8b9bdfe544add152a108a96e1973d97196e8dee16c5d2
+(2, 1) 19000 c5ca2adc9cbf78f92e108f9dfbb25678e1733f16f3380812123c8b5ebf54239c
+(2, 2) 29621 84b7304c74e1dbff15bde088df9fa7a8dde0035b3c6717c4859cffdd1611aea7
+(4, 1) 75673 45d8def13593bf398e0f8f8e4f5b1d2a5090b6a38bcde97bac89637ae91b5d86
+(4, 2) 88204 852602d8c43fd503a13e2cb27038e6eb75883fb885887b3d5c83751e81a798b6
+(4, -2) 75673 310a9ee4530d40aa64fbcb0808c37947973c2d1ee4a4c0f5a9c8c7837ba948a8
+(4, -1) 29621 7cd29c9ee6cea8f2f790e48266f9ee228f9c6a965d272d090cf437b0b94cc76e
+(2, -2) 19000 91070f74cc64fed0f6719fe44016c3e57fa33e64c9d20944374e357769c60821
+(2, -1) 5893 f83f9ab8fc6f99b7308ec672fc296630a64c7ea3a2add2a9397bd9bb1b4192fa
+(1, -3) 24999 bed1b381d010608f781eaeb8ab0633abcf79732f873bcd16785fe5d5dd3173f0
+terms 1358 pairing 1920
+nonzero boundaries, products, B05 coefficient 819 30 1920
+all 1896 coordinates agree
+run primtest3.nosync python3 -B -u seed.py
+common denominator 2687385600
+Counter({'1111222': 71588, '1111123': 16616}) 311 3754
+run 251 python3 -B -u seed.py 251
+run 251 python3 -B -u colour_norm.py 251
+trace coordinates 1 42
+0 2 1 1
+0 3 2 2
+0 4 5 5
+0 5 12 12
+1 2 1 1
+1 3 2 2
+1 4 5 5
+1 5 12 12
+Chevalley frames SU3 30 251 1 nodes 28 two steps 327 diagrams 424
+run 251 form
+independent dense reduction 251 passed
+run 239 python3 -B -u seed.py 239
+run 239 python3 -B -u colour_norm.py 239
+trace coordinates 1 40
+0 2 1 1
+0 3 2 2
+0 4 5 5
+0 5 12 12
+1 2 1 1
+1 3 2 2
+1 4 5 5
+1 5 12 12
+Chevalley frames SU3 30 239 1 nodes 28 two steps 327 diagrams 424
+run 239 form
+independent dense reduction 239 passed
+run rational python3 -B -u seed.py 0
+run rational python3 -B -u rcolour.py
+0 2 1 1
+0 3 2 2
+0 4 5 5
+0 5 12 12
+1 2 1 1
+1 3 2 2
+1 4 5 5
+1 5 12 12
+Chevalley frames SU3 30 0 1 nodes 28 two steps 327 diagrams 424
+run rational lines
+terms 49 relabelled 32280
+terms 433 relabelled 39792
+terms 433 relabelled 39792
+terms 615 relabelled 43044
+terms 1866 relabelled 43704
+terms 615 relabelled 43044
+terms 148 relabelled 40368
+terms 916 relabelled 43200
+terms 916 relabelled 43200
+terms 148 relabelled 40368
+left 2224 colours 862 numerator 22475862119269440000
+left 2233 colours 1382 numerator -2309126212415232000
+left 235 colours 6676 numerator 29590490651164128000
+left 334 colours 2102 numerator 6600231924652800000
+native Wick contractions 268924032 norm 2404682560/1
+run rational qpanel BBBBB7
+rational BBBBB7 0.014
+spaces 73 68 0.025 8044544
+incoming cells 30 0.036 8912896
+pivots 42 0.038 31096832
+Taylor paths 13 42
+input 71588 2787 151 0.398
+blocks 16 36 0.399
+literal 14443 paths, nonzero rows 36 0.438
+Taylor paths 10 42
+input 16616 983 160 0.538
+blocks 13 29 0.546
+literal 9587 paths, nonzero rows 25 0.594
+columns 1 0.595 34963456
+exact closure 28 rows 0.611 35274752
+anchors and cross 0.613 35405824
+emitted BBBBB7 862 0.620 35504128
+run rational python3 -B -u radial.py BBBBB7
+gram BBBBB7 68 42 0 1 862 0.05 29376512
+solved 42 1 0.051 30195712
+denominator digits 29
+all equations checked 42 0.051 30294016
+reduction 251 [131]
+reduction 239 [69]
+reduced BBBBB7 0.051 30523392
+gram[0,0] 918943467282315270553600000/20864637144374383953 digits 48
+uncompressed BBBBB7 1921 6f2fd86902ce8c400f2ac7396e41cb798e7b2ca9859fdd7b2d59b711335efa65
+done BBBBB7 0.051 30621696
+BBBBB7 both full matrices agree
+run rational qpanel GDD10
+rational GDD10 0.005
+spaces 1372 2896 2.630 44220416
+incoming cells 129 4.101 79101952
+pivots 1073 4.141 87080960
+Taylor paths 250 25025
+input 6139 635 97 22.961
+blocks 55 1001 23.239
+literal 1696902 paths, nonzero rows 995 49.344
+columns 1 49.356 146112512
+exact closure 3371 rows 50.183 146653184
+raw Wick 2404682560
+anchors and cross 50.568 146849792
+blocks 100 of 129 53.998 165281792
+emitted GDD10 403892 54.334 165298176
+run rational python3 -B -u radial.py GDD10
+gram GDD10 2896 1073 0 1 403892 0.264 47726592
+solved 1073 1 1.035 111886336
+denominator digits 313
+all equations checked 1073 1.096 143065088
+reduction 251 [161]
+reduction 239 [150]
+reduced GDD10 1.097 143294464
+gram[0,0] 912743874928152514352009267556546375141035434574902268306681065122347539980778583542640151194474690841201405431663902680883424392854219723625823166393191773313675688603982624863015 digits 565
+uncompressed GDD10 349576 9e384f552e6bf1af12fcf2a8d8dbd1b3cf4d755de2c9ff2b7d9077dc2f775079
+done GDD10 1.114 144244736
+GDD10 both full matrices agree
+run rational qpanel EBBBB7
+rational EBBBB7 0.006
+spaces 548 2059 8.765 167936000
+incoming cells 114 17.493 242778112
+pivots 467 17.507 245334016
+route C 3 1 17.508 245972992
+route CA 3 1 17.508 245972992
+route CAA 3 1 17.508 245989376
+route DA 5 1 17.508 245989376
+route CAAA 3 1 17.508 245989376
+route CBA 5 1 17.508 245989376
+route DAA 5 2 17.508 246005760
+route CBAA 5 2 17.509 246022144
+route DAAA 5 2 17.509 246054912
+route CBAAA 5 3 17.512 246202368
+route DAAAA 5 2 17.513 246317056
+route CBBAA 5 3 17.570 247595008
+route DBAAA 5 2 17.588 248102912
+route DBAAA 7 2 17.600 248315904
+route EAAAA 7 1 17.602 248315904
+route CBBBA 5 2 17.804 254033920
+route DBBAA 5 1 17.936 257343488
+route DBBAA 7 5 17.971 257933312
+route EBAAA 7 6 17.985 258277376
+route CBBBB 5 1 18.206 262717440
+route DBBBA 7 8 19.048 271581184
+route EBBAA 7 10 19.676 275595264
+route DBBBB 7 9 22.556 313278464
+route EBBBA 7 13 26.705 346636288
+route EBBBB 7 23 31.739 350126080
+columns 23 31.743 350126080
+exact closure 3743 rows 38.906 350912512
+anchors and cross 43.097 377454592
+blocks 100 of 114 45.551 378224640
+emitted EBBBB7 79271 45.569 378224640
+run rational python3 -B -u radial.py EBBBB7
+gram EBBBB7 2059 467 22 1 79271 0.093 32800768
+solved 489 1 0.167 45400064
+denominator digits 96
+all equations checked 489 0.172 45826048
+reduction 251 [172]
+reduction 239 [90]
+reduced EBBBB7 0.173 46055424
+gram[0,0] 65623562629627084933760239865790709432513061777586251474034152477500531643048755450/391342170291451617820746038818204824855508614077055261891178699970576947241535599673 digits 168
+uncompressed EBBBB7 50060 9272a26efa60837f2a3006e4064a7203803f5bfe5fd6fce03f1887c71c1bc174
+done EBBBB7 0.176 46317568
+EBBBB7 both full matrices agree
+run rational qpanel EBBBB9
+rational EBBBB9 0.006
+spaces 3743 3683 3.839 75120640
+incoming cells 174 6.220 161234944
+pivots 2174 6.357 184696832
+route C 3 1 6.358 184696832
+route CA 3 1 6.358 184696832
+route CAA 3 1 6.358 184696832
+route CBA 5 1 6.358 184696832
+route CBAA 5 2 6.359 184696832
+route CBBA 5 2 6.362 184696832
+route DBAA 7 1 6.363 184696832
+route CBBAA 7 1 6.364 184696832
+route CBBB 5 1 6.375 184696832
+route DBAAA 7 3 6.377 184696832
+route DBBA 7 2 6.379 184696832
+route CBBBA 7 2 6.401 184696832
+route DBBAA 7 5 6.435 184696832
+route CBBBB 7 3 6.606 184696832
+route DBBBA 7 5 7.438 184696832
+route EBBAA 9 2 7.757 184696832
+route DBBBB 9 2 7.820 184696832
+route EBBBA 9 8 7.983 185319424
+route EBBBB 9 18 8.731 187039744
+columns 18 8.736 187039744
+exact closure 1990 rows 15.615 204029952
+anchors and cross 18.147 212762624
+blocks 100 of 174 31.320 365969408
+emitted EBBBB9 1746783 34.585 367427584
+run rational python3 -B -u radial.py EBBBB9
+gram EBBBB9 3683 2174 10 8 1746783 0.985 106348544
+solved 2184 8 17.768 445726720
+denominator digits 942
+all equations checked 17472 19.264 636600320
+reduction 251 [210, 246, 234, 45, 37, 109, 114, 2]
+reduction 239 [8, 44, 164, 86, 29, 90, 17, 30]
+reduced EBBBB9 19.272 636600320
+gram[0,0] 202552868729630474946598100724884424998243377391224496061622359952843251194879523795619998813908591182878013767149639545990875541841287713316169900503715742706273918411157805246439 digits 1768
+uncompressed EBBBB9 16685944 0bea8be617fe1707cab2b827e17eef98cfa1df6dd453f4e4a8b1f1093fa3f1d7
+done EBBBB9 19.999 695582720
+EBBBB9 both full matrices agree
+run rational qpanel FCCB9
+rational FCCB9 0.007
+spaces 5365 10368 65.748 422821888
+incoming cells 205 113.475 982597632
+pivots 4048 114.179 1156038656
+route C 3 1 114.189 1156038656
+route CA 3 1 114.189 1156038656
+route CAA 3 1 114.189 1156038656
+route DA 5 1 114.189 1156038656
+route CBA 5 1 114.189 1156038656
+route DAA 5 1 114.189 1156038656
+route CBAA 5 2 114.190 1156038656
+route CBB 5 1 114.190 1156038656
+route DAAA 5 1 114.190 1156038656
+route CBBA 5 2 114.192 1156038656
+route CCAA 5 1 114.194 1156038656
+route DBAA 6 1 114.195 1156038656
+route DBAA 7 1 114.196 1156038656
+route DCA 7 1 114.196 1156038656
+route EAAA 7 1 114.197 1156038656
+route EBA 7 1 114.197 1156038656
+route CBBB 5 1 114.208 1156038656
+route CCBA 5 1 114.238 1156038656
+route CCBA 7 1 114.241 1156038656
+route DBBA 6 1 114.249 1156038656
+route DBBA 7 3 114.251 1156038656
+route DCAA 7 3 114.253 1156038656
+route DCB 7 1 114.254 1156038656
+route EBAA 7 3 114.255 1156038656
+route CCBB 5 1 114.330 1156038656
+route CCBB 7 2 114.338 1156038656
+route CCCA 7 2 114.343 1156038656
+route DBBB 6 1 114.386 1156038656
+route DBBB 7 5 114.395 1156038656
+route DCBA 7 10 114.438 1156038656
+route EBBA 7 3 114.449 1156038656
+route CCCB 7 3 114.598 1156038656
+route DCBB 6 1 115.509 1161609216
+route DCBB 7 12 116.268 1167589376
+route DCCA 7 7 116.894 1171210240
+route EBBB 7 2 117.000 1172258816
+route EBBB 9 1 117.251 1173536768
+route ECBA 9 3 117.655 1174814720
+route FBBA 9 4 117.746 1174929408
+route DCCB 7 11 122.368 1216724992
+route ECBB 7 1 125.587 1253392384
+route ECBB 9 11 125.791 1254719488
+route ECCA 9 3 125.904 1255211008
+route FBBB 9 12 125.999 1255473152
+route FCBA 9 11 126.137 1258078208
+route ECCB 9 23 129.848 1280966656
+route FCBB 9 38 132.436 1287241728
+route FCCA 9 7 133.637 1288306688
+route FCCB 9 81 161.583 1309310976
+columns 81 161.661 1309310976
+exact closure 11043 rows 217.390 1309310976
+anchors and cross 286.413 1309310976
+blocks 100 of 205 543.221 1309310976
+blocks 200 of 205 544.626 1309310976
+emitted FCCB9 5446384 545.773 1309310976
+run rational python3 -B -u radial.py FCCB9
+gram FCCB9 10368 4048 68 13 5446384 3.036 302415872
+solved 4116 13 128.795 1274216448
+denominator digits 1280
+all equations checked 53508 152.847 1659994112
+reduction 251 [75, 32, 123, 70, 130, 130, 33, 100, 73, 37, 11, 236, 7]
+reduction 239 [39, 71, 7, 194, 18, 158, 98, 102, 15, 42, 224, 149, 233]
+reduced FCCB9 153.031 1663614976
+gram[0,0] 321200874806374137330328750656290786322076315558985209971515447956680033356704487937991987295466052339980615669564869851676314448909032889009952956799675899262545722118135334507988 digits 2455
+uncompressed FCCB9 68767031 6aa661d23b88d5308282da3f2b7e4d4a1074d00ae9fd891de656903592edf584
+done FCCB9 156.282 1936637952
+FCCB9 both full matrices agree
+run primtest3.nosync python3 -B -u check.py primtest3.nosync
+PASS: 5080 trace terms, Q0 and all 14 equations literal zero, 34104 Cartan coefficients match, first 432/5.
+Counter({'111111223': 2724, '111112222': 1794, '111111133': 562}) 705 1026660
+15
+physical Wick sum 1026660 480 5171748864
+Taylor paths 380 5005
+input 1794 1187 16 9.087
+blocks 64 1324 9.196
+literal 432 paths, nonzero rows 296 9.247
+Taylor paths 275 5005
+input 2724 1310 40 15.439
+blocks 64 1870 17.072
+literal 2104 paths, nonzero rows 1168 17.384
+Taylor paths 210 5005
+input 562 430 15 19.351
+blocks 22 225 45.235
+literal 435 paths, nonzero rows 148 46.047
+dotted Wick 5171748864
+route C 3 1 52.813 857849856
+route CA 3 1 52.813 857849856
+route CAA 3 1 52.813 857849856
+route CBA 5 1 52.813 857849856
+route CBAA 5 2 52.813 857866240
+route CBBA 5 2 52.817 857948160
+route DBAA 7 1 52.818 857948160
+route CBBAA 7 1 52.819 857980928
+route CBBB 5 1 52.831 858357760
+route DBAAA 7 3 52.834 858390528
+route DBBA 7 2 52.835 858423296
+route CBBBA 7 2 52.859 858685440
+route DBBAA 7 5 52.896 859078656
+route CBBBB 7 3 53.082 860274688
+route DBBBA 7 5 53.961 864157696
+route EBBAA 9 2 54.048 864354304
+route DBBBB 9 2 54.094 864550912
+route EBBBA 9 8 54.268 865173504
+route EBBBB 9 18 55.059 865501184
+partner ['244944/5', '1100736/25', '206388/25', '-2612736/25', '-1439424/25', '-825552/25', '5419008/25', '24966144/125'] harmonic norm 10139597785867543778504234974139067423929737409790447904553884029899351725028799
+matched partner 785c0a74073fb470cffe505ed2942bc11f04ef9493d436ec3a88cd3d0864ae44
+wall 1040.675093 child cpu 1037.779853 max child rss bytes 1936637952
+verified 096e595748711bf2a7dc2ce8c8cd6c56216db1dfd38c2b7916fbbd448d601385
+Exit status 0
+
+Dense modular run 251
+test B 2 16 16
+test BA 2 48 48
+test BAA 2 -118 -118
+test BAAA 2 -13 -13
+test BAAAA 2 -61 -61
+test BAAAAA 2 124 124
+test C 3 40 40
+test CA 3 -91 -91
+test CAA 3 94 94
+test CAAA 3 -65 -65
+test CAAAA 3 -63 -63
+test CAAAAA 3 -10 -10
+test F 6 -104 -104
+test F 6 -88 -88
+test F 6 23 23
+verified 15 normalizations
+start EBBBB 7 548 2059 3743
+closed 2059 490 5.338
+Wick 489 of 489 5.348
+form EBBBB 251 7 2059 467 22 1 1
+172
+done 5.352 61341696
+start EBBBB 9 3743 3683 1990
+closed 3683 2192 6.128
+Wick 2184 of 2184 6.230
+form EBBBB 251 9 3683 2174 10 8 8
+210 246 234 45 37 109 114 2
+246 183 115 63 30 91 217 91
+234 115 62 39 232 234 138 172
+45 63 39 87 19 152 88 119
+37 30 232 19 212 45 75 67
+109 91 234 152 45 175 187 117
+114 217 138 88 75 187 175 141
+2 91 172 119 67 117 141 151
+done 6.305 93683712
+start FCCB 9 5365 10368 11043
+closed 10368 4129 25.134
+Wick 4116 of 4116 25.801
+form FCCB 251 9 10368 4048 68 13 13
+75 32 123 70 130 130 33 100 73 37 11 236 7
+32 232 137 216 232 237 186 67 96 198 124 245 87
+123 137 172 181 178 55 125 22 79 79 199 83 69
+70 216 181 242 232 11 99 210 108 124 231 7 121
+130 232 178 232 246 239 9 37 81 129 95 139 158
+130 237 55 11 239 139 207 150 176 36 148 70 100
+33 186 125 99 9 207 0 88 15 223 164 5 204
+100 67 22 210 37 150 88 103 135 54 149 82 167
+73 96 79 108 81 176 15 135 221 10 75 216 19
+37 198 79 124 129 36 223 54 10 21 207 131 53
+11 124 199 231 95 148 164 149 75 207 217 103 77
+236 245 83 7 139 70 5 82 216 131 103 116 233
+7 87 69 121 158 100 204 167 19 53 77 233 87
+done 26.155 271548416
+start BBBBB 7 73 68 28
+Taylor paths 13 42
+input 71588 2787 151 26.184
+blocks 16 36 26.184
+literal 14443 paths, nonzero rows 36 26.193
+Taylor paths 10 42
+input 16616 983 160 26.207
+blocks 13 29 26.210
+literal 9587 paths, nonzero rows 24 26.217
+closure 0
+closed 68 43 26.217
+Wick 42 of 42 26.217
+form BBBBB 251 7 68 42 0 1 1
+131
+done 26.217 271548416
+start GDD 10 1372 2896 3371
+Taylor paths 250 25025
+input 6139 635 97 26.461
+blocks 55 1001 26.503
+literal 1696902 paths, nonzero rows 991 28.911
+closure 0
+closed 2896 1074 29.022
+raw norm 152
+Wick 1073 of 1073 29.046
+form GDD 251 10 2896 1073 0 1 1
+161
+done 29.062 271548416
+
+Dense modular run 239
+test B 2 16 16
+test BA 2 48 48
+test BAA 2 -94 -94
+test BAAA 2 24 24
+test BAAAA 2 98 98
+test BAAAAA 2 84 84
+test C 3 40 40
+test CA 3 -79 -79
+test CAA 3 -73 -73
+test CAAA 3 -119 -119
+test CAAAA 3 14 14
+test CAAAAA 3 82 82
+test F 6 -47 -47
+test F 6 8 8
+test F 6 108 108
+verified 15 normalizations
+start EBBBB 7 548 2059 3743
+closed 2059 490 5.324
+Wick 489 of 489 5.335
+form EBBBB 239 7 2059 467 22 1 1
+90
+done 5.339 61128704
+start EBBBB 9 3743 3683 1990
+closed 3683 2192 6.105
+Wick 2184 of 2184 6.203
+form EBBBB 239 9 3683 2174 10 8 8
+8 44 164 86 29 90 17 30
+44 41 96 64 133 84 22 75
+164 96 86 37 180 52 236 221
+86 64 37 171 12 136 148 112
+29 133 180 12 218 140 161 98
+90 84 52 136 140 24 100 62
+17 22 236 148 161 100 75 192
+30 75 221 112 98 62 192 169
+done 6.276 93945856
+start FCCB 9 5365 10368 11043
+closed 10368 4129 25.106
+Wick 4116 of 4116 25.745
+form FCCB 239 9 10368 4048 68 13 13
+39 71 7 194 18 158 98 102 15 42 224 149 233
+71 133 197 106 56 99 82 213 46 144 199 192 51
+7 197 107 135 132 169 192 230 142 84 57 161 133
+194 106 135 221 84 75 104 147 88 55 70 208 197
+18 56 132 84 87 140 77 219 27 195 216 211 93
+158 99 169 75 140 156 108 89 194 131 54 61 81
+98 82 192 104 77 108 185 194 34 2 64 44 139
+102 213 230 147 219 89 194 59 193 138 30 82 36
+15 46 142 88 27 194 34 193 202 104 132 229 208
+42 144 84 55 195 131 2 138 104 190 90 210 51
+224 199 57 70 216 54 64 30 132 90 12 92 143
+149 192 161 208 211 61 44 82 229 210 92 63 20
+233 51 133 197 93 81 139 36 208 51 143 20 160
+done 26.097 270598144
+start BBBBB 7 73 68 28
+Taylor paths 13 42
+input 71588 2787 151 26.125
+blocks 16 36 26.126
+literal 14443 paths, nonzero rows 36 26.134
+Taylor paths 10 42
+input 16616 983 160 26.149
+blocks 13 29 26.152
+literal 9587 paths, nonzero rows 24 26.158
+closure 0
+closed 68 43 26.158
+Wick 42 of 42 26.158
+form BBBBB 239 7 68 42 0 1 1
+69
+done 26.158 270598144
+start GDD 10 1372 2896 3371
+Taylor paths 250 25025
+input 6139 635 97 26.406
+blocks 55 1001 26.447
+literal 1696902 paths, nonzero rows 997 28.837
+closure 0
+closed 2896 1074 28.945
+raw norm 73
+Wick 1073 of 1073 28.969
+form GDD 239 10 2896 1073 0 1 1
+150
+done 28.985 270598144
+
+python3 -B checks/sector.py
+singleton letters through level 30 410
+compact generators 14760
+dotted translation 7380
+flavour translation 3690
+gauge or zero 9020
+radial adjoint 2620
+Exit status 0
+
+python3 -B -u checks/review.py primtest3.nosync su3-primary-columns.zip
+BBBBB7
+862 terms, 42 zeros, 1 exact physical entries
+EBBBB7
+79271 terms, 489 zeros, 1 exact physical entries
+EBBBB9
+1746783 terms, 17472 zeros, 64 exact physical entries
+FCCB9
+5446384 terms, 53508 zeros, 169 exact physical entries
+GDD10
+403892 terms, 1073 zeros, 1 exact physical entries
+all 72584 orthogonalities and 236 form entries passed
+columns archive 00fef11a1e465f7e12593a6d8ad944e6a82761414ddc28d9dc1ebd7ab390faf9
+Exit status 0
+The zip is an optional local export. Its file timestamps are not a reproducibility target. The exact decompressed member checksums are in radial.json.
+
+Earlier attempts
+The first cubic extension lacked the defining cubic factor on later multiplications. The first tableau factor was inverted. Using the Hermitian colour matrix as bilinear trace lowering also failed. The final calculation distinguishes both forms, applies 1/6 on every cubic and checks the axial-distance recursion.
+The first integrated build used a helper name conflicting with std::integral under C++20. Renamed it decimal_text. The next complete solve passed. The recorded clean replay also authenticates frames and maps and reruns the independent dotted test.
+The separate unprojected check initially used historical S as the right radial adjoint. It failed on the two-flavour letter. The coefficient comparison gives the uniform negative in CHANNEL.md. The primary kernels and the already computed right-adjoint return are unchanged.
+
+SHA256 of packet files except this receipt
+a65e9549d346e8a3b9e898b2587f17045ea424a844885943af1b299a870e9cfb  CHANNEL.md
+11e4584007258f276d917b66354bfb3775a21e5208b98d2fcc97a5492ca40602  RADIAL.md
+78e64047372e2666f1fdc6f673168b74ff8553b686e0d7ca9a06c8c5e60ce5ca  README.md
+a0ef11f2d0a0d045f079750519d215a8a82cea3867369494998292f0c7e05633  REGISTRATION.md
+aa12e09ccf5bb7facf24c697b02ffdde039499ecb847affd4c0232b30c892444  WARD.md
+b14e1dbe75c420893ef41d68bd5a26b8a076025e62bf26cbce0fcc07746109c6  anchors.cpp
+18fa6e01f07ade7d770c43eb752af957c0c3aca094ab6e65220704f975ddb67c  batch.hpp
+0c32fbdaa6ce178e8bcba35838beaff49b0bc8497f635b7a074bc94672064ea3  census.json
+7bd9b7e5a72c298dd4192cdfa2754a44356536a1fe36f94811a6091fa0be24c5  census.py
+9ce6ea15ac5dbcca6dc888d3d5c2354ed5c3434bbec559fa2a0c5681f59e9582  checks/review.cpp
+773e7793c076e7c3ae066fb31633500b945037ba8aa95e283843bdbfce7d72d0  checks/review.py
+4a4970a39bf90e41c05ae8d830e6d0da2fafe3df985e8391c4ad12c68deb88ea  checks/sector.py
+9aa63c8cc88c58b8613934f5852ceb77dda2ad4dde3d61623326770e9cfe92e5  colour_norm.py
+caaba5f1277500d4017610a0439a006e927f5c8862c6a0ec10dd390e45b20243  comparison/candidate.py
+32fae1d1af50062ebb22cf3d1a4cbe859ab33b490cd70345e1431118edd49e0b  comparison/check.py
+4ed3ac66ea45a26147345b4d936adede3d9a2860d351e5a90c9d64e35afb04ca  comparison/fierz.py
+e59b6e882e924a3f58b9e1721b6e18114f6dd130990bb3a7cae2cb77f3f17683  comparison/partner.cpp
+785c0a74073fb470cffe505ed2942bc11f04ef9493d436ec3a88cd3d0864ae44  comparison/result.json
+fb9daa2476b7673dcd1e530bd90ea3db249138507da8e7709b77afae33205c1a  controls.hpp
+7f26b7592f3a84bdf9ee15719b432f56ee1db32c9b26c4142159422567cfd264  form.cpp
+ec8507805ed62ff27c72557e5d44823a722214eebad90e33b66abaf860532fce  form.hpp
+9a18907cd810352be40ae856ddd9ec79776337997a9f9e96128887d374bf8f31  ingest.hpp
+5d93739db228576538b361dbbea0224a9c5f03c8636fec9d3a76159cd622c873  lines.cpp
+27f779d1d086be0abe61493b4b1b0975c0afc0eb8bf52bee639bed3402d05f7a  ordered.py
+08df7725dd51183849e1efc80700a11fc5c7637603a27c5b7ddce4404e2b38c9  parent.py
+c103d19d3604d93fbba1e48b173af0ccb9896253d32f642acc96ac5561de299c  qpanel.cpp
+096e595748711bf2a7dc2ce8c8cd6c56216db1dfd38c2b7916fbbd448d601385  radial.json
+5169bff8ac6a6491ed3cc2b1e9d52627172461c15c07a75e20391ad8b35d936b  radial.py
+efe01d48d8824f3bfb676294930441e99c55ee0f12cb7c39d4b26e780ee9a461  rational.hpp
+8347ac13bd13f38c6f8867c50c65556af6130016c97ba6090905dedbb8f0b96b  rbuild.py
+7e97dac4b2f7b6d35e26035bc8088c5083f0de8421706e8e106eefc6a4f1464a  rcolour.py
+7411bdf817091d6ae73948c83550354d05daf81a9e60fa1f1e11f3cf81390d01  recipes.hpp
+c662eddd8fc5edb342660a12e5238620c6e97471bd523a670a3a40026deddd0a  return.json
+8864580840d9c30531cc8b2a5433d3356f413c3f8d0c8efea1e46d5ed6f00500  return_test.py
+68721753ec73f186658e1f8d085c01c03cbf7b0737061d10299cb876899d7160  review.py
+a508d25e9af719c0b24cdee0022abe287b6961156b42e7f2dd1fe4f8e1d22924  run.py
+9299465530d013f8231a5e461be910186514a647dffd1ba56dc3331c354045b5  seed.py
+8ccca9f3d923276f8d0ea6a8fc0e1a2f2d46281c9ce9310e9fa35103128acf09  singletons.py
