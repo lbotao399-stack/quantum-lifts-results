@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — A positive second differential at G2 raises the score to 79
+
+Scientific commit `d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2` completes [F-E05](unified/MILESTONES.md#f-e05). At level 36 the [length-thirteen singlet](../algorithms/g2_d2_20261219/README.md) is nonzero on the second page and has nonzero second differential. The [kernel calculation](../algorithms/g2_d2_20261219/KERNEL.md) derives the relative coefficient `-672/5`. The [characteristic-zero proof](../algorithms/g2_d2_20261219/RANKS.md) eliminates all homogeneous choices and proves saturation of the classical target image. The weighted direct and iterated terms give `18 + 130 = 148` modulo 251 on the first rational dual. Both terms are essential. The separate length-eleven classical multiplicity is zero.
+
+Both [cold replays](../algorithms/g2_d2_20261219/receipt.txt) passed, including independent adjoint and tableau calculations and the transpose test of four duals on every correction column. The 64 components belong to one Taylor multiplet. No new energy, instanton or chaos claim is made. The unchanged rubric gives **79/100**, with **48/67 gates met**. The fourth-page and full-frontier requirements remain open.
+
 ## 2026-12-20 — Three first incoming orders raise the unified score to 77
 
 Scientific commit `b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106` completes [L-D05](unified/MILESTONES.md#l-d05). The [SO(19) calculation](../algorithms/orthogonal_descent_20261219/LOWER.md) gives order seven with coefficient `73741860864000/17`. The [SO(25) and SO(26) calculations](../algorithms/orthogonal_descent_20261219/NINTH.md) give order nine with coefficients `-2628159921192960000/31` and `-15768959527157760000`. The Taylor cutoffs are 7, 10 and 11. The [independent matrix review](../algorithms/orthogonal_descent_20261219/review_hits.py) reconstructed all three duals and rejected four altered copies. All six documented commands exited successfully. The [uniform existence proof](../algorithms/orthogonal_descent_20261219/FIRST_INVISIBLE.md) and [held-out registration](../algorithms/orthogonal_descent_20261219/PREDICTIONS.md) leave L-D09 partial.

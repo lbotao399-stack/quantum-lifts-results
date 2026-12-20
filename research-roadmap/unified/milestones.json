@@ -1788,7 +1788,7 @@
     {
       "title": "First positive undeformed-N4 d2 certificate in the stated complex",
       "scope": "One new nonzero d2 in the same relative holomorphic complex and conventions used by the repository.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "unitary_full_jet_quantum_through16",
         "unitary_full_jet_level17",
@@ -1803,7 +1803,10 @@
         "su3_complete_second_columns_20261213",
         "su3_complete_twelve_slot_second_ward_20261213",
         "su3_complete_mixed_target_bases_20261213",
-        "n4_reverse_ward_and_exact_chain_20261219"
+        "n4_reverse_ward_and_exact_chain_20261219",
+        "n4_positive_second_registration_20261219",
+        "g2_positive_second_20261220",
+        "g2_positive_second_review_20261220"
       ],
       "receipts": [
         {
@@ -1813,10 +1816,34 @@
           "sha256": "b73b6a6a9340fb6ba81d097ba9d4fc0e12ea614a751b3c1e99b1a0667c10b34b",
           "exit_code": 0,
           "independent_review": "Ordered fan and nested-bracket replay, literal matrix evaluations and the boundary calculation in WARD.md. The native colour operations are shared."
+        },
+        {
+          "command": "cd algorithms/g2_d2_20261219 && VECLIB_MAXIMUM_THREADS=2 OPENBLAS_NUM_THREADS=1 python3 -B -u verify.py",
+          "commit": "d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2",
+          "path": "algorithms/g2_d2_20261219/receipt.txt",
+          "sha256": "3dee60ec55f8f3782bb6cede473d334acafe0177a074e8eaafd33351d3c42090",
+          "exit_code": 0,
+          "independent_review": "The full replay checks 29 saved minor profiles, all homogeneous corrections, the classical endomorphism on two adjacent lengths and a saturation argument over the rationals localized at 251. Native supercharge order under the recorded comparison hypotheses.",
+          "other_sha256": {
+            "witness.npz": "5f1072514e76ab428732b900560a5ccb7d2aa74ce2f2a56f549cf3d25d1119c8",
+            "minors.npz": "684f2cc3e9564475961d06df3e4d381fe2e187bf87313f595d7c9092ca3e2339"
+          }
+        },
+        {
+          "command": "cd algorithms/g2_d2_20261219 && VECLIB_MAXIMUM_THREADS=2 OPENBLAS_NUM_THREADS=1 python3 -B -u checks/run.py",
+          "commit": "d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2",
+          "path": "algorithms/g2_d2_20261219/receipt.txt",
+          "sha256": "3dee60ec55f8f3782bb6cede473d334acafe0177a074e8eaafd33351d3c42090",
+          "exit_code": 0,
+          "independent_review": "Direct adjoint tensors and tableau permutations match the full arrays. Exact rational local tests cover 1932 inputs. A separate split and transpose checks all four duals on 347938 columns each. The two evaluations share the declared cochain frames.",
+          "other_sha256": {
+            "witness.npz": "5f1072514e76ab428732b900560a5ccb7d2aa74ce2f2a56f549cf3d25d1119c8",
+            "minors.npz": "684f2cc3e9564475961d06df3e4d381fe2e187bf87313f595d7c9092ca3e2339"
+          }
         }
       ],
-      "assessment": "Every three-colour second differential through physical level 28 vanishes. The selected complete level-29 chain is now zero at all source lengths. The complete twelve-slot reverse-Ward identity and source exclusions leave five routed source orbits into three target diagrams. Complete native mixed target blocks at lengths five and six have Cartan kernel zero and exact cohomology dimensions two and nineteen, with full explicit bases and independent verification. Target lengths seven through ten remain open in this pinned assessment. No positive second differential is certified. A separate SU(N) control now requires the direct Q2 term for consistency, but the exact corrected differential vanishes. The general reverse Ward identity supplies a Taylor selection rule at arbitrary degree.",
-      "next_action": "Search nonterminal sources with at least three excess Taylor slots and an eligible Cartan-invisible target beyond the three-colour window of PR 22. Keep all finite identities and homogeneous corrections and require a rational nonzero second-page pairing.",
+      "assessment": "The G2 singlet at level 36, length 13, has multiplicity one, d1 zero and d2 of rank one on multiplicities. Both endpoints are nonzero on page two. Unit-minor inverses specify a rational chain and dual. The direct coefficient is -672/5 relative to the iterated kernel after extracting their common factor. The two terms give 18 + 130 = 148 modulo 251 on the first dual. Each alone fails closure in 41313 rows. All 149079 first-correction directions and 347938 second-correction columns are controlled. Saturation gives rational rank 167213. The claim concerns the native supercharge filtration under the pinned comparison hypotheses.",
+      "next_action": "Use the length-thirteen lift as a positive control when computing the fourth-page lower quotient. A physical energy coefficient requires a separate comparison.",
       "id": "F-E05",
       "track": "E",
       "points": 2,
@@ -2169,7 +2196,9 @@
         "su3_second_reverse_ward_and_narrow_survival",
         "su3_complete_second_columns_20261213",
         "su3_complete_twelve_slot_second_ward_20261213",
-        "su3_complete_mixed_target_bases_20261213"
+        "su3_complete_mixed_target_bases_20261213",
+        "g2_positive_second_20261220",
+        "g2_positive_second_review_20261220"
       ],
       "next_action": "Compute the residual ranks on the determinant-partner multiplicity spaces and the possible second-order maps with their complete homogeneous corrections.",
       "id": "L-D10",
@@ -2186,7 +2215,7 @@
         "L-D06"
       ],
       "receipts": [],
-      "assessment": "Including the unit, the exact final dimensions total 4171675 on 6014 of 7364 three-colour charges and 3912045 on 4403 of 5543 four-colour charges. The 75 latest three-colour charges are permanent. The other full-window blocks and the named targets remain open. The separately pinned second reverse Ward calculation also settles the two narrow degree-twelve incoming channels, retaining all 64 components; its earlier seven-dimensional improvement is not added twice to later census totals."
+      "assessment": "Including the unit, the exact final dimensions total 4171675 on 6014 of 7364 three-colour charges and 3912045 on 4403 of 5543 four-colour charges. The 75 latest three-colour charges are permanent. The other full-window blocks and additional named targets remain open. The separately pinned second reverse Ward calculation also settles the two narrow degree-twelve incoming channels, retaining all 64 components; its earlier seven-dimensional improvement is not added twice to later census totals. At G2 level 36 the specified length-eleven singlet has zero classical multiplicity and the length-thirteen singlet is lifted by d2. The complete eleven-group census and remaining named channels are unresolved."
     },
     {
       "title": "Known protected sectors are rigorously removed from the instanton search",

@@ -1883,5 +1883,29 @@
     "path": "algorithms/orthogonal_descent_20261219/PREDICTIONS.md",
     "finding": "Predicted orders 15, 17 and 21 at (35,18), (40,21) and (47,24).",
     "review": "Registration only. Further validation is required."
+  },
+  "n4_positive_second_registration_20261219": {
+    "title": "Prospective second differential search",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ee068e2bd04597ee2036ec837dd522723e528009/algorithms/n4_d2_20261219/REGISTRATION.md",
+    "commit": "ee068e2bd04597ee2036ec837dd522723e528009",
+    "path": "algorithms/n4_d2_20261219/REGISTRATION.md",
+    "finding": "Includes every length for mixed targets of input Taylor degree at most 22 in G2, with the direct and corrected terms tested separately.",
+    "review": "Fixed before the discovery at degree 18. The earlier exclusion at length fifteen is distinct."
+  },
+  "g2_positive_second_20261220": {
+    "title": "G2 at level 36 with an essential Q2 and nonzero d2",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2/algorithms/g2_d2_20261219/README.md",
+    "commit": "d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2",
+    "path": "algorithms/g2_d2_20261219/README.md",
+    "finding": "The length-thirteen singlet has classical multiplicity one. It survives the first page and has a nonzero corrected second obstruction. The rank on the Taylor copy is 64 in 54 weights at levels 36 through 42. The length-eleven source has zero multiplicity.",
+    "review": "The full replay checks 29 saved minor profiles, all homogeneous corrections, the classical endomorphism on two adjacent lengths and a saturation argument over the rationals localized at 251. Native supercharge order under the recorded comparison hypotheses."
+  },
+  "g2_positive_second_review_20261220": {
+    "title": "Independent G2 component and dual checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2/algorithms/g2_d2_20261219/receipt.txt",
+    "commit": "d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2",
+    "path": "algorithms/g2_d2_20261219/receipt.txt",
+    "finding": "The independent weighted direct and iterated pairings on the first dual are 18 and 130 modulo 251. Their sum is 148. Each separate term fails closure in 41313 coordinates.",
+    "review": "Direct adjoint tensors and tableau permutations match the full arrays. Exact rational local tests cover 1932 inputs. A separate split and transpose checks all four duals on 347938 columns each. The two evaluations share the declared cochain frames."
   }
 }
