@@ -1,0 +1,568 @@
+Cold G2 extension. 20 December 2026.
+Registration dc97f9d. Public reference freeze 07707f23004d7b24d67182b796a271c43e7a828c.
+Working directory algorithms/frontier_20261220
+/usr/bin/time -l python3 -B -S -u run.py G2 --scratch <empty-parent> --record
+Omit --record for comparison against all checked-in files. The package
+creates and removes a fresh directory. Each prime gets a separate empty
+subdirectory. Single commands are sequential, compilation included.
+Apple M4 Pro, OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=3.
+Exit status 0. Seconds, bytes. Program and /usr/bin/time output follows.
+
+Darwin arm64 3.13.2
+Apple clang version 17.0.0 (clang-1700.6.4.2)
+576e94f305ae134cabecbdbd7f716cf712d097f8af9c3a3510a0d6764c69cd24 frontier_20261220/field.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b frontier_20261220/slots.cpp
+c9c1704b2976e4e96de26969fcb3d131404b6133de3d10f936baa191aab4c516 frontier_20261220/prefix.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe frontier_20261220/tail.cpp
+61bfd5b167d62d070f61cd3d167b651135440f152ec6aa21a4eb7484e83378c1 frontier_20261220/differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 frontier_20261220/products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 frontier_20261220/rank.cpp
+78425913f8db97676035fe2b18c76921d7f1dfc11bb7d73c4f8d213582286bf8 frontier_20261220/generated.cpp
+3fc49eab81b07b6cf3f14a1bbe61c5bf2b794244d4cce02eb1b23143b7869cf1 frontier_20261220/census.cpp
+af9c5580fd67863b283159f215448cf714c046023f747c2396eda17bf9a51ec4 frontier_20261220/arithmetic.cpp
+b15ae58459a163aa3173738fadd64bef11b8ad20b32b0b9c7e1f4f2e685f2964 frontier_20261220/field.hpp
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 frontier_20261220/paths.hpp
+00c9cbdfe69d4d14c1586415ceab31497dd916b9958734d534d07a6cd39c94e4 frontier_20261220/tail.hpp
+5d86852c92ed474fa1f2c0bb7cead1a1cf4d6d3f425ec401dd91a6afc60a264c frontier_20261220/rank.hpp
+9a4dedcc1686015c31fd4e61b2af7694586c30de2e3477f8bd045e682e912647 frontier_20261220/census.hpp
+db36e4052a575a37de765ce54419318e5d82223ec4ccf4673f1571f067a915aa frontier_20261220/tables.py
+9fd467d1a943fe6db2ab38d6df485ec3ececf9127540a71f06de01fb92d5b448 frontier_20261220/run.py
+6247fe1c89d1753910dce0c1657f2a21aa7b94c51390e3f94c5b1f6103f45883 frontier_20261220/audit.py
+3a857bf2e37333ce479931392106fd4c3f1b204f87c0e8ac10d8482fe9982cb8 frontier_20261220/results.py
+a89fc8fcf366ecb05c8db837006d172e91ebd01a3678b42fec343fecf27e47a3 frontier_20261220/manifest.py
+f148afc6e45b194a1bdfcb25089f53ac3c1268a8b4a11f7c059ba4517cef71a4 frontier_20261220/native_counts.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+7a8a97169ff04c535616ca6121fb8815c56eede3306df1bfa0d1510b11c8c9a5 su_windows_20261220/review.py
+18dca0d04bc710e27f810cb0c101fa4cefd3bfb2a27b9330157d396527fea3bb frontier_20261220/g2_control.py
+9d3d5f45f041f507d0cec259ccad49774ffd801e37567b936a492ef220b8e5af frontier_20261220/reference.py
+56c544a5e60cefc47469e00c579079f1bfcd05b36e3776a05eb184442d407a49 frontier_20261220/data/g2-23.json.gz
+19207adb46caae89e59c86eebaf7c69b4f47c99552ab95b195de1f265f59533b g2_d2_20261219/characters.py
+3a4014bba134e0c146ef4e707fbc1f85b26bc09b3b9255396de060cfc0b453ec g2_d2_20261219/colour.py
+a5391aaf1c4fc4e0d8f7776755b6bf9a26d65f809a2ff7de60b70c96bdbc8933 g2_d2_20261219/young.py
+2.3.2 0.9.0 3.6.0
+child python3 import numpy,flint;print(numpy.__version__,flint.__version__,flint.__FLINT_VERSION__) 0.088 CPU seconds, cumulative child peak 36323328
+child c++ field.o 0.598 CPU seconds, cumulative child peak 131530752
+child c++ slots.o 0.76 CPU seconds, cumulative child peak 182321152
+child c++ prefix.o 0.541 CPU seconds, cumulative child peak 182321152
+child c++ tail.o 0.804 CPU seconds, cumulative child peak 187580416
+child c++ differential.o 0.671 CPU seconds, cumulative child peak 187580416
+child c++ products.o 0.561 CPU seconds, cumulative child peak 187580416
+child c++ rank.o 0.824 CPU seconds, cumulative child peak 187580416
+child c++ generated.o 0.647 CPU seconds, cumulative child peak 187580416
+child c++ census.o 0.429 CPU seconds, cumulative child peak 187580416
+child c++ arithmetic.o 0.31 CPU seconds, cumulative child peak 187580416
+child c++ census 0.136 CPU seconds, cumulative child peak 187580416
+child c++ arithmetic 0.095 CPU seconds, cumulative child peak 187580416
+251 field tests passed (54.997 Gflop)
+239 field tests passed (110.852 Gflop)
+child arithmetic $TMP/arithmetic 0.608 CPU seconds, cumulative child peak 187580416
+Chevalley frames G2 25 251 0 nodes 36 two steps 500 diagrams 207
+child python3 tables 0.648 CPU seconds, cumulative child peak 187580416
+ 0 cpu 0.000 total 0.005 memory 6635520
+A 0 0 cpu 0.000 total 0.005 memory 6668288
+B 0 0 1 cpu 0.000 total 0.005 memory 6684672
+AA 0 0 0 cpu 0.000 total 0.005 memory 6684672
+C 0 0 0 0 cpu 0.000 total 0.005 memory 6684672
+BA 0 0 1 0 cpu 0.000 total 0.005 memory 6733824
+AAA 0 0 0 0 cpu 0.000 total 0.006 memory 6750208
+D 0 0 0 0 1 cpu 0.000 total 0.006 memory 6766592
+CA 0 0 0 0 0 cpu 0.000 total 0.006 memory 6782976
+BB 0 0 0 0 1 cpu 0.000 total 0.006 memory 6799360
+BAA 0 0 1 0 0 cpu 0.000 total 0.006 memory 6815744
+AAAA 0 0 0 0 0 cpu 0.000 total 0.006 memory 6832128
+E 0 0 0 0 0 0 cpu 0.000 total 0.006 memory 6832128
+DA 0 0 0 0 1 0 cpu 0.000 total 0.007 memory 6832128
+CB 0 0 0 0 1 0 cpu 0.000 total 0.007 memory 6848512
+CAA 0 0 0 0 1 0 cpu 0.001 total 0.008 memory 6930432
+BBA 0 0 0 0 1 0 cpu 0.000 total 0.008 memory 6946816
+BAAA 0 0 1 0 0 0 cpu 0.000 total 0.008 memory 6946816
+AAAAA 0 0 0 0 0 0 cpu 0.000 total 0.008 memory 6946816
+F 0 0 0 0 0 0 2 cpu 0.000 total 0.009 memory 6946816
+EA 0 0 0 0 0 0 0 cpu 0.000 total 0.009 memory 6946816
+DB 0 0 0 0 0 0 1 cpu 0.002 total 0.011 memory 6963200
+DAA 0 0 0 0 2 0 0 cpu 0.000 total 0.011 memory 6963200
+CC 0 0 0 0 1 0 0 cpu 0.000 total 0.011 memory 6963200
+CBA 0 0 0 0 2 0 0 cpu 0.001 total 0.012 memory 6963200
+CAAA 0 0 0 0 1 0 0 cpu 0.001 total 0.013 memory 6979584
+BBB 0 0 0 0 0 0 1 cpu 0.000 total 0.013 memory 6979584
+BBAA 0 0 0 0 2 0 0 cpu 0.000 total 0.013 memory 7028736
+BAAAA 0 0 1 0 0 0 0 cpu 0.000 total 0.014 memory 7028736
+AAAAAA 0 0 0 0 0 0 0 cpu 0.000 total 0.014 memory 7028736
+G 0 0 0 0 0 0 0 0 cpu 0.000 total 0.014 memory 7028736
+FA 0 0 0 0 0 0 2 0 cpu 0.000 total 0.014 memory 7028736
+EB 0 0 0 0 0 0 1 0 cpu 0.000 total 0.014 memory 7028736
+EAA 0 0 0 0 0 0 1 0 cpu 0.004 total 0.018 memory 7061504
+DC 0 0 0 0 0 0 1 0 cpu 0.000 total 0.018 memory 7061504
+DBA 0 0 0 0 1 0 2 0 cpu 0.003 total 0.021 memory 7077888
+DAAA 0 0 0 0 2 0 0 0 cpu 0.001 total 0.022 memory 7094272
+CCA 0 0 0 0 1 0 1 0 cpu 0.001 total 0.023 memory 7094272
+CBB 0 0 0 0 1 0 1 0 cpu 0.001 total 0.023 memory 7094272
+CBAA 0 0 0 0 3 0 1 0 cpu 0.001 total 0.025 memory 7159808
+CAAAA 0 0 0 0 2 0 0 0 cpu 0.001 total 0.026 memory 7176192
+BBBA 0 0 0 0 1 0 1 0 cpu 0.001 total 0.026 memory 7192576
+BBAAA 0 0 0 0 2 0 0 0 cpu 0.001 total 0.027 memory 7208960
+BAAAAA 0 0 1 0 0 0 0 0 cpu 0.001 total 0.028 memory 7241728
+AAAAAAA 0 0 0 0 0 0 0 0 cpu 0.000 total 0.028 memory 7241728
+H 0 0 0 0 0 0 0 0 2 cpu 0.001 total 0.029 memory 7258112
+GA 0 0 0 0 0 0 0 0 1 cpu 0.003 total 0.032 memory 7274496
+FB 0 0 0 0 0 0 0 0 1 cpu 0.003 total 0.035 memory 7405568
+FAA 0 0 0 0 0 0 3 0 0 cpu 0.000 total 0.036 memory 7405568
+EC 0 0 0 0 0 0 1 0 0 cpu 0.001 total 0.037 memory 7487488
+EBA 0 0 0 0 0 0 3 0 0 cpu 0.008 total 0.045 memory 7749632
+EAAA 0 0 0 0 0 0 2 0 0 cpu 0.003 total 0.048 memory 7864320
+DD 0 0 0 0 0 0 0 0 1 cpu 0.000 total 0.048 memory 7864320
+DCA 0 0 0 0 0 0 4 0 0 cpu 0.001 total 0.049 memory 7946240
+DBB 0 0 0 0 1 0 1 0 0 cpu 0.002 total 0.051 memory 8011776
+DBAA 0 0 0 0 1 0 5 0 0 cpu 0.004 total 0.054 memory 8192000
+DAAAA 0 0 0 0 3 0 0 0 0 cpu 0.002 total 0.057 memory 8208384
+CCB 0 0 0 0 0 0 3 0 0 cpu 0.001 total 0.057 memory 8208384
+CCAA 0 0 0 0 2 0 2 0 0 cpu 0.002 total 0.059 memory 8208384
+CBBA 0 0 0 0 2 0 3 0 0 cpu 0.004 total 0.063 memory 8323072
+CBAAA 0 0 0 0 4 0 2 0 0 cpu 0.005 total 0.068 memory 8388608
+CAAAAA 0 0 0 0 2 0 0 0 0 cpu 0.002 total 0.070 memory 8388608
+BBBB 0 0 0 0 1 0 0 0 0 cpu 0.001 total 0.071 memory 8388608
+BBBAA 0 0 0 0 1 0 2 0 0 cpu 0.002 total 0.073 memory 8388608
+BBAAAA 0 0 0 0 3 0 0 0 0 cpu 0.002 total 0.076 memory 8388608
+BAAAAAA 0 0 1 0 0 0 0 0 0 cpu 0.001 total 0.077 memory 8404992
+AAAAAAAA 0 0 0 0 0 0 0 0 0 cpu 0.000 total 0.077 memory 8404992
+I 0 0 0 0 0 0 0 0 0 0 cpu 0.000 total 0.077 memory 8404992
+HA 0 0 0 0 0 0 0 0 3 0 cpu 0.000 total 0.077 memory 8404992
+GB 0 0 0 0 0 0 0 0 2 0 cpu 0.000 total 0.077 memory 8404992
+GAA 0 0 0 0 0 0 0 0 3 0 cpu 0.011 total 0.089 memory 8732672
+FC 0 0 0 0 0 0 0 0 1 0 cpu 0.009 total 0.098 memory 8945664
+FBA 0 0 0 0 0 0 1 0 3 0 cpu 0.013 total 0.110 memory 9273344
+FAAA 0 0 0 0 0 0 4 0 0 0 cpu 0.007 total 0.117 memory 9420800
+ED 0 0 0 0 0 0 0 0 1 0 cpu 0.000 total 0.118 memory 9420800
+ECA 0 0 0 0 0 0 3 0 2 0 cpu 0.005 total 0.122 memory 9535488
+EBB 0 0 0 0 0 0 3 0 0 0 cpu 0.005 total 0.128 memory 9568256
+EBAA 0 0 0 0 0 0 6 0 1 0 cpu 0.011 total 0.138 memory 9781248
+EAAAA 0 0 0 0 0 0 3 0 0 0 cpu 0.001 total 0.139 memory 9781248
+DDA 0 0 0 0 0 0 2 0 1 0 cpu 0.001 total 0.141 memory 9781248
+DCB 0 0 0 0 0 0 4 0 1 0 cpu 0.004 total 0.144 memory 9781248
+DCAA 0 0 0 0 0 0 8 0 1 0 cpu 0.007 total 0.151 memory 9895936
+DBBA 0 0 0 0 1 0 6 0 1 0 cpu 0.010 total 0.161 memory 9928704
+DBAAA 0 0 0 0 2 0 8 0 0 0 cpu 0.014 total 0.175 memory 9994240
+DAAAAA 0 0 0 0 3 0 1 0 0 0 cpu 0.005 total 0.180 memory 9994240
+CCC 0 0 0 0 0 0 2 0 0 0 cpu 0.001 total 0.181 memory 9994240
+CCBA 0 0 0 0 1 0 6 0 0 0 cpu 0.008 total 0.189 memory 10027008
+CCAAA 0 0 0 0 2 0 5 0 0 0 cpu 0.008 total 0.197 memory 10027008
+CBBB 0 0 0 0 1 0 3 0 0 0 cpu 0.005 total 0.202 memory 10059776
+CBBAA 0 0 0 0 3 0 6 0 1 0 cpu 0.016 total 0.217 memory 10190848
+CBAAAA 0 0 0 0 5 0 3 0 0 0 cpu 0.013 total 0.230 memory 10223616
+CAAAAAA 0 0 0 0 3 0 0 0 0 0 cpu 0.004 total 0.234 memory 10223616
+BBBBA 0 0 0 0 1 0 1 0 0 0 cpu 0.005 total 0.239 memory 10223616
+BBBAAA 0 0 0 0 2 0 3 0 0 0 cpu 0.008 total 0.247 memory 10223616
+BBAAAAA 0 0 0 0 3 0 0 0 0 0 cpu 0.006 total 0.253 memory 10223616
+BAAAAAAA 0 0 1 0 0 0 0 0 0 0 cpu 0.002 total 0.255 memory 10223616
+AAAAAAAAA 0 0 0 0 0 0 0 0 0 0 cpu 0.000 total 0.255 memory 10223616
+J 0 0 0 0 0 0 0 0 0 0 2 cpu 0.002 total 0.257 memory 10223616
+IA 0 0 0 0 0 0 0 0 0 0 1 cpu 0.006 total 0.264 memory 10240000
+HB 0 0 0 0 0 0 0 0 1 0 2 cpu 0.013 total 0.277 memory 10371072
+HAA 0 0 0 0 0 0 0 0 5 0 0 cpu 0.000 total 0.277 memory 10371072
+GC 0 0 0 0 0 0 0 0 1 0 0 cpu 0.013 total 0.290 memory 10682368
+GBA 0 0 0 0 0 0 0 0 6 0 0 cpu 0.044 total 0.333 memory 11812864
+GAAA 0 0 0 0 0 0 0 0 5 0 0 cpu 0.018 total 0.351 memory 12091392
+FD 0 0 0 0 0 0 0 0 0 0 1 cpu 0.004 total 0.355 memory 12091392
+FCA 0 0 0 0 0 0 0 0 6 0 0 cpu 0.020 total 0.375 memory 12697600
+FBB 0 0 0 0 0 0 2 0 2 0 0 cpu 0.020 total 0.395 memory 13271040
+FBAA 0 0 0 0 0 0 2 0 8 0 0 cpu 0.034 total 0.430 memory 14237696
+FAAAA 0 0 0 0 0 0 5 0 0 0 0 cpu 0.013 total 0.443 memory 14237696
+EE 0 0 0 0 0 0 0 0 1 0 0 cpu 0.000 total 0.443 memory 14237696
+EDA 0 0 0 0 0 0 1 0 4 0 0 cpu 0.004 total 0.447 memory 14237696
+ECB 0 0 0 0 0 0 3 0 5 0 0 cpu 0.017 total 0.464 memory 14516224
+ECAA 0 0 0 0 0 0 6 0 6 0 0 cpu 0.023 total 0.487 memory 15171584
+EBBA 0 0 0 0 0 0 7 0 4 0 0 cpu 0.030 total 0.517 memory 15712256
+EBAAA 0 0 0 0 0 0 10 0 3 0 0 cpu 0.029 total 0.546 memory 15843328
+EAAAAA 0 0 0 0 0 0 5 0 0 0 0 cpu 0.010 total 0.556 memory 15843328
+DDB 0 0 0 0 0 0 3 0 1 0 0 cpu 0.005 total 0.561 memory 15843328
+DDAA 0 0 0 0 0 0 3 0 5 0 0 cpu 0.007 total 0.568 memory 15843328
+DCC 0 0 0 0 0 0 1 0 3 0 0 cpu 0.005 total 0.573 memory 15843328
+DCBA 0 0 0 0 0 0 12 0 6 0 0 cpu 0.036 total 0.609 memory 16564224
+DCAAA 0 0 0 0 0 0 14 0 3 0 0 cpu 0.031 total 0.640 memory 16809984
+DBBB 0 0 0 0 0 0 7 0 1 0 0 cpu 0.017 total 0.657 memory 16809984
+DBBAA 0 0 0 0 2 0 11 0 5 0 0 cpu 0.048 total 0.705 memory 17104896
+DBAAAA 0 0 0 0 2 0 13 0 0 0 0 cpu 0.036 total 0.741 memory 17104896
+DAAAAAA 0 0 0 0 4 0 1 0 0 0 0 cpu 0.009 total 0.750 memory 17104896
+CCCA 0 0 0 0 0 0 4 0 1 0 0 cpu 0.010 total 0.760 memory 17104896
+CCBB 0 0 0 0 1 0 4 0 2 0 0 cpu 0.017 total 0.777 memory 17104896
+CCBAA 0 0 0 0 1 0 13 0 2 0 0 cpu 0.048 total 0.824 memory 17367040
+CCAAAA 0 0 0 0 3 0 7 0 1 0 0 cpu 0.029 total 0.854 memory 17367040
+CBBBA 0 0 0 0 2 0 7 0 2 0 0 cpu 0.041 total 0.895 memory 17399808
+CBBAAA 0 0 0 0 4 0 10 0 2 0 0 cpu 0.063 total 0.958 memory 17629184
+CBAAAAA 0 0 0 0 6 0 5 0 0 0 0 cpu 0.038 total 0.996 memory 17661952
+CAAAAAAA 0 0 0 0 3 0 0 0 0 0 0 cpu 0.008 total 1.004 memory 17661952
+BBBBB 0 0 0 0 0 0 2 0 0 0 0 cpu 0.006 total 1.010 memory 17661952
+BBBBAA 0 0 0 0 2 0 2 0 1 0 0 cpu 0.020 total 1.030 memory 17661952
+BBBAAAA 0 0 0 0 2 0 4 0 0 0 0 cpu 0.023 total 1.053 memory 17661952
+BBAAAAAA 0 0 0 0 4 0 0 0 0 0 0 cpu 0.015 total 1.068 memory 17661952
+K 0 0 0 0 0 0 0 0 0 0 0 0 cpu 0.000 total 1.068 memory 17661952
+JA 0 0 0 0 0 0 0 0 0 0 3 0 cpu 0.000 total 1.068 memory 17661952
+IB 0 0 0 0 0 0 0 0 0 0 3 0 cpu 0.000 total 1.068 memory 17661952
+IAA 0 0 0 0 0 0 0 0 0 0 4 0 cpu 0.035 total 1.103 memory 17907712
+HC 0 0 0 0 0 0 0 0 0 0 2 0 cpu 0.063 total 1.166 memory 18874368
+HBA 0 0 0 0 0 0 0 0 3 0 5 0 cpu 0.086 total 1.252 memory 22462464
+HAAA 0 0 0 0 0 0 0 0 7 0 1 0 cpu 0.047 total 1.299 memory 22462464
+GD 0 0 0 0 0 0 0 0 0 0 1 0 cpu 0.017 total 1.316 memory 22462464
+GCA 0 0 0 0 0 0 0 0 4 0 3 0 cpu 0.097 total 1.413 memory 27328512
+GBB 0 0 0 0 0 0 0 0 5 0 0 0 cpu 0.100 total 1.513 memory 30556160
+GBAA 0 0 0 0 0 0 0 0 12 0 2 0 cpu 0.130 total 1.644 memory 34799616
+GAAAA 0 0 0 0 0 0 0 0 8 0 0 0 cpu 0.045 total 1.689 memory 34799616
+FE 0 0 0 0 0 0 0 0 0 0 1 0 cpu 0.001 total 1.690 memory 34799616
+FDA 0 0 0 0 0 0 0 0 4 0 2 0 cpu 0.022 total 1.712 memory 34799616
+FCB 0 0 0 0 0 0 1 0 8 0 0 0 cpu 0.103 total 1.816 memory 37175296
+FCAA 0 0 0 0 0 0 0 0 15 0 1 0 cpu 0.158 total 1.973 memory 40026112
+FBBA 0 0 0 0 0 0 3 0 11 0 0 0 cpu 0.156 total 2.129 memory 43335680
+FBAAA 0 0 0 0 0 0 4 0 14 0 0 0 cpu 0.109 total 2.238 memory 43335680
+FAAAAA 0 0 0 0 0 0 6 0 1 0 0 0 cpu 0.026 total 2.264 memory 43335680
+EEA 0 0 0 0 0 0 0 0 2 0 1 0 cpu 0.005 total 2.269 memory 43335680
+EDB 0 0 0 0 0 0 1 0 8 0 0 0 cpu 0.025 total 2.294 memory 43335680
+EDAA 0 0 0 0 0 0 2 0 12 0 1 0 cpu 0.040 total 2.334 memory 43335680
+ECC 0 0 0 0 0 0 1 0 5 0 0 0 cpu 0.028 total 2.362 memory 43335680
+ECBA 0 0 0 0 0 0 8 0 20 0 0 0 cpu 0.165 total 2.527 memory 43335680
+ECAAA 0 0 0 0 0 0 10 0 16 0 0 0 cpu 0.130 total 2.657 memory 43335680
+EBBB 0 0 0 0 0 0 5 0 7 1 (S0,P0) 0 0 cpu 0.059 total 2.716 memory 43335680
+EBBAA 0 0 0 0 0 0 13 0 12 0 0 0 cpu 0.156 total 2.872 memory 43335680
+EBAAAA 0 0 0 0 0 0 15 0 6 0 0 0 cpu 0.091 total 2.963 memory 43335680
+DDC 0 0 0 0 0 0 1 0 4 0 0 0 cpu 0.012 total 2.975 memory 43335680
+DDBA 0 0 0 0 0 0 6 0 11 0 0 0 cpu 0.062 total 3.037 memory 43335680
+DDAAA 0 0 0 0 0 0 6 0 9 0 0 0 cpu 0.047 total 3.084 memory 43335680
+DCCA 0 0 0 0 0 0 5 0 11 0 0 0 cpu 0.073 total 3.157 memory 43335680
+DCBB 0 0 0 0 0 0 10 0 10 1 (S0,P0) 0 0 cpu 0.106 total 3.263 memory 43335680
+DCBAA 0 0 0 0 0 0 23 0 20 0 0 0 cpu 0.323 total 3.586 memory 48594944
+DCAAAA 0 0 0 0 0 0 21 0 8 0 0 0 cpu 0.163 total 3.748 memory 48594944
+DBBBA 0 0 0 0 1 0 14 0 9 0 0 0 cpu 0.172 total 3.921 memory 48594944
+DBBAAA 0 0 0 0 2 0 20 0 10 0 0 0 cpu 0.255 total 4.176 memory 48594944
+CCCB 0 0 0 0 0 0 4 0 4 0 0 0 cpu 0.042 total 4.218 memory 48594944
+CCCAA 0 0 0 0 0 0 8 0 6 0 0 0 cpu 0.077 total 4.294 memory 48594944
+CCBBA 0 0 0 0 1 0 13 0 8 0 0 0 cpu 0.188 total 4.482 memory 48594944
+CCBAAA 0 0 0 0 2 0 20 0 7 0 0 0 cpu 0.277 total 4.759 memory 48594944
+L 0 0 0 0 0 0 0 0 0 0 0 0 3 cpu 0.005 total 4.764 memory 48594944
+KA 0 0 0 0 0 0 0 0 0 0 0 0 1 cpu 0.016 total 4.780 memory 48594944
+JB 0 0 0 0 0 0 0 0 0 0 1 0 2 cpu 0.048 total 4.828 memory 48594944
+JAA 0 0 0 0 0 0 0 0 0 0 6 0 0 cpu 0.000 total 4.828 memory 48594944
+IC 0 0 0 0 0 0 0 0 0 0 2 0 1 cpu 0.114 total 4.942 memory 48594944
+IBA 0 0 0 0 0 0 0 0 0 0 10 0 0 cpu 0.274 total 5.215 memory 49512448
+IAAA 0 0 0 0 0 0 0 0 0 0 8 0 0 cpu 0.118 total 5.333 memory 49512448
+HD 0 0 0 0 0 0 0 0 0 0 0 0 1 cpu 0.086 total 5.420 memory 49512448
+HCA 0 0 0 0 0 0 0 0 0 0 10 0 0 cpu 0.402 total 5.822 memory 60719104
+HBB 0 0 0 0 0 0 0 0 3 0 4 0 0 cpu 0.497 total 6.319 memory 61521920
+HBAA 0 0 0 0 0 0 0 0 5 0 15 0 0 cpu 0.497 total 6.816 memory 62881792
+GE 0 0 0 0 0 0 0 0 0 0 1 0 0 cpu 0.016 total 6.832 memory 62881792
+GDA 0 0 0 0 0 0 0 0 1 0 6 0 0 cpu 0.183 total 7.016 memory 62881792
+GCB 0 0 0 0 0 0 0 0 5 0 6 0 0 cpu 0.711 total 7.727 memory 68878336
+GCAA 0 0 0 0 0 0 0 0 10 0 11 0 0 cpu 1.128 total 8.855 memory 75726848
+GBBA 0 0 0 0 0 0 0 0 14 0 6 0 0 cpu 0.943 total 9.798 memory 75726848
+FF 0 0 0 0 0 0 0 0 0 0 0 0 1 cpu 0.008 total 9.806 memory 75726848
+FEA 0 0 0 0 0 0 0 0 1 0 4 0 0 cpu 0.021 total 9.827 memory 75726848
+FDB 0 0 0 0 0 0 0 0 10 0 2 0 0 cpu 0.239 total 10.066 memory 75726848
+FDAA 0 0 0 0 0 0 0 0 10 0 10 0 0 cpu 0.318 total 10.384 memory 75726848
+FCC 0 0 0 0 0 0 1 0 3 0 2 0 0 cpu 0.181 total 10.565 memory 75726848
+FCBA 0 0 0 0 0 0 1 0 29 0 6 0 0 cpu 1.353 total 11.918 memory 80166912
+EEB 0 0 0 0 0 0 0 0 3 0 3 0 0 cpu 0.034 total 11.953 memory 80166912
+EEAA 0 0 0 0 0 0 0 0 8 0 3 0 0 cpu 0.041 total 11.994 memory 80166912
+EDC 0 0 0 0 0 0 0 0 9 0 1 0 0 cpu 0.081 total 12.075 memory 80166912
+EDBA 0 0 0 0 0 0 3 0 30 0 4 0 0 cpu 0.487 total 12.561 memory 80166912
+ECCA 0 0 0 0 0 0 3 0 22 0 1 0 0 cpu 0.441 total 13.002 memory 80166912
+DDD 0 0 0 0 0 0 0 0 3 0 0 0 0 cpu 0.017 total 13.019 memory 80166912
+DDCA 0 0 0 0 0 0 3 0 16 0 1 0 0 cpu 0.269 total 13.288 memory 80166912
+PASS 207 diagrams prime 251 in 13.288 CPU seconds, 80166912 bytes
+child census rows 13.288 CPU seconds, cumulative child peak 187580416
+rows G2 251 538d887b21d6eb5fca61d2fbf4b698df714155371e97283e601d3a5c35a15c3c
+Chevalley frames G2 25 239 0 nodes 36 two steps 500 diagrams 207
+child python3 tables 0.643 CPU seconds, cumulative child peak 187580416
+ 0 cpu 0.000 total 0.005 memory 6586368
+A 0 cpu 0.000 total 0.005 memory 6586368
+B 0 cpu 0.000 total 0.005 memory 6619136
+AA 0 cpu 0.000 total 0.005 memory 6619136
+C 0 cpu 0.000 total 0.005 memory 6619136
+BA 0 cpu 0.000 total 0.005 memory 6684672
+AAA 0 cpu 0.000 total 0.005 memory 6701056
+D 0 cpu 0.000 total 0.006 memory 6733824
+CA 0 cpu 0.000 total 0.006 memory 6733824
+BB 0 cpu 0.000 total 0.006 memory 6750208
+BAA 0 cpu 0.000 total 0.006 memory 6750208
+AAAA 0 cpu 0.000 total 0.006 memory 6782976
+E 0 cpu 0.000 total 0.006 memory 6782976
+DA 0 cpu 0.000 total 0.006 memory 6815744
+CB 0 cpu 0.000 total 0.007 memory 6815744
+CAA 0 cpu 0.001 total 0.008 memory 6832128
+BBA 0 cpu 0.000 total 0.008 memory 6832128
+BAAA 0 cpu 0.000 total 0.008 memory 6832128
+AAAAA 0 cpu 0.000 total 0.008 memory 6832128
+F 0 cpu 0.000 total 0.008 memory 6832128
+EA 0 cpu 0.000 total 0.008 memory 6832128
+DB 0 cpu 0.002 total 0.010 memory 6832128
+DAA 0 cpu 0.000 total 0.010 memory 6832128
+CC 0 cpu 0.000 total 0.010 memory 6832128
+CBA 0 cpu 0.001 total 0.012 memory 6848512
+CAAA 0 cpu 0.001 total 0.012 memory 6848512
+BBB 0 cpu 0.000 total 0.013 memory 6848512
+BBAA 0 cpu 0.000 total 0.013 memory 6864896
+BAAAA 0 cpu 0.000 total 0.013 memory 6864896
+AAAAAA 0 cpu 0.000 total 0.013 memory 6864896
+G 0 cpu 0.000 total 0.013 memory 6864896
+FA 0 cpu 0.000 total 0.013 memory 6864896
+EB 0 cpu 0.000 total 0.014 memory 6864896
+EAA 0 cpu 0.004 total 0.017 memory 6914048
+DC 0 cpu 0.000 total 0.017 memory 6914048
+DBA 0 cpu 0.003 total 0.020 memory 6979584
+DAAA 0 cpu 0.002 total 0.022 memory 7012352
+CCA 0 cpu 0.001 total 0.023 memory 7028736
+CBB 0 cpu 0.001 total 0.023 memory 7028736
+CBAA 0 cpu 0.002 total 0.025 memory 7061504
+CAAAA 0 cpu 0.000 total 0.026 memory 7061504
+BBBA 0 cpu 0.001 total 0.027 memory 7110656
+BBAAA 0 cpu 0.001 total 0.028 memory 7176192
+BAAAAA 0 cpu 0.000 total 0.028 memory 7176192
+AAAAAAA 0 cpu 0.000 total 0.028 memory 7176192
+H 0 cpu 0.001 total 0.029 memory 7192576
+GA 0 cpu 0.003 total 0.032 memory 7208960
+FB 0 cpu 0.003 total 0.036 memory 7372800
+FAA 0 cpu 0.000 total 0.036 memory 7372800
+EC 0 cpu 0.001 total 0.037 memory 7454720
+EBA 0 cpu 0.008 total 0.044 memory 7864320
+EAAA 0 cpu 0.003 total 0.047 memory 7929856
+DD 0 cpu 0.000 total 0.047 memory 7929856
+DCA 0 cpu 0.001 total 0.049 memory 7962624
+DBB 0 cpu 0.002 total 0.050 memory 7962624
+DBAA 0 cpu 0.004 total 0.054 memory 8175616
+DAAAA 0 cpu 0.002 total 0.057 memory 8175616
+CCB 0 cpu 0.001 total 0.057 memory 8192000
+CCAA 0 cpu 0.002 total 0.059 memory 8192000
+CBBA 0 cpu 0.004 total 0.063 memory 8404992
+CBAAA 0 cpu 0.005 total 0.068 memory 8667136
+CAAAAA 0 cpu 0.002 total 0.070 memory 8667136
+BBBB 0 cpu 0.001 total 0.070 memory 8667136
+BBBAA 0 cpu 0.002 total 0.073 memory 8667136
+BBAAAA 0 cpu 0.002 total 0.075 memory 8683520
+BAAAAAA 0 cpu 0.001 total 0.076 memory 8683520
+AAAAAAAA 0 cpu 0.000 total 0.076 memory 8683520
+I 0 cpu 0.000 total 0.076 memory 8683520
+HA 0 cpu 0.000 total 0.076 memory 8683520
+GB 0 cpu 0.000 total 0.076 memory 8683520
+GAA 0 cpu 0.011 total 0.088 memory 8830976
+FC 0 cpu 0.009 total 0.097 memory 9043968
+FBA 0 cpu 0.013 total 0.109 memory 9240576
+FAAA 0 cpu 0.007 total 0.116 memory 9338880
+ED 0 cpu 0.000 total 0.117 memory 9338880
+ECA 0 cpu 0.006 total 0.123 memory 9437184
+EBB 0 cpu 0.005 total 0.128 memory 9502720
+EBAA 0 cpu 0.012 total 0.140 memory 9732096
+EAAAA 0 cpu 0.001 total 0.141 memory 9732096
+DDA 0 cpu 0.002 total 0.143 memory 9732096
+DCB 0 cpu 0.005 total 0.147 memory 9732096
+DCAA 0 cpu 0.007 total 0.155 memory 9928704
+DBBA 0 cpu 0.012 total 0.167 memory 10158080
+DBAAA 0 cpu 0.016 total 0.182 memory 10305536
+DAAAAA 0 cpu 0.004 total 0.187 memory 10305536
+CCC 0 cpu 0.001 total 0.188 memory 10305536
+CCBA 0 cpu 0.008 total 0.196 memory 10338304
+CCAAA 0 cpu 0.008 total 0.204 memory 10371072
+CBBB 0 cpu 0.006 total 0.210 memory 10371072
+CBBAA 0 cpu 0.017 total 0.227 memory 10797056
+CBAAAA 0 cpu 0.014 total 0.240 memory 10829824
+CAAAAAA 0 cpu 0.004 total 0.244 memory 10829824
+BBBBA 0 cpu 0.005 total 0.249 memory 10829824
+BBBAAA 0 cpu 0.008 total 0.257 memory 10829824
+BBAAAAA 0 cpu 0.005 total 0.262 memory 10829824
+BAAAAAAA 0 cpu 0.002 total 0.264 memory 10829824
+AAAAAAAAA 0 cpu 0.000 total 0.264 memory 10829824
+J 0 cpu 0.002 total 0.267 memory 10829824
+IA 0 cpu 0.007 total 0.273 memory 10829824
+HB 0 cpu 0.014 total 0.287 memory 10862592
+HAA 0 cpu 0.000 total 0.287 memory 10862592
+GC 0 cpu 0.013 total 0.300 memory 11108352
+GBA 0 cpu 0.044 total 0.344 memory 11812864
+GAAA 0 cpu 0.018 total 0.362 memory 12075008
+FD 0 cpu 0.004 total 0.366 memory 12075008
+FCA 0 cpu 0.021 total 0.387 memory 12615680
+FBB 0 cpu 0.021 total 0.408 memory 13189120
+FBAA 0 cpu 0.036 total 0.444 memory 14041088
+FAAAA 0 cpu 0.013 total 0.458 memory 14041088
+EE 0 cpu 0.000 total 0.458 memory 14041088
+EDA 0 cpu 0.005 total 0.463 memory 14073856
+ECB 0 cpu 0.018 total 0.481 memory 14548992
+ECAA 0 cpu 0.026 total 0.507 memory 15302656
+EBBA 0 cpu 0.033 total 0.540 memory 15761408
+EBAAA 0 cpu 0.031 total 0.571 memory 16072704
+EAAAAA 0 cpu 0.009 total 0.580 memory 16072704
+DDB 0 cpu 0.005 total 0.585 memory 16072704
+DDAA 0 cpu 0.008 total 0.593 memory 16089088
+DCC 0 cpu 0.005 total 0.599 memory 16089088
+DCBA 0 cpu 0.040 total 0.639 memory 18972672
+DCAAA 0 cpu 0.033 total 0.672 memory 18972672
+DBBB 0 cpu 0.018 total 0.690 memory 18972672
+DBBAA 0 cpu 0.054 total 0.743 memory 19808256
+DBAAAA 0 cpu 0.038 total 0.782 memory 19808256
+DAAAAAA 0 cpu 0.009 total 0.791 memory 19808256
+CCCA 0 cpu 0.010 total 0.801 memory 19808256
+CCBB 0 cpu 0.017 total 0.818 memory 19808256
+CCBAA 0 cpu 0.050 total 0.868 memory 19890176
+CCAAAA 0 cpu 0.029 total 0.897 memory 19890176
+CBBBA 0 cpu 0.041 total 0.939 memory 19890176
+CBBAAA 0 cpu 0.067 total 1.006 memory 20447232
+CBAAAAA 0 cpu 0.039 total 1.045 memory 20447232
+CAAAAAAA 0 cpu 0.008 total 1.053 memory 20447232
+BBBBB 0 cpu 0.005 total 1.058 memory 20447232
+BBBBAA 0 cpu 0.019 total 1.077 memory 20447232
+BBBAAAA 0 cpu 0.023 total 1.100 memory 20447232
+BBAAAAAA 0 cpu 0.013 total 1.114 memory 20447232
+K 0 cpu 0.000 total 1.114 memory 20447232
+JA 0 cpu 0.000 total 1.114 memory 20447232
+IB 0 cpu 0.001 total 1.115 memory 20447232
+IAA 0 cpu 0.036 total 1.150 memory 20447232
+HC 0 cpu 0.064 total 1.214 memory 20447232
+HBA 0 cpu 0.087 total 1.302 memory 21807104
+HAAA 0 cpu 0.048 total 1.350 memory 21921792
+GD 0 cpu 0.018 total 1.368 memory 21921792
+GCA 0 cpu 0.104 total 1.473 memory 26509312
+GBB 0 cpu 0.098 total 1.570 memory 30130176
+GBAA 0 cpu 0.136 total 1.706 memory 33701888
+GAAAA 0 cpu 0.046 total 1.752 memory 33701888
+FE 0 cpu 0.002 total 1.755 memory 33701888
+FDA 0 cpu 0.031 total 1.785 memory 34062336
+FCB 0 cpu 0.106 total 1.891 memory 37240832
+FCAA 0 cpu 0.170 total 2.062 memory 39731200
+FBBA 0 cpu 0.159 total 2.221 memory 43286528
+FBAAA 0 cpu 0.113 total 2.334 memory 43286528
+FAAAAA 0 cpu 0.025 total 2.359 memory 43286528
+EEA 0 cpu 0.006 total 2.365 memory 43286528
+EDB 0 cpu 0.030 total 2.395 memory 43286528
+EDAA 0 cpu 0.056 total 2.450 memory 43286528
+ECC 0 cpu 0.030 total 2.480 memory 43286528
+ECBA 0 cpu 0.206 total 2.686 memory 54771712
+ECAAA 0 cpu 0.152 total 2.838 memory 54771712
+EBBB 0 (S0,H1) cpu 0.066 total 2.904 memory 54771712
+EBBAA 0 cpu 0.182 total 3.085 memory 54771712
+EBAAAA 0 cpu 0.106 total 3.191 memory 54771712
+DDC 0 cpu 0.013 total 3.204 memory 54771712
+DDBA 0 cpu 0.079 total 3.283 memory 54771712
+DDAAA 0 cpu 0.054 total 3.337 memory 54771712
+DCCA 0 cpu 0.089 total 3.425 memory 54771712
+DCBB 0 (S0,H1) cpu 0.136 total 3.562 memory 54771712
+DCBAA 0 cpu 0.433 total 3.995 memory 77004800
+DCAAAA 0 cpu 0.184 total 4.179 memory 77004800
+DBBBA 0 cpu 0.205 total 4.384 memory 77004800
+DBBAAA 0 cpu 0.318 total 4.702 memory 77004800
+CCCB 0 cpu 0.042 total 4.744 memory 77004800
+CCCAA 0 cpu 0.085 total 4.829 memory 77004800
+CCBBA 0 cpu 0.223 total 5.052 memory 77004800
+CCBAAA 0 cpu 0.325 total 5.377 memory 77004800
+L 0 cpu 0.005 total 5.382 memory 77004800
+KA 0 cpu 0.016 total 5.398 memory 77004800
+JB 0 cpu 0.052 total 5.450 memory 77004800
+JAA 0 cpu 0.000 total 5.450 memory 77004800
+IC 0 cpu 0.121 total 5.571 memory 77004800
+IBA 0 cpu 0.273 total 5.844 memory 77004800
+IAAA 0 cpu 0.119 total 5.963 memory 77004800
+HD 0 cpu 0.096 total 6.059 memory 77004800
+HCA 0 cpu 0.409 total 6.468 memory 77004800
+HBB 0 cpu 0.506 total 6.974 memory 77004800
+HBAA 0 cpu 0.506 total 7.480 memory 77004800
+GE 0 cpu 0.019 total 7.499 memory 77004800
+GDA 0 cpu 0.189 total 7.688 memory 77004800
+GCB 0 cpu 0.730 total 8.418 memory 77004800
+GCAA 0 cpu 1.172 total 9.590 memory 79921152
+GBBA 0 cpu 0.958 total 10.547 memory 79921152
+FF 0 cpu 0.008 total 10.555 memory 79921152
+FEA 0 cpu 0.026 total 10.581 memory 79921152
+FDB 0 cpu 0.270 total 10.851 memory 79921152
+FDAA 0 cpu 0.367 total 11.218 memory 79921152
+FCC 0 cpu 0.200 total 11.418 memory 79921152
+FCBA 0 cpu 1.560 total 12.977 memory 96501760
+EEB 0 cpu 0.045 total 13.022 memory 96501760
+EEAA 0 cpu 0.051 total 13.073 memory 96501760
+EDC 0 cpu 0.115 total 13.188 memory 96501760
+EDBA 0 cpu 0.887 total 14.075 memory 109019136
+ECCA 0 cpu 0.680 total 14.755 memory 109019136
+DDD 0 cpu 0.018 total 14.773 memory 109019136
+DDCA 0 cpu 0.435 total 15.208 memory 109019136
+PASS 207 diagrams prime 239 in 15.208 CPU seconds, 109019136 bytes
+child census rows 15.209 CPU seconds, cumulative child peak 187580416
+rows G2 239 11c8cea9e0510d7890a2d306b7764741afe43705c94bdd337634ef2a9f76b2dd
+Second prime 207 full diagrams, 2092 lengths passed
+Matched all older 153 diagrams 1424 lengths
+g2-25-239.json ecce0e306b519a2dd3b38bf89ee4bd33a6bb97c696149e2146671221ca81df92
+g2-25.csv.gz 1601446 35a1eb4ee9a1c18f4ccc74e4ca0d53970d24c9a7b43cab629590632361a91111
+g2-25.json.gz 67711 df9384ea059a5fe9bc1533ea267a40780db553ba2b24b51a7fb002c2440c3c50
+g2-25-summary.json 13275 81170d3f016898e6fa854483f5a2a05512667a99f461cb38e7cd5046eaa45ff6
+G2 25 all diagrams 207 totals {'charges': 3488, 'finite_cochains': 43091544, 'classical': 626356, 'stable': 626230, 'outside_proper': 4106, 'quotient': 447, 'blocks': 34449, 'nonzero_cochain_blocks': 19028, 'nonzero_blocks': 8417, 'nonzero_charges': 3454, 'incoming': 21232594, 'outgoing': 21232594, 'translations': 259203, 'translation_stable': 259203, 'proper': 622250, 'translation_proper': 255544, 'outside_stable': 126, 'outside_stable_and_translations': 126}
+G2 level 24 {'charges': 475, 'finite_cochains': 10745311, 'incoming': 5298174, 'outgoing': 5298174, 'classical': 148963, 'stable': 148945, 'proper': 148420, 'translations': 62161, 'translation_stable': 62161, 'translation_proper': 61636, 'outside_stable': 18, 'outside_proper': 543, 'quotient': 18, 'outside_stable_and_translations': 18, 'blocks': 5484, 'nonzero_cochain_blocks': 3036, 'nonzero_blocks': 1304, 'nonzero_charges': 473}
+G2 level 25 {'charges': 510, 'finite_cochains': 22815024, 'incoming': 11287920, 'outgoing': 11287920, 'classical': 239184, 'stable': 239076, 'proper': 238596, 'translations': 101316, 'translation_stable': 101316, 'translation_proper': 100836, 'outside_stable': 108, 'outside_proper': 588, 'quotient': 108, 'outside_stable_and_translations': 108, 'blocks': 6054, 'nonzero_cochain_blocks': 3462, 'nonzero_blocks': 1524, 'nonzero_charges': 510}
+Taylor and native SHA256 df9384ea059a5fe9bc1533ea267a40780db553ba2b24b51a7fb002c2440c3c50 35a1eb4ee9a1c18f4ccc74e4ca0d53970d24c9a7b43cab629590632361a91111
+G2 207 diagrams 167830 weight contributions 3488 charges 34449 blocks 626356 classes
+NATIVE WEYL DENOMINATOR, WEIGHTS, RANKS AND QUOTIENTS PASSED
+child python3 25 0.749 CPU seconds, cumulative child peak 187580416
+Python paths and FLINT (5, 2, 2, 2) 472 322 149 cohomology upper 1
+Python paths and FLINT (4, 3, 2, 2) 790 549 240 cohomology upper 1
+child python3 $TMP 3.734 CPU seconds, cumulative child peak 187580416
+scratch bytes 477382871
+G2 COMPLETE FRONTIER REPLAY PASSED 25
+       43.15 real        36.98 user         5.36 sys
+           187580416  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             3810945  page reclaims
+                6642  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                2431  voluntary context switches
+               16467  involuntary context switches
+         11843185783  instructions retired
+          3704738105  cycles elapsed
+            36372960  peak memory footprint
+
+Measured cold CPU 36.98 + 5.36 = 42.34. Peak RSS 187580416.
+All successful verification and checking phases are inside this measurement.
+
+Development before the timed command. No data or binaries reused.
+The first level-25 exploration used Python cProfile on the earlier solver.
+It identified the two odd candidates. Arithmetic development had an initial
+compiler error from a local variable with the constructor argument's name.
+Corrected before arithmetic testing. The initial native checker asserted a
+populated totals dictionary for every level. Level one has no weights. Its
+empty row is now checked explicitly. No block was removed.
+The first rank-only memory profile exceeded the bound. Smaller cache and
+explicit release of temporary arrays were tested before the full run.
+Rank profiles alone exclude products, compilation and independent checks.
+Separate product pilots and the two supplemental checks precede the
+combined run. Their individual resource lines follow for transparency.
+dev25
+      115.79 real       112.19 user         1.41 sys
+           648298496  maximum resident set size
+ranksg
+       12.39 real        10.11 user         0.51 sys
+           312852480  maximum resident set size
+ranks2
+       11.01 real        10.05 user         0.62 sys
+           225165312  maximum resident set size
+ranks3
+       11.02 real        10.04 user         0.60 sys
+           225951744  maximum resident set size
+ranks4
+       12.48 real        10.35 user         1.83 sys
+            97288192  maximum resident set size
+gfirst
+       16.07 real        11.51 user         2.09 sys
+            72990720  maximum resident set size
+gsecond
+       15.63 real        13.26 user         2.46 sys
+           104071168  maximum resident set size
+gcontrol
+        4.08 real         3.82 user         0.19 sys
+           122585088  maximum resident set size
+gnative25
+        0.84 real         0.82 user         0.01 sys
+            89194496  maximum resident set size
+
+Raw SHA-256 of outputs and proof
+ecce0e306b519a2dd3b38bf89ee4bd33a6bb97c696149e2146671221ca81df92  data/g2-25-239.json
+81170d3f016898e6fa854483f5a2a05512667a99f461cb38e7cd5046eaa45ff6  data/g2-25-summary.json
+e2b63544d7dbe2e4c966467adfe0566b588dc82f1282a77e78cc8c3c6091fab8  data/g2-25.csv.gz
+2e1705ff848a9e1ee54a8d3815896448a03c959f021adec5130ad0e3d45a1d5b  data/g2-25.json.gz
+08e5c86f8023608e038c5b969c9028e9c69865660fa35142c8ebaa7f552c77bc  G2.md
