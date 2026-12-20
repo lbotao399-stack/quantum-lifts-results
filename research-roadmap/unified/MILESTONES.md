@@ -2354,13 +2354,13 @@ Maximum: **6 points**.
 
 ### L-G03
 
-**Two physical probes are fully computed on usable survivor blocks — 1 points — open**
+**Two physical probes are fully computed on usable survivor blocks — 1 points — met**
 
 **Scored prerequisites:** F-D01, L-G01, L-G02.
 
-**Assessment:** No complete physical probe matrices are public. The one-dimensional omega block has zero adjacent gaps and cannot provide a spacing sample.
+**Assessment:** The registered SU(3) level-26 direct correlators include all 145 multiplicities with three flavour components and the complete physical Gram in the fixed-rank weak limit. Each probe has 143 distinct levels in the scalar-commutant sector and two distinct isolated levels. Limiting length selection, all mixed entries, renormalization and the discrete weak-cusp hypotheses are explicit.
 
-**Next calculation:** Generate a complete survivor block large enough for the predeclared test and evaluate both physical observables.
+**Next calculation:** Use the same physical probes on prospectively selected blocks for the separate scaling test.
 
 #### Source test L-G03
 
@@ -2380,17 +2380,17 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [chaos_paper](https://arxiv.org/abs/2407.19387v4).
+**Pinned evidence:** [fortuity](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/algorithms/fortuitous_duals_20261123/README.md); [chaos_paper](https://arxiv.org/abs/2407.19387v4); [su3_probes_plan_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/ecc91f109f0e77a4035b2ff86fefc9bea57a4837/algorithms/physical_probes_20261220/REGISTRATION.md); [su3_probes_domain_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/PHYSICAL.md); [su3_probes_matrices_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/MARKS.md); [su3_probes_result_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/README.md); [su3_probes_replay_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/receipt.txt).
 
 ### L-G04
 
-**A finite-block chaos test has reproducible statistical conclusions — 1 points — open**
+**A finite-block chaos test has reproducible statistical conclusions — 1 points — met**
 
 **Scored prerequisites:** L-G02, L-G03.
 
-**Assessment:** No target spectra or statistical analysis were located in the audited public files.
+**Assessment:** Both SU(3) probes reject the structured reference in the adjacent statistic and the random reference in the long statistic. The fixed result is mixed or inconclusive. All 4096 matched references, 4098 spectra, eight comparisons and integer residual checks are supplied. The claim is confined to the fixed-rank weak limit.
 
-**Next calculation:** Run the frozen analysis once on the complete dataset and preserve every result, including failed hypotheses.
+**Next calculation:** Retain the mixed outcome. A scaling result requires the independent L-G05 coverage and control.
 
 #### Source test L-G04
 
@@ -2411,7 +2411,7 @@ Maximum: **6 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4).
+**Pinned evidence:** [chaos_paper](https://arxiv.org/abs/2407.19387v4); [su3_probes_result_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/README.md); [su3_probes_statistics_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/STATISTICS.md); [su3_probes_replay_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/receipt.txt); [su3_probes_plan_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/ecc91f109f0e77a4035b2ff86fefc9bea57a4837/algorithms/physical_probes_20261220/REGISTRATION.md); [su3_probes_matrices_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/MARKS.md).
 
 ### L-G05
 
@@ -2419,7 +2419,7 @@ Maximum: **6 points**.
 
 **Scored prerequisites:** F-D02, L-G04.
 
-**Assessment:** There is no growing physical chaos dataset, and no controlled continuation from weak coupling to the black-hole regime.
+**Assessment:** A single registered SU(3) block gives a mixed weak-limit result. Neither the full three-rank charge sequence nor any strong-coupling inference follows from it.
 
 **Next calculation:** Extend the same normalized physical observable along the frozen rank/charge sequence.
 

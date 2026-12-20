@@ -2139,5 +2139,53 @@
     "path": "algorithms/su3_primary_20261220/receipt.txt",
     "finding": "Five full systems, 72584 zero equations and 236 radial matrix entries pass. The recorded cold run used 1037.779853 child CPU seconds and at most 1936637952 resident bytes in a child.",
     "review": "Every submitted input and source checksum was checked. The direct review reads the complete serialized coefficient arrays and uses the original integer triangle without the production solver. Earlier sign and extension failures are retained."
+  },
+  "su3_probes_plan_20261220": {
+    "title": "Fixed direct energy and internal probes in SU(3) with a 143-level matched validation",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ecc91f109f0e77a4035b2ff86fefc9bea57a4837/algorithms/physical_probes_20261220/REGISTRATION.md",
+    "commit": "ecc91f109f0e77a4035b2ff86fefc9bea57a4837",
+    "path": "algorithms/physical_probes_20261220/REGISTRATION.md",
+    "finding": "The full 145 multiplicities, separate singletons, both currents, physical order of limits, fixed 4096 seeds, exact thresholds, both statistics and the eight-test decision are registered before spectra.",
+    "review": "The first eligible SU(3) level follows from the prior census. The original USp(4) product experiment is distinct and cannot supply the sample size. No target-dependent threshold or discarded seed enters."
+  },
+  "su3_probes_domain_20261220": {
+    "title": "Physical survival, normalization and the complete compact charge block",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/PHYSICAL.md",
+    "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+    "path": "algorithms/physical_probes_20261220/PHYSICAL.md",
+    "finding": "At level 26 the exact weak branch has 435 states. The five lengths give 1, 0, 143, 0, 1 copies. At length seven 142 stable directions mix with the additional direction. The physical energy and internal charge densities with angular derivatives have diagonal one-particle insertions in their weak limit.",
+    "review": "The discrete weak-cusp and Ward assumptions are explicit. Separated short factors and the absence of a neighboring lowest partner at 24 exclude even nonanalytic splittings on this branch. The two limiting contractions prove the length selection without treating native length as an exact charge."
+  },
+  "su3_probes_matrices_20261220": {
+    "title": "Every radial entry of the two direct physical probes",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/MARKS.md",
+    "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+    "path": "algorithms/physical_probes_20261220/MARKS.md",
+    "finding": "The exact frames satisfy 183387 harmonic equations. The rational metric and two three-point forms at all lengths retain every coupling. The two probes have scalar common commutant on the 143-dimensional space and each has 145 distinct levels before flavour repetition.",
+    "review": "Full signed words reproduce every terminal coupling. Reversing the contraction order leaves the rational arrays unchanged. Kronecker products at 1000033 verify all 61353 within-length entries. The independent residual test uses the unrounded rational pencil in two bases."
+  },
+  "su3_probes_result_20261220": {
+    "title": "Mixed physical spacing test at fixed rank in the weak limit",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/README.md",
+    "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+    "path": "algorithms/physical_probes_20261220/README.md",
+    "finding": "Both adjacent statistics exceed 12/25 and reject the structured model. Both long statistics reject the random model. The registered conjunction is mixed or inconclusive.",
+    "review": "Each of the four rejections has two-sided rank probability 2/2049 below the familywise cutoff 1/160. None of the other four comparisons rejects. All six isolated flavour copies remain excluded from the spacing test exactly as registered."
+  },
+  "su3_probes_statistics_20261220": {
+    "title": "Matched reference validation, residual bounds and eight statistical decisions",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/STATISTICS.md",
+    "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+    "path": "algorithms/physical_probes_20261220/STATISTICS.md",
+    "finding": "At 143 levels the held-out control gives 0 structured false positives and 70 random misses in 2048 trials each. The stronger joint miss cutoff is 83. Both probes retain 141 adjacent ratios and all 123 long windows.",
+    "review": "The independent checker reconstructs both reference ensembles and sums 577818 ratio intervals and 504054 long intervals over 4098 spectra. Integer and interval tests agree. Replays use the same seeds and do not add statistical trials."
+  },
+  "su3_probes_replay_20261220": {
+    "title": "Complete cold replay and immutable input and output records",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/receipt.txt",
+    "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+    "path": "algorithms/physical_probes_20261220/receipt.txt",
+    "finding": "The fresh reproduction used 239.794745 child CPU seconds and at most 658898944 bytes in a child. All eight decompressed data files match the original calculation.",
+    "review": "The initial missing-library failure and identical structured rows are recorded. The independent methods share the original gauge conventions and the fixed physical scope. Both published files and the regenerated data pass the arithmetic checks."
   }
 }

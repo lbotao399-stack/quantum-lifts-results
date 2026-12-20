@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — Two complete physical correlators and their matched 143-level test raise the score to 89
+
+Commit `6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533` completes [L-G03](unified/MILESTONES.md#l-g03) and [L-G04](unified/MILESTONES.md#l-g04) under the [prospective registration](../algorithms/physical_probes_20261220/REGISTRATION.md). The [physical block](../algorithms/physical_probes_20261220/PHYSICAL.md) has 145 multiplicities at SU(3) level 26, each with a flavour triplet. The [direct correlators](../algorithms/physical_probes_20261220/MARKS.md) retain the 142 stable and one additional direction together, with two separate singletons. The [eight comparisons](../algorithms/physical_probes_20261220/STATISTICS.md) give a mixed or inconclusive result in the weak limit. The local and long-range statistics reject different reference models. The [replay](../algorithms/physical_probes_20261220/receipt.txt) includes all published spectra and all 4096 control trials.
+
+The unchanged rubric gives **89/100**, with **56/67 gates met**. No scaling or strong-chaos conclusion is inferred.
+
 ## 2026-12-20 — The complete physical R-007 channel raises the score to 87
 
 Scientific commit `299e58073a5ee74a4fb1752e7997328d4b61acf3` meets [L-E03](unified/MILESTONES.md#l-e03) on the [registered SU(3) channel](../algorithms/su3_primary_20261220/REGISTRATION.md). The [physical census](../algorithms/su3_primary_20261220/CHANNEL.md) gives survivor multiplicities 268, 560 and 644. The lowest multiplicities 1, 14 and 8 include all possible partners. The [five rational systems](../algorithms/su3_primary_20261220/RADIAL.md) give the complete forms and the length-seven descent from level 24. The [separated Ward identity](../algorithms/su3_primary_20261220/WARD.md) proves physical perturbative survival through 30 and fixes the renormalized continuation in the given metric frame. The [independent review](../algorithms/su3_primary_20261220/receipt.txt) confirms all 72584 orthogonality equations and 236 form entries.

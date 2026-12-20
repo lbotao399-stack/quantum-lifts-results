@@ -2910,12 +2910,17 @@
     {
       "title": "Two physical probes are fully computed on usable survivor blocks",
       "scope": "The prospectively fixed complete blocks from G01; sample sizes follow the power requirement in G02.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "fortuity",
-        "chaos_paper"
+        "chaos_paper",
+        "su3_probes_plan_20261220",
+        "su3_probes_domain_20261220",
+        "su3_probes_matrices_20261220",
+        "su3_probes_result_20261220",
+        "su3_probes_replay_20261220"
       ],
-      "next_action": "Generate a complete survivor block large enough for the predeclared test and evaluate both physical observables.",
+      "next_action": "Use the same physical probes on prospectively selected blocks for the separate scaling test.",
       "id": "L-G03",
       "track": "G",
       "points": 1,
@@ -2927,17 +2932,61 @@
         "L-G01",
         "L-G02"
       ],
-      "receipts": [],
-      "assessment": "No complete physical probe matrices are public. The one-dimensional omega block has zero adjacent gaps and cannot provide a spacing sample."
+      "receipts": [
+        {
+          "command": "cd algorithms/physical_probes_20261220 && python3 -B -u run.py /tmp/su3-physical-probes",
+          "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+          "path": "algorithms/physical_probes_20261220/receipt.txt",
+          "sha256": "129fd063d706790895027a0b7634b1ca5c02d9ecdf97f7e7605dde407cfa6807",
+          "exit_code": 0,
+          "independent_review": "Full signed words reproduce every terminal coupling. Reversing the contraction order leaves the rational arrays unchanged. Kronecker products at 1000033 verify all 61353 within-length entries. The independent residual test uses the unrounded rational pencil in two bases.",
+          "other_sha256": {
+            "MARKS.md": "e784facec7f16d5fe5902c199d9fcb3ef5a312e79e8bc1f515e2e9d44fbb525d",
+            "PHYSICAL.md": "a299d88957f3647d313634740f2bf9de1c3f3b7deb329c1407b1a04232f4bb4d",
+            "README.md": "a52c5ad54a230d6f629030d43a2b548627c6ce4d10d6059a6f940e6170962c09",
+            "REGISTRATION.md": "df6603f91b184bdd15243e9c45f63f81f27599f09f442544c95a9c673efcefd0",
+            "STATISTICS.md": "dd38afc6d229b7e99301176543ab87873feacfc8f0082bd1cc37e1e0e29dec7f",
+            "branch.py": "1cb0667267d45278044f7382262d38c950ed5f6dfe613d1554d1ff73e2371038",
+            "check_words.py": "7ac265a9173f71f393471516fade566aad0d2ccf891f2c50039a4bc17fafa954",
+            "data/branch.json": "3d394f8e454180d22a3302dd9d51da6d7df01aaaa2e590940812a3d0948c5a08",
+            "data/energy.vectors.gz": "c5293a4561ae0f9af6a817eb5739d4dfcab00cd870f18d24a10acd79926f4807",
+            "data/forms.json.gz": "9f74861a65abda694c706848bfa0cd2da9e791891f2785e2812f0198f9185dff",
+            "data/internal.vectors.gz": "5e9302e01ee78cc1dc8c76313cf10f3e58c5db00952e06bc59b7873f67fc6c1f",
+            "data/random.jsonl.gz": "68f2360545eff329f1dcbb3a6b6b9c29ea1e545c55079162e499d0462a5f2f84",
+            "data/references.json": "c437eae21c5044ec7e4bffffacced1e1442c935546cd017e2a9634dc2bcb2534",
+            "data/spectrum.json": "0b31d145956f3389564307ebcae431db5a1523703de91f2d8392b522b3973d0a",
+            "data/structured.jsonl.gz": "19da2f63614a66ea7f62f44cb21e76badda86aacdc846bb9a0b5d9a3aa27860e",
+            "forms.py": "91fdacecf54a79e9d14f3e456f7dd4daf12db2d685ef75b49b5749bbb2674421",
+            "inputs.json": "feb111336eee9452f2f3c9c273fc6f3c98dc37508978b3f668fea77835d70765",
+            "marks.cpp": "c36927d5f4188eb55453b1b2178c2d66c3daf8a4dacf926fb1b09e204d6000c2",
+            "reference.py": "98cbd604cff055e4cf69987c1ce938ddb1203595ca85615d357ee660c391d6ac",
+            "residual.cpp": "f7cf799e56b8cf026267ce9f6e13131c0058d0eac70d6482ce03d0ff22e5c415",
+            "review_forms.py": "0038fe50bb1926cecb852387d0b33bf1c81b5ce727c2de695dc06a37ac9d68ca",
+            "review_statistics.py": "361e5476c795ed1c646e4ad20a77ab594d991b16b08f3ce160c48bf8a788d7f7",
+            "run.py": "e61c7cc223a6ef5aa09dd1bc0c558668cb64f2acb1378fb3782de53de509936b",
+            "seeds.txt": "0ce4d9aa0c5e3cea505a559a3372447cdd3ace142ea62a47274c62344cef91b7",
+            "solve.py": "7420a8a190714252f45a7fb81ab3efa7b5e308d65f85da2f1655fbc7f577d943",
+            "spectrum.py": "b151c02eae1291179bfa91954714d544f53b4ecb4d6e42177e2b365d4876f9a6",
+            "states.cpp": "52fc0875ffe10d19abf16024c6951f45445f4c7c2b2408b6604ab1410cc44b65",
+            "statistics143.py": "282161befc662d7204e63071fe48e5e1cb9fe37ed7b19790d1ab098fd3dd8d4d"
+          }
+        }
+      ],
+      "assessment": "The registered SU(3) level-26 direct correlators include all 145 multiplicities with three flavour components and the complete physical Gram in the fixed-rank weak limit. Each probe has 143 distinct levels in the scalar-commutant sector and two distinct isolated levels. Limiting length selection, all mixed entries, renormalization and the discrete weak-cusp hypotheses are explicit."
     },
     {
       "title": "A finite-block chaos test has reproducible statistical conclusions",
       "scope": "The complete target and control datasets from G02/G03.",
-      "status": "open",
+      "status": "met",
       "evidence": [
-        "chaos_paper"
+        "chaos_paper",
+        "su3_probes_result_20261220",
+        "su3_probes_statistics_20261220",
+        "su3_probes_replay_20261220",
+        "su3_probes_plan_20261220",
+        "su3_probes_matrices_20261220"
       ],
-      "next_action": "Run the frozen analysis once on the complete dataset and preserve every result, including failed hypotheses.",
+      "next_action": "Retain the mixed outcome. A scaling result requires the independent L-G05 coverage and control.",
       "id": "L-G04",
       "track": "G",
       "points": 1,
@@ -2948,8 +2997,47 @@
         "L-G02",
         "L-G03"
       ],
-      "receipts": [],
-      "assessment": "No target spectra or statistical analysis were located in the audited public files."
+      "receipts": [
+        {
+          "command": "cd algorithms/physical_probes_20261220 && python3 -B -u run.py /tmp/su3-physical-probes",
+          "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+          "path": "algorithms/physical_probes_20261220/receipt.txt",
+          "sha256": "129fd063d706790895027a0b7634b1ca5c02d9ecdf97f7e7605dde407cfa6807",
+          "exit_code": 0,
+          "independent_review": "The independent checker reconstructs both reference ensembles and sums 577818 ratio intervals and 504054 long intervals over 4098 spectra. Integer and interval tests agree. Replays use the same seeds and do not add statistical trials.",
+          "other_sha256": {
+            "MARKS.md": "e784facec7f16d5fe5902c199d9fcb3ef5a312e79e8bc1f515e2e9d44fbb525d",
+            "PHYSICAL.md": "a299d88957f3647d313634740f2bf9de1c3f3b7deb329c1407b1a04232f4bb4d",
+            "README.md": "a52c5ad54a230d6f629030d43a2b548627c6ce4d10d6059a6f940e6170962c09",
+            "REGISTRATION.md": "df6603f91b184bdd15243e9c45f63f81f27599f09f442544c95a9c673efcefd0",
+            "STATISTICS.md": "dd38afc6d229b7e99301176543ab87873feacfc8f0082bd1cc37e1e0e29dec7f",
+            "branch.py": "1cb0667267d45278044f7382262d38c950ed5f6dfe613d1554d1ff73e2371038",
+            "check_words.py": "7ac265a9173f71f393471516fade566aad0d2ccf891f2c50039a4bc17fafa954",
+            "data/branch.json": "3d394f8e454180d22a3302dd9d51da6d7df01aaaa2e590940812a3d0948c5a08",
+            "data/energy.vectors.gz": "c5293a4561ae0f9af6a817eb5739d4dfcab00cd870f18d24a10acd79926f4807",
+            "data/forms.json.gz": "9f74861a65abda694c706848bfa0cd2da9e791891f2785e2812f0198f9185dff",
+            "data/internal.vectors.gz": "5e9302e01ee78cc1dc8c76313cf10f3e58c5db00952e06bc59b7873f67fc6c1f",
+            "data/random.jsonl.gz": "68f2360545eff329f1dcbb3a6b6b9c29ea1e545c55079162e499d0462a5f2f84",
+            "data/references.json": "c437eae21c5044ec7e4bffffacced1e1442c935546cd017e2a9634dc2bcb2534",
+            "data/spectrum.json": "0b31d145956f3389564307ebcae431db5a1523703de91f2d8392b522b3973d0a",
+            "data/structured.jsonl.gz": "19da2f63614a66ea7f62f44cb21e76badda86aacdc846bb9a0b5d9a3aa27860e",
+            "forms.py": "91fdacecf54a79e9d14f3e456f7dd4daf12db2d685ef75b49b5749bbb2674421",
+            "inputs.json": "feb111336eee9452f2f3c9c273fc6f3c98dc37508978b3f668fea77835d70765",
+            "marks.cpp": "c36927d5f4188eb55453b1b2178c2d66c3daf8a4dacf926fb1b09e204d6000c2",
+            "reference.py": "98cbd604cff055e4cf69987c1ce938ddb1203595ca85615d357ee660c391d6ac",
+            "residual.cpp": "f7cf799e56b8cf026267ce9f6e13131c0058d0eac70d6482ce03d0ff22e5c415",
+            "review_forms.py": "0038fe50bb1926cecb852387d0b33bf1c81b5ce727c2de695dc06a37ac9d68ca",
+            "review_statistics.py": "361e5476c795ed1c646e4ad20a77ab594d991b16b08f3ce160c48bf8a788d7f7",
+            "run.py": "e61c7cc223a6ef5aa09dd1bc0c558668cb64f2acb1378fb3782de53de509936b",
+            "seeds.txt": "0ce4d9aa0c5e3cea505a559a3372447cdd3ace142ea62a47274c62344cef91b7",
+            "solve.py": "7420a8a190714252f45a7fb81ab3efa7b5e308d65f85da2f1655fbc7f577d943",
+            "spectrum.py": "b151c02eae1291179bfa91954714d544f53b4ecb4d6e42177e2b365d4876f9a6",
+            "states.cpp": "52fc0875ffe10d19abf16024c6951f45445f4c7c2b2408b6604ab1410cc44b65",
+            "statistics143.py": "282161befc662d7204e63071fe48e5e1cb9fe37ed7b19790d1ab098fd3dd8d4d"
+          }
+        }
+      ],
+      "assessment": "Both SU(3) probes reject the structured reference in the adjacent statistic and the random reference in the long statistic. The fixed result is mixed or inconclusive. All 4096 matched references, 4098 spectra, eight comparisons and integer residual checks are supplied. The claim is confined to the fixed-rank weak limit."
     },
     {
       "title": "Rank, charge and coupling dependence are resolved",
@@ -2971,7 +3059,7 @@
         "L-G04"
       ],
       "receipts": [],
-      "assessment": "There is no growing physical chaos dataset, and no controlled continuation from weak coupling to the black-hole regime."
+      "assessment": "A single registered SU(3) block gives a mixed weak-limit result. Neither the full three-rank charge sequence nor any strong-coupling inference follows from it."
     },
     {
       "title": "Fortuity, lifting and chaos are connected by a controlled predictive test",

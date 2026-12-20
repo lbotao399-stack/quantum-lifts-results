@@ -2,7 +2,9 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
-**Current unified score on December 20, 2026 is [87/100](research-roadmap/unified/SCORECARD.md), with 54/67 gates met.** The [physical SU(3) R-007 channel](algorithms/su3_primary_20261220/README.md) earns L-E03 (+1). Its 1 incoming, 14 central and 8 outgoing primary multiplets have [exact radial forms](algorithms/su3_primary_20261220/RADIAL.md). The [perturbative Ward proof](algorithms/su3_primary_20261220/WARD.md) uses separated insertions. The charge-one microscopic current remains open.
+**Current unified score on December 20, 2026 is [89/100](research-roadmap/unified/SCORECARD.md), with 56/67 gates met.** The [two SU(3) physical probes and matched test](algorithms/physical_probes_20261220/README.md) earn L-G03 and L-G04 (+2). The complete 143-level sector rejects the structured model locally and the random model over twenty gaps. The registered result is mixed or inconclusive in the fixed-rank weak limit.
+
+**The December 20 assessment recorded 87/100, with 54/67 gates met.** The [physical SU(3) R-007 channel](algorithms/su3_primary_20261220/README.md) earns L-E03 (+1). Its 1 incoming, 14 central and 8 outgoing primary multiplets have [exact radial forms](algorithms/su3_primary_20261220/RADIAL.md). The [perturbative Ward proof](algorithms/su3_primary_20261220/WARD.md) uses separated insertions. The charge-one microscopic current remains open.
 
 **The December 20 assessment recorded 86/100, with 53/67 gates met.** The complete [SO(11) full-jet census through 36](algorithms/so11_window_20261220/README.md) earns F-C05 (+1). All 219,464 blocks pass the [independent checks](algorithms/so11_window_20261220/receipt.txt). The 593,499,017 classical dimensions leave 53,400 modulo stable classes and products.
 

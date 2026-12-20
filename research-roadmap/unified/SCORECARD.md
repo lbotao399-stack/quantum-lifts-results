@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**87/100**; raw earned points **87/100**; **54/67** gates met.
+**89/100**; raw earned points **89/100**; **56/67** gates met.
 
 Rubric 1.0 · 2026-12-20 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **42**. Net official change from the fixed baseline: **+42**.
+New scientific gate points after the merger: **44**. Net official change from the fixed baseline: **+44**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -20,8 +20,8 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | D · Physical understanding and prediction / 物理 | 11 | 13 |
 | E · Perturbative lifts / 微扰提升 | 19 | 20 |
 | F · Physical instanton programme / 非微扰 | 3 | 8 |
-| G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **87** | **100** |
+| G · Physical chaos programme / 混沌 | 4 | 6 |
+| **Total** | **89** | **100** |
 
 ## High-score thresholds
 
@@ -98,8 +98,8 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-E08](MILESTONES.md#l-e08) | Higher instanton orders are controlled by a theorem | 0 / 1 | open |
 | [L-G01](MILESTONES.md#l-g01) | A permitted physical chaos diagnostic is defined | 1 / 1 | met |
 | [L-G02](MILESTONES.md#l-g02) | The chaos-analysis pipeline passes matched controls | 1 / 1 | met |
-| [L-G03](MILESTONES.md#l-g03) | Two physical probes are fully computed on usable survivor blocks | 0 / 1 | open |
-| [L-G04](MILESTONES.md#l-g04) | A finite-block chaos test has reproducible statistical conclusions | 0 / 1 | open |
+| [L-G03](MILESTONES.md#l-g03) | Two physical probes are fully computed on usable survivor blocks | 1 / 1 | met |
+| [L-G04](MILESTONES.md#l-g04) | A finite-block chaos test has reproducible statistical conclusions | 1 / 1 | met |
 | [L-G05](MILESTONES.md#l-g05) | Rank, charge and coupling dependence are resolved | 0 / 1 | open |
 | [L-G06](MILESTONES.md#l-g06) | Fortuity, lifting and chaos are connected by a controlled predictive test | 0 / 1 | open |
 
