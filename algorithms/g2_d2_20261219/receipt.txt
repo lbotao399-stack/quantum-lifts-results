@@ -1,0 +1,179 @@
+G2 level 36, length 13. Complete replay and separate checks, 20 December 2026 (Asia/Shanghai).
+SCRATCH denotes an existing parent directory. Both commands start with an empty private directory.
+
+Command   VECLIB_MAXIMUM_THREADS=2 OPENBLAS_NUM_THREADS=1 python3 -B -u verify.py --scratch "$SCRATCH"
+
+platform Darwin arm64 3.13.2 numpy 2.3.2 python-flint 0.9.0 flint 3.6.0
+97a5b8a0f4b196342df7041fc7f84aee831823f64088e2b8abb6b3ada007ddcf blocks.py
+19207adb46caae89e59c86eebaf7c69b4f47c99552ab95b195de1f265f59533b characters.py
+3a4014bba134e0c146ef4e707fbc1f85b26bc09b3b9255396de060cfc0b453ec colour.py
+d52138f9b247c2356a366f4d1e8d683653d06a13a99f245ec6d2481af4e4e9a7 field.cpp
+fd19640c787bc5a3ea8712e10893ad43e00211198f18d50ddbd33477b7ca4857 field.py
+aa4484db3071bbaf840e6a4245d76b78aa0d01765abc1bb95140cf494ed4a5ec filtered.py
+8282c66d673c567078ecdb6bf66e4919febabf2dcc42a52652b4de634b9c2c48 first_order.py
+cf24debefbb1f97b30aae481770c6b763172db938ad29fbe608dc01b98caf016 linear.py
+684f2cc3e9564475961d06df3e4d381fe2e187bf87313f595d7c9092ca3e2339 minors.npz
+dd32f524faf396c9e36704f0d22f6d2e2dd71bb645819db3fb8d450f6b4d9268 native.py
+093d3d5c90bd55b472ae305f25f59874329164d685aa6e8e3a0ed1d72581f620 products.py
+de4b69fdd96c892cd4b312fc8b5b0536192a91ba2f5f405d4025de5a3a284fb2 ranks.py
+442fee1e3ef666d61af16031380b46bbc4c3792a4a11404a7a49b448ff6130fb review.py
+18987edab10d8253f365ba3767d40b1ddee83b8ce5823f266b2e2886a9affa97 review_colour.py
+3995822b7c7f08a0af93166f678d501ca100f9a0f6aa1295ad97f5197bd5d4e2 review_slots.py
+1f194622b4cb6bd5074eabe7d3510737759a0159517055a46338d61373f64292 target.py
+d33df93b0cbc26e9c0026e62f985e543671e656c9d09d001020e42048ff5069e two.py
+016919cc4f2544d8ceded56463398846b3bd83829b3594887cb2a356744d7449 verify.py
+5f1072514e76ab428732b900560a5ccb7d2aa74ce2f2a56f549cf3d25d1119c8 witness.npz
+a5391aaf1c4fc4e0d8f7776755b6bf9a26d65f809a2ff7de60b70c96bdbc8933 young.py
+compiler Apple clang version 17.0.0 (clang-1700.6.4.2)
+starting arithmetic
+field arithmetic and elimination passed
+passed arithmetic seconds 1.7
+starting dimensions
+dimensions 666 12 34070 {'333': 170, '2233': 5928, '22223': 18396, '222222': 9576}
+dimensions 666 13 44798 {'233': 2703, '2223': 20538, '22222': 21557}
+dimensions 666 14 39069 {'33': 520, '223': 12181, '2222': 26368}
+dimensions 666 15 22111 {'23': 3587, '222': 18524}
+dimensions 5552 11 244320 {'44': 56, '234': 6045, '2224': 15400, '333': 2408, '2233': 55855, '22223': 120502, '222222': 44054}
+dimensions 5552 12 296789 {'34': 1120, '224': 10873, '233': 26418, '2223': 148096, '22222': 110282}
+dimensions 5552 13 239390 {'24': 3609, '33': 4498, '223': 90248, '2222': 141035}
+dimensions 5552 14 126254 {'4': 467, '23': 26437, '222': 99350}
+dimensions 44422 10 303806 {'35': 486, '225': 2977, '44': 444, '234': 19134, '2224': 34407, '333': 4959, '2233': 81638, '22223': 127129, '222222': 32632}
+dimensions 44422 11 347938 {'25': 1175, '34': 3805, '224': 26425, '233': 42497, '2223': 176703, '22222': 97333}
+dimensions 44422 12 262452 {'5': 165, '24': 8741, '33': 7387, '223': 112357, '2222': 133802}
+dimensions 44422 13 127480 {'4': 1010, '23': 32286, '222': 94184}
+passed dimensions seconds 119.1
+starting source
+unit minor 666-2233-233 2183
+unit minor 666-22223-2223 11558
+unit minor 666-222222-22222 7690
+source twelve 21437 including six transfers
+unit minor 666-233-33 520
+unit minor 666-2223-223 8980
+unit minor 666-22222-2222 13860
+unit minor 666-223-23 3201
+unit minor 666-2222-222 12508
+source 21437 23360 15709
+passed source seconds 590.4
+starting first
+unit minor 5552-22222-2222 73341
+unit minor 5552-2223-223+0 26320
+unit minor 5552-2223-223+1 40409
+unit minor hi12 7640
+unit minor 5552-24-4 467
+unit minor 5552-223-23 23519
+unit minor 5552-2222-222 67694
+first correction 147710 91680
+passed first seconds 971.1
+starting corrections
+products (5, 5, 5, 2) 12 M (296789, 126) 56
+zero differential 5552 12 239390 56
+unit minor hi11 30771
+high rank 30771 transferred 0
+cross 234 2223
+cross 2224 2223
+cross 2233 2223
+unit minor 5552-22223-2223+0 34266
+unit minor 5552-22223-2223+1 47084
+middle rank 81350 transferred 10
+cross 2224 22222
+unit minor 5552-222222-22222 36694
+pure rank 36694 transferred 235 total 149060
+boundary plus products 149079
+passed corrections seconds 401.9
+starting quantum
+q1 paths (6, 6, 6) (5, 5, 5, 2) 5 Counter({0: 292886, 2: 151637, 1: 141385})
+classical closure and first equation passed
+Q2 projected (6, 6, 6) (4, 4, 4, 2, 2) 5 151
+q1 paths (5, 5, 5, 2) (4, 4, 4, 2, 2) 5 Counter({0: 1691342, 2: 1635102, 1: 1510403})
+rank of classical images 1 nonzero rows 41313
+dual tests D, I, Z [[29, -121, -103], [-24, 103, -85], [-40, 95, -51], [86, 99, -64]]
+source (21557, 1) 13774 53cc077be3d978a0358152573d99041a955b1bf27b40e46053f0c96ad5ec7f80
+correction (110282, 1) 73022 7438596a5f65d7b808c581ce01b863e4b7fadeafb1e2adadcab8319b8890e539
+first (141035, 1) 140284 8462382b77c06d0118902167f9c0fc7231b5b15be79f579eee3710b0ec376870
+direct (133802, 1) 3763 f32323850db8872baf27e99322f6d350f8f2f73f3922231471c3ccdf28e9dd2f
+indirect (133802, 1) 133302 faab805b9e260af3e1a5540df600eaef2f7456c3ad8d16db68297badc872c8fe
+residual (133802, 1) 133303 eec62ecde304c8a8db0b45556a79113734f15b9926038025041247d03e4a6f58
+passed quantum seconds 240.6
+starting independent
+independent action (6, 6, 6) (6, 6, 6) 5 Q0 0
+independent action (6, 6, 6) (5, 5, 5, 2) 5 A 137367
+independent action (6, 6, 6) (5, 5, 5, 2) 5 B 136952
+independent action (5, 5, 5, 2) (5, 5, 5, 2) 5 Q0 140284
+independent action (6, 6, 6) (4, 4, 4, 2, 2) 5 D 3763
+independent action (5, 5, 5, 2) (4, 4, 4, 2, 2) 5 A 133294
+independent action (5, 5, 5, 2) (4, 4, 4, 2, 2) 5 B 133286
+independent action (4, 4, 4, 2, 2) (4, 4, 4, 2, 2) 4 Q0 0
+independent action (4, 4, 4, 2, 2) (4, 4, 4, 2, 2) 4 Q0 41313
+independent tests on direct (weighted), indirect, total [[18, 130, 148], [63, 103, 166], [105, 95, 200], [88, 99, 187]]
+independent split, first and second kernels agree
+passed independent seconds 25.0
+starting target
+zero transpose 44422 11 347938 4
+high minor 5 165
+high minor 33 7387
+high minor 24 7731
+unit minor 44422-2223-223 83402
+unit minor 44422-22222-2222 68464
+transfers 64 total 167213
+zero differential 44422 11 262452 12
+passed target seconds 780.3
+starting products
+products (4, 4, 4, 2, 2) 12 M (262452, 140) 56
+zero differential 44422 12 127480 8
+target pairing [[98, 116, -23, 81], [10, 100, -8, 44], [38, 1, 61, 100], [39, 75, -123, -76]] coordinates [32, -107, 125, 0]
+polynomial pairing [[63, -81, 70], [13, 1, 47], [58, 45, 82], [122, -84, 27]]
+unit minor 44422-24-4 1010
+unit minor 44422-223-23 28955
+unit minor 44422-2222-222 65270
+target rank bounds 167213 95235
+passed products seconds 292.8
+starting saturation
+unit minor wh10 58585
+high rank 58585 transferred 34
+cross 225 2223
+cross 234 2223
+cross 2224 2223
+cross 2233 2223
+unit minor 44422-22223-2223+0 14179
+unit minor 44422-22223-2223+1 47737
+unit minor 44422-22223-2223+2 30870
+middle rank 92786 transferred 445
+action [[-58, 42, -65, 96, -63, -92], [84, 83, -32, -3, -12, 108], [1, -88, 46, -101, -75, 40], [-41, 20, -87, -96, -48, -55], [-18, -10, -31, 110, 78, -94], [26, 91, 100, 86, -80, 68]] characteristic (constant first) [53, 65, 46, 59, 209, 130, 1]
+cross 2224 22222
+unit minor 44422-222222-22222 28453
+pure rank 28453 transferred 416 total 180719
+boundary plus cycles 180725
+passed saturation seconds 869.4
+FULL G2 D2 REPLAY PASSED seconds 4293.7
+Exit status 0
+
+Command   VECLIB_MAXIMUM_THREADS=2 OPENBLAS_NUM_THREADS=1 python3 -B -u checks/run.py
+
+94e7d886d259d1a1eb31ae1a7cddd6bb3dce34315818dbfe61aa7bcc46e38d10 checks/components.py
+018e63c4f6c689c277857a9553262d95653254884189f3869c50af2e6a46146f checks/dual.py
+de03448045a66489d860cc3ccf487684cf1a3ab50ce3434c55733176a8d97468 checks/multiplet.py
+8cee47e89d9564c3869e8be37b154b48c166ea945a37c84413cf45cab0c18c16 checks/run.py
+9246f4326c71fa668081ba0da9031b265dbcd7ea95429e6aedb883c835da7038 checks/source11.py
+compiler Apple clang version 17.0.0 (clang-1700.6.4.2)
+block sizes (1, 2) inputs 60 active 3 labelled entries 6
+block sizes (2, 2) inputs 144 active 18 labelled entries 72
+block sizes (2, 2, 2) inputs 1728 active 6 labelled entries 108
+independent transpose (2, 5) 1175 x 4 passed
+independent transpose (3, 4) 3805 x 4 passed
+independent transpose (2, 2, 4) 26425 x 4 passed
+independent transpose (2, 3, 3) 42497 x 4 passed
+independent transpose (2, 2, 2, 3) 176703 x 4 passed
+independent transpose (2, 2, 2, 2, 2) 97333 x 4 passed
+9246f4326c71fa668081ba0da9031b265dbcd7ea95429e6aedb883c835da7038 checks/source11.py
+compiler Apple clang version 17.0.0 (clang-1700.6.4.2)
+dimensions 9 1271 {'23333': 116, '222333': 578, '2222233': 483, '22222223': 85, '222222222': 9}
+dimensions 10 6082 {'3333': 66, '22333': 1178, '222233': 3050, '2222223': 1596, '22222222': 192}
+split 9 {4: 65, 3: 523, 2: 480, 1: 85, 0: 9} 1162
+dimensions 11 17549 {'2333': 806, '22233': 6344, '222223': 8331, '2222222': 2068}
+split 10 {4: 0, 3: 636, 2: 2588, 1: 1512, 0: 183} 4919
+dimensions 12 34070 {'333': 170, '2233': 5928, '22223': 18396, '222222': 9576}
+split 11 {3: 170, 2: 3745, 1: 6829, 0: 1886} 12630
+LENGTH ELEVEN CLASSICAL COHOMOLOGY ZERO
+level, weights, components [(36, 1, 1), (37, 6, 6), (38, 12, 15), (39, 16, 20), (40, 12, 15), (41, 6, 6), (42, 1, 1)]
+ADDITIONAL CHECKS PASSED
+Exit status 0
