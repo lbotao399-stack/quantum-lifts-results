@@ -1,0 +1,60 @@
+Apple clang version 17.0.0 (clang-1700.6.4.2)
+Python 3.13.2
+Orthogonal orientations, 20 December 2026 Asia/Shanghai
+Registration and replacement ordered bands. The first control had an empty one-dot alternative. No measurement used it.
+48cd4227fa5e1bfe0801a149c23f67fd74ed86c9
+2977a7b83775c1b9dc80616c1302c0872d793479
+An additional symbolic test found a spurious factor p in the draft simplification of the third-state minor for k=3. The original unsimplified determinant, data and contrasts did not change. Both simplifications are tested below.
+SHA256 including upstream inputs
+0e1595699414a975f93276ae231789d72c39bed354cae4588f97ffb3837fa6ff  BLOCKS.md
+781c0371c48ccc79d42da9edf97d26f022f156b47fec6f3ee690b4a23c636333  CONTROL.md
+6b6be4fd6219f639aac08e908e9fec157af330e20380213f3673c50823ac6969  README.md
+95f9d612268c3d4da34267dae974fb40ace08c1c081f7b03b08264123c0c044a  REGISTRATION.md
+f1ff9d806077f378bec1c6393142fcf13722bd366d45801d404e846c6dfd819d  RESPONSE.md
+f90d084e77bc2f455f0158ccaba1694efed684f720305d249cd7442d826bcbde  TEST.md
+7fa022aede58cbeabaf193ba71ce8954a39c9b4bbdcd4a41d09389548671f526  branches.cpp
+0f19b5dfd2278073c0c8d2743895645d579336f64176fd1ea791f87d6df686a9  selection.cpp
+aa4d9c42d90fbe9f61a3fa21cd180b0377be91a1fce2232dfafd5cda8b2b6829  measure.py
+5cfaeeac99f9470fbe9305516ea17fa77d692ab41d281fdb0345f72b1f32b06e  review.py
+5655aa14d64de194f309828dbaf849f2a05b61ebad1648f69e2a5d0a662821f9  selection.txt
+2cc4d660e0e048938895e832aa9ada3219d4813c6427f85b9b4f74e9c2c8c789  branches.txt
+38e248a83d0b73f7b58a2126736608382dc5fed5b4a293d3490f9a38be036077  data.json
+cace609fd2fd719a7b9ac08a86824a49988f5ac9c6246de069b205867bda9247  ../orthogonal_current_20261220/IDENTITIES.md
+57a9ecf80bcd22eea79e46dfb451b7833a60d238785572cbb3dbe6ad187f87b8  ../orthogonal_current_20261220/PHYSICAL.md
+562f52913a76b1a9c1c965d3db7019c1474c9a74a376d02219c104a05028c3e5  ../orthogonal_current_20261220/PAIR.md
+a299d88957f3647d313634740f2bf9de1c3f3b7deb329c1407b1a04232f4bb4d  ../physical_probes_20261220/PHYSICAL.md
+44285eb6fdd25882a5c03ad2826012ab593392beb41431d3f1784286c7a7202a  ../su_windows_20261220/PROOF.md
+aa12e09ccf5bb7facf24c697b02ffdde039499ecb847affd4c0232b30c892444  ../su3_primary_20261220/WARD.md
+Checks share the physical Wick dictionary, multiplicity characters and Ward inputs. The second character algorithm uses a logarithmic derivative and a tableau hook. The independent orientation calculation uses spectator branching and the traceless symmetric variance.
++../../../orient.nosync/replay.sh:17> c++ '-std=c++17' -Wall -Wextra -O3 selection.cpp -o ../../../orient.nosync/replay/selection
++../../../orient.nosync/replay.sh:18> c++ '-std=c++17' -Wall -Wextra -O3 branches.cpp -o ../../../orient.nosync/replay/branches
++../../../orient.nosync/replay.sh:19> ../../../orient.nosync/replay/selection
++../../../orient.nosync/replay.sh:20> cmp ../../../orient.nosync/replay/count selection.txt
++../../../orient.nosync/replay.sh:21> ../../../orient.nosync/replay/branches
+cached terminal weights 31904
++../../../orient.nosync/replay.sh:22> cmp ../../../orient.nosync/replay/checked branches.txt
++../../../orient.nosync/replay.sh:23> python3 -B -S measure.py
+p,k 13 1 m,h,t 1783038 73714 20038 contrasts 37/78 37/78 37/130 drop 15811247/61994843164917 15811247/61994843164917 15811247/103324738608195
+p,k 13 2 m,h,t 5212567 73714 126350 contrasts 37/78 37/78 829/2730 drop 63379187/706442087439972 63379187/706442087439972 1420036379/24725473060399020
+p,k 13 3 m,h,t 3067472 73714 107023 contrasts 123/260 123/260 2907/9100 drop 184116117/1223219582430560 184116117/1223219582430560 4351427253/42812685385069600
+p,k 15 1 m,h,t 20997367 811361 204488 contrasts 43/90 43/90 43/150 drop 433999129/19840022997089490 433999129/19840022997089490 433999129/33066704995149150
+p,k 15 2 m,h,t 66977815 811361 1345536 contrasts 43/90 43/90 91/300 drop 1422578761/201871243583838450 1422578761/201871243583838450 3010573657/672904145279461500
+p,k 15 3 m,h,t 43420799 811361 1279056 contrasts 329/690 329/690 2191/6900 drop 2336417517/216817060373424230 2336417517/216817060373424230 15559546443/2168170603734242300
+p,k 17 1 m,h,t 236491906 8614799 1999915 contrasts 49/102 49/102 49/170 drop 1595139749/814956997062304980 1595139749/814956997062304980 1595139749/1358261661770508300
+p,k 17 2 m,h,t 816390442 8614799 13965190 contrasts 49/102 49/102 1391/4590 drop 5654429501/9711760286171660292 5654429501/9711760286171660292 1123615919413/3059204490144072991980
+p,k 17 3 m,h,t 576667563 8614799 14573131 contrasts 106/221 106/221 3142/9945 drop 30106796492/36746275279185900363 30106796492/36746275279185900363 892410892244/1653582387563365516335
+54 tests 7477607524417968444426561120158899373665979506299851501261860179547966453008733382332154260594112833279904433328494947/21277201239622796923824605314499105914656789823845594284729803684977471259727203604549500168708355370842718332152643351424 less than 1350/150001
++../../../orient.nosync/replay.sh:24> python3 -B -S review.py
+13 1 pair 37/39 2/39 0 translation 0 1 0 contrasts 37/78 37/78 37/130
+13 2 pair 82/91 2/21 1/273 translation 0 37/39 2/39 contrasts 37/78 37/78 829/2730
+13 3 pair 6/7 12/91 1/91 translation 0 9/10 1/10 contrasts 123/260 123/260 2907/9100
+15 1 pair 43/45 2/45 0 translation 0 1 0 contrasts 43/90 43/90 43/150
+15 2 pair 329/360 1/12 1/360 translation 0 43/45 2/45 contrasts 43/90 43/90 91/300
+15 3 pair 7/8 7/60 1/120 translation 0 21/23 2/23 contrasts 329/690 329/690 2191/6900
+17 1 pair 49/51 2/51 0 translation 0 1 0 contrasts 49/102 49/102 49/170
+17 2 pair 424/459 2/27 1/459 translation 0 49/51 2/51 contrasts 49/102 49/102 1391/4590
+17 3 pair 8/9 16/153 1/153 translation 0 12/13 1/13 contrasts 106/221 106/221 3142/9945
+alternate family false-positive bound below 1/10000000
+mixed controls, congruences, protected derivatives, all 54 decisions passed
++../../../orient.nosync/replay.sh:25> set +x
+Exit status 0
