@@ -1,0 +1,120 @@
+Reference freeze for L-C10, 20 December 2026
+Shared inputs at 89c6476a8b36e419f9e6c550fc71c69989f712ef.
+Environment and protocol in BASELINE.md. /usr/bin/time -l, seconds, bytes.
+Selected original log lines. All benchmark commands exited zero.
+All commands with --record can be checked by omitting that flag.
+No prepopulated work directory. Temporary parent paths omitted.
+
+From algorithms/su_windows_20261220 (primary and secondary excerpts
+from receipt.txt with full inputs and hashes in that file)
+python3 -B -u verify.py --colours 3 --record
+matched su3.json.gz 513005 d0be1ffe0d5136436dbbfb8fe61b6422f3cb79f04d11fc48a2c90ee20e8f848d
+matched su3.csv.gz 9620620 1fc9e6f9c8927561c47015f18f11bc175f5dc840d126eb6dbaf6f026d6c304e9
+matched su3-summary.json 630 a414b03a53ae7c71c46eceba04fbbd90348857af596e98fcf34b8d26f69bc5a9
+SU(3) COMPLETE WINDOW PASSED 2903.0 seconds
+     2903.17 real      2905.67 user        33.78 sys
+          4652679168  maximum resident set size
+Exit status 0
+python3 -B -u checks/alternate.py --colours 3
+MATCHED COMPLETE SUBDIAGRAMS 3 128
+      167.19 real       166.93 user         1.82 sys
+          1028718592  maximum resident set size
+Exit status 0
+python3 -B -S review.py --colours 3
+review.py 7a8a97169ff04c535616ca6121fb8815c56eede3306df1bfa0d1510b11c8c9a5
+verified SU 3 diagrams 424 weight contributions 1269076 parity blocks 172270 charges 7364
+cohomology 15945940 excess 441 joint quotient 417
+        2.78 real         2.73 user         0.04 sys
+           357416960  maximum resident set size
+python3 -B -S checks/windows.py --colours 3
+e9b76937a86e79aef4ee063b7c5fb970514e3329345dc5377f16707501631339 su3-two-degree14-rotations-stable-products.json
+9b24133bb063f7bfe119a16eaf8c186420f1d574641931cb4f3abfc9ea25f7c6 su3-two-degree14-rotations-descendants.json
+matched prior SU 3 positive charges 6013 previous excess weights 161
+total {'blocks': 172270, 'charges': 7364, 'classical': 15945940, 'historical_positive_charges': 6013, 'nonzero_blocks': 40052, 'nonzero_charges': 7341, 'outside_stable': 441, 'proper_products': 15941603, 'quotient_by_products_and_translations': 417, 'quotient_by_stable_products_and_translations': 312, 'stable_image': 15945499, 'translated_modulo_products': 3920, 'translated_modulo_stable': 129, 'translations': 6758135}
+00eed25fbcbc7579f39e38c94da33bd1c7f3b5b22e344b888a2a5f3468e45d09 su3-levels.csv
+        0.44 real         0.43 user         0.00 sys
+            30818304  maximum resident set size
+
+From algorithms/frontier_20261220
+python3 -B -u reference.py --record
+Darwin arm64 3.13.2 2.3.2 0.9.0 3.6.0
+9d3d5f45f041f507d0cec259ccad49774ffd801e37567b936a492ef220b8e5af frontier_20261220/reference.py
+a89fc8fcf366ecb05c8db837006d172e91ebd01a3678b42fec343fecf27e47a3 frontier_20261220/manifest.py
+19207adb46caae89e59c86eebaf7c69b4f47c99552ab95b195de1f265f59533b g2_d2_20261219/characters.py
+3a4014bba134e0c146ef4e707fbc1f85b26bc09b3b9255396de060cfc0b453ec g2_d2_20261219/colour.py
+fd19640c787bc5a3ea8712e10893ad43e00211198f18d50ddbd33477b7ca4857 g2_d2_20261219/field.py
+d52138f9b247c2356a366f4d1e8d683653d06a13a99f245ec6d2481af4e4e9a7 g2_d2_20261219/field.cpp
+cf24debefbb1f97b30aae481770c6b763172db938ad29fbe608dc01b98caf016 g2_d2_20261219/linear.py
+093d3d5c90bd55b472ae305f25f59874329164d685aa6e8e3a0ed1d72581f620 g2_d2_20261219/products.py
+8282c66d673c567078ecdb6bf66e4919febabf2dcc42a52652b4de634b9c2c48 g2_d2_20261219/first_order.py
+a5391aaf1c4fc4e0d8f7776755b6bf9a26d65f809a2ff7de60b70c96bdbc8933 g2_d2_20261219/young.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+6e4b46eae91beabfea0ade49597ec4d52d637e4476e3e20e8dddf92d22df347d su_windows_20261220/classical.py
+e18bb8feb0adb2cdb64caf6d16a062fe1889aeae48293bda9a09244d7bf3057f su_windows_20261220/chain.py
+dcefedfeb20e3b21a45acb03761a2d1763da37b667e87420de6041c5d1812fb7 su_windows_20261220/insert.cpp
+Apple clang version 17.0.0 (clang-1700.6.4.2)
+16 (2, 2, 1) [0, 0, 0, 0, 1, 0] resident 50888704
+32 (5, 2) [0, 0, 0, 0, 0, 0, 1, 0] resident 53460992
+48 (6, 1, 1) [0, 0, 0, 0, 0, 0, 3, 0, 0] resident 60440576
+64 (2, 2, 1, 1, 1, 1) [0, 0, 0, 0, 3, 0, 0, 0, 0] resident 62734336
+80 (4, 3, 2) [0, 0, 0, 0, 0, 0, 4, 0, 1, 0] resident 70352896
+96 (10,) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2] resident 76267520
+112 (5, 2, 2, 1) [0, 0, 0, 0, 0, 0, 7, 0, 4, 0, 0] resident 87326720
+128 (3, 2, 2, 1, 1, 1) [0, 0, 0, 0, 4, 0, 10, 0, 2, 0, 0] resident 93732864
+144 (6, 2, 2, 1) [0, 0, 0, 0, 0, 0, 3, 0, 11, 0, 0, 0] resident 159186944
+scratch bytes 33280955
+g2-23.csv.gz 1048241 8e72518d86c0928d7c469e66cb5821936bfa4491a29b10ef9a3054ec8ef97af5
+g2-23.json.gz 56738 54de4ac9f5b00f930d1d84cac0ce8b74fedf1aeda7edfb94245e9e7f93b1e387
+g2-23-summary.json 12108 377e644dbfb3087e27b900bb47b32424ead74b63570d33464f450887723b42ca
+G2 23 all diagrams 153 totals {'charges': 2503, 'finite_cochains': 9531209, 'classical': 238209, 'stable': 238209, 'outside_proper': 2975, 'quotient': 321, 'blocks': 22911, 'nonzero_cochain_blocks': 12530, 'nonzero_blocks': 5589, 'nonzero_charges': 2471, 'incoming': 4646500, 'outgoing': 4646500, 'translations': 95726, 'translation_stable': 95726, 'proper': 235234, 'translation_proper': 93072}
+G2 level 22 {'charges': 360, 'finite_cochains': 2374887, 'incoming': 1158867, 'outgoing': 1158867, 'classical': 57153, 'stable': 57153, 'proper': 56772, 'translations': 23181, 'translation_stable': 23181, 'translation_proper': 22800, 'outside_stable': 0, 'outside_proper': 381, 'quotient': 0, 'outside_stable_and_translations': 0, 'blocks': 3849, 'nonzero_cochain_blocks': 2124, 'nonzero_blocks': 939, 'nonzero_charges': 357}
+G2 level 23 {'charges': 390, 'finite_cochains': 5054112, 'incoming': 2480808, 'outgoing': 2480808, 'classical': 92496, 'stable': 92496, 'proper': 92094, 'translations': 38076, 'translation_stable': 38076, 'translation_proper': 37674, 'outside_stable': 0, 'outside_proper': 402, 'quotient': 0, 'outside_stable_and_translations': 0, 'blocks': 4284, 'nonzero_cochain_blocks': 2442, 'nonzero_blocks': 1014, 'nonzero_charges': 390}
+G2 THROUGH 23 COMPLETE REFERENCE PASSED
+       27.25 real        24.14 user         0.81 sys
+           229261312  maximum resident set size
+python3 -B -u dense.py --record
+2a55cba5680d38e84ad3f036bab4a30ce465d1ed0f241107c376c2e623755b57 dense.py
+G2 20 (2, 1, 1, 1, 1) [0, 0, 2, 1, 3, 1, 0] [0, 0, 1, 0, 0, 0, 0] [0, 0, 1, 0, 0, 0, 0]
+G2 40 (4, 3) [0, 0, 0, 0, 0, 3, 0, 0] [0, 0, 0, 0, 0, 0, 1, 0] [0, 0, 0, 0, 0, 0, 1, 0]
+G2 60 (5, 1, 1, 1) [0, 0, 0, 0, 0, 2, 10, 2, 0] [0, 0, 0, 0, 0, 0, 2, 0, 0] [0, 0, 0, 0, 0, 0, 2, 0, 0]
+G2 80 (4, 2, 2, 1) [0, 0, 0, 0, 13, 38, 76, 52, 9, 0] [0, 0, 0, 0, 1, 0, 6, 0, 1, 0] [0, 0, 0, 0, 1, 0, 6, 0, 1, 0]
+G2 100 (3, 3, 2, 2) [0, 0, 0, 2, 20, 58, 126, 136, 55, 4, 0] [0, 0, 0, 0, 1, 0, 4, 0, 2, 0, 0] [0, 0, 0, 0, 1, 0, 4, 0, 2, 0, 0]
+G2 120 (6, 3, 1) [0, 0, 0, 0, 0, 0, 7, 45, 44, 11, 0] [0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0] [0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 0]
+G2 140 (6, 4, 1) [0, 0, 0, 0, 0, 0, 6, 60, 104, 87, 20, 0] [0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 2, 0] [0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 2, 0]
+G2 152 (11,) [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+c513496bb7fdc226faf20d1bad24dd480ddd2cf9139b3cac59bcb326b28e7f60 g2-23-239.json
+ALL 152 POSITIVE-DEGREE G2 DIAGRAMS AT 239 PASSED
+       29.89 real        26.02 user         0.60 sys
+           227917824  maximum resident set size
+python3 -B -S native_counts.py 23
+diagrams 54de4ac9f5b00f930d1d84cac0ce8b74fedf1aeda7edfb94245e9e7f93b1e387 native 8e72518d86c0928d7c469e66cb5821936bfa4491a29b10ef9a3054ec8ef97af5
+G2 through 23 2503 charges 22911 native blocks 238209 classes
+ROOT DENOMINATOR, TAYLOR MULTIPLICITIES AND TRANSLATIONS PASSED
+        0.45 real         0.44 user         0.00 sys
+            67469312  maximum resident set size
+
+Development (excluded from resource limits). See prior receipt for SU3.
+Initial G2 signed character pilot, no output reused
+       22.92 real        22.17 user         0.31 sys
+           177340416  maximum resident set size
+Second-prime draft failed, repeated keyword PYTHONHASHSEED. Exit 1.
+        0.01 real         0.01 user         0.00 sys
+            17514496  maximum resident set size
+Second-prime draft failed, import priority for local field module. Exit 1.
+        0.97 real         0.70 user         0.15 sys
+           217399296  maximum resident set size
+Both issues corrected before the independent run above.
+Frontier shapes were also counted for planning. No trial of the
+proposed acceleration or extension benchmark used here.
+
+Local raw SHA-256
+2a55cba5680d38e84ad3f036bab4a30ce465d1ed0f241107c376c2e623755b57  dense.py
+a89fc8fcf366ecb05c8db837006d172e91ebd01a3678b42fec343fecf27e47a3  manifest.py
+f148afc6e45b194a1bdfcb25089f53ac3c1268a8b4a11f7c059ba4517cef71a4  native_counts.py
+9d3d5f45f041f507d0cec259ccad49774ffd801e37567b936a492ef220b8e5af  reference.py
+c513496bb7fdc226faf20d1bad24dd480ddd2cf9139b3cac59bcb326b28e7f60  data/g2-23-239.json
+377e644dbfb3087e27b900bb47b32424ead74b63570d33464f450887723b42ca  data/g2-23-summary.json
+c5062181c744ba82d4c596439475ec03dd6fe1bc934d76bd08941a1e1cefff04  data/g2-23.csv.gz
+56c544a5e60cefc47469e00c579079f1bfcd05b36e3776a05eb184442d407a49  data/g2-23.json.gz
+dc1b3b4ea70576e6f66bb6fd04e5bd0643e4a1f6db0b34d21cf34f88251d8222  REGISTRATION.md
+1d11b327edc84158facead1d99dea8eb83457f833c41411c5d9f390282e55f7e  BASELINE.md
