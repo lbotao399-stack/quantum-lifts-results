@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — The complete three- and four-colour census raises the score to 83
+
+Scientific commit `9c758df6a3c6fa7387c848e04d3b55734cdb25fe` completes [L-B06](unified/MILESTONES.md#l-b06). The [native census](../algorithms/su_windows_20261220/README.md) resolves all 172,270 three-colour blocks through level 30 and 121,682 four-colour blocks through 28. The [four-colour calculation](../algorithms/su_windows_20261220/FOUR.md) proves rank eight of the stable products in a nine-dimensional multiplicity space. Its six weights constitute one previously reported multiplet.
+
+The [replays](../algorithms/su_windows_20261220/receipt.txt) include the initial failures, all frozen charges and a second-prime calculation at the decisive diagrams. L-B10 and L-D10 still need their larger domains. The unchanged rubric gives **83/100**, with **50/67 gates met**.
+
 ## 2026-12-20 — First incoming fourth differential raises the score to 82
 
 Scientific commit `4362451ed8f5f533d163c9520a8f08e6c1d16a35` completes [F-E06](unified/MILESTONES.md#f-e06). At SO(17) the [level-60 chain](../algorithms/so_d4_20261220/README.md) gives `-14400` times the tenth pure power. The [proof](../algorithms/so_d4_20261220/PROOF.md) keeps both independent earlier directions and every homogeneous correction. The [native and shear replays](../algorithms/so_d4_20261220/receipt.txt) agree on all fifteen rational entries. The result concerns the relative supercharge differential in undeformed N=4 SYM.

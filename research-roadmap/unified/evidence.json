@@ -1947,5 +1947,37 @@
     "path": "algorithms/orthogonal_descent_20261219/ALL_POWERS.md",
     "finding": "The reciprocal coefficient matrices are invertible for every admissible c and d. The proposed first order remains an upper bound at every invisible nonzero power. Equality fails at SO(17), p=10, and along its fourth-order family.",
     "review": "576 exact coefficient matrices agree with both reciprocity reductions and the leading minors. The registered orders 15, 17 and 21 have only been established as upper bounds."
+  },
+  "su_windows_20261220": {
+    "title": "Complete SU3 through 30 and SU4 through 28 with both dotted directions",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c758df6a3c6fa7387c848e04d3b55734cdb25fe/algorithms/su_windows_20261220/README.md",
+    "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+    "path": "algorithms/su_windows_20261220/README.md",
+    "finding": "All 172270 and 121682 length and conjugation blocks on the frozen charge lists are resolved, including zero positions and the vacuum. The quotients by products and translations have dimensions 417 and 239. Removing the stable image as well leaves 312 and 6.",
+    "review": "The finite character and the two parity Euler bounds certify the rational ranks together with the exceptional lowering calculation and the full four-colour stable-kernel bound. Unit minors lift the representatives and separating duals."
+  },
+  "su_windows_rational_20261220": {
+    "title": "Rational rank bounds, stable image, products and total derivatives",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c758df6a3c6fa7387c848e04d3b55734cdb25fe/algorithms/su_windows_20261220/PROOF.md",
+    "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+    "path": "algorithms/su_windows_20261220/PROOF.md",
+    "finding": "All eight three-colour excess multiplicities and the four-colour multiplicity have explicit reduced representatives and full duals. The product and translation intersections are computed at each native block. All classes survive formally under the specified relative comparison hypotheses.",
+    "review": "The weight check uses a separate permutation character calculation and matches every frozen charge, length and parity. The historical comparison agrees on all 6013 and 4402 previously classified positive charges."
+  },
+  "su4_kernel_20261220": {
+    "title": "The stable image on the four-colour length-nine class",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c758df6a3c6fa7387c848e04d3b55734cdb25fe/algorithms/su_windows_20261220/FOUR.md",
+    "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+    "path": "algorithms/su_windows_20261220/FOUR.md",
+    "finding": "At shape (4,2,2,2,2) the classical dimension is 8638 - 5308 - 3321 = 9. Eleven stable columns have at least three independent relations by Taylor lowering. Eight products and one complement span. The six native weights are one known multiplet.",
+    "review": "Two free-character constructions agree at all twelve relevant diagrams. The separate 239 calculation verifies rank 8 in dimension 9, resolving the initial failed attempt to span all nine by products."
+  },
+  "su_windows_checks_20261220": {
+    "title": "Full-jet cold generation, second prime and exact checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c758df6a3c6fa7387c848e04d3b55734cdb25fe/algorithms/su_windows_20261220/receipt.txt",
+    "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+    "path": "algorithms/su_windows_20261220/receipt.txt",
+    "finding": "The two cold passes cover 424 and 325 diagrams. Separate prime-239 replays cover 128 and 102 subdiagrams and a further overlapping set of 50. The two initial failures and their resolutions remain visible.",
+    "review": "The independent dense elimination builds full matrices, reverses incoming colour edges and tests all generating columns without the primary pivots. It shares the Chevalley construction, split signs and Taylor and multiplication formulas. All block and product checks pass."
   }
 }

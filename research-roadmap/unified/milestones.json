@@ -1145,7 +1145,7 @@
     {
       "title": "The existing SU3 and SU4 full-jet frontiers are uniformly certified",
       "scope": "All native charge blocks through level 30 for SU3 and level 28 for SU4.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
         "conventions",
         "discussion",
@@ -1195,9 +1195,13 @@
         "su4_high_spin_120_charges",
         "su4_level24_complete_products",
         "su3_two_degree_fourteen_product_ranks",
-        "su3_second_reverse_ward_and_narrow_survival"
+        "su3_second_reverse_ward_and_narrow_survival",
+        "su_windows_20261220",
+        "su_windows_rational_20261220",
+        "su4_kernel_20261220",
+        "su_windows_checks_20261220"
       ],
-      "next_action": "Resolve the remaining three-colour level-27 and four-colour level-25 charges with their product and translation ranks.",
+      "next_action": "Use these complete diagrams and the exact descendant ranks as the lower windows for the larger registered frontiers.",
       "id": "L-B06",
       "track": "C",
       "points": 1,
@@ -1208,8 +1212,91 @@
         "F-A02",
         "F-A05"
       ],
-      "receipts": [],
-      "assessment": "Exact classical and final dimensions are known on 6014 of 7364 three-colour charges and 4403 of 5543 four-colour charges, including each unit. Every classified positive charge has stable, proper-product and translation ranks. The latest 75 three-colour blocks are exhausted by 63168 stable-product dimensions. The separately pinned second reverse Ward calculation also settles the two narrow degree-twelve incoming channels, retaining all 64 components; its earlier seven-dimensional improvement is not added twice to later census totals."
+      "receipts": [
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B verify.py --colours 3",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "The finite character and the two parity Euler bounds certify the rational ranks together with the exceptional lowering calculation and the full four-colour stable-kernel bound. Unit minors lift the representatives and separating duals.",
+          "other_sha256": {
+            "verify.py": "5e2956ed50290f791304e91ecaeaac6f71f9fc080af32ce6d31ec866f1a1b6f0",
+            "classical.py": "6e4b46eae91beabfea0ade49597ec4d52d637e4476e3e20e8dddf92d22df347d",
+            "PROOF.md": "44285eb6fdd25882a5c03ad2826012ab593392beb41431d3f1784286c7a7202a",
+            "data/su3.csv.gz": "1810d98a1ff8333b060a2978216a788d202c4ee15fa8fbdad83ebb21ca415344",
+            "data/su3.json.gz": "ccf4026c5029a3325d02200d8ef408ef4fb59fbf0f33b9f9c037dca39c1f4aa6",
+            "data/su3-levels.csv": "00eed25fbcbc7579f39e38c94da33bd1c7f3b5b22e344b888a2a5f3468e45d09"
+          }
+        },
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B checks/alternate.py --colours 3",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "The independent dense elimination builds full matrices, reverses incoming colour edges and tests all generating columns without the primary pivots. It shares the Chevalley construction, split signs and Taylor and multiplication formulas. All block and product checks pass.",
+          "other_sha256": {
+            "checks/alternate.py": "1c8a584e3b70e49277e49d0e9a21d7c1f01782f76edf90d1d3c36281fedf51f5",
+            "checks/su3-239.json": "3f939e63ca409262b871720214d13cc43cee7379314f684d015e318362c98019"
+          }
+        },
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B verify.py --colours 4",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "The finite character and the two parity Euler bounds certify the rational ranks together with the exceptional lowering calculation and the full four-colour stable-kernel bound. Unit minors lift the representatives and separating duals.",
+          "other_sha256": {
+            "verify.py": "5e2956ed50290f791304e91ecaeaac6f71f9fc080af32ce6d31ec866f1a1b6f0",
+            "classical.py": "6e4b46eae91beabfea0ade49597ec4d52d637e4476e3e20e8dddf92d22df347d",
+            "PROOF.md": "44285eb6fdd25882a5c03ad2826012ab593392beb41431d3f1784286c7a7202a",
+            "data/su4.csv.gz": "cd86d6a7a3ce8d8829713429e4e891300ca029b440d72e3cd939061623d26448",
+            "data/su4.json.gz": "ba7f249611e6f5bb0eaff50ef2f3d8e643397a42de365a54121e49a26d049d76",
+            "data/su4-levels.csv": "f7d38b9bfbfdce9598097a771ce4df519c55b8da1647b2854a7f4d5a86a9c097"
+          }
+        },
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B checks/alternate.py --colours 4",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "The independent dense elimination builds full matrices, reverses incoming colour edges and tests all generating columns without the primary pivots. It shares the Chevalley construction, split signs and Taylor and multiplication formulas. All block and product checks pass.",
+          "other_sha256": {
+            "checks/alternate.py": "1c8a584e3b70e49277e49d0e9a21d7c1f01782f76edf90d1d3c36281fedf51f5",
+            "checks/su4-239.json": "e8c40740959d2552657fa63c7f46d306e7fdd7d4750e1e4b08db01d86af6ebbb"
+          }
+        },
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B checks/alternate.py --extra",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "Two free-character constructions agree at all twelve relevant diagrams. The separate 239 calculation verifies rank 8 in dimension 9, resolving the initial failed attempt to span all nine by products.",
+          "other_sha256": {
+            "checks/su4-excess-239.json": "c06dc00a7d54caa48ca5ef708bb271cb1ec8dd6ad971658329a8976ca218e3c1",
+            "FOUR.md": "cf675c43802e910acbd34e405cc828761973fe0dc8e6aa16c5e2a068a519bfca",
+            "checks/relations.py": "9ccb572dca381f4060e7baac58bad5976cd281ddb2438e4b274d241ef55b16ff"
+          }
+        },
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B -S review.py && python3 -B -S checks/windows.py && python3 -B -S checks/relations.py && python3 -B -S checks/relations.py --alternate",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "The weight check uses a separate permutation character calculation and matches every frozen charge, length and parity. The historical comparison agrees on all 6013 and 4402 previously classified positive charges.",
+          "other_sha256": {
+            "review.py": "7a8a97169ff04c535616ca6121fb8815c56eede3306df1bfa0d1510b11c8c9a5",
+            "checks/windows.py": "55c7643a2af571c2e113d14092d29349de69887f16cfbf3232aa8e543a3449ea",
+            "checks/relations.py": "9ccb572dca381f4060e7baac58bad5976cd281ddb2438e4b274d241ef55b16ff"
+          }
+        }
+      ],
+      "assessment": "The complete original lists of 7364 and 5543 charges, including both conjugation signs, all lengths and all derivatives, have exact characteristic-zero classical dimensions 15945940 and 18092279. Stable images span 15945499 and 18092273, proper products 15941603 and 18085838. Quotienting by products and total derivatives leaves 417 and 239. The four-colour stable kernel and all other previous gaps are resolved."
     },
     {
       "title": "Unseeded discovery completes two gauge-family level scans",
@@ -1359,9 +1446,13 @@
         "unitary_higher_product_quotients",
         "su4_high_spin_120_charges",
         "su4_level24_complete_products",
-        "su3_two_degree_fourteen_product_ranks"
+        "su3_two_degree_fourteen_product_ranks",
+        "su_windows_20261220",
+        "su_windows_rational_20261220",
+        "su4_kernel_20261220",
+        "su_windows_checks_20261220"
       ],
-      "next_action": "Complete the unresolved finite charge/length/parity dimensions and classify their stable and proper-product ranks before forming the two coverage fractions.",
+      "next_action": "Finish the remaining groups and higher levels with exact cohomology and both classification quotients. Keep all zero blocks out of the nonzero denominators.",
       "id": "L-B10",
       "track": "C",
       "points": 1,
@@ -1374,7 +1465,7 @@
         "L-B07"
       ],
       "receipts": [],
-      "assessment": "The classified positive charges include 5990 nonzero three-colour blocks of total dimension 4171674 and 4381 nonzero four-colour blocks of total dimension 3912044. The full-window nonzero-block and dimension denominators remain open."
+      "assessment": "The complete three-colour window through 30 and four-colour window through 28 contain respectively 40052 and 29684 nonzero charge, length and conjugation blocks of total classical dimensions 15945940 and 18092279 including the units. Their proper-product and fortuity decisions are complete. The eleven-group level-36 denominators remain open."
     },
     {
       "title": "A physical sector with its complete leading inner product",
@@ -2238,9 +2329,13 @@
         "su3_complete_twelve_slot_second_ward_20261213",
         "su3_complete_mixed_target_bases_20261213",
         "g2_positive_second_20261220",
-        "g2_positive_second_review_20261220"
+        "g2_positive_second_review_20261220",
+        "su_windows_20261220",
+        "su_windows_rational_20261220",
+        "su4_kernel_20261220",
+        "su_windows_checks_20261220"
       ],
-      "next_action": "Compute the residual ranks on the determinant-partner multiplicity spaces and the possible second-order maps with their complete homogeneous corrections.",
+      "next_action": "Extend whole physical levels in the registered SU3 and G2 tracks. Retain all earlier images in the remaining mixed orthogonal and exceptional channels.",
       "id": "L-D10",
       "track": "E",
       "points": 1,
@@ -2255,7 +2350,7 @@
         "L-D06"
       ],
       "receipts": [],
-      "assessment": "Including the unit, the exact final dimensions total 4171675 on 6014 of 7364 three-colour charges and 3912045 on 4403 of 5543 four-colour charges. The 75 latest three-colour charges are permanent. The other full-window blocks and additional named targets remain open. The separately pinned second reverse Ward calculation also settles the two narrow degree-twelve incoming channels, retaining all 64 components; its earlier seven-dimensional improvement is not added twice to later census totals. At G2 level 36 the specified length-eleven singlet has zero classical multiplicity and the length-thirteen singlet is lifted by d2. The complete eleven-group census and remaining named channels are unresolved."
+      "assessment": "Through SU3 level 30 and SU4 level 28 all 15945940 and 18092279 dimensions survive under the stated formal hypotheses. At G2 level 36 the specified length-eleven singlet has zero multiplicity and the length-thirteen singlet is lifted by d2. The rest of the eleven-group census and unresolved named channels are still required."
     },
     {
       "title": "Known protected sectors are rigorously removed from the instanton search",

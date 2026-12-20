@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**82/100**; raw earned points **82/100**; **49/67** gates met.
+**83/100**; raw earned points **83/100**; **50/67** gates met.
 
 Rubric 1.0 · 2026-12-20 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **37**. Net official change from the fixed baseline: **+37**.
+New scientific gate points after the merger: **38**. Net official change from the fixed baseline: **+38**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -16,12 +16,12 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
 | B · Algorithms and Pro discovery / 算法 | 22 | 23 |
-| C · Independent families and frontier / 发现与前沿 | 14 | 17 |
+| C · Independent families and frontier / 发现与前沿 | 15 | 17 |
 | D · Physical understanding and prediction / 物理 | 11 | 13 |
 | E · Perturbative lifts / 微扰提升 | 18 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **82** | **100** |
+| **Total** | **83** | **100** |
 
 ## High-score thresholds
 
@@ -62,7 +62,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-C04](MILESTONES.md#f-c04) | One new primitive fortuitous seed | 1 / 1 | met |
 | [F-C05](MILESTONES.md#f-c05) | Raise a complete full-jet frontier by fifty percent | 0 / 1 | open |
 | [F-C06](MILESTONES.md#f-c06) | Ten independent new primitive families | 1 / 1 | met |
-| [L-B06](MILESTONES.md#l-b06) | The existing SU3 and SU4 full-jet frontiers are uniformly certified | 0 / 1 | partial |
+| [L-B06](MILESTONES.md#l-b06) | The existing SU3 and SU4 full-jet frontiers are uniformly certified | 1 / 1 | met |
 | [L-B07](MILESTONES.md#l-b07) | Unseeded discovery completes two gauge-family level scans | 1 / 1 | met |
 | [L-B08](MILESTONES.md#l-b08) | Autonomous discovery finds a new independent generator family | 1 / 1 | met |
 | [L-B09](MILESTONES.md#l-b09) | A new family has an exact rank/charge classification | 1 / 1 | met |
