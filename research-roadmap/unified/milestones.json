@@ -2,7 +2,7 @@
   "schema_version": 1,
   "benchmark": "lbt-unified-research",
   "rubric_version": "1.0",
-  "assessment_date": "2026-12-20",
+  "assessment_date": "2026-12-21",
   "timezone": "Asia/Shanghai",
   "owner": "lbt",
   "purpose": "lbt 试图测试利用 GPT 的刷题能力进行一些探索。 One active score for the combined research programme.",
@@ -1573,7 +1573,7 @@
     {
       "title": "The full census meets both 99-percent discovery thresholds",
       "scope": "Every block in the core full-jet region of SCOPE.md.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "conventions",
         "discussion",
@@ -1590,7 +1590,9 @@
         "su_windows_checks_20261220",
         "matched_su3_20261220",
         "matched_g2_20261220",
-        "matched_receipt_20261220"
+        "matched_receipt_20261220",
+        "su3_to33",
+        "su3_to33_review"
       ],
       "next_action": "Finish the remaining groups and higher levels with exact cohomology and both classification quotients. Keep all zero blocks out of the nonzero denominators.",
       "id": "L-B10",
@@ -1605,7 +1607,7 @@
         "L-B07"
       ],
       "receipts": [],
-      "assessment": "The complete SU3, SU4 and G2 windows through 32, 28 and 25 contain 55514, 29684 and 8417 nonzero blocks of dimensions 40460461, 18092279 and 626356 including the units. Their proper-product and fortuity decisions are complete. The full eleven-group level-36 denominators remain open."
+      "assessment": "The complete SU3, SU4 and G2 windows through 33, 28 and 25 contain 64808, 29684 and 8417 nonzero blocks of dimensions 64050185, 18092279 and 626356 including the units. Their proper-product and fortuity decisions are complete. The full eleven-group level-36 denominators remain open."
     },
     {
       "title": "A physical sector with its complete leading inner product",
@@ -2546,9 +2548,12 @@
         "su_windows_checks_20261220",
         "matched_su3_20261220",
         "matched_g2_20261220",
-        "matched_receipt_20261220"
+        "matched_receipt_20261220",
+        "su3_to33",
+        "su3_to33_review",
+        "mixed_third_20261220"
       ],
-      "next_action": "Retain all earlier images in the remaining mixed orthogonal and exceptional channels and extend the complete windows to the original scope.",
+      "next_action": "Complete the remaining level-36 windows and check every named frontier record against the exact lower-page quotients.",
       "id": "L-D10",
       "track": "E",
       "points": 1,
@@ -2563,7 +2568,7 @@
         "L-D06"
       ],
       "receipts": [],
-      "assessment": "Through SU3 level 32, SU4 level 28 and G2 level 25 all 40460461, 18092279 and 626356 dimensions survive under the stated formal hypotheses. At G2 level 36 the named length-eleven singlet has zero multiplicity and the length-thirteen singlet is lifted by d2. The rest of the eleven-group census and unresolved named channels are still required."
+      "assessment": "Through SU3 level 33, SU4 level 28 and G2 level 25 all 64050185, 18092279 and 626356 dimensions survive under the formal hypotheses. At G2 level 36 the length-eleven singlet is absent and the length-thirteen singlet is lifted by d2. The mixed SO11 and SO13 third-map ranks are 1, 1 and 2. The full eleven-group census and all named decisions remain required."
     },
     {
       "title": "Known protected sectors are rigorously removed from the instanton search",
@@ -2830,13 +2835,16 @@
     {
       "title": "The complete charge-one matrix is known in the instanton window",
       "scope": "SU3 full-jet targets through level 36, SU4 through level 28, plus the named G2/F4 targets in SCOPE.md.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "np_open",
         "np_physics",
-        "generator_count"
+        "generator_count",
+        "su34_physical_windows",
+        "su3_to33_review",
+        "exceptional_partner_exclusion_20261220"
       ],
-      "next_action": "Extend the first checked channel to all admissible primary pairs in the frozen instanton manifest.",
+      "next_action": "Resolve the SU3 physical graph at levels 34 through 36, retain every adjacent partner and finish the L-D10 prerequisite.",
       "id": "L-E07",
       "track": "F",
       "points": 1,
@@ -2849,7 +2857,7 @@
         "L-E06"
       ],
       "receipts": [],
-      "assessment": "The physical R-007 channel is decided by the current and scalar methods. The specified complete survivor manifest including all partners remains open."
+      "assessment": "Under the stated physical assumptions the charge-one matrices vanish throughout SU3 through 33 and SU4 through 28, and the named G2 third power and F4 fifth power have no physical partners. SU3 levels 34 through 36 and the L-D10 prerequisite remain open."
     },
     {
       "title": "Higher instanton orders are controlled by a theorem",

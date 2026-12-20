@@ -2,7 +2,9 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
-**Current unified score on December 20, 2026 is [95/100](research-roadmap/unified/SCORECARD.md), with 62/67 gates met.** The [physical orthogonal probe comparison](algorithms/orthogonal_probes_20261220/README.md) earns L-G05 and L-G06 (+2). All 54 comparisons reject random orientation relative to the two preparations. The response persists when one fortuitous state disappears. Its population effect tends to zero in the iterated weak limit.
+**Current unified score on December 21, 2026 is [95/100](research-roadmap/unified/SCORECARD.md), with 62/67 gates met.** The [physical orthogonal probe comparison](algorithms/orthogonal_probes_20261220/README.md) earns L-G05 and L-G06 (+2). All 54 comparisons reject random orientation relative to the two preparations. The response persists when one fortuitous state disappears. Its population effect tends to zero in the iterated weak limit.
+
+**Unitary windows at 95/100.** The [full $SU(3)$ calculation through level 33](algorithms/su3_window_20261221/README.md) gives 64,050,185 classical dimensions in 64,808 nonzero sign and length blocks. Both new second-order targets have injective Cartan restriction. The [physical calculation](algorithms/su3_window_20261221/PHYSICAL.md) gives zero charge-one maps throughout $SU(3)$ through 33 and $SU(4)$ through 28 under the stated assumptions.
 
 **Further checks at 95/100.** The [mixed orthogonal calculation](algorithms/orthogonal_mixed_20261220/README.md) gives third-map ranks $1,1,2$ on the two one-scalar targets and the $SO(13)$ quadratic pair. The [exceptional-group calculation](algorithms/exceptional_partners_20261220/README.md) excludes all physical partners of $G_2$ $S^3$ and $F_4$ $S^5$ under the stated weak-coupling assumptions. The full eleven-group census and the complete physical instanton window remain open.
 

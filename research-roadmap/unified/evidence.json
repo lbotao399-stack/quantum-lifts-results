@@ -2323,5 +2323,45 @@
     "path": "algorithms/orthogonal_probes_20261220/receipt.txt",
     "finding": "Both counting algorithms agree. All decisions, shears, protected derivatives and contrasts pass independent checks.",
     "review": "The hook-length and adjacent exchange computation does not use rectangular transposition sums. A dot-placement check and magnetic trace recover the two ensembles. Traceless symmetric covariance gives a simultaneous false-positive bound below 1/10000000. A draft minor simplification was corrected. Ward and Wick inputs are shared."
+  },
+  "su3_to33": {
+    "title": "All SU3 jets through level 33",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0003c38b2b5690e5c77e47a6b19937b3166e0f15/algorithms/su3_window_20261221/RANKS.md",
+    "commit": "0003c38b2b5690e5c77e47a6b19937b3166e0f15",
+    "path": "algorithms/su3_window_20261221/RANKS.md",
+    "finding": "There are 64808 nonzero ordered sign and length blocks of classical dimension 64050185. The level adds 886 dimensions outside the stable image. The only new opposite signs occur at (7,4,4,1) at lengths ten and eleven. Both second-order target restrictions are injective.",
+    "review": "Rational saturation uses signed Euler counts and two stable kernels under translation in addition to the Cartan columns. Survival in the relative complex assumes the listed kernel identities. The eleven-group coverage denominator is open."
+  },
+  "su3_to33_review": {
+    "title": "Two primes and independent full weight and charge checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0003c38b2b5690e5c77e47a6b19937b3166e0f15/algorithms/su3_window_20261221/receipt.txt",
+    "commit": "0003c38b2b5690e5c77e47a6b19937b3166e0f15",
+    "path": "algorithms/su3_window_20261221/receipt.txt",
+    "finding": "The 1838 signed rank values at 251 and 239 agree. Separate cochain counts, native restoration and incident-rank checks cover all 279174 rows.",
+    "review": "The node order changes at 239. Both runs share the split construction. The control kernels, development failures, input hashes, read-only verification and output hashes are recorded."
+  },
+  "su34_physical_windows": {
+    "title": "SU3 and SU4 induced physical charges through 33 and 28",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0003c38b2b5690e5c77e47a6b19937b3166e0f15/algorithms/su3_window_20261221/PHYSICAL.md",
+    "commit": "0003c38b2b5690e5c77e47a6b19937b3166e0f15",
+    "path": "algorithms/su3_window_20261221/PHYSICAL.md",
+    "finding": "The 61 and 3 permitted shifts on extra multiplicities give 23 and 1 nonempty destinations respectively. Cartan restriction is injective on each one. The graph charge vanishes perturbatively and the marked current gives zero at charge one.",
+    "review": "Uses the full Ward, normal-product, weak-cusp and sector assumptions in the proof. Independent direct charge matching includes nonpositive shifts. Compact inversion checks the 53047 and 25624 nonempty magnetic spaces. SU3 levels 34 to 36 remain required."
+  },
+  "mixed_third_20261220": {
+    "title": "Third maps on mixed orthogonal targets",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/77a5a0a6845f8c28a09c30bbb28af76a847f356d/algorithms/orthogonal_mixed_20261220/README.md",
+    "commit": "77a5a0a6845f8c28a09c30bbb28af76a847f356d",
+    "path": "algorithms/orthogonal_mixed_20261220/README.md",
+    "finding": "The two one-scalar ranks and the SO13 quadratic rank are 1, 1, 2. The SO14 power-eight coefficient is 25920.",
+    "review": "Includes the lower-page quotients and the two quadratic directions. No new percentage of full perturbative coverage is inferred."
+  },
+  "exceptional_partner_exclusion_20261220": {
+    "title": "All partners of G2 and F4 first invisible powers",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/90dc97c1f4d63accf2ed7c5eaaeb21025766453f/algorithms/exceptional_partners_20261220/README.md",
+    "commit": "90dc97c1f4d63accf2ed7c5eaaeb21025766453f",
+    "path": "algorithms/exceptional_partners_20261220/README.md",
+    "finding": "Both incoming and outgoing physical matrices vanish for G2 power three and F4 power five by the partner exclusion.",
+    "review": "The finite ranks and radial forms use the specified weak-coupling hypotheses. This exclusion applies only in the indicated channels."
   }
 }

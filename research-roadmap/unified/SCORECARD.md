@@ -4,7 +4,7 @@
 
 **95/100**; raw earned points **95/100**; **62/67** gates met.
 
-Rubric 1.0 · 2026-12-20 · Asia/Shanghai
+Rubric 1.0 · 2026-12-21 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
@@ -66,7 +66,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-B07](MILESTONES.md#l-b07) | Unseeded discovery completes two gauge-family level scans | 1 / 1 | met |
 | [L-B08](MILESTONES.md#l-b08) | Autonomous discovery finds a new independent generator family | 1 / 1 | met |
 | [L-B09](MILESTONES.md#l-b09) | A new family has an exact rank/charge classification | 1 / 1 | met |
-| [L-B10](MILESTONES.md#l-b10) | The full census meets both 99-percent discovery thresholds | 0 / 1 | open |
+| [L-B10](MILESTONES.md#l-b10) | The full census meets both 99-percent discovery thresholds | 0 / 1 | partial |
 | [F-D01](MILESTONES.md#f-d01) | A physical sector with its complete leading inner product | 3 / 3 | met |
 | [F-D02](MILESTONES.md#f-d02) | One complete formal-to-physical channel | 2 / 2 | met |
 | [F-D03](MILESTONES.md#f-d03) | Extract one explicit rule from the existing data | 1 / 1 | met |
@@ -94,7 +94,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-E04](MILESTONES.md#l-e04) | The charge-one microscopic Ward insertion is complete | 1 / 1 | met |
 | [L-E05](MILESTONES.md#l-e05) | One genuine N4 instanton channel is decided | 1 / 1 | met |
 | [L-E06](MILESTONES.md#l-e06) | A second method independently checks the instanton decision | 1 / 1 | met |
-| [L-E07](MILESTONES.md#l-e07) | The complete charge-one matrix is known in the instanton window | 0 / 1 | open |
+| [L-E07](MILESTONES.md#l-e07) | The complete charge-one matrix is known in the instanton window | 0 / 1 | partial |
 | [L-E08](MILESTONES.md#l-e08) | Higher instanton orders are controlled by a theorem | 0 / 1 | partial |
 | [L-G01](MILESTONES.md#l-g01) | A permitted physical chaos diagnostic is defined | 1 / 1 | met |
 | [L-G02](MILESTONES.md#l-g02) | The chaos-analysis pipeline passes matched controls | 1 / 1 | met |

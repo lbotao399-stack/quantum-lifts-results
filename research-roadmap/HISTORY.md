@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — SU(3) level 33 and the physical SU(4) window
+
+At `0003c38b2b5690e5c77e47a6b19937b3166e0f15` the [signed rank proof](../algorithms/su3_window_20261221/RANKS.md) gives 23,589,724 additional classical dimensions and 886 outside the stable image. All 1,838 signed ranks at new diagrams agree at [two primes](../algorithms/su3_window_20261221/receipt.txt). The [physical partner calculation](../algorithms/su3_window_20261221/PHYSICAL.md) includes all 33,231 and 14,645 adjacent magnetic rectangles for SU(3) through 33 and SU(4) through 28 respectively. The charge-one maps vanish under the physical assumptions. L-B10, L-D10 and L-E07 remain partial. The unchanged score is 95/100.
+
 ## 2026-12-20 — Exceptional physical partners and mixed orthogonal third maps
 
 At `90dc97c1f4d63accf2ed7c5eaaeb21025766453f` the [physical symmetry and finite ranks](../algorithms/exceptional_partners_20261220/README.md) give zero incoming and outgoing maps for the first Cartan-invisible powers $S^3$ of $G_2$ and $S^5$ of $F_4$ under the stated assumptions. The [radial projections](../algorithms/exceptional_partners_20261220/RADIAL.md) give $6552$ and $84736491840000/3719$ in the respective metrics. The [two colour calculations](../algorithms/exceptional_partners_20261220/receipt.txt) agree on all 534 tested length rows.
