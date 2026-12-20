@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**85/100**; raw earned points **85/100**; **52/67** gates met.
+**86/100**; raw earned points **86/100**; **53/67** gates met.
 
 Rubric 1.0 · 2026-12-20 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **40**. Net official change from the fixed baseline: **+40**.
+New scientific gate points after the merger: **41**. Net official change from the fixed baseline: **+41**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -16,12 +16,12 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
 | B · Algorithms and Pro discovery / 算法 | 23 | 23 |
-| C · Independent families and frontier / 发现与前沿 | 15 | 17 |
+| C · Independent families and frontier / 发现与前沿 | 16 | 17 |
 | D · Physical understanding and prediction / 物理 | 11 | 13 |
 | E · Perturbative lifts / 微扰提升 | 19 | 20 |
 | F · Physical instanton programme / 非微扰 | 2 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **85** | **100** |
+| **Total** | **86** | **100** |
 
 ## High-score thresholds
 
@@ -29,7 +29,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 |---:|---|---|
 | 69 | F-B06 | All met |
 | 79 | F-D04 | All met |
-| 89 | F-C05, F-E05, F-E06 | F-C05 |
+| 89 | F-C05, F-E05, F-E06 | All met |
 
 ## All scored gates
 
@@ -60,7 +60,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [F-C02](MILESTONES.md#f-c02) | An explicit primitive generator beyond all proper products | 3 / 3 | met |
 | [F-C03](MILESTONES.md#f-c03) | Exact rank dependence and a complete control column | 3 / 3 | met |
 | [F-C04](MILESTONES.md#f-c04) | One new primitive fortuitous seed | 1 / 1 | met |
-| [F-C05](MILESTONES.md#f-c05) | Raise a complete full-jet frontier by fifty percent | 0 / 1 | open |
+| [F-C05](MILESTONES.md#f-c05) | Raise a complete full-jet frontier by fifty percent | 1 / 1 | met |
 | [F-C06](MILESTONES.md#f-c06) | Ten independent new primitive families | 1 / 1 | met |
 | [L-B06](MILESTONES.md#l-b06) | The existing SU3 and SU4 full-jet frontiers are uniformly certified | 1 / 1 | met |
 | [L-B07](MILESTONES.md#l-b07) | Unseeded discovery completes two gauge-family level scans | 1 / 1 | met |
@@ -107,7 +107,6 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
-| F-C05 | None | Compute the full finite-identity cohomology and its map to stable cohomology throughout the SO(11) charge list, including product and descendant intersections. |
 | L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).

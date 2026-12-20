@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — The complete SO(11) jet window reaches level 36 and raises the score to 86
+
+Scientific commit `b05127c29e966cec72d4ce2ed7450e73eef19850` meets [F-C05](unified/MILESTONES.md#f-c05) on the [registered SO(11) track](../algorithms/so11_window_20261220/REGISTRATION.md). The fixed level ratio is 36/24. The [resolution](../algorithms/so11_window_20261220/RESOLUTION.md) and [rational calculation](../algorithms/so11_window_20261220/RANKS.md) leave 9901 copies in the ideal of finite relations. The [native counts](../algorithms/so11_window_20261220/README.md) cover 15834 charges and 219464 blocks. Of the 593499017 classical dimensions, 53400 survive modulo stable classes and proper products. Removing the known families leaves 28004, or 12242 if their inferred factors are also counted. See the [cold run and independent checks](../algorithms/so11_window_20261220/receipt.txt).
+
+The unchanged rubric gives **86/100**, with **53/67 gates met**. This classical track lies outside the eleven groups of L-B10.
+
 ## 2026-12-20 — Two complete levels in each of two groups raise the score to 85
 
 Scientific commit `ad9e2238152d6a9d0782c2e9962403b3685d42ee` completes [L-C10](unified/MILESTONES.md#l-c10) at the [registered levels](../algorithms/frontier_20261220/REGISTRATION.md). [SU(3)](../algorithms/frontier_20261220/SU3.md) reaches 32 in 2549.18 CPU seconds and 3839492096 peak resident bytes. [G₂](../algorithms/frontier_20261220/G2.md) reaches 25 in 39.27 seconds and 189972480 bytes. Each total includes the lower levels, compilation, proofs by exact bounds, independent ranks and native checks. See the [controls](../algorithms/frontier_20261220/BASELINE.md) and [replays](../algorithms/frontier_20261220/replay.txt).

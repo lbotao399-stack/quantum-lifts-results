@@ -1036,13 +1036,13 @@ Maximum: **17 points**.
 
 ### F-C05
 
-**Raise a complete full-jet frontier by fifty percent — 1 points — open**
+**Raise a complete full-jet frontier by fifty percent — 1 points — met**
 
 **Scored prerequisites:** F-A02, F-A05.
 
-**Assessment:** Two further complete SU3 levels reach 32. The separate SO(11) level-36 list of 15834 charges and 219464 length blocks is registered. No fixed endpoint has yet been completed.
+**Assessment:** The SO(11) track reaches 36 from the fixed reference 24. The full 15834 charges and 219464 length blocks include all derivatives, finite identities and zero sectors. The 593499017 classical dimensions leave 53400 after the stable image and proper products, 28004 after the known families or 12242 including inferred factors. The rational bounds and independent native checks close the entire window.
 
-**Next calculation:** Compute the full finite-identity cohomology and its map to stable cohomology throughout the SO(11) charge list, including product and descendant intersections.
+**Next calculation:** The SO(11) endpoint completes this test. The eleven-group census and perturbative fate tests have their own denominators.
 
 #### Source test F-C05
 
@@ -1063,6 +1063,8 @@ Maximum: **17 points**.
 **Original protocols:** frontier, novelty, certificates.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/lbt-gpt-benchmark/benchmark.json).
+
+**Pinned evidence:** [so11_scope_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/8e727ba6c10da1ebf64163f52e1fa625f55bd24f/algorithms/so11_window_20261220/REGISTRATION.md); [so11_full_window_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b05127c29e966cec72d4ce2ed7450e73eef19850/algorithms/so11_window_20261220/README.md); [so11_resolution_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b05127c29e966cec72d4ce2ed7450e73eef19850/algorithms/so11_window_20261220/RESOLUTION.md); [so11_ranks_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b05127c29e966cec72d4ce2ed7450e73eef19850/algorithms/so11_window_20261220/RANKS.md); [so11_replay_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/b05127c29e966cec72d4ce2ed7450e73eef19850/algorithms/so11_window_20261220/receipt.txt).
 
 ### F-C06
 

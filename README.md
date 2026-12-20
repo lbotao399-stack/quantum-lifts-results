@@ -2,7 +2,9 @@
 
 Botao Li, October 2026. Companion to [All-loop-holomorphic-kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) (the operators Q_n used below).
 
-**Current unified score on December 20, 2026 is [85/100](research-roadmap/unified/SCORECARD.md), with 52/67 gates met.** The complete [SU(3) through 32](algorithms/frontier_20261220/SU3.md) and [G₂ through 25](algorithms/frontier_20261220/G2.md) calculations earn L-C10 (+1). The two new levels in each group fit both [frozen resource bounds](algorithms/frontier_20261220/BASELINE.md). The [replays](algorithms/frontier_20261220/replay.txt) include the extra length-nine product and the two exceptional length-nine classes.
+**Current unified score on December 20, 2026 is [86/100](research-roadmap/unified/SCORECARD.md), with 53/67 gates met.** The complete [SO(11) full-jet census through 36](algorithms/so11_window_20261220/README.md) earns F-C05 (+1). All 219,464 blocks pass the [independent checks](algorithms/so11_window_20261220/receipt.txt). The 593,499,017 classical dimensions leave 53,400 modulo stable classes and products.
+
+**The December 20 assessment recorded 85/100, with 52/67 gates met.** The complete [SU(3) through 32](algorithms/frontier_20261220/SU3.md) and [G₂ through 25](algorithms/frontier_20261220/G2.md) calculations earn L-C10 (+1). The two new levels in each group fit both [frozen resource bounds](algorithms/frontier_20261220/BASELINE.md). The [replays](algorithms/frontier_20261220/replay.txt) include the extra length-nine product and the two exceptional length-nine classes.
 
 **The December 20 assessment recorded 84/100, with 51/67 gates met.** The [first-order rule for all orthogonal powers](algorithms/power_rule_20261220/README.md) earns L-D09 (+1). The [three new prospective tests](algorithms/power_rule_20261220/REGISTRATION.md) give first orders five, five and seven at $SO(53),SO(62),SO(73)$ with powers 45, 53 and 62. The [polynomial theorem](algorithms/power_rule_20261220/RULE.md) handles exceptional parameters. The [native chains](algorithms/power_rule_20261220/MARKED.md) keep all homogeneous corrections.
 
