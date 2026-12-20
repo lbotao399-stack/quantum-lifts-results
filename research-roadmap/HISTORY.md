@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — Exceptional physical partners and mixed orthogonal third maps
+
+At `90dc97c1f4d63accf2ed7c5eaaeb21025766453f` the [physical symmetry and finite ranks](../algorithms/exceptional_partners_20261220/README.md) give zero incoming and outgoing maps for the first Cartan-invisible powers $S^3$ of $G_2$ and $S^5$ of $F_4$ under the stated assumptions. The [radial projections](../algorithms/exceptional_partners_20261220/RADIAL.md) give $6552$ and $84736491840000/3719$ in the respective metrics. The [two colour calculations](../algorithms/exceptional_partners_20261220/receipt.txt) agree on all 534 tested length rows.
+
+At `77a5a0a6845f8c28a09c30bbb28af76a847f356d` the [third differential](../algorithms/orthogonal_mixed_20261220/README.md) hits the $SO(11)$ and $SO(13)$ one-scalar targets and has rank two on the $SO(13)$ quadratic classes. The [replay](../algorithms/orthogonal_mixed_20261220/receipt.txt) includes the $SO(14)$ power-eight coefficient $25920$. L-B10, L-D10 and L-E07 still require their full windows. No new gate is counted.
+
 ## 2026-12-20 — Physical current on the second differential
 
 At `c8bcba04599833d7ef4f746b33a6806305764e6d` the [current calculation](../algorithms/g2_current_20261220/CURRENT.md) and [two jet tests](../algorithms/g2_current_20261220/JETS.md) fix the second obstruction on the $G_2$ singlet under the stated physical hypotheses. The [separation argument](../algorithms/g2_current_20261220/README.md#excluding-a-second-incoming-column) gives the first positive radial coefficient as an exact ratio of four free Gram determinants. The [receipt](../algorithms/g2_current_20261220/receipt.txt) includes the four duals, all ordered jet checks and the independent colour tests. The determinants remain unevaluated. F-E05 already counts the formal result. The score stays at **95/100**.
