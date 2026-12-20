@@ -2011,5 +2011,45 @@
     "path": "algorithms/power_rule_20261220/receipt.txt",
     "finding": "Both methods match all 210 entries and the 22 native row coefficients, including the undivided determinant pairings. Direct core polynomials agree with 13128 adjacent exchanges and both projections. At c=3 the only candidate d=1 has unchanged ranks 35 and 35.",
     "review": "Independent series products, alternant multiplicities, exterior products and cofactor checks use no producer imports. The two routes share the analytic trace, Ward and plane identities. The general algorithm can be expensive at large deficit."
+  },
+  "matched_scope_20261220": {
+    "title": "Two pairs of whole physical levels before measuring the new algorithm",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/dc97f9d51fcc7711380d7092a8db6edf863bc3b0/algorithms/frontier_20261220/REGISTRATION.md",
+    "commit": "dc97f9d51fcc7711380d7092a8db6edf863bc3b0",
+    "path": "algorithms/frontier_20261220/REGISTRATION.md",
+    "finding": "Freeze every charge, derivative sector, length and conjugation sign for SU3 levels 31 and 32 and G2 levels 24 and 25, with the complete dependency closure and checks charged separately for each group.",
+    "review": "The independent coverage check includes empty positions and the vacuum. Earlier individual classes in these windows were counted as prior information."
+  },
+  "matched_baseline_20261220": {
+    "title": "Cold complete reference runs through SU3 level 30 and G2 level 23",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/07707f23004d7b24d67182b796a271c43e7a828c/algorithms/frontier_20261220/BASELINE.md",
+    "commit": "07707f23004d7b24d67182b796a271c43e7a828c",
+    "path": "algorithms/frontier_20261220/BASELINE.md",
+    "finding": "The frozen limits are 3111.40 CPU seconds and 4652679168 peak resident bytes for SU3 and 52.01 CPU seconds and 229261312 bytes for G2.",
+    "review": "The reference calculations include compilation, the lower levels, proofs, parent routes, dense second-prime checks and all native charge counts. The baseline receipt and data predate the extension trials."
+  },
+  "matched_su3_20261220": {
+    "title": "The extra product at length nine and complete SU3 through level 32",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ad9e2238152d6a9d0782c2e9962403b3685d42ee/algorithms/frontier_20261220/SU3.md",
+    "commit": "ad9e2238152d6a9d0782c2e9962403b3685d42ee",
+    "path": "algorithms/frontier_20261220/SU3.md",
+    "finding": "At (4,3,3,2,2) there are 50 negative length-nine multiplicities. The stable rank is 143 minus 94, and the missing product is the length-seven complement times the quadratic. All 239218 native sign and length blocks are certified. There are 40460461 classical dimensions and 822 modulo proper products and dotted translations.",
+    "review": "The signed rational bounds use Euler, the Cartan restrictions and the Taylor lowering identity. Full maps at 239 include all 144 columns of the exceptional product calculation. The four positive obstruction targets have Cartan ranks 18, 28, 58 and 96 and the other eight vanish."
+  },
+  "matched_g2_20261220": {
+    "title": "Two exceptional length-nine multiplicities and complete G2 through level 25",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ad9e2238152d6a9d0782c2e9962403b3685d42ee/algorithms/frontier_20261220/G2.md",
+    "commit": "ad9e2238152d6a9d0782c2e9962403b3685d42ee",
+    "path": "algorithms/frontier_20261220/G2.md",
+    "finding": "All 34449 native length blocks give 626356 classes. The only excess multiplicities have shapes (5,2,2,2) and (4,3,2,2), contributing 18 and 108 ordinary dimensions in the new levels. There are 447 dimensions modulo proper products and dotted translations.",
+    "review": "Both primes cover all 207 diagrams. Independent Python paths and FLINT give the two exceptional dimensions 472 - 322 - 149 = 1 and 790 - 549 - 240 = 1. Even-length generation on smaller parents excludes proper factors."
+  },
+  "matched_receipt_20261220": {
+    "title": "Cold verification within both resource limits for both groups",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ad9e2238152d6a9d0782c2e9962403b3685d42ee/algorithms/frontier_20261220/replay.txt",
+    "commit": "ad9e2238152d6a9d0782c2e9962403b3685d42ee",
+    "path": "algorithms/frontier_20261220/replay.txt",
+    "finding": "The final SU3 passes use 2549.18 CPU seconds and 3839492096 resident bytes. G2 uses 39.27 CPU seconds and 189972480 bytes. The independent checks and a repeat compilation for the SU3 target test are included.",
+    "review": "The native Weyl denominator, separate power sums, dense prime-239 ranks, Cartan evaluations and product tests provide checks distinct from the filtered elimination at 251. Both calculations share the representation formulas and split conventions. All 424 and 153 control diagrams match. Earlier overruns and failed checks are recorded separately."
   }
 }

@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — Two complete levels in each of two groups raise the score to 85
+
+Scientific commit `ad9e2238152d6a9d0782c2e9962403b3685d42ee` completes [L-C10](unified/MILESTONES.md#l-c10) at the [registered levels](../algorithms/frontier_20261220/REGISTRATION.md). [SU(3)](../algorithms/frontier_20261220/SU3.md) reaches 32 in 2549.18 CPU seconds and 3839492096 peak resident bytes. [G₂](../algorithms/frontier_20261220/G2.md) reaches 25 in 39.27 seconds and 189972480 bytes. Each total includes the lower levels, compilation, proofs by exact bounds, independent ranks and native checks. See the [controls](../algorithms/frontier_20261220/BASELINE.md) and [replays](../algorithms/frontier_20261220/replay.txt).
+
+At three colours the 50th negative length-nine class on (4,3,3,2,2) is the product of the length-seven complement with the quadratic. The 143 stable parent operations have 94 independent relations. The G₂ excess at length nine contributes 18 and 108 native dimensions on the two new levels. The [SO(11) full-jet trial](../algorithms/so11_window_20261220/REGISTRATION.md) remains separate. The unchanged rubric gives **85/100**, with **52/67 gates met**.
+
 ## 2026-12-20 — The orthogonal first-order rule raises the score to 84
 
 Scientific commit `6f30947896b998c2203d1250a064f833d1790062` proves [L-D09](unified/MILESTONES.md#l-d09). The [fixed-deficit theorem](../algorithms/power_rule_20261220/RULE.md) gives an exact univariate test for each order and a finite rule for the exceptional set at every deficit. The [marked determinant](../algorithms/power_rule_20261220/MARKED.md) and [independent replay](../algorithms/power_rule_20261220/receipt.txt) establish all three orders predicted in `c88b631de52dccebb61c0721303876af8136483a`. They also give closed first orders on three infinite ranges.
