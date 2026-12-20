@@ -1,0 +1,253 @@
+Complete L-B06 replay, 20 December 2026, Asia/Shanghai
+Working directory algorithms/su_windows_20261220. Private temporary parents omitted.
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=3
+Resources are from /usr/bin/time -l. Times in seconds and maximum RSS in bytes.
+Each cold command got a new temporary directory. Primary runs generated their data
+with --record. SU(4) used a second source copy. Every primary input digest in its
+log agrees with this tree. Every decompressed file and both summaries were read back.
+Subsequent independent checks used the checked-in outputs without --record.
+Selected original log lines follow. All commands below exited 0 except in failed trials.
+
+python3 -B -u verify.py --colours 3 --record
+Darwin arm64 3.13.2 numpy 2.3.2 python-flint 0.9.0 flint 3.6.0
+5e2956ed50290f791304e91ecaeaac6f71f9fc080af32ce6d31ec866f1a1b6f0 su_windows_20261220/verify.py
+1f872f8eb01d4ae69f2643eb87cdf6b952d78acec40b57b1d83fe723cbe10de0 su_windows_20261220/colour.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+e18bb8feb0adb2cdb64caf6d16a062fe1889aeae48293bda9a09244d7bf3057f su_windows_20261220/chain.py
+6e4b46eae91beabfea0ade49597ec4d52d637e4476e3e20e8dddf92d22df347d su_windows_20261220/classical.py
+dcefedfeb20e3b21a45acb03761a2d1763da37b667e87420de6041c5d1812fb7 su_windows_20261220/insert.cpp
+7b0d4e899fb7a8199b8e3978a926d4fe154b18cc60265a90a7d950b3321ca4fe su_windows_20261220/aggregate.py
+a5391aaf1c4fc4e0d8f7776755b6bf9a26d65f809a2ff7de60b70c96bdbc8933 g2_d2_20261219/young.py
+fd19640c787bc5a3ea8712e10893ad43e00211198f18d50ddbd33477b7ca4857 g2_d2_20261219/field.py
+d52138f9b247c2356a366f4d1e8d683653d06a13a99f245ec6d2481af4e4e9a7 g2_d2_20261219/field.cpp
+cf24debefbb1f97b30aae481770c6b763172db938ad29fbe608dc01b98caf016 g2_d2_20261219/linear.py
+8282c66d673c567078ecdb6bf66e4919febabf2dcc42a52652b4de634b9c2c48 g2_d2_20261219/first_order.py
+093d3d5c90bd55b472ae305f25f59874329164d685aa6e8e3a0ed1d72581f620 g2_d2_20261219/products.py
+d1d3f5641a155f8c17a1c3fce16036594217088689bbeafd24f009e8fa40cc37 su_full_jet_census_20261206/data/su3-cochains.csv.gz
+compiler Apple clang version 17.0.0 (clang-1700.6.4.2)
+3 1 () [1] 0.0 45023232
+3 134 (2, 2, 2, 2, 2) [0, 0, 0, 0, 0, 0, 2, 1, 0, 0, 0] 0.27 79806464
+3 249 (4, 2, 2, 2, 2) [0, 0, 0, 0, 1, 2, 7, 12, 12, 2, 0, 0, 0] 8.16 664207360
+3 421 (7, 4, 4) [0, 0, 0, 0, 0, 0, 0, 0, 1, 5, 5, 1, 0, 0, 0, 0] 5.89 4652679168
+3 424 (5, 5, 5) [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0] 2.07 4652679168
+cache bytes 387581857
+{"blocks": 172270, "charges": 7364, "classical": 15945940, "csv_sha256": "1fc9e6f9c8927561c47015f18f11bc175f5dc840d126eb6dbaf6f026d6c304e9", "diagram_sha256": "d0be1ffe0d5136436dbbfb8fe61b6422f3cb79f04d11fc48a2c90ee20e8f848d", "diagrams": 424, "finite": 1831486776, "joint_quotient": 417, "nonzero_blocks": 40052, "nonzero_charges": 7341, "outside_proper": 4337, "outside_stable": 441, "proper": 15941603, "relations": 14036231161, "stable": 15945499, "translation_product_intersection": 6754215, "translation_stable_intersection": 6758006, "translations": 6758135, "zero_cochains": 77010}
+matched su3.json.gz 513005 d0be1ffe0d5136436dbbfb8fe61b6422f3cb79f04d11fc48a2c90ee20e8f848d
+matched su3.csv.gz 9620620 1fc9e6f9c8927561c47015f18f11bc175f5dc840d126eb6dbaf6f026d6c304e9
+matched su3-summary.json 630 a414b03a53ae7c71c46eceba04fbbd90348857af596e98fcf34b8d26f69bc5a9
+SU(3) COMPLETE WINDOW PASSED 2903.0 seconds
+     2903.17 real      2905.67 user        33.78 sys
+          4652679168  maximum resident set size
+Exit status 0
+
+python3 -B -u verify.py --colours 4 --record
+Darwin arm64 3.13.2 numpy 2.3.2 python-flint 0.9.0 flint 3.6.0
+5e2956ed50290f791304e91ecaeaac6f71f9fc080af32ce6d31ec866f1a1b6f0 su_windows_20261220/verify.py
+1f872f8eb01d4ae69f2643eb87cdf6b952d78acec40b57b1d83fe723cbe10de0 su_windows_20261220/colour.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+e18bb8feb0adb2cdb64caf6d16a062fe1889aeae48293bda9a09244d7bf3057f su_windows_20261220/chain.py
+6e4b46eae91beabfea0ade49597ec4d52d637e4476e3e20e8dddf92d22df347d su_windows_20261220/classical.py
+dcefedfeb20e3b21a45acb03761a2d1763da37b667e87420de6041c5d1812fb7 su_windows_20261220/insert.cpp
+7b0d4e899fb7a8199b8e3978a926d4fe154b18cc60265a90a7d950b3321ca4fe su_windows_20261220/aggregate.py
+a5391aaf1c4fc4e0d8f7776755b6bf9a26d65f809a2ff7de60b70c96bdbc8933 g2_d2_20261219/young.py
+fd19640c787bc5a3ea8712e10893ad43e00211198f18d50ddbd33477b7ca4857 g2_d2_20261219/field.py
+d52138f9b247c2356a366f4d1e8d683653d06a13a99f245ec6d2481af4e4e9a7 g2_d2_20261219/field.cpp
+cf24debefbb1f97b30aae481770c6b763172db938ad29fbe608dc01b98caf016 g2_d2_20261219/linear.py
+8282c66d673c567078ecdb6bf66e4919febabf2dcc42a52652b4de634b9c2c48 g2_d2_20261219/first_order.py
+093d3d5c90bd55b472ae305f25f59874329164d685aa6e8e3a0ed1d72581f620 g2_d2_20261219/products.py
+10836e69ecedd30bd51a9aae4df5cb2a32263794b681ee5221ba75258738e8ed su_full_jet_census_20261206/data/su4-cochains.csv.gz
+compiler Apple clang version 17.0.0 (clang-1700.6.4.2)
+4 1 () [1] 0.0 45842432
+4 134 (2, 2, 2, 2, 2) [0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0] 0.43 171589632
+4 246 (4, 2, 2, 2, 2) [0, 0, 0, 0, 1, 2, 8, 15, 20, 9, 0, 0, 0] 21.44 2899329024
+4 325 (5, 5, 4) [0, 0, 0, 0, 0, 0, 0, 0, 3, 14, 19, 13, 7, 1, 0] 32.2 8452472832
+cache bytes 8560056991
+{"blocks": 121682, "charges": 5543, "classical": 18092279, "csv_sha256": "2f1c01530bec9b46c9cf0a699cb844c834e8e652f47a57e7ff720ef3947b4e48", "diagram_sha256": "b463242b7fcf7449f6af46b4a3ae095e7b0f3bb1a29311da5b9bb0fe80ccf357", "diagrams": 325, "finite": 1637572463, "joint_quotient": 239, "nonzero_blocks": 29684, "nonzero_charges": 5522, "outside_proper": 6441, "outside_stable": 6, "proper": 18085838, "relations": 1370805391, "stable": 18092273, "translation_product_intersection": 6515111, "translation_stable_intersection": 6521313, "translations": 6521313, "zero_cochains": 54781}
+matched su4.json.gz 404018 b463242b7fcf7449f6af46b4a3ae095e7b0f3bb1a29311da5b9bb0fe80ccf357
+matched su4.csv.gz 6746253 2f1c01530bec9b46c9cf0a699cb844c834e8e652f47a57e7ff720ef3947b4e48
+matched su4-summary.json 627 0bfd7c952f611f3d2668f9713bbf4d56a4fee49fe3855214a9fec32a20722105
+SU(4) COMPLETE WINDOW PASSED 5104.1 seconds
+     5104.19 real      5289.41 user       130.59 sys
+          8452472832  maximum resident set size
+Exit status 0
+
+python3 -B -u checks/alternate.py --colours 3
+alternate.py 1c8a584e3b70e49277e49d0e9a21d7c1f01782f76edf90d1d3c36281fedf51f5
+3 20 (2, 1, 1, 1, 1) [0, 0, 2, 4, 5, 1, 0] [0, 0, 1, 0, 0, 0, 0] [0, 0, 1, 0, 0, 0, 0]
+3 40 (5, 1, 1) [0, 0, 0, 0, 0, 2, 3, 0] [0, 0, 0, 0, 0, 3, 2, 0] [0, 0, 0, 0, 0, 3, 2, 0]
+3 60 (7, 1) [0, 0, 0, 0, 0, 0, 0, 0, 0] [0, 0, 0, 0, 0, 0, 0, 2, 1] [0, 0, 0, 0, 0, 0, 0, 2, 1]
+3 80 (2, 2, 2, 2, 1, 1) [0, 0, 1, 16, 93, 181, 189, 100, 21, 1, 0] [0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 0] [0, 0, 0, 0, 2, 0, 2, 0, 0, 0, 0]
+3 100 (3, 3, 2, 2, 1) [0, 0, 0, 5, 94, 472, 1045, 1083, 542, 126, 11, 0] [0, 0, 0, 0, 1, 2, 14, 8, 3, 0, 0, 0] [0, 0, 0, 0, 1, 2, 14, 8, 3, 0, 0, 0]
+3 111 (2, 2, 2, 2, 2, 1, 1) [0, 0, 2, 22, 184, 614, 1086, 994, 493, 137, 16, 1, 0] [0, 0, 0, 0, 1, 0, 6, 1, 0, 0, 0, 0, 0] [0, 0, 0, 0, 1, 0, 6, 0, 0, 0, 0, 0, 0]
+3 112 (3, 2, 2, 2, 2, 1) [0, 0, 0, 11, 185, 884, 2058, 2414, 1471, 464, 70, 3, 0] [0, 0, 0, 0, 2, 2, 12, 7, 5, 0, 0, 0, 0] [0, 0, 0, 0, 2, 2, 12, 6, 5, 0, 0, 0, 0]
+3 120 (7, 4, 1) [0, 0, 0, 0, 0, 0, 0, 30, 135, 198, 125, 28, 0] [0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 6, 3, 0] [0, 0, 0, 0, 0, 0, 0, 0, 1, 6, 6, 3, 0]
+3 121 (3, 3, 3, 2, 2) [0, 0, 0, 2, 65, 547, 2117, 4094, 4228, 2389, 732, 114, 9, 0] [0, 0, 0, 0, 0, 0, 8, 13, 15, 3, 0, 0, 0, 0] [0, 0, 0, 0, 0, 0, 8, 12, 15, 3, 0, 0, 0, 0]
+3 128 (7, 4, 4) [0, 0, 0, 0, 0, 0, 0, 72, 674, 2186, 3473, 3098, 1607, 465, 61, 0] [0, 0, 0, 0, 0, 0, 0, 0, 1, 5, 5, 1, 0, 0, 0, 0] [0, 0, 0, 0, 0, 0, 0, 0, 1, 5, 4, 1, 0, 0, 0, 0]
+3 128 3f939e63ca409262b871720214d13cc43cee7379314f684d015e318362c98019 167.2
+MATCHED COMPLETE SUBDIAGRAMS 3 128
+      167.19 real       166.93 user         1.82 sys
+          1028718592  maximum resident set size
+Exit status 0
+
+python3 -B -u checks/alternate.py --colours 4
+alternate.py 1c8a584e3b70e49277e49d0e9a21d7c1f01782f76edf90d1d3c36281fedf51f5
+4 20 (2, 2, 1, 1) [0, 0, 1, 5, 8, 2, 0] [0, 0, 0, 0, 2, 0, 0] [0, 0, 0, 0, 2, 0, 0]
+4 40 (6, 1) [0, 0, 0, 0, 0, 0, 0, 0] [0, 0, 0, 0, 0, 0, 4, 2] [0, 0, 0, 0, 0, 0, 4, 2]
+4 60 (3, 3, 1, 1, 1) [0, 0, 0, 4, 36, 134, 204, 120, 25, 0] [0, 0, 0, 0, 2, 4, 7, 2, 0, 0] [0, 0, 0, 0, 2, 4, 7, 2, 0, 0]
+4 73 (2, 2, 2, 2, 2) [0, 0, 1, 5, 32, 109, 163, 117, 44, 13, 0] [0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0] [0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0]
+4 74 (3, 3, 2, 1, 1) [0, 0, 0, 5, 81, 397, 866, 893, 433, 80, 0] [0, 0, 0, 0, 1, 3, 15, 11, 4, 0, 0] [0, 0, 0, 0, 1, 3, 15, 11, 4, 0, 0]
+4 80 (6, 3, 1) [0, 0, 0, 0, 0, 0, 33, 142, 169, 58, 0] [0, 0, 0, 0, 0, 0, 0, 10, 24, 14, 1] [0, 0, 0, 0, 0, 0, 0, 10, 24, 14, 1]
+4 86 (4, 3, 2, 2) [0, 0, 0, 0, 21, 271, 1172, 2302, 2227, 1013, 171, 0] [0, 0, 0, 0, 0, 1, 12, 23, 23, 8, 0, 0] [0, 0, 0, 0, 0, 1, 12, 23, 23, 8, 0, 0]
+4 100 (9, 2, 2) [0, 0, 0, 0, 0, 0, 0, 0, 0, 142, 437, 405, 119, 0] [0, 0, 0, 0, 0, 0, 0, 0, 0, 13, 42, 38, 12, 2] [0, 0, 0, 0, 0, 0, 0, 0, 0, 13, 42, 38, 12, 2]
+4 102 (9, 3, 2) [0, 0, 0, 0, 0, 0, 0, 0, 0, 466, 2077, 3230, 2099, 479, 0] [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 56, 112, 86, 24, 2] [0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 56, 112, 86, 24, 2]
+4 102 e8c40740959d2552657fa63c7f46d306e7fdd7d4750e1e4b08db01d86af6ebbb 1605.5
+MATCHED COMPLETE SUBDIAGRAMS 4 102
+     1605.52 real      1712.87 user        98.02 sys
+         10041753600  maximum resident set size
+Exit status 0
+
+python3 -B -u checks/alternate.py --extra
+alternate.py 1c8a584e3b70e49277e49d0e9a21d7c1f01782f76edf90d1d3c36281fedf51f5
+4 20 (2, 2, 2) [0, 0, 1, 2, 1, 4, 0] [0, 0, 0, 0, 0, 0, 1] [0, 0, 0, 0, 0, 0, 1]
+4 40 (3, 2, 2, 1, 1) [0, 0, 0, 9, 84, 235, 302, 175, 38, 0] [0, 0, 0, 0, 3, 3, 6, 3, 1, 0] [0, 0, 0, 0, 3, 3, 6, 3, 1, 0]
+4 50 (4, 2, 2, 2, 2) [0, 0, 0, 0, 47, 443, 1975, 4460, 5308, 3321, 1056, 149, 0] [0, 0, 0, 0, 1, 2, 8, 15, 20, 9, 0, 0, 0] [0, 0, 0, 0, 1, 2, 8, 15, 20, 8, 0, 0, 0]
+4 50 c06dc00a7d54caa48ca5ef708bb271cb1ec8dd6ad971658329a8976ca218e3c1 119.5
+MATCHED COMPLETE SUBDIAGRAMS 4 50
+      119.50 real       121.95 user         2.28 sys
+          2715697152  maximum resident set size
+Exit status 0
+
+python3 -B -S review.py
+review.py 7a8a97169ff04c535616ca6121fb8815c56eede3306df1bfa0d1510b11c8c9a5
+verified SU 3 diagrams 424 weight contributions 1269076 parity blocks 172270 charges 7364
+cohomology 15945940 excess 441 joint quotient 417
+verified SU 4 diagrams 325 weight contributions 774473 parity blocks 121682 charges 5543
+cohomology 18092279 excess 6 joint quotient 239
+        4.74 real         4.68 user         0.05 sys
+           357433344  maximum resident set size
+Exit status 0
+python3 -B -S checks/windows.py
+e9b76937a86e79aef4ee063b7c5fb970514e3329345dc5377f16707501631339 su3-two-degree14-rotations-stable-products.json
+9b24133bb063f7bfe119a16eaf8c186420f1d574641931cb4f3abfc9ea25f7c6 su3-two-degree14-rotations-descendants.json
+matched prior SU 3 positive charges 6013 previous excess weights 161
+total {'blocks': 172270, 'charges': 7364, 'classical': 15945940, 'historical_positive_charges': 6013, 'nonzero_blocks': 40052, 'nonzero_charges': 7341, 'outside_stable': 441, 'proper_products': 15941603, 'quotient_by_products_and_translations': 417, 'quotient_by_stable_products_and_translations': 312, 'stable_image': 15945499, 'translated_modulo_products': 3920, 'translated_modulo_stable': 129, 'translations': 6758135}
+00eed25fbcbc7579f39e38c94da33bd1c7f3b5b22e344b888a2a5f3468e45d09 su3-levels.csv
+02b9afbfbf68e095a4b0366ea8c46476601de687de0a9389a6a537979482d8b0 su4-complete-level24-stable-products.json
+5d835bbd617c053015af2f3cc3acea4f7f2e2f02bbce8e090a522ad28030b002 su4-complete-level24-descendants.json
+matched prior SU 4 positive charges 4402 previous excess weights 0
+total {'blocks': 121682, 'charges': 5543, 'classical': 18092279, 'historical_positive_charges': 4402, 'nonzero_blocks': 29684, 'nonzero_charges': 5522, 'outside_stable': 6, 'proper_products': 18085838, 'quotient_by_products_and_translations': 239, 'quotient_by_stable_products_and_translations': 6, 'stable_image': 18092273, 'translated_modulo_products': 6202, 'translations': 6521313}
+f7d38b9bfbfdce9598097a771ce4df519c55b8da1647b2854a7f4d5a86a9c097 su4-levels.csv
+        0.74 real         0.73 user         0.00 sys
+            30457856  maximum resident set size
+Exit status 0
+python3 -B -S checks/alternate.py --compare
+alternate.py 1c8a584e3b70e49277e49d0e9a21d7c1f01782f76edf90d1d3c36281fedf51f5
+3 128 3f939e63ca409262b871720214d13cc43cee7379314f684d015e318362c98019 0.0
+MATCHED COMPLETE SUBDIAGRAMS 3 128
+4 102 e8c40740959d2552657fa63c7f46d306e7fdd7d4750e1e4b08db01d86af6ebbb 0.0
+MATCHED COMPLETE SUBDIAGRAMS 4 102
+        0.04 real         0.03 user         0.00 sys
+            32112640  maximum resident set size
+Exit status 0
+python3 -B -S checks/alternate.py --extra --compare
+alternate.py 1c8a584e3b70e49277e49d0e9a21d7c1f01782f76edf90d1d3c36281fedf51f5
+4 50 c06dc00a7d54caa48ca5ef708bb271cb1ec8dd6ad971658329a8976ca218e3c1 0.0
+MATCHED COMPLETE SUBDIAGRAMS 4 50
+        0.03 real         0.02 user         0.00 sys
+            27426816  maximum resident set size
+Exit status 0
+python3 -B -S checks/relations.py
+(2, 2, 2, 2, 1) 0 0 0 0
+(3, 2, 2, 1, 1) 0 0 0 0
+(3, 2, 2, 2) 1 0 0 1
+(4, 2, 1, 1, 1) 0 0 0 0
+(4, 2, 2, 1) 1 0 0 1
+(2, 2, 2, 2, 2) 0 0 0 0
+(3, 2, 2, 2, 1) 2 0 1 1
+(4, 2, 2, 1, 1) 3 1 1 1
+(4, 2, 2, 2) 3 0 2 1
+(3, 2, 2, 2, 2) 1 0 1 0
+(4, 2, 2, 2, 1) 10 4 5 1
+SU(4) (4, 2, 2, 2, 2) free 11 relations at least 3 stable 8 full 9 excess 1
+        0.23 real         0.22 user         0.00 sys
+            31686656  maximum resident set size
+Exit status 0
+python3 -B -S checks/relations.py --alternate
+(2, 2, 2, 2, 1) 0 0 0 0
+(3, 2, 2, 1, 1) 0 0 0 0
+(3, 2, 2, 2) 1 0 0 1
+(4, 2, 1, 1, 1) 0 0 0 0
+(4, 2, 2, 1) 1 0 0 1
+(2, 2, 2, 2, 2) 0 0 0 0
+(3, 2, 2, 2, 1) 2 0 1 1
+(4, 2, 2, 1, 1) 3 1 1 1
+(4, 2, 2, 2) 3 0 2 1
+(3, 2, 2, 2, 2) 1 0 1 0
+(4, 2, 2, 2, 1) 10 4 5 1
+SU(4) (4, 2, 2, 2, 2) free 11 relations at least 3 stable 8 full 9 excess 1
+        0.22 real         0.21 user         0.00 sys
+            27688960  maximum resident set size
+Exit status 0
+
+Failed trials kept in the accounting
+
+First SU(4) pass required nine stable columns at diagram 246.
+The rank eight triggered a stop. The independent upper bound is 11 - 3 = 8,
+proved in FOUR.md. The rerun exhibited the remaining generator and its dual.
+No block was removed.
+AssertionError: (4, (4, 2, 2, 2, 2), 9, 8, 9)
+     1156.23 real      1155.19 user        14.00 sys
+          2762031104  maximum resident set size
+Exit status 1
+
+Initial alternate pass stopped during import. The private field.so library
+shadowed field.py. Compiling as numeric.so fixed the conflict. The entire
+second-prime check was restarted.
+ImportError: dynamic module does not define module export function (PyInit_field)
+        2.09 real         0.76 user         0.13 sys
+           216580096  maximum resident set size
+Exit status 1
+
+Additional development passes (excluded from the cold measurements above).
+First SU(3) pass before adding the stored complement columns, then generation
+of the second-prime reference files. These are historical runs, not extra evidence.
+su3.log
+SU(3) COMPLETE WINDOW PASSED 3027.1 seconds
+     3027.34 real      3021.02 user        40.92 sys
+          3953688576  maximum resident set size
+second.log
+3 128 3f939e63ca409262b871720214d13cc43cee7379314f684d015e318362c98019 177.0
+4 102 e8c40740959d2552657fa63c7f46d306e7fdd7d4750e1e4b08db01d86af6ebbb 1769.9
+     1946.97 real      2056.30 user       114.64 sys
+          9023422464  maximum resident set size
+extra.log
+4 50 c06dc00a7d54caa48ca5ef708bb271cb1ec8dd6ad971658329a8976ca218e3c1 124.0
+      124.00 real       126.41 user         1.65 sys
+          2791227392  maximum resident set size
+
+Final SHA-256, raw files relative to this directory
+cf675c43802e910acbd34e405cc828761973fe0dc8e6aa16c5e2a068a519bfca  FOUR.md
+44285eb6fdd25882a5c03ad2826012ab593392beb41431d3f1784286c7a7202a  PROOF.md
+442bb2b4bd0f8443cc1fcec41b08678443305916a192a0051deaad2d47050597  README.md
+7b0d4e899fb7a8199b8e3978a926d4fe154b18cc60265a90a7d950b3321ca4fe  aggregate.py
+e18bb8feb0adb2cdb64caf6d16a062fe1889aeae48293bda9a09244d7bf3057f  chain.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017  characters.py
+1c8a584e3b70e49277e49d0e9a21d7c1f01782f76edf90d1d3c36281fedf51f5  checks/alternate.py
+9ccb572dca381f4060e7baac58bad5976cd281ddb2438e4b274d241ef55b16ff  checks/relations.py
+3f939e63ca409262b871720214d13cc43cee7379314f684d015e318362c98019  checks/su3-239.json
+e8c40740959d2552657fa63c7f46d306e7fdd7d4750e1e4b08db01d86af6ebbb  checks/su4-239.json
+c06dc00a7d54caa48ca5ef708bb271cb1ec8dd6ad971658329a8976ca218e3c1  checks/su4-excess-239.json
+55c7643a2af571c2e113d14092d29349de69887f16cfbf3232aa8e543a3449ea  checks/windows.py
+6e4b46eae91beabfea0ade49597ec4d52d637e4476e3e20e8dddf92d22df347d  classical.py
+1f872f8eb01d4ae69f2643eb87cdf6b952d78acec40b57b1d83fe723cbe10de0  colour.py
+00eed25fbcbc7579f39e38c94da33bd1c7f3b5b22e344b888a2a5f3468e45d09  data/su3-levels.csv
+a414b03a53ae7c71c46eceba04fbbd90348857af596e98fcf34b8d26f69bc5a9  data/su3-summary.json
+1810d98a1ff8333b060a2978216a788d202c4ee15fa8fbdad83ebb21ca415344  data/su3.csv.gz
+ccf4026c5029a3325d02200d8ef408ef4fb59fbf0f33b9f9c037dca39c1f4aa6  data/su3.json.gz
+f7d38b9bfbfdce9598097a771ce4df519c55b8da1647b2854a7f4d5a86a9c097  data/su4-levels.csv
+0bfd7c952f611f3d2668f9713bbf4d56a4fee49fe3855214a9fec32a20722105  data/su4-summary.json
+cd86d6a7a3ce8d8829713429e4e891300ca029b440d72e3cd939061623d26448  data/su4.csv.gz
+ba7f249611e6f5bb0eaff50ef2f3d8e643397a42de365a54121e49a26d049d76  data/su4.json.gz
+dcefedfeb20e3b21a45acb03761a2d1763da37b667e87420de6041c5d1812fb7  insert.cpp
+7a8a97169ff04c535616ca6121fb8815c56eede3306df1bfa0d1510b11c8c9a5  review.py
+5e2956ed50290f791304e91ecaeaac6f71f9fc080af32ce6d31ec866f1a1b6f0  verify.py
