@@ -1,0 +1,57 @@
+20 December 2026 UTC, Darwin arm64
+Base 77a5a0a6845f8c28a09c30bbb28af76a847f356d
+Python 3.13.2, python-flint 0.9.0, NumPy 2.3.2, SciPy 1.18.1, SymPy 1.14.0
+C++17 with Accelerate, assertions enabled
+SHA256
+41d54ab404ac3fa016e9d2423e3456453a5ea8b353b3eee05ea3d0346472f8bf  action.py
+1f30726bd4962af3d16f3d64769c9ca65e15b53e497a9d986e370a443559e980  archive.json
+36e146ef63e76a08e1ce401388136e62cd8719b31081e65959371e5201903ca8  archive.py
+07247202d1b4088d563e8cc4d9229a240e7455dbfbdaed67f2a86e1e5c575c9c  edges.py
+15b90ceebe8ebcc6bc46adf091483f7591baeffe85a0ad6a1677cbbe92b25aa3  exterior.py
+0fe197e433d06322eab9dcaf9a399c52bca29038b85538789f00bd6219519742  gram.json
+424e2857b4c04ff083e1108606c0de83ae1948a8064e27af7822572ddea788a6  gram.py
+6b5b5e43a4dcb002f06cba5737c9f2165f288355f9a236af204aff4318ae851f  harmonic.py
+c36bd460bfd4ed9714ffa4eb5eab504d83633eac205a4b7d9f8dd24c0bbb21ea  rational.py
+2ed77624380d5c087e9382784560d848b7ceac1c6d9c1d88ac7684f04e92ae09  results.json
+93a36a81fbf39ff560d0e4153e95982c18d0221f859c073aa2c70bd17e550c35  run.py
+
+VECLIB_MAXIMUM_THREADS=1 OPENBLAS_NUM_THREADS=1 python3 -B run.py
+G2 251 7 11 69 links
+BBB 4 [1, 0, 3, 4] 1
+CCA 9 [4, 6, 9, 4] 2
+CBAA 19 [17, 19, 13, 4] 4
+diagrams 22
+G2 239 7 11 69 links
+BBB 4 [1, 0, 3, 4] 1
+CCA 9 [4, 6, 9, 4] 2
+CBAA 19 [17, 19, 13, 4] 4
+diagrams 22
+G2 [{'t': (2, 2, 2), 'shift': 0, 'Y': 5, 'source': 3, 'incoming': 0, 'outgoing': 3, 'source_classes': 0, 'target': 4, 'target_classes': 1}] harmonic 6552
+F4 251 12 81 1647 links
+BBBBB 99 [74, 31, 20, 12] 3
+CCCB 510 [510, 317, 138, 36] 10
+DDD 305 [305, 203, 141, 62] 3
+diagrams 55
+F4 239 12 81 1647 links
+BBBBB 99 [74, 31, 20, 12] 3
+CCCB 510 [510, 317, 138, 36] 10
+DDD 305 [305, 203, 141, 62] 3
+diagrams 55
+F4 [{'t': (2, 2, 2, 2, 2), 'shift': 0, 'Y': 9, 'source': 20, 'incoming': 9, 'outgoing': 11, 'source_classes': 0, 'target': 12, 'target_classes': 1}, {'t': (3, 3, 3, 2), 'shift': 1, 'Y': 10, 'source': 138, 'incoming': 102, 'outgoing': 36, 'source_classes': 0, 'target': 36, 'target_classes': 0}, {'t': (4, 4, 4), 'shift': 2, 'Y': 11, 'source': 141, 'incoming': 80, 'outgoing': 61, 'source_classes': 0, 'target': 62, 'target_classes': 1}] harmonic 84736491840000/3719
+target [['13104']] [['6552']] 6552 30625
+source [['3731/6', '546'], ['546', '255528']] [['222761/480', '52437/40'], ['52437/40', '1690227/10']] 383612229/5 70135
+OK 2ed77624380d5c087e9382784560d848b7ceac1c6d9c1d88ac7684f04e92ae09
+       41.43 real        36.43 user         2.27 sys
+           183091200  maximum resident set size
+Exit 0. Both computations use the same Taylor branching rules.
+The second colour construction uses rational root strings and the
+full linear systems, the second radial construction exterior monomials.
+The ranks are lower bounds until the two adjacent bounds exhaust a space.
+
+python3 -B archive.py --archive PATH
+PATH supplied the thirteen historical blobs at 97aafa6b253c479ef6370844151af51134b2684c.
+All Git object IDs checked. Each output was compared byte for byte.
+current_span 6ec05969ff5c3a9d570110b88558182741843bb2e8f584c499da88ee7d62c736
+s3_currents 393bc931351f523dd0b168621e7612eb4d5bcc70f2f20d0d65731bd589005e96
+superfield_sign 9e1b7feee5677578760c0c137ef7cef4a3d2d87b6854fa5a33f70c67092396cf
+Exit 0. The hashes in the last three lines are SHA256.
