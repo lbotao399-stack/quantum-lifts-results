@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**89/100**; raw earned points **89/100**; **56/67** gates met.
+**92/100**; raw earned points **92/100**; **59/67** gates met.
 
 Rubric 1.0 · 2026-12-20 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **44**. Net official change from the fixed baseline: **+44**.
+New scientific gate points after the merger: **47**. Net official change from the fixed baseline: **+47**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -19,9 +19,9 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | C · Independent families and frontier / 发现与前沿 | 16 | 17 |
 | D · Physical understanding and prediction / 物理 | 11 | 13 |
 | E · Perturbative lifts / 微扰提升 | 19 | 20 |
-| F · Physical instanton programme / 非微扰 | 3 | 8 |
+| F · Physical instanton programme / 非微扰 | 6 | 8 |
 | G · Physical chaos programme / 混沌 | 4 | 6 |
-| **Total** | **89** | **100** |
+| **Total** | **92** | **100** |
 
 ## High-score thresholds
 
@@ -91,11 +91,11 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-E01](MILESTONES.md#l-e01) | Known protected sectors are rigorously removed from the instanton search | 1 / 1 | met |
 | [L-E02](MILESTONES.md#l-e02) | The instanton normalization machinery passes a physical control | 1 / 1 | met |
 | [L-E03](MILESTONES.md#l-e03) | One complete physical instanton source/target channel is fixed | 1 / 1 | met |
-| [L-E04](MILESTONES.md#l-e04) | The charge-one microscopic Ward insertion is complete | 0 / 1 | open |
-| [L-E05](MILESTONES.md#l-e05) | One genuine N4 instanton channel is decided | 0 / 1 | open |
-| [L-E06](MILESTONES.md#l-e06) | A second method independently checks the instanton decision | 0 / 1 | open |
+| [L-E04](MILESTONES.md#l-e04) | The charge-one microscopic Ward insertion is complete | 1 / 1 | met |
+| [L-E05](MILESTONES.md#l-e05) | One genuine N4 instanton channel is decided | 1 / 1 | met |
+| [L-E06](MILESTONES.md#l-e06) | A second method independently checks the instanton decision | 1 / 1 | met |
 | [L-E07](MILESTONES.md#l-e07) | The complete charge-one matrix is known in the instanton window | 0 / 1 | open |
-| [L-E08](MILESTONES.md#l-e08) | Higher instanton orders are controlled by a theorem | 0 / 1 | open |
+| [L-E08](MILESTONES.md#l-e08) | Higher instanton orders are controlled by a theorem | 0 / 1 | partial |
 | [L-G01](MILESTONES.md#l-g01) | A permitted physical chaos diagnostic is defined | 1 / 1 | met |
 | [L-G02](MILESTONES.md#l-g02) | The chaos-analysis pipeline passes matched controls | 1 / 1 | met |
 | [L-G03](MILESTONES.md#l-g03) | Two physical probes are fully computed on usable survivor blocks | 1 / 1 | met |

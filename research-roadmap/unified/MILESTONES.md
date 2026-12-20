@@ -2140,13 +2140,13 @@ Maximum: **8 points**.
 
 ### L-E04
 
-**The charge-one microscopic Ward insertion is complete — 1 points — open**
+**The charge-one microscopic Ward insertion is complete — 1 points — met**
 
 **Scored prerequisites:** L-E02, L-E03.
 
-**Assessment:** Zero-mode and selected-topology controls exist. The full microscopic current action is absent.
+**Assessment:** The regulated marked insertion evaluates the complete sum of current graphs, contact and face terms on the physical R-007 channel. The annular Ward extension leaves only the two endpoint connections and the conserved current line. All their contributions are controlled after transfer under the stated local SCFT hypotheses.
 
-**Next calculation:** Write a complete insertion/face/contact inventory before evaluating another isolated topology.
+**Next calculation:** Retain the common subtraction and chirality when extending to other physical sectors.
 
 #### Source test L-E04
 
@@ -2166,17 +2166,17 @@ Maximum: **8 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md); [np_physics](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/research/22-n4-sym.md).
+**Pinned evidence:** [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md); [np_physics](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/research/22-n4-sym.md); [r007_mark_plan_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c308369c51d4b36fb974f50af6c484c712d8fe0c/algorithms/instanton_current_20261220/REGISTRATION.md); [r007_mark_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/INSERTION.md); [r007_current_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/README.md); [r007_scalar_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/DRESSINGS.md); [r007_mark_check_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/receipt.txt).
 
 ### L-E05
 
-**One genuine N4 instanton channel is decided — 1 points — open**
+**One genuine N4 instanton channel is decided — 1 points — met**
 
 **Scored prerequisites:** L-E04.
 
-**Assessment:** No microscopic nonzero BPS instanton pairing is certified. A complete zero result earns a channel-resolution point but never a positive-lift label.
+**Assessment:** The full positive charge-one matrices are zero on 1, 14 and 8 primary multiplicities with ten weights each, and on all corresponding descendants. This is a zero-channel decision. It supplies no positive instanton lift.
 
-**Next calculation:** Evaluate the complete insertion on the normalized physical channel and reduce only by proved boundaries.
+**Next calculation:** Keep the distinction between the chiral selection and the opposite orientation outside this channel.
 
 #### Source test L-E05
 
@@ -2196,17 +2196,17 @@ Maximum: **8 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md).
+**Pinned evidence:** [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md); [r007_current_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/README.md); [r007_mark_plan_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c308369c51d4b36fb974f50af6c484c712d8fe0c/algorithms/instanton_current_20261220/REGISTRATION.md); [r007_mark_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/INSERTION.md); [r007_scalar_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/DRESSINGS.md); [r007_mark_check_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/receipt.txt).
 
 ### L-E06
 
-**A second method independently checks the instanton decision — 1 points — open**
+**A second method independently checks the instanton decision — 1 points — met**
 
 **Scored prerequisites:** L-E05.
 
-**Assessment:** No physical channel has yet reached the stage where such an independent check is possible.
+**Assessment:** Independently, the separated scalar Ward identity and exact one-matrix count exclude all images visible on the Cartan. The charge-compatible lowest targets are absent or completely visible in the same normalized R-007 channel.
 
-**Next calculation:** Choose the independent method after the first channel is fully specified, before comparing its outcome.
+**Next calculation:** Use the matched physical tests on the remaining instanton window once the perturbative partners are known.
 
 #### Source test L-E06
 
@@ -2226,7 +2226,7 @@ Maximum: **8 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md); [np_physics](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/research/22-n4-sym.md).
+**Pinned evidence:** [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md); [np_physics](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/research/22-n4-sym.md); [r007_scalar_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/DRESSINGS.md); [r007_mark_check_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/receipt.txt); [r007_mark_plan_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c308369c51d4b36fb974f50af6c484c712d8fe0c/algorithms/instanton_current_20261220/REGISTRATION.md); [r007_mark_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/INSERTION.md); [r007_current_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/README.md).
 
 ### L-E07
 
@@ -2234,7 +2234,7 @@ Maximum: **8 points**.
 
 **Scored prerequisites:** L-D10, L-E01, L-E06.
 
-**Assessment:** Several channels and protected subspaces are excluded, but the complete physical matrix is open.
+**Assessment:** The physical R-007 channel is decided by the current and scalar methods. The specified complete survivor manifest including all partners remains open.
 
 **Next calculation:** Extend the first checked channel to all admissible primary pairs in the frozen instanton manifest.
 
@@ -2260,13 +2260,13 @@ Maximum: **8 points**.
 
 ### L-E08
 
-**Higher instanton orders are controlled by a theorem — 1 points — open**
+**Higher instanton orders are controlled by a theorem — 1 points — partial**
 
 **Scored prerequisites:** L-E06, L-E07.
 
-**Assessment:** There is no all-instanton control of a general nonscalar family in the public record.
+**Assessment:** At R-007 the ordered charge-two and charge-three corrections and all positive-order recursion are proved. The scalar method also excludes both orientations and mixed orders there. The complete physical window required by L-E07 remains open.
 
-**Next calculation:** Derive a multi-instanton recursion or exact physical identity and test the first two new charges independently.
+**Next calculation:** Complete the prerequisite L-E07 matrix before crediting this gate.
 
 #### Source test L-E08
 
@@ -2286,7 +2286,7 @@ Maximum: **8 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md); [np_physics](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/research/22-n4-sym.md).
+**Pinned evidence:** [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md); [np_physics](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/research/22-n4-sym.md); [r007_current_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/README.md); [r007_scalar_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/DRESSINGS.md); [r007_mark_check_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/receipt.txt).
 
 ## G · Physical chaos programme / 混沌
 

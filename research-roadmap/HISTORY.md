@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — Two physical calculations of the charge-one R-007 matrix raise the score to 92
+
+Commit `6b677a09c929df66d1c13eec0e5a7ea301d7c888` completes [L-E04](unified/MILESTONES.md#l-e04), [L-E05](unified/MILESTONES.md#l-e05) and [L-E06](unified/MILESTONES.md#l-e06). The [chiral mark on the microscopic current](../algorithms/instanton_current_20261220/INSERTION.md) treats the action, measure, size faces, current contacts and full endpoint mixing together under the stated physical assumptions. Both [matrices on perturbative cohomology](../algorithms/instanton_current_20261220/README.md) are zero. The [separate scalar calculation](../algorithms/instanton_current_20261220/DRESSINGS.md) uses a rank bound of 563410040. The [checks](../algorithms/instanton_current_20261220/receipt.txt) include the corrected exterior count, both weight computations and the radial and Cartan tests.
+
+The unchanged rubric gives **92/100**, with **59/67 gates met**. The all-order result on this channel carries no credit under L-E08 while L-E07 is open. No nonzero physical instanton lift is asserted.
+
 ## 2026-12-20 — Two complete physical correlators and their matched 143-level test raise the score to 89
 
 Commit `6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533` completes [L-G03](unified/MILESTONES.md#l-g03) and [L-G04](unified/MILESTONES.md#l-g04) under the [prospective registration](../algorithms/physical_probes_20261220/REGISTRATION.md). The [physical block](../algorithms/physical_probes_20261220/PHYSICAL.md) has 145 multiplicities at SU(3) level 26, each with a flavour triplet. The [direct correlators](../algorithms/physical_probes_20261220/MARKS.md) retain the 142 stable and one additional direction together, with two separate singletons. The [eight comparisons](../algorithms/physical_probes_20261220/STATISTICS.md) give a mixed or inconclusive result in the weak limit. The local and long-range statistics reject different reference models. The [replay](../algorithms/physical_probes_20261220/receipt.txt) includes all published spectra and all 4096 control trials.

@@ -2674,12 +2674,17 @@
     {
       "title": "The charge-one microscopic Ward insertion is complete",
       "scope": "The physical channel fixed in E03.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "np_open",
-        "np_physics"
+        "np_physics",
+        "r007_mark_plan_20261220",
+        "r007_mark_20261220",
+        "r007_current_20261220",
+        "r007_scalar_20261220",
+        "r007_mark_check_20261220"
       ],
-      "next_action": "Write a complete insertion/face/contact inventory before evaluating another isolated topology.",
+      "next_action": "Retain the common subtraction and chirality when extending to other physical sectors.",
       "id": "L-E04",
       "track": "F",
       "points": 1,
@@ -2690,17 +2695,39 @@
         "L-E02",
         "L-E03"
       ],
-      "receipts": [],
-      "assessment": "Zero-mode and selected-topology controls exist. The full microscopic current action is absent."
+      "receipts": [
+        {
+          "command": "cd algorithms/instanton_current_20261220 && python3 -B -S verify.py && python3 -B -S review.py",
+          "commit": "6b677a09c929df66d1c13eec0e5a7ea301d7c888",
+          "path": "algorithms/instanton_current_20261220/receipt.txt",
+          "sha256": "fb0e7028451364bb679fa6c5387a697d7b14e392217392d146dbfe5ff88dc48a",
+          "exit_code": 0,
+          "independent_review": "This uses the same physical frame and coupling with constant sources, no marginal mark. The two torus computations and the independent native primary subtraction agree. The proof uses the ordinary weak-cusp sector expansion and includes both orientations under those hypotheses.",
+          "other_sha256": {
+            "REGISTRATION.md": "b6394490f4c34299a7e845c5b82755f310df830606872cea64d32d0b23fef22b",
+            "README.md": "82000cd6efd41923f5e0c8a455e5bbcc4d651484944faf1232da56aa8deaa12e",
+            "INSERTION.md": "746c82c18bf590508717a5bbbd0ada1a248e93f3f939c1f63a2e43117b247603",
+            "DRESSINGS.md": "73990160f987dd6f91dba950b1374a31ba22f1ad4b0f8bfce9bf87de19b58b9f",
+            "verify.py": "024fab9a58cec8c0ede770da67d0481509c2805f6d967909931891f9eb711c79",
+            "review.py": "35431356dcea5e7931bc145860550198286d841f4a719b53bd605b8ca2436cde"
+          }
+        }
+      ],
+      "assessment": "The regulated marked insertion evaluates the complete sum of current graphs, contact and face terms on the physical R-007 channel. The annular Ward extension leaves only the two endpoint connections and the conserved current line. All their contributions are controlled after transfer under the stated local SCFT hypotheses."
     },
     {
       "title": "One genuine N4 instanton channel is decided",
       "scope": "The complete physical source-target sector from E03 and E04.",
-      "status": "open",
+      "status": "met",
       "evidence": [
-        "np_open"
+        "np_open",
+        "r007_current_20261220",
+        "r007_mark_plan_20261220",
+        "r007_mark_20261220",
+        "r007_scalar_20261220",
+        "r007_mark_check_20261220"
       ],
-      "next_action": "Evaluate the complete insertion on the normalized physical channel and reduce only by proved boundaries.",
+      "next_action": "Keep the distinction between the chiral selection and the opposite orientation outside this channel.",
       "id": "L-E05",
       "track": "F",
       "points": 1,
@@ -2710,18 +2737,40 @@
       "dependencies": [
         "L-E04"
       ],
-      "receipts": [],
-      "assessment": "No microscopic nonzero BPS instanton pairing is certified. A complete zero result earns a channel-resolution point but never a positive-lift label."
+      "receipts": [
+        {
+          "command": "cd algorithms/instanton_current_20261220 && python3 -B -S verify.py && python3 -B -S review.py",
+          "commit": "6b677a09c929df66d1c13eec0e5a7ea301d7c888",
+          "path": "algorithms/instanton_current_20261220/receipt.txt",
+          "sha256": "fb0e7028451364bb679fa6c5387a697d7b14e392217392d146dbfe5ff88dc48a",
+          "exit_code": 0,
+          "independent_review": "This uses the same physical frame and coupling with constant sources, no marginal mark. The two torus computations and the independent native primary subtraction agree. The proof uses the ordinary weak-cusp sector expansion and includes both orientations under those hypotheses.",
+          "other_sha256": {
+            "REGISTRATION.md": "b6394490f4c34299a7e845c5b82755f310df830606872cea64d32d0b23fef22b",
+            "README.md": "82000cd6efd41923f5e0c8a455e5bbcc4d651484944faf1232da56aa8deaa12e",
+            "INSERTION.md": "746c82c18bf590508717a5bbbd0ada1a248e93f3f939c1f63a2e43117b247603",
+            "DRESSINGS.md": "73990160f987dd6f91dba950b1374a31ba22f1ad4b0f8bfce9bf87de19b58b9f",
+            "verify.py": "024fab9a58cec8c0ede770da67d0481509c2805f6d967909931891f9eb711c79",
+            "review.py": "35431356dcea5e7931bc145860550198286d841f4a719b53bd605b8ca2436cde"
+          }
+        }
+      ],
+      "assessment": "The full positive charge-one matrices are zero on 1, 14 and 8 primary multiplicities with ten weights each, and on all corresponding descendants. This is a zero-channel decision. It supplies no positive instanton lift."
     },
     {
       "title": "A second method independently checks the instanton decision",
       "scope": "The same normalized channel decided in E05.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "np_open",
-        "np_physics"
+        "np_physics",
+        "r007_scalar_20261220",
+        "r007_mark_check_20261220",
+        "r007_mark_plan_20261220",
+        "r007_mark_20261220",
+        "r007_current_20261220"
       ],
-      "next_action": "Choose the independent method after the first channel is fully specified, before comparing its outcome.",
+      "next_action": "Use the matched physical tests on the remaining instanton window once the perturbative partners are known.",
       "id": "L-E06",
       "track": "F",
       "points": 1,
@@ -2731,8 +2780,25 @@
       "dependencies": [
         "L-E05"
       ],
-      "receipts": [],
-      "assessment": "No physical channel has yet reached the stage where such an independent check is possible."
+      "receipts": [
+        {
+          "command": "cd algorithms/instanton_current_20261220 && python3 -B -S verify.py && python3 -B -S review.py",
+          "commit": "6b677a09c929df66d1c13eec0e5a7ea301d7c888",
+          "path": "algorithms/instanton_current_20261220/receipt.txt",
+          "sha256": "fb0e7028451364bb679fa6c5387a697d7b14e392217392d146dbfe5ff88dc48a",
+          "exit_code": 0,
+          "independent_review": "This uses the same physical frame and coupling with constant sources, no marginal mark. The two torus computations and the independent native primary subtraction agree. The proof uses the ordinary weak-cusp sector expansion and includes both orientations under those hypotheses.",
+          "other_sha256": {
+            "REGISTRATION.md": "b6394490f4c34299a7e845c5b82755f310df830606872cea64d32d0b23fef22b",
+            "README.md": "82000cd6efd41923f5e0c8a455e5bbcc4d651484944faf1232da56aa8deaa12e",
+            "INSERTION.md": "746c82c18bf590508717a5bbbd0ada1a248e93f3f939c1f63a2e43117b247603",
+            "DRESSINGS.md": "73990160f987dd6f91dba950b1374a31ba22f1ad4b0f8bfce9bf87de19b58b9f",
+            "verify.py": "024fab9a58cec8c0ede770da67d0481509c2805f6d967909931891f9eb711c79",
+            "review.py": "35431356dcea5e7931bc145860550198286d841f4a719b53bd605b8ca2436cde"
+          }
+        }
+      ],
+      "assessment": "Independently, the separated scalar Ward identity and exact one-matrix count exclude all images visible on the Cartan. The charge-compatible lowest targets are absent or completely visible in the same normalized R-007 channel."
     },
     {
       "title": "The complete charge-one matrix is known in the instanton window",
@@ -2756,17 +2822,20 @@
         "L-E06"
       ],
       "receipts": [],
-      "assessment": "Several channels and protected subspaces are excluded, but the complete physical matrix is open."
+      "assessment": "The physical R-007 channel is decided by the current and scalar methods. The specified complete survivor manifest including all partners remains open."
     },
     {
       "title": "Higher instanton orders are controlled by a theorem",
       "scope": "One explicitly fixed nontrivial nonscalar survivor family, starting with the R-007 channel if nontrivial.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "np_open",
-        "np_physics"
+        "np_physics",
+        "r007_current_20261220",
+        "r007_scalar_20261220",
+        "r007_mark_check_20261220"
       ],
-      "next_action": "Derive a multi-instanton recursion or exact physical identity and test the first two new charges independently.",
+      "next_action": "Complete the prerequisite L-E07 matrix before crediting this gate.",
       "id": "L-E08",
       "track": "F",
       "points": 1,
@@ -2778,7 +2847,7 @@
         "L-E07"
       ],
       "receipts": [],
-      "assessment": "There is no all-instanton control of a general nonscalar family in the public record."
+      "assessment": "At R-007 the ordered charge-two and charge-three corrections and all positive-order recursion are proved. The scalar method also excludes both orientations and mixed orders there. The complete physical window required by L-E07 remains open."
     },
     {
       "title": "A permitted physical chaos diagnostic is defined",
