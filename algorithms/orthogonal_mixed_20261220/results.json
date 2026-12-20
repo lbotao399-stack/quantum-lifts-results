@@ -1,0 +1,484 @@
+{
+  "one_scalar": [
+    {
+      "N": 11,
+      "d3": 51840,
+      "j": 35,
+      "p": 6,
+      "shear": -6
+    },
+    {
+      "N": 13,
+      "d3": 30240,
+      "j": 41,
+      "p": 7,
+      "shear": -7
+    }
+  ],
+  "pure": [
+    {
+      "N": 11,
+      "actions": 2676,
+      "moments": [
+        [
+          "0",
+          "1",
+          "2"
+        ],
+        [
+          "-18",
+          "4",
+          "6"
+        ],
+        [
+          "-78",
+          "28",
+          "40"
+        ],
+        [
+          "-512",
+          "240",
+          "336"
+        ]
+      ],
+      "rows": [
+        {
+          "d3": "8640",
+          "grade_two": {
+            "N": 11,
+            "defects": [
+              {
+                "contracts": 1,
+                "defect": 0,
+                "ordered_components": {
+                  "((), 0)": 1
+                },
+                "ordered_lower": 1,
+                "poles": 0,
+                "upper": 1
+              },
+              {
+                "contracts": 1,
+                "defect": 1,
+                "ordered_components": {
+                  "((4,), 1)": 1
+                },
+                "ordered_lower": 1,
+                "poles": 0,
+                "upper": 1
+              }
+            ],
+            "lower": 2,
+            "p": 6,
+            "r": 2,
+            "upper": 2
+          },
+          "marked": "1",
+          "ratio": "-180",
+          "raw": "2",
+          "upper": {
+            "N": 11,
+            "coefficient_for_unit_leading_row": "8640",
+            "columns": [
+              0,
+              2
+            ],
+            "combination": [
+              "3/2",
+              "-1/4"
+            ],
+            "determinant": "4",
+            "first_grade": 2,
+            "matrix": [
+              [
+                2,
+                1
+              ],
+              [
+                8,
+                6
+              ]
+            ],
+            "native_relation_weights": [
+              "1/192",
+              "-1/34560"
+            ],
+            "order_bound": 3,
+            "p": 6,
+            "rows": [
+              2,
+              3
+            ]
+          }
+        }
+      ],
+      "words": 3552
+    },
+    {
+      "N": 12,
+      "actions": 2676,
+      "moments": [
+        [
+          "0",
+          "1",
+          "2"
+        ],
+        [
+          "-20",
+          "4",
+          "6"
+        ],
+        [
+          "-88",
+          "28",
+          "40"
+        ],
+        [
+          "-1760/3",
+          "240",
+          "336"
+        ]
+      ],
+      "rows": [
+        {
+          "d3": "64800",
+          "grade_two": {
+            "N": 12,
+            "defects": [
+              {
+                "contracts": 1,
+                "defect": 0,
+                "ordered_components": {
+                  "((), 0)": 1
+                },
+                "ordered_lower": 1,
+                "poles": 0,
+                "upper": 1
+              },
+              {
+                "contracts": 1,
+                "defect": 1,
+                "ordered_components": {
+                  "((4,), 1)": 1
+                },
+                "ordered_lower": 1,
+                "poles": 0,
+                "upper": 1
+              }
+            ],
+            "lower": 2,
+            "p": 7,
+            "r": 2,
+            "upper": 2
+          },
+          "marked": "5/2",
+          "ratio": "-420",
+          "raw": "10",
+          "upper": {
+            "N": 12,
+            "coefficient_for_unit_leading_row": "64800",
+            "columns": [
+              0,
+              2
+            ],
+            "combination": [
+              "7/15",
+              "-1/15"
+            ],
+            "determinant": "15",
+            "first_grade": 2,
+            "matrix": [
+              [
+                5,
+                1
+              ],
+              [
+                20,
+                7
+              ]
+            ],
+            "native_relation_weights": [
+              "7/4320",
+              "-1/259200"
+            ],
+            "order_bound": 3,
+            "p": 7,
+            "rows": [
+              2,
+              3
+            ]
+          }
+        }
+      ],
+      "words": 3552
+    },
+    {
+      "N": 13,
+      "actions": 2676,
+      "moments": [
+        [
+          "0",
+          "1",
+          "2"
+        ],
+        [
+          "-22",
+          "4",
+          "6"
+        ],
+        [
+          "-98",
+          "28",
+          "40"
+        ],
+        [
+          "-1984/3",
+          "240",
+          "336"
+        ]
+      ],
+      "rows": [
+        {
+          "d3": "4320",
+          "grade_two": {
+            "N": 13,
+            "defects": [
+              {
+                "contracts": 1,
+                "defect": 0,
+                "ordered_components": {
+                  "((), 0)": 1
+                },
+                "ordered_lower": 1,
+                "poles": 0,
+                "upper": 1
+              }
+            ],
+            "lower": 1,
+            "p": 7,
+            "r": 2,
+            "upper": 1
+          },
+          "marked": "1/2",
+          "ratio": "-300",
+          "raw": "2",
+          "upper": {
+            "N": 13,
+            "coefficient_for_unit_leading_row": "4320",
+            "columns": [
+              0,
+              2
+            ],
+            "combination": [
+              "5",
+              "-1"
+            ],
+            "determinant": "1",
+            "first_grade": 2,
+            "matrix": [
+              [
+                1,
+                1
+              ],
+              [
+                4,
+                5
+              ]
+            ],
+            "native_relation_weights": [
+              "5/288",
+              "-1/17280"
+            ],
+            "order_bound": 3,
+            "p": 7,
+            "rows": [
+              2,
+              3
+            ]
+          }
+        },
+        {
+          "d3": "146880",
+          "grade_two": {
+            "N": 13,
+            "defects": [
+              {
+                "contracts": 1,
+                "defect": 0,
+                "ordered_components": {
+                  "((), 0)": 1
+                },
+                "ordered_lower": 1,
+                "poles": 0,
+                "upper": 1
+              },
+              {
+                "contracts": 1,
+                "defect": 1,
+                "ordered_components": {
+                  "((4,), 1)": 1
+                },
+                "ordered_lower": 1,
+                "poles": 0,
+                "upper": 1
+              }
+            ],
+            "lower": 2,
+            "p": 8,
+            "r": 2,
+            "upper": 2
+          },
+          "marked": "3",
+          "ratio": "-720",
+          "raw": "19",
+          "upper": {
+            "N": 13,
+            "coefficient_for_unit_leading_row": "146880",
+            "columns": [
+              0,
+              2
+            ],
+            "combination": [
+              "4/17",
+              "-1/34"
+            ],
+            "determinant": "34",
+            "first_grade": 2,
+            "matrix": [
+              [
+                9,
+                1
+              ],
+              [
+                38,
+                8
+              ]
+            ],
+            "native_relation_weights": [
+              "1/816",
+              "-1/587520"
+            ],
+            "order_bound": 3,
+            "p": 8,
+            "rows": [
+              2,
+              3
+            ]
+          }
+        }
+      ],
+      "words": 3552
+    },
+    {
+      "N": 14,
+      "actions": 2676,
+      "moments": [
+        [
+          "0",
+          "1",
+          "2"
+        ],
+        [
+          "-24",
+          "4",
+          "6"
+        ],
+        [
+          "-108",
+          "28",
+          "40"
+        ],
+        [
+          "-736",
+          "240",
+          "336"
+        ]
+      ],
+      "rows": [
+        {
+          "d3": "25920",
+          "grade_two": {
+            "N": 14,
+            "defects": [
+              {
+                "contracts": 1,
+                "defect": 0,
+                "ordered_components": {
+                  "((), 0)": 1
+                },
+                "ordered_lower": 1,
+                "poles": 0,
+                "upper": 1
+              }
+            ],
+            "lower": 1,
+            "p": 8,
+            "r": 2,
+            "upper": 1
+          },
+          "marked": "1",
+          "ratio": "-540",
+          "raw": "6",
+          "upper": {
+            "N": 14,
+            "coefficient_for_unit_leading_row": "25920",
+            "columns": [
+              0,
+              2
+            ],
+            "combination": [
+              "1",
+              "-1/6"
+            ],
+            "determinant": "6",
+            "first_grade": 2,
+            "matrix": [
+              [
+                3,
+                1
+              ],
+              [
+                12,
+                6
+              ]
+            ],
+            "native_relation_weights": [
+              "1/192",
+              "-1/103680"
+            ],
+            "order_bound": 3,
+            "p": 8,
+            "rows": [
+              2,
+              3
+            ]
+          }
+        }
+      ],
+      "words": 3552
+    }
+  ],
+  "quadratic": {
+    "N": 13,
+    "columns": [
+      [
+        1,
+        -2,
+        -18
+      ],
+      [
+        4320,
+        0,
+        0
+      ],
+      [
+        -1175040,
+        -8225280,
+        0
+      ]
+    ],
+    "determinant": 639597772800,
+    "j": 46,
+    "third_rank": 2
+  }
+}
