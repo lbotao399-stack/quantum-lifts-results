@@ -2,13 +2,13 @@
 
 # Current unified research score
 
-**86/100**; raw earned points **86/100**; **53/67** gates met.
+**87/100**; raw earned points **87/100**; **54/67** gates met.
 
 Rubric 1.0 · 2026-12-20 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **41**. Net official change from the fixed baseline: **+41**.
+New scientific gate points after the merger: **42**. Net official change from the fixed baseline: **+42**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
@@ -19,9 +19,9 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | C · Independent families and frontier / 发现与前沿 | 16 | 17 |
 | D · Physical understanding and prediction / 物理 | 11 | 13 |
 | E · Perturbative lifts / 微扰提升 | 19 | 20 |
-| F · Physical instanton programme / 非微扰 | 2 | 8 |
+| F · Physical instanton programme / 非微扰 | 3 | 8 |
 | G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **86** | **100** |
+| **Total** | **87** | **100** |
 
 ## High-score thresholds
 
@@ -90,7 +90,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-D10](MILESTONES.md#l-d10) | Almost all perturbative lifts in the frozen region are decided | 0 / 1 | partial |
 | [L-E01](MILESTONES.md#l-e01) | Known protected sectors are rigorously removed from the instanton search | 1 / 1 | met |
 | [L-E02](MILESTONES.md#l-e02) | The instanton normalization machinery passes a physical control | 1 / 1 | met |
-| [L-E03](MILESTONES.md#l-e03) | One complete physical instanton source/target channel is fixed | 0 / 1 | open |
+| [L-E03](MILESTONES.md#l-e03) | One complete physical instanton source/target channel is fixed | 1 / 1 | met |
 | [L-E04](MILESTONES.md#l-e04) | The charge-one microscopic Ward insertion is complete | 0 / 1 | open |
 | [L-E05](MILESTONES.md#l-e05) | One genuine N4 instanton channel is decided | 0 / 1 | open |
 | [L-E06](MILESTONES.md#l-e06) | A second method independently checks the instanton decision | 0 / 1 | open |
@@ -107,6 +107,5 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
-| L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).

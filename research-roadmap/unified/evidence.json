@@ -2091,5 +2091,53 @@
     "path": "algorithms/so11_window_20261220/receipt.txt",
     "finding": "The cold run used 6118.007337 child CPU seconds with a peak child resident size of 2783002624 bytes. The independent native replay agrees on all 219464 rows, including 95342 zero cochain blocks.",
     "review": "All submitted source and data digests agree. A separate readback without recording, a direct check of the public inventories, and literal edge and power-sum calculations pass. Prior failures and the dependence of the two differential calculations are stated."
+  },
+  "su3_primary_scope_20261220": {
+    "title": "Fix the entire SU(3) R-007 channel and the two separated tests",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/4deb92670b0c7efa3f2ea6f563a198ee81cc7a6e/algorithms/su3_primary_20261220/REGISTRATION.md",
+    "commit": "4deb92670b0c7efa3f2ea6f563a198ee81cc7a6e",
+    "path": "algorithms/su3_primary_20261220/REGISTRATION.md",
+    "finding": "Include the length-seven quotient, all derivatives and homogeneous mixing, all ten flavour components and every allowed partner. Multiplicities 1, 14, 8 were preliminary information.",
+    "review": "The declared physical charges and the previous full census fix the three complete spaces. There is no prediction credit."
+  },
+  "su3_primary_20261220": {
+    "title": "Complete physical primaries, representatives and comparison in the R-007 sector",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/README.md",
+    "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+    "path": "algorithms/su3_primary_20261220/README.md",
+    "finding": "At j=30 the three adjacent survivor multiplicities are 268, 560 and 644. Their lowest spaces have dimensions 1, 14 and 8, respectively. The superconformal parents have their radial forms multiplied by 6, 5 and 4. All ten flavour components of each copy are retained.",
+    "review": "Compact subtraction and a separate character calculation agree. The primary construction admits all homogeneous perturbative corrections and distinguishes the formal lift parameter from the physical coupling."
+  },
+  "su3_primary_dictionary_20261220": {
+    "title": "Physical supercharge, radial adjoints and every compact partner",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/CHANNEL.md",
+    "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+    "path": "algorithms/su3_primary_20261220/CHANNEL.md",
+    "finding": "Every native cochain in the three compact spaces is included, with dimensions 42725, 100623 and 130080. The incoming and outgoing primary matrices have shapes 14 by 1 and 8 by 14.",
+    "review": "The independent singleton action verifies all 410 letters through level 30, including the gauge commutator and the right radial adjoint. The full superconformal primaries are obtained from the harmonic lowest weights by the complementary S."
+  },
+  "su3_primary_forms_20261220": {
+    "title": "Rational Wick forms and every mixing column in the physical frame",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/RADIAL.md",
+    "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+    "path": "algorithms/su3_primary_20261220/RADIAL.md",
+    "finding": "The five exact systems fix all physical forms, the length-seven return and the eight coefficients of the earlier dotted candidate. The length-seven generator returns with coefficient 1920 modulo boundaries and products. It descends from the level-24 singlet.",
+    "review": "The original R-007 norm 2404682560 agrees on 268924032 literal matchings. A separate Fierz calculation gives 5171748864 for the raw dotted candidate. Dense solves at 251 and 239 and a direct unpartitioned integer check agree with the rational matrices. Path and radial conventions are shared."
+  },
+  "su3_primary_ward_20261220": {
+    "title": "Separated physical insertions exclude a first perturbative charge through level 30",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/WARD.md",
+    "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+    "path": "algorithms/su3_primary_20261220/WARD.md",
+    "finding": "Stable sources are killed by separated short factors. At fixed transverse charges the nonstable quotient is a finite module killed by a power of the scalar discriminant. Independent dressings exclude every first image that is nonzero on the Cartan. The two extra lowest sources are then exhausted. The constant-rank normal-product recursion retains all physical mixing and transports the full positive form.",
+    "review": "At level 24 there is no adjacent lowest partner. At level 30 all 18 target columns, including ten translations, are independent on the Cartan. This proof assumes the perturbative unitary SCFT Ward identities. The additional weak-cusp continuity statement is separate and gives no microscopic insertion credit."
+  },
+  "su3_primary_replay_20261220": {
+    "title": "Cold reproduction of the channel and independent exact checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/receipt.txt",
+    "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+    "path": "algorithms/su3_primary_20261220/receipt.txt",
+    "finding": "Five full systems, 72584 zero equations and 236 radial matrix entries pass. The recorded cold run used 1037.779853 child CPU seconds and at most 1936637952 resident bytes in a child.",
+    "review": "Every submitted input and source checksum was checked. The direct review reads the complete serialized coefficient arrays and uses the original integer triangle without the production solver. Earlier sign and extension failures are retained."
   }
 }

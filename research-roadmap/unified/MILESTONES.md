@@ -2110,13 +2110,13 @@ Maximum: **8 points**.
 
 ### L-E03
 
-**One complete physical instanton source/target channel is fixed — 1 points — open**
+**One complete physical instanton source/target channel is fixed — 1 points — met**
 
 **Scored prerequisites:** F-C02, F-D01, F-D02, F-E03.
 
-**Assessment:** R-007 and several targets survive formally. B05 now supplies the explicit remaining algebraic generator, but the completed SU3 physical primaries, complete mixing, forms and all symmetry-compatible partners remain open.
+**Assessment:** The SU3 R-007 channel has complete physical survivor multiplicities 268, 560 and 644, with 1, 14 and 8 lowest weights and ten flavour components per copy. All forms and mixing columns are fixed by the rational calculation and their physical perturbative continuation. The length-seven quotient returns with coefficient 1920 from a level-24 singlet. The separated Ward proof covers all charges through 30 under the stated perturbative physical hypotheses.
 
-**Next calculation:** Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization.
+**Next calculation:** Use the entire normalized channel in the microscopic current calculation, including all 126 primary entries before flavour repetition.
 
 #### Source test L-E03
 
@@ -2136,7 +2136,7 @@ Maximum: **8 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [r007_all_order](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-r007-all-order/ALL_ORDER_PROOF.md); [generator_count](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a90728a6ca04d74f5475adae4bf37c8d94f34ac0/algorithms/su3_j30_classical_ranks/instanton_probe/outgoing_channels.md); [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md); [explicit_su3_generator](https://github.com/lbotao399-stack/quantum-lifts-results/blob/eac7db42a6e27f4900826fe7b42cc75365698dc3/algorithms/su3_generator_20261124/README.md).
+**Pinned evidence:** [r007_all_order](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/contributions/dot-r007-all-order/ALL_ORDER_PROOF.md); [generator_count](https://github.com/lbotao399-stack/quantum-lifts-results/blob/a90728a6ca04d74f5475adae4bf37c8d94f34ac0/algorithms/su3_j30_classical_ranks/instanton_probe/outgoing_channels.md); [np_open](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/nonperturbative-lift/OPEN_PROBLEMS.md); [explicit_su3_generator](https://github.com/lbotao399-stack/quantum-lifts-results/blob/eac7db42a6e27f4900826fe7b42cc75365698dc3/algorithms/su3_generator_20261124/README.md); [su3_primary_scope_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/4deb92670b0c7efa3f2ea6f563a198ee81cc7a6e/algorithms/su3_primary_20261220/REGISTRATION.md); [su3_primary_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/README.md); [su3_primary_dictionary_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/CHANNEL.md); [su3_primary_forms_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/RADIAL.md); [su3_primary_ward_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/WARD.md); [su3_primary_replay_20261220](https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/receipt.txt).
 
 ### L-E04
 

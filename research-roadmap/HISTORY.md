@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-20 — The complete physical R-007 channel raises the score to 87
+
+Scientific commit `299e58073a5ee74a4fb1752e7997328d4b61acf3` meets [L-E03](unified/MILESTONES.md#l-e03) on the [registered SU(3) channel](../algorithms/su3_primary_20261220/REGISTRATION.md). The [physical census](../algorithms/su3_primary_20261220/CHANNEL.md) gives survivor multiplicities 268, 560 and 644. The lowest multiplicities 1, 14 and 8 include all possible partners. The [five rational systems](../algorithms/su3_primary_20261220/RADIAL.md) give the complete forms and the length-seven descent from level 24. The [separated Ward identity](../algorithms/su3_primary_20261220/WARD.md) proves physical perturbative survival through 30 and fixes the renormalized continuation in the given metric frame. The [independent review](../algorithms/su3_primary_20261220/receipt.txt) confirms all 72584 orthogonality equations and 236 form entries.
+
+The unchanged rubric gives **87/100**, with **54/67 gates met**. The microscopic instanton calculation has separate requirements in L-E04 through L-E06.
+
 ## 2026-12-20 — The complete SO(11) jet window reaches level 36 and raises the score to 86
 
 Scientific commit `b05127c29e966cec72d4ce2ed7450e73eef19850` meets [F-C05](unified/MILESTONES.md#f-c05) on the [registered SO(11) track](../algorithms/so11_window_20261220/REGISTRATION.md). The fixed level ratio is 36/24. The [resolution](../algorithms/so11_window_20261220/RESOLUTION.md) and [rational calculation](../algorithms/so11_window_20261220/RANKS.md) leave 9901 copies in the ideal of finite relations. The [native counts](../algorithms/so11_window_20261220/README.md) cover 15834 charges and 219464 blocks. Of the 593499017 classical dimensions, 53400 survive modulo stable classes and proper products. Removing the known families leaves 28004, or 12242 if their inferred factors are also counted. See the [cold run and independent checks](../algorithms/so11_window_20261220/receipt.txt).

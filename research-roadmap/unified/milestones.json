@@ -2578,14 +2578,20 @@
     {
       "title": "One complete physical instanton source/target channel is fixed",
       "scope": "SU3 R-007 and every allowed incoming/outgoing primary in its charge channels, including the new length-seven quotient.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "r007_all_order",
         "generator_count",
         "np_open",
-        "explicit_su3_generator"
+        "explicit_su3_generator",
+        "su3_primary_scope_20261220",
+        "su3_primary_20261220",
+        "su3_primary_dictionary_20261220",
+        "su3_primary_forms_20261220",
+        "su3_primary_ward_20261220",
+        "su3_primary_replay_20261220"
       ],
-      "next_action": "Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization.",
+      "next_action": "Use the entire normalized channel in the microscopic current calculation, including all 126 primary entries before flavour repetition.",
       "id": "L-E03",
       "track": "F",
       "points": 1,
@@ -2598,8 +2604,72 @@
         "F-D02",
         "F-E03"
       ],
-      "receipts": [],
-      "assessment": "R-007 and several targets survive formally. B05 now supplies the explicit remaining algebraic generator, but the completed SU3 physical primaries, complete mixing, forms and all symmetry-compatible partners remain open."
+      "receipts": [
+        {
+          "command": "cd algorithms/su3_primary_20261220 && python3 -B -u run.py --scratch /tmp/su3-primary-cold",
+          "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+          "path": "algorithms/su3_primary_20261220/receipt.txt",
+          "sha256": "07842a8d986910dad2d9115cd11a55bfcd00c8d19b26160ecb4eaf08da5093bf",
+          "exit_code": 0,
+          "independent_review": "The original R-007 norm 2404682560 agrees on 268924032 literal matchings. A separate Fierz calculation gives 5171748864 for the raw dotted candidate. Dense solves at 251 and 239 and a direct unpartitioned integer check agree with the rational matrices. Path and radial conventions are shared.",
+          "other_sha256": {
+            "CHANNEL.md": "a65e9549d346e8a3b9e898b2587f17045ea424a844885943af1b299a870e9cfb",
+            "RADIAL.md": "11e4584007258f276d917b66354bfb3775a21e5208b98d2fcc97a5492ca40602",
+            "README.md": "78e64047372e2666f1fdc6f673168b74ff8553b686e0d7ca9a06c8c5e60ce5ca",
+            "REGISTRATION.md": "a0ef11f2d0a0d045f079750519d215a8a82cea3867369494998292f0c7e05633",
+            "WARD.md": "aa12e09ccf5bb7facf24c697b02ffdde039499ecb847affd4c0232b30c892444",
+            "anchors.cpp": "b14e1dbe75c420893ef41d68bd5a26b8a076025e62bf26cbce0fcc07746109c6",
+            "batch.hpp": "18fa6e01f07ade7d770c43eb752af957c0c3aca094ab6e65220704f975ddb67c",
+            "census.json": "0c32fbdaa6ce178e8bcba35838beaff49b0bc8497f635b7a074bc94672064ea3",
+            "census.py": "7bd9b7e5a72c298dd4192cdfa2754a44356536a1fe36f94811a6091fa0be24c5",
+            "checks/review.cpp": "9ce6ea15ac5dbcca6dc888d3d5c2354ed5c3434bbec559fa2a0c5681f59e9582",
+            "checks/review.py": "773e7793c076e7c3ae066fb31633500b945037ba8aa95e283843bdbfce7d72d0",
+            "checks/sector.py": "4a4970a39bf90e41c05ae8d830e6d0da2fafe3df985e8391c4ad12c68deb88ea",
+            "colour_norm.py": "9aa63c8cc88c58b8613934f5852ceb77dda2ad4dde3d61623326770e9cfe92e5",
+            "comparison/candidate.py": "caaba5f1277500d4017610a0439a006e927f5c8862c6a0ec10dd390e45b20243",
+            "comparison/check.py": "32fae1d1af50062ebb22cf3d1a4cbe859ab33b490cd70345e1431118edd49e0b",
+            "comparison/fierz.py": "4ed3ac66ea45a26147345b4d936adede3d9a2860d351e5a90c9d64e35afb04ca",
+            "comparison/partner.cpp": "e59b6e882e924a3f58b9e1721b6e18114f6dd130990bb3a7cae2cb77f3f17683",
+            "comparison/result.json": "785c0a74073fb470cffe505ed2942bc11f04ef9493d436ec3a88cd3d0864ae44",
+            "controls.hpp": "fb9daa2476b7673dcd1e530bd90ea3db249138507da8e7709b77afae33205c1a",
+            "form.cpp": "7f26b7592f3a84bdf9ee15719b432f56ee1db32c9b26c4142159422567cfd264",
+            "form.hpp": "ec8507805ed62ff27c72557e5d44823a722214eebad90e33b66abaf860532fce",
+            "ingest.hpp": "9a18907cd810352be40ae856ddd9ec79776337997a9f9e96128887d374bf8f31",
+            "lines.cpp": "5d93739db228576538b361dbbea0224a9c5f03c8636fec9d3a76159cd622c873",
+            "ordered.py": "27f779d1d086be0abe61493b4b1b0975c0afc0eb8bf52bee639bed3402d05f7a",
+            "parent.py": "08df7725dd51183849e1efc80700a11fc5c7637603a27c5b7ddce4404e2b38c9",
+            "qpanel.cpp": "c103d19d3604d93fbba1e48b173af0ccb9896253d32f642acc96ac5561de299c",
+            "radial.json": "096e595748711bf2a7dc2ce8c8cd6c56216db1dfd38c2b7916fbbd448d601385",
+            "radial.py": "5169bff8ac6a6491ed3cc2b1e9d52627172461c15c07a75e20391ad8b35d936b",
+            "rational.hpp": "efe01d48d8824f3bfb676294930441e99c55ee0f12cb7c39d4b26e780ee9a461",
+            "rbuild.py": "8347ac13bd13f38c6f8867c50c65556af6130016c97ba6090905dedbb8f0b96b",
+            "rcolour.py": "7e97dac4b2f7b6d35e26035bc8088c5083f0de8421706e8e106eefc6a4f1464a",
+            "recipes.hpp": "7411bdf817091d6ae73948c83550354d05daf81a9e60fa1f1e11f3cf81390d01",
+            "return.json": "c662eddd8fc5edb342660a12e5238620c6e97471bd523a670a3a40026deddd0a",
+            "return_test.py": "8864580840d9c30531cc8b2a5433d3356f413c3f8d0c8efea1e46d5ed6f00500",
+            "review.py": "68721753ec73f186658e1f8d085c01c03cbf7b0737061d10299cb876899d7160",
+            "run.py": "a508d25e9af719c0b24cdee0022abe287b6961156b42e7f2dd1fe4f8e1d22924",
+            "seed.py": "9299465530d013f8231a5e461be910186514a647dffd1ba56dc3331c354045b5",
+            "singletons.py": "8ccca9f3d923276f8d0ea6a8fc0e1a2f2d46281c9ce9310e9fa35103128acf09"
+          }
+        },
+        {
+          "command": "cd algorithms/su3_primary_20261220 && python3 -B checks/sector.py && python3 -B checks/review.py /tmp/su3-primary-cold",
+          "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+          "path": "algorithms/su3_primary_20261220/receipt.txt",
+          "sha256": "07842a8d986910dad2d9115cd11a55bfcd00c8d19b26160ecb4eaf08da5093bf",
+          "exit_code": 0,
+          "independent_review": "Every submitted input and source checksum was checked. The direct review reads the complete serialized coefficient arrays and uses the original integer triangle without the production solver. Earlier sign and extension failures are retained.",
+          "other_sha256": {
+            "checks/sector.py": "4a4970a39bf90e41c05ae8d830e6d0da2fafe3df985e8391c4ad12c68deb88ea",
+            "checks/review.py": "773e7793c076e7c3ae066fb31633500b945037ba8aa95e283843bdbfce7d72d0",
+            "checks/review.cpp": "9ce6ea15ac5dbcca6dc888d3d5c2354ed5c3434bbec559fa2a0c5681f59e9582",
+            "radial.json": "096e595748711bf2a7dc2ce8c8cd6c56216db1dfd38c2b7916fbbd448d601385",
+            "comparison/result.json": "785c0a74073fb470cffe505ed2942bc11f04ef9493d436ec3a88cd3d0864ae44"
+          }
+        }
+      ],
+      "assessment": "The SU3 R-007 channel has complete physical survivor multiplicities 268, 560 and 644, with 1, 14 and 8 lowest weights and ten flavour components per copy. All forms and mixing columns are fixed by the rational calculation and their physical perturbative continuation. The length-seven quotient returns with coefficient 1920 from a level-24 singlet. The separated Ward proof covers all charges through 30 under the stated perturbative physical hypotheses."
     },
     {
       "title": "The charge-one microscopic Ward insertion is complete",
