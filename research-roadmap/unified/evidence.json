@@ -2467,5 +2467,53 @@
     "path": "algorithms/so_sp_cartan_20261221/receipt.txt",
     "finding": "Five trace polynomials and all boundaries give the harmonic projection. The second calculation uses permutations and pair tensors including the singular small-rank systems. The all-rank expressions agree symbolically.",
     "review": "Registration at dc0f4c59abf466989c3e6a0cb770ae28b348d8ec. All 90 labellings tested per B and C family. The independent SU(N) calculation includes both determinant permutation factors."
+  },
+  "so9_16": {
+    "title": "SO(9) full charges through level 33 and Taylor degree 16 through level 36",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/a2da66e70bdb78bb5e2d1f4c5cebf35a0d8280ed/algorithms/so9_window_20261221/README.md",
+    "commit": "a2da66e70bdb78bb5e2d1f4c5cebf35a0d8280ed",
+    "path": "algorithms/so9_window_20261221/README.md",
+    "finding": "All 199924 admitted length blocks give 484738505 classical components. Exactly 36985 remain modulo stable classes and proper products together, before taking translations.",
+    "review": "Rational lifts for the two incident maps and the product intersections. The first odd length comes from a 14-to-13 restriction at level 34. The 19540 blocks of degree 17 or 18 are still open."
+  },
+  "so9_16_check": {
+    "title": "Rebuilt colour relations, restrictions and characters for SO(9)",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/a2da66e70bdb78bb5e2d1f4c5cebf35a0d8280ed/algorithms/so9_window_20261221/receipt.txt",
+    "commit": "a2da66e70bdb78bb5e2d1f4c5cebf35a0d8280ed",
+    "path": "algorithms/so9_window_20261221/receipt.txt",
+    "finding": "Both modular computations and the rational lifts reproduce the data. A separate tableau recursion counts 375 odd components.",
+    "review": "The ordered table and the exclusions exhaust the same native charge and length rows as SO(11). All 55 reconstruction tests passed."
+  },
+  "sp4_marked": {
+    "title": "A protected product divided by one power at Sp(4)",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6de9253d2b1799545410ed94220ee1e4e88abb5f/algorithms/sp4_product_20261221/PRODUCT.md",
+    "commit": "6de9253d2b1799545410ed94220ee1e4e88abb5f",
+    "path": "algorithms/sp4_product_20261221/PRODUCT.md",
+    "finding": "An integral combination of 34 marked recipes gives −69120/72 = −960 on the completed length-eleven class after one division. All 441 changes of completion modulo boundaries belong to the protected image.",
+    "review": "The direct ordered rule and its transpose agree on 60539 words. Orthogonal and symplectic reductions of the same leading polynomial differ by a nonzero stable class at SO(9)."
+  },
+  "bc_28": {
+    "title": "SO(9) and Sp(4) at level 28",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6de9253d2b1799545410ed94220ee1e4e88abb5f/algorithms/sp4_product_20261221/README.md",
+    "commit": "6de9253d2b1799545410ed94220ee1e4e88abb5f",
+    "path": "algorithms/sp4_product_20261221/README.md",
+    "finding": "Two independent first images on the orthogonal side give 528−2 = 526 formal survivors per highest component, equal to the symplectic answer. The matched basis has 11046 components.",
+    "review": "Checks of the full adjacent compact spaces, two current projections and the product determinant. The weak-ray physical conclusion uses the stated spectral and Ward inputs."
+  },
+  "bc_product_all": {
+    "title": "One SO and Sp BPS sector at every rank from four",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c5689efe9db39214757590cbef330f363c481699/algorithms/sp_product_family_20261221/README.md",
+    "commit": "c5689efe9db39214757590cbef330f363c481699",
+    "path": "algorithms/sp_product_family_20261221/README.md",
+    "finding": "At level 4r+12 with internal charges (2r−1,2,2) and spins (1,0), both formal multiplicities are the stable character less 17. The symplectic product has order one where the orthogonal product has order zero.",
+    "review": "Ranks four and five are checked directly. The rank derivative includes both contact contributions. This comparison over the Laurent field imposes no identification of the two weak metrics."
+  },
+  "bc_product_check": {
+    "title": "First-order identity test with both contact terms",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c5689efe9db39214757590cbef330f363c481699/algorithms/sp_product_family_20261221/receipt.txt",
+    "commit": "c5689efe9db39214757590cbef330f363c481699",
+    "path": "algorithms/sp_product_family_20261221/receipt.txt",
+    "finding": "At rank five forward and transposed contractions give 18247680 on the marked column. The contact terms give 1929416380 and −1929416380.",
+    "review": "The two methods use common native pairing and sign conventions. All eleven closed identities, the adjacent systems and the short-row counts are checked."
   }
 }

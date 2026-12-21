@@ -12,6 +12,8 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [One matched sector at every rank from four](sp_product_family_20261221/README.md) | 2026-12-21 |
+| [SO(9) and Sp(4) products and currents](sp4_product_20261221/README.md) | 2026-12-21 |
 | [Two and three Cartan directions at all ranks from three](so_sp_cartan_20261221/README.md) | 2026-12-21 |
 | [Quantum product](quantum_product_20261205/README.md) | 2026-12-05 |
 | [Sp(4) incoming completion](sp4_incoming_completion_20261205/README.md) | 2026-12-05 |
@@ -60,6 +62,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [SO(9) through 33 and degree 16 through 36](so9_window_20261221/README.md) | 2026-12-21 |
 | [Orthogonal current](orthogonal_current_20261220/README.md) | 2026-12-20 |
 | [Orthogonal fourth differential](so_d4_20261220/README.md) | 2026-12-20 |
 | [Orthogonal mixed](orthogonal_mixed_20261220/README.md) | 2026-12-20 |

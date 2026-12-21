@@ -22,7 +22,7 @@ The differentials $d_1,d_2$ act on successive cohomology pages. On the [free rad
 | Question | Calculation |
 |---|---|
 | Which $SU(N)$ operators lift? | [$SU(3)$ through level 36](algorithms/su3_window_20261221/level36/README.md) gives one first-order pair and 248,278,031 formal survivors. See also [$SU(4)$ through 28](algorithms/su_windows_20261220/README.md). |
-| Does S-duality identify the SO and Sp spectra? | [Two Cartan axes agree](algorithms/so_sp_cartan_20261221/TWO.md). The [three-scalar product](algorithms/so_sp_cartan_20261221/README.md) gives a weak-cusp squared-norm ratio of $413/400$ at rank three. [Full duality remains open](guide/duality.md). |
+| Does S-duality identify the SO and Sp spectra? | [One sector at every rank from four](algorithms/sp_product_family_20261221/README.md) has equal formal multiplicities. The [marked product](algorithms/sp4_product_20261221/PRODUCT.md) vanishes to first order only on the symplectic side. [Metric tests and scope](guide/duality.md). |
 | What happens above second order? | [Orthogonal powers](algorithms/power_rule_20261220/README.md) and the [fourth differential at $SO(17)$](algorithms/so_d4_20261220/README.md). |
 | Can instantons remove a perturbative survivor? | [Physical insertion](algorithms/instanton_current_20261220/README.md) · [Finite charge-one window](algorithms/su3_window_20261221/level36/PARTNERS.md#physical-charge-one) · [Nonperturbative problems](nonperturbative-lift/README.md). |
 | How are degeneracies tested? | [Physical probes](algorithms/physical_probes_20261220/README.md) · [Comparison across six ranks](algorithms/orthogonal_probes_20261220/README.md). |

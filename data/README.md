@@ -6,6 +6,7 @@ For a new calculation, use the data beside its proof. The first two links below 
 |---|---|---|
 | $SU(3)$ through 36 | [Classical dimensions and products](../algorithms/su3_window_20261221/level36/data/su3-36.csv.gz) · [Perturbative fates](../algorithms/su3_window_20261221/level36/data/fates.csv.gz) | [Ranks](../algorithms/su3_window_20261221/level36/RANKS.md) |
 | $SU(3)$ through 36, physical charge one | [Surviving spaces](../algorithms/su3_window_20261221/level36/data/physical-su3.csv.gz) | [Transfer and assumptions](../algorithms/su3_window_20261221/level36/PARTNERS.md) |
+| $SO(9)$ through 33 and degree at most 16 through 36 | [Native rows](../algorithms/so9_window_20261221/data/so9.csv.gz) · [Levels](../algorithms/so9_window_20261221/data/levels.csv) | [Ranks](../algorithms/so9_window_20261221/RANKS.md) |
 | $SO(11)$ through 36 | [Native tables](../algorithms/so11_window_20261220/data/) | [Finite-colour identities](../algorithms/so11_window_20261220/RESOLUTION.md) |
 | $G_2$ at 36 | [Coefficients](../algorithms/g2_d2_20261219/witness.npz) · [Minors](../algorithms/g2_d2_20261219/minors.npz) | [Second differential](../algorithms/g2_d2_20261219/README.md) |
 

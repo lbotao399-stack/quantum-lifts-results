@@ -22,7 +22,9 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 | Group | Start here | What to check |
 |---|---|---|
 | $SO(7)$ and $Sp(3)$ | [Protected two-point functions](../algorithms/so7_sp3_protected_pairings/README.md) | [First pairing](../algorithms/so7_recombination_20261204/README.md), [level-24 marked product](../algorithms/quantum_ring_strict_audit_20261204/README.md) |
-| $SO(9)$ and $Sp(4)$ | [Orthogonal family](../algorithms/orthogonal_current_20261220/README.md) | [Symplectic primitive](../algorithms/sp4_discovery_20261204/README.md), [formal survival](../algorithms/sp4_quantum_checkpoint_20261204/FINAL_RESULTS.md) |
+| $SO(9)$ | [Full jets through 33, degree at most 16 through 36](../algorithms/so9_window_20261221/README.md) | [First odd class at 34](../algorithms/so9_window_20261221/RESTRICTION.md) |
+| $SO(9)$ and $Sp(4)$ | [Matched block at level 28](../algorithms/sp4_product_20261221/README.md) | [Product coefficient $-960$](../algorithms/sp4_product_20261221/PRODUCT.md), [two first images](../algorithms/sp4_product_20261221/CURRENT.md) |
+| $SO(2r+1)$ and $Sp(r)$ | [Every rank $r\ge4$ at level $4r+12$](../algorithms/sp_product_family_20261221/README.md) | [Contact terms](../algorithms/sp_product_family_20261221/CONTACTS.md), [weak coupling](../algorithms/sp_product_family_20261221/PHYSICAL.md) |
 | $SO(11)$ | [Every charge through 36](../algorithms/so11_window_20261220/README.md) | [Finite relations](../algorithms/so11_window_20261220/RESOLUTION.md), [mixed higher lifts](../algorithms/orthogonal_mixed_20261220/README.md) |
 | $SO(N)$ | [First nonzero orders](../algorithms/power_rule_20261220/README.md) | [Fourth order](../algorithms/so_d4_20261220/README.md), [correction freedom](../algorithms/orthogonal_descent_20261219/ALL_POWERS.md) |
 

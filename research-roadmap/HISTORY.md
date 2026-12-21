@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — One matched sector at every rank from four
+
+The [SO(9) table](../algorithms/so9_window_20261221/README.md) at `a2da66e70bdb78bb5e2d1f4c5cebf35a0d8280ed` includes all levels through 33 and all Taylor degrees through 16 up to level 36. The first odd class is at level 34. The [rank-four product](../algorithms/sp4_product_20261221/README.md) at `6de9253d2b1799545410ed94220ee1e4e88abb5f` has coefficient $-960$ after one division at $Sp(4)$. At level 28 both groups give 11,046 surviving components in this block. The [rank derivative with both contact terms](../algorithms/sp_product_family_20261221/CONTACTS.md) at `c5689efe9db39214757590cbef330f363c481699` gives an [all-rank comparison](../algorithms/sp_product_family_20261221/README.md). The formal product quotients at the weak ends differ. The [physical result](../algorithms/sp_product_family_20261221/PHYSICAL.md) is conditional near those ends. L-B10, L-D10 and L-F06 remain partial.
+
 ## 2026-12-21 — Two and three Cartan directions
 
 The [two-axis integral](../algorithms/so_sp_cartan_20261221/TWO.md) at `5885236ea0be59ab5a2ae7c3fc76c3437258eaee` gives an all-degree agreement of specified mixed moments at ranks three and higher. The [three-direction test](../algorithms/so_sp_cartan_20261221/THREE.md) finds the first moment difference at degree six. The [trace projection](../algorithms/so_sp_cartan_20261221/RADIAL.md) reproduces the normalised squared norm independently for the orthogonal, symplectic and special unitary families. The two weak limits require [coupling dependence if S-duality holds](../algorithms/so_sp_cartan_20261221/PHYSICAL.md). The scalar class survives in both groups. L-F06 still awaits L-D10. No further points.

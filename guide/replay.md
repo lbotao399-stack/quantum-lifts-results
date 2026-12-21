@@ -47,6 +47,16 @@ The [protected comparison](../algorithms/so7_sp3_protected_pairings/README.md) s
 (cd algorithms/so7_sp3_protected_pairings && python3 -B verify.py | cmp - review.json)
 ~~~
 
+The [rank-four test](../algorithms/sp4_product_20261221/README.md) reads the [SO(9) table](../algorithms/so9_window_20261221/README.md). The [higher-rank test](../algorithms/sp_product_family_20261221/README.md) checks both contact terms and the rank-five coefficient in two ways.
+
+~~~sh
+(cd algorithms/so9_window_20261221 && python3 -B audit.py)
+(cd algorithms/sp4_product_20261221 && python3 -Bu run.py && python3 -B frame.py)
+(cd algorithms/sp_product_family_20261221 && python3 -Bu run.py && python3 -B planes.py && python3 -B counts.py 12)
+~~~
+
+Run `python3 -Bu run.py` in `algorithms/so9_window_20261221` for a full rebuild of the orthogonal table.
+
 ## Check the programme score
 
 ~~~sh

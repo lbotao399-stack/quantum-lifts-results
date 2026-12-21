@@ -23,9 +23,21 @@ Compare the physical charges after [the grading shifts](reference.md#conventions
 | Do individual matrix elements agree? | [Three off-diagonal scalar pairings](../algorithms/so7_sp3_protected_pairings/README.md) give $13/21$, $325/588$ and $645/686$ at degrees 4, 6 and 8. |
 | Can a classical fortuitous class become a quantum product? | At level 24 the [ordered product and boundary](../algorithms/quantum_ring_strict_audit_20261204/README.md) give coefficient $-112$. All [129 homogeneous completion directions](../algorithms/quantum_completion_freedom_20261204/J24_REVIEW.md) are protected products. |
 
-## Higher ranks
+## One matched sector in every rank from four
 
-Use the [earlier rank-four tables](../data/sdual_SO9_Sp4.txt) only within their stated levels. For the $Sp(4)$ parent above, the [incoming calculation](../algorithms/sp4_incoming_completion_20261205/README.md) gives $9389-3751-5638=0$. The [survival proof](../algorithms/sp4_quantum_checkpoint_20261204/SURVIVAL_PROOF.md) keeps the full-kernel and Cartan-image hypotheses. Product membership is a separate question.
+For rank $r$, take internal highest charges $(2r-1,2,2)$ and left and right spin weights $(1,0)$ at level $4r+12$. The orthogonal theory has two extra classical copies. [Two first images](../algorithms/sp_product_family_20261221/CURRENT.md) remove them. On the symplectic side [one classical primitive](../algorithms/sp_product_family_20261221/CONTACTS.md) is a protected product divided by one power of the native loop parameter $\hbar$.
+
+| Groups | Level | Orthogonal classical | Symplectic classical | Formal survivors on each side per flavour component |
+|---|---:|---:|---:|---:|
+| $SO(9)$ and $Sp(4)$ | 28 | 528 | 526 | 526 |
+| $SO(11)$ and $Sp(5)$ | 32 | 1,416 | 1,414 | 1,414 |
+| $SO(13)$ and $Sp(6)$ | 36 | 3,289 | 3,287 | 3,287 |
+
+At rank four the [coefficient after division](../algorithms/sp4_product_20261221/PRODUCT.md) is $-69120/72=-960$. The [526 matching columns](../algorithms/sp4_product_20261221/FRAME.md) include all 441 independent changes of completion. [At every rank in the family](../algorithms/sp_product_family_20261221/README.md) the determinant identifying the chosen products has order $(r-1)(2r-1)$ in $\hbar$. The two regular product images therefore differ even though the Laurent dimensions agree. The [weak-coupling argument](../algorithms/sp_product_family_20261221/PHYSICAL.md) bounds additional nonperturbative losses under its spectral and current assumptions.
+
+### Earlier rank-four inputs
+
+Use the [earlier rank-four tables](../data/sdual_SO9_Sp4.txt) only within their stated levels. For the $Sp(4)$ parent above, the [incoming calculation](../algorithms/sp4_incoming_completion_20261205/README.md) gives $9389-3751-5638=0$. The [survival proof](../algorithms/sp4_quantum_checkpoint_20261204/SURVIVAL_PROOF.md) keeps the full-kernel and Cartan-image hypotheses.
 
 ## A metric that distinguishes the two weak limits
 
