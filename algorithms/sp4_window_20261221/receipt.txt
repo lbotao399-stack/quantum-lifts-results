@@ -1,0 +1,56 @@
+verified 466 shapes 8414 charges 101339 lengths 42281388 classes {11: 1435}
+run.py 4b36ecfeecf68d4db896045203d36faef0897f140f181386f49489ab458d9701
+rank4.patch 8ceb06b7600a15a93e72b34207a58cc3d7ecd975370677835ca25f02a01c510c
+run.py 4b36ecfeecf68d4db896045203d36faef0897f140f181386f49489ab458d9701
+rank4.patch 8ceb06b7600a15a93e72b34207a58cc3d7ecd975370677835ca25f02a01c510c
+diagrams 466 relations 492485
+first page 9213
+af9c5580fd67863b283159f215448cf714c046023f747c2396eda17bf9a51ec4 arithmetic.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+3f04f3dc5a2a5b0050a253a8627188409975662c7a8484be0c036554d65b0e9f field.hpp
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 paths.hpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+1369e70a378fa7018dfa282916931afee3d7e7fe13e06f7080a38af3af53b60c spectrum.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 characters.py
+80155a72fad0e0512bf346cf82706a863950039d97973f1a1eda990249ec2f8e core.hpp
+47b34ccae41c1b20812abdd8fe651ce30ce4566519f445b5c016dec3a9c0cedd deform.hpp
+08b893ec1e92e5d5cb77b791e46697a1a7f35fd9d646231169aa3a9227119200 delete.hpp
+1f92e15a47063f61450410e00edf7f205c9a4b100a45eede977a6460a3a111c6 disk.hpp
+eeebcc4b072949bcbb1024ed06774e6ad4e83f61deae0a42e06c72119e637289 hook.hpp
+7b7858c63347f9d40b2d0074322d103fd14a9d51635425cf6465c72797f7e620 insert.hpp
+1914ee9fe46c4dc985bf376ba5332be78631ae7b0e2d2bd6b52cd0835cce717b inter.cpp
+74494d450dbfa4d5ef3624b5ee1e809d65185dfc34b183a5442d33986993720a project.cpp
+c1f63c216df1c5780d35d7701a1099a576903e5da10b5db2534cb9f215e9919f source.cpp
+79b0e2f4479c5f970d48c5ddf0fe53a0425ab880c38d9528d9c16dec7a43bdeb splitflow.hpp
+2320468473703498b168cac52ec09f88d6d42f1ba442018d8e0eedd866bc4bb0 audit.py
+3855f931ea948fcefa95d95980cdd2a4b562aaaee92e3598910394b93039f7d4 crossproof.py
+36ba6a4b090cf779f5f9cf612488a276d1040f6a85d31ba4fed159f772285eff dimensions.py
+0bad28ca02970940e761ef4bff773625a8990271941d026e887b45d562ed5b34 extra.py
+8c8f2b20f45a679f61474f27102553ab4fd1012c21589a3157cb34ee18a154de ledger.py
+dfc06d1f5342f0072590b75d711c44c4e966077e7a2f6671278f62f5373b13a1 local.py
+ced767e95e769d7917bf579cb9e480cfda48e335ce807b06ae0f84ac2362d390 prepare.py
+61454723e949898228e76b160b424221740cad50bf07d2450872c8511ccaef68 rules.py
+5a126c38d9b227139cd2805272812b1d4f0548322908a420261c3b9e54f7373a run.py
+eb87136e59c00531ffca5a2cde1089b581b56cf121272de9060a040601e64039 scalar.py
+251 field tests passed (54.997 Gflop)
+239 field tests passed (110.852 Gflop)
+endpoint 251 5 15 targets 34 full minors by preceding rank [(0, 20), (1, 8), (2, 4), (3, 2)]
+endpoint 239 5 15 targets 34 full minors by preceding rank [(0, 20), (1, 8), (2, 4), (3, 2)]
+full chain 251 60 25672 entries
+field 251 initial 1744 127
+after crossing 1625 8 with positive hooks [((10, 0), 101), ((12, 0), 646), ((12, 1), 476), ((12, 2), 176), ((12, 3), 12), ((14, 0), 886), ((14, 1), 478)]
+one exterior pair 1355 954 defects ['EBBBB', 'GBBB', 'GBBBA', 'GCBB', 'HBBB']
+full chain 239 60 25672 entries
+field 239 initial 1744 127
+after crossing 1625 8 with positive hooks [((10, 0), 101), ((12, 0), 646), ((12, 1), 476), ((12, 2), 176), ((12, 3), 12), ((14, 0), 886), ((14, 1), 478)]
+one exterior pair 1355 954 defects ['EBBBB', 'GBBB', 'GBBBA', 'GCBB', 'HBBB']
+compact (2, 0, 8, 4, 0) ['IE', 'IDA', 'HEA', 'HDAA'] (1007, 641, 694)
+minor 131 0 12 3903 [(641, 360417), (694, 564145)]
+compact (0, 0, 8, 3, 3) ['HCC'] (311, 184, 195)
+minor 131 0 12 4661 [(184, 676755), (195, 876029)]
+complete {'charges': 8414, 'support': 8370, 'blocks': 101339, 'empty_cochains': 44344, 'nonzero': 26113, 'odd_length': 1435, 'stable_cochains': 13133851974, 'finite_cochains': 12975511756, 'finite_identities': 158340218, 'stable_Q0_out': 6544642796, 'ideal_Q0_out': 78026177, 'ideal_H': 2287864, 'stable_H': 44566382, 'Q0_in': 6466615184, 'Q0_out': 6466615184, 'classical': 42281388, 'stable_image': 42279953, 'proper_products': 42260971, 'stable_products': 42260971, 'translations': 15746258, 'translated_stable': 15746216, 'translated_products': 15728195, 'translated_stable_products': 15728195, 'outside_stable': 1435, 'outside_products': 20417, 'outside_products_and_translations': 2354, 'outside_stable_and_products': 1435, 'outside_stable_products_and_translations': 1393, 'seeds_mod_stable_products': 952}
+sp4.csv.gz 8960f70c9a6448b2fcffad97f226e6c56e66e586560f10ba6f25ddf4f0df9cbf
+sp4.json.gz 20fece8c27c5c367ed877c2aca166308aa33d65666d2477094ad81e7b9e5ff18
+levels.csv a7f9779d1f36956a63e28ed065983c3f805816ccfaf9f7feecfed077a1a9eaf1
+summary.json 61b165293e43e26024c86c7603eb09d93fb2ce5f85c0d38bd9d8e3e56745b434
+passed 35.2 child CPU seconds 355221504 max RSS

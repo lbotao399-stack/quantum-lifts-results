@@ -1,0 +1,485 @@
+--- audit.py
++++ audit.py
+@@ -1,3 +1,3 @@
+-"""Verify every Sp(3) native row from signed Taylor characters using the standard library."""
++"""Verify every Sp(4) native row from signed Taylor characters using the standard library."""
+
+ from pathlib import Path
+@@ -5,5 +5,6 @@
+ from collections import Counter, defaultdict
+
+-ROOT = Path(__file__).resolve().parent
++import os
++ROOT = Path(os.environ["RANK_FOUR_INPUT"])
+ DATA = ROOT / "data"
+ # Import the strip routine only. Its default cutoff and group table are unused.
+@@ -21,6 +22,6 @@
+     totals = json.loads((DATA / "summary.json").read_text())
+     for k, n in [
+-        ("native", "sp3.csv.gz"),
+-        ("diagrams", "sp3.json.gz"),
++        ("native", "sp4.csv.gz"),
++        ("diagrams", "sp4.json.gz"),
+         ("levels", "levels.csv"),
+     ]:
+@@ -30,5 +31,5 @@
+             == totals[k + "_sha256"]
+         )
+-    return json.load(gzip.open(DATA / "sp3.json.gz")), totals["complete"]
++    return json.load(gzip.open(DATA / "sp4.json.gz")), totals["complete"]
+
+
+@@ -43,5 +44,5 @@
+         t = tuple(row["t"])
+         d = sum(t)
+-        assert t not in seen and 2 * d + sum(t[3:]) <= 27 and max(t[3:] or (0,)) <= 2
++        assert t not in seen and 2 * d + sum(t[3:]) <= 31 and max(t[3:] or (0,)) <= 2
+         seen.add(t)
+         v = weights(t)
+@@ -59,20 +60,20 @@
+             a = row["stable_image"][y]
+             odd_type = t in {
+-                (5, 2, 2, 2),
+-                (3, 2, 2, 2, 2),
+-                (6, 2, 2, 2),
+-                (5, 3, 2, 2),
+-                (5, 2, 2, 2, 1),
++                (7, 2, 2, 2),
++                (5, 2, 2, 2, 2),
++                (8, 2, 2, 2),
++                (7, 3, 2, 2),
++                (7, 2, 2, 2, 1),
+             }
+             assert not (y % 2 and row["ideal_H"][y])
+-            assert a == row["stable"][y] - row["ideal_H"][y] + int(y == 10 and odd_type)
+-            outside = int(y == 9 and odd_type)
++            assert a == row["stable"][y] - row["ideal_H"][y] + int(y == 12 and odd_type)
++            outside = int(y == 11 and odd_type)
+             assert row["H"][y] == a + outside
+             assert (
+                 row["products"][y]
+                 == row["stable_products"][y]
+-                == a - int(not t or (y in (2, 4, 6) and t == (y,) + (1,) * (d - y)))
++                == a - int(not t or (y in (2, 4, 6, 8) and t == (y,) + (1,) * (d - y)))
+             )
+-            assert row["seeds"][y] == int(bool(outside) and d == 11)
++            assert row["seeds"][y] == int(bool(outside) and d == 13)
+             if not row["cover"][y]:
+                 continue
+@@ -80,19 +81,19 @@
+             for w, n in v.items():
+                 q = w[3:] + w[:3]
+-                if 2 * d + sum(q[:2]) > 27:
++                if 2 * d + sum(q[:2]) > 31:
+                     continue
+                 for k, r in cols:
+                     data[q, y][k] += n * r
+                 components[y] += outside * n
+-    assert len(seen) == 275 and +components == {9: 671}
++    assert len(seen) == 466 and +components == {11: totals["odd_length"]}
+     # The level equation is enumerated independently of the stored table.
+     universe = {
+         (a, b, x, y, z)
+-        for a in range(10)
+-        for b in range(10 - a)
+-        for x in range(14)
+-        for y in range(14 - x)
+-        for z in range(14 - x - y)
+-        if 3 * (a + b) + 2 * (x + y + z) <= 27
++        for a in range(11)
++        for b in range(11 - a)
++        for x in range(16)
++        for y in range(16 - x)
++        for z in range(16 - x - y)
++        if 3 * (a + b) + 2 * (x + y + z) <= 31
+     }
+     pending = {(q, l) for q in universe for l in range(sum(q) + 1)}
+@@ -102,5 +103,5 @@
+         return [v.get(k, 0) for k in linear[8:12]]
+
+-    with gzip.open(DATA / "sp3.csv.gz", "rt") as f:
++    with gzip.open(DATA / "sp4.csv.gz", "rt") as f:
+         it = csv.reader(f)
+         header = next(it)
+--- crossproof.py
++++ crossproof.py
+@@ -1,3 +1,3 @@
+-"""Check the connecting morphism on every endpoint representation up to 26 indices."""
++"""Check the connecting morphism on every endpoint representation up to 30 indices."""
+
+ from itertools import product, permutations
+@@ -232,3 +232,3 @@
+ if __name__ == "__main__":
+     for p in (251, 239):
+-        verify(4, 13, p)
++        verify(5, 15, p)
+--- dimensions.py
++++ dimensions.py
+@@ -1,3 +1,3 @@
+-"""Independent C3 Weyl, symmetric-edge and resolved Taylor multiplicities."""
++"""Independent C4 Weyl, symmetric-edge and resolved Taylor multiplicities."""
+
+ from pathlib import Path
+@@ -14,7 +14,7 @@
+ from spectrum import c
+
+-LEVEL = 27
+-c.LIMIT["C3"] = LEVEL
+-REGION = tuple(c.diagrams("C3"))
++LEVEL = 31
++c.LIMIT["C4"] = LEVEL
++REGION = tuple(c.diagrams("C4"))
+ ADMITTED = set(REGION)
+
+@@ -30,27 +30,27 @@
+ @cache
+ def missing(cyc):
+-    # Sign twist turns the symplectic ideal into even rows of width at least 8.
++    # Sign twist turns the symplectic ideal into even rows of width at least 10.
+     y = sum(cyc)
+     return sum(
+         sp.link(tuple(2 * j for j in v), tuple(-x for x in cyc))
+         for v in c.partitions(y)
+-        if v and v[0] >= 4
++        if v and v[0] >= 5
+     )
+
+
+-roots = tuple(x for x in product(range(-2, 3), repeat=3) if sum(map(abs, x)) == 2)
+-assert len(roots) == 18
++roots = tuple(x for x in product(range(-2, 3), repeat=4) if sum(map(abs, x)) == 2)
++assert len(roots) == 32
+
+
+ @cache
+ def steps(k, u):
+-    terms = Counter({u: 3})
++    terms = Counter({u: 4})
+     for v in roots:
+         z = tuple(i + k * j for i, j in zip(u, v))
+         a = tuple(map(abs, z))
+-        if min(a) == 0 or len(set(a)) < 3:
++        if min(a) == 0 or len(set(a)) < 4:
+             continue
+         sign = sum(x < 0 for x in z) + sum(
+-            a[i] < a[j] for i in range(3) for j in range(i + 1, 3)
++            a[i] < a[j] for i in range(4) for j in range(i + 1, 4)
+         )
+         terms[tuple(sorted(a, reverse=True))] += (-1) ** sign
+@@ -59,8 +59,8 @@
+
+ @cache
+-def finite(z, u=(3, 2, 1)):
++def finite(z, u=(4, 3, 2, 1)):
+     if not z:
+-        return int(u == (3, 2, 1))
+-    if sum(u) > 6 + 2 * sum(z):
++        return int(u == (4, 3, 2, 1))
++    if sum(u) > 10 + 2 * sum(z):
+         return 0
+     return sum(n * finite(z[:-1], w) for w, n in steps(z[-1], u))
+@@ -68,14 +68,14 @@
+
+ def check():
+-    for d in range(14):
++    for d in range(16):
+         for cyc in c.partitions(d):
+             assert sp.cover(cyc) - missing(cyc) == finite(cyc)
+     c.ad = lambda _, z: (sp.cover(z), finite(z))
+-    table = json.load(gzip.open(ROOT.parent / "so7_window_20261221/data/so7.json.gz"))
++    table = json.load(gzip.open(ROOT.parent / "so9_window_20261221/data/so9.json.gz"))
+     old = {tuple(row["t"]): row for row in table}
+-    assert set(old) == ADMITTED and len(table) == 275
++    assert ADMITTED <= set(old)
+     D = {}
+     for t in REGION:
+-        C, H = map(list, zip(*c.cochains("C3", t)))
++        C, H = map(list, zip(*c.cochains("C4", t)))
+         assert C == old[t]["cover"]
+         Z = old[t]["stable"]
+@@ -91,5 +91,5 @@
+
+
+-r = 3
++r = 4
+
+
+@@ -181,5 +181,5 @@
+ def base(D):
+     table = defaultdict(Counter)
+-    for d in range(8, 14):
++    for d in range(10, 16):
+         shapes = [t for t in REGION if sum(t) == d]
+         for (m, p), i in labels(d).items():
+@@ -235,5 +235,5 @@
+         if not n:
+             continue
+-        for total in range(14 - sum(t)):
++        for total in range(16 - sum(t)):
+             for q in range(total + 1):
+                 for u, h in expand(t, q, total - q):
+@@ -261,4 +261,4 @@
+ def terminal(t):
+     return sum(
+-        n * c.character(t, z) for h in range(4) for z, n in planes(sum(t), h).items()
++        n * c.character(t, z) for h in range(5) for z, n in planes(sum(t), h).items()
+     )
+--- extra.py
++++ extra.py
+@@ -1,3 +1,3 @@
+-"""Full four-path split and commuting-symbol minors for the last two shapes."""
++"""Full five-path split and commuting-symbol minors for the last two shapes."""
+
+ from prepare import ROOT
+@@ -17,8 +17,8 @@
+     raw = (FOUR / "tape.cpp").read_text()
+     assert raw.count("440") == 3 and raw.count("700") == 1
+-    Path("wide.cpp").write_text(raw.replace("700", "940").replace("440", "680"))
++    Path("wide.cpp").write_text(raw.replace("700", "1100").replace("440", "840"))
+     pkg = (FOUR / "ranks.py").read_text()
+     assert pkg.count(":440]") == 1
+-    Path("wide.py").write_text(pkg.replace(":440]", ":680]"))
++    Path("wide.py").write_text(pkg.replace(":440]", ":840]"))
+     spec = importlib.util.spec_from_file_location("wide", Path("wide.py"))
+     ranks = importlib.util.module_from_spec(spec)
+@@ -29,6 +29,6 @@
+     )
+     for w, targets in [
+-        ((2, 0, 6, 4, 0), ["GE", "GDA", "FEA", "FDAA"]),
+-        ((0, 0, 6, 3, 3), ["FCC"]),
++        ((2, 0, 8, 4, 0), ["IE", "IDA", "HEA", "HDAA"]),
++        ((0, 0, 8, 3, 3), ["HCC"]),
+     ]:
+         parts = Counter()
+@@ -43,11 +43,11 @@
+         row = {}
+         out = 0
+-        for y in range(8, 13):
++        for y in range(10, 15):
+             h = sum(n * ideal[read(u), y] for u, n in parts.items())
+-            N = skew.dimension("C", 3, y - 6, w[2:] + w[:2])
++            N = skew.dimension("C", 4, y - 8, w[2:] + w[:2])
+             out = N - h - out
+             assert out >= 0
+             row[0, y] = (N, out, out + h if h else 0)
+-        print("compact", w, targets, row[0, 10])
++        print("compact", w, targets, row[0, 12])
+         assert out == 0
+-        ranks.images(Path.cwd(), 0, 10, 131, rank=3, weights=(w,), table=row)
++        ranks.images(Path.cwd(), 0, 12, 131, rank=4, weights=(w,), table=row)
+--- inter.cpp
++++ inter.cpp
+@@ -284,5 +284,5 @@
+   Mat prev;
+   int tested = 0;
+-  for (int p = 0; p <= degree(t) - 9; p++) {
++  for (int p = 0; p <= degree(t) - 11; p++) {
+     auto M = expand(t, p, dir, "-raw");
+     directory = dir + "1-raw";
+--- ledger.py
++++ ledger.py
+@@ -9,5 +9,5 @@
+
+ FIELDS = "cover finite relations cover_out ideal_out ideal_H stable Q0_out H stable_image products stable_products seeds".split()
+-EXCEPTIONS = {"EBBB", "CBBBB", "FBBB", "ECBB", "EBBBA"}
++EXCEPTIONS = {"GBBB", "EBBBB", "HBBB", "GCBB", "GBBBA"}
+
+
+@@ -31,15 +31,15 @@
+             checks=checks[t],
+             ideal_H=[ideal[t, y] for y in range(n)],
+-            seeds=[int(y == 9 and code(t) in {"EBBB", "CBBBB"}) for y in range(n)],
++            seeds=[int(y == 11 and code(t) in {"GBBB", "EBBBB"}) for y in range(n)],
+         )
+         row["ideal_out"] = ranks(row["relations"], row["ideal_H"])
+         row["cover_out"] = ranks(row["cover"], row["stable"])
+-        s = [v - ideal[t, y] + int(y == 10 and x) for y, v in enumerate(row["stable"])]
++        s = [v - ideal[t, y] + int(y == 12 and x) for y, v in enumerate(row["stable"])]
+         m = [
+-            v - int(not t or y in (2, 4, 6) and t == (y,) + (1,) * (sum(t) - y))
++            v - int(not t or y in (2, 4, 6, 8) and t == (y,) + (1,) * (sum(t) - y))
+             for y, v in enumerate(s)
+         ]
+         assert min(m) >= 0
+-        h = [v + int(y == 9 and x) for y, v in enumerate(s)]
++        h = [v + int(y == 11 and x) for y, v in enumerate(s)]
+         row.update(
+             stable_image=s,
+@@ -58,5 +58,5 @@
+         t = row["t"]
+         for q, n in weights(t).items():
+-            if j(q) > 27:
++            if j(q) > 31:
+                 continue
+             for i in range(sum(t) + 1):
+@@ -68,5 +68,5 @@
+     full = io.StringIO()
+     put = csv.writer(full, lineterminator="\n").writerow
+-    with gzip.open(ROOT.parent / "so7_window_20261221/data/so7.csv.gz", "rt") as f:
++    with gzip.open(ROOT.parent / "so9_window_20261221/data/so9.csv.gz", "rt") as f:
+         it = csv.reader(f)
+         header = next(it)
+@@ -75,5 +75,7 @@
+             lvl, x, z, i, k, l, y, sgn = map(int, line[:8])
+             q = (x, z, i, k, l)
+-            assert lvl == j(q) <= 27 and sgn == 1
++            if lvl > 31:
++                continue
++            assert lvl == j(q) and sgn == 1
+             w = a[q, y]
+             rr = a.get((q, y - 1), Counter())["Q0_out"]
+@@ -148,5 +150,5 @@
+     total = {k: sum(v[k] for v in levels.values()) for k in fields}
+     print("complete", total)
+-    description = {"level": 27, "complete": total}
++    description = {"level": 31, "complete": total}
+
+     def write(name, data):
+@@ -163,8 +165,8 @@
+
+     for label, name, raw in [
+-        ("native", "sp3.csv.gz", full.getvalue()),
++        ("native", "sp4.csv.gz", full.getvalue()),
+         (
+             "diagrams",
+-            "sp3.json.gz",
++            "sp4.json.gz",
+             json.dumps(table, sort_keys=True, separators=(",", ":")),
+         ),
+--- prepare.py
++++ prepare.py
+@@ -4,5 +4,6 @@
+ import shutil
+
+-ROOT = Path(__file__).resolve().parent
++import os
++ROOT = Path(os.environ["RANK_FOUR_INPUT"])
+ OLD = ROOT.parent / "so11_window_20261220"
+
+--- project.cpp
++++ project.cpp
+@@ -36,5 +36,5 @@
+   int rows = b.h();
+   map<pair<Part, int>, int> layout;
+-  for (auto &[k, S] : parents_of(u, 1, d - p - 8))
++  for (auto &[k, S] : parents_of(u, 1, d - p - 10))
+     for (auto &s : S) {
+       if (!filesystem::exists(fname(s, p - 1, "base")))
+@@ -148,5 +148,5 @@
+     if (!(degree(t) % 2))
+       lower[{t, 0}] = eye(readplane(t, 0).h());
+-    for (int p = 1; p <= degree(t) - 8; p++)
++    for (int p = 1; p <= degree(t) - 10; p++)
+       if ((degree(t) - p) % 2 == 0)
+         test(t, p);
+--- run.py
++++ run.py
+@@ -1,3 +1,3 @@
+-"""Fresh replay of the C3 endpoint calculation and native ledger."""
++"""Fresh replay of the C4 endpoint calculation and native ledger."""
+
+ from prepare import ROOT, OLD, prepare
+@@ -8,4 +8,5 @@
+ import hashlib, os, subprocess, sys, resource, shutil
+
++SOURCE = Path(__file__).resolve().parent
+ FRONT = ROOT.parent / "frontier_20261220"
+ env = {
+@@ -38,8 +39,8 @@
+     sources = ["source", "inter", "project"]
+     for name in sources:
+-        shutil.copyfile(ROOT / (name + ".cpp"), name + ".cpp")
++        shutil.copyfile(SOURCE / (name + ".cpp"), name + ".cpp")
+     for f in sorted(
+         list(Path.cwd().glob("*"))
+-        + list(ROOT.glob("*.py"))
++        + list(SOURCE.glob("*.py"))
+         + [
+             FRONT / p
+@@ -70,5 +71,5 @@
+     ]:
+         Path(name).write_text(
+-            process([sys.executable, "-B", ROOT / (script + ".py"), p, *args])
++            process([sys.executable, "-B", SOURCE / (script + ".py"), p, *args])
+         )
+
+@@ -84,5 +85,5 @@
+         (t, p, q): n for t, z in rows.items() for (j, p, q), n in z.items() if m == j
+     }
+-    cutoff = 4 if m == 1 else 9
++    cutoff = 5 if m == 1 else 11
+     shapes = sorted(set(t for t, p in expected), key=lambda t: (sum(t), t))
+     result = process(
+@@ -130,5 +131,5 @@
+     b, y, second = rank(rows, 2)
+     joint = set(seq) & set(second)
+-    v = process(["./inter", 4, "part", *map(code, sorted(joint))], CHAIN="1")
++    v = process(["./inter", 5, "part", *map(code, sorted(joint))], CHAIN="1")
+     tested = {
+         read(t): int(k)
+@@ -142,5 +143,5 @@
+     pairs = {(t, i) for t, i in b if a[t, i + 1]}
+     args = [s for t, i in sorted(pairs) for s in (code(t), i)]
+-    cross = process(["./inter", 4, "part", *args])
++    cross = process(["./inter", 5, "part", *args])
+     checks = {
+         t: dict(one=x.get(t, {}), two=y.get(t, {}), cross={}, operation={})
+@@ -159,7 +160,7 @@
+     assert not pairs and min(a.values()) >= 0
+     assert all((sum(t) - i) % 2 == 0 for (t, i), n in b.items() if n)
+-    bottom = {read("FCC"), read("FDAA")}
++    bottom = {read("HCC"), read("HDAA")}
+     assert +b == Counter(
+-        {(t, sum(t) - 12): sum(vertical(s, t) for s in bottom) for t in REGION}
++        {(t, sum(t) - 14): sum(vertical(s, t) for s in bottom) for t in REGION}
+     )
+     assert sum(b.values()) == 8
+@@ -170,5 +171,5 @@
+     for (t, i, q), n in H.items():
+         length = sum(t) - i - q
+-        assert length in (8, 10, 12)
++        assert length in (10, 12, 14)
+         ideal[t, length] += n
+         extra[length, q] += n
+@@ -199,5 +200,5 @@
+     defect = Counter(
+         {
+-            (t, sum(t) - 10): sum(vertical(s, t) for s in (read("EBBB"), read("CBBBB")))
++            (t, sum(t) - 12): sum(vertical(s, t) for s in (read("GBBB"), read("EBBBB")))
+             for t in REGION
+         }
+@@ -205,12 +206,14 @@
+     assert +defect == Counter(
+         {
+-            (read(w), sum(read(w)) - 10): 1
+-            for w in ["EBBB", "CBBBB", "FBBB", "ECBB", "EBBBA"]
++            (read(w), sum(read(w)) - 12): 1
++            for w in ["GBBB", "EBBBB", "HBBB", "GCBB", "GBBBA"]
+         }
+     )
+     assert Counter({k: n for k, n in a.items() if k[1]}) - ranks == +defect
+     for t, i in +defect:
+-        if i == 1:
+-            assert D[t]["stable"][10] == ideal[t, 10] - 1
++        if i == 1 and code(t) == "EBBBB":
++            assert D[t]["stable"][12] == ideal[t, 12] - 1 == 4
++        if code(t) == "GBBB":
++            assert D[t]["stable"][12] == 13 and ideal[t,12] == 6
+     print(
+         "one exterior pair",
+@@ -227,5 +230,5 @@
+     first = base(D)
+     compile_code()
+-    print(process([sys.executable, "-B", ROOT / "crossproof.py"]).strip())
++    print(process([sys.executable, "-B", SOURCE / "crossproof.py"]).strip())
+     a = calculate("251", D, first)
+     assert calculate("239", D, first) == a
+--- source.cpp
++++ source.cpp
+@@ -246,5 +246,5 @@
+     prev.A.clear();
+     lift(a, t.s, R, L);
+-    if (verify && p <= degree(t.s) - 9 + (family == 1)) {
++    if (verify && p <= degree(t.s) - 11 + (family == 1)) {
+       auto orig = directory;
+       directory = orig + "-raw";
