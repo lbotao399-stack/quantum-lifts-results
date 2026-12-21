@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — Rank-four rings and the quadratic restriction
+
+The [signed projection and first-order descent](../algorithms/so9_sp4_marked_20261221/common/README.md) at `8b9acf25e42bdfe19f133b8f50fa9ef8c5057e8d` fix the last relation at `FFCA`. The two leading kernels at `FEE` have dimension 30 and intersect in dimension 29. All 8,497,166 Laurent relations agree through 33. The 986 complementary components have no positive products in this truncation. The marked identification has determinant order 6,685 on the regular lattices. The physical dictionary and the prerequisite census remain open.
+
 ## 2026-12-22 — All four-colour charges through 29
 
 The [signed calculation](../algorithms/su4_window_20261221/README.md) at `7e9b7beb10851aa2d6914e0813211c79a4f42b23` adds 5,664 nonempty blocks. All 30,681,131 dimensions survive in the relative theory. The 36 new components outside the marked algebra belong to the same Taylor type as the first six. The [physical tables](../algorithms/su4_window_20261221/data/physical-su4.csv.gz) keep both neighbours and the current hypotheses. The eleven-group census remains open.
