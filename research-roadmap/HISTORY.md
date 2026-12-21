@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — All four-colour charges through 29
+
+The [signed calculation](../algorithms/su4_window_20261221/README.md) at `7e9b7beb10851aa2d6914e0813211c79a4f42b23` adds 5,664 nonempty blocks. All 30,681,131 dimensions survive in the relative theory. The 36 new components outside the marked algebra belong to the same Taylor type as the first six. The [physical tables](../algorithms/su4_window_20261221/data/physical-su4.csv.gz) keep both neighbours and the current hypotheses. The eleven-group census remains open.
+
 ## 2026-12-22 — The translated rank-two pair and the Cartan quotient
 
 The [rank-two calculation through 32](../algorithms/sp2_window_20261221/level32/README.md) at `3aadd48a0e1746e20eb5708670136dfa73545d94` gives 25 first pairs and 25,476,343 formal survivors. The [common Laurent kernel](../algorithms/sp2_window_20261221/level32/PRODUCTS.md) has dimension 49,962,625. At [the new bottom](../algorithms/sp2_window_20261221/level32/CARTAN.md) restriction detects all 38 classes, including one outside the 37 proper products. The full eleven-group denominator remains open.
