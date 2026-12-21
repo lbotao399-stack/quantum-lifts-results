@@ -47,6 +47,14 @@ PY
 
 To regenerate the table, use the [singlet calculation and full census](../algorithms/su3_window_20261221/level36/README.md#reproduce). The [rank argument](../algorithms/su3_window_20261221/level36/RANKS.md) explains how the finite-field minors and rational bounds determine the dimensions.
 
+## Count the SU(4) classes outside marked products
+
+For the [complete signed table through 29](../algorithms/su4_window_20261221/README.md#replay) check the native dimensions and reconstruct the adjacent physical spaces.
+
+~~~sh
+(cd algorithms/su4_window_20261221 && python3 -Bu run.py --audit && python3 -Bu charges.py)
+~~~
+
 ## Check the quantum product quotient
 
 The [first command](../algorithms/su_quantum_20261221/review.py) checks every nonzero $SU(3)$ quotient row using the standard library. The next two rebuild [the bounds](../algorithms/su_quantum_20261221/RELATIONS.md) and [the positive-sign product](../algorithms/su_quantum_20261221/singlet/README.md).

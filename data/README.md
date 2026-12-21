@@ -5,6 +5,7 @@ For a new calculation, use the data beside its proof. The first two links below 
 | Calculation | Data | Proof |
 |---|---|---|
 | $SU(3)$ through 36 | [Classical dimensions and products](../algorithms/su3_window_20261221/level36/data/su3-36.csv.gz) · [Perturbative fates](../algorithms/su3_window_20261221/level36/data/fates.csv.gz) | [Ranks](../algorithms/su3_window_20261221/level36/RANKS.md) |
+| $SU(4)$ through 29 | [Native](../algorithms/su4_window_20261221/data/su4-29.csv.gz) · [Physical](../algorithms/su4_window_20261221/data/physical-su4.csv.gz) | [Ranks and products](../algorithms/su4_window_20261221/README.md) |
 | $SU(3)$ through 36, quantum products | [2,495 rows outside protected products](../algorithms/su_quantum_20261221/su3-quotient.csv.gz) | [Division by the loop parameter](../algorithms/su_quantum_20261221/SATURATION.md) · [Singlet witnesses](../algorithms/su_quantum_20261221/singlet/README.md#finite-witnesses) |
 | $SU(3)$ through 36, physical charge one | [Surviving spaces](../algorithms/su3_window_20261221/level36/data/physical-su3.csv.gz) | [Transfer and assumptions](../algorithms/su3_window_20261221/level36/PARTNERS.md) |
 | $Sp(2)$ and $SO(5)$ through 32 | [Native](../algorithms/sp2_window_20261221/level32/data/sp2-32.csv.gz) · [Physical](../algorithms/sp2_window_20261221/level32/data/physical.csv.gz) · [All products](../algorithms/sp2_window_20261221/level32/data/proper.csv.gz) | [Ranks](../algorithms/sp2_window_20261221/level32/RANKS.md) · [Proof](../algorithms/sp2_window_20261221/level32/README.md) |
