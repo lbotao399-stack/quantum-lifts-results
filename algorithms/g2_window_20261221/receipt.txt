@@ -1,0 +1,60 @@
+Both full fields, table reconstruction from the original filtered runs
+table 251 b0b4a77741765a4a67bab65d0027b916441e8c28c25d8d7deef4ce0424c8fd00
+251 5162 diagram-length rows matched
+table 239 2904e189d8c50e8d7307df81e80d7f92221cc670209bfbc9ca59cd97943616dc
+239 5162 diagram-length rows matched
+Second prime 424 full diagrams, 5162 lengths passed
+Matched all older 207 diagrams 2092 lengths
+g2-30-239.json 715c4be951a721f04ac1240b29454e07b5954c18279190f0c44dbac62c060b5a
+g2-30.csv.gz 4171904 bd190cc24f7ff49cb6ff8f29bf565bb2cc0a5d81e1c803016e0224009577a9c7
+g2-30.json.gz 2417911 0b8e9fc990165580a600844d4a3ef45e12747b58fbabae1302069d7ad9a1608d
+g2-30-summary.json 16070 68fd08eb67a6569dc0aeec17ff8aaa917ceef09b3198b0cc9ee35b1375c6df74
+G2 30 all diagrams 424 totals {'charges': 7364, 'finite_cochains': 1820070406, 'classical': 6487600, 'stable': 6478749, 'outside_proper': 15294, 'quotient': 6217, 'blocks': 86135, 'nonzero_cochain_blocks': 48227, 'nonzero_blocks': 21566, 'nonzero_charges': 7320, 'incoming': 906791403, 'outgoing': 906791403, 'translations': 2844197, 'translation_stable': 2841875, 'proper': 6472306, 'translation_proper': 2835120, 'outside_stable': 8851, 'outside_stable_and_translations': 6529}
+
+Primary 251 in four batches, then reversed 239
+PASS 325 diagrams prime 251 in 831.249 CPU seconds, 405078016 bytes
+PASS 33 diagrams prime 251 in 1003.635 CPU seconds, 843055104 bytes
+PASS 61 diagrams prime 251 in 3908.860 CPU seconds, 1013137408 bytes
+PASS 5 diagrams prime 251 in 1272.926 CPU seconds, 3509125120 bytes
+PASS 424 diagrams prime 239 in 5966.020 CPU seconds, 3119448064 bytes
+
+python3 -Bu run.py decisive
+Darwin arm64 3.13.2 Apple clang version 17.0.0 (clang-1700.6.4.2)
+Chevalley frames G2 36 251 0 nodes 74 two steps 1546 diagrams 877
+table 251 b0b4a77741765a4a67bab65d0027b916441e8c28c25d8d7deef4ce0424c8fd00
+PASS 109 diagrams prime 251 in 59.249 CPU seconds, 367181824 bytes
+251 985 diagram-length rows matched
+EBBBB length 10 incoming 3656 classes 6 routes 20 rank 5
+(2, 2) (20, 78) (20, 78) 11
+(1, 2) (20, 9) (20, 87) 14
+(1, 2, 2) (20, 112) (20, 199) 15
+20 routes modulo 15 identities = 5
+Product and relation matrices SHA256 3d86af4a612ff789eaae11086bf0743482b5f1c659bada5192d6199bf45e00fe b5efb40843f219395d069abf395a9a48ad1d33dacc2b9c060ca61e284c574535
+251 ECCAA -> DBBBAA nonzero entries 1107 incoming 2277 x 4694 rank 1772 augmented 1773 dual 47 terms 31 -114 value -83
+Closure, both omission controls and anticommutator tests passed
+Chevalley frames G2 36 239 0 nodes 74 two steps 1546 diagrams 877
+table 239 2904e189d8c50e8d7307df81e80d7f92221cc670209bfbc9ca59cd97943616dc
+PASS 109 diagrams prime 239 in 61.868 CPU seconds, 367837184 bytes
+239 985 diagram-length rows matched
+EBBBB length 10 incoming 3656 classes 6 routes 20 rank 5
+(2, 2) (20, 78) (20, 78) 11
+(1, 2) (20, 9) (20, 87) 14
+(1, 2, 2) (20, 112) (20, 199) 15
+20 routes modulo 15 identities = 5
+Product and relation matrices SHA256 4e458408436ba043be0d492a2c3d0c928264372c76e03df19571b1366cadb0b2 83fb11b7f01037d06947f93b57cc47fb8a3eed4fdcb17fab58a11cbc1b17fe84
+239 ECCAA -> DBBBAA nonzero entries 1103 incoming 2277 x 4694 rank 1772 augmented 1773 dual 47 terms 70 77 value -92
+Closure, both omission controls and anticommutator tests passed
+Taylor and native SHA256 0b8e9fc990165580a600844d4a3ef45e12747b58fbabae1302069d7ad9a1608d bd190cc24f7ff49cb6ff8f29bf565bb2cc0a5d81e1c803016e0224009577a9c7
+G2 424 diagrams 641554 weight contributions 7364 charges 86135 blocks 6487600 classes
+NATIVE WEYL DENOMINATOR, WEIGHTS, RANKS AND QUOTIENTS PASSED
+All incident ranks by length induction, excess copies [(9, 23), (10, 4), (11, 10)] nonzero targets {('ECCAA', 10, 1): 'DBBBAA', ('EDCAA', 10, 1): 'DCBBAA', ('FCCAA', 10, 1): 'EBBBAA'}
+ECCAA -> DBBBAA {28: 18, 29: 108, 30: 270}
+FCCAA -> EBBBAA {30: 30}
+EDCAA -> DCBBAA {30: 24}
+pages.csv.gz 703053c480fb8b6cb4573a261eefe23bb2986e99d603dfb455ac724c21fb095e {'classical': 6487600, 'd1_in': 450, 'd1_out': 450, 'survivors': 6486700, 'leading_generated': 6478299, 'outside_leading': 8401} nonzero 21566
+decisive passed, child CPU seconds 166.014 maxrss 367837184
+
+python3 -Bu control.py
+Python pure-pair split 6556 9669
+q1 paths (5, 3, 3, 1, 1) (4, 2, 2, 2, 1, 1) 3 Counter({0: 113957, 2: 10530, 1: 9135})
+FLINT at 251, source 9619 image 1946 rank 1772 augmented 1773
