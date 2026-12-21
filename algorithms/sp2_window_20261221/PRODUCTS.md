@@ -1,6 +1,6 @@
 # Equal Laurent ranks and unequal regular lattices
 
-[Inputs and predictions](REGISTRATION.md) · [All 70 shifts](data/orders.csv) · [First coefficients](ordered.txt) · [Common columns](plane.txt) · [Path test](PATHS.md)
+[Inputs and predictions](REGISTRATION.md) · [All 70 shifts](data/orders.csv) · [First coefficients](ordered.txt) · [Common columns](plane.txt) · [Path test](PATHS.md) · [Relative positions](lattice.txt)
 
 Use the [ordered relative complex and marked product](../quantum_ring_strict_audit_20261204/THEOREM_AUDIT.md) with its loop variable $\hbar$. A marked expression is a polynomial in even polarized defining traces and translated hooks with the marked multiplication. Compare identical trace labels. Use regular cohomology modulo torsion over $\mathbb Q[[\hbar]]$, reducing to the [last page](RANKS.md#later-differentials). The Laurent comparison extends scalars to $\mathbb Q((\hbar))$.
 
@@ -78,10 +78,24 @@ The quartic in parentheses is harmonic. With the radial metric in the eigenvalue
 
 The length-ten types $FDC,EDD$ add 15 and 3. Each listed multiplicity has a one-dimensional first gain. Modulo common relations its two leading kernel lines are distinct. This gives $1311$ disjoint directions on each side, including all weights.
 
-Let $L$ be the common regular input lattice modulo the Laurent kernel, and $U$ the reduced kernel of its evaluation to one of the two saturated images. The inverse image of that saturated lattice in the common Laurent space is $L+\hbar^{-1}\widetilde U$, where $\widetilde U$ lifts a basis of $U$ to $L$. Indeed all nonunit factors are simple. Lift a joint basis of the two disjoint kernels and extend to a basis of $L$. In these coordinates the identical-label map between saturated spaces has factors
-$$
-\hbar^{-1}\ (1311),\qquad 1\ (1\,525\,235),\qquad \hbar\ (1311).
-$$
-Its determinant has valuation zero, but it does not extend to a regular isomorphism of these lattices. The Lie algebra isomorphism itself changes the quartic labels.
+Through level 29, [lattice.py](lattice.py) uses only translations and quadratic multiplications on one nonzero four-quadratic column at $DCC_8$. The [two rank computations](lattice.txt) check closure and project against the full incoming image. For each of the 30 Taylor types admitting a simple gain the resulting rank equals the gain multiplicity, including multiplicities greater than one. The ranks sum to 40. Expansion in native weights gives
+
+| Level | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Components | 3 | 18 | 54 | 120 | 225 | 360 | 531 | 828 | 1,425 | 2,622 |
+
+To see why one starting column suffices, fix a rational multiple of the harmonic recipe with the same nonzero classical class on the symplectic side. This is possible by the two rank-one tests above. For each independent descendant use the same operations on both recipes. Subtraction gives zero on the symplectic side. After the Lie algebra identification the two terms on the orthogonal side acquire opposite factors, with a common extra factor of two for every quadratic multiplication. Their differences therefore give independent classes. This proves the full lower bound over the rationals without choosing a different linear combination in each field.
+
+Let $L$ be the regular marked input lattice modulo the common Laurent relations. For each group let $U$ be the kernel of the map from $L/\hbar L$ to the reduction of the saturated image. Both kernels have dimension equal to the number of simple gains. The preceding differences exhaust the symplectic kernel and map injectively on the orthogonal side. Hence the two kernels have zero intersection.
+
+The inverse image of each saturated lattice in the common Laurent space is $L+\hbar^{-1}\widetilde U$, where $\widetilde U$ lifts a basis of its $U$ to $L$. Indeed all nonunit factors are simple. Lift a joint basis of the two disjoint kernels and extend to a basis of $L$. In these coordinates the identical-label map between saturated spaces has the following elementary divisors.
+
+| Through | $\hbar^{-1}$ | $1$ | $\hbar$ | Dimension |
+|---:|---:|---:|---:|---:|
+| 26 | 1,311 | 1,525,235 | 1,311 | 1,527,857 |
+| 27 | 2,139 | 2,465,159 | 2,139 | 2,469,437 |
+| 29 | 6,186 | 6,347,480 | 6,186 | 6,359,852 |
+
+For example $6\,359\,852-2\cdot 6186=6\,347\,480$. The determinant has valuation zero. The negative powers prevent a regular isomorphism of these lattices with identical labels. The Lie algebra isomorphism itself changes the quartic labels.
 
 The remaining components through level 27 start at levels 24, 25, 26 and 27 with multiplicities $3+18+57+138=216$. Every positive-level factor has level at least four. Hence in this truncation those components multiply only by the unit. Any graded linear identification of the two complements extends the common Laurent product map to a ring isomorphism. This last extension is noncanonical. Through 29 the marked kernels still agree. The [mixed calculation](MIXED.md) proves the first product rank on the new complement at level 24.

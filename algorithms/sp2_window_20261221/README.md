@@ -2,7 +2,7 @@
 
 [State ranks](RANKS.md) · [Marked products](PRODUCTS.md) · [Three paths](PATHS.md) · [Mixed product](MIXED.md) · [Physical test](PHYSICAL.md)
 
-For $Sp(2)=USp(4)$ the flavour singlet at level 30 has a first differential of rank one. Six more components pair at level 31. The isomorphic Lie algebra of $SO(5)$ has the same state ranks. The two defining traces give **different regular lattices** under identical labels. The common Laurent kernel through level 29 has dimension 9,068,655. A new class at level 24 survives on the Cartan outside the marked image.
+For $Sp(2)=USp(4)$ the flavour singlet at level 30 has a first differential of rank one. Six more components pair at level 31. The isomorphic Lie algebra of $SO(5)$ has the same state ranks. The two defining traces give **different regular lattices** under identical labels. Through level 29 the common Laurent kernel has dimension 9,068,655. The [regular comparison](PRODUCTS.md#the-two-regular-lattices) gives 6,186 simple poles and 6,186 simple zeros. A new class at level 24 survives on the Cartan outside the marked image.
 
 Use level $j=2(E+J_L)$ with cusp energy $E$ and left spin component $J_L$. The counts include the unit. The eleven-group census counts this Lie algebra once.
 
@@ -36,7 +36,7 @@ Through 27 every product involving a complement and a positive-level factor is t
 
 ## Replay
 
-Use Python 3.11 or later with NumPy and python-flint, a C++20 compiler, patch and Accelerate or OpenBLAS. Run in this directory with assertions enabled. The first five commands use the recorded classical table. The last rebuilds the two finite-colour frames in temporary directories.
+Use Python 3.11 or later with NumPy and python-flint, a C++20 compiler, patch and Accelerate or OpenBLAS. Run in this directory with assertions enabled. The first six commands use the recorded classical table. The last rebuilds the two finite-colour frames in temporary directories.
 
 ~~~sh
 python3 -Bu run.py --audit
@@ -44,6 +44,7 @@ python3 -Bu pages.py && python3 -Bu physical.py
 python3 -Bu first.py && python3 -Bu mixed.py
 python3 -Bu ordered.py
 python3 -Bu plane_check.py
+python3 -Bu lattice.py
 python3 -Bu run.py
 ~~~
 
@@ -56,5 +57,6 @@ python3 -Bu run.py
 | Mixed product and Cartan restriction | [mixed.txt](mixed.txt) |
 | Both ordered first remainders | [ordered.txt](ordered.txt) |
 | Diagonal ranks and propagated relations | [plane.txt](plane.txt) |
+| Relative elementary divisors through 29 | [lattice.txt](lattice.txt) |
 
 The [product](REGISTRATION.md), [singlet](SINGLET.md), [path](CHANNELS.md) and [mixed](MIXED-TEST.md) predictions are preserved as submitted. Each identifies the data already known at registration. The evaluation of the ordered kernels uses the [operator conventions](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels). The [Feynman-diagram repository](https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams) treats the graph kernels. This directory contains the finite-colour application and the cohomology tests.
