@@ -1,0 +1,527 @@
+SO(9), degree at most 16 and level at most 36, 21 December 2026, Asia/Shanghai
+From algorithms/so9_window_20261221 with assertions enabled
+SHA256 inputs and source paths relative to algorithms
+$ python3 -Bu run.py --scratch NEW_DIRECTORY
+Darwin arm64 3.13.2 0.9.0
+Apple clang version 17.0.0 (clang-1700.6.4.2)
+af9c5580fd67863b283159f215448cf714c046023f747c2396eda17bf9a51ec4 frontier_20261220/arithmetic.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce frontier_20261220/field.cpp
+3f04f3dc5a2a5b0050a253a8627188409975662c7a8484be0c036554d65b0e9f frontier_20261220/field.hpp
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 frontier_20261220/paths.hpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b frontier_20261220/slots.cpp
+4b9dbfead72014a655b381cee7e8b515b7ba7d2c540e4dabeac26c0692be519d so11_window_20261220/alternate.hpp
+8dfb9c02646a7e48fdefd1f97d2399357eb6c158e5ba3b60d97dce039dff924c so11_window_20261220/base.cpp
+e6713637e9b506de3f9750608a01021dcc8f04e8aa6689e4a941289671fb9afa so11_window_20261220/core.hpp
+cbd2c41679b8e9216b7c15e1cbf53795c092517f7e40eb309efccc26a6b35a3b so11_window_20261220/deform.hpp
+78eb03283acbc9b482966decd74138f7156e330ee8873cbb1958ead86c9d7b8f so11_window_20261220/delete.cpp
+458898a2ed7f884e556833d3ed2cf58205e62fb767922d59d444f6461e64d6d1 so11_window_20261220/delete.hpp
+1f92e15a47063f61450410e00edf7f205c9a4b100a45eede977a6460a3a111c6 so11_window_20261220/disk.hpp
+507457e913eb26f20afce229b9b48292c034ed2d48b2e40b2b8b02df37c2caae so11_window_20261220/edges.py
+ecfa60c9d4da9dfaf4d46ae90ef0f351cbc93827c05a7511b79e78f480227009 so11_window_20261220/endone.py
+7b7cf6cf99df9db0e03ba31070def2539731c3f8f13c2d9cf307eaa776653c54 so11_window_20261220/fast.cpp
+24e923c219c97e100433d5225f88075313f2a0d0d0fff1e231ebcd7e2c9faa1e so11_window_20261220/frame.hpp
+351c49a4addc094fa73a5a94776c0cb5388a257a881a8fa663f89455c930aa95 so11_window_20261220/gauge.py
+1c05454ab6a8654d445fbb97176f0ba92ab30d9e0f22398729310e3d32ca6c53 so11_window_20261220/hook.hpp
+05411696bdce60222c983f309814de13e3501088f4f4e83d2debd572120ef383 so11_window_20261220/ident.cpp
+992337d8ccb3a228249c48ed5d52430c55778f72b90e1d04a4350372a7c581c7 so11_window_20261220/insert.hpp
+cc7567b0e972dcb0206bc6236bdc9a5f3e47751c420c32998ebfe382722e4f64 so11_window_20261220/insert.py
+99c5ab5ace61e0ae9e6e405676e3dc0be4364a5005092d2fc84fff019a588bd3 so11_window_20261220/local.py
+ea6d03451a15a654bdeba0bdce4ae30ff1b6f2dfc39ebb9840682580d452b491 so11_window_20261220/loop.py
+ed3635eea85195dc651a90d0537ebbd8ef2b240bd9d0482c0fd0efce07557bf5 so11_window_20261220/quotient.cpp
+d8a05df04c8ac94bf4df43854ad7c23808437846b17721844689275a4d61d08d so11_window_20261220/rational.py
+3816d230cac9fb627be1c8a4afc8f83beb285e57bdaa5046502617d27b7ba479 so11_window_20261220/review_native.py
+5daa99d00edc93afcba7bca54e8e961cf6ad8940a3275562266d2f6dff6e4521 so11_window_20261220/scalar.cpp
+8f54d8fa1e7608b1781c9cc7854ce3d18ff16151efb630d540a1f650a911a886 so11_window_20261220/scalar.hpp
+b87f0c924633405fb1757f4f1c0ff1cafe7f7f0edfa2fac4b5edb21ef1e4568f so11_window_20261220/scope.csv.gz
+1243689d94085ed1d267fd2c1ff2ab237a60d0ed78c7a7a35712135a8ab6c2fe so11_window_20261220/scope.py
+0928cad71c8f8988838fc2234d2567a82eeddb9639ddde3863d74835f0cead97 so11_window_20261220/single.cpp
+1369e70a378fa7018dfa282916931afee3d7e7fe13e06f7080a38af3af53b60c so11_window_20261220/spectrum.py
+85121210ffaa9929473597ba3b32bc3889e216df8a1e9a3f9ce63aaa9e61a225 so11_window_20261220/spin.py
+79b0e2f4479c5f970d48c5ddf0fe53a0425ab880c38d9528d9c16dec7a43bdeb so11_window_20261220/splitflow.hpp
+5d217f60f120a3ba1c8dca34cc217fd22cc501cbd51b6de5ba070de665cbd2e3 so11_window_20261220/transpose.hpp
+62079649047f6858b7e5be66609bb83688af2e6bd9617b6dedf92aa776e6e6fe so9_window_20261221/mixed.cpp
+6decfd7247676337ece97a202deae95bf1a29987db8827871a3a5160c0918778 so9_window_20261221/native.py
+3771a92b166d8d654fb0fac97ffadcec70222b04a31d269ed1059b45531e731a so9_window_20261221/pages.py
+1c885b3689233aebf53819e1dd0a4fb9f63ae5b4cc925c44bfd4371ba58a8586 so9_window_20261221/restriction.py
+5845f56f2576b8a7c83fbff1185b5dc5b1cfb8a86711b0a201bab34e733f0523 so9_window_20261221/run.py
+e2cd5682f39c480d2a143c836644288937a70618e6165729b3ec477a58c146e7 so9_window_20261221/so9.patch
+7b0d4e899fb7a8199b8e3978a926d4fe154b18cc60265a90a7d950b3321ca4fe su_windows_20261220/aggregate.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+7a8a97169ff04c535616ca6121fb8815c56eede3306df1bfa0d1510b11c8c9a5 su_windows_20261220/review.py
+patching file base.cpp
+patching file core.hpp
+patching file delete.cpp
+patching file delete.hpp
+patching file endone.py
+patching file fast.cpp
+patching file frame.hpp
+patching file gauge.py
+patching file hook.hpp
+patching file ident.cpp
+patching file insert.hpp
+patching file insert.py
+patching file local.py
+patching file loop.py
+patching file scalar.cpp
+patching file scalar.hpp
+patching file single.cpp
+patching file spectrum.py
+patching file spin.py
+so9_window_20261221/so9.patch 0.01 CPU seconds 16482304 maximum RSS
+field.o 0.763 CPU seconds 154353664 maximum RSS
+base 2.289 CPU seconds 306167808 maximum RSS
+single 2.421 CPU seconds 332562432 maximum RSS
+scalar 2.513 CPU seconds 339591168 maximum RSS
+delete 2.344 CPU seconds 339591168 maximum RSS
+ident 2.419 CPU seconds 339591168 maximum RSS
+fast 3.114 CPU seconds 383025152 maximum RSS
+quotient 0.796 CPU seconds 383025152 maximum RSS
+mixed 3.204 CPU seconds 384401408 maximum RSS
+arithmetic 0.517 CPU seconds 384401408 maximum RSS
+251 field tests passed (54.997 Gflop)
+239 field tests passed (110.852 Gflop)
+./arithmetic 0.607 CPU seconds 384401408 maximum RSS
+7 join identities, 112 double cuts and path commutators, 3 hook cuts
+re-expanded spin coefficients 52
+individual marked circles 42907
+edges.py 0.349 CPU seconds 384401408 maximum RSS
+indices Counter({36: 21333, 35: 8197, 34: 7773, 32: 2820, 33: 2605, 30: 1013, 31: 760, 28: 364, 29: 205, 26: 125, 27: 49, 24: 40, 22: 10, 25: 8, 20: 5, 23: 2}) negative [(-1, 15), (-2, 4), (-3, 3)] zero 132 pos 532 total 45309
+10 0 0 5 5 (1, (10,)) 690683904
+11 0 0 15 17 (2, (7, 3, 1)) 690749440
+11 1 0 23 28 (2, (8, 2, 1)) 690896896
+12 0 0 37 168 (15, (6, 4, 2)) 691060736
+12 1 0 44 248 (15, (6, 4, 2)) 691208192
+12 2 0 33 135 (8, (6, 4, 1, 1)) 691470336
+13 0 0 58 653 (32, (6, 4, 2, 1)) 691666944
+13 0 1 41 54 (3, (6, 4, 2, 1)) 691765248
+13 1 0 67 1990 (103, (6, 4, 2, 1)) 691945472
+13 2 0 65 1716 (92, (6, 4, 2, 1)) 692256768
+13 3 0 59 535 (28, (6, 4, 2, 1)) 692568064
+14 0 0 87 3946 (184, (8, 4, 2)) 692568064
+14 0 1 68 314 (14, (7, 4, 2, 1)) 692617216
+14 0 2 51 66 (3, (6, 4, 2, 1, 1)) 692617216
+14 1 0 95 11853 (539, (7, 4, 2, 1)) 692846592
+14 1 1 78 500 (22, (7, 4, 2, 1)) 692879360
+14 2 0 95 15005 (684, (7, 4, 2, 1)) 693321728
+14 3 0 94 8371 (369, (7, 4, 2, 1)) 693764096
+14 4 0 88 1776 (71, (7, 4, 2, 1)) 694304768
+15 0 0 112 14541 (538, (7, 4, 3, 1)) 694337536
+15 0 1 108 3186 (108, (8, 4, 2, 1)) 694337536
+15 0 2 92 445 (15, (7, 4, 2, 1, 1)) 694337536
+15 0 3 53 68 (3, (6, 4, 2, 1, 1, 1)) 694337536
+15 1 0 120 64984 (2311, (8, 4, 2, 1)) 694501376
+15 1 1 117 4989 (164, (7, 4, 3, 1)) 694534144
+15 1 2 103 688 (23, (7, 4, 2, 1, 1)) 694550528
+15 2 0 125 105264 (3641, (8, 4, 2, 1)) 695058432
+15 2 1 107 2869 (91, (7, 4, 3, 1)) 695107584
+15 3 0 128 84174 (2770, (8, 4, 2, 1)) 695746560
+15 4 0 128 33170 (1024, (7, 4, 2, 1, 1)) 696664064
+15 5 0 119 5127 (166, (7, 4, 2, 1, 1)) 697483264
+16 0 0 122 66893 (2010, (8, 5, 2, 1)) 697499648
+16 0 1 121 15044 (445, (7, 5, 3, 1)) 697499648
+16 0 2 116 4650 (123, (8, 4, 2, 1, 1)) 697499648
+16 0 3 84 439 (15, (7, 4, 2, 1, 1, 1)) 697499648
+16 0 4 43 58 (3, (6, 4, 2, 1, 1, 1, 1)) 697499648
+16 1 0 123 304013 (9258, (7, 5, 3, 1)) 697516032
+16 1 1 122 43930 (1251, (7, 5, 3, 1)) 697516032
+16 1 2 114 6716 (190, (6, 4, 3, 2, 1)) 697516032
+16 1 3 92 679 (23, (7, 4, 2, 1, 1, 1)) 697516032
+16 2 0 123 608016 (18334, (7, 5, 3, 1)) 697516032
+16 2 1 122 37344 (997, (6, 4, 3, 2, 1)) 697548800
+16 2 2 110 3987 (108, (6, 4, 3, 2, 1)) 697565184
+16 3 0 123 637324 (18198, (7, 5, 3, 1)) 697909248
+16 3 1 121 12048 (322, (6, 4, 3, 2, 1)) 697942016
+16 4 0 123 365122 (9506, (7, 5, 3, 1)) 699662336
+16 5 0 123 107595 (2732, (7, 4, 3, 1, 1)) 701497344
+16 6 0 119 12306 (307, (7, 4, 2, 1, 1, 1)) 702889984
+17 0 0 85 168157 (6476, (8, 5, 3, 1)) 702906368
+17 0 1 84 62826 (2327, (8, 5, 3, 1)) 702906368
+17 0 2 75 11921 (608, (7, 5, 3, 1, 1)) 702906368
+17 0 3 75 2221 (136, (7, 5, 3, 1, 1)) 702906368
+17 0 4 11 26 (3, (9, 4, 2, 1, 1)) 702906368
+17 1 0 85 973677 (36745, (8, 5, 3, 1)) 702906368
+17 1 1 84 174290 (6591, (8, 5, 3, 1)) 702906368
+17 1 2 81 32649 (1586, (7, 5, 3, 1, 1)) 702906368
+17 1 3 52 1860 (138, (7, 5, 3, 1, 1)) 702906368
+17 1 4 18 55 (6, (7, 5, 3, 1, 1)) 702906368
+17 2 0 85 2200482 (83208, (8, 5, 3, 1)) 702906368
+17 2 1 83 207553 (8258, (7, 5, 3, 1, 1)) 702922752
+17 2 2 76 23104 (1187, (7, 5, 3, 1, 1)) 702939136
+17 2 3 48 953 (70, (7, 5, 3, 1, 1)) 702939136
+17 3 0 85 2670134 (101003, (8, 5, 3, 1)) 702955520
+17 3 1 84 105885 (4501, (7, 5, 3, 1, 1)) 702955520
+17 3 2 75 6446 (360, (7, 5, 3, 1, 1)) 702955520
+17 4 0 85 1870868 (70293, (7, 5, 3, 1, 1)) 703709184
+17 4 1 84 18986 (916, (7, 5, 3, 1, 1)) 703725568
+17 5 0 85 738701 (30447, (7, 5, 3, 1, 1)) 706232320
+17 6 0 85 147939 (6734, (7, 5, 3, 1, 1)) 708952064
+17 7 0 84 10814 (537, (7, 5, 3, 1, 1)) 710475776
+18 0 0 37 165628 (12155, (9, 6, 3)) 710492160
+18 0 1 35 29933 (2729, (9, 6, 3)) 710492160
+18 0 2 35 8717 (761, (9, 6, 3)) 710492160
+18 0 3 18 167 (22, (8, 6, 4)) 710492160
+18 0 4 16 21 (3, (8, 6, 4)) 710492160
+18 1 0 37 763174 (60959, (9, 6, 3)) 710492160
+18 1 1 36 136211 (11989, (9, 6, 3)) 710492160
+18 1 2 34 15152 (1422, (9, 6, 3)) 710492160
+18 1 3 25 363 (36, (8, 6, 4)) 710492160
+18 2 0 37 1740188 (145475, (9, 6, 3)) 710492160
+18 2 1 36 184448 (16495, (9, 6, 3)) 710508544
+18 2 2 28 13701 (1349, (8, 6, 4)) 710508544
+18 3 0 37 2268192 (194308, (9, 6, 3)) 711589888
+18 3 1 36 113856 (10511, (9, 6, 3)) 711589888
+18 3 2 27 5800 (563, (9, 6, 3)) 711589888
+18 4 0 37 1742743 (152294, (9, 6, 3)) 711589888
+18 4 1 35 33761 (3183, (9, 6, 3)) 711589888
+18 4 2 27 862 (84, (9, 6, 3)) 711589888
+18 5 0 37 795511 (70860, (9, 6, 3)) 711704576
+18 5 1 35 3452 (320, (9, 6, 3)) 711720960
+18 6 0 36 209343 (18850, (9, 6, 3)) 716062720
+18 7 0 37 28729 (2540, (9, 6, 3)) 719962112
+18 8 0 37 1671 (136, (8, 6, 4)) 722763776
+count 616 20284219
+colour 0 1 1 0 9.62 722911232
+colour 1 0 0 0 9.686 722911232
+colour 2 1 1 0 9.686 722911232
+colour 3 1 1 0 9.686 722911232
+colour 4 6 6 0 9.686 722911232
+colour 5 22 22 0 9.687 722911232
+colour 6 130 130 0 9.688 722911232
+colour 7 822 822 0 9.69 722911232
+colour 8 6202 6202 0 9.695 722911232
+colour 9 52552 52552 0 9.698 722911232
+colour 10 499194 498591 603 9.707 722911232
+colour 11 5238370 5210715 27655 9.716 722911232
+colour 12 60222844 59344098 878746 9.741 722911232
+colour 13 752587764 728810658 23777106 9.758 722911232
+colour 14 10157945044 9564530430 593414614 9.795 722911232
+colour 15 147267180508 133066760584 14200419924 9.831 723763200
+colour 16 2282355168060 1949272050600 333083117460 9.901 723763200
+colour 17 37655004171808 29892206780720 7762797391088 9.972 723763200
+colour 18 658906772228668 477532564286970 181374207941698 10.111 723763200
+Taylor 0 1 10.113 723763200
+Taylor 1 2 10.113 723763200
+Taylor 2 4 10.114 723763200
+Taylor 3 7 10.114 723763200
+Taylor 4 12 10.114 723763200
+Taylor 5 19 10.115 723763200
+Taylor 6 30 10.116 723763200
+Taylor 7 45 10.118 723763200
+Taylor 8 67 10.124 723763200
+Taylor 9 97 10.135 723763200
+Taylor 10 139 10.15 723763200
+Taylor 11 195 10.179 723779584
+Taylor 12 271 10.231 723812352
+Taylor 13 370 10.323 723877888
+Taylor 14 496 10.502 724713472
+Taylor 15 632 10.786 724795392
+Taylor 16 755 11.228 724828160
+Taylor 17 840 11.804 724844544
+Taylor 18 877 12.631 725090304
+spectrum.py 12.689 CPU seconds 725106688 maximum RSS
+10 5 5
+11 45 45
+12 551 551
+13 4894 4894
+14 40951 40951
+15 307260 307260
+16 2101269 2101269
+17 8780772 8780772
+18 7715179 7715179
+checked 20284219 including positive hooks
+spin.py 11.464 CPU seconds 725106688 maximum RSS
+rules251 0.071 CPU seconds 725106688 maximum RSS
+loop251 0.025 CPU seconds 725106688 maximum RSS
+in251 0.035 CPU seconds 725106688 maximum RSS
+ident251.log 0.474 CPU seconds 725106688 maximum RSS
+rules239 0.071 CPU seconds 725106688 maximum RSS
+loop239 0.025 CPU seconds 725106688 maximum RSS
+in239 0.036 CPU seconds 725106688 maximum RSS
+ident239.log 0.528 CPU seconds 725106688 maximum RSS
+base251.log 121.875 CPU seconds 725106688 maximum RSS
+base251.log 4595.221 CPU seconds 2921775104 maximum RSS
+single251.log 27.925 CPU seconds 2921775104 maximum RSS
+scalar251.log 47.577 CPU seconds 2921775104 maximum RSS
+delete251.log 1.916 CPU seconds 2921775104 maximum RSS
+even251.log 397.794 CPU seconds 2921775104 maximum RSS
+odd251.log 1.221 CPU seconds 2921775104 maximum RSS
+odd251.log 38.214 CPU seconds 2921775104 maximum RSS
+omit251.log 13.129 CPU seconds 2921775104 maximum RSS
+mixed251.log 19.001 CPU seconds 2921775104 maximum RSS
+mixed251.log 56.584 CPU seconds 2921775104 maximum RSS
+audit251.log 0.601 CPU seconds 2921775104 maximum RSS
+raw251.log 1.918 CPU seconds 2921775104 maximum RSS
+base239.log 144.481 CPU seconds 2921775104 maximum RSS
+base239.log 5607.981 CPU seconds 2921775104 maximum RSS
+single239.log 35.444 CPU seconds 2921775104 maximum RSS
+scalar239.log 55.302 CPU seconds 2921775104 maximum RSS
+delete239.log 2.337 CPU seconds 2921775104 maximum RSS
+even239.log 651.225 CPU seconds 2921775104 maximum RSS
+odd239.log 2.571 CPU seconds 2921775104 maximum RSS
+odd239.log 54.409 CPU seconds 2921775104 maximum RSS
+omit239.log 11.934 CPU seconds 2921775104 maximum RSS
+mixed239.log 20.291 CPU seconds 2921775104 maximum RSS
+mixed239.log 56.602 CPU seconds 2921775104 maximum RSS
+audit239.log 0.621 CPU seconds 2921775104 maximum RSS
+raw239.log 2.094 CPU seconds 2921775104 maximum RSS
+rational.log 5.149 CPU seconds 2921775104 maximum RSS
+reconstruction CCCBA
+one.log 0.075 CPU seconds 2921775104 maximum RSS
+one.log 0.068 CPU seconds 2921775104 maximum RSS
+one.log 0.006 CPU seconds 2921775104 maximum RSS
+reconstruction CCCBBA
+one.log 0.076 CPU seconds 2921775104 maximum RSS
+one.log 0.073 CPU seconds 2921775104 maximum RSS
+one.log 0.005 CPU seconds 2921775104 maximum RSS
+reconstruction DCCB
+one.log 0.074 CPU seconds 2921775104 maximum RSS
+one.log 0.073 CPU seconds 2921775104 maximum RSS
+one.log 0.004 CPU seconds 2921775104 maximum RSS
+reconstruction DCCBAA
+one.log 0.099 CPU seconds 2921775104 maximum RSS
+one.log 0.106 CPU seconds 2921775104 maximum RSS
+one.log 0.004 CPU seconds 2921775104 maximum RSS
+reconstruction DCCBB
+one.log 0.106 CPU seconds 2921775104 maximum RSS
+one.log 0.099 CPU seconds 2921775104 maximum RSS
+one.log 0.006 CPU seconds 2921775104 maximum RSS
+reconstruction DDCBA
+one.log 0.15 CPU seconds 2921775104 maximum RSS
+one.log 0.152 CPU seconds 2921775104 maximum RSS
+one.log 0.008 CPU seconds 2921775104 maximum RSS
+reconstruction ECCA
+one.log 0.083 CPU seconds 2921775104 maximum RSS
+one.log 0.086 CPU seconds 2921775104 maximum RSS
+one.log 0.005 CPU seconds 2921775104 maximum RSS
+reconstruction ECCBA
+one.log 0.2 CPU seconds 2921775104 maximum RSS
+one.log 0.213 CPU seconds 2921775104 maximum RSS
+one.log 0.009 CPU seconds 2921775104 maximum RSS
+reconstruction EDC
+one.log 0.087 CPU seconds 2921775104 maximum RSS
+one.log 0.086 CPU seconds 2921775104 maximum RSS
+one.log 0.005 CPU seconds 2921775104 maximum RSS
+reconstruction EDCAA
+one.log 0.245 CPU seconds 2921775104 maximum RSS
+one.log 0.26 CPU seconds 2921775104 maximum RSS
+one.log 0.011 CPU seconds 2921775104 maximum RSS
+reconstruction EDCB
+one.log 0.316 CPU seconds 2921775104 maximum RSS
+one.log 0.319 CPU seconds 2921775104 maximum RSS
+one.log 0.014 CPU seconds 2921775104 maximum RSS
+reconstruction EDCBAA
+one.log 7.667 CPU seconds 2921775104 maximum RSS
+one.log 8.679 CPU seconds 2921775104 maximum RSS
+one.log 0.496 CPU seconds 2921775104 maximum RSS
+reconstruction EDCBB
+one.log 7.826 CPU seconds 2921775104 maximum RSS
+one.log 8.798 CPU seconds 2921775104 maximum RSS
+one.log 0.62 CPU seconds 2921775104 maximum RSS
+reconstruction EDDA
+one.log 0.211 CPU seconds 2921775104 maximum RSS
+one.log 0.226 CPU seconds 2921775104 maximum RSS
+one.log 0.009 CPU seconds 2921775104 maximum RSS
+reconstruction EDDBA
+one.log 9.934 CPU seconds 2921775104 maximum RSS
+one.log 10.632 CPU seconds 2921775104 maximum RSS
+one.log 0.833 CPU seconds 2921775104 maximum RSS
+reconstruction EECA
+one.log 0.259 CPU seconds 2921775104 maximum RSS
+one.log 0.253 CPU seconds 2921775104 maximum RSS
+one.log 0.011 CPU seconds 2921775104 maximum RSS
+reconstruction EECBA
+one.log 13.441 CPU seconds 2921775104 maximum RSS
+one.log 14.077 CPU seconds 2921775104 maximum RSS
+one.log 1.75 CPU seconds 2921775104 maximum RSS
+reconstruction EED
+one.log 0.128 CPU seconds 2921775104 maximum RSS
+one.log 0.113 CPU seconds 2921775104 maximum RSS
+one.log 0.007 CPU seconds 2921775104 maximum RSS
+reconstruction EEDB
+one.log 7.894 CPU seconds 2921775104 maximum RSS
+one.log 7.343 CPU seconds 2921775104 maximum RSS
+one.log 0.781 CPU seconds 2921775104 maximum RSS
+reconstruction FCC
+one.log 0.084 CPU seconds 2921775104 maximum RSS
+one.log 0.083 CPU seconds 2921775104 maximum RSS
+one.log 0.005 CPU seconds 2921775104 maximum RSS
+reconstruction FCCAA
+one.log 0.211 CPU seconds 2921775104 maximum RSS
+one.log 0.239 CPU seconds 2921775104 maximum RSS
+one.log 0.008 CPU seconds 2921775104 maximum RSS
+reconstruction FCCB
+one.log 0.252 CPU seconds 2921775104 maximum RSS
+one.log 0.269 CPU seconds 2921775104 maximum RSS
+one.log 0.014 CPU seconds 2921775104 maximum RSS
+reconstruction FCCBAA
+one.log 5.255 CPU seconds 2921775104 maximum RSS
+one.log 6.185 CPU seconds 2921775104 maximum RSS
+one.log 0.292 CPU seconds 2921775104 maximum RSS
+reconstruction FCCBB
+one.log 5.554 CPU seconds 2921775104 maximum RSS
+one.log 6.184 CPU seconds 2921775104 maximum RSS
+one.log 0.503 CPU seconds 2921775104 maximum RSS
+reconstruction FDCA
+one.log 0.624 CPU seconds 2921775104 maximum RSS
+one.log 0.611 CPU seconds 2921775104 maximum RSS
+one.log 0.027 CPU seconds 2921775104 maximum RSS
+reconstruction FDCAAA
+one.log 12.957 CPU seconds 2921775104 maximum RSS
+one.log 14.018 CPU seconds 2921775104 maximum RSS
+one.log 0.437 CPU seconds 2921775104 maximum RSS
+reconstruction FDCBA
+one.log 56.41 CPU seconds 2921775104 maximum RSS
+one.log 55.71 CPU seconds 2921775104 maximum RSS
+one.log 13.958 CPU seconds 2921775104 maximum RSS
+reconstruction FDD
+one.log 0.237 CPU seconds 2921775104 maximum RSS
+one.log 0.228 CPU seconds 2921775104 maximum RSS
+one.log 0.011 CPU seconds 2921775104 maximum RSS
+reconstruction FDDAA
+one.log 20.593 CPU seconds 2921775104 maximum RSS
+one.log 22.926 CPU seconds 2921775104 maximum RSS
+one.log 1.328 CPU seconds 2921775104 maximum RSS
+reconstruction FDDB
+one.log 28.604 CPU seconds 2921775104 maximum RSS
+one.log 29.32 CPU seconds 2921775104 maximum RSS
+one.log 2.189 CPU seconds 2921775104 maximum RSS
+reconstruction FEC
+one.log 0.32 CPU seconds 2921775104 maximum RSS
+one.log 0.322 CPU seconds 2921775104 maximum RSS
+one.log 0.015 CPU seconds 2921775104 maximum RSS
+reconstruction FECAA
+one.log 48.889 CPU seconds 2921775104 maximum RSS
+one.log 48.007 CPU seconds 2921775104 maximum RSS
+one.log 5.586 CPU seconds 2921775104 maximum RSS
+reconstruction FECB
+one.log 60.823 CPU seconds 2921775104 maximum RSS
+one.log 56.991 CPU seconds 2921775104 maximum RSS
+one.log 8.976 CPU seconds 2921775104 maximum RSS
+reconstruction FEDA
+one.log 40.545 CPU seconds 2921775104 maximum RSS
+one.log 37.607 CPU seconds 2921775104 maximum RSS
+one.log 4.494 CPU seconds 2921775104 maximum RSS
+reconstruction FFCA
+one.log 31.954 CPU seconds 2921775104 maximum RSS
+one.log 33.844 CPU seconds 2921775104 maximum RSS
+one.log 2.5 CPU seconds 2921775104 maximum RSS
+reconstruction GCCA
+one.log 0.375 CPU seconds 2921775104 maximum RSS
+one.log 0.405 CPU seconds 2921775104 maximum RSS
+one.log 0.016 CPU seconds 2921775104 maximum RSS
+reconstruction GCCAAA
+one.log 5.806 CPU seconds 2921775104 maximum RSS
+one.log 5.924 CPU seconds 2921775104 maximum RSS
+one.log 0.143 CPU seconds 2921775104 maximum RSS
+reconstruction GCCBA
+one.log 20.71 CPU seconds 2921775104 maximum RSS
+one.log 22.011 CPU seconds 2921775104 maximum RSS
+one.log 3.702 CPU seconds 2921775104 maximum RSS
+reconstruction GDC
+one.log 0.468 CPU seconds 2921775104 maximum RSS
+one.log 0.476 CPU seconds 2921775104 maximum RSS
+one.log 0.022 CPU seconds 2921775104 maximum RSS
+reconstruction GDCAA
+one.log 72.955 CPU seconds 2921775104 maximum RSS
+one.log 71.398 CPU seconds 2921775104 maximum RSS
+one.log 8.772 CPU seconds 2921775104 maximum RSS
+reconstruction GDCB
+one.log 89.363 CPU seconds 2921775104 maximum RSS
+one.log 86.32 CPU seconds 2921775104 maximum RSS
+one.log 19.35 CPU seconds 2921775104 maximum RSS
+reconstruction GDDA
+one.log 53.377 CPU seconds 2921775104 maximum RSS
+one.log 56.277 CPU seconds 2921775104 maximum RSS
+one.log 4.366 CPU seconds 2921775104 maximum RSS
+reconstruction GECA
+one.log 157.212 CPU seconds 2921775104 maximum RSS
+one.log 132.301 CPU seconds 2921775104 maximum RSS
+one.log 30.12 CPU seconds 2921775104 maximum RSS
+reconstruction GED
+one.log 27.826 CPU seconds 2921775104 maximum RSS
+one.log 25.819 CPU seconds 2921775104 maximum RSS
+one.log 2.542 CPU seconds 2921775104 maximum RSS
+reconstruction GFC
+one.log 33.199 CPU seconds 2921775104 maximum RSS
+one.log 29.955 CPU seconds 2921775104 maximum RSS
+one.log 1.934 CPU seconds 2921775104 maximum RSS
+reconstruction HCC
+one.log 0.28 CPU seconds 2921775104 maximum RSS
+one.log 0.27 CPU seconds 2921775104 maximum RSS
+one.log 0.014 CPU seconds 2921775104 maximum RSS
+reconstruction HCCAA
+one.log 20.846 CPU seconds 2921775104 maximum RSS
+one.log 22.001 CPU seconds 2921775104 maximum RSS
+one.log 1.769 CPU seconds 2921775104 maximum RSS
+reconstruction HCCB
+one.log 25.991 CPU seconds 2921775104 maximum RSS
+one.log 24.992 CPU seconds 2921775104 maximum RSS
+one.log 3.764 CPU seconds 2921775104 maximum RSS
+reconstruction HDCA
+one.log 138.664 CPU seconds 2921775104 maximum RSS
+one.log 120.396 CPU seconds 2921775104 maximum RSS
+one.log 26.419 CPU seconds 2921775104 maximum RSS
+reconstruction HDD
+one.log 22.275 CPU seconds 2921775104 maximum RSS
+one.log 22.064 CPU seconds 2921775104 maximum RSS
+one.log 1.129 CPU seconds 2921775104 maximum RSS
+reconstruction HEC
+one.log 67.391 CPU seconds 2921775104 maximum RSS
+one.log 57.517 CPU seconds 2921775104 maximum RSS
+one.log 5.354 CPU seconds 2921775104 maximum RSS
+reconstruction ICCA
+one.log 31.859 CPU seconds 2921775104 maximum RSS
+one.log 29.216 CPU seconds 2921775104 maximum RSS
+one.log 3.949 CPU seconds 2921775104 maximum RSS
+reconstruction IDC
+one.log 43.72 CPU seconds 2921775104 maximum RSS
+one.log 38.87 CPU seconds 2921775104 maximum RSS
+one.log 5.133 CPU seconds 2921775104 maximum RSS
+reconstruction JCC
+one.log 10.351 CPU seconds 2921775104 maximum RSS
+one.log 9.927 CPU seconds 2921775104 maximum RSS
+one.log 0.727 CPU seconds 2921775104 maximum RSS
+reconstruction EDBBB
+one.log 0.585 CPU seconds 2921775104 maximum RSS
+one.log 0.629 CPU seconds 2921775104 maximum RSS
+one.log 0.039 CPU seconds 2921775104 maximum RSS
+columns 110 525 447 0.162 34340864
+degree-zero domain 82 kernel 0
+unprojected 1103 78 76 closed columns 17
+rho (5, 4, 2, 2, 2) new 17 joint 13 closed 5 open 8 time 1.844053
+EDBBB 1.872 CPU seconds 2921775104 maximum RSS
+prime 251 open 494 5719 with spectators 14127
+cancellations 50 [('DDDBB', 3, 1), ('EDCBB', 2, 2), ('EDDBA', 2, 1), ('EDDBA', 3, 1), ('EECBA', 2, 1), ('EED', 2, 1), ('EEDA', 3, 1), ('EEDAA', 4, 1), ('EEDB', 2, 2), ('EEE', 3, 1), ('EEEA', 4, 1), ('FCCBAA', 2, 1), ('FCCBB', 2, 1), ('FDCBA', 2, 2), ('FDDAA', 2, 1), ('FDDB', 2, 2), ('FDDB', 3, 1), ('FECAA', 2, 1), ('FECB', 2, 3), ('FED', 3, 1), ('FEDA', 2, 2), ('FEDA', 4, 1), ('FEE', 4, 1), ('FFCA', 2, 1), ('FFD', 4, 1), ('GCCBA', 2, 1), ('GDCAA', 2, 1), ('GDCB', 2, 3), ('GDDA', 2, 2), ('GECA', 2, 2), ('GED', 2, 2), ('GFC', 2, 1), ('HDCA', 2, 2), ('HDD', 2, 1), ('HEC', 2, 2), ('IDC', 2, 1)]
+marks 1246 operations 714 mixed 70 325 identity total 14027
+prime 239 open 494 5719 with spectators 14127
+cancellations 50 [('DDDBB', 3, 1), ('EDCBB', 2, 2), ('EDDBA', 2, 1), ('EDDBA', 3, 1), ('EECBA', 2, 1), ('EED', 2, 1), ('EEDA', 3, 1), ('EEDAA', 4, 1), ('EEDB', 2, 2), ('EEE', 3, 1), ('EEEA', 4, 1), ('FCCBAA', 2, 1), ('FCCBB', 2, 1), ('FDCBA', 2, 2), ('FDDAA', 2, 1), ('FDDB', 2, 2), ('FDDB', 3, 1), ('FECAA', 2, 1), ('FECB', 2, 3), ('FED', 3, 1), ('FEDA', 2, 2), ('FEDA', 4, 1), ('FEE', 4, 1), ('FFCA', 2, 1), ('FFD', 4, 1), ('GCCBA', 2, 1), ('GDCAA', 2, 1), ('GDCB', 2, 3), ('GDDA', 2, 2), ('GECA', 2, 2), ('GED', 2, 2), ('GFC', 2, 1), ('HDCA', 2, 2), ('HDD', 2, 1), ('HEC', 2, 2), ('IDC', 2, 1)]
+marks 1246 operations 714 mixed 70 325 identity total 14027
+rational tops 9 9 one-pair 55 106
+quadratic products 535 108 427
+length 11 by degree [(11, 2, 2, 2), (12, 5, 0, 5), (13, 8, 0, 8), (14, 10, 0, 10), (15, 10, 0, 10), (16, 6, 0, 6)] primitive seeds [('CCCB', 1), ('ECC', 1)]
+length 13 by degree [(13, 4, 4, 0), (14, 33, 21, 2), (15, 131, 29, 7), (16, 279, 23, 11)] primitive seeds [('DCCBB', 1), ('FCCB', 1), ('GCCAA', 1)]
+length 15 by degree [(15, 3, 3, 0), (16, 54, 44, 0)] primitive seeds []
+stable native product tests 26216
+complete {'charges': 10934, 'support': 10888, 'blocks': 139587, 'empty_cochains': 60836, 'nonzero': 35489, 'odd_length': 0, 'stable_cochains': 67106957656, 'finite_cochains': 65908063818, 'finite_identities': 1198893838, 'stable_Q0_out': 33489806330, 'ideal_Q0_out': 595197820, 'ideal_H': 8498198, 'stable_H': 127344996, 'Q0_in': 32894531241, 'Q0_out': 32894531241, 'classical': 119001336, 'stable_image': 118924067, 'proper_products': 118963160, 'stable_products': 118900995, 'translations': 45090461, 'translated_stable': 45068885, 'translated_products': 45057765, 'translated_stable_products': 45046774, 'outside_stable': 77269, 'outside_products': 38176, 'outside_products_and_translations': 5480, 'outside_stable_and_products': 15104, 'outside_stable_products_and_translations': 4519, 'seeds_mod_stable_products': 1204}
+all_reported {'charges': 14759, 'support': 14711, 'blocks': 199924, 'empty_cochains': 84267, 'nonzero': 52287, 'odd_length': 375, 'stable_cochains': 674651749734, 'finite_cochains': 656819560947, 'finite_identities': 17832188787, 'stable_Q0_out': 337065178509, 'ideal_Q0_out': 8897387963, 'ideal_H': 37412861, 'stable_H': 521392716, 'Q0_in': 328167411221, 'Q0_out': 328167411221, 'classical': 484738505, 'stable_image': 484359180, 'proper_products': 484671412, 'stable_products': 484329072, 'translations': 201452499, 'translated_stable': 201317776, 'translated_products': 201399249, 'translated_stable_products': 201288629, 'outside_stable': 379325, 'outside_products': 67093, 'outside_products_and_translations': 13843, 'outside_stable_and_products': 36985, 'outside_stable_products_and_translations': 12882, 'seeds_mod_stable_products': 4154}
+so9.csv.gz a730e7704a031ca65d8edc6da13108981e9c4bf1b1b75c5a7828a989ec80fd06 16001863
+so9.json.gz 89f13b6a52ef9a845d8e93234dd3edb3cce6207e9af5b728235e9c30e2efc153 589423
+levels.csv 4414f1912c36e568bdd1fdc99662c827b35f7b5a5b37b9f850fd587598bece12 5623
+summary.json 866644302b92562553665d1a9c56bc5027a8dabb0a90b90ee0077c9f14a29036 2358
+so9_window_20261221/native.py 10.041 CPU seconds 2921775104 maximum RSS
+verified (14502.705178, 2921775104)
+exit 0
+
+$ python3 -B audit.py
+Taylor diagrams 755 {'jumps': 50, 'ideal': 14027, 'marks': 1246, 'hook': 325, 'one_pair': 55, 'base': 5719}
+complete 139587 35489 119001336
+all_reported 199924 52287 484738505
+odd {36: 270, 35: 90, 34: 15} omitted {34: 3078, 35: 5508, 36: 10954}
+exit 0
+
+Additional SHA256 digests relative to algorithms
+90120f04054255806c63acc3862457b6966b1d38838989d54a61ce785017db4c so9_window_20261221/audit.py
+4414f1912c36e568bdd1fdc99662c827b35f7b5a5b37b9f850fd587598bece12 so9_window_20261221/data/levels.csv
+c1e9d10974008f8c1eb93c6dc7102e3b54764ca42a3cd75e406aaba0011e57cf so9_window_20261221/data/so9.csv.gz
+1b32c91758d9f2d469c0b06b1f078ebdec3290195b9626f47b8d7edc507dd3e5 so9_window_20261221/data/so9.json.gz
+866644302b92562553665d1a9c56bc5027a8dabb0a90b90ee0077c9f14a29036 so9_window_20261221/data/summary.json

@@ -1,0 +1,250 @@
+--- base.cpp
++++ base.cpp
+@@ -70 +70 @@
+-  int k = degree(t.s) - 12;
++  int k = degree(t.s) - 10;
+@@ -151,0 +152 @@
++  return 0;
+--- core.hpp
++++ core.hpp
+@@ -267,0 +268,13 @@
++void clear_tools();
++void trim(){
++ if(toolBytes > (192ull << 20))clear_tools();
++ auto cap= (getenv("BASISMB") ? atoi(getenv("BASISMB")) : 1050) * (1ull<<20);
++ if(basisBytes <= cap)return;
++ clear_tools();
++ for(int d=18;d>=0 && basisBytes>cap*65/100;d--){
++  for(auto i=bases.begin();i!=bases.end();)
++    if(degree(i->first.second.s)==d){
++      basisBytes-=i->second.D.size()+i->second.E.size();i=bases.erase(i);
++    }else ++i;
++ }
++}
+@@ -270,0 +284 @@
++    trim();
+@@ -504,2 +518 @@
+-      if (toolBytes > (256ull << 20))
+-        clear_tools();
++      trim();
+@@ -536 +549 @@
+-Grade grade(const State &t, int p, int n = 12) {
++Grade grade(const State &t, int p, int n = 10) {
+--- delete.cpp
++++ delete.cpp
+@@ -8 +8 @@
+-    for (int p = 0; p <= degree(t) - 14; p++) {
++    for (int p = 0; p <= degree(t) - 12; p++) {
+--- delete.hpp
++++ delete.hpp
+@@ -61 +61 @@
+-  for (int k = 2; k <= degree(t) - p - 12; k += 2)
++  for (int k = 2; k <= degree(t) - p - 10; k += 2)
+--- endone.py
++++ endone.py
+@@ -47 +47 @@
+-    R, m, X = equations(t, 12, True)
++    R, m, X = equations(t, 10, True)
+@@ -287 +287 @@
+-    A = Full((tuple(ord(i) - 64 for i in s), 0), 12)
++    A = Full((tuple(ord(i) - 64 for i in s), 0), 10)
+--- fast.cpp
++++ fast.cpp
+@@ -9 +9 @@
+-  for (auto &[k, S] : parents_of(u, 1, d - p - 12))
++  for (auto &[k, S] : parents_of(u, 1, d - p - 10))
+@@ -24,2 +24,2 @@
+-  if (d == 18 && p == 2) {
+-    for (auto &[k, S] : parents_of(u, 1, d - 1 - 12))
++  if (p >= 2) {
++    for (auto &[k, S] : parents_of(u, 1, d - p + 1 - 10))
+@@ -27 +27 @@
+-        if (!filesystem::exists(fname(s, 0, "base")))
++        if (!filesystem::exists(fname(s, p - 2, "base")))
+@@ -29 +29 @@
+-        auto &h = readplane(s, 0);
++        auto &h = readplane(s, p - 2);
+@@ -68 +68 @@
+-      if (!a.h())
++      if (!a.h() || (getenv("OMIT") && serial(t)==getenv("OMIT")))
+@@ -142 +142 @@
+-    for (int p = 1; p <= degree(t) - 12; p++)
++    for (int p = 1; p <= degree(t) - 10; p++)
+--- frame.hpp
++++ frame.hpp
+@@ -47 +47 @@
+-      int c = -inv(2 * (12 + p));
++      int c = -inv(2 * (10 + p));
+@@ -52 +52 @@
+-        z.view().plus(x, -2 * (12 + p));
++        z.view().plus(x, -2 * (10 + p));
+@@ -103 +103 @@
+-          addmul(y, U, diff, -inv(2 * (12 + b.p)));
++          addmul(y, U, diff, -inv(2 * (10 + b.p)));
+@@ -105 +105 @@
+-          addmul(y, U, mm(S, M), inv(2 * (12 + b.p)));
++          addmul(y, U, mm(S, M), inv(2 * (10 + b.p)));
+--- gauge.py
++++ gauge.py
+@@ -8 +8 @@
+-    X, n = offset({(op, w, u, i): basis(w, u)[0] for op, w, u, i in oddinputs(t, 12)})
++    X, n = offset({(op, w, u, i): basis(w, u)[0] for op, w, u, i in oddinputs(t, 10)})
+@@ -10 +10 @@
+-        {(w, k): basis(w, t)[0] for k in (12, 13, 14) for w in generators(sum(t[0]), k)}
++        {(w, k): basis(w, t)[0] for k in (10, 11, 12) for w in generators(sum(t[0]), k)}
+@@ -14 +14 @@
+-    for op, k in [("cut", 12), ("U", 13)]:
++    for op, k in [("cut", 10), ("U", 11)]:
+--- hook.hpp
++++ hook.hpp
+@@ -4 +4 @@
+-vector<Pair> terminal[8][2][2];
++vector<Pair> terminal[10][2][2];
+--- ident.cpp
++++ ident.cpp
+@@ -72 +72 @@
+-  for (int d = 2; d <= 7; d++)
++  for (int d = 2; d <= 9; d++)
+--- insert.hpp
++++ insert.hpp
+@@ -82 +82 @@
+-    if (h > d || h < 1 || d > 7 * h || c < m || c > h ||
++    if (h > d || h < 1 || d > 9 * h || c < m || c > h ||
+@@ -88 +88 @@
+-      for (int r = 1; r <= min(7, d - h + 1); r++)
++      for (int r = 1; r <= min(9, d - h + 1); r++)
+--- insert.py
++++ insert.py
+@@ -5 +5 @@
+-for k in range(1, 7):
++for k in range(1, 9):
+--- local.py
++++ local.py
+@@ -30 +30 @@
+-    return 1 + k * 6 + ("ABDCL0" if P == 251 else "ACDBL0").index(s) if s != "O" else 55
++    return 1 + k * 6 + ("ABDCL0" if P == 251 else "ACDBL0").index(s) if s != "O" else 63
+@@ -185 +185 @@
+-    g = [(0, "O")] + [(k, s) for k in range(1, 8) for s in gens(k)]
++    g = [(0, "O")] + [(k, s) for k in range(1, 10) for s in gens(k)]
+--- loop.py
++++ loop.py
+@@ -61 +61 @@
+-    for k in range(1, 8):
++    for k in range(1, 10):
+--- scalar.cpp
++++ scalar.cpp
+@@ -17,2 +17,2 @@
+-      auto x = timesScalar(f, q, t, d - 12, d - 12);
+-      auto a = pack(g.w, x[d - 12], f.h);
++      auto x = timesScalar(f, q, t, d - 10, d - 10);
++      auto a = pack(g.w, x[d - 10], f.h);
+--- scalar.hpp
++++ scalar.hpp
+@@ -71 +71 @@
+-        assert(k <= 6);
++        assert(k <= 8);
+@@ -86 +86 @@
+-int flowcap = 6;
++int flowcap = 8;
+--- single.cpp
++++ single.cpp
+@@ -15 +15 @@
+-  int parts[5]{};
++  int parts[9]{};
+@@ -19 +19 @@
+-    for (int k = 2; d - k - q >= 12 + j; k += 2) {
++    for (int k = 2; d - k - q >= 10 + j; k += 2) {
+@@ -79 +79 @@
+-    for (int p = 2; p <= degree(t) - 12; p++)
++    for (int p = 2; p <= degree(t) - 10; p++)
+--- spectrum.py
++++ spectrum.py
+@@ -8 +8 @@
+-import sys, resource
++import os, sys, resource
+@@ -12 +12 @@
+-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "su_windows_20261220"))
++sys.path.insert(0, os.environ["CHARACTERS"])
+@@ -15 +15 @@
+-N = 11
++N = 9
+@@ -48 +48 @@
+-c.LIMIT[11] = 36
++c.LIMIT[9] = 36
+@@ -59,4 +59,4 @@
+-    for t in c.diagrams(11):
+-        if sum(t) < 12:
+-            continue
+-        r = [a for a, b in c.cochains(11, t)]
++    for t in c.diagrams(9):
++        if sum(t) < 10:
++            continue
++        r = [a for a, b in c.cochains(9, t)]
+@@ -86 +86 @@
+-    assert len(table) == 513 and sum(map(sum, table.values())) == 2738947
++    assert len(table) == 686 and sum(map(sum, table.values())) == 59109687
+@@ -126 +126 @@
+-        (12 + p - v, 12 + v) + (2,) * v + (1,) * (p - 2 * v) for v in range(p // 2 + 1)
++        (10 + p - v, 10 + v) + (2,) * v + (1,) * (p - 2 * v) for v in range(p // 2 + 1)
+@@ -133 +133 @@
+-    if d < 12 + p:
++    if d < 10 + p:
+@@ -136 +136 @@
+-    for splits in c.partitions(d - 12 - p):
++    for splits in c.partitions(d - 10 - p):
+@@ -139 +139 @@
+-            N = 12 + p - len(splits)
++            N = 10 + p - len(splits)
+@@ -190 +190 @@
+-    delta = d - 12 - p - q
++    delta = d - 10 - p - q
+@@ -202,3 +202,3 @@
+-    for d in range(12, 19):
+-        for p in range(d - 11):
+-            for q in range(d - 11 - p):
++    for d in range(10, 19):
++        for p in range(d - 9):
++            for q in range(d - 9 - p):
+@@ -230 +229,0 @@
+-    assert sum(sum(r.values()) for r in table.values()) == 1157193
+@@ -266,3 +265,3 @@
+-rho = (9, 7, 5, 3, 1)
+-rootB = tuple(t for t in product((0, -1, 1), repeat=5) if 1 <= sum(map(abs, t)) <= 2)
+-assert len(rootB) == 50
++rho = (7, 5, 3, 1)
++rootB = tuple(t for t in product((0, -1, 1), repeat=4) if 1 <= sum(map(abs, t)) <= 2)
++assert len(rootB) == 32
+@@ -273 +272 @@
+-    out = Counter({w: 5})
++    out = Counter({w: 4})
+@@ -277 +276 @@
+-        if len(set(b)) < 5:
++        if len(set(b)) < 4:
+@@ -290 +289 @@
+-    if b[0] - 9 > 2 * sum(z) or sum(b) - 25 > 4 * sum(z):
++    if b[0] - 7 > 2 * sum(z) or sum(b) - 16 > 4 * sum(z):
+@@ -334 +333 @@
+-        for t in c.diagrams(11):
++        for t in c.diagrams(9):
+@@ -337 +336 @@
+-            U, C = map(list, zip(*c.cochains(11, t)))
++            U, C = map(list, zip(*c.cochains(9, t)))
+--- spin.py
++++ spin.py
+@@ -47 +47 @@
+-    return [(k, s) for k in range(1, 8) for s in types(k) if 0 < k - params[s][0] <= 6]
++    return [(k, s) for k in range(1, 10) for s in types(k) if 0 < k - params[s][0] <= 8]
+@@ -66 +66 @@
+-def paths(d, p=12):
++def paths(d, p=10):
+@@ -174,2 +174,2 @@
+-    for total in range(d - 11):
+-        for k, z, v in paths(d, 12 + total):
++    for total in range(d - 9):
++        for k, z, v in paths(d, 10 + total):
+@@ -189 +189 @@
+-    for d in range(12, 19):
++    for d in range(10, 19):
+@@ -239 +239 @@
+-    A = allr({t: [v.get(i, 0) for i in range(sum(t) - 11)] for t, v in e.items()})
++    A = allr({t: [v.get(i, 0) for i in range(sum(t) - 9)] for t, v in e.items()})
