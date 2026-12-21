@@ -39,7 +39,13 @@ $$
 119\,001\,336-2(14\,118+58\,276+3\,866)=118\,848\,816 .
 $$
 
-The extra even copy at length twelve accounts for 315 of [at least 965 components outside all products](../algorithms/so9_sp4_33_20261221/PRODUCTS.md). At level 33 one [compact space](../algorithms/so9_sp4_33_20261221/PHYSICAL.md#two-compact-tests) has 407 surviving copies at each weak end, with leading product ranks 404 and 405. Whether a second division removes this difference is [a separate test](../algorithms/so9_sp4_33_20261221/REGISTRATION.md).
+The [Laurent product ranks](../algorithms/so9_sp4_marked_20261221/README.md) agree at 118,847,830 in total and at each charge separately. There are 986 components outside products, including 315 from the even type $GCCAA$ at length twelve. At the [compact reversal](../algorithms/so9_sp4_33_20261221/PHYSICAL.md#two-compact-tests) the ranks after division are
+
+$$
+404+2=405+1=406
+$$
+
+among 407 survivors. The [two orthogonal second-order zeros](../algorithms/so9_sp4_marked_20261221/REMAINDERS.md) and the symplectic simple zeros give different regular quotients. The [quartic current](../algorithms/so9_sp4_marked_20261221/CURRENT.md) proves 29 common liftable relations at $FEE$. The [no-gain prediction](../algorithms/so9_sp4_33_20261221/REGISTRATION.md) failed there for both groups. The full operator comparison through 33 remains open.
 
 ### Exact product kernel through 31
 

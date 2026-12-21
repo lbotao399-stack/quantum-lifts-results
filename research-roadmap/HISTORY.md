@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — Six pairs outside all products through level 33
+
+The [two divisions](../algorithms/so9_sp4_marked_20261221/REMAINDERS.md) and [quartic current](../algorithms/so9_sp4_marked_20261221/CURRENT.md) at `ace2044a0f6090a23ea9fced054875c9509a3ec6` give [986 components outside products](../algorithms/so9_sp4_marked_20261221/README.md) at both SO(9) and Sp(4). The [no-gain prediction](../algorithms/so9_sp4_33_20261221/REGISTRATION.md) at FEE fails on both sides. Both [later image predictions](../algorithms/so9_sp4_marked_20261221/REGISTRATION.md) hold. The full relation comparison remains open. L-F06 depends on L-D10. The score stays 95/100.
+
 ## 2026-12-21 — Rank four through 33 and the first common even exception
 
 The [symplectic transfer](../algorithms/sp4_33_20261221/TRANSFER.md) at `6026aa3` reaches all 21 degree-sixteen directions. The [paired calculation](../algorithms/so9_sp4_33_20261221/README.md) at `71a16369c857d2ee7264b0b660695dc65d5763fa` gives 118,848,816 unsigned survivors on both sides. The [level-32 predictions](../algorithms/so9_sp4_window_20261221/REGISTRATION.md) hold. The extra even copy at GCCAA supplies 315 of the [965 components outside both product spans](../algorithms/so9_sp4_33_20261221/PRODUCTS.md). The [next tests](../algorithms/so9_sp4_33_20261221/REGISTRATION.md) at `0fb67b2` ask if division restores the reversed leading rank. The [physical partner test](../algorithms/so9_sp4_33_20261221/PHYSICAL.md) uses the stated weak-end assumptions. L-B10 and L-D10 remain partial at 95/100.

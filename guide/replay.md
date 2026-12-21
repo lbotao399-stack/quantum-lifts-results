@@ -66,6 +66,12 @@ The [level-33 replay](../algorithms/so9_sp4_33_20261221/README.md#replay) includ
 (cd algorithms/so9_sp4_33_20261221 && python3 -BS bounds.py && python3 -B run.py --audit)
 ~~~
 
+The [two divisions and the quartic current](../algorithms/so9_sp4_marked_20261221/README.md#replay) determine the exact product ranks. Rebuild every charge using the two character calculations with
+
+~~~sh
+(cd algorithms/so9_sp4_marked_20261221 && python3 -BS weights.py && python3 -BS review.py)
+~~~
+
 ## Compare the exact rank-four product kernels through 31
 
 The short checks use the committed physical weights and diagonal ranks. The [full replay](../algorithms/so9_sp4_window_20261221/README.md#replay) rebuilds the first images and both product tests.

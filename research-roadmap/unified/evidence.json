@@ -2659,5 +2659,29 @@
     "path": "algorithms/so9_sp4_33_20261221/PHYSICAL.md",
     "finding": "Among 77 possible physical targets 37 are nonempty. Of these 36 inject on diagonal jets and one has a translated source with vanishing image.",
     "review": "The exclusion of additional lifts uses the current, separated Ward and centralizer hypotheses. Ordered sectors and actual weak limits require the stated extra assumptions. There is no assertion at inverse couplings."
+  },
+  "marked_four_33": {
+    "title": "Equal Laurent product ranks and six pairs outside the images",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ace2044a0f6090a23ea9fced054875c9509a3ec6/algorithms/so9_sp4_marked_20261221/README.md",
+    "commit": "ace2044a0f6090a23ea9fced054875c9509a3ec6",
+    "path": "algorithms/so9_sp4_marked_20261221/README.md",
+    "finding": "The product maps at SO9 and Sp4 have equal rank 118847830 on 127344996 inputs through 33, with 986 components outside each image. The ranks agree at each of 79579 positions. Regular product quotients after removing state torsion have 23 double and 6731 simple factors respectively.",
+    "review": "An independent two-strip character calculation checks 318 positions with nonzero quotient. The reversed compact row gives 404+2=405+1=406 among 407 survivors. The kernel dimension does not supply a common Laurent kernel."
+  },
+  "marked_four_33_ideal": {
+    "title": "The two orthogonal second remainders and four new symplectic first remainders",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ace2044a0f6090a23ea9fced054875c9509a3ec6/algorithms/so9_sp4_marked_20261221/REMAINDERS.md",
+    "commit": "ace2044a0f6090a23ea9fced054875c9509a3ec6",
+    "path": "algorithms/so9_sp4_marked_20261221/REMAINDERS.md",
+    "finding": "EEEA and FEE produce second-order zeros on SO9. FEE, GFC, GECA and FFCA give first-order zeros on Sp4. The no-gain FEE prediction at 0fb67b2 fails at both ends. The two image predictions at 106bc4c hold.",
+    "review": "Two prime reductions attain all required classical split ranks. The matching test checks all diagrams on up to ten defining endpoints. The opposite triple sign gives rank 694 in place of zero in the first anticommutator. These are product valuations, separate from state differentials."
+  },
+  "marked_four_33_current": {
+    "title": "The quartic current on lifted leading relations",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ace2044a0f6090a23ea9fced054875c9509a3ec6/algorithms/so9_sp4_marked_20261221/CURRENT.md",
+    "commit": "ace2044a0f6090a23ea9fced054875c9509a3ec6",
+    "path": "algorithms/so9_sp4_marked_20261221/CURRENT.md",
+    "finding": "The quartic current supplies the 29th common liftable direction on FEE, ruling out the third-order possibility at CBBBBB. Seven DCCBB relations exclude its first-order predecessor.",
+    "review": "Identical scalar and translated recipes on seven and four planes, with both signed permutation tables and two primes, give 17 common liftable directions at EEEA, 90 at GFC, 191 at GECA and at least 83 of 84 at FFCA."
   }
 }

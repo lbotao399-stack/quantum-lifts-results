@@ -16,7 +16,8 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 | [SO(7) through 27](so7_window_20261221/README.md) | 2026-12-21 |
 | [SO(7) and Sp(3) through 27, including both quantum product quotients](so7_sp3_window_20261221/README.md) | 2026-12-21 |
 | [Sp(3) through 27](sp3_window_20261221/README.md) | 2026-12-21 |
-| [SO(9) and Sp(4) through 33, all charges and Laurent product bounds](so9_sp4_33_20261221/README.md) | 2026-12-21 |
+| [SO(9) and Sp(4) through 33, exact product ranks and second-order zeros](so9_sp4_marked_20261221/README.md) | 2026-12-21 |
+| [SO(9) and Sp(4) through 33, all charges and first differentials](so9_sp4_33_20261221/README.md) | 2026-12-21 |
 | [Sp(4) through 33, including the second exterior pair](sp4_33_20261221/README.md) | 2026-12-21 |
 | [SO(9) and Sp(4) through 31, including both quantum product quotients](so9_sp4_window_20261221/README.md) | 2026-12-21 |
 | [Sp(4) through 31](sp4_window_20261221/README.md) | 2026-12-21 |
