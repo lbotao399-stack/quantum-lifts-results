@@ -1,0 +1,5 @@
+# Order-one factors after removing the first images
+
+Through 29 the [two defining-trace lattices](../PRODUCTS.md#the-two-regular-lattices) have disjoint kernels on reduction. The classical computation now includes the nonzero first images at $DDDB_{10}$ and $EDDB_{10}$, with two and seven expected first product gains. At $DDDB_{10}$ the two [quadratic paths](../PATHS.md) already have independent images after removing the state pair. The level-32 columns at length eleven include a quartic multiplication. The scalar action on the quartic requires both harmonic signs.
+
+Test the following prediction on the level-32 window, with both state images removed. In every type with a simple gain, the translates and products of the diagonal-zero $DCC_8$ line give as many independent reduced classes as the shifted odd multiplicity. This predicts disjoint kernels with $35\,673$ simple poles and $35\,673$ simple zeros for the map with identical labels. Test the quartic separately where the quadratic alone falls short. A rank below the prediction requires a further test of all compatible relations.
