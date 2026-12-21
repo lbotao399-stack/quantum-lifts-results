@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — The full SO(7) and Sp(3) comparison through level 27
+
+[The prior tests](../algorithms/so7_sp3_window_20261221/REGISTRATION.md) at `1159256` fix the seven first ranks and a test of every physical position. The [two endpoint calculations](../algorithms/so7_sp3_window_20261221/README.md) at `cfec56540a43f3bfafe355f76018f82bb9431c41` leave 4,441,142 components per group. The [common product kernel](../algorithms/so7_sp3_window_20261221/SATURATION.md) gives 650 simple zeros on the symplectic side and a quotient of dimension 21 on both sides. The [physical calculation](../algorithms/so7_sp3_window_20261221/PHYSICAL.md) uses the current and separated Ward identities with the stated weak limits. The eleven-group census is incomplete. The score remains 95/100.
+
 ## 2026-12-21 — All marked products and the rank-three window
 
 The [complete kernel](../algorithms/so_sp_product_map_20261221/README.md) at `5a5590ba93ab036c37ba1375db5c3fb0c22cf072` identifies every marked product in the level $4r+12$ spin sector for ranks from three. There are 16 independent relations at rank three and 17 thereafter. The [orthogonal table](../algorithms/so7_window_20261221/README.md) gives 4,444,514 classical components through 27. The [next tests](../algorithms/so7_sp3_window_20261221/REGISTRATION.md) concern a length-ten proper product at 26 and the complete paired window. The score remains 95/100.

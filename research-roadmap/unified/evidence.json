@@ -2563,5 +2563,37 @@
     "path": "algorithms/so_sp_product_map_20261221/receipt.txt",
     "finding": "The classical dimensions 151 and 150 give 150 common formal survivors at rank three. The first remainder has rank one on ten undotted relations.",
     "review": "The comparison was registered at 945e703. The reverse operation is checked on every Cartan column at ranks three and four."
+  },
+  "sp3_native": {
+    "title": "The symplectic trace ideal through thirteen letters",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cfec56540a43f3bfafe355f76018f82bb9431c41/algorithms/sp3_window_20261221/README.md",
+    "commit": "cfec56540a43f3bfafe355f76018f82bb9431c41",
+    "path": "algorithms/sp3_window_20261221/README.md",
+    "finding": "At level at most 27 there are 12927 nonzero blocks and 4441142 classical dimensions. The quotient by ordinary products and stable classes has dimension 671.",
+    "review": "Every cochain dimension is checked by the independent Weyl formula. Two endpoint sections and two fields reach the rational bounds."
+  },
+  "paired_three_fates": {
+    "title": "Every SO7 and Sp3 charge through level 27",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cfec56540a43f3bfafe355f76018f82bb9431c41/algorithms/so7_sp3_window_20261221/README.md",
+    "commit": "cfec56540a43f3bfafe355f76018f82bb9431c41",
+    "path": "algorithms/so7_sp3_window_20261221/README.md",
+    "finding": "Of 32198 positions, 739 differ classically. The orthogonal first rank is 1284 plus 402 and the symplectic first rank is zero. No discrepancy remains.",
+    "review": "The seven product ranks were registered at 1159256. Two independent projections give the double image and the full physical comparison is recomputed from native slots."
+  },
+  "paired_three_kernel": {
+    "title": "The full marked product kernel through level 27",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cfec56540a43f3bfafe355f76018f82bb9431c41/algorithms/so7_sp3_window_20261221/SATURATION.md",
+    "commit": "cfec56540a43f3bfafe355f76018f82bb9431c41",
+    "path": "algorithms/so7_sp3_window_20261221/SATURATION.md",
+    "finding": "The two Laurent kernels have the same 837072 relations, with common image dimension 4441121. Of 671 extra symplectic directions, 650 appear after one division. The other 21 survive outside all products on both sides.",
+    "review": "Three-axis and four-point Weyl frames agree throughout. Mixed insertions and scalar deletion have independent rank tests at 251 and 239. The operator comparison concerns the relative product under its bracket and Ward hypotheses."
+  },
+  "paired_three_physical": {
+    "title": "The rank-three current and all physical partners through level 27",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cfec56540a43f3bfafe355f76018f82bb9431c41/algorithms/so7_sp3_window_20261221/PHYSICAL.md",
+    "commit": "cfec56540a43f3bfafe355f76018f82bb9431c41",
+    "path": "algorithms/so7_sp3_window_20261221/PHYSICAL.md",
+    "finding": "The physical first correction has the orthogonal ranks under the stated current and short-insertion hypotheses. All residual destinations are absent or diagonal-injective. Separated Ward tests exclude further lifts at the two weak ends under the stated spectral limits.",
+    "review": "The compact table checks both neighbours and inverts all weight multiplicities. The proof gives no operator transport at inverse couplings."
   }
 }

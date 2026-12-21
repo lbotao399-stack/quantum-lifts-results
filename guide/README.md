@@ -22,7 +22,9 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 
 | Group | Start here | What to check |
 |---|---|---|
-| $SO(7)$ | [Full jets through 27](../algorithms/so7_window_20261221/README.md) | [Level totals](../algorithms/so7_window_20261221/data/levels.csv), [next duality tests](../algorithms/so7_sp3_window_20261221/REGISTRATION.md) |
+| $SO(7)$ and $Sp(3)$ | [All charges through 27](../algorithms/so7_sp3_window_20261221/README.md) | [21 components outside products](../algorithms/so7_sp3_window_20261221/SATURATION.md) · [Physical weak ends](../algorithms/so7_sp3_window_20261221/PHYSICAL.md) |
+| $SO(7)$ | [Classical jets through 27](../algorithms/so7_window_20261221/README.md) | [Level totals](../algorithms/so7_window_20261221/data/levels.csv) |
+| $Sp(3)$ | [Classical jets through 27](../algorithms/sp3_window_20261221/README.md) | [Pfaffian resolution](../algorithms/sp3_window_20261221/RESOLUTION.md) |
 | $SO(7)$ and $Sp(3)$ | [Protected two-point functions](../algorithms/so7_sp3_protected_pairings/README.md) | [First pairing](../algorithms/so7_recombination_20261204/README.md), [level-24 marked product](../algorithms/quantum_ring_strict_audit_20261204/README.md) |
 | $SO(9)$ | [Full jets through 33, degree at most 16 through 36](../algorithms/so9_window_20261221/README.md) | [First odd class at 34](../algorithms/so9_window_20261221/RESTRICTION.md) |
 | $SO(9)$ and $Sp(4)$ | [Matched block at level 28](../algorithms/sp4_product_20261221/README.md) | [Product coefficient $-960$](../algorithms/sp4_product_20261221/PRODUCT.md), [two first images](../algorithms/sp4_product_20261221/CURRENT.md) |

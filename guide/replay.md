@@ -49,6 +49,14 @@ python3 -Bu algorithms/su_quantum_20261221/run.py
 python3 -Bu algorithms/su_quantum_20261221/singlet/run.py
 ~~~
 
+## Compare all SO(7) and Sp(3) charges through 27
+
+The short checks use the standard library. The [full replay](../algorithms/so7_sp3_window_20261221/README.md#replay) also constructs both endpoint sections, the diagonal restrictions and the product minors.
+
+~~~sh
+(cd algorithms/so7_sp3_window_20261221 && python3 -B -S compare.py && python3 -B -S saturation.py && python3 -B -S physical.py)
+~~~
+
 ## Compare all products in the spin sector
 
 The [short classical check](../algorithms/so7_window_20261221/audit.py) uses only the standard library. The [full product check](../algorithms/so_sp_product_map_20261221/README.md#verification) includes both adjacent spaces, first remainders and the reverse Taylor identity.

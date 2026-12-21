@@ -23,7 +23,13 @@ Compare the physical charges after [the grading shifts](reference.md#conventions
 | Do individual matrix elements agree? | [Three off-diagonal scalar pairings](../algorithms/so7_sp3_protected_pairings/README.md) give $13/21$, $325/588$ and $645/686$ at degrees 4, 6 and 8. |
 | Can a classical fortuitous class become a quantum product? | At level 24 the [ordered product and boundary](../algorithms/quantum_ring_strict_audit_20261204/README.md) give coefficient $-112$. All [129 homogeneous completion directions](../algorithms/quantum_completion_freedom_20261204/J24_REVIEW.md) are protected products. |
 
-The [classical seven-colour table](../algorithms/so7_window_20261221/README.md) counts 1,284 new components at length eight and 423 multiples at length ten through level 27. [The next comparison](../algorithms/so7_sp3_window_20261221/REGISTRATION.md) tests a product of a lifting factor at level 26.
+The [complete comparison through level 27](../algorithms/so7_sp3_window_20261221/README.md) checks all 32,198 physical positions. The classical multiplicities differ at 739. The seven [predicted ranks](../algorithms/so7_sp3_window_20261221/REGISTRATION.md) and the length-eight family give
+
+$$
+4,444,514-2(1,284+402)=4,441,142.
+$$
+
+The [map on protected products](../algorithms/so7_sp3_window_20261221/SATURATION.md) accounts for 4,441,121 components on either side. On the symplectic side 650 need division by the loop parameter once. A [rank-two deletion test](../algorithms/so7_sp3_window_20261221/products.txt) rules out the same mechanism for the last 21. At level 26 the orthogonal representative is a classical product with a lifting factor. Its symplectic partner is classically primitive. Neither survivor is a product in the Laurent theory. The [separated Ward tests](../algorithms/so7_sp3_window_20261221/PHYSICAL.md) address possible further lifts under the physical weak-coupling hypotheses. They leave the quotient map at dual couplings open.
 
 ## One matched sector in every rank from three
 
