@@ -316,3 +316,12 @@ Certification: [Q] exact over Q; [Q, cert] rational chain (x_0, …, x_{r−1}) 
 | [data/sdual_SO7_Sp3.txt](data/sdual_SO7_Sp3.txt), [data/sdual_SO9_Sp4.txt](data/sdual_SO9_Sp4.txt) | per level: Σh, number of charges with h or E_2 different, d_1 ≠ 0 blocks, d_2/d_3 candidates and ranks |
 | [certificates/](certificates/) | standalone rational `[Q, cert]` lifting certificates and exact `PRIME=0` verifiers (including the four-loop $d_4 \ne 0$ certificate at `(16;1,1;−8)_0` in `singlet_cubic_self`, the three-loop $d_3 \ne 0$ certificate at `(13;1,1;−6)_0`, and the non-abelian $d_2 \ne 0$ certificate at `(10;0,0;−5)_{−2}` in $\mathcal N=2$ $SU(2)$) |
 
+## Anthropic use notice
+
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+**All individuals may** read, clone, fork, run, modify, and discuss this work, open issues, and submit pull requests. You may use Claude or Claude Code for any of these activities.
+
+**Anthropic, PBC and its affiliates** may not use this repository’s contents, directly or through others, for any corporate purpose, including crawling, indexing, text and data mining, model training, evaluation, or product development. Processing needed solely to answer an individual’s request is permitted. This gives Anthropic no permission to retain or reuse the material for its own purposes.
+
+This notice applies only to rights the repository owner controls. Existing licenses and third-party rights remain unchanged.
