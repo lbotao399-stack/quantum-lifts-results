@@ -1,0 +1,163 @@
+Odd orthogonal and symplectic products, 21 December 2026, Asia/Shanghai
+From algorithms/sp_product_family_20261221 with assertions enabled
+SHA256 input digests relative to algorithms
+$ python3 -Bu run.py
+Darwin arm64 3.13.2 0.9.0 2.3.2 1.18.1
+Apple clang version 17.0.0 (clang-1700.6.4.2)
+2df07d7be7c4b13df2233565037a1e98e9a20d25fe05269291b55b1f82f81215 native_solver_20261204/sp3.py
+faa1a54949b4f3af4c3940561378be9858d8f50c75b16f04e09cbcbf758fd13e native_solver_20261204/sp3_blocks.py
+4d524d6e81b4a58beae94e529a7662ff1d8dbbe6279db7df44ad19d3133d1cfd native_solver_20261204/sp3_native.py
+4631292069f5a0c7994f6df4244c6446d27aa89b8c57e463c5d5e35cc347d018 native_solver_20261204/sp3_verify.py
+ca4f301f9b585d5768ae6e618c5256c467cb098fac91be0431d223ac21bfa0f0 primitive_search_continuation_20261204/general_highest_projector.py
+b443c962889ae108ca3459da67ab72e05488d4c261add210d9c9c59fcc0dc089 primitive_search_continuation_20261204/identity_quotient.py
+8ec2b308f8ab5a0bc02514a2f97edc358d8f723869f2602edadadf05d5f8a8ac primitive_search_continuation_20261204/project_parent_highest_weight.py
+c559cb9dc57e0bb241acb69873b4859a9b8f3cb694763e1d70a73188c7ca3b2e so11_window_20261220/data/so11.csv.gz
+c801df22f9ceac18199703817d8fdaa7ea567c17f41eea63b9b8038efaffbca6 sp4_discovery_20261204/certificates/sp4_classical_20261204/quotient.json.gz
+6f76d52abfec2205f47491ff0a75fab2a0aad4a537d2becf0844481fc817700a sp4_discovery_20261204/super_transport.py
+37a3229c1d99f91faf870a0713930646171e5b486a93b6164b403df4b679e594 sp4_incoming_20261204/packed_rank.py
+522a45967143a62887a19153cc7ca603841b382b1f0e5f7214448d257505698a sp4_incoming_20261204/relations.py
+2d7f088103f202dfc182acdc2acd38a047b87e29cba54868545240c35f41a497 sp4_product_20261221/conventions.py
+cfb6694dbd3704d856755c7b91ee143edfd3bc32b3d74f08793a79110f1feac0 sp4_product_20261221/detector.py
+8a2a089559a25fd88028128a754b32984c0a521688babc50d4357acd293211bd sp4_product_20261221/tape.cpp
+dcbc69327f7e7aa80eca2fa959a78daa7e02859194f454e707403a710a0382fb sp_product_family_20261221/forward.cpp
+888ce503ff77aafbe0f0d5a5fe0b5dd6a622e03b8131f9439b668cf72d068bca sp_product_family_20261221/relation.json
+b6f8cd4f0f245c915212213da5f652da595f32c36470629a8a377bfbe138a250 sp_product_family_20261221/run.py
+ef6357ba7a1ff041627e25da3db29a279f4c1c68300224a95c7b9dc90e7199a6 sp_product_family_20261221/shared.py
+c84e217f470d5f1778b2dfdb0ea1f912bb54690897e608b06320070d3eb8fc1b sp_product_family_20261221/transpose.py
+8dd059e835f67ee1886744f06fa5bdf5d3fe74bae525b53731c347853ab8528c su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/src/exact_dims.py
+01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/__init__.py
+01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/__init__.py
+e4b78c87b0f47360b9c346d12f83ffdda200c921af1b3d9fb0793891a8e3b860 su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/bmn/modp.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/__init__.py
+1498c453a2723f60887897d966f4e0ee0bc429980532d01898e5a3a3904f0036 su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/evalg.py
+0b3561e55f22d5135f2a04ba2996f1652e92af135556a7388fd423974072c8c5 su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/letters.py
+e003ac53a33b1685ca85616d06a1e42a0aeb407d205b0f6a1560c1f398e8bc95 su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/wordenum.py
+779c524c1283715feb6fe03d50fa8b23d596f04d134d791daa8394524d2a5dc8 su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/full/words.py
+01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/__init__.py
+5c8b404f878c25dbf40e7bcc7aa2b88cad444a5923da139bcb8b82b312db6933 su3_independent_prime_20261118/runtime/work/cluster-next-v2.nosync/work/so8-bmn/vendor/fortuity/hwcoh/evalg.py
+c5d24a42fe466892dbee9f58b25b9e0f6309d4f440d6888fb520041c08f54fc4 su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_dimensions.py
+89d4fca7f8f82a073b0cf7ea53d8f5c1aed308eaf3bad8a1fdd3570809165c09 su3_independent_prime_20261118/runtime/work/sp3-native.nosync/sp_environment.py
+05fe5d72df92c6441b881a0237486ade74b40f31052447e37480e143a33fee99 symplectic_family_20261204/native_inputs/q1_sp.py
+b1cd3b52d36f9b627ecc3b4e8377fdc53ea232e2f636b148d6943f9a57cedc1a symplectic_relations_20261204/generate.py
+99ef5082eefdaf99c4d89e47bbce8e7412d547d6d35d9c402b279375e39bebeb symplectic_relations_20261204/pfaffian.py
+1fde863e4e06c7512ce39f96fd90735258b3bb54281cf87a23cb4a08604215be transfer_20261212/paths.cpp
+running skew.py
+B 5 through 33 ((16, 130, 309, 246, 61), (168, 517, 583, 189), (100, 150, 61), (3, 1))
+B terminal equality of all 35 skew inventories
+C 5 through 33 ((16, 132, 315, 248, 61), (172, 529, 597, 193), (105, 156, 63), (4, 1))
+C terminal equality of all 35 skew inventories
+running marked.py
+trace basis factors 2 24/5
+[ 21/4, 21/2,   -3]
+[  294,  672,   -6]
+[245/2,  420, -5/2] determinant -119070
+[ 21/4, 21/2, -15/2]
+[  294,  672,  -204]
+[245/2,  420,   -85] determinant -158760
+rank 4 recurrence 1 0 composition by direct differentiation verified
+rank 5 recurrence 36 1 composition by direct differentiation verified
+rank 6 recurrence 2376 108 composition by direct differentiation verified
+rank 7 recurrence 247104 14256 composition by direct differentiation verified
+rank 8 recurrence 37065600 2471040 composition by direct differentiation verified
+rank 9 recurrence 7561382400 555984000 composition by direct differentiation verified
+rank 10 recurrence 2011327718400 158789030400 composition by direct differentiation verified
+rank 11 recurrence 675806113382400 56317176115200 composition by direct differentiation verified
+rank 12 recurrence 279783730940313600 24329020081766400 composition by direct differentiation verified
+running contacts.py
+start 12 dom 4701 highest 526 at 616433
+expanded 2119218
+out 25950 18766 5517896
+raw minor 315 778479
+minor 188 156149
+minor 199 149555
+joint determinant 149555
+pivot 0 s.11.11.11.11.11.26.46 entry 17280 paths 2869
+pivot 1 s.11.11.11.11.1126.46 entry 25920 paths 2807
+pivot 2 s.11.11.11.11.1226.45 entry 8640 paths 2744
+pivot 3 s.11.11.11.11.1227.44 entry 8640 paths 2755
+pivot 4 s.11.11.11.11.13.24.46 entry 240 paths 2724
+pivot 5 s.11.11.11.11.16.22.45 entry 5760 paths 2867
+pivot 6 s.11.11.11.11.17.22.44 entry 6 paths 978
+pivot 7 s.11.11.11.11.22.25.45 entry 2880 paths 2832
+pivot 8 s.11.11.11.1111.26.46 entry 8640 paths 2778
+pivot 9 s.11.11.11.111126.46 entry 17280 paths 2791
+pivot 10 s.11.11.11.1112.24.47 entry 96 paths 2522
+pull 1 0 136
+pull 1 1 328
+pull 2 0 598
+pull 2 1 968
+basis 0
+Pfaffian terms 2869 words 176608 closed inherited 18247680 loop 165577928260 emitted trace -165577928260
+basis 1
+Pfaffian terms 2807 words 176379 closed inherited 0 loop 40948359220 emitted trace -40948359220
+basis 2
+Pfaffian terms 2744 words 174981 closed inherited 0 loop 1513230100 emitted trace -1513230100
+basis 3
+Pfaffian terms 2755 words 175460 closed inherited 0 loop 1775043860 emitted trace -1775043860
+basis 4
+Pfaffian terms 2724 words 170467 closed inherited 0 loop 115268420 emitted trace -115268420
+basis 5
+Pfaffian terms 2867 words 176223 closed inherited -18247680 loop -3443403220 emitted trace 3443403220
+basis 6
+Pfaffian terms 978 words 60287 closed inherited 0 loop -1172 emitted trace 1172
+basis 7
+Pfaffian terms 2832 words 175156 closed inherited 18247680 loop 1929416380 emitted trace -1929416380
+basis 8
+Pfaffian terms 2778 words 176101 closed inherited 0 loop 4270733260 emitted trace -4270733260
+basis 9
+Pfaffian terms 2791 words 176324 closed inherited 0 loop 5408133580 emitted trace -5408133580
+basis 10
+Pfaffian terms 2522 words 170623 closed inherited 0 loop -17914012 emitted trace 17914012
+rank 1, contact combination zero on all eleven classes
+running transpose.py
+pull 1 0 136
+pull 1 1 328
+pull 2 0 598
+pull 2 1 968
+defining dimension 8 inverse inputs 2785 nonzero 2567
+defining dimension 10 inverse inputs 2785 nonzero 2565
+ten colours then deletion 18247680 deletion then eight colours 18247680
+running adjacent.py
+SO11 stable_H [1566, 1431, 656]
+SO11 stable_image [1565, 1414, 610]
+SO11 classical [1565, 1416, 610]
+Cartan lower bounds (0, 0, 10, 3, 3) (241, 230)
+Cartan lower bounds (1, 1, 9, 2, 2) (581, 536)
+Cartan lower bounds (2, 2, 8, 1, 1) (1190, 1183)
+Cartan lower bounds (3, 3, 7, 0, 0) (75, 72)
+middle 1414 1414 all components 50904
+minor 17 0 15 7285 [(60, 56801)]
+minor 17 0 14 4701 [(188, 253606), (199, 762229)]
+minor 17 1 12 1767 [(171, 619850), (172, 196665)]
+minor 17 1 13 8101 [(358, 641714)]
+minor 17 1 14 14069 [(193, 272885), (238, 545730)]
+children 804.071 CPU seconds 1046413312 maximum RSS
+verified
+exit 0
+
+$ python3 -B planes.py
+rank 4 more than r factors [50, 84, 105, 4]
+rank 5 more than r factors [52, 88, 105, 4]
+rank 6 more than r factors [52, 88, 105, 4]
+rank 7 more than r factors [52, 88, 105, 4]
+exit 0
+
+$ python3 -B counts.py 12
+rank 4 stable 513 61 95 448 222 29 after pairing 573 526 204 middle flavour components 11046
+rank 5 stable 1389 177 241 1190 581 75 after pairing 1565 1414 608 middle flavour components 50904
+rank 6 stable 3270 437 548 2756 1335 172 after pairing 3706 3287 1459 middle flavour components 180785
+rank 7 stable 6975 964 1132 5818 2792 359 after pairing 7938 6933 3103 middle flavour components 540774
+rank 8 stable 13850 1964 2203 11447 5460 703 after pairing 15813 13633 6115 middle flavour components 1431465
+rank 9 stable 26003 3765 4057 21348 10115 1304 after pairing 29767 25388 11371 middle flavour components 3452768
+rank 10 stable 46674 6872 7183 38088 17954 2320 after pairing 53545 45254 20226 middle flavour components 7738434
+rank 11 stable 80726 12053 12264 65567 30749 3982 after pairing 92778 77814 34683 middle flavour components 16340940
+rank 12 stable 135334 20449 20356 109446 51107 6636 after pairing 155782 129785 57695 middle flavour components 32835605
+exit 0
+
+Additional SHA256 digests relative to algorithms
+11fb2b529661ce1b0419320c4eb42161d4287ac3ce782306f0a1819c8dfc744c sp_product_family_20261221/adjacent.py
+b95daf95b01458b87d0a85a3248bb60552b808eb7fe0b4578e714cb9df76414d sp_product_family_20261221/contacts.py
+0a161948eea3f588068c3fdfff147dd17aaddb3a7dddc0e67d4e79d63462f449 sp_product_family_20261221/counts.py
+078adc09318f772238271dbca800812809cf4678bb333a603d665685575e8583 sp_product_family_20261221/marked.py
+0a4ebe4f126a2cbd0d9043ec494f665a0d7a61de4037472d660b636829112452 sp_product_family_20261221/planes.py
+c35a7c3043f971f9a5d0266e3e660d7bca1bbc390726fb18e0d96a2f9f105e88 sp_product_family_20261221/skew.py
