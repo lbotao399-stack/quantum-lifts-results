@@ -57,7 +57,16 @@ The short checks use the standard library. The [full replay](../algorithms/so7_s
 (cd algorithms/so7_sp3_window_20261221 && python3 -B -S compare.py && python3 -B -S saturation.py && python3 -B -S physical.py)
 ~~~
 
-## Compare all SO(9) and Sp(4) charges through 31
+## Compare all SO(9) and Sp(4) charges through 33
+
+The [level-33 replay](../algorithms/so9_sp4_33_20261221/README.md#replay) includes the full matrices. For a shorter check run
+
+~~~sh
+(cd algorithms/sp4_33_20261221 && python3 -B run.py --audit)
+(cd algorithms/so9_sp4_33_20261221 && python3 -BS bounds.py && python3 -B run.py --audit)
+~~~
+
+## Compare the exact rank-four product kernels through 31
 
 The short checks use the committed physical weights and diagonal ranks. The [full replay](../algorithms/so9_sp4_window_20261221/README.md#replay) rebuilds the first images and both product tests.
 

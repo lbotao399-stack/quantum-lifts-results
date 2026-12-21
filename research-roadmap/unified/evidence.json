@@ -2627,5 +2627,37 @@
     "path": "algorithms/so9_sp4_window_20261221/PHYSICAL.md",
     "finding": "The level-30 highest space has 883 minus 9 minus 16 equal to 858 orthogonal copies and 858 symplectic copies. Under the stated hypotheses the separated Ward tests exclude further lifts through 31 at either weak end.",
     "review": "The compact comparison checks both neighbours. Every nonempty residual target injects on the diagonal. The current, sector and spectral limits are hypotheses. Transport at inverse couplings remains open."
+  },
+  "sp4_native_33": {
+    "title": "All Sp(4) charges through 33 and the first extra even copy",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6026aa3e42823e79d9541f5b521c329ad2a5e0d5/algorithms/sp4_33_20261221/README.md",
+    "commit": "6026aa3e42823e79d9541f5b521c329ad2a5e0d5",
+    "path": "algorithms/sp4_33_20261221/README.md",
+    "finding": "There are 36523 nonempty blocks among 139587 and 118848816 classical dimensions. The 7717 outside the stable image include 315 in the even GCCAA type and 1008 obtained by multiplying the odd GBBB generator.",
+    "review": "The double exterior-pair substitution exhausts rank 21 on 17 diagrams. Both primes cancel the two projected cut terms on all 3590 columns. The EDDB and CBBBBB predictions at 02bc20e hold."
+  },
+  "paired_four_33": {
+    "title": "SO(9) and Sp(4) spectra through 33",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/71a16369c857d2ee7264b0b660695dc65d5763fa/algorithms/so9_sp4_33_20261221/README.md",
+    "commit": "71a16369c857d2ee7264b0b660695dc65d5763fa",
+    "path": "algorithms/so9_sp4_33_20261221/README.md",
+    "finding": "All 79579 positions agree after 76260 orthogonal first pairs and zero symplectic losses. The 4120 initial differences disappear. The predicted successive EDDB and DCCBB ranks are six and one.",
+    "review": "The 97 arrows are bounded by the separate classical kernels and four-plane tests. Two seminormal recursions, two primes for the length-fourteen probes and all prior overlapping tables agree."
+  },
+  "paired_four_33_products": {
+    "title": "Five matched families outside the Laurent product spans",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/71a16369c857d2ee7264b0b660695dc65d5763fa/algorithms/so9_sp4_33_20261221/PRODUCTS.md",
+    "commit": "71a16369c857d2ee7264b0b660695dc65d5763fa",
+    "path": "algorithms/so9_sp4_33_20261221/PRODUCTS.md",
+    "finding": "At least 965 common components lie outside all proper products. Upper bounds are 1009 and 1249. There is a unique compact reversal of leading ranks at level 33, with 404 and 405 leading copies among 407 survivors.",
+    "review": "The shift test keeps mixed corrections and all earlier images. It proves 6468 symplectic simple zeros. The higher product remainders registered at 0fb67b2 remain separate."
+  },
+  "paired_four_33_physical": {
+    "title": "Full weak-end partner tests through 33",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/71a16369c857d2ee7264b0b660695dc65d5763fa/algorithms/so9_sp4_33_20261221/PHYSICAL.md",
+    "commit": "71a16369c857d2ee7264b0b660695dc65d5763fa",
+    "path": "algorithms/so9_sp4_33_20261221/PHYSICAL.md",
+    "finding": "Among 77 possible physical targets 37 are nonempty. Of these 36 inject on diagonal jets and one has a translated source with vanishing image.",
+    "review": "The exclusion of additional lifts uses the current, separated Ward and centralizer hypotheses. Ordered sectors and actual weak limits require the stated extra assumptions. There is no assertion at inverse couplings."
   }
 }

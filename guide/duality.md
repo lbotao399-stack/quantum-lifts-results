@@ -33,6 +33,16 @@ The [map on protected products](../algorithms/so7_sp3_window_20261221/SATURATION
 
 ## Rank four
 
+The [full comparison through 33](../algorithms/so9_sp4_33_20261221/README.md) starts with 4,120 differences in 79,579 positions. The [first ranks](../algorithms/so9_sp4_33_20261221/FIRST.md) give
+
+$$
+119\,001\,336-2(14\,118+58\,276+3\,866)=118\,848\,816 .
+$$
+
+The extra even copy at length twelve accounts for 315 of [at least 965 components outside all products](../algorithms/so9_sp4_33_20261221/PRODUCTS.md). At level 33 one [compact space](../algorithms/so9_sp4_33_20261221/PHYSICAL.md#two-compact-tests) has 407 surviving copies at each weak end, with leading product ranks 404 and 405. Whether a second division removes this difference is [a separate test](../algorithms/so9_sp4_33_20261221/REGISTRATION.md).
+
+### Exact product kernel through 31
+
 The [complete window through 31](../algorithms/so9_sp4_window_20261221/README.md) has 2,486 classical differences among 59,914 physical positions. The [first ranks](../algorithms/so9_sp4_window_20261221/FIRST.md) at lengths ten, twelve and fourteen give
 
 $$

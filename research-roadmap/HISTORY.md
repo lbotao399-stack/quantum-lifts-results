@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — Rank four through 33 and the first common even exception
+
+The [symplectic transfer](../algorithms/sp4_33_20261221/TRANSFER.md) at `6026aa3` reaches all 21 degree-sixteen directions. The [paired calculation](../algorithms/so9_sp4_33_20261221/README.md) at `71a16369c857d2ee7264b0b660695dc65d5763fa` gives 118,848,816 unsigned survivors on both sides. The [level-32 predictions](../algorithms/so9_sp4_window_20261221/REGISTRATION.md) hold. The extra even copy at GCCAA supplies 315 of the [965 components outside both product spans](../algorithms/so9_sp4_33_20261221/PRODUCTS.md). The [next tests](../algorithms/so9_sp4_33_20261221/REGISTRATION.md) at `0fb67b2` ask if division restores the reversed leading rank. The [physical partner test](../algorithms/so9_sp4_33_20261221/PHYSICAL.md) uses the stated weak-end assumptions. L-B10 and L-D10 remain partial at 95/100.
+
 ## 2026-12-21 — The full SO(9) and Sp(4) comparison through level 31
 
 The [registered ranks](../algorithms/so9_sp4_window_20261221/REGISTRATION.md) at `02bc20e` are four and three. The [Sp(4) census](../algorithms/sp4_window_20261221/README.md) at `db1d64d` and the [paired calculation](../algorithms/so9_sp4_window_20261221/README.md) at `337d750db8032615063790646a23ddfa4b41130c` give 42,281,388 survivors on each side. Of 1,435 additional symplectic components, [1,365 enter the product span after division](../algorithms/so9_sp4_window_20261221/SATURATION.md). The [physical test](../algorithms/so9_sp4_window_20261221/PHYSICAL.md) covers both weak ends under its current and spectral hypotheses. The eleven-group denominator remains open. The score is 95/100.
