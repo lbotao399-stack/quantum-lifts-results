@@ -14,6 +14,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 |---|---|
 | [All relative states on the regular scalar locus in SU, odd SO and Sp](so_sp_product_map_20261221/LOCALIZATION.md) | 2026-12-21 |
 | [All marked products in the paired spin sector from rank three](so_sp_product_map_20261221/README.md) | 2026-12-21 |
+| [Sp(2) through 31, singlet pairing and SO(5) trace comparison](sp2_window_20261221/README.md) | 2026-12-22 |
 | [SO(7) and Sp(3) through 29, spectra and truncated product rings](so7_sp3_29_20261221/README.md) | 2026-12-21 |
 | [SO(7) through 27](so7_window_20261221/README.md) | 2026-12-21 |
 | [SO(7) and Sp(3) through 27, including both quantum product quotients](so7_sp3_window_20261221/README.md) | 2026-12-21 |

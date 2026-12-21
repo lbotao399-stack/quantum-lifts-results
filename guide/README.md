@@ -23,6 +23,7 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 
 | Group | Start here | What to check |
 |---|---|---|
+| $SO(5)$ and $Sp(2)$ | [All charges through 31](../algorithms/sp2_window_20261221/README.md) | [Level-30 singlet](../algorithms/sp2_window_20261221/RANKS.md#the-first-differential) · [Two regular lattices](../algorithms/sp2_window_20261221/PRODUCTS.md#the-two-regular-lattices) · [Weak-coupling tests](../algorithms/sp2_window_20261221/PHYSICAL.md) |
 | $SO(7)$ and $Sp(3)$ | [All charges through 29](../algorithms/so7_sp3_29_20261221/README.md) | [Common product kernel](../algorithms/so7_sp3_29_20261221/RING.md) · [Weak-coupling tests](../algorithms/so7_sp3_29_20261221/PHYSICAL.md) |
 | $SO(7)$ and $Sp(3)$ | [All charges through 27](../algorithms/so7_sp3_window_20261221/README.md) | [21 components outside products](../algorithms/so7_sp3_window_20261221/SATURATION.md) · [Physical weak ends](../algorithms/so7_sp3_window_20261221/PHYSICAL.md) |
 | $SO(7)$ | [Classical jets through 27](../algorithms/so7_window_20261221/README.md) | [Level totals](../algorithms/so7_window_20261221/data/levels.csv) |

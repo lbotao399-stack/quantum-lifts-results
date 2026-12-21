@@ -21,6 +21,14 @@ $$
 
 Compare the physical charges after [the grading shifts](reference.md#conventions). Length can change under correction. A signed index can miss a pair.
 
+## Rank two
+
+The Lie algebras of $SO(5)$ and $Sp(2)$ are isomorphic. At this rank [one singlet and its six next-level components pair](../algorithms/sp2_window_20261221/RANKS.md), leaving
+$$
+16\,103\,640-2(1+6)=16\,103\,626 .
+$$
+The defining traces give a stronger test. The [9,068,655 Laurent relations](../algorithms/sp2_window_20261221/PRODUCTS.md) agree through 29. Identical labels already fail to identify the regular lattices through 26. A [third class on the Cartan](../algorithms/sp2_window_20261221/MIXED.md) at level 24 is outside the two stable directions. Its quadratic product survives. Equality of state counts does not determine this multiplication at inverse couplings.
+
 ## Rank three
 
 | Question | Evidence |

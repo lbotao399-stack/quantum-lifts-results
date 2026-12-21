@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — Rank two through level 31
+
+The [full census](../algorithms/sp2_window_20261221/README.md) at `79e97a553b8c5cb99ca7bdc4286e52767829c4a0` gives 16,103,626 survivors after seven pairs. The [registered singlet](../algorithms/sp2_window_20261221/SINGLET.md) has first rank one. At level 24 a [new class survives on the Cartan](../algorithms/sp2_window_20261221/MIXED.md) outside all marked products. The two [defining-trace lattices](../algorithms/sp2_window_20261221/PRODUCTS.md) differ even though the Laurent kernels through 29 agree. The physical and mixed-product questions are separate. L-B10, L-D10 and L-F06 remain partial.
+
 ## 2026-12-21 — SO(7) and Sp(3) product rings through level 29
 
 The [complete pair](../algorithms/so7_sp3_29_20261221/README.md) at `280942e0a9b206f7a4571da5f7a9be5685f0cdcd` gives 12,412,940 survivors at each end. The three [registered translates](../algorithms/so7_sp3_29_20261221/REGISTRATION.md) contribute 69 components, on top of 126 from the original family and 126 from a new common class. The [3,015,888 common relations](../algorithms/so7_sp3_29_20261221/RING.md) give a graded Laurent ring isomorphism in this truncation. The regular images have different elementary divisors. The [physical argument](../algorithms/so7_sp3_29_20261221/PHYSICAL.md) is conditional at weak coupling. L-B10, L-D10 and L-F06 remain partial.

@@ -2739,5 +2739,45 @@
     "path": "algorithms/so7_sp3_29_20261221/PHYSICAL.md",
     "finding": "Of 59 allowed shifts on the remaining sources the only nonempty diagonal kernel at a destination is killed by translations. Both residual graphs have 15341 nonempty magnetic spaces.",
     "review": "Conditional on the physical mixing, separated-product and expansion assumptions. No statement at inverse couplings follows from these two weak limits."
+  },
+  "sp2_census_31": {
+    "title": "Full Sp(2) census with both classical quotients through 31",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/79e97a553b8c5cb99ca7bdc4286e52767829c4a0/algorithms/sp2_window_20261221/RANKS.md",
+    "commit": "79e97a553b8c5cb99ca7bdc4286e52767829c4a0",
+    "path": "algorithms/sp2_window_20261221/RANKS.md",
+    "finding": "All 466 diagrams give 25814 nonempty blocks among 101339, with 16103640 classical dimensions. The stable and proper images have dimensions 16080725 and 16088920.",
+    "review": "Independent native weight and root denominator reconstruction. Length induction uses lowering at seven and eight, the singlet first rank and 186 relations with two first gains at ECCBA. The isomorphic SO5 is counted only once."
+  },
+  "sp2_singlet_30": {
+    "title": "A level-30 first differential and all homogeneous corrections through 31",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/79e97a553b8c5cb99ca7bdc4286e52767829c4a0/algorithms/sp2_window_20261221/first.txt",
+    "commit": "79e97a553b8c5cb99ca7bdc4286e52767829c4a0",
+    "path": "algorithms/sp2_window_20261221/first.txt",
+    "finding": "The full four-dimensional singlet maps with rank one after all incoming boundaries. The one plus six pairs leave 16103626 survivors.",
+    "review": "Singlet registration at 9c9c7e6. The all-pairs sector gives only one class. The two dense bases, defining matrix-unit tests and closure checks include triples. A physical interpretation requires the separately stated current assumptions."
+  },
+  "sp2_marked_31": {
+    "title": "Two defining traces at rank two",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/79e97a553b8c5cb99ca7bdc4286e52767829c4a0/algorithms/sp2_window_20261221/PRODUCTS.md",
+    "commit": "79e97a553b8c5cb99ca7bdc4286e52767829c4a0",
+    "path": "algorithms/sp2_window_20261221/PRODUCTS.md",
+    "finding": "The 9068655 Laurent relations agree through 29. Through 31 each side has 20139 simple product gains and 2769 survivors outside the marked algebra. Identical labels fail to give a regular isomorphism.",
+    "review": "Product registration at 0ba0a6e. The full Laurent ring comparison holds through 27. Two possible differences at DDDB remain open. This concerns the formal marked product at isomorphic Lie algebras."
+  },
+  "sp2_paths_30": {
+    "title": "Three rank-two product paths and two controls",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/79e97a553b8c5cb99ca7bdc4286e52767829c4a0/algorithms/sp2_window_20261221/PATHS.md",
+    "commit": "79e97a553b8c5cb99ca7bdc4286e52767829c4a0",
+    "path": "algorithms/sp2_window_20261221/PATHS.md",
+    "finding": "Both registered three-column comparisons give rank two and the identical rational relation with coefficients -3, -15 and 10.",
+    "review": "Registration at 2470084. The Pieri weights and the vanishing of the omitted intermediate spaces give exact upper bounds. Dense images of both paths exclude any further relation."
+  },
+  "sp2_mixed_28": {
+    "title": "A Cartan-visible class outside the marked algebra at 24",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/79e97a553b8c5cb99ca7bdc4286e52767829c4a0/algorithms/sp2_window_20261221/MIXED.md",
+    "commit": "79e97a553b8c5cb99ca7bdc4286e52767829c4a0",
+    "path": "algorithms/sp2_window_20261221/MIXED.md",
+    "finding": "The full three-dimensional source maps injectively by the quadratic modulo the one-dimensional Cartan kernel. Stable restriction has rank two.",
+    "review": "Registration at d51d7fd. Independent dense pivots against every incoming column give determinants 207 and 15 at the two primes. The shifted mixed term remains open."
   }
 }

@@ -57,6 +57,14 @@ python3 -Bu algorithms/su_quantum_20261221/run.py
 python3 -Bu algorithms/su_quantum_20261221/singlet/run.py
 ~~~
 
+## Inspect the two defining traces at rank two
+
+The [rank-two replay](../algorithms/sp2_window_20261221/README.md#replay) covers all charges through 31. For the classical totals, singlet and mixed product alone, run
+
+~~~sh
+(cd algorithms/sp2_window_20261221 && python3 -Bu run.py --audit && python3 -Bu first.py && python3 -Bu mixed.py)
+~~~
+
 ## Compare all SO(7) and Sp(3) charges through 29
 
 [The matrix calculations](../algorithms/so7_sp3_29_20261221/README.md#replay) rebuild both endpoint resolutions. To check the five quotient characters, product orders and possible physical partners using the standard library, run
