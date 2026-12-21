@@ -49,6 +49,15 @@ python3 -Bu algorithms/su_quantum_20261221/run.py
 python3 -Bu algorithms/su_quantum_20261221/singlet/run.py
 ~~~
 
+## Compare all products in the spin sector
+
+The [short classical check](../algorithms/so7_window_20261221/audit.py) uses only the standard library. The [full product check](../algorithms/so_sp_product_map_20261221/README.md#verification) includes both adjacent spaces, first remainders and the reverse Taylor identity.
+
+~~~sh
+python3 -B -S algorithms/so7_window_20261221/audit.py
+(cd algorithms/so_sp_product_map_20261221 && python3 -Bu three.py && python3 -Bu relations.py && python3 -Bu shear.py)
+~~~
+
 ## Check a duality prediction
 
 The [protected comparison](../algorithms/so7_sp3_protected_pairings/README.md) separates the Cartan prediction from the two defining-matrix Wick calculations.

@@ -2539,5 +2539,29 @@
     "path": "algorithms/su_quantum_20261221/singlet/receipt.txt",
     "finding": "In the positive singlet sector the nine classical relations have a rank-one first remainder after the complete parent and contact test.",
     "review": "The left functional kills 2030 incoming columns, 428 correction columns and 60 contact columns. Reversed elimination at 239 and raw coefficient extraction on 4869 labelled input pairs verify the test."
+  },
+  "so7_native": {
+    "title": "All seven-colour Taylor jets through level 27",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5a5590ba93ab036c37ba1375db5c3fb0c22cf072/algorithms/so7_window_20261221/README.md",
+    "commit": "5a5590ba93ab036c37ba1375db5c3fb0c22cf072",
+    "path": "algorithms/so7_window_20261221/README.md",
+    "finding": "The 12706 nonempty blocks have dimension 4444514. The stable image has dimension 4442807. Of 1707 extra components 423 are proper products. There are 64 components after both quotients and Taylor lowering.",
+    "review": "Classical test only. A Weyl character calculation checks the opened edges. A separate expansion verifies all 50482 rows, including the empty blocks."
+  },
+  "so_sp_full_kernel": {
+    "title": "The kernel of every protected product in the paired spin sector",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5a5590ba93ab036c37ba1375db5c3fb0c22cf072/algorithms/so_sp_product_map_20261221/README.md",
+    "commit": "5a5590ba93ab036c37ba1375db5c3fb0c22cf072",
+    "path": "algorithms/so_sp_product_map_20261221/README.md",
+    "finding": "At every rank from three, identical marked expressions give an isomorphism of formal survivors at internal charges (2r-1,2,2) and spins (1,0). There are 16 independent relations at rank three and 17 thereafter.",
+    "review": "The rank-three test uses both adjacent spaces. A reverse Taylor operation excludes second-order remainders. The regular images differ and physical S-duality remains open."
+  },
+  "so_sp_three_ranks": {
+    "title": "Orthogonal and symplectic multiplicities, relations and reverse operations",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5a5590ba93ab036c37ba1375db5c3fb0c22cf072/algorithms/so_sp_product_map_20261221/receipt.txt",
+    "commit": "5a5590ba93ab036c37ba1375db5c3fb0c22cf072",
+    "path": "algorithms/so_sp_product_map_20261221/receipt.txt",
+    "finding": "The classical dimensions 151 and 150 give 150 common formal survivors at rank three. The first remainder has rank one on ten undotted relations.",
+    "review": "The comparison was registered at 945e703. The reverse operation is checked on every Cartan column at ranks three and four."
   }
 }

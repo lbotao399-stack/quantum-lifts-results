@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — All marked products and the rank-three window
+
+The [complete kernel](../algorithms/so_sp_product_map_20261221/README.md) at `5a5590ba93ab036c37ba1375db5c3fb0c22cf072` identifies every marked product in the level $4r+12$ spin sector for ranks from three. There are 16 independent relations at rank three and 17 thereafter. The [orthogonal table](../algorithms/so7_window_20261221/README.md) gives 4,444,514 classical components through 27. The [next tests](../algorithms/so7_sp3_window_20261221/REGISTRATION.md) concern a length-ten proper product at 26 and the complete paired window. The score remains 95/100.
+
 ## 2026-12-21 — Two changes of product membership in three colours
 
 The [formal quantum product calculation](../algorithms/su_quantum_20261221/README.md) at `f6ce53a26304519fd8a98924865b6ea1d76a46b6` gives 13,739 independent classes modulo protected products at $SU(3)$ through 36 and six at $SU(4)$ through 28. At level 36 the negative first differential removes one stable class. At positive sign the [marked product](../algorithms/su_quantum_20261221/singlet/README.md) acquires one primitive after a single division. The [relation bound](../algorithms/su_quantum_20261221/RELATIONS.md) rules out further gains. The formal protected inputs are specified separately from the physical ring. The score remains 95/100.
