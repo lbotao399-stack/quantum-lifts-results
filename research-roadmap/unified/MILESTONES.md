@@ -1529,7 +1529,7 @@ Maximum: **13 points**.
 
 **Scored prerequisites:** F-D01, F-D02, L-D10.
 
-**Assessment:** The protected operator dictionary, complete single-scalar survivor dimensions through degree eight, and three prospectively fixed off-diagonal physical pairings are checked in both SO7 and Sp3. The scored prerequisite L-D10 remains partial.
+**Assessment:** The protected operator dictionary, complete single-scalar survivor dimensions through degree eight, and three prospectively fixed off-diagonal physical pairings are checked in both SO7 and Sp3. At all ranks from three, the two-axis moments agree. The three-scalar product has unequal weak-cusp squared norms, testing the required coupling dependence of a duality dictionary. The scored prerequisite L-D10 remains partial.
 
 **Next calculation:** Complete the perturbative census required by L-D10 before crediting this gate.
 
@@ -1551,7 +1551,7 @@ Maximum: **13 points**.
 
 [Immutable original test](https://github.com/lbotao399-stack/quantum-lifts-results/blob/cde4e5b59cc3a3af8224fe38805447a410c0d26a/research-roadmap/milestones.json).
 
-**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [so7_sp3_protected_scalar_pairings](https://github.com/lbotao399-stack/quantum-lifts-results/blob/05714d63cbfa1506d5ce9aa6369ad09253e93f6a/algorithms/so7_sp3_protected_pairings/README.md).
+**Pinned evidence:** [conventions](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md); [discussion](https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/RESEARCH_DISCUSSION.md); [so7_sp3_protected_scalar_pairings](https://github.com/lbotao399-stack/quantum-lifts-results/blob/05714d63cbfa1506d5ce9aa6369ad09253e93f6a/algorithms/so7_sp3_protected_pairings/README.md); [cartan_two_columns](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5885236ea0be59ab5a2ae7c3fc76c3437258eaee/algorithms/so_sp_cartan_20261221/TWO.md); [cartan_three_scalar](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5885236ea0be59ab5a2ae7c3fc76c3437258eaee/algorithms/so_sp_cartan_20261221/README.md); [cartan_three_check](https://github.com/lbotao399-stack/quantum-lifts-results/blob/5885236ea0be59ab5a2ae7c3fc76c3437258eaee/algorithms/so_sp_cartan_20261221/receipt.txt).
 
 ### L-F07
 

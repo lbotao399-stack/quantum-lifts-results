@@ -2443,5 +2443,29 @@
     "path": "algorithms/su3_window_20261221/level36/PARTNERS.md",
     "finding": "After the singlet quotient the 52141 adjacent magnetic and 5681 compact highest rectangles give vanishing charge-one matrices under the stated assumptions.",
     "review": "The argument uses the weak-coupling current, perturbative transfer and the insertion Ward identity. Both incident multiplicities are corrected. The prerequisite L-D10 is separate."
+  },
+  "cartan_two_columns": {
+    "title": "Two Cartan axes of the two weak cusps in every degree",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5885236ea0be59ab5a2ae7c3fc76c3437258eaee/algorithms/so_sp_cartan_20261221/TWO.md",
+    "commit": "5885236ea0be59ab5a2ae7c3fc76c3437258eaee",
+    "path": "algorithms/so_sp_cartan_20261221/TWO.md",
+    "finding": "For SO(2n+1) and Sp(n) at n at least three, joint moments with two specified Cartan axes on one side agree for arbitrary directions on the other side.",
+    "review": "The angular substitution is exact. The registered powers (4,4), (6,4) and (6,6) agree with separate real and complex frame contractions."
+  },
+  "cartan_three_scalar": {
+    "title": "All-rank squared norm of the scalar determinant in B, C and A",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5885236ea0be59ab5a2ae7c3fc76c3437258eaee/algorithms/so_sp_cartan_20261221/README.md",
+    "commit": "5885236ea0be59ab5a2ae7c3fc76c3437258eaee",
+    "path": "algorithms/so_sp_cartan_20261221/README.md",
+    "finding": "The free radial cohomology norm of the chiral Gram determinant divided by the corresponding quadratic norms differs strictly for every SO and Sp dual pair of rank at least three. The SO7 to Sp3 squared-norm ratio is 413/400. SU4 gives 84/65 in quadratic units.",
+    "review": "The three-direction discrepancy was exploratory. Under the weak-cusp assumptions it obstructs a constant product norm together with S-duality. The comparison alone cannot exclude a coupling-dependent isometry at dual couplings."
+  },
+  "cartan_three_check": {
+    "title": "Independent Wick contractions and Haar projectors",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5885236ea0be59ab5a2ae7c3fc76c3437258eaee/algorithms/so_sp_cartan_20261221/receipt.txt",
+    "commit": "5885236ea0be59ab5a2ae7c3fc76c3437258eaee",
+    "path": "algorithms/so_sp_cartan_20261221/receipt.txt",
+    "finding": "Five trace polynomials and all boundaries give the harmonic projection. The second calculation uses permutations and pair tensors including the singular small-rank systems. The all-rank expressions agree symbolically.",
+    "review": "Registration at dc0f4c59abf466989c3e6a0cb770ae28b348d8ec. All 90 labellings tested per B and C family. The independent SU(N) calculation includes both determinant permutation factors."
   }
 }

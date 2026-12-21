@@ -12,7 +12,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
-| [Two-flavour Cartan pairing tests](so_sp_cartan_20261221/REGISTRATION.md) | 2026-12-21 |
+| [Two and three Cartan directions at all ranks from three](so_sp_cartan_20261221/README.md) | 2026-12-21 |
 | [Quantum product](quantum_product_20261205/README.md) | 2026-12-05 |
 | [Sp(4) incoming completion](sp4_incoming_completion_20261205/README.md) | 2026-12-05 |
 | [Sp(4) incoming frame](sp4_incoming_frame_20261205/README.md) | 2026-12-05 |

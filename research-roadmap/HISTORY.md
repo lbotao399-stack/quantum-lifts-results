@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — Two and three Cartan directions
+
+The [two-axis integral](../algorithms/so_sp_cartan_20261221/TWO.md) at `5885236ea0be59ab5a2ae7c3fc76c3437258eaee` gives an all-degree agreement of specified mixed moments at ranks three and higher. The [three-direction test](../algorithms/so_sp_cartan_20261221/THREE.md) finds the first moment difference at degree six. The [trace projection](../algorithms/so_sp_cartan_20261221/RADIAL.md) reproduces the normalised squared norm independently for the orthogonal, symplectic and special unitary families. The two weak limits require [coupling dependence if S-duality holds](../algorithms/so_sp_cartan_20261221/PHYSICAL.md). The scalar class survives in both groups. L-F06 still awaits L-D10. No further points.
+
 ## 2026-12-21 — SU(3) through 36
 
 The [full calculation](../algorithms/su3_window_20261221/level36/README.md) at `62bf2599d2e5fdc4bf231d17162fe56d4ee17127` adds 89,635,544 classical dimensions, with 6,549 outside the stable image. The only pair lifts at first order. The sixteen nonempty second-order targets give zero. The [two-prime checks](../algorithms/su3_window_20261221/level36/receipt.txt) include every sign at all 118 new diagrams.

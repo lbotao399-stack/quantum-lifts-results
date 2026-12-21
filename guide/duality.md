@@ -27,7 +27,11 @@ Compare the physical charges after [the grading shifts](reference.md#conventions
 
 Use the [earlier rank-four tables](../data/sdual_SO9_Sp4.txt) only within their stated levels. For the $Sp(4)$ parent above, the [incoming calculation](../algorithms/sp4_incoming_completion_20261205/README.md) gives $9389-3751-5638=0$. The [survival proof](../algorithms/sp4_quantum_checkpoint_20261204/SURVIVAL_PROOF.md) keeps the full-kernel and Cartan-image hypotheses. Product membership is a separate question.
 
-The [registered mixed-flavour test](../algorithms/so_sp_cartan_20261221/REGISTRATION.md) compares operators with two independent scalar polarisations at ranks three through five.
+## A metric that distinguishes the two weak limits
+
+The [registered two-flavour tests](../algorithms/so_sp_cartan_20261221/REGISTRATION.md) agree at ranks three through five. An [angular identity](../algorithms/so_sp_cartan_20261221/TWO.md) proves the corresponding two-axis result in all degrees. At degree six the [three-direction tensor](../algorithms/so_sp_cartan_20261221/THREE.md) detects a difference.
+
+For the [three-scalar Gram determinant](../algorithms/so_sp_cartan_20261221/README.md), the normalised squared norms are $99/56$ and $4950/2891$ at $SO(7)$ and $Sp(3)$. Their ratio is $413/400$. The class survives in both groups. [Physical duality would require coupling dependence](../algorithms/so_sp_cartan_20261221/PHYSICAL.md#consequence-for-s-duality) because it exchanges weak and strong coupling.
 
 ## What would resolve a discrepancy?
 

@@ -12,6 +12,7 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 | $SU(3)$ | [Physical non-scalar primary block at 30](../algorithms/su3_primary_20261220/README.md) | [Charge-one insertion](../algorithms/instanton_current_20261220/README.md), [higher instantons](../nonperturbative-lift/contributions/dot-r007-all-order/ALL_ORDER_PROOF.md) |
 | $SU(4)$ | [Every charge through 28](../algorithms/su_windows_20261220/README.md) | [Six directions beyond stable traces](../algorithms/su_windows_20261220/FOUR.md), [physical partners](../algorithms/su3_window_20261221/PHYSICAL.md) |
 | $SU(4)$ | [Protected products](../algorithms/schur_products_20261212/README.md) | [Independent radial forms](../algorithms/physical_products_20261212/README.md) |
+| $SU(N)$ for $N\ge4$ | [Three-scalar Gram determinant](../algorithms/so_sp_cartan_20261221/RADIAL.md) | [Independent unitary integral](../algorithms/so_sp_cartan_20261221/THREE.md) |
 | Other $SU(N)$ | [Earlier levels](reference.md#theories) | [Full census required for $SU(5)$](../research-roadmap/SCOPE.md#core-full-jet-census) |
 
 ## Orthogonal and symplectic
