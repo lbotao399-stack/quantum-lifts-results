@@ -5,6 +5,7 @@ For a new calculation, use the data beside its proof. The first two links below 
 | Calculation | Data | Proof |
 |---|---|---|
 | $SU(3)$ through 36 | [Classical dimensions and products](../algorithms/su3_window_20261221/level36/data/su3-36.csv.gz) · [Perturbative fates](../algorithms/su3_window_20261221/level36/data/fates.csv.gz) | [Ranks](../algorithms/su3_window_20261221/level36/RANKS.md) |
+| $SU(3)$ through 36, quantum products | [2,495 rows outside protected products](../algorithms/su_quantum_20261221/su3-quotient.csv.gz) | [Division by the loop parameter](../algorithms/su_quantum_20261221/SATURATION.md) · [Singlet witnesses](../algorithms/su_quantum_20261221/singlet/README.md#finite-witnesses) |
 | $SU(3)$ through 36, physical charge one | [Surviving spaces](../algorithms/su3_window_20261221/level36/data/physical-su3.csv.gz) | [Transfer and assumptions](../algorithms/su3_window_20261221/level36/PARTNERS.md) |
 | $SO(9)$ through 33 and degree at most 16 through 36 | [Native rows](../algorithms/so9_window_20261221/data/so9.csv.gz) · [Levels](../algorithms/so9_window_20261221/data/levels.csv) | [Ranks](../algorithms/so9_window_20261221/RANKS.md) |
 | $SO(11)$ through 36 | [Native tables](../algorithms/so11_window_20261220/data/) | [Finite-colour identities](../algorithms/so11_window_20261220/RESOLUTION.md) |

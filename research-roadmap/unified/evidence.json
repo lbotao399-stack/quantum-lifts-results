@@ -2515,5 +2515,29 @@
     "path": "algorithms/sp_product_family_20261221/receipt.txt",
     "finding": "At rank five forward and transposed contractions give 18247680 on the marked column. The contact terms give 1929416380 and −1929416380.",
     "review": "The two methods use common native pairing and sign conventions. All eleven closed identities, the adjacent systems and the short-row counts are checked."
+  },
+  "su_quantum_quotient": {
+    "title": "Protected products in three and four colours after Laurent division",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f6ce53a26304519fd8a98924865b6ea1d76a46b6/algorithms/su_quantum_20261221/README.md",
+    "commit": "f6ce53a26304519fd8a98924865b6ea1d76a46b6",
+    "path": "algorithms/su_quantum_20261221/README.md",
+    "finding": "Through level 36 at SU(3) the formal product quotient has dimension 13739. One negative stable line is hit and a different positive primitive is absorbed after exactly one division. At SU(4) through 28 all six extra components stay outside the saturated image.",
+    "review": "The ordered action, marked product and protected universal trace inputs are specified. No identification with a physical finite-coupling ring is inferred."
+  },
+  "su_quantum_relation": {
+    "title": "All candidate product relations at SU(3) and the two lower windows",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f6ce53a26304519fd8a98924865b6ea1d76a46b6/algorithms/su_quantum_20261221/receipt.txt",
+    "commit": "f6ce53a26304519fd8a98924865b6ea1d76a46b6",
+    "path": "algorithms/su_quantum_20261221/receipt.txt",
+    "finding": "On the 750 necessary spaces the fourteen input tests leave one possible gain at CCCBBB of length ten. Two independent lower calculations give ranks 2 and 19 modulo translations.",
+    "review": "The two fields agree. The separate character expansion verifies the 2495 nonzero quotient rows."
+  },
+  "su_quantum_mark": {
+    "title": "A marked product with leading component outside all classical proper products",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f6ce53a26304519fd8a98924865b6ea1d76a46b6/algorithms/su_quantum_20261221/singlet/receipt.txt",
+    "commit": "f6ce53a26304519fd8a98924865b6ea1d76a46b6",
+    "path": "algorithms/su_quantum_20261221/singlet/receipt.txt",
+    "finding": "In the positive singlet sector the nine classical relations have a rank-one first remainder after the complete parent and contact test.",
+    "review": "The left functional kills 2030 incoming columns, 428 correction columns and 60 contact columns. Reversed elimination at 239 and raw coefficient extraction on 4869 labelled input pairs verify the test."
   }
 }

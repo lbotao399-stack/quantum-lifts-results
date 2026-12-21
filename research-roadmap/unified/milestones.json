@@ -1810,9 +1810,12 @@
         "mixed_orthogonal",
         "su4_schur_products_20261212",
         "physical_products_independent_review_20261212",
-        "score_integration_review_20261212"
+        "score_integration_review_20261212",
+        "su_quantum_quotient",
+        "su_quantum_mark",
+        "su_quantum_relation"
       ],
-      "next_action": "Extend to a sector allowing marked corrections. The present table concerns only the specified protected subring.",
+      "next_action": "Test the physical normalization and coupling dependence of the marked singlet product.",
       "id": "L-F05",
       "track": "D",
       "points": 1,
@@ -1839,7 +1842,7 @@
           "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f7e6519e1ec44210b48e5326112531ac422198a/algorithms/physical_products_20261212/README.md"
         }
       ],
-      "assessment": "In the registered SU(4) window of 28 charges, 116 finite cochains modulo 86 boundaries give 30 survivors. All 151 ordered products and 454 triples are matched in the transported Schur frame. Three distinct pair predictions and the triple survive, with squared norms 720, 1260, 9450 and 75600. The ancillary norm-loss prediction failed and is retained. No positive lift is inferred."
+      "assessment": "In the registered SU(4) window of 28 charges, 116 finite cochains modulo 86 boundaries give 30 survivors. All 151 ordered products and 454 triples are matched in the transported Schur frame. Three distinct pair predictions and the triple survive, with squared norms 720, 1260, 9450 and 75600. The ancillary norm-loss prediction failed and is retained. No positive lift is inferred. In the full formal windows a marked product after one division absorbs one SU(3) primitive at level 36. The generic product quotients have dimensions 13739 through SU(3) level 36 and six through SU(4) level 28."
     },
     {
       "title": "S-duality makes successful new operator-level predictions",

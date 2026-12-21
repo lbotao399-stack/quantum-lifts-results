@@ -22,6 +22,7 @@ The differentials $d_1,d_2$ act on successive cohomology pages. On the [free rad
 | Question | Calculation |
 |---|---|
 | Which $SU(N)$ operators lift? | [$SU(3)$ through level 36](algorithms/su3_window_20261221/level36/README.md) gives one first-order pair and 248,278,031 formal survivors. See also [$SU(4)$ through 28](algorithms/su_windows_20261220/README.md). |
+| Which survivors lie outside protected products? | [The quantum quotient](algorithms/su_quantum_20261221/README.md) has 13,739 dimensions for $SU(3)$ through 36 and six for $SU(4)$ through 28. [One primitive enters the product span](algorithms/su_quantum_20261221/singlet/README.md) after division by the loop parameter. |
 | Does S-duality identify the SO and Sp spectra? | [One sector at every rank from four](algorithms/sp_product_family_20261221/README.md) has equal formal multiplicities. The [marked product](algorithms/sp4_product_20261221/PRODUCT.md) vanishes to first order only on the symplectic side. [Metric tests and scope](guide/duality.md). |
 | What happens above second order? | [Orthogonal powers](algorithms/power_rule_20261220/README.md) and the [fourth differential at $SO(17)$](algorithms/so_d4_20261220/README.md). |
 | Can instantons remove a perturbative survivor? | [Physical insertion](algorithms/instanton_current_20261220/README.md) · [Finite charge-one window](algorithms/su3_window_20261221/level36/PARTNERS.md#physical-charge-one) · [Nonperturbative problems](nonperturbative-lift/README.md). |

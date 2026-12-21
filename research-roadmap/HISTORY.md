@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — Two changes of product membership in three colours
+
+The [formal quantum product calculation](../algorithms/su_quantum_20261221/README.md) at `f6ce53a26304519fd8a98924865b6ea1d76a46b6` gives 13,739 independent classes modulo protected products at $SU(3)$ through 36 and six at $SU(4)$ through 28. At level 36 the negative first differential removes one stable class. At positive sign the [marked product](../algorithms/su_quantum_20261221/singlet/README.md) acquires one primitive after a single division. The [relation bound](../algorithms/su_quantum_20261221/RELATIONS.md) rules out further gains. The formal protected inputs are specified separately from the physical ring. The score remains 95/100.
+
 ## 2026-12-21 — One matched sector at every rank from four
 
 The [SO(9) table](../algorithms/so9_window_20261221/README.md) at `a2da66e70bdb78bb5e2d1f4c5cebf35a0d8280ed` includes all levels through 33 and all Taylor degrees through 16 up to level 36. The first odd class is at level 34. The [rank-four product](../algorithms/sp4_product_20261221/README.md) at `6de9253d2b1799545410ed94220ee1e4e88abb5f` has coefficient $-960$ after one division at $Sp(4)$. At level 28 both groups give 11,046 surviving components in this block. The [rank derivative with both contact terms](../algorithms/sp_product_family_20261221/CONTACTS.md) at `c5689efe9db39214757590cbef330f363c481699` gives an [all-rank comparison](../algorithms/sp_product_family_20261221/README.md). The formal product quotients at the weak ends differ. The [physical result](../algorithms/sp_product_family_20261221/PHYSICAL.md) is conditional near those ends. L-B10, L-D10 and L-F06 remain partial.
@@ -138,19 +142,19 @@ The [SU3 routing calculation](../algorithms/performance_completion_20261212/SECO
 
 ## 2026-12-12 — Three new primitive discoveries under one frozen solver, 76/100
 
-The [three prospective discovery trials](algorithms/transfer_20261212/README.md) earn F-B07 (+1). A single frozen solver and three unseen tasks gave two inequivalent orthogonal channels at SO(50) and SO(82) with joint determinant $-1/28$, and one Sp(5) parent at $j=32$ with pairing $-792$. The Sp(5) highest multiplicity is exactly $69-19-49=1$. All three survive the complete formal perturbative order tests under the stated page hypotheses. The overall elapsed time was 79888582649 ns. This completes the five-point advance from 71 with unchanged tests and weights.
+The [three prospective discovery trials](../algorithms/transfer_20261212/README.md) earn F-B07 (+1). A single frozen solver and three unseen tasks gave two inequivalent orthogonal channels at SO(50) and SO(82) with joint determinant $-1/28$, and one Sp(5) parent at $j=32$ with pairing $-792$. The Sp(5) highest multiplicity is exactly $69-19-49=1$. All three survive the complete formal perturbative order tests under the stated page hypotheses. The overall elapsed time was 79888582649 ns. This completes the five-point advance from 71 with unchanged tests and weights.
 
 46/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
 
 ## 2026-12-12 — Measured three-task CPU and memory reductions, 75/100
 
-The [complete performance panel](algorithms/full_panel_evidence_20261212/README.md) earns F-B04 and F-B05 (+2). The fastest reference median CPU times in nanoseconds for Sp(3), SU(3) and SO(11) are 409140316000, 230469109000 and 901701123000. The improved medians are 720403000, 2088758000 and 3659752000. The corresponding ratios are at least 567, 110 and 246. The conservative peak memory ratios are at least 73, 44 and 11. The SO(11) source calculation still gives $-17280+25920=8640$. The proof file omission and the earlier candidate that missed the stricter memory test are both recorded.
+The [complete performance panel](../algorithms/full_panel_evidence_20261212/README.md) earns F-B04 and F-B05 (+2). The fastest reference median CPU times in nanoseconds for Sp(3), SU(3) and SO(11) are 409140316000, 230469109000 and 901701123000. The improved medians are 720403000, 2088758000 and 3659752000. The corresponding ratios are at least 567, 110 and 246. The conservative peak memory ratios are at least 73, 44 and 11. The SO(11) source calculation still gives $-17280+25920=8640$. The proof file omission and the earlier candidate that missed the stricter memory test are both recorded.
 
 45/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
 
 ## 2026-12-12 — F₄ seventh power survives the second differential, 73/100
 
-The [complete F₄ Ward extension](algorithms/f4_seventh_extension_20261212/README.md) proves that the incoming $d_2$ on $S^7$ at $j=42$ is zero. The full and restricted differentiated-scalar kernels have the same three-dimensional image on scalar brackets. The proof covers all 584301 singlet cycles before quotient and every one of the 20936 homogeneous correction directions. Orders three and four remain open. This earns L-D04 (+1). The [additional SU(3) audit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/334ec40ba806b9240245a2ce33330d4a8d799d0d) also verified all 300921 affine residuals, with no extra points.
+The [complete F₄ Ward extension](../algorithms/f4_seventh_extension_20261212/README.md) proves that the incoming $d_2$ on $S^7$ at $j=42$ is zero. The full and restricted differentiated-scalar kernels have the same three-dimensional image on scalar brackets. The proof covers all 584301 singlet cycles before quotient and every one of the 20936 homogeneous correction directions. Orders three and four remain open. This earns L-D04 (+1). The [additional SU(3) audit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/334ec40ba806b9240245a2ce33330d4a8d799d0d) also verified all 300921 affine residuals, with no extra points.
 
 43/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
 

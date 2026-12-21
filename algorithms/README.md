@@ -38,6 +38,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [SU(3) and SU(4) quantum product quotients](su_quantum_20261221/README.md) | 2026-12-21 |
 | [SU(3) first-order pair at 36](su3_d1_20261221/README.md) | 2026-12-21 |
 | [SU(3) through level 36](su3_window_20261221/level36/README.md) | 2026-12-21 |
 | [SU(3) primary](su3_primary_20261220/README.md) | 2026-12-20 |

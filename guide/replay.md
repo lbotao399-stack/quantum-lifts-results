@@ -39,6 +39,16 @@ PY
 
 To regenerate the table, use the [singlet calculation and full census](../algorithms/su3_window_20261221/level36/README.md#reproduce). The [rank argument](../algorithms/su3_window_20261221/level36/RANKS.md) explains how the finite-field minors and rational bounds determine the dimensions.
 
+## Check the quantum product quotient
+
+The [first command](../algorithms/su_quantum_20261221/review.py) checks every nonzero $SU(3)$ quotient row using the standard library. The next two rebuild [the bounds](../algorithms/su_quantum_20261221/RELATIONS.md) and [the positive-sign product](../algorithms/su_quantum_20261221/singlet/README.md).
+
+~~~sh
+python3 -B -S algorithms/su_quantum_20261221/review.py
+python3 -Bu algorithms/su_quantum_20261221/run.py
+python3 -Bu algorithms/su_quantum_20261221/singlet/run.py
+~~~
+
 ## Check a duality prediction
 
 The [protected comparison](../algorithms/so7_sp3_protected_pairings/README.md) separates the Cartan prediction from the two defining-matrix Wick calculations.

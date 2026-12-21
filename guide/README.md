@@ -9,6 +9,7 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 | Group | Start here | What to check |
 |---|---|---|
 | $SU(3)$ | [Every charge through 36](../algorithms/su3_window_20261221/level36/README.md) | [One first differential](../algorithms/su3_d1_20261221/README.md), [all subsequent channels](../algorithms/su3_window_20261221/level36/PARTNERS.md) |
+| $SU(3)$ and $SU(4)$ | [Quantum product quotients](../algorithms/su_quantum_20261221/README.md) | [First classes](../algorithms/su_quantum_20261221/FIRST.md), [level-36 product](../algorithms/su_quantum_20261221/singlet/README.md), [all 14 relation tests](../algorithms/su_quantum_20261221/RELATIONS.md) |
 | $SU(3)$ | [Physical non-scalar primary block at 30](../algorithms/su3_primary_20261220/README.md) | [Charge-one insertion](../algorithms/instanton_current_20261220/README.md), [higher instantons](../nonperturbative-lift/contributions/dot-r007-all-order/ALL_ORDER_PROOF.md) |
 | $SU(4)$ | [Every charge through 28](../algorithms/su_windows_20261220/README.md) | [Six directions beyond stable traces](../algorithms/su_windows_20261220/FOUR.md), [physical partners](../algorithms/su3_window_20261221/PHYSICAL.md) |
 | $SU(4)$ | [Protected products](../algorithms/schur_products_20261212/README.md) | [Independent radial forms](../algorithms/physical_products_20261212/README.md) |
