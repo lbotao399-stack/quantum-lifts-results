@@ -23,11 +23,11 @@ Compare the physical charges after [the grading shifts](reference.md#conventions
 
 ## Rank two
 
-The Lie algebras of $SO(5)$ and $Sp(2)$ are isomorphic. At this rank [one singlet and its six next-level components pair](../algorithms/sp2_window_20261221/RANKS.md), leaving
+The Lie algebras of $SO(5)$ and $Sp(2)$ are isomorphic. The [first differential and its translations](../algorithms/sp2_window_20261221/level32/RANKS.md#the-translated-first-image) pair 1, 6 and 18 components at levels 30, 31 and 32, leaving
 $$
-16\,103\,640-2(1+6)=16\,103\,626 .
+25\,476\,393-2(1+6+18)=25\,476\,343 .
 $$
-The defining traces give a stronger test. The [28,465,525 Laurent relations](../algorithms/sp2_window_20261221/boundary/README.md) agree through 31. At level 30 the [two presentations of the first image](../algorithms/sp2_window_20261221/boundary/SECOND.md) require $Q_2$ for closure on the selected cochain. Their divided remainders vanish in both target directions. Identical labels already fail to identify the regular lattices through 26. A [third class on the Cartan](../algorithms/sp2_window_20261221/MIXED.md) at level 24 is outside the two stable directions. Its quadratic product survives. Equality of state counts does not determine this multiplication at inverse couplings.
+The defining traces give a stronger test. The [49,962,625 Laurent relations](../algorithms/sp2_window_20261221/level32/PRODUCTS.md) agree through 32. At level 30 the [two presentations of the first image](../algorithms/sp2_window_20261221/boundary/SECOND.md) require $Q_2$ for closure on the selected cochain. Their divided remainders vanish in both target directions. Identical labels already fail to identify the regular lattices through 26. A [third class on the Cartan](../algorithms/sp2_window_20261221/MIXED.md) at level 24 is outside the two stable directions. Its quadratic product survives. At level 32 [all 38 directions](../algorithms/sp2_window_20261221/level32/CARTAN.md) at $ECBBB_{10}$ restrict independently, with 36 stable directions and 37 products. Through 32, [120 of the 4,260 components](../algorithms/sp2_window_20261221/level32/PRODUCTS.md#products-with-a-class-outside-the-marked-subalgebra) outside the marked algebra are mixed products. The [weak-end argument](../algorithms/sp2_window_20261221/level32/PHYSICAL.md) leaves the multiplication at inverse couplings open.
 
 ## Rank three
 

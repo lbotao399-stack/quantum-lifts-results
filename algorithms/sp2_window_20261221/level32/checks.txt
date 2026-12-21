@@ -1,0 +1,75 @@
+4bf5d39fa0bb3be47f66f870bee64726700ffa952bfb347210296ed57c591fd1 level32/checks.py
+c9920919ed53255227c664c2e9029dd8a7c8e9261b2a0f1c86ff22155a552493 level32/level.patch
+8b0c8455cf87aa9abbea2d66450fba93d1610152adb98b8b67c53e26c31ddc09 pages.py
+c81aabb9afff43c7f57cc3f0b3799270651af8fb1fa8c55a32c4c9c000506548 physical.py
+af75b514280f67237559e2b83b6dceca94bb24ab5e17caa009f96d7667410362 plane_check.py
+c2773a8174d3ecd786977744bd38fc498e76918ca73efd7f53b6590604eb3042 relations.py
+pages.py 7ca0d60d2cbac4ba130696017794c60c584bad6f05d76c725093c4d9beafc8a7
+physical.py d0e7a23d7c57b1a3061932d25d6ac830094d83563d7119248fd15f6649d1d01e
+plane_check.py 27ac43ed0ea09bb9e07c289a1117ebdeeda56b7f4cff54ecec7eeb2545dd3b0c
+relations.py d04efd36fa5ce8fcec7508d366d99169b0a548809022933fb8cfc50e2158768c
+allowed state destinations CBBB 7 []
+allowed state destinations CBBBB 8 []
+allowed state destinations CCCAA 8 []
+allowed state destinations EEE 10 [(1, 'DDDB', 10, 5), (2, 'CCCBB', 9, 2), (3, 'BBBBBB', 8, 1)]
+allowed state destinations FEE 10 [(1, 'EDDB', 10, 43), (2, 'DCCBB', 9, 7), (3, 'CBBBBB', 8, 6)]
+allowed state destinations ECBBB 10 []
+ECBBB incoming strip 1 ['DCBBB', 'EBBBB', 'ECBBA'] extra []
+ECBBB incoming strip 2 ['CCBBB', 'DBBBB', 'DCBBA', 'EBBBA', 'ECBB'] extra ['CCBBB', 'DBBBB']
+potential shifts 99 on 75 inputs
+orders.csv 3147 f1bb5accdde7cbe1f44ed582703c07afd0fe33c87d6554f0b283c39dc69329d3
+pairs 25
+physical.csv.gz 1315936 8f017c177490de6b30b7db8b6e9a60cfe563f3261b3592a75fcb8257d7d78199
+levels.csv 1740 0d89c3b5756ce090f0311b48c1483a668898edc9b81505f1935ef5a0bf5c90c9
+through 26 {'classical': 1527935, 'stable': 1526546, 'survivors': 1527935, 'inputs': 3073011, 'diagonal': 1525235, 'reduced': 1526546, 'Laurent_image': 1527857, 'Laurent_kernel': 1545154, 'simple': 1311, 'outside': 78}
+through 29 {'classical': 6360827, 'stable': 6353666, 'survivors': 6360827, 'inputs': 15428507, 'diagonal': 6347432, 'reduced': 6353666, 'Laurent_image': 6359852, 'Laurent_kernel': 9068655, 'simple': 6186, 'outside': 975}
+through 30 {'classical': 10140588, 'stable': 10127747, 'survivors': 10140586, 'inputs': 26258690, 'diagonal': 10116426, 'reduced': 10127746, 'Laurent_image': 10138873, 'Laurent_kernel': 16119817, 'simple': 11127, 'outside': 1713, 'd1_out': 1, 'd1_in': 1}
+through 31 {'classical': 16103640, 'stable': 16080725, 'survivors': 16103626, 'inputs': 44566382, 'diagonal': 16060032, 'reduced': 16080718, 'Laurent_image': 16100857, 'Laurent_kernel': 28465525, 'simple': 20139, 'outside': 2769, 'd1_out': 7, 'd1_in': 7}
+through 32 {'classical': 25476393, 'stable': 25436435, 'survivors': 25476343, 'inputs': 75434708, 'diagonal': 25399518, 'reduced': 25436410, 'Laurent_image': 25472083, 'Laurent_kernel': 49962625, 'simple': 35673, 'outside': 4260, 'd1_out': 25, 'd1_in': 25}
+multiplicity outside [('CCCAA', 8, 1), ('CBBBB', 8, 1), ('DCCAA', 8, 1), ('DBBBB', 8, 1), ('CCCBA', 8, 1), ('CCCAAA', 8, 1), ('CCBBB', 8, 1), ('CBBBBA', 8, 1), ('DDCAA', 8, 1), ('DCCBA', 8, 1), ('DCCAAA', 8, 1), ('DCBBB', 8, 1), ('DBBBBA', 8, 1), ('CCCBB', 8, 2), ('CCCBAA', 8, 1), ('CCCAAAA', 8, 1), ('CCBBBA', 8, 1), ('CBBBBAA', 8, 1), ('ECCBA', 10, 1), ('ECBBB', 10, 2), ('DDDAA', 8, 1), ('DDCBA', 8, 1), ('DDCAAA', 8, 1), ('DCCBB', 8, 2), ('DCCBB', 10, 1), ('DCCBAA', 8, 1), ('DCCBAA', 10, 1), ('DCCAAAA', 8, 1), ('EDDAA', 10, 1)]
+bd169f805d770506816f31721ea5217fd30a7700e19a17941f81b12ebeef2909 so7_sp3_29_20261221/physical.py
+bottom CBBB 7 [('CBBB', 8, 0), ('DCC', 9, 0)]
+bottom CBBBB 8 [('CBBBB', 9, 0), ('DCCB', 10, 0), ('EDD', 11, 0)]
+bottom CCCAA 8 [('BBBBAA', 8, 0), ('CCCAA', 9, 0)]
+bottom ECBBB 10 [('ECBBB', 11, 0), ('FDCB', 12, 3), ('GED', 13, 0)]
+bottom EEE 10 [('BBBBBB', 8, 1), ('CCCBB', 9, 2), ('DDDB', 10, 5), ('EEE', 11, 0)]
+bottom FEE 10 [('CBBBBB', 8, 6), ('DCCBB', 9, 7), ('EDDB', 10, 43), ('FEE', 11, 0)]
+sources 100 shifts 266 nonempty 117
+partners.csv 7428 c6b795983ce97f70aba19b7c1b4793e457ab841e71fc5d59065cd85a486ab1e9
+classical
+magnetic 23284 14414 266670153137
+compact 2716 1678 192234560
+d1_out
+magnetic 22 3 6
+compact 5 0 0
+d1_in
+magnetic 22 3 6
+compact 5 0 0
+survivors
+magnetic 23284 14414 266666509980
+compact 2716 1678 192221933
+reduced
+magnetic 23284 14414 265074311483
+compact 2716 1678 189363259
+simple
+magnetic 1924 1097 2245965
+compact 269 150 14900
+outside
+magnetic 715 336 43534
+compact 112 52 787
+magnetic spaces 23284 adjacent 14414 survivor spaces 23284 residual adjacent 14414
+physical-magnetic.csv.gz 1229953 80d830d5181d68c3203381595cc991cfbd2dbaebdc0a5fdd17417969a18f3d8b
+compact spaces 2716 adjacent 1678 survivor spaces 2716 residual adjacent 1678
+physical-compact.csv.gz 129438 e4428641d77a48906809d2cc1fe0d3d933f3fd3b68a1f7f9dc33e0720ea664b7
+nonzero ranks [((30, 10, 10, 10, 0, 5), 1), ((31, 11, 11, 9, 1, 5), 1), ((32, 12, 10, 10, 0, 6), 1), ((32, 12, 10, 10, 2, 5), 1), ((32, 12, 12, 8, 0, 5), 1)]
+[30, 10, 10, 10, 0, 4, 181, 254, 21, 1, 0, 181, 21, 180, 253, 21, 164, 12, 4]
+[30, 10, 10, 10, 0, 5, 254, 127, 181, 0, 1, 253, 180, 253, 127, 180, 245, 4, 4]
+[31, 11, 11, 9, 1, 4, 617, 1250, 132, 1, 0, 617, 132, 616, 1249, 132, 575, 34, 7]
+[31, 11, 11, 9, 1, 5, 1250, 718, 617, 0, 1, 1249, 616, 1249, 718, 616, 1218, 21, 10]
+[32, 12, 10, 10, 0, 5, 995, 797, 474, 1, 0, 995, 474, 994, 796, 474, 952, 35, 7]
+[32, 12, 10, 10, 0, 6, 797, 274, 995, 0, 1, 796, 994, 796, 274, 994, 786, 6, 4]
+[32, 12, 10, 10, 2, 4, 798, 1859, 106, 1, 0, 798, 106, 797, 1858, 106, 743, 45, 9]
+[32, 12, 10, 10, 2, 5, 1859, 1461, 798, 0, 1, 1858, 797, 1858, 1461, 797, 1804, 39, 15]
+[32, 12, 12, 8, 0, 4, 676, 1060, 106, 1, 0, 676, 106, 675, 1059, 106, 647, 26, 2]
+[32, 12, 12, 8, 0, 5, 1060, 726, 676, 0, 1, 1059, 675, 1059, 726, 675, 1029, 24, 6]
+ALL LEVEL-32 CHECKS IN THIS RUN PASSED

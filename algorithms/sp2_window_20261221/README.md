@@ -1,6 +1,6 @@
 # Rank two through level 31
 
-[State ranks](RANKS.md) · [Marked products](PRODUCTS.md) · [Three paths](PATHS.md) · [Mixed product](MIXED.md) · [Physical test](PHYSICAL.md)
+[Continue to level 32](level32/README.md) · [State ranks](RANKS.md) · [Marked products](PRODUCTS.md) · [Three paths](PATHS.md) · [Mixed product](MIXED.md) · [Physical test](PHYSICAL.md)
 
 For $Sp(2)=USp(4)$ the flavour singlet at level 30 has a first differential of rank one. Six more components pair at level 31. The isomorphic Lie algebra of $SO(5)$ has the same state ranks. The two defining traces give **different regular lattices** under identical labels. Through level 31 the [common Laurent kernel](boundary/README.md) has dimension 28,465,525. Through 29 the [regular comparison](PRODUCTS.md#the-two-regular-lattices) gives 6,186 simple poles and 6,186 simple zeros. A new class at level 24 survives on the Cartan outside the marked image.
 

@@ -59,6 +59,12 @@ python3 -Bu algorithms/su_quantum_20261221/singlet/run.py
 
 ## Inspect the two defining traces at rank two
 
+The [rank-two extension through 32](../algorithms/sp2_window_20261221/level32/README.md#replay) includes all first images, the full Cartan test and both proper-product quotients.
+
+~~~sh
+(cd algorithms/sp2_window_20261221/level32 && python3 -Bu rebuild.py --audit && python3 -Bu checks.py && python3 -Bu mixed32.py)
+~~~
+
 The [rank-two replay](../algorithms/sp2_window_20261221/README.md#replay) covers all charges through 31. For the classical totals, singlet and mixed product alone, run
 
 ~~~sh
