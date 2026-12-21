@@ -1,0 +1,93 @@
+675dc1458215a47339402d2da256830a82e0ff8aa9698f50d8b5f388bf521c89 adrop.cpp
+80155a72fad0e0512bf346cf82706a863950039d97973f1a1eda990249ec2f8e core.hpp
+8b844d96720da6971ef763704dee4f2beaba3338435726f8e3a96167b95434e6 cross.hpp
+6efe7e6205f80a62d361e6e55ad6176d483cfaf8af27c948f7de2579cd9119c4 crossproof.py
+47b34ccae41c1b20812abdd8fe651ce30ce4566519f445b5c016dec3a9c0cedd deform.hpp
+08b893ec1e92e5d5cb77b791e46697a1a7f35fd9d646231169aa3a9227119200 delete.hpp
+7ff19976532f746187cb4a6a2b6911b4d5f938bbce97fb2bb4584c03dd34385f differentiate.hpp
+48d75682b9dc39320f02cffadc394132caefb9cdcc6fe22ff922db43323182fb dimensions.py
+1f92e15a47063f61450410e00edf7f205c9a4b100a45eede977a6460a3a111c6 disk.hpp
+eeebcc4b072949bcbb1024ed06774e6ad4e83f61deae0a42e06c72119e637289 hook.hpp
+c11df7d26d530d9ea1f10a858cd32140651c8b253a8c4499be05f5b9ece50f67 hterms.hpp
+7b7858c63347f9d40b2d0074322d103fd14a9d51635425cf6465c72797f7e620 insert.hpp
+eb8d4216f1750845222d78b9f13ca6e60a90692446b688e9d1540fa53e69c687 inter.cpp
+dfc06d1f5342f0072590b75d711c44c4e966077e7a2f6671278f62f5373b13a1 local.py
+bf8bc67fd697f149d7ec26a0a00fb1a02e34a4f4a4bba8bf7c7a79836dd8302a ordinary.hpp
+c9e391cd819c054dd2cda0a2281de890e337b6f003cd2eb6cba26d0a076b7ae3 prehook.cpp
+cfc0ad0000ee3a809e4b29f0ca5245d820978b79ed0ef64c4de3602b38a43368 prepare.py
+8beba8c6207129e0e04cb8852008b429de57d6de8a58f2dc177ec1a3cbffeb1c project.cpp
+a127e2031a69f6e7e2bf1f2cbe5ff52145e0dccbfafa101dfaa8e863f372690b quadratic.cpp
+f961f8bdcc1c720f9bb1d5413c5d8eb58c6758e0ee4e7876697dda0e0d46c969 rules.py
+eb87136e59c00531ffca5a2cde1089b581b56cf121272de9060a040601e64039 scalar.py
+da66634c43a4352ad8a376a9447502b238bef7e6edd05b7f93b274e8972c367d select.cpp
+4985f08e2c39defd334413bc21a07d845dfac6b1a5b2f6536d42482fdacdc9d7 source.cpp
+79b0e2f4479c5f970d48c5ddf0fe53a0425ab880c38d9528d9c16dec7a43bdeb splitflow.hpp
+a225bab8a390a09119a6bd91909b714e6b0dfc5bd53f68475abd54e6a2f7f912 transfer.cpp
+5f1c508ab62c598334c8587f0a4429d97d66290ecc323e23453ac27d3fd73f01 twice.cpp
+251 field tests passed (54.997 Gflop)
+239 field tests passed (110.852 Gflop)
+
+endpoint 251 4 14 targets 61 full minors by preceding rank [(0, 29), (1, 14), (2, 9), (3, 6), (4, 1), (5, 1), (6, 1)]
+endpoint 239 4 14 targets 61 full minors by preceding rank [(0, 29), (1, 14), (2, 9), (3, 6), (4, 1), (5, 1), (6, 1)]
+
+diagrams 358 relations 1068972
+first page 24380
+full chain 251 107 380325 entries
+field 251 initial 2038 365
+cross rank 337
+drop FDD n 14 ranks 6/4 9/5 5/4 7/2 kernel [ 1 1 1 1] detect DDC 0 EDC=85  detect EDB 0 EDC=85  failure 0 cross 2 raw 2 joint 3 rows 3
+drop EED n 8 ranks 2/0 4/0 2/0 4/0 kernel [ 1 0 0 0] [ 0 1 0 0] [ 0 0 1 0] [ 0 0 0 1] failure 0 cross 2 raw 2 joint 2 rows 2
+drop EDDA n 15 ranks 2/0 4/0 3/0 4/0 kernel [ 1 0 0 0] [ 0 1 0 0] [ 0 0 1 0] [ 0 0 0 1] detect DDBA 0 DDCA=85  detect DDC 0 DDCA=85 EDC=-85  detect DDC 1 DDD=85 EDC=85  detect EDB 0 EDC=85  failure 0 cross 1 raw 2 joint 2 rows 2
+ideal [((8, 0), 76), ((10, 0), 432), ((10, 1), 489), ((10, 2), 293), ((10, 3), 61), ((11, 0), 1), ((12, 0), 885), ((12, 1), 1306), ((12, 2), 378), ((14, 0), 333)]
+CBBBBA columns 25 single 1 double 0 residual rank 2
+CCBBB columns 23 single 1 double 0 residual rank 2
+DBBBB columns 35 single 0 double 0 residual rank 2
+FDD columns 182 single 1 double 1 residual rank 17
+EED columns 98 single 3 double 3 residual rank 10
+EDDA columns 239 single 4 double 5 residual rank 18
+defects [('CBBBB', 10), ('CBBBBA', 10), ('CCBBB', 10), ('DBBBB', 10), ('EBBB', 10), ('EBBBA', 10), ('ECBB', 10), ('ECBBA', 10), ('ECBBA', 12), ('ECCB', 10), ('FBBB', 10), ('FBBBA', 10), ('FBBBA', 12), ('FCBB', 10), ('FCBB', 12), ('GBBB', 12)]
+transfer EDDA 23 11 10 5 4 9 4 2 1 wrong order 2 tests 8 77
+transfer FDCA 91 37 37 22 20 34 14 9 2 wrong order 11 tests 20 361
+transfer GCCA 82 30 29 17 16 37 11 7 1 wrong order 7 tests 20 215
+transfer GDBA 239 84 82 36 28 129 25 16 1 wrong order 11 tests 24 1028
+transfer FFAA 65 19 19 12 11 35 6 5 1 wrong order 5 tests 16 98
+transfer GDC 142 53 52 25 18 72 18 12 1 wrong order 13 tests 24 506
+transfer HCC 101 33 31 22 18 52 13 10 1 wrong order 11 tests 20 215
+transfer HDAA 200 65 61 28 25 114 15 13 1 wrong order 14 tests 20 539
+quadratic GBBB 10 8 7 1
+quadratic ECBBA 2 2 1 1
+quadratic FBBBA 5 5 4 1
+quadratic FCBB 9 8 7 1
+full chain 239 107 380325 entries
+field 239 initial 2038 365
+cross rank 337
+drop FDD n 14 ranks 6/4 9/5 5/4 7/2 kernel [ 1 1 1 1] detect DDC 0 EDC=81  detect EDB 0 EDC=81  failure 0 cross 2 raw 2 joint 3 rows 3
+drop EED n 8 ranks 2/0 4/0 2/0 4/0 kernel [ 1 0 0 0] [ 0 1 0 0] [ 0 0 1 0] [ 0 0 0 1] failure 0 cross 2 raw 2 joint 2 rows 2
+drop EDDA n 15 ranks 2/0 4/0 3/0 4/0 kernel [ 1 0 0 0] [ 0 1 0 0] [ 0 0 1 0] [ 0 0 0 1] detect DDBA 0 DDCA=81  detect DDC 0 DDCA=81 EDC=-81  detect DDC 1 DDD=81 EDC=81  detect EDB 0 EDC=81  failure 0 cross 1 raw 2 joint 2 rows 2
+ideal [((8, 0), 76), ((10, 0), 432), ((10, 1), 489), ((10, 2), 293), ((10, 3), 61), ((11, 0), 1), ((12, 0), 885), ((12, 1), 1306), ((12, 2), 378), ((14, 0), 333)]
+CBBBBA columns 25 single 1 double 0 residual rank 2
+CCBBB columns 23 single 1 double 0 residual rank 2
+DBBBB columns 35 single 0 double 0 residual rank 2
+FDD columns 182 single 1 double 1 residual rank 17
+EED columns 98 single 3 double 3 residual rank 10
+EDDA columns 239 single 4 double 5 residual rank 18
+defects [('CBBBB', 10), ('CBBBBA', 10), ('CCBBB', 10), ('DBBBB', 10), ('EBBB', 10), ('EBBBA', 10), ('ECBB', 10), ('ECBBA', 10), ('ECBBA', 12), ('ECCB', 10), ('FBBB', 10), ('FBBBA', 10), ('FBBBA', 12), ('FCBB', 10), ('FCBB', 12), ('GBBB', 12)]
+transfer EDDA 23 11 10 5 4 9 4 2 1 wrong order 2 tests 8 77
+transfer FDCA 91 37 37 22 20 34 14 9 2 wrong order 11 tests 20 361
+transfer GCCA 82 30 29 17 16 37 11 7 1 wrong order 7 tests 20 215
+transfer GDBA 239 84 82 36 28 129 25 16 1 wrong order 11 tests 24 1028
+transfer FFAA 65 19 19 12 11 35 6 5 1 wrong order 5 tests 16 98
+transfer GDC 142 53 52 25 18 72 18 12 1 wrong order 13 tests 24 506
+transfer HCC 101 33 31 22 18 52 13 10 1 wrong order 11 tests 20 215
+transfer HDAA 200 65 61 28 25 114 15 13 1 wrong order 14 tests 20 539
+quadratic GBBB 10 8 7 1
+quadratic ECBBA 2 2 1 1
+quadratic FBBBA 5 5 4 1
+quadratic FCBB 9 8 7 1
+stable native product tests 10075
+complete {'charges': 6383, 'support': 6344, 'blocks': 72265, 'empty_cochains': 31780, 'nonzero': 18708, 'odd_length': 3170, 'stable_cochains': 2576267397, 'finite_cochains': 2275093256, 'finite_identities': 301174141, 'stable_Q0_out': 1280419445, 'ideal_Q0_out': 149075991, 'ideal_H': 3022159, 'stable_H': 15428507, 'Q0_in': 1131340158, 'Q0_out': 1131340158, 'classical': 12412940, 'stable_image': 12409644, 'proper_products': 12400233, 'stable_products': 12399858, 'translations': 4738695, 'translated_stable': 4738189, 'translated_products': 4728852, 'translated_stable_products': 4728852, 'outside_stable': 3296, 'outside_products': 12707, 'outside_products_and_translations': 2864, 'outside_stable_and_products': 2921, 'outside_stable_products_and_translations': 2415, 'seeds_mod_stable_products': 882}
+unchanged native rows through 27 50482
+sp3.csv.gz 5759675a7ea977f7edd5b1794aa2512b86eb0be0cdd500cc6dc5d31755693e5a 5349900
+sp3.json.gz 24933246ebe0209776790aab51fc0387ed3dccb8948b30136af4706c2ea862f6 247486
+sp3-levels.csv d0207073c046c61ef49b15995808587cda810a294c9e46aa0e1f90d2e2d9656f 4052
+sp3-summary.json 3ba4df53eef8cb26fbcb41142f240208c1f09e0f7c6993ae8a23dfce2140c145 1438
