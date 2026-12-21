@@ -65,6 +65,12 @@ The [rank-two replay](../algorithms/sp2_window_20261221/README.md#replay) covers
 (cd algorithms/sp2_window_20261221 && python3 -Bu run.py --audit && python3 -Bu first.py && python3 -Bu mixed.py)
 ~~~
 
+For the [last two Laurent relations](../algorithms/sp2_window_20261221/boundary/README.md) and the [ordered three-input term](../algorithms/sp2_window_20261221/boundary/SECOND.md), run
+
+~~~sh
+python3 -Bu algorithms/sp2_window_20261221/boundary/verify.py
+~~~
+
 ## Compare all SO(7) and Sp(3) charges through 29
 
 [The matrix calculations](../algorithms/so7_sp3_29_20261221/README.md#replay) rebuild both endpoint resolutions. To check the five quotient characters, product orders and possible physical partners using the standard library, run
