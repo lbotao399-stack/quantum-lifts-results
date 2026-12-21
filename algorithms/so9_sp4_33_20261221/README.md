@@ -2,6 +2,8 @@
 
 [Orthogonal census](../so9_window_20261221/README.md) · [Symplectic census](../sp4_33_20261221/README.md) · [First maps](FIRST.md) · [Product bounds](PRODUCTS.md) · [Physical tests](PHYSICAL.md)
 
+The [subsequent division tests](../so9_sp4_marked_20261221/README.md) fix both codimensions at 986. The bounds below record the information available at registration.
+
 In undeformed $\mathcal N=4$ Yang–Mills theory take $Sp(4)=USp(8)$ and the ordered relative supercharge. Include the unit, all jets and every length at level $j=2(E+J_L)\le33$, with energy $E$ and left spin component $J_L$. In the formal perturbative theory the [first ranks](data/first.csv) at lengths ten, twelve and fourteen give
 $$
 119\,001\,336-2(14\,118+58\,276+3\,866)=118\,848\,816 .

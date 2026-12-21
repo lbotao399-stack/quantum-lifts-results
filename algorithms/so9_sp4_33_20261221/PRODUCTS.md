@@ -2,6 +2,8 @@
 
 [Predictions](REGISTRATION.md) · [Leading ranks](data/comparison.csv) · [Every possible shift](data/marked-shifts.csv) · [Bounds](bounds.txt) · [Comparison](README.md)
 
+The [subsequent division tests](../so9_sp4_marked_20261221/README.md) fix both codimensions at 986. The bounds below record the information available at registration.
+
 Use the even defining traces and their translated hooks as in [the marked calculation through 31](../so9_sp4_window_20261221/SATURATION.md), with the same current and marked-operation hypotheses. A **leading** product is the reduction of the regular evaluation after removing torsion. A **Laurent** product allows arbitrary powers of the relative loop parameter $\hbar$, including division. We bound the codimension of the latter span including the unit.
 
 ## Mixed relations
