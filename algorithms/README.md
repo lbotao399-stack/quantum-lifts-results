@@ -163,6 +163,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [G₂ through level 30 and its first differential](g2_window_20261221/README.md) | 2026-12-21 |
 | [SU(3) and G₂ frontier calculations](frontier_20261220/SU3.md) | 2026-12-20 |
 | [Pro discovery](pro_discovery_20261211/README.md) | 2026-12-11 |
 | [Audit of the orthogonal discovery tests](pr8_c04_c05_audit_20261208/README.md) | 2026-12-08 |

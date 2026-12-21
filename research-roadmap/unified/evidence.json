@@ -2683,5 +2683,29 @@
     "path": "algorithms/so9_sp4_marked_20261221/CURRENT.md",
     "finding": "The quartic current supplies the 29th common liftable direction on FEE, ruling out the third-order possibility at CBBBBB. Seven DCCBB relations exclude its first-order predecessor.",
     "review": "Identical scalar and translated recipes on seven and four planes, with both signed permutation tables and two primes, give 17 common liftable directions at EEEA, 90 at GFC, 191 at GECA and at least 83 of 84 at FFCA."
+  },
+  "g2_through_30": {
+    "title": "G2 full relative cohomology and proper products through 30",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f058554ba163ef193be3810125e4993c2f574c9c/algorithms/g2_window_20261221/RANKS.md",
+    "commit": "f058554ba163ef193be3810125e4993c2f574c9c",
+    "path": "algorithms/g2_window_20261221/RANKS.md",
+    "finding": "The 424 Taylor diagrams give 6487600 classical dimensions in 21566 nonzero blocks. The quadratic and sextic rows generate 6478749. The proper products span 6472306, including all length-eleven classes. At length ten the new EBBBB quotient is one copy on ten components.",
+    "review": "The 23 odd copies at length nine are exhausted by vertical strips from the two earlier classes. At EBBBB the lower rank five and 15 independent identities on 20 inputs give equal bounds."
+  },
+  "g2_through_30_image": {
+    "title": "G2 first images at lengths ten and levels 28 through 30",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f058554ba163ef193be3810125e4993c2f574c9c/algorithms/g2_window_20261221/ARROW.md",
+    "commit": "f058554ba163ef193be3810125e4993c2f574c9c",
+    "path": "algorithms/g2_window_20261221/ARROW.md",
+    "finding": "The ECCAA to DBBBAA prediction at b858d97 holds. This map and both translated maps have rank one and pair 450 components, giving 6486700 formal survivors. All higher targets are empty or sources are already completed.",
+    "review": "The ordered kernel raises the full incoming rank from 1772 to 1773. Each omission breaks closure. The two one-box lowering scalars are eight and eleven. This calculation is separate from the level-36 second differential."
+  },
+  "g2_through_30_checks": {
+    "title": "Two fields, root-denominator audit and independent source at G2",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f058554ba163ef193be3810125e4993c2f574c9c/algorithms/g2_window_20261221/receipt.txt",
+    "commit": "f058554ba163ef193be3810125e4993c2f574c9c",
+    "path": "algorithms/g2_window_20261221/receipt.txt",
+    "finding": "Both fields agree at all 5162 Taylor positions and all 2092 earlier ones. A root character audit checks 86135 native positions. Both replayed product matrices have rank five modulo all 3656 boundaries.",
+    "review": "The independent Python paths with a fresh 9619-entry cycle and FLINT give the same rank increase as the C++ test. Leading generator dimensions do not decide the Laurent product quotient."
   }
 }

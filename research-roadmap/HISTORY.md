@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — First differential at level 28 in G₂
+
+The [full calculation through 30](../algorithms/g2_window_20261221/README.md) at `f058554ba163ef193be3810125e4993c2f574c9c` gives 6,487,600 classical classes. The [registered first image](../algorithms/g2_window_20261221/REGISTRATION.md) and both translates pair 450 components and leave 6,486,700. The [second source test](../algorithms/g2_window_20261221/ARROW.md) and [product-rank proof](../algorithms/g2_window_20261221/RANKS.md) agree with the two-field computation. L-B10 and L-D10 require the other groups and higher levels. The score stays 95/100.
+
 ## 2026-12-21 — Six pairs outside all products through level 33
 
 The [two divisions](../algorithms/so9_sp4_marked_20261221/REMAINDERS.md) and [quartic current](../algorithms/so9_sp4_marked_20261221/CURRENT.md) at `ace2044a0f6090a23ea9fced054875c9509a3ec6` give [986 components outside products](../algorithms/so9_sp4_marked_20261221/README.md) at both SO(9) and Sp(4). The [no-gain prediction](../algorithms/so9_sp4_33_20261221/REGISTRATION.md) at FEE fails on both sides. Both [later image predictions](../algorithms/so9_sp4_marked_20261221/REGISTRATION.md) hold. The full relation comparison remains open. L-F06 depends on L-D10. The score stays 95/100.

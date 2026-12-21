@@ -15,6 +15,7 @@ For a new calculation, use the data beside its proof. The first two links below 
 | $Sp(4)$ through 33 | [Native rows](../algorithms/sp4_33_20261221/data/sp4.csv.gz) · [Levels](../algorithms/sp4_33_20261221/data/levels.csv) | [Quotients](../algorithms/sp4_33_20261221/README.md) |
 | $SO(9)$ through 33 and degree at most 16 through 36 | [Native rows](../algorithms/so9_window_20261221/data/so9.csv.gz) · [Levels](../algorithms/so9_window_20261221/data/levels.csv) | [Ranks](../algorithms/so9_window_20261221/RANKS.md) |
 | $SO(11)$ through 36 | [Native tables](../algorithms/so11_window_20261220/data/) | [Finite-colour identities](../algorithms/so11_window_20261220/RESOLUTION.md) |
+| $G_2$ through 30 | [Classical ranks](../algorithms/g2_window_20261221/data/g2-30.csv.gz) · [Survivors](../algorithms/g2_window_20261221/data/pages.csv.gz) | [Proof](../algorithms/g2_window_20261221/README.md) |
 | $G_2$ at 36 | [Coefficients](../algorithms/g2_d2_20261219/witness.npz) · [Minors](../algorithms/g2_d2_20261219/minors.npz) | [Second differential](../algorithms/g2_d2_20261219/README.md) |
 
 The files below belong to the [earlier theory tables](../guide/reference.md). Check the coordinate order in the source of each table.

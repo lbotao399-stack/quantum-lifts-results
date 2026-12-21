@@ -21,6 +21,7 @@ The differentials $d_1,d_2$ act on successive cohomology pages. On the [free rad
 
 | Question | Calculation |
 |---|---|
+| Where does $G_2$ first lift? | [The full calculation through level 30](algorithms/g2_window_20261221/README.md) finds a first differential at 28 and 450 pairs through 30. |
 | Which $SU(N)$ operators lift? | [$SU(3)$ through level 36](algorithms/su3_window_20261221/level36/README.md) gives one first-order pair and 248,278,031 formal survivors. See also [$SU(4)$ through 28](algorithms/su_windows_20261220/README.md). |
 | Which survivors lie outside protected products? | [The quantum quotient](algorithms/su_quantum_20261221/README.md) has 13,739 dimensions for $SU(3)$ through 36 and six for $SU(4)$ through 28. [One primitive enters the product span](algorithms/su_quantum_20261221/singlet/README.md) after division by the loop parameter. |
 | Does S-duality identify the SO and Sp spectra? | Every charge agrees at [rank three through 27](algorithms/so7_sp3_window_20261221/README.md) and [rank four through 33](algorithms/so9_sp4_33_20261221/README.md). At rank four [986 components escape all products on each side](algorithms/so9_sp4_marked_20261221/README.md). [Metric tests and scope](guide/duality.md). |

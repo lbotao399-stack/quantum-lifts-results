@@ -18,6 +18,14 @@ For the complete calculation run both commands below. Compare the ranks and dual
 (cd algorithms/g2_d2_20261219 && python3 -B -u verify.py && python3 -B -u checks/run.py)
 ~~~
 
+## Check the G₂ first differential through 30
+
+[The classical ranks](../algorithms/g2_window_20261221/RANKS.md) and [ordered kernel test](../algorithms/g2_window_20261221/ARROW.md) give 450 pairs. Run the decisive tests on both fields and the separate Python source with
+
+~~~sh
+(cd algorithms/g2_window_20261221 && python3 -Bu run.py decisive && python3 -Bu control.py)
+~~~
+
 ## Count the SU(3) pair
 
 The [ordered rows](../algorithms/su3_window_20261221/level36/data/fates.csv.gz) include both ends of the differential. This reads the published table with the Python standard library.

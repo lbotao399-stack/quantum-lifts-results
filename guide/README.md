@@ -39,7 +39,7 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 | Group | Start here | What to check |
 |---|---|---|
 | $G_2$ | [Second differential at 36](../algorithms/g2_d2_20261219/README.md) | [Harmonic primary](../algorithms/g2_harmonic_20261221/README.md), [physical current](../algorithms/g2_current_20261220/CURRENT.md) |
-| $G_2$ | [Full jets through 25](../algorithms/frontier_20261220/G2.md) | [Derivative-free comparison with $Sp(3)$ at 30](../algorithms/bmn_level_census_20261205/README.md) |
+| $G_2$ | [Full jets through 30](../algorithms/g2_window_20261221/README.md), [first image at 28](../algorithms/g2_window_20261221/ARROW.md) | [Derivative-free comparison with $Sp(3)$ at 30](../algorithms/bmn_level_census_20261205/README.md) |
 | $F_4$ | [Glueball source inventory](../algorithms/f4_higher_inventory_20261212/README.md) | [Seventh power](../algorithms/f4_seventh_extension_20261212/README.md), [physical partner test for the fifth power](../algorithms/exceptional_partners_20261220/README.md) |
 
 ## Interpreting a result
