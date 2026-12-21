@@ -1,0 +1,51 @@
+diagrams 275 relations 170553
+first page 5783
+af9c5580fd67863b283159f215448cf714c046023f747c2396eda17bf9a51ec4 arithmetic.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+3f04f3dc5a2a5b0050a253a8627188409975662c7a8484be0c036554d65b0e9f field.hpp
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 paths.hpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+1369e70a378fa7018dfa282916931afee3d7e7fe13e06f7080a38af3af53b60c spectrum.py
+7feb8e85e01867b6a9c1963d7ed9defa33709259f29c8f57d25a885c719a045b audit.py
+7789dcb0749f45a14bf7a8de8066b057c53de0638536cb9ec76d04b312c4e87a crossproof.py
+f072063736322f28cd2809ea8fefbab6e8f8346dfa3e111214a40913df71c867 dimensions.py
+6936da093e27badb23685f8f9ac59726f4146037f4ca8e1d354b72ccc4e9ff71 extra.py
+3f8e721825ecfb2f960a26519aabac4f1c7c3c749144992ee1ed43238c8defde ledger.py
+dfc06d1f5342f0072590b75d711c44c4e966077e7a2f6671278f62f5373b13a1 local.py
+bee63d5d7921220cfa9854e400656dea27daa6cf1e776f9eda9e211317dd8660 prepare.py
+61454723e949898228e76b160b424221740cad50bf07d2450872c8511ccaef68 rules.py
+a13cb91c36d5e645732201afe1f9d6ddaebdd79ebdc6d8567e545cd0eb64b1f4 run.py
+eb87136e59c00531ffca5a2cde1089b581b56cf121272de9060a040601e64039 scalar.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 characters.py
+80155a72fad0e0512bf346cf82706a863950039d97973f1a1eda990249ec2f8e core.hpp
+47b34ccae41c1b20812abdd8fe651ce30ce4566519f445b5c016dec3a9c0cedd deform.hpp
+08b893ec1e92e5d5cb77b791e46697a1a7f35fd9d646231169aa3a9227119200 delete.hpp
+1f92e15a47063f61450410e00edf7f205c9a4b100a45eede977a6460a3a111c6 disk.hpp
+eeebcc4b072949bcbb1024ed06774e6ad4e83f61deae0a42e06c72119e637289 hook.hpp
+7b7858c63347f9d40b2d0074322d103fd14a9d51635425cf6465c72797f7e620 insert.hpp
+e704161530e7770b79a58cc963ce074188a7345ff75701fa8eff29e9e4e41cdb inter.cpp
+970665af80e4abb122fe8a486377cb31610169f21dc487acc588d5f2c38eed56 project.cpp
+4985f08e2c39defd334413bc21a07d845dfac6b1a5b2f6536d42482fdacdc9d7 source.cpp
+79b0e2f4479c5f970d48c5ddf0fe53a0425ab880c38d9528d9c16dec7a43bdeb splitflow.hpp
+251 field tests passed (54.997 Gflop)
+239 field tests passed (110.852 Gflop)
+endpoint 251 4 13 targets 34 full minors by preceding rank [(0, 20), (1, 8), (2, 4), (3, 2)]
+endpoint 239 4 13 targets 34 full minors by preceding rank [(0, 20), (1, 8), (2, 4), (3, 2)]
+full chain 251 58 22927 entries
+field 251 initial 883 123
+after crossing 768 8 with positive hooks [((8, 0), 64), ((10, 0), 318), ((10, 1), 291), ((10, 2), 115), ((10, 3), 9), ((12, 0), 394), ((12, 1), 276)]
+one exterior pair 632 567 defects ['CBBBB', 'EBBB', 'EBBBA', 'ECBB', 'FBBB']
+full chain 239 58 22927 entries
+field 239 initial 883 123
+after crossing 768 8 with positive hooks [((8, 0), 64), ((10, 0), 318), ((10, 1), 291), ((10, 2), 115), ((10, 3), 9), ((12, 0), 394), ((12, 1), 276)]
+one exterior pair 632 567 defects ['CBBBB', 'EBBB', 'EBBBA', 'ECBB', 'FBBB']
+compact (2, 0, 6, 4, 0) ['GE', 'GDA', 'FEA', 'FDAA'] (799, 487, 529)
+minor 131 0 10 3552 [(487, 256150), (529, 970265)]
+compact (0, 0, 6, 3, 3) ['FCC'] (263, 150, 160)
+minor 131 0 10 4250 [(150, 717139), (160, 182440)]
+complete {'charges': 4763, 'support': 4724, 'blocks': 50482, 'empty_cochains': 22351, 'nonzero': 12927, 'odd_length': 671, 'stable_cochains': 506654181, 'finite_cochains': 465945818, 'finite_identities': 40708363, 'stable_Q0_out': 250687994, 'ideal_Q0_out': 19934985, 'ideal_H': 838393, 'stable_H': 5278193, 'Q0_in': 230752338, 'Q0_out': 230752338, 'classical': 4441142, 'stable_image': 4440471, 'proper_products': 4432500, 'stable_products': 4432500, 'translations': 1657857, 'translated_stable': 1657837, 'translated_products': 1650315, 'translated_stable_products': 1650315, 'outside_stable': 671, 'outside_products': 8642, 'outside_products_and_translations': 1100, 'outside_stable_and_products': 671, 'outside_stable_products_and_translations': 651, 'seeds_mod_stable_products': 441}
+sp3.csv.gz dbc6044071f7ec396b9fac79d0c8e1f01205f9d1a368e536919f8142c7c0d6c4
+sp3.json.gz 6f217e123efe376631a3ac3bc2ceddc58ef8426051acb0cc1ed96815ebff9d99
+levels.csv f856e7814044de124f4d99313414510bda37ab63f71a02155f28fa6122f1b604
+summary.json 3c0f2f830359f08b513f0e427574a2b4353a968dac6cd5a0c76473fca6efed3e
+passed 19.59 child CPU seconds 353615872 max RSS
