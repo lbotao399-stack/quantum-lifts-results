@@ -4,6 +4,12 @@
 
 For rank $n$ the local comparison is between $SO(2n+1)$ and $Sp(n)=USp(2n)$. At ranks above two the proposed coupling map is $\tau\mapsto-1/(2\tau)$ for the complex Yang–Mills coupling $\tau$. Matching a protected subspace tests this proposal. The general identification of BPS operators at the two cusps remains open.
 
+## All levels away from scalar collisions
+
+In the [relative cohomology calculation](../algorithms/so_sp_product_map_20261221/LOCALIZATION.md), invert the characteristic discriminant of one scalar. Every non-Cartan root then pairs by multiplication by its nonzero root value. The marked algebra of **all states**, with every derivative, becomes the same Weyl-invariant diagonal jet algebra for both groups. The result holds before division by the loop parameter.
+
+The [global restriction](../algorithms/so_sp_product_map_20261221/LOCALIZATION.md#a-global-restriction-and-its-support) has kernel and cokernel supported over possible collisions of scalar triples. For $SU(N)$ two triples must coincide. In the signed groups two must agree up to a simultaneous sign, or one must vanish. These are conditions of codimension three on the diagonal scalar base. The finite-level comparisons below retain the states lost on localization.
+
 ## Charge order
 
 The flavour-first files give the three flavour counts, then the two dotted counts. The newer tables put the dots first. The subscript $Y$ counts letters. For the same [symplectic parent](../algorithms/sp4_discovery_20261204/README.md) the two orders read

@@ -1,6 +1,6 @@
 # The SO–Sp map on every marked product in one spin sector
 
-[Registered prediction](REGISTRATION.md) · [Rank three](THREE.md) · [Reverse Taylor operation](SHEAR.md) · [Higher-rank inputs](../sp_product_family_20261221/README.md) · [Checks](receipt.txt)
+[All degrees on the regular scalar locus](LOCALIZATION.md) · [Registered prediction](REGISTRATION.md) · [Rank three](THREE.md) · [Reverse Taylor operation](SHEAR.md) · [Higher-rank inputs](../sp_product_family_20261221/README.md) · [Checks](receipt.txt)
 
 **The two evaluation kernels coincide for every rank $r\ge3$.** In the holomorphic relative theory the unique linear map over $\mathbb Q((\hbar))$ sending every marked expression to the identical expression on the other side is an isomorphism of the complete surviving spaces below. The regular product quotients differ by one simple zero per flavour component. The claim concerns one homogeneous part of the marked product, without a determination of the physical strong-coupling metric or the S-duality transformation.
 
