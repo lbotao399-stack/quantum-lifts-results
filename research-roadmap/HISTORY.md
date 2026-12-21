@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — Rank-two Laurent relations and the ordered second term
+
+The [two lowerings](../algorithms/sp2_window_20261221/boundary/README.md) at `bd7fcb92aad7ec65a9f52a39a4a8ccc839b0ef41` settle the last two rank-two relations through 31. In both harmonic presentations [the divided remainder](../algorithms/sp2_window_20261221/boundary/SECOND.md) is exact. Omitting $Q_2$ destroys closure on the tested cycle. This is a first-image boundary. L-F06 remains partial pending L-D10.
+
 ## 2026-12-22 — Rank two through level 31
 
 The [full census](../algorithms/sp2_window_20261221/README.md) at `79e97a553b8c5cb99ca7bdc4286e52767829c4a0` gives 16,103,626 survivors after seven pairs. The [registered singlet](../algorithms/sp2_window_20261221/SINGLET.md) has first rank one. At level 24 a [new class survives on the Cartan](../algorithms/sp2_window_20261221/MIXED.md) outside all marked products. The two [defining-trace lattices](../algorithms/sp2_window_20261221/PRODUCTS.md) differ even though the Laurent kernels through 29 agree. The physical and mixed-product questions are separate. L-B10, L-D10 and L-F06 remain partial.
