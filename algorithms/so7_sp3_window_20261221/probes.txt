@@ -1,0 +1,44 @@
+so9_window_20261221/so9.patch 0.011 CPU seconds 1409024 maximum RSS
+so7_window_20261221/so7.patch 0.008 CPU seconds 1409024 maximum RSS
+7d5642f2712da702244fe80c4c09b685966ef2e661860c3de5821412f614dbcd transport.hpp
+148a3929feaf7f38032699cd5d24ab0fc6a3fa5fe33f2a7447adbe6c1842cd6a core.hpp
+3d2e165dab0de047ef2b08bf636cfe4c84939df5e418c4eca23c0d552f61757d probes.cpp
+f5dfe8d8ce5879f3f0443ce7c4d6cc7e613085054a19b4ae4a76350f64ded7ea scalar.hpp
+e895d86d94441d9ef1890436c51e8b89d2da0edf19cf782890838c81bfa7d38f base.cpp
+a4a4e3fc518c76a71f87881d16659becbe74a21dd4c0ec9da1dec0f0ea8812d3 local.py
+56e9e75463d445956328a2cd9ea9055c34f5bb90a4427aaa0db9362ecec66215 loop.py
+e672f4aca3f64301e19a287692ed31a326b6319b5fe12816cf0f698712778430 insert.py
+field.o 0.803 CPU seconds 156106752 maximum RSS
+base 2.405 CPU seconds 307871744 maximum RSS
+probes 3.58 CPU seconds 395313152 maximum RSS
+rules251 0.069 CPU seconds 395313152 maximum RSS
+loop251 0.025 CPU seconds 395313152 maximum RSS
+in251 0.036 CPU seconds 395313152 maximum RSS
+base251 0.369 CPU seconds 395313152 maximum RSS
+test251 0.029 CPU seconds 395313152 maximum RSS
+251 probe DBBBA rows 3 columns 5 rank 3 with product 4
+251 probe CBBBAA rows 0 columns 3 rank 0 with product 1
+251 probe CBBBB rows 1 columns 1 rank 1 with product 1
+251 step DBBBA CCCBA CBBBA 36
+251 step DBBBA DCBBA DBBB -73
+251 step DBBBA DCBBA DBBAA 0
+251 step DBBBA DCBBA CBBBA 80
+251 step DBBBA DCCB DBBB 124
+251 step CBBBAA CCCBA CBBBA 62
+251 step CBBBAA DCBBA CBBBA -108
+rules239 0.068 CPU seconds 395313152 maximum RSS
+loop239 0.027 CPU seconds 395313152 maximum RSS
+in239 0.035 CPU seconds 395313152 maximum RSS
+base239 0.373 CPU seconds 395313152 maximum RSS
+test239 0.031 CPU seconds 395313152 maximum RSS
+239 probe DBBBA rows 3 columns 5 rank 3 with product 4
+239 probe CBBBAA rows 0 columns 3 rank 0 with product 1
+239 probe CBBBB rows 1 columns 1 rank 1 with product 1
+239 step DBBBA CCCBA CBBBA 82
+239 step DBBBA DCBBA DBBB 67
+239 step DBBBA DCBBA DBBAA 0
+239 step DBBBA DCBBA CBBBA -74
+239 step DBBBA DCCB DBBB 118
+239 step CBBBAA CCCBA CBBBA 59
+239 step CBBBAA DCBBA CBBBA 102
+verified (7.868404999999999, 395313152)
