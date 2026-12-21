@@ -57,7 +57,15 @@ python3 -Bu algorithms/su_quantum_20261221/run.py
 python3 -Bu algorithms/su_quantum_20261221/singlet/run.py
 ~~~
 
-## Compare all SO(7) and Sp(3) charges through 27
+## Compare all SO(7) and Sp(3) charges through 29
+
+[The matrix calculations](../algorithms/so7_sp3_29_20261221/README.md#replay) rebuild both endpoint resolutions. To check the five quotient characters, product orders and possible physical partners using the standard library, run
+
+~~~sh
+(cd algorithms/so7_sp3_29_20261221 && python3 -BS review.py && python3 -BS products29.py && python3 -BS physical.py)
+~~~
+
+### First product zeros through 27
 
 The short checks use the standard library. The [full replay](../algorithms/so7_sp3_window_20261221/README.md#replay) also constructs both endpoint sections, the diagonal restrictions and the product minors.
 

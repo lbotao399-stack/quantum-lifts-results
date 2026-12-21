@@ -23,6 +23,24 @@ Compare the physical charges after [the grading shifts](reference.md#conventions
 | Do individual matrix elements agree? | [Three off-diagonal scalar pairings](../algorithms/so7_sp3_protected_pairings/README.md) give $13/21$, $325/588$ and $645/686$ at degrees 4, 6 and 8. |
 | Can a classical fortuitous class become a quantum product? | At level 24 the [ordered product and boundary](../algorithms/quantum_ring_strict_audit_20261204/README.md) give coefficient $-112$. All [129 homogeneous completion directions](../algorithms/quantum_completion_freedom_20261204/J24_REVIEW.md) are protected products. |
 
+### The full truncated ring through 29
+
+At all [44,348 physical positions](../algorithms/so7_sp3_29_20261221/README.md) the [state calculation](../algorithms/so7_sp3_29_20261221/FIRST.md) gives
+
+$$
+12\,423\,506-2(2\,139+3\,144)=12\,412\,940 .
+$$
+
+For the [marked product map](../algorithms/so7_sp3_29_20261221/RING.md) the two regular images have different orders of vanishing. After division the image dimensions agree,
+
+$$
+12\,412\,274+345=12\,409\,644+2\,975=12\,412\,619 .
+$$
+
+All 3,015,888 relations agree. The quotient has $126+42+21+6+126=321$ components. Its first positive level is 26. Any product with another positive class has level at least $26+4=30$. Choosing a graded identification on complements therefore gives an isomorphism of the full truncated rings under the marked hypotheses. The [weak-coupling tests](../algorithms/so7_sp3_29_20261221/PHYSICAL.md) leave continuation between the two cusps open.
+
+### First quotient at level 26
+
 The [complete comparison through level 27](../algorithms/so7_sp3_window_20261221/README.md) checks all 32,198 physical positions. The classical multiplicities differ at 739. The seven [predicted ranks](../algorithms/so7_sp3_window_20261221/REGISTRATION.md) and the length-eight family give
 
 $$

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — SO(7) and Sp(3) product rings through level 29
+
+The [complete pair](../algorithms/so7_sp3_29_20261221/README.md) at `280942e0a9b206f7a4571da5f7a9be5685f0cdcd` gives 12,412,940 survivors at each end. The three [registered translates](../algorithms/so7_sp3_29_20261221/REGISTRATION.md) contribute 69 components, on top of 126 from the original family and 126 from a new common class. The [3,015,888 common relations](../algorithms/so7_sp3_29_20261221/RING.md) give a graded Laurent ring isomorphism in this truncation. The regular images have different elementary divisors. The [physical argument](../algorithms/so7_sp3_29_20261221/PHYSICAL.md) is conditional at weak coupling. L-B10, L-D10 and L-F06 remain partial.
+
 ## 2026-12-21 — First differential at level 28 in G₂
 
 The [full calculation through 30](../algorithms/g2_window_20261221/README.md) at `f058554ba163ef193be3810125e4993c2f574c9c` gives 6,487,600 classical classes. The [registered first image](../algorithms/g2_window_20261221/REGISTRATION.md) and both translates pair 450 components and leave 6,486,700. The [second source test](../algorithms/g2_window_20261221/ARROW.md) and [product-rank proof](../algorithms/g2_window_20261221/RANKS.md) agree with the two-field computation. L-B10 and L-D10 require the other groups and higher levels. The score stays 95/100.
