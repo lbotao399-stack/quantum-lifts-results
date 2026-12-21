@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — The translated rank-two pair and the Cartan quotient
+
+The [rank-two calculation through 32](../algorithms/sp2_window_20261221/level32/README.md) at `3aadd48a0e1746e20eb5708670136dfa73545d94` gives 25 first pairs and 25,476,343 formal survivors. The [common Laurent kernel](../algorithms/sp2_window_20261221/level32/PRODUCTS.md) has dimension 49,962,625. At [the new bottom](../algorithms/sp2_window_20261221/level32/CARTAN.md) restriction detects all 38 classes, including one outside the 37 proper products. The full eleven-group denominator remains open.
+
 ## 2026-12-22 — Rank-two Laurent relations and the ordered second term
 
 The [two lowerings](../algorithms/sp2_window_20261221/boundary/README.md) at `bd7fcb92aad7ec65a9f52a39a4a8ccc839b0ef41` settle the last two rank-two relations through 31. In both harmonic presentations [the divided remainder](../algorithms/sp2_window_20261221/boundary/SECOND.md) is exact. Omitting $Q_2$ destroys closure on the tested cycle. This is a first-image boundary. L-F06 remains partial pending L-D10.

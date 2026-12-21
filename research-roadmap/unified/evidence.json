@@ -2795,5 +2795,29 @@
     "path": "algorithms/sp2_window_20261221/boundary/SECOND.md",
     "finding": "For the specified EEE cycle, omission of Q2 leaves a nonclosed cochain with both signs. The full divided remainder is exact in the two-dimensional classical quotient.",
     "review": "Predictions at 1112c08 and 73f6548. Both sign bounds follow over the rationals from the common relation space. The ordered component and colour calculations give the coefficient 84 independently of the rank-three defect. The source has nonzero first image."
+  },
+  "sp2_all_32": {
+    "title": "All rank-two states through level 32",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3aadd48a0e1746e20eb5708670136dfa73545d94/algorithms/sp2_window_20261221/level32/RANKS.md",
+    "commit": "3aadd48a0e1746e20eb5708670136dfa73545d94",
+    "path": "algorithms/sp2_window_20261221/level32/RANKS.md",
+    "finding": "The 542 Taylor diagrams give 30449 nonzero blocks. The translated first image has rank one at FEE. The three levels give 25 magnetic pairs and 25476343 formal survivors.",
+    "review": "Full-length upper bounds in two colour frames, generation by products and lowering, and independent root counts. Registration at 219ebfa. The physical conclusion additionally requires current and weak-end hypotheses."
+  },
+  "sp2_cart_32": {
+    "title": "Restriction of the entire ECBBB quotient",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3aadd48a0e1746e20eb5708670136dfa73545d94/algorithms/sp2_window_20261221/level32/CARTAN.md",
+    "commit": "3aadd48a0e1746e20eb5708670136dfa73545d94",
+    "path": "algorithms/sp2_window_20261221/level32/CARTAN.md",
+    "finding": "The full Cartan test at ECBBB gives stable rank 36, proper rank 37 and total rank 38. The last direction gives 15 components outside products.",
+    "review": "Both primes test all 38 columns modulo the scalar commutator ideal. The scalar ranks coincide with the diagonal bounds. Registration at c8a9f6d."
+  },
+  "sp2_ring_32": {
+    "title": "All product ranks and common marked relations at rank two through 32",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3aadd48a0e1746e20eb5708670136dfa73545d94/algorithms/sp2_window_20261221/level32/PRODUCTS.md",
+    "commit": "3aadd48a0e1746e20eb5708670136dfa73545d94",
+    "path": "algorithms/sp2_window_20261221/level32/PRODUCTS.md",
+    "finding": "The two defining traces have 49962625 common Laurent relations. Among 4260 surviving dimensions outside the marked algebra 120 are mixed products. The three predicted second gains vanish.",
+    "review": "Test at c8a9f6d. All 99 positive destinations on 75 inputs, including two translations of the earlier relation space. The mixed calculation uses the ordered Ward identities. The inverse-coupling map remains open."
   }
 }
