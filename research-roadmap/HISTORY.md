@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-21 — The full SO(9) and Sp(4) comparison through level 31
+
+The [registered ranks](../algorithms/so9_sp4_window_20261221/REGISTRATION.md) at `02bc20e` are four and three. The [Sp(4) census](../algorithms/sp4_window_20261221/README.md) at `db1d64d` and the [paired calculation](../algorithms/so9_sp4_window_20261221/README.md) at `337d750db8032615063790646a23ddfa4b41130c` give 42,281,388 survivors on each side. Of 1,435 additional symplectic components, [1,365 enter the product span after division](../algorithms/so9_sp4_window_20261221/SATURATION.md). The [physical test](../algorithms/so9_sp4_window_20261221/PHYSICAL.md) covers both weak ends under its current and spectral hypotheses. The eleven-group denominator remains open. The score is 95/100.
+
 ## 2026-12-21 — The full SO(7) and Sp(3) comparison through level 27
 
 [The prior tests](../algorithms/so7_sp3_window_20261221/REGISTRATION.md) at `1159256` fix the seven first ranks and a test of every physical position. The [two endpoint calculations](../algorithms/so7_sp3_window_20261221/README.md) at `cfec56540a43f3bfafe355f76018f82bb9431c41` leave 4,441,142 components per group. The [common product kernel](../algorithms/so7_sp3_window_20261221/SATURATION.md) gives 650 simple zeros on the symplectic side and a quotient of dimension 21 on both sides. The [physical calculation](../algorithms/so7_sp3_window_20261221/PHYSICAL.md) uses the current and separated Ward identities with the stated weak limits. The eleven-group census is incomplete. The score remains 95/100.

@@ -31,6 +31,16 @@ $$
 
 The [map on protected products](../algorithms/so7_sp3_window_20261221/SATURATION.md) accounts for 4,441,121 components on either side. On the symplectic side 650 need division by the loop parameter once. A [rank-two deletion test](../algorithms/so7_sp3_window_20261221/products.txt) rules out the same mechanism for the last 21. At level 26 the orthogonal representative is a classical product with a lifting factor. Its symplectic partner is classically primitive. Neither survivor is a product in the Laurent theory. The [separated Ward tests](../algorithms/so7_sp3_window_20261221/PHYSICAL.md) address possible further lifts under the physical weak-coupling hypotheses. They leave the quotient map at dual couplings open.
 
+## Rank four
+
+The [complete window through 31](../algorithms/so9_sp4_window_20261221/README.md) has 2,486 classical differences among 59,914 physical positions. The [first ranks](../algorithms/so9_sp4_window_20261221/FIRST.md) at lengths ten, twelve and fourteen give
+
+$$
+42\,325\,682-2(8\,363+13\,546+238)=42\,281\,388 .
+$$
+
+The [common Laurent product kernel](../algorithms/so9_sp4_window_20261221/SATURATION.md) has dimension 2,285,064. The products account for 42,281,318 survivors. The quotient has ten components at level 30 and sixty at level 31. At $(E;R_1,R_2,R_3;J_L,J_R)=(14;6,3,3;1,0)$ the [compact comparison](../algorithms/so9_sp4_window_20261221/PHYSICAL.md) leaves one such copy among 858 on either side. The two leading weights have different lengths. The operator map at inverse couplings remains open.
+
 ## One matched sector in every rank from three
 
 For rank $r$, take internal highest charges $(2r-1,2,2)$ and left and right spin weights $(1,0)$ at level $4r+12$. The [rank-three first image](../algorithms/so_sp_product_map_20261221/THREE.md) removes one extra orthogonal copy. From rank four [two first images](../algorithms/sp_product_family_20261221/CURRENT.md) remove both extra copies. On the symplectic side [one classical primitive](../algorithms/sp_product_family_20261221/CONTACTS.md) is a protected product divided by one power of the native loop parameter $\hbar$.

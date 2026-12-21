@@ -16,6 +16,8 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 | [SO(7) through 27](so7_window_20261221/README.md) | 2026-12-21 |
 | [SO(7) and Sp(3) through 27, including both quantum product quotients](so7_sp3_window_20261221/README.md) | 2026-12-21 |
 | [Sp(3) through 27](sp3_window_20261221/README.md) | 2026-12-21 |
+| [SO(9) and Sp(4) through 31, including both quantum product quotients](so9_sp4_window_20261221/README.md) | 2026-12-21 |
+| [Sp(4) through 31](sp4_window_20261221/README.md) | 2026-12-21 |
 | [One matched sector at every rank from four](sp_product_family_20261221/README.md) | 2026-12-21 |
 | [SO(9) and Sp(4) products and currents](sp4_product_20261221/README.md) | 2026-12-21 |
 | [Two and three Cartan directions at all ranks from three](so_sp_cartan_20261221/README.md) | 2026-12-21 |

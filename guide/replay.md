@@ -57,6 +57,14 @@ The short checks use the standard library. The [full replay](../algorithms/so7_s
 (cd algorithms/so7_sp3_window_20261221 && python3 -B -S compare.py && python3 -B -S saturation.py && python3 -B -S physical.py)
 ~~~
 
+## Compare all SO(9) and Sp(4) charges through 31
+
+The short checks use the committed physical weights and diagonal ranks. The [full replay](../algorithms/so9_sp4_window_20261221/README.md#replay) rebuilds the first images and both product tests.
+
+~~~sh
+(cd algorithms/so9_sp4_window_20261221 && python3 -BS saturation.py && python3 -BS physical.py)
+~~~
+
 ## Compare all products in the spin sector
 
 The [short classical check](../algorithms/so7_window_20261221/audit.py) uses only the standard library. The [full product check](../algorithms/so_sp_product_map_20261221/README.md#verification) includes both adjacent spaces, first remainders and the reverse Taylor identity.
