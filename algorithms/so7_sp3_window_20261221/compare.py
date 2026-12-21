@@ -201,7 +201,11 @@ def main(record):
     for v in totals.values():
         S.update(v)
     print(dict(S))
-    assert (S["charges"], S["support"], S["classical_differences"]) == (32198, 11102, 739)
+    assert (S["charges"], S["support"], S["classical_differences"]) == (
+        32198,
+        11102,
+        739,
+    )
     assert [S[k] for k in fields] == [
         4444514,
         4441142,
