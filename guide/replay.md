@@ -1,0 +1,56 @@
+# Reproduce a calculation
+
+[Results by group](README.md) · [Code catalogue](../algorithms/README.md) · [Table catalogue](../data/README.md)
+
+All commands below start at the repository root. Read the requirements in the linked calculation before running a full rank computation.
+
+## Read the two-loop witness
+
+The [level-36 example](../algorithms/g2_d2_20261219/README.md) gives the weights and normalisation. The short test checks the two ordered terms and all four transpose tests. It skips the costly proof that the rank bounds are saturated.
+
+~~~sh
+(cd algorithms/g2_d2_20261219 && python3 -B -u verify.py --quick)
+~~~
+
+For the complete calculation run both commands below. Compare the ranks and duals with the [execution record](../algorithms/g2_d2_20261219/receipt.txt).
+
+~~~sh
+(cd algorithms/g2_d2_20261219 && python3 -B -u verify.py && python3 -B -u checks/run.py)
+~~~
+
+## Count the SU(3) pair
+
+The [ordered rows](../algorithms/su3_window_20261221/level36/data/fates.csv.gz) include both ends of the differential. This reads the published table with the Python standard library.
+
+~~~sh
+python3 -B - <<'PY'
+import csv, gzip
+fields = ('classical', 'd1_in_rank', 'd1_out_rank', 'surviving')
+total = [0] * len(fields)
+with gzip.open('algorithms/su3_window_20261221/level36/data/fates.csv.gz', 'rt') as f:
+    for row in csv.DictReader(f):
+        counts = [int(row[k]) for k in fields]
+        assert counts[0] - counts[1] - counts[2] == counts[3]
+        total = [x+y for x, y in zip(total, counts)]
+assert total == [248278033, 1, 1, 248278031]
+print(dict(zip(fields, total)))
+PY
+~~~
+
+To regenerate the table, use the [singlet calculation and full census](../algorithms/su3_window_20261221/level36/README.md#reproduce). The [rank argument](../algorithms/su3_window_20261221/level36/RANKS.md) explains how the finite-field minors and rational bounds determine the dimensions.
+
+## Check a duality prediction
+
+The [protected comparison](../algorithms/so7_sp3_protected_pairings/README.md) separates the Cartan prediction from the two defining-matrix Wick calculations.
+
+~~~sh
+(cd algorithms/so7_sp3_protected_pairings && python3 -B verify.py | cmp - review.json)
+~~~
+
+## Check the programme score
+
+~~~sh
+python3 -B research-roadmap/unified/score.py --self-test
+~~~
+
+The [scorecard](../research-roadmap/unified/SCORECARD.md) follows the registered dependencies. This command checks the ledger and its controls. Each mathematical claim has its own proof and replay.

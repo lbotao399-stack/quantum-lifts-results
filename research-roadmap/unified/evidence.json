@@ -2419,5 +2419,29 @@
     "path": "algorithms/g2_harmonic_20261221/receipt.txt",
     "finding": "The replay tests all 39069 closure rows and 34070 transpose rows. The determinant of the four displayed residue columns is 91302090, congruent to 87 modulo 251.",
     "review": "Literal Taylor exchanges and native 14-dimensional colour tensors check the path calculation. The previously pinned lower-image quotient is used for the second-page rank."
+  },
+  "su3_through_36": {
+    "title": "Every SU3 length, sign and charge through level 36",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/62bf2599d2e5fdc4bf231d17162fe56d4ee17127/algorithms/su3_window_20261221/level36/README.md",
+    "commit": "62bf2599d2e5fdc4bf231d17162fe56d4ee17127",
+    "path": "algorithms/su3_window_20261221/level36/README.md",
+    "finding": "All 248278033 classical dimensions in 102308 nonzero blocks have stable-image and proper-product decisions. The single rank-one first differential removes two dimensions. All later maps vanish in the relative complex, leaving 248278031.",
+    "review": "The proof exhausts the 118 new Taylor diagrams, with 16 nonempty second-order targets for 22 extra copies. Thirteen tests use full Cartan rank and three use translation."
+  },
+  "su3_through_36_checks": {
+    "title": "Two signed field computations, augmentation and Weyl checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/62bf2599d2e5fdc4bf231d17162fe56d4ee17127/algorithms/su3_window_20261221/level36/receipt.txt",
+    "commit": "62bf2599d2e5fdc4bf231d17162fe56d4ee17127",
+    "path": "algorithms/su3_window_20261221/level36/receipt.txt",
+    "finding": "All 4156 new signed length entries agree. The strongest HGC positive prefix reaches 9839. The rational proof uses lower bounds on cohomology and excludes missed ranks at adjacent endpoints.",
+    "review": "All nine augmented ranks were reconstructed. The generated and reloaded tables match the first-field preflight after decompression."
+  },
+  "su3_physical_36": {
+    "title": "Charge one on the full SU3 perturbative quotient through level 36",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/62bf2599d2e5fdc4bf231d17162fe56d4ee17127/algorithms/su3_window_20261221/level36/PARTNERS.md",
+    "commit": "62bf2599d2e5fdc4bf231d17162fe56d4ee17127",
+    "path": "algorithms/su3_window_20261221/level36/PARTNERS.md",
+    "finding": "After the singlet quotient the 52141 adjacent magnetic and 5681 compact highest rectangles give vanishing charge-one matrices under the stated assumptions.",
+    "review": "The argument uses the weak-coupling current, perturbative transfer and the insertion Ward identity. Both incident multiplicities are corrected. The prerequisite L-D10 is separate."
   }
 }

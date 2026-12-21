@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-21 — SU(3) through 36
+
+The [full calculation](../algorithms/su3_window_20261221/level36/README.md) at `62bf2599d2e5fdc4bf231d17162fe56d4ee17127` adds 89,635,544 classical dimensions, with 6,549 outside the stable image. The only pair lifts at first order. The sixteen nonempty second-order targets give zero. The [two-prime checks](../algorithms/su3_window_20261221/level36/receipt.txt) include every sign at all 118 new diagrams.
+
+The [physical transfer](../algorithms/su3_window_20261221/level36/PARTNERS.md) removes that pair before testing all 52,141 adjacent magnetic rectangles. Together with the earlier SU(4) and exceptional results this covers the charge-one window under the stated hypotheses. L-D10 still requires the full perturbative census, so L-E07 and L-E08 remain unscored. The unified score stays **95/100**.
+
 ## 2026-12-21 — The free radial G2 singlet
 
 The [free Wick projection](../algorithms/g2_harmonic_20261221/README.md) at `6701ee2d6b108467ce3ea84225e259f007e8cb3b` gives a nonzero classical differential on the direct second-order term. A four-row colour determinant has residue 87 modulo 251. Every first correction supplies the opposite differential. This strengthens the existing level-36 result and leaves L-D10 partial at **95/100**.

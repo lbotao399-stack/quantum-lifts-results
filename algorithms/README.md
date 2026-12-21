@@ -1,0 +1,186 @@
+# Calculation catalogue
+
+[Home](../README.md) · [Results by group](../guide/README.md) · [Reproduce a calculation](../guide/replay.md)
+
+Each folder appears once. Dates come from the directory names. Links open the main result where available. The original paths keep the proof inputs and replay scripts together.
+
+[SO and Sp duality](#so-and-sp-duality) · [Unitary groups](#unitary-groups) · [Orthogonal groups](#orthogonal-groups) · [Exceptional groups](#exceptional-groups) · [Currents and higher orders](#currents-and-higher-orders) · [Physical observables](#physical-observables) · [Censuses and finite relations](#censuses-and-finite-relations) · [Linear algebra and verification](#linear-algebra-and-verification)
+
+## SO and Sp duality
+
+[Compare operators and charge conventions](../guide/duality.md)
+
+| Calculation | Folder date |
+|---|---|
+| [Two-flavour Cartan pairing tests](so_sp_cartan_20261221/REGISTRATION.md) | 2026-12-21 |
+| [Quantum product](quantum_product_20261205/README.md) | 2026-12-05 |
+| [Sp(4) incoming completion](sp4_incoming_completion_20261205/README.md) | 2026-12-05 |
+| [Sp(4) incoming frame](sp4_incoming_frame_20261205/README.md) | 2026-12-05 |
+| [Autonomous Sp(3)](autonomous_sp3_20261204/README.md) | 2026-12-04 |
+| [Quantum completion freedom](quantum_completion_freedom_20261204/README.md) | 2026-12-04 |
+| [Quantum monotone audit](quantum_monotone_audit_20261204/README.md) | 2026-12-04 |
+| [Quantum ring strict audit](quantum_ring_strict_audit_20261204/README.md) | 2026-12-04 |
+| [SO(7) and Sp(3) at level 24](so_sp_j24_independent_audit_20261204/README.md) | 2026-12-04 |
+| [Sp(4) discovery](sp4_discovery_20261204/README.md) | 2026-12-04 |
+| [Sp(4) incoming](sp4_incoming_20261204/README.md) | 2026-12-04 |
+| [Sp(4) incoming ranks and formal survival](sp4_quantum_checkpoint_20261204/FINAL_RESULTS.md) | 2026-12-04 |
+| [Sp(4) outgoing](sp4_outgoing_20261204/README.md) | 2026-12-04 |
+| [Symplectic family](symplectic_family_20261204/README.md) | 2026-12-04 |
+| [Symplectic independent](symplectic_independent_20261204/README.md) | 2026-12-04 |
+| [Symplectic relations](symplectic_relations_20261204/README.md) | 2026-12-04 |
+| [SO(7) and Sp(3) protected pairings](so7_sp3_protected_pairings/README.md) | — |
+
+## Unitary groups
+
+[Full SU(3) window](su3_window_20261221/level36/README.md) · [SU(4) proof](su_windows_20261220/FOUR.md)
+
+| Calculation | Folder date |
+|---|---|
+| [SU(3) first-order pair at 36](su3_d1_20261221/README.md) | 2026-12-21 |
+| [SU(3) through level 36](su3_window_20261221/level36/README.md) | 2026-12-21 |
+| [SU(3) primary](su3_primary_20261220/README.md) | 2026-12-20 |
+| [SU(3) through 30 and SU(4) through 28](su_windows_20261220/README.md) | 2026-12-20 |
+| [SU(3) Ward full chain](su3_ward_full_chain_20261213/README.md) | 2026-12-13 |
+| [SU(3) Ward next](su3_ward_next_20261213/RESULTS.md) | 2026-12-13 |
+| [SU(3) continuation](su3_to80_20261213/README.md) | 2026-12-13 |
+| [SU(3) native continuation](su3_native_continuation_20261213/CLOSED_CLASSES.md) | 2026-12-13 |
+| [SU(3) remaining orbits](su3_remaining_orbits_20261213/CARTAN_METHOD.md) | 2026-12-13 |
+| [Physical products](physical_products_20261212/README.md) | 2026-12-12 |
+| [Schur products](schur_products_20261212/README.md) | 2026-12-12 |
+| [SU(3) second reverse Ward](su3_second_reverse_ward_20261207/README.md) | 2026-12-07 |
+| [Su full jet census](su_full_jet_census_20261206/README.md) | 2026-12-06 |
+| [SU(3) coupled rank](su3_coupled_rank_20261205/README.md) | 2026-12-05 |
+| [SU(3) generator](su3_generator_20261124/README.md) | 2026-11-24 |
+| [SU(3) independent prime](su3_independent_prime_20261118/README.md) | 2026-11-18 |
+| [SU(3) second correction](su3_second_correction_20261118/README.md) | 2026-11-18 |
+
+## Orthogonal groups
+
+[Powers at arbitrary rank](power_rule_20261220/RULE.md)
+
+| Calculation | Folder date |
+|---|---|
+| [Orthogonal current](orthogonal_current_20261220/README.md) | 2026-12-20 |
+| [Orthogonal fourth differential](so_d4_20261220/README.md) | 2026-12-20 |
+| [Orthogonal mixed](orthogonal_mixed_20261220/README.md) | 2026-12-20 |
+| [Orthogonal probes](orthogonal_probes_20261220/README.md) | 2026-12-20 |
+| [Power rule](power_rule_20261220/README.md) | 2026-12-20 |
+| [SO(11) through 36](so11_window_20261220/README.md) | 2026-12-20 |
+| [Orthogonal descent](orthogonal_descent_20261219/README.md) | 2026-12-19 |
+| [Orthogonal completion](orthogonal_completion_20261212/README.md) | 2026-12-12 |
+| [Orthogonal first relation](orthogonal_first_relation_20261212/README.md) | 2026-12-12 |
+| [Orthogonal multiplicity](orthogonal_multiplicity_20261212/README.md) | 2026-12-12 |
+| [Packed orthogonal](packed_orthogonal_20261212/README.md) | 2026-12-12 |
+| [Quick orthogonal](quick_orthogonal_20261212/README.md) | 2026-12-12 |
+| [SO(19) first image](so19_first_image_20261208/README.md) | 2026-12-08 |
+| [Orthogonal extremal first](orthogonal_extremal_first_20261204/) | 2026-12-04 |
+| [SO(7) recombination](so7_recombination_20261204/README.md) | 2026-12-04 |
+| [Orthogonal extremal first](orthogonal_extremal_first_20261203/README.md) | 2026-12-03 |
+| [SO(11) source comparison](so11_source_comparison_20261123/README.md) | 2026-11-23 |
+| [SO(6) wrapped giant](so6_wrapped_giant/README.md) | — |
+
+## Exceptional groups
+
+[Second differential](g2_d2_20261219/README.md) · [Exceptional partner test](exceptional_partners_20261220/README.md)
+
+| Calculation | Folder date |
+|---|---|
+| [G₂ harmonic representative](g2_harmonic_20261221/README.md) | 2026-12-21 |
+| [Exceptional partners](exceptional_partners_20261220/README.md) | 2026-12-20 |
+| [G₂ physical current](g2_current_20261220/README.md) | 2026-12-20 |
+| [G₂ singlet with a nonzero second differential](g2_d2_20261219/README.md) | 2026-12-19 |
+| [F₄ continuation](f4_to80_20261213/README.md) | 2026-12-13 |
+| [F₄ matter extension](f4_matter_extension_20261213/README.md) | 2026-12-13 |
+| [F₄ physical review](physical_to80_20261213/F4_REVIEW.md) | 2026-12-13 |
+| [F₄ higher inventory](f4_higher_inventory_20261212/README.md) | 2026-12-12 |
+| [F₄ seventh extension](f4_seventh_extension_20261212/README.md) | 2026-12-12 |
+| [F₄ mixed symmetric](f4_mixed_symmetric_20261207/README.md) | 2026-12-07 |
+| [F₄ adjoint span](f4_adjoint_span_20261205/README.md) | 2026-12-05 |
+| [F₄ complete source](f4_complete_source_20261205/README.md) | 2026-12-05 |
+| [F₄ exterior covariants](f4_exterior_covariants_20261205/IMAGE_TEST.md) | 2026-12-05 |
+| [F₄ incoming completion](f4_incoming_completion_20261205/README.md) | 2026-12-05 |
+| [F₄ scalar product fate](f4_scalar_product_fate_20261205/README.md) | 2026-12-05 |
+| [F₄ tensor independent](f4_tensor_independent_20261205/README.md) | 2026-12-05 |
+| [F₄ terminal](f4_terminal_20261205/README.md) | 2026-12-05 |
+| [F₄ terminal basis](f4_terminal_basis_20261205/README.md) | 2026-12-05 |
+| [F₄ terminal saturation](f4_terminal_saturation_20261205/README.md) | 2026-12-05 |
+| [F₄ third jet injection](f4_third_jet_injection_20261205/PROOF.md) | 2026-12-05 |
+| [F₄ action completion](f4_action_completion_20261204/TRACE_PARTITION_BOUNDS.md) | 2026-12-04 |
+| [F₄ complete action](f4_complete_action_20261204/README.md) | 2026-12-04 |
+| [F₄ native checkpoint](f4_native_checkpoint_20261204/README.md) | 2026-12-04 |
+| [F₄ resume](f4_resume_20261204/README.md) | 2026-12-04 |
+| [Glueball independent completion](glueball_independent_completion_20261204/README.md) | 2026-12-04 |
+| [Glueball products](glueball_products_20261204/README.md) | 2026-12-04 |
+| [F₄ complete source](f4_complete_source_20261124/README.md) | 2026-11-24 |
+
+## Currents and higher orders
+
+[Two-loop supercharge](n4_current_20261221/README.md) · [Instantons](../nonperturbative-lift/README.md)
+
+| Calculation | Folder date |
+|---|---|
+| [Maximal dotted shifts in N=4](n4_current_20261221/README.md) | 2026-12-21 |
+| [Instanton current](instanton_current_20261220/README.md) | 2026-12-20 |
+| [Registration of higher-page tests](next_pages_20261220/REGISTRATION.md) | 2026-12-20 |
+| [Ordered kernels in N=4](n4_d2_20261219/README.md) | 2026-12-19 |
+| [Structural lock](structural_lock_20261212/README.md) | 2026-12-12 |
+| [Transfer](transfer_20261212/README.md) | 2026-12-12 |
+| [Higher lifts](higher_lifts_20261211/README.md) | 2026-12-11 |
+| [Pure jet orders](pure_jet_orders_20261205/README.md) | 2026-12-05 |
+| [Physics rule](physics_rule_20261204/README.md) | 2026-12-04 |
+| [Structural reduction](structural_reduction_20261204/README.md) | 2026-12-04 |
+| [Structural uniform](structural_uniform_20261204/README.md) | 2026-12-04 |
+
+## Physical observables
+
+[Compare six orthogonal ranks](orthogonal_probes_20261220/README.md)
+
+| Calculation | Folder date |
+|---|---|
+| [Physical probes](physical_probes_20261220/README.md) | 2026-12-20 |
+| [Chaos calibration](chaos_calibration_20261211/README.md) | 2026-12-11 |
+| [Chaos observable](chaos_observable_20261208/README.md) | 2026-12-08 |
+| [Chaos calibration](chaos_calibration_20261204/README.md) | 2026-12-04 |
+| [Physical diagnostic](physical_diagnostic_20261204/README.md) | 2026-12-04 |
+| [Physical block](physical_block_20261124/README.md) | 2026-11-24 |
+
+## Censuses and finite relations
+
+[Earlier full-jet bounds](frontier_20261220/G2.md)
+
+| Calculation | Folder date |
+|---|---|
+| [SU(3) and G₂ frontier calculations](frontier_20261220/SU3.md) | 2026-12-20 |
+| [Pro discovery](pro_discovery_20261211/README.md) | 2026-12-11 |
+| [Audit of the orthogonal discovery tests](pr8_c04_c05_audit_20261208/README.md) | 2026-12-08 |
+| [BMN level census](bmn_level_census_20261205/README.md) | 2026-12-05 |
+| [Charge fibre discovery](charge_fibre_discovery_20261205/README.md) | 2026-12-05 |
+| [Discovery character](discovery_character_20261205/README.md) | 2026-12-05 |
+| [Discovery character families](discovery_character_families_20261205/README.md) | 2026-12-05 |
+| [Discovery core](discovery_core_20261205/README.md) | 2026-12-05 |
+| [Discovery identity](discovery_identity_20261205/QUANTUM_SURVIVAL.md) | 2026-12-05 |
+| [Discovery mixed](discovery_mixed_20261205/README.md) | 2026-12-05 |
+| [Discovery quotient](discovery_quotient_20261205/README.md) | 2026-12-05 |
+| [Discovery trace](discovery_trace_20261205/README.md) | 2026-12-05 |
+| [Primitive search continuation](primitive_search_continuation_20261204/README.md) | 2026-12-04 |
+| [Fortuitous duals](fortuitous_duals_20261123/README.md) | 2026-11-23 |
+| [BMN rank certificates](bmn_rank_certificates_20261117/README.md) | 2026-11-17 |
+
+## Linear algebra and verification
+
+[Evidence and replay instructions](../guide/replay.md)
+
+| Calculation | Folder date |
+|---|---|
+| [Full panel evidence](full_panel_evidence_20261212/README.md) | 2026-12-12 |
+| [Full panel timing](full_panel_timing_20261212/README.md) | 2026-12-12 |
+| [Jet minors](jet_minors_20261212/README.md) | 2026-12-12 |
+| [Low memory correction](low_memory_correction_20261212/README.md) | 2026-12-12 |
+| [Performance completion](performance_completion_20261212/README.md) | 2026-12-12 |
+| [Algorithm attack](algorithm_attack_20261204/README.md) | 2026-12-04 |
+| [Common certificates](common_certificates_20261204/README.md) | 2026-12-04 |
+| [Common native engine](common_native_engine_20261204/README.md) | 2026-12-04 |
+| [Common native matrix engine](common_native_matrix_engine_20261204/README.md) | 2026-12-04 |
+| [Native solver](native_solver_20261204/README.md) | 2026-12-04 |
+| [Production speed](production_speed_20261204/) | 2026-12-04 |
+| [Reusable solver](reusable_solver_20261204/README.md) | 2026-12-04 |
