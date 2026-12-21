@@ -1,0 +1,634 @@
+SU(3) and SU(4) protected product image, 21 December 2026, Asia/Shanghai
+From algorithms/su_quantum_20261221 with assertions enabled
+SHA256 paths relative to algorithms
+$ python3 -Bu run.py
+Darwin arm64 3.13.2 0.9.0 2.3.2
+Apple clang version 17.0.0 (clang-1700.6.4.2)
+5e02211cfb2b2add11f19a21688f4dee273e9b4dca768f80880763cbf7ecf366 frontier_20261220/cartan.cpp
+7059223b6a5d08b3cbac10833f3c7975a8ab75f42eabf5fd2b8948bf1ce619bb frontier_20261220/cartan.py
+9a4dedcc1686015c31fd4e61b2af7694586c30de2e3477f8bd045e682e912647 frontier_20261220/census.hpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e frontier_20261220/differential.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce frontier_20261220/field.cpp
+3f04f3dc5a2a5b0050a253a8627188409975662c7a8484be0c036554d65b0e9f frontier_20261220/field.hpp
+86368a23083de17c96aa428db0d6ff3239ec5f422b6f26da3b86033b0da514df frontier_20261220/generated.cpp
+287660d8538afe4c8decdcf300aa11e265d5655e17576ebe414de7edaa5e2fa4 frontier_20261220/maps.cpp
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 frontier_20261220/paths.hpp
+c9c1704b2976e4e96de26969fcb3d131404b6133de3d10f936baa191aab4c516 frontier_20261220/prefix.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 frontier_20261220/products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 frontier_20261220/rank.cpp
+5d86852c92ed474fa1f2c0bb7cead1a1cf4d6d3f425ec401dd91a6afc60a264c frontier_20261220/rank.hpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b frontier_20261220/slots.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe frontier_20261220/tail.cpp
+990dcf667230bac990c7fa4481e5e60598f3c47e2711d09030c5bf2b6fc5ce5b frontier_20261220/tail.hpp
+f996055bddfa33de72648acc5e67355454e2f884ca439d67b9adfc4804aa7925 su3_window_20261221/level35/parents.py
+6e5e5dae3da17e1da44af288740d279487b6cbbee9af1a0d957660b9350f7561 su3_window_20261221/level35/relations.py
+38e7a277659cd3e3a91095f8bf063a27f49c61013586bf30fbb2a73507e9e74b su3_window_20261221/level36/data/fates.csv.gz
+8d0d204e62b74816f61b599d1a5296aec782baaf9cec1b4b06311f4b3ba69353 su3_window_20261221/level36/data/su3-36-cartan.jsonl.gz
+971f41aa36874f87b6bd0e058c021bd34b60e8669cb596dc80869f38013e6c7d su3_window_20261221/level36/data/su3-36.csv.gz
+b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98 su3_window_20261221/level36/data/su3-36.json.gz
+b32721ff46d5802c05afd57489f4b6fcfd775e241eb8157b9fd4a7a09df99fe1 su3_window_20261221/replay.py
+a02ace663ce66afa32d39b3575e1499683efdf73f7eebcb0b84561cdf72556ee su3_window_20261221/window.py
+043b0959d8c6957c04114ab5650d60910dd43c44e2c66b9acb0cb16b23b4a67e su_quantum_20261221/algebra.py
+55597d9e0e57207d47ed7df76053132801450b5f3fef59a3eb8ec20c32f94aa0 su_quantum_20261221/counts.py
+d947b55874ee946a8d2ac6d3d9bb32907879a306eabbd0b61a6e6a0d2b998077 su_quantum_20261221/primary.py
+37e16d45cdf4ac9145084b79f119689c1c5b425910d75274a2c4e8b800533554 su_quantum_20261221/relations.py
+e162b8664cb33faaa8e9456a232aa2426d5de677372dd400488a55383b0b1a24 su_quantum_20261221/review.py
+4a5d262cbf95ec4cd2dcda9cfd32139f2ce5c2164373e7c179ea8f8a0be96d50 su_quantum_20261221/run.py
+55f69edd8b1f7e403e8fbff99530ded7f026d5c3deb2aa4d4bb9fd9e004c084e su_quantum_20261221/tests.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+1810d98a1ff8333b060a2978216a788d202c4ee15fa8fbdad83ebb21ca415344 su_windows_20261220/data/su3.csv.gz
+ccf4026c5029a3325d02200d8ef408ef4fb59fbf0f33b9f9c037dca39c1f4aa6 su_windows_20261220/data/su3.json.gz
+cd86d6a7a3ce8d8829713429e4e891300ca029b440d72e3cd939061623d26448 su_windows_20261220/data/su4.csv.gz
+ba7f249611e6f5bb0eaff50ef2f3d8e643397a42de365a54121e49a26d049d76 su_windows_20261220/data/su4.json.gz
+7a8a97169ff04c535616ca6121fb8815c56eede3306df1bfa0d1510b11c8c9a5 su_windows_20261220/review.py
+SU 3
+(3, 3, 3) free, finite 0 0 translated 0 0 new relation count 0
+(4, 3, 2) free, finite 1 0 translated 0 0 new relation count 1
+(4, 4, 1) free, finite 2 0 translated 0 0 new relation count 2
+(4, 3, 3) free, finite 4 0 translated 1 0 new relation count 3
+(4, 4, 2) free, finite 5 0 translated 3 0 new relation count 2
+(4, 4, 3) free, finite 9 0 translated 6 0 new relation count 3
+(4, 4, 4) free, finite 9 1 translated 6 0 new relation count 2
+excess (2, 2, 2, 2, 2) length 7 states 64
+excess (3, 2, 2, 2, 2) length 7 states 171
+excess (2, 2, 2, 2, 2, 1) length 7 states 84
+excess (3, 3, 2, 2, 2) length 7 states 66
+excess (3, 2, 2, 2, 2, 1) length 7 states 42
+excess (2, 2, 2, 2, 2, 1, 1) length 7 states 3
+excess (3, 3, 3, 2, 2) length 7 states 1
+excess (7, 4, 4) length 10 states 10
+quantum quotient by level [(24, 1), (25, 6), (26, 18), (27, 40), (28, 75), (29, 120), (30, 181)]
+full / stable / difference 15945940 15945499 441
+spin twice, dots each, length 4 0 8 145 54 91 0 0 0
+spin twice, dots each, length 4 1 7 1067 419 633 15 15 15
+spin twice, dots each, length 4 2 6 1238 455 783 0 0 0
+spin twice, dots each, length 4 3 5 254 62 187 5 5 5
+spin twice, dots each, length 4 4 4 6 1 5 0 0 0
+spin twice, dots each, length 3 0 9 162 91 70 1 1 1
+spin twice, dots each, length 3 1 8 1126 633 493 0 0 0
+spin twice, dots each, length 3 2 7 1464 783 655 26 25 25
+spin twice, dots each, length 3 3 6 380 187 193 0 0 0
+spin twice, dots each, length 3 4 5 15 5 10 0 0 0
+spin twice, dots each, length 2 0 10 87 70 17 0 0 0
+spin twice, dots each, length 2 1 9 649 493 156 0 0 0
+spin twice, dots each, length 2 2 8 874 655 219 0 0 0
+spin twice, dots each, length 2 3 7 265 193 70 2 2 2
+spin twice, dots each, length 2 4 6 13 10 3 0 0 0
+SU 4
+(4, 4, 3) free, finite 4 0 translated 0 0 new relation count 4
+(5, 3, 3) free, finite 1 0 translated 0 0 new relation count 1
+(5, 4, 2) free, finite 9 1 translated 0 0 new relation count 8
+(6, 3, 2) free, finite 10 1 translated 0 0 new relation count 9
+(6, 4, 1) free, finite 11 2 translated 0 0 new relation count 9
+(4, 4, 4) free, finite 5 0 translated 4 0 new relation count 1
+(5, 4, 3) free, finite 35 3 translated 14 1 new relation count 19
+(6, 3, 3) free, finite 33 4 translated 11 1 new relation count 19
+(6, 4, 2) free, finite 65 10 translated 30 4 new relation count 29
+(5, 4, 4) free, finite 41 4 translated 27 2 new relation count 12
+(6, 4, 3) free, finite 148 24 translated 98 13 new relation count 39
+(6, 4, 4) free, finite 139 30 translated 108 18 new relation count 19
+excess (4, 2, 2, 2, 2) length 9 states 6
+quantum quotient by level [(28, 6)]
+full / stable / difference 18092279 18092273 6
+spin twice, dots each, length 4 0 10 9512 3871 5641 0 0 0
+spin twice, dots each, length 4 1 9 65606 26069 39084 453 453 453
+spin twice, dots each, length 4 2 8 79751 30794 48957 0 0 0
+spin twice, dots each, length 4 3 7 20905 7033 13615 257 257 257
+spin twice, dots each, length 4 4 6 904 310 594 0 0 0
+spin twice, dots each, length 3 0 11 10027 5641 4356 30 30 30
+spin twice, dots each, length 3 1 10 70618 39084 31534 0 0 0
+spin twice, dots each, length 3 2 9 91623 48957 41895 771 770 770
+spin twice, dots each, length 3 3 8 26189 13615 12574 0 0 0
+spin twice, dots each, length 3 4 7 1272 594 666 12 12 12
+spin twice, dots each, length 2 0 12 5981 4356 1625 0 0 0
+spin twice, dots each, length 2 1 11 43932 31534 12262 136 136 136
+spin twice, dots each, length 2 2 10 59083 41895 17188 0 0 0
+spin twice, dots each, length 2 3 9 18133 12574 5448 111 111 111
+spin twice, dots each, length 2 4 8 983 666 317 0 0 0
+python3 -B cumulative CPU 2.235 maxrss 154206208
+SU 3 1000003 reverse basis False
+highest (4, 4, 4) 3 559 9
+primitive 3
+relation (4, 4, 2) free 75 diagonal 39 cumulative rank 1
+relation (4, 4, 1) free 9 diagonal 7 cumulative rank 2
+SU 3 1000033 reverse basis True
+highest (4, 4, 4) 3 559 9
+primitive 3
+relation (4, 4, 1) free 9 diagonal 7 cumulative rank 1
+relation (4, 4, 2) free 75 diagonal 39 cumulative rank 2
+SU 4 1000003 reverse basis False
+highest (6, 4, 4) 3 4738 139
+primitive 31
+relation (6, 4, 2) free 420 diagonal 287 cumulative rank 12
+relation (6, 4, 1) free 61 diagonal 45 cumulative rank 15
+relation (5, 4, 3) free 821 diagonal 532 cumulative rank 17
+relation (5, 4, 2) free 222 diagonal 168 cumulative rank 18
+relation (5, 4, 1) free 29 diagonal 26 cumulative rank 19
+SU 4 1000033 reverse basis True
+highest (6, 4, 4) 3 4738 139
+primitive 31
+relation (5, 4, 1) free 29 diagonal 26 cumulative rank 1
+relation (5, 4, 2) free 222 diagonal 168 cumulative rank 9
+relation (5, 4, 3) free 821 diagonal 532 cumulative rank 19
+relation (6, 4, 1) free 61 diagonal 45 cumulative rank 19
+relation (6, 4, 2) free 420 diagonal 287 cumulative rank 19
+python3 -B cumulative CPU 5.34 maxrss 154206208
+24 BBBBB 7 -1 [('DDD', 9)]
+30 GDD 10 -1 []
+32 DCCBB 9 -1 [('FEE', 11)]
+32 EDDB 10 -1 [('FEE', 11)]
+32 HDD 11 1 []
+33 GDDA 11 1 []
+34 CCBBBB 9 -1 [('EEDB', 11)]
+34 DBBBBAA 9 -1 [('FDDAA', 11)]
+34 FDDB 11 1 [('GEE', 12)]
+34 HED 11 1 []
+34 IDD 12 -1 []
+35 CBBBBAAA 9 -1 [('EDDAAA', 11)]
+35 DCCBBA 9 -1 [('FEEA', 11)]
+35 FEEA 11 1 []
+35 GEDA 11 1 []
+35 HDDA 12 -1 []
+36 BBBBBBB 9 1 [('CCCBBB', 10), ('EEEB', 12)]
+36 CCCBBAA 9 -1 [('EEEAA', 11)]
+36 DCBBBAA 9 -1 [('FEDAA', 11)]
+36 FEDAA 11 1 []
+36 FEDB 11 1 [('GFE', 12)]
+36 GDDB 11 1 [('HEE', 12)]
+36 GDDB 12 -1 [('HEE', 13)]
+36 HEE 12 -1 []
+36 IED 12 -1 []
+36 JDD 13 1 []
+levels [(24, 1), (25, 6), (26, 18), (27, 40), (28, 75), (29, 120), (30, 181), (31, 288), (32, 486), (33, 886), (34, 1719), (35, 3372), (36, 6547)]
+all {'classical': 248278033, 'stable': 248264292, 'survive': 248278031, 'protected': 248264292, 'quotient': 13739} rows in quotient 2495
+su3-quotient.csv.gz uncompressed 120d9241c62a40d5fb1d2445e7e1540546f0a60315a70e431dd17460b27a7e0a
+python3 -B cumulative CPU 7.841 maxrss 154206208
+c++ -std=c++17 cumulative CPU 8.808 maxrss 154206208
+c++ -std=c++17 cumulative CPU 9.851 maxrss 182009856
+c++ -std=c++17 cumulative CPU 10.57 maxrss 182009856
+c++ -std=c++17 cumulative CPU 11.671 maxrss 190087168
+c++ -std=c++17 cumulative CPU 12.826 maxrss 190087168
+c++ -std=c++17 cumulative CPU 13.831 maxrss 190087168
+c++ -std=c++17 cumulative CPU 14.61 maxrss 190087168
+c++ -std=c++17 cumulative CPU 15.609 maxrss 190087168
+c++ -std=c++17 cumulative CPU 16.535 maxrss 190087168
+c++ -std=c++17 cumulative CPU 17.102 maxrss 190087168
+prime 251 14
+cartan table cumulative CPU 53.991 maxrss 190087168
+5267 Cartan operator matrices
+maps table cumulative CPU 62.078 maxrss 190087168
+table 24609b13d98165538d9d1757f9bdb2a7ee4b0f5ae9a1a3fe0e0bc31f20c6b299
+routes f8119d4d293266173b24d26c718171b724fa4a3df2c0633d52a9d0341eb18fd6
+operations 8f51f97619359b6fd2805b04ea6bc25d5675a788988a3133b986fca6c333ef6a
+nodes, nonempty maps, all maps 750 5267 5311
+DDD 9 diagonal 0 finite 1 columns 5
+  (1, 2) remaining 4
+  (2, 2) remaining 3
+  (2, 3) remaining 2
+  (1, 2, 3) remaining 1
+end DDD 9 columns, independent relations, finite, slack 5 4 1 0
+relation and quotient digests 6e6749c1e0bed6d674270a0fec4f8c2607dcd228b1fd64aeefa5f649266ed44e b7e59fb313b13bf59023439c0b19b65cad0eb2a393f1e38a75b636ec2f34c415
+DDDA 9 diagonal 1 finite 2 columns 21
+  (1, 1) remaining 20
+  (1, 2) remaining 15
+  (1, 3) remaining 13
+  (2, 2) remaining 10
+  (2, 3) remaining 8
+  (1, 2, 2) remaining 5
+  (1, 2, 3) remaining 3
+  (1, 1, 3, 3) remaining 2
+end DDDA 9 columns, independent relations, finite, slack 21 19 2 0
+relation and quotient digests ec1ac898df43b6798069b578849d159af046c6c6dc991be4baa838c5020ad283 1c1baaf9cee52a67987dba471f52e09d4d9c7efb9b2596f6c7ce1a728976ab0a
+EDD 9 diagonal 0 finite 1 columns 13
+  (1, 1) remaining 12
+  (1, 2) remaining 8
+  (1, 3) remaining 6
+  (2, 2) remaining 5
+  (2, 3) remaining 4
+  (1, 2, 2) remaining 2
+  (1, 2, 3) remaining 1
+end EDD 9 columns, independent relations, finite, slack 13 12 1 0
+relation and quotient digests 88d89253f183d1331e6605c41ff3cc6be13f98b35128e20507d7675048e24929 6b96de52de242055ec63395671c41638b9a0455c876fca3313c5ac5292b33c95
+DDDAA 9 diagonal 16 finite 17 columns 65
+  (1, 1) remaining 58
+  (1, 2) remaining 43
+  (1, 3) remaining 40
+  (2, 2) remaining 35
+  (2, 3) remaining 32
+  (1, 2, 2) remaining 24
+  (1, 2, 3) remaining 18
+  (1, 1, 3, 3) remaining 17
+end DDDAA 9 columns, independent relations, finite, slack 65 48 17 0
+relation and quotient digests 743be742528611bd6652657e4037e89fdf6f85de265559788e6712685d1eef6a 0cf7ec32a816861960af3fb587009707f7fc46749ebdfe3af50b2c12d81eaebc
+EDDA 9 diagonal 14 finite 15 columns 63
+  (1, 1) remaining 49
+  (1, 2) remaining 33
+  (1, 3) remaining 28
+  (2, 2) remaining 26
+  (2, 3) remaining 25
+  (1, 2, 2) remaining 19
+  (1, 2, 3) remaining 15
+end EDDA 9 columns, independent relations, finite, slack 63 48 15 0
+relation and quotient digests 656fd1ea3021c357d3d3a04f48f4d3f65ddb8846cd538fde095b020192579f68 09f6b67779d5ef6cf87a2b5738d92beba74673d93a60526fded4719dafae1c89
+EED 9 diagonal 1 finite 2 columns 9
+  (1, 1) remaining 7
+  (1, 2) remaining 4
+  (1, 3) remaining 3
+  (1, 2, 2) remaining 2
+end EED 9 columns, independent relations, finite, slack 9 7 2 0
+relation and quotient digests dbb90434d4b5fe881ed8af6eeda4edb3fd14777b3a17d7b3a8e6ae97b07fba54 3784267a60579e61391e1e3cb2c0cf12a9b34a1d70774f422ffb7b389b38edad
+CCCBBB 10 diagonal 6 finite 6 columns 49
+  (1, 2) remaining 45
+  (2, 2) remaining 27
+  (2, 3) remaining 24
+  (3, 3) remaining 23
+  (1, 2, 2) remaining 12
+  (1, 2, 3) remaining 7
+end CCCBBB 10 columns, independent relations, finite, slack 49 42 6 1
+relation and quotient digests 0f690996285224de184eb67d71c4d63b68897251692ec0adea8d9a9686f4f3a8 7eb0492227c48aa9f7c128c94e957950b6255ee22747be1312822f99df758fd3
+EDDAA 9 diagonal 69 finite 70 columns 221
+  (1, 1) remaining 151
+  (1, 2) remaining 110
+  (1, 3) remaining 98
+  (2, 2) remaining 95
+  (2, 3) remaining 93
+  (1, 2, 2) remaining 80
+  (1, 2, 3) remaining 71
+  (1, 1, 2, 2) remaining 70
+end EDDAA 9 columns, independent relations, finite, slack 221 151 70 0
+relation and quotient digests 6250fbf83a0fac15dadeeda626a80494e8cf9446ae46a7cf4f41b777aaae2ab5 3d755e2da3a16330b3e27304922d1abb8b79cf48da164adcc25715cf06d76e9b
+EEDA 9 diagonal 16 finite 17 columns 58
+  (1, 1) remaining 32
+  (1, 2) remaining 22
+  (1, 3) remaining 20
+  (1, 2, 2) remaining 18
+  (1, 2, 3) remaining 17
+end EEDA 9 columns, independent relations, finite, slack 58 41 17 0
+relation and quotient digests 3ed262b7851f6ccebcfdd4ed7509218e27ed649f29463eddca8b1ddc7563dc0f e1ad7baac2096d26dd35d400c2ac9bdea5dbd77dbe104bd34473b47b5ca74a5e
+EEE 9 diagonal 0 finite 1 columns 3
+  (1, 1) remaining 2
+  (1, 2) remaining 1
+end EEE 9 columns, independent relations, finite, slack 3 2 1 0
+relation and quotient digests eaf1915cf23314e6e1806365cb8bd402cdcab04da610be6926ce40368ef2f596 85f90dfea1d8027e1463e5ca971a250110a20df0119d204a74220bc63516d15b
+EEE 10 diagonal 0 finite 1 columns 5
+  (1, 2) remaining 3
+  (2, 2) remaining 2
+  (1, 2, 3) remaining 1
+end EEE 10 columns, independent relations, finite, slack 5 4 1 0
+relation and quotient digests 04c21b65d36e4d3c0793e818d200a9f00fbdb1fc4cc77d8b31fd5885937e0d62 e59445ae3fdcc8aac3b53f6483cf2a57f6ea9b417244dfc45a862cb877f62a6d
+EDDAAA 11 diagonal 48 finite 49 columns 643
+  (1, 1) remaining 633
+  (1, 2) remaining 514
+  (1, 3) remaining 441
+  (2, 2) remaining 239
+  (2, 3) remaining 68
+  (3, 3) remaining 54
+  (1, 2, 3) remaining 49
+end EDDAAA 11 columns, independent relations, finite, slack 643 594 49 0
+relation and quotient digests d9e8ae7b4a09ec2a4aef7ef10ee7d306f71a0bf8f5a3ffba6239317f5636a86d bf6d6dbe5f28a259a8d8db4d57192cbd098d7ca716381df222be31c9df299e70
+EEDB 11 diagonal 16 finite 17 columns 259
+  (1, 1) remaining 253
+  (1, 2) remaining 192
+  (1, 3) remaining 158
+  (2, 2) remaining 84
+  (2, 3) remaining 27
+  (3, 3) remaining 23
+  (1, 2, 3) remaining 17
+end EEDB 11 columns, independent relations, finite, slack 259 242 17 0
+relation and quotient digests d646261712ac798900291db55a08ac630a9a840e749243e7dc4ee0202604434c 58374e7eb42fe600809d8c98eacc2dca63ea4cf0082760fa723a00532f5e9860
+FDDAA 11 diagonal 62 finite 63 columns 660
+  (1, 1) remaining 633
+  (1, 2) remaining 479
+  (1, 3) remaining 393
+  (2, 2) remaining 215
+  (2, 3) remaining 81
+  (3, 3) remaining 72
+  (1, 2, 3) remaining 63
+end FDDAA 11 columns, independent relations, finite, slack 660 597 63 0
+relation and quotient digests 3207cf3ff961a86871d4dcf6b554e075812cf890920f1d0c85636d70dcb3394b c532ff7ac57567d01834a1f43f8080eefb364765f077ff224fec344e8a9b12d6
+FEE 10 diagonal 1 finite 2 columns 12
+  (1, 1) remaining 9
+  (1, 2) remaining 4
+  (1, 3) remaining 3
+  (1, 2, 2) remaining 2
+end FEE 10 columns, independent relations, finite, slack 12 10 2 0
+relation and quotient digests ca76a5ee89272664fe2308d5e3c6d3a1b783f8c8c19c868668539d0b95a524b5 0f806fd01c2fd5761d9af046d175c09ba91b257c81bde986614ce3d9f7c38b6c
+FEE 11 diagonal 0 finite 1 columns 20
+  (1, 2) remaining 13
+  (1, 3) remaining 10
+  (2, 2) remaining 6
+  (2, 3) remaining 2
+  (1, 2, 3) remaining 1
+end FEE 11 columns, independent relations, finite, slack 20 19 1 0
+relation and quotient digests 997290de85630709f2a058548d2f6eefbc9a574c7b1015956a38a4c592836501 a1ae46985d3b03c9ff7f3a3fd8e4abd88ab684bdbe4aff59c03e3593e975c21b
+EEEAA 11 diagonal 15 finite 17 columns 187
+  (1, 1) remaining 174
+  (1, 2) remaining 119
+  (1, 3) remaining 94
+  (2, 2) remaining 54
+  (2, 3) remaining 30
+  (3, 3) remaining 28
+  (1, 2, 2) remaining 25
+  (1, 2, 3) remaining 17
+end EEEAA 11 columns, independent relations, finite, slack 187 170 17 0
+relation and quotient digests 8c9ef23b5d369b0e1f68c5a4a885babadb0bc228f6474af0aa40224a62aafb54 c4556f9af91ace48b522cef2c120472bbdfd055d9d88bdedbad9463331047318
+EEEB 12 diagonal 1 finite 1 columns 126
+  (1, 2) remaining 100
+  (1, 3) remaining 82
+  (2, 2) remaining 43
+  (2, 3) remaining 2
+  (3, 3) remaining 1
+end EEEB 12 columns, independent relations, finite, slack 126 125 1 0
+relation and quotient digests 9330d147db3bc221557aade91f55552241cedd4c5efca83007df6924d57d4e5e 353eff34a619f213005d1aeebf4f1adb712e47fb895d1c5a46235888fa53e59e
+FEDAA 11 diagonal 166 finite 168 columns 1139
+  (1, 1) remaining 1010
+  (1, 2) remaining 701
+  (1, 3) remaining 546
+  (2, 2) remaining 353
+  (2, 3) remaining 232
+  (3, 3) remaining 227
+  (1, 2, 2) remaining 205
+  (1, 2, 3) remaining 170
+  (1, 3, 3) remaining 168
+end FEDAA 11 columns, independent relations, finite, slack 1139 971 168 0
+relation and quotient digests a2965360caae0d9b57a54bb8017f62cb9598a0be297de0238cc40591c91f2789 62394955924365f360270b41f4d52c2eb2e6b012c5f245fd258a8809394835b7
+FEEA 11 diagonal 7 finite 10 columns 127
+  (1, 1) remaining 114
+  (1, 2) remaining 70
+  (1, 3) remaining 51
+  (2, 2) remaining 30
+  (2, 3) remaining 20
+  (1, 2, 2) remaining 16
+  (1, 2, 3) remaining 10
+end FEEA 11 columns, independent relations, finite, slack 127 117 10 0
+relation and quotient digests 1edcf1f998ce43028c89e53a62a6824faa6ef1ddfa32304b12b88b366b7c7d05 6b8946f9e723dbf3f9b370fc0ac574a76fb50f1b04a375c73a824c363a3a78d0
+GEE 12 diagonal 0 finite 0 columns 40
+  (1, 2) remaining 29
+  (1, 3) remaining 21
+  (2, 2) remaining 10
+  (2, 3) remaining 0
+end GEE 12 columns, independent relations, finite, slack 40 40 0 0
+relation and quotient digests 756fcad410b5826d0b3f78c0e6885a005c6864cc82541a7e9f295ade0e9e8c63 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+GFE 12 diagonal 1 finite 1 columns 49
+  (1, 1) remaining 46
+  (1, 2) remaining 29
+  (1, 3) remaining 18
+  (2, 2) remaining 8
+  (2, 3) remaining 2
+  (1, 2, 3) remaining 1
+end GFE 12 columns, independent relations, finite, slack 49 48 1 0
+relation and quotient digests e11210a29e66de77d0af1c2eb2d423c3cf79eff2ed89e6a5aba6e97746b51d90 b92f4f423b83cb303d4c4a2f9d98a007e2b91845ff5ecde53af22faa98a2978e
+HEE 12 diagonal 1 finite 1 columns 50
+  (1, 1) remaining 45
+  (1, 2) remaining 27
+  (1, 3) remaining 17
+  (2, 2) remaining 8
+  (2, 3) remaining 3
+  (1, 2, 2) remaining 2
+  (1, 2, 3) remaining 1
+end HEE 12 columns, independent relations, finite, slack 50 49 1 0
+relation and quotient digests 61958b92e92e7dd258466c284296c178c455e935c0e10ac0e0a49fb7710106a6 c802e3633d5a02a3e8cf353d64840e05ad1253145352e5c4878019d51d0c8218
+HEE 13 diagonal 0 finite 0 columns 61
+  (1, 1) remaining 60
+  (1, 2) remaining 44
+  (1, 3) remaining 32
+  (2, 2) remaining 18
+  (2, 3) remaining 0
+end HEE 13 columns, independent relations, finite, slack 61 61 0 0
+relation and quotient digests 4ed7b425b86d763e693a69ba954c7233a6bf78a1aa9d201e93994ebd829e9936 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+verified 251
+python3 -B cumulative CPU 95.13 maxrss 1232797696
+prime 239 14
+cartan table cumulative CPU 132.739 maxrss 1232797696
+5267 Cartan operator matrices
+maps table cumulative CPU 140.974 maxrss 1232797696
+table d0dc3d4e212c98ea1330072f87b85637c41c0788eaa1233a2d1639cffab4d02e
+routes f8119d4d293266173b24d26c718171b724fa4a3df2c0633d52a9d0341eb18fd6
+operations 2dc3354c36c3b77fefda4a02f748bacb23017ebf566280444132bff4d5b7a857
+nodes, nonempty maps, all maps 750 5267 5311
+DDD 9 diagonal 0 finite 1 columns 5
+  (2, 3) remaining 4
+  (2, 2) remaining 3
+  (1, 2) remaining 2
+  (1, 3, 2) remaining 1
+end DDD 9 columns, independent relations, finite, slack 5 4 1 0
+relation and quotient digests f9d48ce051a2ea91b0bc873725f275e5cd9e9402dad72c90fbd517fbb31be0de b7e59fb313b13bf59023439c0b19b65cad0eb2a393f1e38a75b636ec2f34c415
+DDDA 9 diagonal 1 finite 2 columns 21
+  (2, 3) remaining 19
+  (2, 2) remaining 16
+  (1, 3) remaining 14
+  (1, 2) remaining 8
+  (1, 3, 2) remaining 4
+  (1, 2, 2) remaining 3
+  (1, 1, 3, 3) remaining 2
+end DDDA 9 columns, independent relations, finite, slack 21 19 2 0
+relation and quotient digests 66221d15939fa675adea41de680e0719d56d3b5bb1ff6cb060f493fce9684e96 d7e97c7562179448e3f6adf1464ff5abc3344a1a8122834b7275ab81d751321a
+EDD 9 diagonal 0 finite 1 columns 13
+  (2, 3) remaining 12
+  (2, 2) remaining 11
+  (1, 3) remaining 9
+  (1, 2) remaining 4
+  (1, 3, 2) remaining 1
+end EDD 9 columns, independent relations, finite, slack 13 12 1 0
+relation and quotient digests 7b50e84d0f40e5a9aa441e3858e31d3bd844b5b685767052ff0ab7ad66bb6ceb d0cfdba1cd2d63cf30dff1322676309db9dc9361bfa442be46fcced0b4abd195
+DDDAA 9 diagonal 16 finite 17 columns 65
+  (2, 3) remaining 62
+  (2, 2) remaining 57
+  (1, 3) remaining 54
+  (1, 2) remaining 36
+  (1, 1) remaining 32
+  (1, 3, 2) remaining 22
+  (1, 2, 2) remaining 18
+  (1, 1, 3, 3) remaining 17
+end DDDAA 9 columns, independent relations, finite, slack 65 48 17 0
+relation and quotient digests af47f9494cb149c6802402dc93443a3bbbed10d25f28b953f6e14759780c316a 8f55de172948ea6b3f56e0f1aa365c42f85b6fa7b296a7b8abf887e5ea64dbab
+EDDA 9 diagonal 14 finite 15 columns 63
+  (2, 3) remaining 62
+  (2, 2) remaining 60
+  (1, 3) remaining 53
+  (1, 2) remaining 30
+  (1, 1) remaining 25
+  (1, 3, 2) remaining 17
+  (1, 2, 2) remaining 15
+end EDDA 9 columns, independent relations, finite, slack 63 48 15 0
+relation and quotient digests 975818e18fd1a966215b819ab058aa1875e8787929a00ecc4d616ae7afc017d3 b11ddcc54762c939cd5dc7692fe557fe1049335a2d8ee1fd18d9b44ea91cb4dd
+EED 9 diagonal 1 finite 2 columns 9
+  (1, 3) remaining 8
+  (1, 2) remaining 3
+  (1, 3, 2) remaining 2
+end EED 9 columns, independent relations, finite, slack 9 7 2 0
+relation and quotient digests 86690a45d786facf255d482610af1911766af92d8ae2466bb265da3ce206dda3 c689b6680887e4b0d2c1d9235e333ab794fbe0beb6cfd837e8e94fa72b003770
+CCCBBB 10 diagonal 6 finite 6 columns 49
+  (3, 3) remaining 48
+  (2, 3) remaining 45
+  (2, 2) remaining 27
+  (1, 2) remaining 23
+  (1, 3, 2) remaining 17
+  (1, 2, 2) remaining 7
+end CCCBBB 10 columns, independent relations, finite, slack 49 42 6 1
+relation and quotient digests 73c9c12253dcf92163ca3903e659571a2a919aef5e871104bfc00858364a798e 6e0705496fb6e8a83fb9f5f0d8b0b463d5e1ab2256c6b41675bc5b96c1a6d7df
+EDDAA 9 diagonal 69 finite 70 columns 221
+  (2, 3) remaining 219
+  (2, 2) remaining 216
+  (1, 3) remaining 201
+  (1, 2) remaining 139
+  (1, 1) remaining 93
+  (1, 3, 2) remaining 80
+  (1, 2, 2) remaining 71
+  (1, 1, 3, 2) remaining 70
+end EDDAA 9 columns, independent relations, finite, slack 221 151 70 0
+relation and quotient digests dbd49e835298e74a14b89903db0d57b162baf3348b1ae38c19d79a08b12e7024 d727b023aac4601ef8ab508814472e46ea65a89bb89db2b2df2a07d4a7a49555
+EEDA 9 diagonal 16 finite 17 columns 58
+  (1, 3) remaining 55
+  (1, 2) remaining 36
+  (1, 1) remaining 20
+  (1, 3, 2) remaining 18
+  (1, 2, 2) remaining 17
+end EEDA 9 columns, independent relations, finite, slack 58 41 17 0
+relation and quotient digests 03b93c02739aeef81e5f85705896c3f9a7cd94a06dd536fbeee57b1381f1d9a9 d8b7287b0916979e3a5f13097b4c59feb698dd6369f1fcd6d2f4081f12cc7e06
+EEE 9 diagonal 0 finite 1 columns 3
+  (1, 2) remaining 2
+  (1, 1) remaining 1
+end EEE 9 columns, independent relations, finite, slack 3 2 1 0
+relation and quotient digests d6cb66dfe8ce675c23aeb787a4f438d68118d5517c05006bd0dc0dfb443c73bd 55190af934c93dc7400a9e221de055196756220aa19ed4abf8773601b416cba2
+EEE 10 diagonal 0 finite 1 columns 5
+  (2, 2) remaining 4
+  (1, 2) remaining 2
+  (1, 3, 2) remaining 1
+end EEE 10 columns, independent relations, finite, slack 5 4 1 0
+relation and quotient digests 75332706f4dc71c1a0efa8fafcd3b3a71a20eae6fece20637fe990f4c3066a95 e59445ae3fdcc8aac3b53f6483cf2a57f6ea9b417244dfc45a862cb877f62a6d
+EDDAAA 11 diagonal 48 finite 49 columns 643
+  (3, 3) remaining 610
+  (2, 3) remaining 386
+  (2, 2) remaining 201
+  (1, 3) remaining 137
+  (1, 2) remaining 54
+  (1, 3, 3) remaining 49
+end EDDAAA 11 columns, independent relations, finite, slack 643 594 49 0
+relation and quotient digests 0284d1b775db12134d6cd3bcbb00ec7936ecfb350544fea272f81bdb86777f4e f5fda296aff36a4d7c421a281c855735c816c31aecf3c3c5a501024099e2bbf4
+EEDB 11 diagonal 16 finite 17 columns 259
+  (3, 3) remaining 253
+  (2, 3) remaining 183
+  (2, 2) remaining 103
+  (1, 3) remaining 68
+  (1, 2) remaining 23
+  (1, 3, 3) remaining 17
+end EEDB 11 columns, independent relations, finite, slack 259 242 17 0
+relation and quotient digests ca0f362004588752a7a5c61142e3ef61c17db4637ceceb19af73806ae072d44b 5f1cd196c85043ca19dd5cf443ea03b8a7e7803dbcf517534257231488dfa0f2
+FDDAA 11 diagonal 62 finite 63 columns 660
+  (3, 3) remaining 644
+  (2, 3) remaining 454
+  (2, 2) remaining 275
+  (1, 3) remaining 179
+  (1, 2) remaining 72
+  (1, 3, 3) remaining 63
+end FDDAA 11 columns, independent relations, finite, slack 660 597 63 0
+relation and quotient digests 9616b0fb54841f415856e89b4dccb7674d5536f55bdb6fa98e957f7cc45e4bc0 3a4bf2f89fd519538b07139d0d5a4d540c0c53d41e7b5bba6da4362d716e2aaa
+FEE 10 diagonal 1 finite 2 columns 12
+  (1, 3) remaining 11
+  (1, 2) remaining 4
+  (1, 1) remaining 3
+  (1, 2, 2) remaining 2
+end FEE 10 columns, independent relations, finite, slack 12 10 2 0
+relation and quotient digests 2ebd45404dbe9b2905552768ecd7e0eeba6c2857cc1475f4e20fa2b8119f38d5 8bd40eebf24d1d951353b7fd11d323549de080fffda9da4898a4d2091c506a81
+FEE 11 diagonal 0 finite 1 columns 20
+  (2, 3) remaining 16
+  (2, 2) remaining 10
+  (1, 3) remaining 7
+  (1, 2) remaining 2
+  (1, 3, 2) remaining 1
+end FEE 11 columns, independent relations, finite, slack 20 19 1 0
+relation and quotient digests 16da299ca52ecf359752b28aebe95eef44c186f12384b8d5be8dfc4824612597 cf7319f3c7eff8cd9fdc46152ba67bd2ff79a0c0ef9b4a01183c81b4433fb284
+EEEAA 11 diagonal 15 finite 17 columns 187
+  (3, 3) remaining 184
+  (2, 3) remaining 158
+  (2, 2) remaining 117
+  (1, 3) remaining 86
+  (1, 2) remaining 28
+  (1, 3, 3) remaining 26
+  (1, 3, 2) remaining 17
+end EEEAA 11 columns, independent relations, finite, slack 187 170 17 0
+relation and quotient digests 182e887c7f81372fba070d11ab6e1d98b01f00300f5f4fc5f1897ffb9ee1942a 905a591c2d5c18fb94777229a14c33a8e3e7dadf5c15677caf0832a65c1ad562
+EEEB 12 diagonal 1 finite 1 columns 126
+  (3, 3) remaining 112
+  (2, 3) remaining 45
+  (2, 2) remaining 4
+  (1, 3) remaining 1
+end EEEB 12 columns, independent relations, finite, slack 126 125 1 0
+relation and quotient digests 0c418eb3278c7a712e69e82fde82810ca2bfa6db7516c86a6a3db7fb4fe13f8e 2a0a17168725d9643f4e6528566f6815130a66488c9108bc3a477ca091928158
+FEDAA 11 diagonal 166 finite 168 columns 1139
+  (3, 3) remaining 1133
+  (2, 3) remaining 987
+  (2, 2) remaining 782
+  (1, 3) remaining 564
+  (1, 2) remaining 227
+  (1, 3, 3) remaining 208
+  (1, 3, 2) remaining 168
+end FEDAA 11 columns, independent relations, finite, slack 1139 971 168 0
+relation and quotient digests 9b47cd55b37caaca41da60f6cd68120062d85c2e22871cf828f2955548ea6b07 14e5f4db7874a22bfa4cf247e3df5f77190b20a11148ab129a91fcaa48686fcb
+FEEA 11 diagonal 7 finite 10 columns 127
+  (2, 3) remaining 116
+  (2, 2) remaining 95
+  (1, 3) remaining 67
+  (1, 2) remaining 20
+  (1, 3, 3) remaining 19
+  (1, 3, 2) remaining 10
+end FEEA 11 columns, independent relations, finite, slack 127 117 10 0
+relation and quotient digests 542393ae18c2e3b04b97202deee919a936d52e5765c1fe90bf779b5bc05275b2 690a577d84f454c85d9e538ffb7652941a8100ccf87120e06f36152ec2cb30ec
+GEE 12 diagonal 0 finite 0 columns 40
+  (3, 3) remaining 37
+  (2, 3) remaining 19
+  (2, 2) remaining 3
+  (1, 3) remaining 0
+end GEE 12 columns, independent relations, finite, slack 40 40 0 0
+relation and quotient digests 756fcad410b5826d0b3f78c0e6885a005c6864cc82541a7e9f295ade0e9e8c63 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+GFE 12 diagonal 1 finite 1 columns 49
+  (3, 3) remaining 48
+  (2, 3) remaining 42
+  (2, 2) remaining 27
+  (1, 3) remaining 13
+  (1, 2) remaining 2
+  (1, 3, 3) remaining 1
+end GFE 12 columns, independent relations, finite, slack 49 48 1 0
+relation and quotient digests 49724b74d24daed467e844f9d1be35edb5ff03966915fd71f1249f143f9b0bff 3b819bfc7463a05fc5bf1c186964937af3f5258a8915592bb85043a6c9594755
+HEE 12 diagonal 1 finite 1 columns 50
+  (2, 3) remaining 44
+  (2, 2) remaining 32
+  (1, 3) remaining 17
+  (1, 2) remaining 3
+  (1, 3, 3) remaining 1
+end HEE 12 columns, independent relations, finite, slack 50 49 1 0
+relation and quotient digests 75fbc031fb2310b2a0b57d4bc9839401d4d6dc3c9b09e5b72c2722f0f7905e8e fc716af86c7b7e22358753df7e50d8b788d2490d65e17cf11fdbd8129cdb667d
+HEE 13 diagonal 0 finite 0 columns 61
+  (3, 3) remaining 50
+  (2, 3) remaining 1
+  (1, 3) remaining 0
+end HEE 13 columns, independent relations, finite, slack 61 61 0 0
+relation and quotient digests 4ed7b425b86d763e693a69ba954c7233a6bf78a1aa9d201e93994ebd829e9936 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+verified 239
+python3 -B cumulative CPU 161.883 maxrss 1232797696
+verified full relation check
+exit 0
+
+$ python3 -B -S review.py
+BBBBBB 7 428 201 227 0 0 0
+CCCBB 8 4238 2051 2172 15 15 15
+BBBBBBB 9 1481 958 522 0 0 1
+CCCBBB 9 37060 19214 17846 0 0 0
+CCCBBB 10 27710 17846 9858 6 6 6
+removed from excess (36, 0, 0, 6, 6, 6, 11, -1) 1
+removed from excess (36, 4, 4, 2, 2, 2, 9, 1) 1
+verified all 2495 rows by two vertical strips and three-flavour branching
+exit 0
+
+Additional SHA256 digests relative to algorithms
+6a91d00ba49c31b6b109126a684dd4932855f18cdb664d7989948da08e404797 su_quantum_20261221/singlet/action.cpp
+1ff6f4c80dc5025ed364307b618e44e7e108c110bfc566ab4fff36cc72e93d85 su_quantum_20261221/singlet/contact.hpp
+435059c9b21f278a7c003997d43a8228a0413f455581c14fa69ee8d856d81a71 su_quantum_20261221/singlet/dotted.hpp
+8e22b977c30e2dca5aea5f8c65e0edd6bc321b1e828ce65d0b2896770f6fd936 su_quantum_20261221/singlet/dual.py
+02be69068878acd4a996927abb7c8487b93a26f3460a3147c4dad729bf3d2b48 su_quantum_20261221/singlet/labelled.py
+23a8aeceb8b96eff84c6119d7687fa8995ee44eef65672b9586c7bcae408f092 su_quantum_20261221/singlet/products.cpp
+d7c3479d3f10f4c25189e436d927a3384f854410f343fe351d940516626342da su_quantum_20261221/singlet/run.py
+d5576f98f7c5104b233fe76861a884e83e95198571cb2aa8caddf7b1bd6bb0ad su_quantum_20261221/singlet/witness-239.json.gz
+97d9ea913de227b235f2c9e8f5bed62b26c0037ba6e1782fd577b2dfda9c6241 su_quantum_20261221/singlet/witness-251.json.gz
+69fc65bff865b436f4762eb4a678f9145f56b8e091626e307617bb3bbd043b19 su_quantum_20261221/su3-quotient.csv.gz
