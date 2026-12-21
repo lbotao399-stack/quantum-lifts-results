@@ -56,12 +56,12 @@ The [first registration](../so9_sp4_33_20261221/REGISTRATION.md) and [two later 
 | Input at length 14 | $SO(9)$ | $Sp(4)$ | Result |
 |---|---|---|---|
 | $EEEA$ | Second to $CCCBBA$ | None | 17 common liftable directions, as predicted |
-| $FEE$ | Second to $DCCBB$ | First to $EDDB$ | The no-gain prediction fails on **both** sides. The remaining 29 directions agree. Equality of the original two 30-dimensional kernels is open. |
+| $FEE$ | Second to $DCCBB$ | First to $EDDB$ | The no-gain prediction fails on **both** sides. The remaining 29 directions agree. The [original 30-dimensional kernels](common/README.md#the-two-leading-lines) are distinct. |
 | $GFC$ | None | First to $FEBB$ | 90 common liftable directions, as predicted |
 | $GECA$ | None | First to $FDBBA$ | 191 common liftable directions, as predicted |
-| $FFCA$ | None | First to $EEBBA$ | Predicted rank confirmed. At least 83 of the 84 liftable directions are common. |
+| $FFCA$ | None | First to $EEBBA$ | Predicted rank confirmed. [All 84 directions agree](common/README.md#the-last-relation) by quadratic deletion. |
 
-The [full common Laurent kernel through 31](../so9_sp4_window_20261221/SATURATION.md#common-image) is a stronger type of statement. Equal dimensions through 33 leave open the full kernel and the operator dictionary at inverse couplings.
+The [common Laurent kernel through 33](common/README.md) has dimension 8,497,166. It extends the [calculation through 31](../so9_sp4_window_20261221/SATURATION.md#common-image). The physical operator dictionary at inverse couplings remains open.
 
 ## Replay
 

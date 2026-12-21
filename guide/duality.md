@@ -77,7 +77,13 @@ $$
 404+2=405+1=406
 $$
 
-among 407 survivors. The [two orthogonal second-order zeros](../algorithms/so9_sp4_marked_20261221/REMAINDERS.md) and the symplectic simple zeros give different regular quotients. The [quartic current](../algorithms/so9_sp4_marked_20261221/CURRENT.md) proves 29 common liftable relations at $FEE$. The [no-gain prediction](../algorithms/so9_sp4_33_20261221/REGISTRATION.md) failed there for both groups. The full operator comparison through 33 remains open.
+among 407 survivors. The [two orthogonal second-order zeros](../algorithms/so9_sp4_marked_20261221/REMAINDERS.md) and the symplectic simple zeros give different regular quotients. The [quartic current](../algorithms/so9_sp4_marked_20261221/CURRENT.md) proves 29 common liftable relations at $FEE$. The [no-gain prediction](../algorithms/so9_sp4_33_20261221/REGISTRATION.md) failed there for both groups. The [two leading lines](../algorithms/so9_sp4_marked_20261221/common/README.md#the-two-leading-lines) are distinct. [Quadratic deletion](../algorithms/so9_sp4_marked_20261221/common/DELETION.md) fixes the 84th common relation at $FFCA$.
+
+The [common Laurent kernel](../algorithms/so9_sp4_marked_20261221/common/README.md) has dimension $127\,344\,996-118\,847\,830=8\,497\,166$. The complement starts at level 30. Its products with positive levels vanish through 33, so any graded identification there extends the marked map. For the marked map from the orthogonal side to the symplectic side the regular lattices have relative orders
+$$
+-2\quad(23),\qquad 0\quad(118\,841\,076),\qquad 1\quad(6\,731).
+$$
+The determinant order is $6\,731-46=6\,685$. The isomorphism requires division by the loop parameter. The calculation leaves the physical map at inverse couplings open.
 
 ### Exact product kernel through 31
 

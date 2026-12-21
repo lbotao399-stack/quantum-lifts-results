@@ -114,6 +114,13 @@ The [two divisions and the quartic current](../algorithms/so9_sp4_marked_2026122
 
 ~~~sh
 (cd algorithms/so9_sp4_marked_20261221 && python3 -BS weights.py && python3 -BS review.py)
+(cd algorithms/so9_sp4_marked_20261221/common && python3 -BS signs.py && python3 -BS audit.py)
+~~~
+
+To verify the [common kernel through 33](../algorithms/so9_sp4_marked_20261221/common/README.md#replay), rebuild the seven-plane recipes and the two matching ideals. The last deletion minor must give 41 modulo 251 and 3 modulo 239.
+
+~~~sh
+(cd algorithms/so9_sp4_marked_20261221/common && python3 -Bu generate.py && python3 -Bu matching.py)
 ~~~
 
 ## Compare the exact rank-four product kernels through 31
