@@ -1,0 +1,281 @@
+SU(4) level 31. Signed tables and both FDDA finite tests were assembled on
+independent workers. The full replay is reproduce.py signed and columns.
+The five local checks here also repeat the generator and its annihilator,
+all last-operation maps and the parent closure calculations. CPU in seconds,
+local RSS in bytes. For the two cluster runs the RSS column is in KiB.
+
+$ python3 -Bu verify.py
+ranks-251.txt f65dbda1732499112ab919aab20db8517a7bdcdbf70daa1543777e5917c4734f
+Independent finite image tests [('DDDB', 11), ('FDD', 11), ('FDDA', 11), ('FDDA', 12), ('FED', 11), ('GDD', 11), ('GDD', 12)]
+ranks-239.txt f65dbda1732499112ab919aab20db8517a7bdcdbf70daa1543777e5917c4734f
+Independent finite image tests [('DDDB', 11), ('FDD', 11), ('FDDA', 11), ('FDDA', 12), ('FED', 11), ('GDD', 11), ('GDD', 12)]
+terminal GEC 0 14 7430 6345 1074 11 top 1074 0
+terminal GEC 1 14 7025 6124 901 0 top 902 1
+terminal HDC 0 14 5853 5037 803 13 top 803 0
+terminal HDC 1 14 5747 4898 849 0 top 850 1
+All signed cochain multiplicities and all scalar quotients agree
+DBBBBA 9 translated from DBBBB
+DCBBB 9 translated from DBBBB
+EBBBB 9 translated from DBBBB
+Potential new leading images [('BBBBBB', 9, 2, 'DDDB', 11), ('DBBBB', 9, 2, 'FDD', 11), ('DBBBBA', 10, 2, 'FDDA', 12), ('EBBBB', 10, 2, 'GDD', 12)]
+All possible last parents at BBBBBB [('BBBBB', 7, 0), ('BBBBBA', 9, 0)]
+Last columns DBBBBA 10 33
+Last columns FDDA 12 860
+Last columns EBBBB 10 62
+Last columns FDD 11 176
+Last columns DDDB 11 120
+Last columns GDD 11 310
+Last columns GDD 12 362
+su4-31.csv.gz 11654059 01757b88e91a063a616bbdaef21cb6dc260e19b564401bec4170f5ba331fc6ca
+su4-31.json.gz 513079 eba2966f3b1443a5a4fe3f53c8b39f6789afcf61498dd101cf70bd566203653e
+su4-31-summary.json 18601 eefecd8faabbd5e1918557c61bcaef7a8b48f36701349dfc154b4dbd74cbcf6c
+SU4 levels through 31 totals {'charges': 8414, 'finite_cochains': 16056961609, 'classical': 87038125, 'stable': 87037646, 'outside_proper': 8752, 'quotient': 700, 'stable_cochains': 36442279507, 'blocks': 202678, 'nonzero_cochain_blocks': 112774, 'nonzero_blocks': 49453, 'nonzero_charges': 8391, 'incoming': 7984961742, 'outgoing': 7984961742, 'translations': 32582109, 'translation_stable': 32582097, 'proper': 87029373, 'relations': 20385317898, 'translation_proper': 32574057, 'outside_stable': 479, 'outside_stable_and_translations': 467}
+SU4 level 30 {'charges': 981, 'finite_cochains': 4011680966, 'incoming': 1995285588, 'outgoing': 1995285588, 'classical': 21109790, 'stable': 21109671, 'proper': 21109063, 'translations': 7949202, 'translation_stable': 7949202, 'translation_proper': 7948594, 'outside_stable': 119, 'outside_proper': 727, 'quotient': 119, 'outside_stable_and_translations': 119, 'stable_cochains': 8958588361, 'relations': 4946907395, 'blocks': 27740, 'nonzero_cochain_blocks': 15519, 'nonzero_blocks': 6653, 'nonzero_charges': 979}
+SU4 level 31 {'charges': 1050, 'finite_cochains': 8527315488, 'incoming': 4246034142, 'outgoing': 4246034142, 'classical': 35247204, 'stable': 35246886, 'proper': 35246268, 'translations': 13427796, 'translation_stable': 13427784, 'translation_proper': 13427166, 'outside_stable': 318, 'outside_proper': 936, 'quotient': 306, 'outside_stable_and_translations': 306, 'stable_cochains': 20574561570, 'relations': 12047246082, 'blocks': 30408, 'nonzero_cochain_blocks': 17340, 'nonzero_blocks': 7452, 'nonzero_charges': 1050}
+Signed Euler tests 716
+Taylor and native SHA256 eba2966f3b1443a5a4fe3f53c8b39f6789afcf61498dd101cf70bd566203653e 01757b88e91a063a616bbdaef21cb6dc260e19b564401bec4170f5ba331fc6ca
+Signed Euler tests 932
+SU4 466 diagrams 1643896 weight contributions 8414 charges 202678 blocks 87038125 classes
+NATIVE WEYL DENOMINATOR, WEIGHTS, RANKS AND QUOTIENTS PASSED
+4 28 DBBBB 9 -1 -2 FDD 12 0 0
+4 28 DBBBB 9 -1 -1 ECCB 11 10 10
+4 28 DBBBB 9 -1 0 DBBBB 10 0 0
+4 30 BBBBBB 9 -1 -3 EEE 13 2 2
+4 30 BBBBBB 9 -1 -2 DDDB 12 0 0
+4 30 BBBBBB 9 -1 -1 CCCBB 11 0 0
+4 30 BBBBBB 9 -1 0 BBBBBB 10 0 0
+4 30 DCBBB 9 -1 -2 FED 12 0 0
+4 30 DCBBB 9 -1 -1 EDCB 11 102 102
+4 30 DCBBB 9 -1 0 DCBBB 10 0 0
+4 30 EBBBB 9 -1 -2 GDD 12 0 0
+4 30 EBBBB 9 -1 -1 FCCB 11 112 112
+4 30 EBBBB 9 -1 0 EBBBB 10 0 0
+4 30 EBBBB 10 1 -2 GDD 13 0 0
+4 30 EBBBB 10 1 -1 FCCB 12 18 18
+4 30 EBBBB 10 1 0 EBBBB 11 0 0
+4 31 DBBBBA 9 -1 -2 FDDA 12 0 0
+4 31 DBBBBA 9 -1 -1 ECCBA 11 99 99
+4 31 DBBBBA 9 -1 0 DBBBBA 10 0 0
+4 31 DBBBBA 10 1 -2 FDDA 13 0 0
+4 31 DBBBBA 10 1 -1 ECCBA 12 6 6
+4 31 DBBBBA 10 1 0 DBBBBA 11 0 0
+partners.csv aa517e0ee68dc57b20b063499add3979060a9a2930b8534db6bc2e0af521c693
+physical-su4.csv.gz b10e6dad3c8e4674d480a3557e882cd9ae00489b0989ada8a57de3143371e79b
+SU 4 harmonic dimensions 87038125 native summands 49453
+magnetic nonzero spaces 41262 adjacent blocks 24978 rectangular entries 1835955859741
+compact highest nonzero spaces 5098 adjacent blocks 3208 rectangular entries 1237686228
+through 28 all original physical rows agree
+outside marked products [((28, 'DBBBB', 9), 6), ((29, 'DBBBB', 9), 36), ((30, 'BBBBBB', 9), 1), ((30, 'DBBBB', 9), 90), ((30, 'DCBBB', 9), 8), ((30, 'EBBBB', 9), 10), ((30, 'EBBBB', 10), 10), ((31, 'BBBBBB', 9), 6), ((31, 'DBBBB', 9), 120), ((31, 'DBBBBA', 9), 12), ((31, 'DBBBBA', 10), 12), ((31, 'DCBBB', 9), 48), ((31, 'EBBBB', 9), 60), ((31, 'EBBBB', 10), 60)]
+SU4 partner tests passed through 31
+Signed native rows agree through 30
+
+$ python3 -Bu reproduce.py smoke
+a1e5403815b6f0e16bcefeda384f0fbdb209a2234e43b5191d0414c7bfd8ac36 reproduce.py
+d0ed3d20b046afacfb7c280e3e720e7722548a2fb690b899d47fe5c8e25edff2 cart.patch
+512b2e047b4cdeb912c966afd2be922c696e5714656d83f9705976263ea8b8e3 bounded.patch
+a8faf410b33be09f6686b43241d4e06b2fadef1269e24fdf6d3b555e2b9446a0 columns.cpp
+bb2f45b28ef7aa5e19257f085de400f82684065e58505a24e36f609d84cf8d69 extra.patch
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 rank.cpp
+a003b61ed18de0f55f71aea23ad5b42e9ccc3d18e7cb1ce02ca040c778937b78 bounded.cpp
+958e095d20f5aa4df1dc377076ad892dd9695e39c6871be1bb04fa786a263aec bounds.cpp
+ef64c5b4a738d5dcd4af73938b34f0982d0781e426f2942b59f33eeb916cb1bd endpoints.cpp
+c056fe5513f10bafef1e0e2accca9ead007929032276f88397d2b4c54fe59734 signed.cpp
+43e099a5b4ec4f6ee034deb5475f2d6afd3748ac5699a7c09c7987661693ae11 solve.cpp
+Chevalley frames SU4 32 251 1 nodes 96 two steps 2051 diagrams 542
+55ae302ebb7952d8eb98319d1af5bfa4d9214bf46f2b8d3b4d4cad68ff9ce358 table251
+matched 251 DBBBBA
+Chevalley frames SU4 32 239 1 nodes 96 two steps 2051 diagrams 542
+f00e4f302dba9ce539b1c77c81791dc70a43bbce72d2ec1ada06341637f634c4 table239
+matched 239 DBBBBA
+passed smoke CPU 53.928574 RSS 269533184
+
+$ python3 -Bu reproduce.py generators
+a1e5403815b6f0e16bcefeda384f0fbdb209a2234e43b5191d0414c7bfd8ac36 reproduce.py
+d0ed3d20b046afacfb7c280e3e720e7722548a2fb690b899d47fe5c8e25edff2 cart.patch
+512b2e047b4cdeb912c966afd2be922c696e5714656d83f9705976263ea8b8e3 bounded.patch
+a8faf410b33be09f6686b43241d4e06b2fadef1269e24fdf6d3b555e2b9446a0 columns.cpp
+bb2f45b28ef7aa5e19257f085de400f82684065e58505a24e36f609d84cf8d69 extra.patch
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 rank.cpp
+a003b61ed18de0f55f71aea23ad5b42e9ccc3d18e7cb1ce02ca040c778937b78 bounded.cpp
+021807f8f911fc1cd5f1b0b259bd7d31b9fc0f0d89b509f51dceb54e27eb4568 images.cpp
+Chevalley frames SU4 32 251 1 nodes 96 two steps 2051 diagrams 542
+55ae302ebb7952d8eb98319d1af5bfa4d9214bf46f2b8d3b4d4cad68ff9ce358 table251
+c49e13f649f5401eac5f806d33a0dd873f30f452c0a9e16214f3965dfdc8aa8b factors-251.txt
+eb20b29277bf76e6e060b9a4e90ebbb29900338fc06ae0b31180f901cb13b2cb witness-251.txt
+251 DBBBBA 10 20003 28613 13386 13394 8 cpu 39.5927 peak 1288552448
+generator 251 DBBBBA 10 cochains 20003 incoming 13386 products 13394 class 13395 outgoing 6608 pairing 1
+Chevalley frames SU4 32 239 1 nodes 96 two steps 2051 diagrams 542
+f00e4f302dba9ce539b1c77c81791dc70a43bbce72d2ec1ada06341637f634c4 table239
+4a086853f15c413c40c3d720c4eea954d90943871f2f629fd13c8abdd7c1d725 factors-239.txt
+da823e61ab0a47ca9caee6d63b161a5448b52e8f57a8b3e114ced4847cc0d428 witness-239.txt
+239 DBBBBA 10 20003 28613 13386 13394 8 cpu 38.482 peak 1282539520
+generator 239 DBBBBA 10 cochains 20003 incoming 13386 products 13394 class 13395 outgoing 6608 pairing 1
+passed generators CPU 208.169947 RSS 1766752256
+
+$ python3 -Bu reproduce.py products
+a1e5403815b6f0e16bcefeda384f0fbdb209a2234e43b5191d0414c7bfd8ac36 reproduce.py
+d0ed3d20b046afacfb7c280e3e720e7722548a2fb690b899d47fe5c8e25edff2 cart.patch
+512b2e047b4cdeb912c966afd2be922c696e5714656d83f9705976263ea8b8e3 bounded.patch
+a8faf410b33be09f6686b43241d4e06b2fadef1269e24fdf6d3b555e2b9446a0 columns.cpp
+bb2f45b28ef7aa5e19257f085de400f82684065e58505a24e36f609d84cf8d69 extra.patch
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 rank.cpp
+34daeb929568a61fb48494b1a3e37b4a5f3077d4bfeaf624c9fae48bb9046c28 cart.cpp
+4a134ee2c30b15600e48c4b7357f4187602ea13b7d6132bb5de8aded0279a610 op.py
+95a472c2ec47ed5872b366957a1e4ee01f61f0b91ad7f96ba232b2d6fad69d9e operators.cpp
+6d0d4aa4e43c33c228cece9c803d1d4c823bd99abd051a3a09474dd6671228cc weights.py
+fb15ce769fd2289af72e636405f846b33aa2e9a2e46161e8cd7911443ccf5d94 relations.py
+894a5a4296ac315e20cf55e0e40e669c4074a4a5cb7af9c0c7edc9c66c51d702 primary.py
+2684756163b43dce67af0a339f4761a0fbefcbcb4016b924dd7a744086cac2bd cartan.txt
+bb661b4db7387a446362993229996330b47c79aeffc4ffd26ee4cbcd4178d33b subset
+ad51a9d9a2b9b9e0993720bcfe5a595db19b8f3148bb95c78cb5933a17e195e8 table
+quartic slot 0
+nonzero 264 total 264
+09f3cafbb613fa19c564d972ccaec6a85adec324191508a8dcfac44cf58e8201 op251
+nodes, nonempty maps, all maps 264 1999 1999
+DBBBBA 10 diagonal 8 finite 8 columns 33
+  (1, 2) remaining 30
+  (2, 2) remaining 19
+  (2, 3) remaining 17
+  (2, 4) remaining 16
+  (1, 2, 2) remaining 10
+  (1, 2, 3) remaining 8
+end DBBBBA 10 columns, independent relations, finite, slack 33 25 8 0
+relation and quotient digests 4c835dc86cee98cfd639025c4ab6b6fee7eaf6345d787ba720aae5e253ecb79e 94d533fa15793255c85284dba0a613a97eda399e7aff97a1d215a589cd07a172
+FDDA 12 diagonal 98 finite 99 columns 860
+  (1, 1) remaining 842
+  (1, 2) remaining 714
+  (2, 2) remaining 509
+  (1, 3) remaining 427
+  (2, 3) remaining 231
+  (3, 3) remaining 216
+  (1, 4) remaining 188
+  (2, 4) remaining 117
+  (3, 4) remaining 101
+  (1, 2, 4) remaining 99
+end FDDA 12 columns, independent relations, finite, slack 860 761 99 0
+relation and quotient digests a84b79f6b48f4899f5280a50b5430ef44523154c5e3cdbc168c01e9fe68b76d6 62f1b0f7de3fdb4f715030d3bf778fbf7020cb0d5408c65c2cb7ddedd8aa98cc
+verified 251
+8df0c792ab47cd89e91a38dc84d0e49dd0ef346cbe4fa53c990d3d3e0f52bbb4 table
+quartic slot 1
+nonzero 264 total 264
+9b264db8139218df4d1732730acc20ecc8f1ca068223853745d4e88dbe8c697f op239
+nodes, nonempty maps, all maps 264 1999 1999
+DBBBBA 10 diagonal 8 finite 8 columns 33
+  (2, 4) remaining 32
+  (2, 3) remaining 30
+  (2, 2) remaining 19
+  (1, 2) remaining 16
+  (1, 4, 2) remaining 14
+  (1, 3, 3) remaining 12
+  (1, 3, 2) remaining 10
+  (1, 2, 2) remaining 8
+end DBBBBA 10 columns, independent relations, finite, slack 33 25 8 0
+relation and quotient digests a8167e5db52d847d976398adc9ed880367134906e462685fe7fdfad6a9aa7e34 9ae6d64151c594999e1d2c6eed47fdf1f1b7d36c8ca052a7817e04ab4ee44cd4
+FDDA 12 diagonal 98 finite 99 columns 860
+  (4, 4) remaining 855
+  (3, 4) remaining 820
+  (2, 4) remaining 714
+  (1, 4) remaining 683
+  (3, 3) remaining 597
+  (2, 3) remaining 299
+  (1, 3) remaining 208
+  (2, 2) remaining 101
+  (1, 4, 4) remaining 99
+end FDDA 12 columns, independent relations, finite, slack 860 761 99 0
+relation and quotient digests fa4eac96078b5c3b54fc40970bc96a46ab5adbe95b16ec60a38992a2af584d23 44d8bcfc58917863263dc806b2c943643ea3e904ac2941223562b0a8df185c75
+verified 239
+passed products CPU 382.33468600000003 RSS 941965312
+
+$ python3 -Bu reproduce.py parents
+a1e5403815b6f0e16bcefeda384f0fbdb209a2234e43b5191d0414c7bfd8ac36 reproduce.py
+d0ed3d20b046afacfb7c280e3e720e7722548a2fb690b899d47fe5c8e25edff2 cart.patch
+512b2e047b4cdeb912c966afd2be922c696e5714656d83f9705976263ea8b8e3 bounded.patch
+a8faf410b33be09f6686b43241d4e06b2fadef1269e24fdf6d3b555e2b9446a0 columns.cpp
+bb2f45b28ef7aa5e19257f085de400f82684065e58505a24e36f609d84cf8d69 extra.patch
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 rank.cpp
+a003b61ed18de0f55f71aea23ad5b42e9ccc3d18e7cb1ce02ca040c778937b78 bounded.cpp
+41673d6f050c00aa1979a8d3b9deadb72df145248d36da4907cfe27f2c500a86 rank.cpp
+b2329df1ecd7f1a1cd26b0f641feed952dcb767cd0172aae9b20e97090a12a48 generated.cpp
+Chevalley frames SU4 32 251 1 nodes 96 two steps 2051 diagrams 542
+55ae302ebb7952d8eb98319d1af5bfa4d9214bf46f2b8d3b4d4cad68ff9ce358 table251
+293e359940f154336a1936df40f2d572385fc681d77db5aedd7cdee8e87d6b77 fdda-251.txt
+columns 205 tests 19 elapsed 299.548
+Chevalley frames SU4 32 239 1 nodes 96 two steps 2051 diagrams 542
+f00e4f302dba9ce539b1c77c81791dc70a43bbce72d2ec1ada06341637f634c4 table239
+5451f4ba8d7c94f0d7ea2cec0f7f36e57a3d544df9e542a305b1194e6c6b678a fdda-239.txt
+columns 205 tests 19 elapsed 330.304
+passed parents CPU 642.93841 RSS 923680768
+
+$ FDDA independent full finite reductions at 251 and 239, program columns.cpp
+columns 205 tests 19 elapsed 2069.07
+length 251 1 0 0 0 0 2069.07 845752
+length 251 2 0 0 0 0 2069.07 845752
+length 251 3 0 0 0 0 2069.07 845752
+length 251 4 0 0 0 0 2069.07 845752
+length 251 5 0 0 0 0 2069.08 845752
+length 251 6 129 0 129 0 2074.16 845752
+length 251 7 1774 129 1645 0 2099.41 845752
+length 251 8 13159 1645 11504 10 2121.23 845752
+length 251 9 48353 11504 36849 0 2437.53 1647740
+length 251 10 101059 36849 63985 225 3754.46 2900552
+length 251 11 128558 63985 64573 0 5494.52 4631880
+length 251 12 102062 64573 37390 99 6407.42 4631880
+FDDA 251 12 H 99 S 99 P 99 previous 64573 6452.68 5655776
+columns 205 tests 19 elapsed 207.26
+length 239 1 0 0 0 0 207.26 565168
+length 239 2 0 0 0 0 207.26 565168
+length 239 3 0 0 0 0 207.26 565168
+length 239 4 0 0 0 0 207.26 565168
+length 239 5 0 0 0 0 207.27 565168
+length 239 6 129 0 129 0 212.52 565168
+length 239 7 1774 129 1645 0 238.67 565168
+length 239 8 13159 1645 11504 10 261.38 669428
+length 239 9 48353 11504 36849 0 690.07 1632312
+length 239 10 101059 36849 63985 225 2384.5 2884692
+length 239 11 128558 63985 64573 0 5554.75 4616588
+length 239 12 102062 64573 37390 99 7197.16 4616588
+FDDA 239 12 H 99 S 99 P 99 previous 64573 7307.26 5659908
+
+File SHA-256, compressed bytes for .gz files
+b0e56dca47d854407d0e91940d3569be63837e265a0b80c2da4f0c710fe1d6b2  RANKS.md
+0a3d634b556e79c47501388f2a90ad769a10847499ab16c554efa93299ef79d9  README.md
+a8faf410b33be09f6686b43241d4e06b2fadef1269e24fdf6d3b555e2b9446a0  columns.cpp
+4a086853f15c413c40c3d720c4eea954d90943871f2f629fd13c8abdd7c1d725  data/factors-239.txt
+c49e13f649f5401eac5f806d33a0dd873f30f452c0a9e16214f3965dfdc8aa8b  data/factors-251.txt
+5451f4ba8d7c94f0d7ea2cec0f7f36e57a3d544df9e542a305b1194e6c6b678a  data/fdda-239.txt
+293e359940f154336a1936df40f2d572385fc681d77db5aedd7cdee8e87d6b77  data/fdda-251.txt
+aa517e0ee68dc57b20b063499add3979060a9a2930b8534db6bc2e0af521c693  data/partners.csv
+7bbe8e7e3d7ca4f774d49cfe12a353ee2d1f1f3b70a51e651723a408c61744df  data/physical-su4.csv.gz
+f65dbda1732499112ab919aab20db8517a7bdcdbf70daa1543777e5917c4734f  data/ranks-239.txt
+f65dbda1732499112ab919aab20db8517a7bdcdbf70daa1543777e5917c4734f  data/ranks-251.txt
+88a8d10f4f78070cd01432b5b450d135061c34a49f5743d0197bf61ff9353a3a  data/routes-239.txt
+88a8d10f4f78070cd01432b5b450d135061c34a49f5743d0197bf61ff9353a3a  data/routes-251.txt
+d91cbbb701cb1f605c83e1044c6f0bb69f5d4a8c770646c7726429b44359ef01  data/su4-31-239.json
+eefecd8faabbd5e1918557c61bcaef7a8b48f36701349dfc154b4dbd74cbcf6c  data/su4-31-summary.json
+710e616611bdd978bbb841372209f4232f0c10a9aebdb658db2a51e9369c72e6  data/su4-31.csv.gz
+d1b60591f896031752ce92636080350376a0cbe440a6c4abe864c5ea74b39dc9  data/su4-31.json.gz
+da823e61ab0a47ca9caee6d63b161a5448b52e8f57a8b3e114ced4847cc0d428  data/witness-239.txt
+eb20b29277bf76e6e060b9a4e90ebbb29900338fc06ae0b31180f901cb13b2cb  data/witness-251.txt
+bb2f45b28ef7aa5e19257f085de400f82684065e58505a24e36f609d84cf8d69  extra.patch
+a1e5403815b6f0e16bcefeda384f0fbdb209a2234e43b5191d0414c7bfd8ac36  reproduce.py
+3e80119e8693f18897ed367b15daa6cb013ed5cc09a9ee854dc6a85bce43da92  verify.py

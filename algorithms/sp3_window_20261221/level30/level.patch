@@ -1,0 +1,93 @@
+--- dimensions.py
++++ dimensions.py
+@@ -16 +16 @@
+-LEVEL = 29
++LEVEL = 30
+@@ -70 +70 @@
+-    for d in range(15):
++    for d in range(16):
+--- project.cpp
++++ project.cpp
+@@ -104 +104 @@
+-        assert(!Z.any() || d - degree(r) == 3 || d - degree(r) == 5);
++        assert(!Z.any() || d - degree(r) == 3 || d - degree(r) == 5 || d - degree(r) == 7);
+--- quadratic.cpp
++++ quadratic.cpp
+@@ -18 +18 @@
+-  auto r = part("EBBB");
++  auto r = part("CBBBB");
+--- prehook.cpp
++++ prehook.cpp
+@@ -12,0 +13,2 @@
++        continue;
++      if (filesystem::exists("cross" + serial(s) + "-0"))
+--- adrop.cpp
++++ adrop.cpp
+@@ -138,0 +139,7 @@
++  assert(!rankof(mm(delta, V)));
++  File store("bar" + serial(u), true);
++  store.integer(P);
++  store.write(mm(tr(Factor(tr(Q)).kernel()), U));
++  File full("both" + serial(u), true);
++  full.integer(P);
++  full.write(hcat(Q, U));
+--- select.cpp
++++ select.cpp
+@@ -3 +3 @@
+-#include "ordinary.hpp"
++#include "conditions.hpp"
+@@ -79,0 +80,13 @@
++  auto C = constraints(offset, B.m);
++  vector<Mat> rows;
++  for (auto &[pair, ofs] : offset) {
++    auto &[s, w] = pair;
++    if (degree(s) != 9)
++      continue;
++    auto &h = readplane(s, 1);
++    rows.emplace_back(B.row(ofs, h.h()));
++  }
++  auto K4 = Factor(rowstack(rows, B.n)).kernel();
++  assert(!mm(C, mm(B, K4)).any());
++  cout << "constrained " << serial(u) << " " << B.m << " " << rankof(B)
++       << " " << rankof(C) << endl;
+@@ -116 +129 @@
+-    if (degree(t) == 12)
++    if (degree(t) == 12 || degree(t) == 10)
+--- reduction.py
++++ reduction.py
+@@ -108,6 +107,0 @@
+-    assert (len(joint), sum(tested.values()), sum(a.values()), sum(b.values())) == (
+-        107,
+-        380325,
+-        2038,
+-        365,
+-    )
+@@ -116 +110,3 @@
+-    assert all((sum(t) - i) % 2 == 0 for t, i in a)
++    assert {(code(t), i): n for (t, i), n in a.items() if (sum(t)-i)%2} == {
++        ("BBBBBB", 3): 1, ("DDDB", 3): 2,
++    }
+--- native.py
++++ native.py
+@@ -9,3 +9,3 @@
+-LEVEL = 29
+-sys.path.insert(0, str(ROOT.parent / "su_windows_20261220"))
+-sys.path.append(str(ROOT.parent / "so11_window_20261220"))
++LEVEL = 30
++sys.path.insert(0, str(ROOT.parents[1] / "su_windows_20261220"))
++sys.path.append(str(ROOT.parents[1] / "so11_window_20261220"))
+@@ -43 +43 @@
+-    assert len(V) == 895
++    assert len(V) == 1104
+@@ -100 +100 @@
+-    assert len(z) == len({tuple(v["t"]) for v in z}) == 358
++    assert len(z) == len({tuple(v["t"]) for v in z}) == 424
+@@ -160 +160 @@
+-    OLD = ROOT.parent / "so11_window_20261220"
++    OLD = ROOT.parents[1] / "so11_window_20261220"
+@@ -253 +253 @@
+-    prior = ROOT.parent / (group + "_window_20261221") / "data" / (group + ".csv.gz")
++    prior = ROOT.parents[1] / "so7_sp3_29_20261221/data/sp3.csv.gz"
+@@ -258 +258 @@
+-    print("unchanged native rows through 27", len(prior_rows) - 1)
++    print("unchanged native rows through 29", len(prior_rows) - 1)

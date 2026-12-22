@@ -1,0 +1,19 @@
+--- images.cpp
++++ images.cpp
+@@ -89 +89 @@
+-  assert(bank.size() == 51 && count == 1);
++  assert(bank.size() == 40 && count == 1);
+@@ -91 +91 @@
+-  for (const string &type : {string("BBBBBB"), string("EBBBB")}) {
++  for (const string &type : {string("DBBBBA")}) {
+@@ -98 +98 @@
+-    assert(d == (y == 9 ? 1 : 21));
++    assert(d == 9);
+--- primary.py
++++ primary.py
+@@ -51 +51 @@
+-for a, i, k in (("FDD", 11, 30), ("DDDB", 11, 17), ("GDD", 11, 75), ("GDD", 12, 52)):
++for a, i, k in (("FDD", 11, 30), ("DDDB", 11, 17), ("GDD", 11, 75), ("GDD", 12, 52), ("FDDA",12,99)):
+@@ -57 +57 @@
+-    return {("FDD", 11), ("DDDB", 11), ("GDD", 11), ("GDD", 12), ("EBBBB", 10)}
++    return {("DBBBBA",10),("FDDA",12)}
