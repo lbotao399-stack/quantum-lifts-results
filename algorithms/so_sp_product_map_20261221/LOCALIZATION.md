@@ -1,6 +1,6 @@
 # The full relative BPS algebra at a regular scalar
 
-[Marked inputs](../so7_sp3_window_20261221/MOMENTS.md) · [Cartan restriction of state images](../pro_discovery_20261211/CARTAN_IMAGE_THEOREM.md) · [Two weak ends](../../guide/duality.md)
+[Semisimple scalar collisions](../centralizer_20261222/README.md) · [Marked inputs](../so7_sp3_window_20261221/MOMENTS.md) · [Cartan restriction of state images](../pro_discovery_20261211/CARTAN_IMAGE_THEOREM.md) · [Two weak ends](../../guide/duality.md)
 
 Consider the defining traces in $SO(2r+1),Sp(r)=USp(2r)$ at rank $r$, or $SU(N)$ with traceless matrices. Use the [ordered relative complex](../n4_d2_20261219/WARD.md), its associative graded-commutative marked cohomology product and the two current identities on the single traces. All assertions are formal, before truncation. Use finite sums of homogeneous state spaces with coefficients in the power series ring $\mathbb Q[[\hbar]]$ of the native loop parameter. State torsion means annihilation by a power of $\hbar$.
 

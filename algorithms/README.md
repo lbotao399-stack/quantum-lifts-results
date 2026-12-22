@@ -12,6 +12,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [Restriction at scalar collisions and the regular SO–Sp obstruction](centralizer_20261222/README.md) | 2026-12-22 |
 | [All relative states on the regular scalar locus in SU, odd SO and Sp](so_sp_product_map_20261221/LOCALIZATION.md) | 2026-12-21 |
 | [All marked products in the paired spin sector from rank three](so_sp_product_map_20261221/README.md) | 2026-12-21 |
 | [Rank two through 32, translated pair, Cartan restriction and mixed products](sp2_window_20261221/level32/README.md) | 2026-12-22 |

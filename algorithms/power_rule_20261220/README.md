@@ -1,6 +1,6 @@
 # The first incoming order for orthogonal pure powers
 
-[All-parameter proof](RULE.md) · [Marked determinant and earlier-page exclusions](MARKED.md) · [Prospective registration](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c88b631de52dccebb61c0721303876af8136483a/algorithms/power_rule_20261220/REGISTRATION.md) · [Exact witnesses](tests.json) · [Replays](receipt.txt)
+[Orders at scalar collisions](../centralizer_20261222/POWERS.md) · [All-parameter proof](RULE.md) · [Marked determinant and earlier-page exclusions](MARKED.md) · [Prospective registration](https://github.com/lbotao399-stack/quantum-lifts-results/blob/c88b631de52dccebb61c0721303876af8136483a/algorithms/power_rule_20261220/REGISTRATION.md) · [Exact witnesses](tests.json) · [Replays](receipt.txt)
 
 For $SO(N)$ with $N\ge9$ use $S=\operatorname{Tr}_N(\lambda_+\lambda_-)$ in the original relative holomorphic complex. For a nonnegative power $p$ the first two tests are
 $$

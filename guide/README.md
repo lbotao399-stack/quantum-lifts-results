@@ -15,11 +15,12 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 | $SU(4)$ | [Protected products](../algorithms/schur_products_20261212/README.md) | [Independent radial forms](../algorithms/physical_products_20261212/README.md) |
 | $SU(N)$ for $N\ge4$ | [Three-scalar Gram determinant](../algorithms/so_sp_cartan_20261221/RADIAL.md) | [Independent unitary integral](../algorithms/so_sp_cartan_20261221/THREE.md) |
 | $SU(N)$ | [All jets at a regular scalar](../algorithms/so_sp_product_map_20261221/LOCALIZATION.md) | [Where the global restriction can fail](../algorithms/so_sp_product_map_20261221/LOCALIZATION.md#a-global-restriction-and-its-support) |
+| $SU(N)$ | [Arbitrary semisimple scalar triples](../algorithms/centralizer_20261222/VACUA.md#the-unitary-theory) | [Traceless rank restriction](../algorithms/centralizer_20261222/RANK.md#removing-a-plane-or-a-line) · [First vanishing power](../algorithms/centralizer_20261222/POWERS.md) |
 | Other $SU(N)$ | [Earlier levels](reference.md#theories) | [Full census required for $SU(5)$](../research-roadmap/SCOPE.md#core-full-jet-census) |
 
 ## Orthogonal and symplectic
 
-[Follow the S-duality comparison](duality.md) across ranks and levels.
+[Follow the S-duality comparison](duality.md) across ranks and levels. At all ranks see [scalar collisions and the regular ring obstruction](../algorithms/centralizer_20261222/README.md).
 
 | Group | Start here | What to check |
 |---|---|---|

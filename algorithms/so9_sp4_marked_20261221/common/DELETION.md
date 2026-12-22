@@ -1,6 +1,6 @@
 # Removing a quadratic trace through the first quantum order
 
-[Application to the missing relation](README.md#the-last-relation) · [Classical deletion](../../sp_product_family_20261221/DELETION.md) · [Signs of the ordered action](../../n4_d2_20261219/WARD.md#the-ordered-integral)
+[All-order extension](../../centralizer_20261222/RANK.md) · [Application to the missing relation](README.md#the-last-relation) · [Classical deletion](../../sp_product_family_20261221/DELETION.md) · [Signs of the ordered action](../../n4_d2_20261219/WARD.md#the-ordered-integral)
 
 Use the same defining trace and inherited invariant pairing when removing a plane in either $SO(2r+1)$ or $Sp(r)$. If the two pairings are expressed in different units, the first charge and first marked coefficient both acquire the same nonzero factor. Only exactness is compared here.
 

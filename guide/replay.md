@@ -18,6 +18,14 @@ For the complete calculation run both commands below. Compare the ranks and dual
 (cd algorithms/g2_d2_20261219 && python3 -B -u verify.py && python3 -B -u checks/run.py)
 ~~~
 
+## Check restriction at a scalar collision
+
+Verify the [two-loop defect](../algorithms/centralizer_20261222/TWO.md) using both full and charged matrices. The [order check](../algorithms/centralizer_20261222/POWERS.md) uses 139 multiplicity partitions and the earlier single-factor proofs. See the [record](../algorithms/centralizer_20261222/receipt.txt) for their replays.
+
+~~~sh
+(cd algorithms/centralizer_20261222 && python3 -BS two.py && python3 -BS exterior.py && python3 -BS offblock.py && python3 -BS powers.py)
+~~~
+
 ## Check the G₂ first differential through 30
 
 [The classical ranks](../algorithms/g2_window_20261221/RANKS.md) and [ordered kernel test](../algorithms/g2_window_20261221/ARROW.md) give 450 pairs. Run the decisive tests on both fields and the separate Python source with

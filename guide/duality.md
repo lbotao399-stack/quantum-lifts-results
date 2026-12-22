@@ -10,6 +10,14 @@ In the [relative cohomology calculation](../algorithms/so_sp_product_map_2026122
 
 The [global restriction](../algorithms/so_sp_product_map_20261221/LOCALIZATION.md#a-global-restriction-and-its-support) has kernel and cokernel supported over possible collisions of scalar triples. For $SU(N)$ two triples must coincide. In the signed groups two must agree up to a simultaneous sign, or one must vanish. These are conditions of codimension three on the diagonal scalar base. The finite-level comparisons below retain the states lost on localization.
 
+## What survives at collisions?
+
+The [all-order restriction](../algorithms/centralizer_20261222/RANK.md) composes through intermediate ranks. Ordinary restriction on cochains misses a [nonzero second-order term](../algorithms/centralizer_20261222/TWO.md). At a semisimple scalar orbit the [completed ring](../algorithms/centralizer_20261222/VACUA.md) reduces to the simultaneous centralizer, with state torsion included.
+
+If $s$ of the $r$ eigenvalue pairs have zero scalar triple, every other block is common. For $s\le2$ the completed regular rings are isomorphic. The low-rank Lie isomorphisms can change the named traces. For $s\ge3$ the first vanishing powers of the [quadratic gaugino trace](../algorithms/centralizer_20261222/POWERS.md) are $r+s-1$ and $r+1$. The first discrepancy therefore occurs in codimension nine. At the origin this excludes every charge-preserving regular isomorphism. After inverting the loop parameter both first vanish at $r+1$. This leaves the comparison at inverse couplings open.
+
+At $SO(21)$ the [twelfth power](../algorithms/centralizer_20261222/POWERS.md#four-distinct-positive-orders-for-one-operator) has first annihilating orders $0,1,3,4,5$ on different scalar strata. At $Sp(10)$ the same power vanishes on all of them.
+
 ## Charge order
 
 The flavour-first files give the three flavour counts, then the two dotted counts. The newer tables put the dots first. The subscript $Y$ counts letters. For the same [symplectic parent](../algorithms/sp4_discovery_20261204/README.md) the two orders read
