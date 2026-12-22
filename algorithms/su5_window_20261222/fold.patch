@@ -1,0 +1,116 @@
+--- tables.py
++++ tables.py
+@@ -13 +13 @@
+-ROOT = Path(__file__).resolve().parent
++ROOT = Path(os.environ["FRONT"])
+@@ -36 +36 @@
+-    N = 3 if group == "SU3" else "G2"
++    N = 5
+@@ -38,2 +38,2 @@
+-    assert group in ("G2", "SU3") and prime in (251, 239)
+-    os.environ["WINDOW_COLOURS"] = "3"
++    assert group == "SU5" and prime in (251, 239)
++    os.environ["WINDOW_COLOURS"] = "5"
+@@ -41 +41 @@
+-    g = read("typeG", G / "characters.py") if N == "G2" else c
++    g = c
+@@ -43,3 +43 @@
+-    b = read("colour", (G if N == "G2" else A) / "colour.py", prime)
+-    if N == "G2":
+-        c.ad = lambda n, k: (g.gauge(n, k), 0)
++    b = read("colour", Path(__file__).parent / "colour.py", prime)
+@@ -54 +52 @@
+-            F[0, 0] = 1
++            F[0, 0] = -1
+@@ -58 +56 @@
+-                F[:, sel] += b.Fadj[1 - i] @ F[:, b.wd[x]] @ b.adj[d][3][i]
++                F[:, sel] += b.Fadj[3 - i] @ F[:, b.wd[x]] @ b.adj[d][3][i]
+@@ -61,2 +59,2 @@
+-    for i in range(2):
+-        assert not ((F @ b.Fadj[i] - b.Fadj[1 - i] @ F) % P).any()
++    for i in range(4):
++        assert not ((F @ b.Fadj[i] - b.Fadj[3 - i] @ F) % P).any()
+@@ -69 +67 @@
+-        return {0: 1}
++        return {(0, 0): 1}
+@@ -72,2 +70,33 @@
+-    weights = (
+-        ((-2, -1), (2, -1)) if k % 2 else ((-2, 1), (-1, 2), (0, 2), (1, 2), (2, 1))
++    weights = Counter()
++    for i in (-k,k):
++        weights[i,0]+=(-1)**k
++        weights[0,i]+=(-1)**k
++    if k % 2 == 0:
++        weights[0,0] = 4
++        for i in (-k//2,k//2):
++            weights[i,0]+=2
++            weights[0,i]+=2
++            for j in (-k//2,k//2):
++                weights[i,j]+=2
++    for (i, j), v in twining(cycles[:-1]).items():
++        for (x, y),z in weights.items():
++            out[i + x, j + y] += v*z
++    return out
++
++
++@cache
++def twined_irrep(cycles, a):
++    n = twining(cycles)
++    w = Counter({(a[0]+a[1],a[1]): 1})
++    for x, y in [(1, -1), (1, 1), (2, 0), (0, 2)]:
++        for (i, j), v in list(w.items()):
++            w[i + x, j + y] -= v
++    return sum(n.get(k, 0) * v for k, v in w.items())
++
++
++@cache
++def trace_flip(t, a):
++    n = sum(t)
++    v = sum(
++        c.character(t, z) * twined_irrep(z, a) * factorial(n) // c.cen(z)
++        for z in c.partitions(n)
+@@ -75,18 +103,0 @@
+-    for u, v in twining(cycles[:-1]).items():
+-        for x, f in weights:
+-            out[u + x * k] += f * v
+-    return out
+-
+-
+-@cache
+-def trace_flip(t, k):
+-    n = sum(t)
+-    v = 0
+-    for z in c.partitions(n):
+-        m = twining(z)
+-        v += (
+-            c.character(t, z)
+-            * (m.get(2 * k, 0) - m.get(2 * k + 4, 0))
+-            * factorial(n)
+-            // c.cen(z)
+-        )
+@@ -99 +110 @@
+-    assert not fold or N == 3
++    assert not fold or N == 5
+@@ -148 +159 @@
+-                    V[paths.index((a[::-1], x[::-1], m)), u] = -s * r * z
++                    V[paths.index((a[::-1], x[::-1], m)), u] = s * r * z
+@@ -228 +239 @@
+-        emit(d, P, int(fold), 0 if N == "G2" else 3, n)
++        emit(d, P, int(fold), 5, n)
+@@ -261 +272 @@
+-                        m += sign * trace_flip(t, a[0])
++                        m += sign * trace_flip(t, a[:2])
+@@ -267 +278 @@
+-            terminal = c.top(3, t) if N == 3 else -1
++            terminal = c.top(5, t)
+@@ -269 +280 @@
+-            assert sum(counts[-1]) == sum(multiplicities[: 1 + fold])
++            assert counts[-1] == multiplicities[:2], (t, counts[-1], multiplicities[:2])
+--- colour.py
++++ colour.py
+@@ -1 +1 @@
+-"""Chevalley frames for traceless N by N colours, N=3 or 4."""
++"""Chevalley frames for traceless N by N colours, N=3, 4 or 5."""
+@@ -11 +11 @@
+-assert N in (3, 4)
++assert N in (3, 4, 5)

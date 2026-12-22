@@ -1,0 +1,81 @@
+Local path comparisons and independent first maps. Each control uses the
+selected root system and prime in a fresh process. CPU times in seconds for
+the recoupling loops. The path checks and first maps have different scope.
+
+$ python3 -Bu check.py
+8751b18463b12af622dbd4f9b6e049b57990332945a1a53d070a4235668c6726 adj.py
+6b4ef0bb4393913606e5045ae63de50759f4efc73c99a1e25b47e2fe282fe6e7 check.py
+2909d39f21e5a28ecb313cfbdf24337d71fa680bac47cb4e0e44b37bbfce4224 compare.py
+3deb0d2d72f7cbcccd9aa66934848d835309ab4390dcdc59fb04443bfac206c5 control.py
+7562ff51ef2dff9178133b862ddb891058401f5a2b13f33073cadba729e216ad d4.py
+0bee52e68d681174cec9cd7009f011791c4f282a20ec7c1bdec41a1135c71243 engine.py
+db1210e73f83e431ea14a43b5811b6d37f533253d71aa61c0bb66021df4eb2fa hooks.py
+e58d56170b02856394874f6bdb2ee721c9fb320d5599f271b1d53e137e06c978 ledger.py
+95a623586b692293f25a570e915b56223aa17fa42f34a0d451a8c31ef8994844 native.py
+5ce113d8cc1c38cac3284a9432ca9dac752344e11e4f83f870ac6fd9994001c4 racah.py
+6ad5eecf8a150b58204eb4783be3fdcde3648c9de37598ff1762a6b7b3d90f84 table.py
+G2 251 18 1546 6825 bracket factor 144 old CPU 1.4112669999999998 new CPU 0.22287100000000004 old setup 0.01795999999999999
+G2 239 18 1546 6825 bracket factor 144 old CPU 1.364525 new CPU 0.22390599999999994 old setup 0.016698000000000005
+A3 251 15 1870 7702 bracket factor 8 old CPU 1.251046 new CPU 0.23985999999999996 old setup 0.027736999999999998
+A3 239 15 1870 7702 bracket factor 8 old CPU 1.261153 new CPU 0.2436719999999999 old setup 0.030721
+D4 251 8 279 1087 bracket factor 12 old CPU 1.382281 new CPU 0.08090199999999981 old setup 0.03774300000000001
+D4 239 8 279 1087 bracket factor 12 old CPU 1.396821 new CPU 0.08382899999999993 old setup 0.039659000000000014
+F4 251 6 37 100 bracket factor 72 old CPU 5.711625000000001 new CPU 0.033635999999999555 old setup 0.04242999999999997
+F4 239 6 37 100 bracket factor 72 old CPU 5.814574 new CPU 0.03477199999999936 old setup 0.042905000000000026
+
+$ ROOTS=D4 PRIME=251 python3 -Bu control.py one
+incoming D4 251 CCC (57, 48)
+outgoing (26, 57) target input (12, 18)
+q1 paths (3, 3, 3) (2, 2, 2, 2) 1 Counter({0: 5})
+q1 paths (3, 3, 3) (2, 2, 2, 2) 1 Counter({0: 6})
+D4 251 CCC BBBB source 57 29 26 2 target 12 11 11 1 rank 0
+incoming D4 251 CCCB (649, 1389)
+outgoing (144, 649) target input (29, 78)
+q1 paths (3, 3, 3, 2) (2, 2, 2, 2, 2) 1 Counter({0: 6})
+D4 251 CCCB BBBBB source 649 504 144 1 target 29 28 29 1 rank 1
+
+$ ROOTS=D4 PRIME=239 python3 -Bu control.py one
+incoming D4 239 CCC (57, 48)
+outgoing (26, 57) target input (12, 18)
+q1 paths (3, 3, 3) (2, 2, 2, 2) 1 Counter({0: 5})
+q1 paths (3, 3, 3) (2, 2, 2, 2) 1 Counter({0: 6})
+D4 239 CCC BBBB source 57 29 26 2 target 12 11 11 1 rank 0
+incoming D4 239 CCCB (649, 1389)
+outgoing (144, 649) target input (29, 78)
+q1 paths (3, 3, 3, 2) (2, 2, 2, 2, 2) 1 Counter({0: 6})
+D4 239 CCCB BBBBB source 649 504 144 1 target 29 28 29 1 rank 1
+
+$ ROOTS=F4 PRIME=239 python3 -Bu control.py one
+incoming F4 239 GCC (969, 1650)
+outgoing (259, 969) target input (151, 530)
+q1 paths (7, 3, 3) (6, 2, 2, 2) 1 Counter({0: 8})
+q1 paths (7, 3, 3) (6, 2, 2, 2) 1 Counter({0: 8})
+q1 paths (7, 3, 3) (6, 2, 2, 2) 1 Counter({0: 8})
+q1 paths (7, 3, 3) (6, 2, 2, 2) 1 Counter({0: 8})
+q1 paths (7, 3, 3) (6, 2, 2, 2) 1 Counter({0: 8})
+F4 239 GCC FBBB source 969 705 259 5 target 151 149 150 2 rank 1
+
+$ ROOTS=F4 PRIME=251 python3 -Bu control.py one
+incoming F4 251 GCC (969, 1650)
+outgoing (259, 969) target input (151, 530)
+q1 paths (7, 3, 3) (6, 2, 2, 2) 1 Counter({0: 8})
+q1 paths (7, 3, 3) (6, 2, 2, 2) 1 Counter({0: 8})
+q1 paths (7, 3, 3) (6, 2, 2, 2) 1 Counter({0: 8})
+q1 paths (7, 3, 3) (6, 2, 2, 2) 1 Counter({0: 8})
+q1 paths (7, 3, 3) (6, 2, 2, 2) 1 Counter({0: 8})
+F4 251 GCC FBBB source 969 705 259 5 target 151 149 150 2 rank 1
+
+File SHA-256, compressed bytes for .gz files
+bdab4e549f785016d227393382d08c528668bfc0c956bc9bf95f84e7a26b62ee  README.md
+8751b18463b12af622dbd4f9b6e049b57990332945a1a53d070a4235668c6726  adj.py
+6b4ef0bb4393913606e5045ae63de50759f4efc73c99a1e25b47e2fe282fe6e7  check.py
+2909d39f21e5a28ecb313cfbdf24337d71fa680bac47cb4e0e44b37bbfce4224  compare.py
+3deb0d2d72f7cbcccd9aa66934848d835309ab4390dcdc59fb04443bfac206c5  control.py
+7562ff51ef2dff9178133b862ddb891058401f5a2b13f33073cadba729e216ad  d4.py
+0bee52e68d681174cec9cd7009f011791c4f282a20ec7c1bdec41a1135c71243  engine.py
+db1210e73f83e431ea14a43b5811b6d37f533253d71aa61c0bb66021df4eb2fa  hooks.py
+e58d56170b02856394874f6bdb2ee721c9fb320d5599f271b1d53e137e06c978  ledger.py
+95a623586b692293f25a570e915b56223aa17fa42f34a0d451a8c31ef8994844  native.py
+7e75c94a88e90b3b256ab3e2a1fe4f4a6f9919b8ad7f52b165847a4149499ffc  path.patch
+5ce113d8cc1c38cac3284a9432ca9dac752344e11e4f83f870ac6fd9994001c4  racah.py
+6ad5eecf8a150b58204eb4783be3fdcde3648c9de37598ff1762a6b7b3d90f84  table.py

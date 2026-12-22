@@ -1,0 +1,98 @@
+SO(8) through level 24. The fresh two-field reconstruction predates the
+final marked product proof in verify.py and marked.py. The final verifier
+below checks the reconstructed ledgers and the full marked bounds.
+The separate Python first-map check is recorded in ../adjoint_paths_20261222/receipt.txt.
+
+$ python3 -Bu replay.py full
+608cda9fe922edb42caf80fa9737f867e97fbc34812ee810d9ba436aad249327 casimir.py
+fd8564dd942f4601c6593b95729e0fb5a59cc4480b7ba5bc572c26e744f120a6 replay.py
+01704c49f709c683f975d76e6437f9a3ce10fe43783aea840bed9a7e9f8cfedf triality.py
+(2,) [0, 0, 1] Euler 1
+(4,) [0, 0, 0, 0, 0] Euler 0
+(6,) [0, 0, 0, 0, 0, 0, 1] Euler 1
+(3, 3) [0, 0, 0, 1, 2, 0, 1] Euler 2
+(3, 3, 3) [0, 0, 0, 0, 2, 9, 13, 3, 3, 5] Euler 1
+(3, 3, 3, 2) [0, 0, 0, 1, 12, 49, 119, 147, 101, 27, 7, 3] Euler 12
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+351851d4a4f5f30c49533bfdb98791320810317bad4f472004b9f98864c5c521 prefix.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 rank.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+8eb1a001fe11e2bf735f599b5bc3855821c6979f4139ad92a9d1f86ba4bc21db products.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+f991d5cab92dd6334e7ce021dbdb0642bba6c6b5cee2f66b595660ed45ad6ad5 generated.cpp
+0c36b06b5d68317555c483b4ab9f4d1ab7f36c77efc58f31ad27609749bb6346 census.cpp
+eb6272120a3993f445ec0f959b776dfd38adc88cfcbeccdeeee167b75ae79709 first.cpp
+b8c9e45bb6935b109aa43f584b4f6f968d2536a7eaf3d67204e079bca7d0d1d5 fan.patch
+D4 14 143 12
+b07f469961a4c1b1b05894a9b553a71bf69e674699b159eaa960f44957ed0cf5 cas
+D4 28 251 143 4139 18718 coupled 0.9913299999999999
+D4 28 251 325 shapes 1.406701
+01859a3839f49e1fa4a9f56cbb477f405c526177e993098548fd69d12418c3c7 unsigned
+251 CCC -> BBBB n 57 incoming 29 outgoing 26 source 2 target 12 incoming 11 H 1 augmented 11 rank 0 first
+251 CCCB -> BBBBB n 649 incoming 504 outgoing 144 source 1 target 29 incoming 28 H 1 augmented 29 rank 1 first -74
+Chevalley frames D4 26 251 1 nodes 101 two steps 3223 diagrams 247
+3a4553d799bc81acd98804440e46b81a8f2aacb2efd5813793c0b7f9faee711e signed
+PASS 188 diagrams prime 251 in 267.957 CPU seconds, 669597696 bytes
+57ba1acb121381887b83a490c908fe18c37fccad8b4263bd98204c6dcd4a3fc9 rows-251.jsonl.gz 3712 multiplicities
+PASS 188 diagrams prime 251 in 169.183 CPU seconds, 664567808 bytes
+3f11606fa720d9a6906c6f2c6a09ab1ff41ef35fd11c5d88757131e02856af01 trace-251.jsonl.gz 1856 multiplicities
+D4 28 239 143 4139 18718 coupled 1.006408
+D4 28 239 325 shapes 1.425843
+25bbebb9411f77ecbbecea62d3c59c6a3c2ae0ddf29b8cd3691ed222b51c23e8 unsigned
+239 CCC -> BBBB n 57 incoming 29 outgoing 26 source 2 target 12 incoming 11 H 1 augmented 11 rank 0 first
+239 CCCB -> BBBBB n 649 incoming 504 outgoing 144 source 1 target 29 incoming 28 H 1 augmented 29 rank 1 first -20
+Chevalley frames D4 26 239 1 nodes 101 two steps 3223 diagrams 247
+f93b1ff6a527d6f0089e52f351207f392605206c0516c060728735e5f57b7e2c signed
+PASS 188 diagrams prime 239 in 259.155 CPU seconds, 661291008 bytes
+aac13a979a585bf04278aa500406ec291f59a93f605ddc8e3490f7441abef248 rows-239.jsonl.gz 3712 multiplicities
+PASS 188 diagrams prime 239 in 159.203 CPU seconds, 658636800 bytes
+87f639b9b412594ff165d276db0170261597dac2b4191907886344b7cffa1c2e trace-239.jsonl.gz 1856 multiplicities
+
+$ python3 -Bu verify.py
+4f93a8f1968bdc030a17f349c6704616a3ebddc4fc90d3286162011e6de6668d verify.py
+361794b23b8c5e3a00d4817f32567668139c5e452e774ae28133d87df8ceb5aa marked.py
+57ba1acb121381887b83a490c908fe18c37fccad8b4263bd98204c6dcd4a3fc9 rows-251.jsonl.gz 3712 multiplicities
+aac13a979a585bf04278aa500406ec291f59a93f605ddc8e3490f7441abef248 rows-239.jsonl.gz 3712 multiplicities
+Non-quartic-pair columns 6 2 1 9 9
+Non-quartic-pair columns 6 2 -1 4 4
+Non-quartic-pair columns 4 4 1 12 12
+Non-quartic-pair columns 4 4 -1 6 6
+Quadratic hook FCAA 1 free 14 H 13 translated relations 1 new 1 rank 12
+Quadratic hook GDA 1 free 66 H 56 translated relations 10 new 1 rank 55
+Quadratic hook DDBA -1 free 6 H 6 translated relations 1 new 1 rank 4
+Quadratic hook EDAA -1 free 10 H 10 translated relations 1 new 1 rank 8
+Quadratic hook EDB -1 free 14 H 12 translated relations 2 new 1 rank 11
+Quadratic hook EEA -1 free 9 H 8 translated relations 1 new 1 rank 7
+Quadratic hook EEB -1 free 23 H 21 translated relations 4 new 1 rank 18
+Quadratic hook FEA -1 free 38 H 32 translated relations 7 new 1 rank 30
+Signed checks 3336 extra hook bounds 8
+3f11606fa720d9a6906c6f2c6a09ab1ff41ef35fd11c5d88757131e02856af01 trace-251.jsonl.gz 1856 multiplicities
+87f639b9b412594ff165d276db0170261597dac2b4191907886344b7cffa1c2e trace-239.jsonl.gz 1856 multiplicities
+lowest CC -1 6 1 1 0 0
+lowest CCC 1 8 34 1 0 0
+lowest CCC -1 8 23 1 0 0
+lowest CCCB 1 10 349 1 0 0
+Scalar relations propagate to ['EDC', 'EEB', 'FCB', 'FCC', 'FDA', 'FEA', 'GCB', 'GDA', 'HBA', 'HCA', 'IBA']
+Full weight check 29162
+{'charges': 2978, 'cochains': 72092329, 'H': 1753749, 'stable': 1017620, 'marked': 1699502, 'outside_proper': 13352, 'primitive_mod_dotted': 1918, 'survivors': 1753747, 'blocks': 56790, 'nonzero': 13131, 'nonzero_cochains': 29162, 'Q0_out': 35169290, 'Q0_in': 35169290, 'dotted': 573842, 'proper': 1740397, 'stable_proper': 1012065, 'outside_stable': 736129, 'outside_stable_and_proper': 7797, 'dotted_proper': 562408, 'outside_marked': 54247, 'd1_out': 1, 'd1_in': 1}
+24 {'charges': 475, 'cochains': 40566919, 'Q0_out': 19902871, 'H': 761177, 'stable': 429514, 'marked': 737887, 'proper': 759029, 'stable_proper': 428779, 'd1_out': 1, 'd1_in': 1, 'Q0_in': 19902871, 'outside_stable': 331663, 'outside_marked': 23290, 'outside_proper': 2148, 'outside_stable_and_proper': 1413, 'dotted': 253351, 'dotted_proper': 251388, 'primitive_mod_dotted': 185, 'survivors': 761175, 'blocks': 10968, 'nonzero': 2582, 'nonzero_cochains': 5875}
+c2714f5761df8b6d40bbbfcf403aab055519c3d2dc57cd970aefe79628b3971b native.csv.gz
+0cc7b2963c9942af13bbc9067150d58b305d671bc987ff35c9ad4934bbee65c4 levels.json
+
+File SHA-256, compressed bytes for .gz files
+ad3173e66d5433e293815799f0b703f6b030ed09bcaa312e4a14e82200931507  RANKS.md
+a36a5b171daf84a2193dc93fa0a902e2e4fa6530f31f0198f5faf126b58c6b27  README.md
+608cda9fe922edb42caf80fa9737f867e97fbc34812ee810d9ba436aad249327  casimir.py
+0cc7b2963c9942af13bbc9067150d58b305d671bc987ff35c9ad4934bbee65c4  data/levels.json
+a3dfed21f7f0e1f2241b4cd624f4c9b7241765ab43bf8c9a9df8888c1591ca53  data/native.csv.gz
+ff69ad982e739002250f9c0ee75ab0dc157c469ddfd196e6887660a56f8d09cf  data/rows-239.jsonl.gz
+b13880005e597bdf5447cfa5040c7c9402861f3305dfc1384c5ace25bd7d4eee  data/rows-251.jsonl.gz
+e200a295ee6c536bbb68d00aff7b3351a51edb6be6189a2fdb037957b8bb4db7  data/trace-239.jsonl.gz
+dc7db67aeabda9b487e200af4d422f19eb997f32dfc6892c5df7df02e4880a4b  data/trace-251.jsonl.gz
+b8c9e45bb6935b109aa43f584b4f6f968d2536a7eaf3d67204e079bca7d0d1d5  fan.patch
+eb6272120a3993f445ec0f959b776dfd38adc88cfcbeccdeeee167b75ae79709  first.cpp
+361794b23b8c5e3a00d4817f32567668139c5e452e774ae28133d87df8ceb5aa  marked.py
+fd8564dd942f4601c6593b95729e0fb5a59cc4480b7ba5bc572c26e744f120a6  replay.py
+01704c49f709c683f975d76e6437f9a3ce10fe43783aea840bed9a7e9f8cfedf  triality.py
+4f93a8f1968bdc030a17f349c6704616a3ebddc4fc90d3286162011e6de6668d  verify.py
