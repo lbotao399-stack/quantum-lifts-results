@@ -21,7 +21,7 @@ The differentials $d_1,d_2$ act on successive cohomology pages. On the [free rad
 
 | Question | Calculation |
 |---|---|
-| Where does $G_2$ first lift? | [The full calculation through level 30](algorithms/g2_window_20261221/README.md) finds a first differential at 28 and 450 pairs through 30. |
+| Where does $G_2$ first lift? | The [first differential at 28](algorithms/g2_window_20261221/ARROW.md) gives [1,170 pairs through 31](algorithms/g2_window_20261221/level31/README.md). |
 | Which $SU(N)$ operators lift? | [$SU(3)$ through level 36](algorithms/su3_window_20261221/level36/README.md) gives one first-order pair and 248,278,031 formal survivors. See also [$SU(4)$ through 29](algorithms/su4_window_20261221/README.md). |
 | Which survivors lie outside protected products? | [The quantum quotient](algorithms/su_quantum_20261221/README.md) has 13,739 dimensions for $SU(3)$ through 36 and [42 for $SU(4)$ through 29](algorithms/su4_window_20261221/README.md#the-extra-36-components). [One primitive enters the product span](algorithms/su_quantum_20261221/singlet/README.md) after division by the loop parameter. |
 | What agrees at every level? | [Away from collisions](algorithms/so_sp_product_map_20261221/LOCALIZATION.md) the full formal SO–Sp algebras agree. [Restriction at scalar collisions](algorithms/centralizer_20261222/README.md) gives isomorphic completed rings with at most two zero eigenvalue pairs, and [traceless block reduction](algorithms/centralizer_20261222/VACUA.md#the-unitary-theory) for $SU(N)$. |

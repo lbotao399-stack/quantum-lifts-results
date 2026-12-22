@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — G₂ through level 31
+
+At `42a320224b2b80ccd4b1792f0b984c5b5100df4d` the [two new first images](../algorithms/g2_window_20261221/level31/README.md) and the higher weights of three earlier images give 720 pairs at level 31. The [replay](../algorithms/g2_window_20261221/level31/receipt.txt) checks 466 diagrams, 8,414 charges and the two complete incident ranks at each length. The eleven-group census remains open.
+
 ## 2026-12-22 — Matching compact multiplicities at level 34
 
 The [two orthogonal predictions](../algorithms/so9_odd_20261222/TEST.md) pass in the [compact test](../algorithms/so9_odd_20261222/README.md) at `6e9071d9e951681a8f1203ab26de714001ef7d39`. The odd multiplicities one and two both come from simple product zeros. Nineteen unequal diagram contributions cancel across the physical representations. All ten spins match after 142 pairs, with [2,664 common constant relations](../algorithms/so9_odd_20261222/MARKED.md) and three copies outside every product on each side under the marked assumptions. The remaining representations and the eleven-group census are open.
