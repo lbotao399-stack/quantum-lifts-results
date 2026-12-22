@@ -99,7 +99,7 @@ Use the [dotted-first charge conversion](../../so9_sp4_33_20261221/README.md#tab
 $$
 \dim GFD_{15}+\dim FECB_{14}+\dim EDBBB_{13}=0+189+2=191.
 $$
-With all lower-level Taylor shapes included the compact multiplicity is **2,851**, of which 2,842 are leading marked products. The two neighbouring multiplicities at $2J_L=3,1$ are 7,159 and 614. The product shift uses $Y-r$ instead of $Y+1-r$. The table includes every candidate before division. The two minors determine the gain at $EDBBB_{13}$ alone. The orthogonal second source requires its own test. No continuation to inverse couplings is assumed.
+With all lower-level Taylor shapes included the compact multiplicity is **2,851**, of which 2,842 are leading marked products. The two neighbouring multiplicities at $2J_L=3,1$ are 7,159 and 614. The product shift uses $Y-r$ instead of $Y+1-r$. The table includes every candidate before division. The two minors determine the gain at $EDBBB_{13}$ alone. The [orthogonal test](../RANKS.md) exhausts the potential second source on the first page. The [full compact comparison](../README.md) includes the other diagrams. No continuation to inverse couplings is assumed.
 
 ## Replay
 
