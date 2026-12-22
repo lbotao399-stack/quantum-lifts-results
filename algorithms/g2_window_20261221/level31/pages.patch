@@ -1,0 +1,76 @@
+--- pages.py
++++ pages.py
+@@ -12 +12,4 @@
+-from run import HERE, code
++from pathlib import Path
++from run import code
++
++HERE = Path(__file__).resolve().parent
+@@ -19,2 +22,15 @@
+-ARROWS = {"ECCAA": "DBBBAA", "FCCAA": "EBBBAA", "EDCAA": "DCBBAA"}
+-EXTRA = {"ECCAA": (14, 13), "FCCAA": (68, 67), "EDCAA": (71, 70), "EBBBB": (6, 5)}
++ARROWS = {
++    "ECCAA": "DBBBAA",
++    "FCCAA": "EBBBAA",
++    "EDCAA": "DCBBAA",
++    "ECCBA": "DBBBBA",
++    "ECCAAA": "DBBBAAA",
++}
++EXTRA = {
++    "ECCAA": (14, 13),
++    "FCCAA": (68, 67),
++    "EDCAA": (71, 70),
++    "EBBBB": (6, 5),
++    "ECCBA": (64, 63),
++    "ECCAAA": (53, 52),
++}
+@@ -24 +40 @@
+-    rows = json.loads(gzip.decompress((DATA / "g2-30.json.gz").read_bytes()))
++    rows = json.loads(gzip.decompress((DATA / "g2-31.json.gz").read_bytes()))
+@@ -38 +54 @@
+-    assert len(rows) == 424
++    assert len(rows) == 466
+@@ -59 +75,11 @@
+-                assert not H[9] and not H[11]
++                if name == "ECCBA":
++                    # Two translates at nine fix the incoming rank. Beside
++                    # 63 products, the translated first image forces one
++                    # more class. This fixes the split into length eleven.
++                    assert H[9:12] == [2, 64, 1] and y - 1 in fixed
++                    assert ARROWS[name] == "DBBBBA"
++                    assert rows["DBBBBA"]["H"][9:12] == [0, 4, 0]
++                    assert s + 1 == h
++                    fixed.add(y)
++                else:
++                    assert not H[9] and not H[11]
+@@ -98 +124 @@
+-    # Every parent lowering of DBBBAA is zero. Both nonzero raises
++    # Every parent lowering of DBBBAA is zero. The four nonzero raises
+@@ -100 +126 @@
+-    for src, parentpair in (("DBBBAA", ("EBBBAA", "DCBBAA")),):
++    for src, parentpair in (("DBBBAA", ("EBBBAA", "DCBBAA", "DBBBBA", "DBBBAAA")),):
+@@ -134 +160 @@
+-            if level(q) <= 30:
++            if level(q) <= 31:
+@@ -142,3 +168,5 @@
+-                "ECCAA": {28: 18, 29: 108, 30: 270},
+-                "FCCAA": {30: 30},
+-                "EDCAA": {30: 24},
++                "ECCAA": {28: 18, 29: 108, 30: 270, 31: 360},
++                "FCCAA": {30: 30, 31: 180},
++                "EDCAA": {30: 24, 31: 144},
++                "ECCBA": {31: 12},
++                "ECCAAA": {31: 24},
+@@ -157 +185 @@
+-    with gzip.open(DATA / "g2-30.csv.gz", "rt") as f:
++    with gzip.open(DATA / "g2-31.csv.gz", "rt") as f:
+@@ -189 +217 @@
+-    assert list(totals.values()) == [6487600, 450, 450, 6486700, 6478299, 8401]
++    assert list(totals.values()) == [10230364, 1170, 1170, 10228024, 10213707, 14317]
+@@ -194,0 +223,6 @@
++    with gzip.open(HERE / "data/pages_old.csv.gz", "rb") as earlier:
++        assert [
++            x
++            for x in data.splitlines(keepends=True)
++            if x.startswith(b"j,") or int(x.split(b",", 1)[0]) <= 30
++        ] == list(earlier)
