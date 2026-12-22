@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — Two odd copies at Sp(4) level 34
+
+The [full computation](../algorithms/so9_odd_20261222/symplectic/README.md) at `f8b2e53746d8b25c898ab5092e910b19ac5b79fa` gives 198,308,979 formal survivors through 34. The [registered prediction](../algorithms/so9_odd_20261222/TEST.md) of one copy at `EDBBB` failed. Of two copies, one is independent modulo classical products and translations. [First coefficients](../algorithms/so9_odd_20261222/symplectic/receipt.txt) of rank two put both in the divided product span. The level-34 SO(9) comparison and the eleven-group census remain open.
+
 ## 2026-12-22 — First common rank-two divisions
 
 The [two-prime projections](../algorithms/sp2_window_20261221/level32/divisors/receipt.txt) at `c03b32f8fd7c02c8e11490ff76729ba545ba530d` test 69 diagrams including the two translated first-image columns. The [Cartan bound](../algorithms/sp2_window_20261221/level32/divisors/README.md) forces three common multiplicities on `FFD` and `HDD` at length twelve, explaining the failed full-disjointness check. A separate character determinant gives 36 common components. The comparison is restricted to the saturated marked images through 32.

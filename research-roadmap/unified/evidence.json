@@ -2867,5 +2867,13 @@
     "path": "algorithms/sp2_window_20261221/level32/divisors/README.md",
     "finding": "The two kernels requiring one division first intersect at level 32. The 36 common components give 35637 simple poles, 25400809 units and 35637 simple zeros on the 25472083-dimensional saturated marked images.",
     "review": "The first disjointness attempt failed on FFD and HDD at length twelve, where the Cartan rank equals the whole leading rank. Independent reductions at 251 and 239 give all 149 other directions after removing the two first-image lines. A character determinant checks the strip-weight expansion. The statement concerns named defining recipes only."
+  },
+  "sp4_degree17": {
+    "title": "Sp(4) through 34 and the two odd copies of EDBBB",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f8b2e53746d8b25c898ab5092e910b19ac5b79fa/algorithms/so9_odd_20261222/symplectic/README.md",
+    "commit": "f8b2e53746d8b25c898ab5092e910b19ac5b79fa",
+    "path": "algorithms/so9_odd_20261222/symplectic/README.md",
+    "finding": "All 198308979 dimensions in 42979 nonempty blocks survive formally. The new length-thirteen classical generators FCBBB, EDBBB and GEBB have 24, 15 and 42 components. One of the two EDBBB copies is a proper classical product. Both are simple divided products under the marked hypotheses.",
+    "review": "The registered single-copy prediction failed. The two-prime endpoint, restriction, product and plane checks reproduce all 600 previous diagrams. The two first-coefficient minors are 242 modulo 251 and 87 modulo 239. The SO9 source and the full level-34 duality comparison remain separate."
   }
 }
