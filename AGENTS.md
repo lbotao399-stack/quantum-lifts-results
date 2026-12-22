@@ -1,3 +1,9 @@
+# Temporary A6 notice — 超算满核提醒
+
+A6 节点独占，每节点即使用不足 64 核也按 64 核收费。超算中心已监测到部分作业未满核。
+
+For A6 submissions, plan useful work for all 64 cores per node. Check the job script and actual CPU utilization. Match worker and thread counts to the allocation, or pack independent cases on the same node within memory limits. Avoid oversubscription. If fewer cores are intentional, record why. If unsure how to fix the script, ask A6 support.
+
 # Research programme
 
 Begin new quantum-lift research with research-roadmap/unified/README.md, its sole current SCORECARD.md, and the relevant MILESTONES.md gate. Follow research-roadmap/AGENTS.md. The latest user instructions override the programme.
