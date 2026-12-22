@@ -2907,5 +2907,21 @@
     "path": "algorithms/so9_odd_20261222/length16/receipt.txt",
     "finding": "The polar sextic, the two ordered quadratic and quartic products, and three quadratics give the same one-dimensional image. Both unit-minor checks attain the rank bound.",
     "review": "Rebuilt six lower parent systems and compared the open ranks against the earlier table. The endpoint character agrees with the independent spin count. The four nonzero evaluations do not fix the normalization of the current."
+  },
+  "four_colour_level_thirty": {
+    "title": "Two lowest SU(4) generators at 30 and no second-division gain",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f1726056ff3dcfc3e52530e7c505521689f760e5/algorithms/su4_window_20261221/level30/README.md",
+    "commit": "f1726056ff3dcfc3e52530e7c505521689f760e5",
+    "path": "algorithms/su4_window_20261221/level30/README.md",
+    "finding": "All 51790921 classical dimensions survive under the relative hypotheses. BBBBBB at length nine and EBBBB at length ten contribute 1 and 10 new components. The marked Laurent quotient has cumulative dimension 161.",
+    "review": "Two explicit cycles pair to one with functionals killing every boundary and product at 251 and 239. The residual relations at DDDB and GDD have dimensions 120-103-17 and 362-310-52. The physical partner check uses the separate current and insertion hypotheses."
+  },
+  "four_colour_level_thirty_checks": {
+    "title": "Signed tables, finite cohomology images and both SU(4) relations",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f1726056ff3dcfc3e52530e7c505521689f760e5/algorithms/su4_window_20261221/level30/receipt.txt",
+    "commit": "f1726056ff3dcfc3e52530e7c505521689f760e5",
+    "path": "algorithms/su4_window_20261221/level30/receipt.txt",
+    "finding": "The 10324 signed multiplicity positions give 42001 nonzero native blocks. At GDD the last two finite ranks are 75 and 52, each one above the diagonal rank.",
+    "review": "Independent Schur and Weyl counts, independent scalar quotient, column reconstruction at five exceptional positions and a second elimination of the relation columns. The GEC and HDC terminal ranks at 239 use the commuting quotient, also checked against the 251 split."
   }
 }

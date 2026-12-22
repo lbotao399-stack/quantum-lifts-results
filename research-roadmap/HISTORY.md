@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — Two new four-colour generators
+
+At f1726056ff3dcfc3e52530e7c505521689f760e5, the [full signed calculation](../algorithms/su4_window_20261221/level30/README.md) through level 30 gives 51,790,921 formal survivors. The two lowest copies have eleven components. Both proposed second divisions have zero remaining relation rank. The [physical partner test](../algorithms/su4_window_20261221/level30/receipt.txt) uses the current and insertion hypotheses. The eleven-group census through 36 remains open.
+
 ## 2026-12-22 — First image at length sixteen
 
 At 8ab26f274dd8da6f89483eb4cfcb5f81c5d935bf, the [source calculation](../algorithms/so9_odd_20261222/length16/RANKS.md) gives one orthogonal pair at length sixteen by polarizing a sextic on the ten-letter pair. The [compact comparison](../algorithms/so9_odd_20261222/length16/README.md) gives 6844 minus four orthogonal multiplicities, and 6838 plus two symplectic marked directions. All 6840 survivors are marked under the stated hypotheses. The level-36 census remains open.

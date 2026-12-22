@@ -57,6 +57,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [SU(4) through 30 and two second-division tests](su4_window_20261221/level30/README.md) · [Signed ranks](su4_window_20261221/level30/RANKS.md) | 2026-12-22 |
 | [SU(4) through 29, signed dimensions and 42 components outside products](su4_window_20261221/README.md) | 2026-12-22 |
 | [SU(3) and SU(4) quantum product quotients](su_quantum_20261221/README.md) | 2026-12-21 |
 | [SU(3) first-order pair at 36](su3_d1_20261221/README.md) | 2026-12-21 |
