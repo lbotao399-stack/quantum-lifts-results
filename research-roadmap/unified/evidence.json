@@ -2979,5 +2979,45 @@
     "path": "algorithms/su5_window_20261222/receipt.txt",
     "finding": "Both S5 multiplicity frames attain the complete rational upper bounds at every position.",
     "review": "The two diagonal reconstructions reverse the order of the operations and vary the top seeds. Direct and analytic signed replays on the same seven diagrams agree."
+  },
+  "sp3_30_generator": {
+    "title": "Symplectic full jets through 30 and one new classical generator",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/147e22b817a0c517807892dce9b6c945e46daf02/algorithms/sp3_window_20261221/level30/RANKS.md",
+    "commit": "147e22b817a0c517807892dce9b6c945e46daf02",
+    "path": "algorithms/sp3_window_20261221/level30/RANKS.md",
+    "finding": "22480 nonzero native blocks have 20623082 dimensions. The stable and proper-product ranks are 20616249 and 20607057. EEBB has one lowest copy at length eleven, with ten components.",
+    "review": "Two independent endpoint sections, adjacent finite minors, commuting restriction and a rational horizontal-strip calculation of the product upper bound. The previous 72265 rows agree."
+  },
+  "sp3_30_division": {
+    "title": "A simple product zero reaches the new length-eleven generator",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/147e22b817a0c517807892dce9b6c945e46daf02/algorithms/sp3_window_20261221/level30/RING.md",
+    "commit": "147e22b817a0c517807892dce9b6c945e46daf02",
+    "path": "algorithms/sp3_window_20261221/level30/RING.md",
+    "finding": "The 6833 classical directions outside the stable image through 30 reduce to 870 after 5963 simple product zeros. There is no state lift in this range.",
+    "review": "Full source pivots lift the restricted three-pair minor. Full tests at EDCB and FCCB and constant kernel bounds at every relevant Taylor input. The dual comparison at 30 is a separate question."
+  },
+  "sp3_30_replay": {
+    "title": "Sp(3) through 30 in two fields",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/147e22b817a0c517807892dce9b6c945e46daf02/algorithms/sp3_window_20261221/level30/receipt.txt",
+    "commit": "147e22b817a0c517807892dce9b6c945e46daf02",
+    "path": "algorithms/sp3_window_20261221/level30/receipt.txt",
+    "finding": "Every length rank, full quotient and 41 positive coefficient tests on 36 inputs are included.",
+    "review": "Complete endpoint, charge, product and independent signed colour replays at 251 and 239. All earlier marked charges are checked."
+  },
+  "su4_31_last": {
+    "title": "Fourth SU(4) generator and finite second-division test",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/147e22b817a0c517807892dce9b6c945e46daf02/algorithms/su4_window_20261221/level31/RANKS.md",
+    "commit": "147e22b817a0c517807892dce9b6c945e46daf02",
+    "path": "algorithms/su4_window_20261221/level31/RANKS.md",
+    "finding": "49453 nonzero signed native blocks have 87038125 dimensions through 31. The new positive length-ten DBBBBA copy contributes twelve. The 99 finite directions at FDDA and 761 relations exhaust all 860 columns.",
+    "review": "Two signed rank tables, exact multiplication identities and an explicit cycle and annihilator. Physical partner exclusions assume the specified current and weak-cusp statements."
+  },
+  "su4_31_checks": {
+    "title": "Signed SU(4) certificates and partner tests through 31",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/147e22b817a0c517807892dce9b6c945e46daf02/algorithms/su4_window_20261221/level31/receipt.txt",
+    "commit": "147e22b817a0c517807892dce9b6c945e46daf02",
+    "path": "algorithms/su4_window_20261221/level31/receipt.txt",
+    "finding": "All 87038125 dimensions survive formally. The marked quotient has 479 dimensions.",
+    "review": "Independent field reductions select the same 99 parent columns. Generator pairing one, 1999 maps and a physical charge check with both directions of shift."
   }
 }
