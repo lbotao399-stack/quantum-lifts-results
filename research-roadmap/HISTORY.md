@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — Matching compact multiplicities at level 34
+
+The [two orthogonal predictions](../algorithms/so9_odd_20261222/TEST.md) pass in the [compact test](../algorithms/so9_odd_20261222/README.md) at `6e9071d9e951681a8f1203ab26de714001ef7d39`. The odd multiplicities one and two both come from simple product zeros. Nineteen unequal diagram contributions cancel across the physical representations. All ten spins match after 142 pairs, with [2,664 common constant relations](../algorithms/so9_odd_20261222/MARKED.md) and three copies outside every product on each side under the marked assumptions. The remaining representations and the eleven-group census are open.
+
 ## 2026-12-22 — Two odd copies at Sp(4) level 34
 
 The [full computation](../algorithms/so9_odd_20261222/symplectic/README.md) at `f8b2e53746d8b25c898ab5092e910b19ac5b79fa` gives 198,308,979 formal survivors through 34. The [registered prediction](../algorithms/so9_odd_20261222/TEST.md) of one copy at `EDBBB` failed. Of two copies, one is independent modulo classical products and translations. [First coefficients](../algorithms/so9_odd_20261222/symplectic/receipt.txt) of rank two put both in the divided product span. The level-34 SO(9) comparison and the eleven-group census remain open.
