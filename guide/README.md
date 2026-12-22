@@ -17,6 +17,7 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 | $SU(N)$ for $N\ge4$ | [Three-scalar Gram determinant](../algorithms/so_sp_cartan_20261221/RADIAL.md) | [Independent unitary integral](../algorithms/so_sp_cartan_20261221/THREE.md) |
 | $SU(N)$ | [All jets at a regular scalar](../algorithms/so_sp_product_map_20261221/LOCALIZATION.md) | [Where the global restriction can fail](../algorithms/so_sp_product_map_20261221/LOCALIZATION.md#a-global-restriction-and-its-support) |
 | $SU(N)$ | [Arbitrary semisimple scalar triples](../algorithms/centralizer_20261222/VACUA.md#the-unitary-theory) | [Traceless rank restriction](../algorithms/centralizer_20261222/RANK.md#removing-a-plane-or-a-line) · [First vanishing power](../algorithms/centralizer_20261222/POWERS.md) |
+| $SU(5)$ | [Every charge through 27](../algorithms/su5_window_20261222/README.md) | [Signed ranks and diagonal products](../algorithms/su5_window_20261222/receipt.txt) |
 | Other $SU(N)$ | [Earlier levels](reference.md#theories) | [Full census required for $SU(5)$](../research-roadmap/SCOPE.md#core-full-jet-census) |
 
 ## Orthogonal and symplectic
@@ -31,6 +32,7 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 | $SO(7)$ | [Classical jets through 27](../algorithms/so7_window_20261221/README.md) | [Level totals](../algorithms/so7_window_20261221/data/levels.csv) |
 | $Sp(3)$ | [Classical jets through 27](../algorithms/sp3_window_20261221/README.md) | [Pfaffian resolution](../algorithms/sp3_window_20261221/RESOLUTION.md) |
 | $SO(7)$ and $Sp(3)$ | [Protected two-point functions](../algorithms/so7_sp3_protected_pairings/README.md) | [First pairing](../algorithms/so7_recombination_20261204/README.md), [level-24 marked product](../algorithms/quantum_ring_strict_audit_20261204/README.md) |
+| $SO(8)$ | [Triality and the first pair at 24](../algorithms/so8_window_20261222/README.md) | [Trace and Pfaffian images](../algorithms/so8_window_20261222/RANKS.md) |
 | $SO(9)$ and $Sp(4)$ | [All charges through 33](../algorithms/so9_sp4_33_20261221/README.md) | [986 components outside products](../algorithms/so9_sp4_marked_20261221/README.md) · [Ring and 8,497,166 common relations](../algorithms/so9_sp4_marked_20261221/common/README.md) · [Physical weak ends](../algorithms/so9_sp4_33_20261221/PHYSICAL.md) |
 | $Sp(4)$ | [All jets through 34](../algorithms/so9_odd_20261222/symplectic/README.md) · [Classical generators](../algorithms/so9_odd_20261222/symplectic/RANKS.md#proper-products) | [Pfaffian ranks](../algorithms/sp4_33_20261221/RANKS.md) · [Second exterior pair](../algorithms/sp4_33_20261221/TRANSFER.md) |
 | $SO(9)$ | [Full jets through 33, degree at most 16 through 36](../algorithms/so9_window_20261221/README.md) | [Odd survivor and compact test at 34](../algorithms/so9_odd_20261222/README.md) · [Three copies outside all products](../algorithms/so9_odd_20261222/MARKED.md) · [Length-sixteen pair](../algorithms/so9_odd_20261222/length16/README.md) |
@@ -45,6 +47,7 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 |---|---|---|
 | $G_2$ | [Second differential at 36](../algorithms/g2_d2_20261219/README.md) | [Harmonic primary](../algorithms/g2_harmonic_20261221/README.md), [physical current](../algorithms/g2_current_20261220/CURRENT.md) |
 | $G_2$ | [Full jets through 31](../algorithms/g2_window_20261221/level31/README.md), [first image at 28](../algorithms/g2_window_20261221/ARROW.md) | [Derivative-free comparison with $Sp(3)$ at 30](../algorithms/bmn_level_census_20261205/README.md) |
+| $F_4$ | [First image and six lowest copies through 27](../algorithms/f4_window_20261222/README.md) | [Nilpotent scalar](../algorithms/f4_window_20261222/RANKS.md#a-nonzero-nilpotent-class) · [Casimir recurrence](../algorithms/adjoint_paths_20261222/README.md) |
 | $F_4$ | [Glueball source inventory](../algorithms/f4_higher_inventory_20261212/README.md) | [Seventh power](../algorithms/f4_seventh_extension_20261212/README.md), [physical partner test for the fifth power](../algorithms/exceptional_partners_20261220/README.md) |
 
 ## Interpreting a result

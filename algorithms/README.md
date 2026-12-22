@@ -57,6 +57,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [SU(5) through 27 and diagonal products](su5_window_20261222/README.md) | 2026-12-22 |
 | [SU(4) through 30 and two second-division tests](su4_window_20261221/level30/README.md) · [Signed ranks](su4_window_20261221/level30/RANKS.md) | 2026-12-22 |
 | [SU(4) through 29, signed dimensions and 42 components outside products](su4_window_20261221/README.md) | 2026-12-22 |
 | [SU(3) and SU(4) quantum product quotients](su_quantum_20261221/README.md) | 2026-12-21 |
@@ -84,6 +85,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [SO(8) through 24 and triality](so8_window_20261222/README.md) | 2026-12-22 |
 | [SO(9) through 33 and degree 16 through 36](so9_window_20261221/README.md) | 2026-12-21 |
 | [Orthogonal current](orthogonal_current_20261220/README.md) | 2026-12-20 |
 | [Orthogonal fourth differential](so_d4_20261220/README.md) | 2026-12-20 |
@@ -110,6 +112,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [F₄ through 27 and the scalar nilpotent](f4_window_20261222/README.md) | 2026-12-22 |
 | [G₂ harmonic representative](g2_harmonic_20261221/README.md) | 2026-12-21 |
 | [Exceptional partners](exceptional_partners_20261220/README.md) | 2026-12-20 |
 | [G₂ physical current](g2_current_20261220/README.md) | 2026-12-20 |
@@ -198,6 +201,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [Adjoint paths from the Casimir and independent first differentials](adjoint_paths_20261222/README.md) | 2026-12-22 |
 | [Full panel evidence](full_panel_evidence_20261212/README.md) | 2026-12-12 |
 | [Full panel timing](full_panel_timing_20261212/README.md) | 2026-12-12 |
 | [Jet minors](jet_minors_20261212/README.md) | 2026-12-12 |

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — Three complete lower windows
+
+At 93b0c994597d1dfc11e06874e2b8f88c3d0d297c, [triality](../algorithms/so8_window_20261222/README.md) excludes the first proposed $SO(8)$ image at 18, followed by one pair at 24. The [$F_4$ map](../algorithms/f4_window_20261222/README.md) gives 105 pairs through 27. [The two-adjoint recurrence](../algorithms/adjoint_paths_20261222/README.md) supplies their colour matrices. All [$SU(5)$ components](../algorithms/su5_window_20261222/README.md) through 27 have closed protected representatives under the ordered product hypotheses. The level-36 denominators still require the higher rows.
+
 ## 2026-12-22 — Two new four-colour generators
 
 At f1726056ff3dcfc3e52530e7c505521689f760e5, the [full signed calculation](../algorithms/su4_window_20261221/level30/README.md) through level 30 gives 51,790,921 formal survivors. The two lowest copies have eleven components. Both proposed second divisions have zero remaining relation rank. The [physical partner test](../algorithms/su4_window_20261221/level30/receipt.txt) uses the current and insertion hypotheses. The eleven-group census through 36 remains open.
