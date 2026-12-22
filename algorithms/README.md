@@ -12,6 +12,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [SO(9) and Sp(4) at compact (22,6,6,0)](so9_odd_20261222/length16/README.md) · [Length-sixteen first image](so9_odd_20261222/length16/RANKS.md) · [Both primes](so9_odd_20261222/length16/receipt.txt) | 2026-12-22 |
 | [SO(9) and Sp(4) at compact (14,12,8,0)](so9_odd_20261222/README.md) · [First images](so9_odd_20261222/RANKS.md) · [Common product relations](so9_odd_20261222/MARKED.md) | 2026-12-22 |
 | [Sp(4) through 34 and two odd divided products](so9_odd_20261222/symplectic/README.md) · [Predictions](so9_odd_20261222/TEST.md) | 2026-12-22 |
 | [Restriction at scalar collisions and the regular SO–Sp obstruction](centralizer_20261222/README.md) | 2026-12-22 |

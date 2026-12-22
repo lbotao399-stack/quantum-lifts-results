@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — First image at length sixteen
+
+At 8ab26f274dd8da6f89483eb4cfcb5f81c5d935bf, the [source calculation](../algorithms/so9_odd_20261222/length16/RANKS.md) gives one orthogonal pair at length sixteen by polarizing a sextic on the ten-letter pair. The [compact comparison](../algorithms/so9_odd_20261222/length16/README.md) gives 6844 minus four orthogonal multiplicities, and 6838 plus two symplectic marked directions. All 6840 survivors are marked under the stated hypotheses. The level-36 census remains open.
+
 ## 2026-12-22 — G₂ through level 31
 
 At `42a320224b2b80ccd4b1792f0b984c5b5100df4d` the [two new first images](../algorithms/g2_window_20261221/level31/README.md) and the higher weights of three earlier images give 720 pairs at level 31. The [replay](../algorithms/g2_window_20261221/level31/receipt.txt) checks 466 diagrams, 8,414 charges and the two complete incident ranks at each length. The eleven-group census remains open.

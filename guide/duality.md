@@ -93,6 +93,17 @@ $$
 $$
 The determinant order is $6\,731-46=6\,685$. The isomorphism requires division by the loop parameter. The calculation leaves the physical map at inverse couplings open.
 
+### Two compact weights at level 34
+
+The entries count highest-weight multiplicities summed over left spins. The compact labels are twice each internal charge plus twice the left spin and twice the right spin, in the conventions of the linked tables.
+
+| Compact weight | Orthogonal pairs | Survivors on each side | Common marked rank | Outside |
+|---|---:|---:|---:|---:|
+| [(14,12,8,0)](../algorithms/so9_odd_20261222/README.md) | 142 | 30,485 | 30,482 | 3 |
+| [(22,6,6,0)](../algorithms/so9_odd_20261222/length16/README.md) | 2 | 6,840 | 6,840 | 0 |
+
+At the second weight the two [product divisions](../algorithms/so9_odd_20261222/length16/README.md#two-product-divisions) on the symplectic side both occur at $2J_L=3$. The orthogonal first images end at $2J_L=0$.
+
 ### Exact product kernel through 31
 
 The [complete window through 31](../algorithms/so9_sp4_window_20261221/README.md) has 2,486 classical differences among 59,914 physical positions. The [first ranks](../algorithms/so9_sp4_window_20261221/FIRST.md) at lengths ten, twelve and fourteen give
