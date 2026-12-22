@@ -2859,5 +2859,13 @@
     "path": "algorithms/centralizer_20261222/receipt.txt",
     "finding": "Direct brackets and off-block trace cycles give restriction defects -40/3, 40/3 and 20/3. The 139 rank-ten multiplicity partitions give the registered orders 0,1,3,4,5 for the twelfth power, with fifth-order minors 5270 and -440.",
     "review": "The matrix calculations share the ordered integral. The exterior tests cover 12288 weighted anticommutators. The orbit count uses single-factor orders with the listed full terminal replays. Cochain defects alone do not assert an induced lift."
+  },
+  "two_regular_positions": {
+    "title": "Rank-two elementary divisors through level 32",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c03b32f8fd7c02c8e11490ff76729ba545ba530d/algorithms/sp2_window_20261221/level32/divisors/README.md",
+    "commit": "c03b32f8fd7c02c8e11490ff76729ba545ba530d",
+    "path": "algorithms/sp2_window_20261221/level32/divisors/README.md",
+    "finding": "The two kernels requiring one division first intersect at level 32. The 36 common components give 35637 simple poles, 25400809 units and 35637 simple zeros on the 25472083-dimensional saturated marked images.",
+    "review": "The first disjointness attempt failed on FFD and HDD at length twelve, where the Cartan rank equals the whole leading rank. Independent reductions at 251 and 239 give all 149 other directions after removing the two first-image lines. A character determinant checks the strip-weight expansion. The statement concerns named defining recipes only."
   }
 }

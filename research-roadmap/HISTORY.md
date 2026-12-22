@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — First common rank-two divisions
+
+The [two-prime projections](../algorithms/sp2_window_20261221/level32/divisors/receipt.txt) at `c03b32f8fd7c02c8e11490ff76729ba545ba530d` test 69 diagrams including the two translated first-image columns. The [Cartan bound](../algorithms/sp2_window_20261221/level32/divisors/README.md) forces three common multiplicities on `FFD` and `HDD` at length twelve, explaining the failed full-disjointness check. A separate character determinant gives 36 common components. The comparison is restricted to the saturated marked images through 32.
+
 ## 2026-12-22 — Restriction to scalar centralizers and a regular ring obstruction
 
 The [filtered map](../algorithms/centralizer_20261222/README.md) and [power argument](../algorithms/centralizer_20261222/POWERS.md) at `82c99925b64412382e4230e34eb0aabfcf005f92` separate regular and Laurent statements at every rank. At a scalar orbit with at most two zero pairs the signed groups have isomorphic completed rings. At the origin from rank three the two regular graded rings differ on the unique gaugino trace line. The orthogonal twelfth power at rank ten has four positive annihilator orders on distinct scalar strata. [Two matrix evaluations](../algorithms/centralizer_20261222/receipt.txt) require a second correction to fluctuation restriction. Physical S-duality and the census prerequisite remain open.
