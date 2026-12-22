@@ -1,5 +1,11 @@
 # Roadmap history
 
+## 2026-12-22 — Three research goals, version 2.0
+
+The [same evidence at 2e0ac2c](https://github.com/lbotao399-stack/quantum-lifts-results/tree/2e0ac2cd5651e2ef7a943e1cf2fd8ed85d24c4ce) gives [95/100 under version 1.0](unified/SCORECARD.md) and [0/100 at the start of version 2.0](baseline-2026-12-22.json). The earlier benchmark is frozen at 62 of 67 gates. Its five open decisions remain open. No scientific credit was added or withdrawn.
+
+The [new tests](README.md) concern quantum fortuity at unbounded rank (40), the rank-three multiplication test through level 30 (30) and a positive second differential in a unitary group (30). Each question can progress independently. [Current score](SCORECARD.md) · [Evidence procedure](EVIDENCE.md) · [First calculation](CURRENT_STAGE.md)
+
 ## 2026-12-22 — Two different fates of new classical generators
 
 At 147e22b817a0c517807892dce9b6c945e46daf02, the [symplectic calculation](../algorithms/sp3_window_20261221/level30/README.md) through 30 gives a ten-component lowest copy reached by one division. The [four-colour calculation](../algorithms/su4_window_20261221/level31/README.md) through 31 gives a twelve-component lowest copy with no remaining two-loop relation. Both survive the formal state calculation. The full classical denominator through 36 remains open.

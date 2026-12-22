@@ -1,5 +1,19 @@
 {
-  "status": "retired_redirect",
-  "active_file": "unified/milestones.json",
-  "historical_file": "history/retired-2026-12-04/legacy/milestones.json"
+  "rubric_version": "2.0",
+  "tracks": [
+    {"id":"T", "title":"Quantum fortuity theorem", "maximum":40},
+    {"id":"M", "title":"SO–Sp multiplication at level 30", "maximum":30},
+    {"id":"U", "title":"Positive second differential in SU(N)", "maximum":30}
+  ],
+  "gates": [
+    {"id":"T1","points":8,"title":"Criterion for first and second divisions","requires":[],"outcomes":["criterion"]},
+    {"id":"T2","points":12,"title":"Two mechanisms and a new paired block","requires":["T1"],"outcomes":["checked"]},
+    {"id":"T3","points":20,"title":"Uniform theorem at unbounded rank and level","requires":["T2"],"outcomes":["agreement","defect"]},
+    {"id":"M1","points":8,"title":"All 18 orthogonal products","requires":[],"outcomes":["computed"]},
+    {"id":"M2","points":8,"title":"All 18 symplectic products","requires":[],"outcomes":["computed"]},
+    {"id":"M3","points":14,"title":"Simultaneous extension or invariant obstruction","requires":["M1","M2"],"outcomes":["isomorphism","obstruction"]},
+    {"id":"U1","points":6,"title":"New first-page survivor and full correction","requires":[],"outcomes":["survivor"]},
+    {"id":"U2","points":8,"title":"Complete induced rank on a nonempty channel","requires":["U1"],"outcomes":["zero","positive"]},
+    {"id":"U3","points":16,"title":"Independent witness of a nonzero second differential","requires":["U2"],"outcomes":["positive"]}
+  ]
 }

@@ -1,8 +1,8 @@
 # Dated computation snapshots
 
-[Current unified scorecard](research-roadmap/unified/SCORECARD.md) · [Results by group](guide/README.md)
+[Current scorecard](research-roadmap/SCORECARD.md) · [Results by group](guide/README.md)
 
-The historical assessment of November 24, 2026 recorded 23/100 across 60 milestones. See the [current research programme](research-roadmap/unified/README.md). The sections below are preserved historical snapshots. Their job states are not live observations, and their November 18 zero-third-order count and SU3 solver status do not supersede the later orthogonal witnesses and R-007 formal-survival theorems.
+The historical assessment of November 24, 2026 recorded 23/100 across 60 milestones. See the [current research programme](research-roadmap/README.md). The sections below are preserved historical snapshots. Their job states are not live observations, and their November 18 zero-third-order count and SU3 solver status do not supersede the later orthogonal witnesses and R-007 formal-survival theorems.
 
 ## Verified BMN phase, November 18, 2026
 

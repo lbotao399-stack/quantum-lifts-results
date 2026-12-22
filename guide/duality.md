@@ -1,6 +1,6 @@
 # S-duality in the BPS sector
 
-[Gauge groups](README.md) · [Charge conventions](reference.md#conventions) · [Open duality test](../research-roadmap/unified/MILESTONES.md#l-f06)
+[Gauge groups](README.md) · [Charge conventions](reference.md#conventions) · [Mixed product test](../research-roadmap/README.md#m3)
 
 For rank $n$ the local comparison is between $SO(2n+1)$ and $Sp(n)=USp(2n)$. At ranks above two the proposed coupling map is $\tau\mapsto-1/(2\tau)$ for the complex Yang–Mills coupling $\tau$. Matching a protected subspace tests this proposal. The general identification of BPS operators at the two cusps remains open.
 

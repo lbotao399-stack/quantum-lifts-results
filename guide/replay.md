@@ -178,7 +178,7 @@ Run `python3 -Bu run.py` in `algorithms/so9_window_20261221` for a full rebuild 
 ## Check the programme score
 
 ~~~sh
-python3 -B research-roadmap/unified/score.py --self-test
+python3 -B research-roadmap/score.py --self-test
 ~~~
 
-The [scorecard](../research-roadmap/unified/SCORECARD.md) follows the registered dependencies. This command checks the ledger and its controls. Each mathematical claim has its own proof and replay.
+The [scorecard](../research-roadmap/SCORECARD.md) follows the registered dependencies. This command checks the ledger and its controls. Each mathematical claim has its own proof and replay. The [earlier score](../research-roadmap/EVIDENCE.md#reproducing-the-earlier-benchmark) can still be reproduced separately.
