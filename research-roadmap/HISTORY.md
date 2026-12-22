@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-22 — Restriction to scalar centralizers and a regular ring obstruction
+
+The [filtered map](../algorithms/centralizer_20261222/README.md) and [power argument](../algorithms/centralizer_20261222/POWERS.md) at `82c99925b64412382e4230e34eb0aabfcf005f92` separate regular and Laurent statements at every rank. At a scalar orbit with at most two zero pairs the signed groups have isomorphic completed rings. At the origin from rank three the two regular graded rings differ on the unique gaugino trace line. The orthogonal twelfth power at rank ten has four positive annihilator orders on distinct scalar strata. [Two matrix evaluations](../algorithms/centralizer_20261222/receipt.txt) require a second correction to fluctuation restriction. Physical S-duality and the census prerequisite remain open.
+
 ## 2026-12-22 — Rank-four rings and the quadratic restriction
 
 The [signed projection and first-order descent](../algorithms/so9_sp4_marked_20261221/common/README.md) at `8b9acf25e42bdfe19f133b8f50fa9ef8c5057e8d` fix the last relation at `FFCA`. The two leading kernels at `FEE` have dimension 30 and intersect in dimension 29. All 8,497,166 Laurent relations agree through 33. The 986 complementary components have no positive products in this truncation. The marked identification has determinant order 6,685 on the regular lattices. The physical dictionary and the prerequisite census remain open.

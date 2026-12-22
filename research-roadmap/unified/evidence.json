@@ -2835,5 +2835,29 @@
     "path": "algorithms/so9_sp4_marked_20261221/common/README.md",
     "finding": "The 8497166 common relations extend the marked identification through level 33. The complements of dimension 986 first occur at 30. The orthogonal-to-symplectic trace map has 23 double poles and 6731 simple zeros on the saturated marked spaces.",
     "review": "The 107-column quadratic restriction minor gives 41 and 3 at 251 and 239. The first-order homotopy proves descent for the marked kernel. Signed projections separate both 30-dimensional kernels at FEE. The 50 target checks exclude changes into earlier images. These are formal Laurent statements."
+  },
+  "centralizer_map": {
+    "title": "All-order semisimple restriction and completed scalar comparison",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/82c99925b64412382e4230e34eb0aabfcf005f92/algorithms/centralizer_20261222/README.md",
+    "commit": "82c99925b64412382e4230e34eb0aabfcf005f92",
+    "path": "algorithms/centralizer_20261222/README.md",
+    "finding": "A filtered chain map in the ordered relative complex descends to a regular multiplicative restriction on all classes. It is transitive and induces an isomorphism at the completed orbit. The two signed groups have isomorphic regular completed rings at orbits with at most two zero pairs. SU(N) reduces to traceless blocks.",
+    "review": "The two independent scalar directions remove background denominators on cohomology. The common-root identity is applied with coefficient complexes to include torsion. The Lie isomorphisms on the first two zero blocks change the defining traces. The proof assumes the marked graph identities and does not compare inverse couplings."
+  },
+  "centralizer_powers": {
+    "title": "The regular SO–Sp obstruction and four incoming orders for one operator",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/82c99925b64412382e4230e34eb0aabfcf005f92/algorithms/centralizer_20261222/POWERS.md",
+    "commit": "82c99925b64412382e4230e34eb0aabfcf005f92",
+    "path": "algorithms/centralizer_20261222/POWERS.md",
+    "finding": "At the origin the unique quadratic gaugino trace line has nilpotence indices 2r-1 and r+1 for the signed groups at r at least three. After loop inversion both indices are r+1. The excess orthogonal power r+k has nonzero germ exactly at k+2 or more zero pairs. The SU(N) index is N.",
+    "review": "Classical two-odd-matrix nilpotence and the earlier full pure-power lifts enter separately. Extracting the free top exterior coefficient excludes any earlier mixed boundary. The obstruction excludes charge-preserving regular isomorphisms and disappears in the Laurent power algebra."
+  },
+  "centralizer_checks": {
+    "title": "Charged and full matrix tests and the 139 orbit types",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/82c99925b64412382e4230e34eb0aabfcf005f92/algorithms/centralizer_20261222/receipt.txt",
+    "commit": "82c99925b64412382e4230e34eb0aabfcf005f92",
+    "path": "algorithms/centralizer_20261222/receipt.txt",
+    "finding": "Direct brackets and off-block trace cycles give restriction defects -40/3, 40/3 and 20/3. The 139 rank-ten multiplicity partitions give the registered orders 0,1,3,4,5 for the twelfth power, with fifth-order minors 5270 and -440.",
+    "review": "The matrix calculations share the ordered integral. The exterior tests cover 12288 weighted anticommutators. The orbit count uses single-factor orders with the listed full terminal replays. Cochain defects alone do not assert an induced lift."
   }
 }
