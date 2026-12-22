@@ -2,7 +2,7 @@
 
 [Classical and first ranks](RANKS.md) · [Cartan test](CARTAN.md) · [All products](PRODUCTS.md) · [Physical partners](PHYSICAL.md) · [Through 31](../README.md)
 
-The Lie algebras of $SO(5)$ and $Sp(2)=USp(4)$ are isomorphic. Through level $j=2(E+J_L)=32$, with cusp energy $E$ and left spin $J_L$, the two defining traces have **49,962,625 common Laurent relations**. The [regular lattices](../PRODUCTS.md#the-two-regular-lattices) differ. The [first differential](RANKS.md#the-translated-first-image) pairs 18 more components. There is no higher state differential in this window.
+The Lie algebras of $SO(5)$ and $Sp(2)=USp(4)$ are isomorphic. Through level $j=2(E+J_L)=32$, with cusp energy $E$ and left spin $J_L$, the two defining traces have **49,962,625 common Laurent relations**. Their [regular lattices](divisors/README.md) have 35,637 simple poles, 25,400,809 units and 35,637 simple zeros under the identical-label map. The first 36 common divisions occur at 32. The [first differential](RANKS.md#the-translated-first-image) pairs 18 more components. There is no higher state differential in this window.
 
 | Dimensions with the unit in cohomology | At 32 | Through 32 |
 |---|---:|---:|

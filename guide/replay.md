@@ -18,6 +18,15 @@ For the complete calculation run both commands below. Compare the ranks and dual
 (cd algorithms/g2_d2_20261219 && python3 -B -u verify.py && python3 -B -u checks/run.py)
 ~~~
 
+## Compare the two defining traces at rank two
+
+Check the [elementary divisors](../algorithms/sp2_window_20261221/level32/divisors/README.md) by reading both full projection records and independently expanding the level characters. The second command rebuilds the 69 projections at both primes.
+
+~~~sh
+(cd algorithms/sp2_window_20261221/level32/divisors && python3 -BS review.py)
+(cd algorithms/sp2_window_20261221/level32/divisors && python3 -Bu run32.py)
+~~~
+
 ## Check restriction at a scalar collision
 
 Verify the [two-loop defect](../algorithms/centralizer_20261222/TWO.md) using both full and charged matrices. The [order check](../algorithms/centralizer_20261222/POWERS.md) uses 139 multiplicity partitions and the earlier single-factor proofs. See the [record](../algorithms/centralizer_20261222/receipt.txt) for their replays.

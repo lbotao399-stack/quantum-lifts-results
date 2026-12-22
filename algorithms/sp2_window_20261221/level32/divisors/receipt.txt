@@ -1,0 +1,341 @@
+2026-12-22 Asia/Shanghai, Python 3.13, native field calculations
+SHA256 paths relative to algorithms, then the patched files and field tables
+$ python3 -Bu run32.py
+d783749db6a84be249188fe8fd28caac6ca010e71ad9efb5d2d9fe3b492c8bc0 sp2_window_20261221/run.py
+140ad4e6fbb2fc23ea5a968c912f61cfad467c51c8a9bec843b247b44a73d882 sp2_window_20261221/frames.patch
+321b2cc49077d32d25934a367a0ae32baf59ff5514b3dda133e7d9fef26a46e0 sp2_window_20261221/harmonic.cpp
+378cef768b1e46516156821ba5f7a5b7b2e1d7572deeb01024ec3339f368cfc3 frontier_20261220/census.cpp
+c9c1704b2976e4e96de26969fcb3d131404b6133de3d10f936baa191aab4c516 frontier_20261220/prefix.cpp
+86368a23083de17c96aa428db0d6ff3239ec5f422b6f26da3b86033b0da514df frontier_20261220/generated.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 frontier_20261220/rank.cpp
+db36e4052a575a37de765ce54419318e5d82223ec4ccf4673f1571f067a915aa frontier_20261220/tables.py
+5d86852c92ed474fa1f2c0bb7cead1a1cf4d6d3f425ec401dd91a6afc60a264c frontier_20261220/rank.hpp
+9a4dedcc1686015c31fd4e61b2af7694586c30de2e3477f8bd045e682e912647 frontier_20261220/census.hpp
+a89fc8fcf366ecb05c8db837006d172e91ebd01a3678b42fec343fecf27e47a3 frontier_20261220/manifest.py
+3a857bf2e37333ce479931392106fd4c3f1b204f87c0e8ac10d8482fe9982cb8 frontier_20261220/results.py
+f148afc6e45b194a1bdfcb25089f53ac3c1268a8b4a11f7c059ba4517cef71a4 frontier_20261220/native_counts.py
+3a4014bba134e0c146ef4e707fbc1f85b26bc09b3b9255396de060cfc0b453ec g2_d2_20261219/colour.py
+19207adb46caae89e59c86eebaf7c69b4f47c99552ab95b195de1f265f59533b g2_d2_20261219/characters.py
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce frontier_20261220/field.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b frontier_20261220/slots.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe frontier_20261220/tail.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e frontier_20261220/differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 frontier_20261220/products.cpp
+7a8a97169ff04c535616ca6121fb8815c56eede3306df1bfa0d1510b11c8c9a5 su_windows_20261220/review.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 frontier_20261220/paths.hpp
+3f04f3dc5a2a5b0050a253a8627188409975662c7a8484be0c036554d65b0e9f frontier_20261220/field.hpp
+990dcf667230bac990c7fa4481e5e60598f3c47e2711d09030c5bf2b6fc5ce5b frontier_20261220/tail.hpp
+ad1fd88187d1e055d4ad2ef798b297476a07417ee8241c3f715b1a95ee6086cb sp2_window_20261221/level32/stripes.patch
+a244fd9281c3f174c5edc8e7f26dafe94582f8cdc6b0999e6f9b28d8dee21957 sp2_window_20261221/level32/rebuild.py
+rank.cpp 41673d6f050c00aa1979a8d3b9deadb72df145248d36da4907cfe27f2c500a86
+native_counts.py a3136412ea604c4640c35bd40d1df6e23072c232ec74432348d148a1c7de8255
+b72a7993713350d539fcd56db6a64944489454d7ce229b2f58b23d89eb1959cf sp2_window_20261221/level32/divisors/run32.py
+1a7a7bed1f38c61adfa9454d4560a2682371f4ae3976c27ece8d1b2c04750f9c sp2_window_20261221/level32/divisors/count.py
+373eddc9acbd141be8e82b7e02aa7dd18211895af659d0a1ed985e6b817aabff sp2_window_20261221/level32/divisors/columns.cpp
+9a1064d7bf4e129f81d6395544ee6f0b03cddecedf43c200509411f78bc304f6 sp2_window_20261221/level32/first32.cpp
+da7d642819d00e68df07c65ff5c6150913f0833429eb92973a5675ec6846df51 sp2_window_20261221/boundary/pair.hpp
+a0b8a5ceab82953469c90f854e293eb18fdfc15daf070764a0f7810cfb8babac sp2_window_20261221/first.py
+f1bb5accdde7cbe1f44ed582703c07afd0fe33c87d6554f0b283c39dc69329d3 sp2_window_20261221/level32/data/orders.csv
+3121ab9174219431b48e3c2245b7d6fb84e01d216d45cc5736d6d1c6c8f52de2 sp2_window_20261221/level32/data/sp2-32.json.gz
+level 20 disjoint 3 common 0
+level 21 disjoint 18 common 0
+level 22 disjoint 54 common 0
+level 23 disjoint 120 common 0
+level 24 disjoint 225 common 0
+level 25 disjoint 360 common 0
+level 26 disjoint 531 common 0
+level 27 disjoint 828 common 0
+level 28 disjoint 1425 common 0
+level 29 disjoint 2622 common 0
+level 30 disjoint 4941 common 0
+level 31 disjoint 9012 common 0
+level 32 disjoint 15498 common 36
+poles 35637 units 25400809 zeros 35637
+rank.cpp with dense seeds f4ee19f84a82b79f90428eefeaafe00cc4064c41d1e734c87ccaeeb547709f43
+Chevalley frames Sp2 36 251 0 nodes 55 two steps 785 diagrams 877
+251 846696b87aa73e3f607ec7e002d862771ac6d935154dbc8e47f7b65f796cefac
+EEE incoming 1144 outgoing 1729 quotient 4
+start DCC 8
+251 DCC 8 incoming 103 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 2.86231 memory 61882368
+start DCCA 8
+251 DCCA 8 incoming 674 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 2.92737 memory 62226432
+start DDC 8
+251 DDC 8 incoming 171 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 2.94153 memory 62226432
+start ECC 8
+251 ECC 8 incoming 205 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 2.95807 memory 62226432
+start DCCAA 8
+251 DCCAA 8 incoming 2864 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 3.67117 memory 79659008
+start DDCA 8
+251 DDCA 8 incoming 1174 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 3.84625 memory 79659008
+start DDD 8
+251 DDD 8 incoming 154 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 3.86125 memory 79659008
+start ECCA 8
+251 ECCA 8 incoming 1271 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 4.0276 memory 79659008
+start EDC 8
+251 EDC 8 incoming 383 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 4.06648 memory 79659008
+start DCCAAA 8
+251 DCCAAA 8 incoming 8864 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 12.0639 memory 295895040
+start DDCAA 8
+251 DDCAA 8 incoming 4717 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 14.8983 memory 295895040
+start DDDA 8
+251 DDDA 8 incoming 902 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 15.0871 memory 295895040
+start ECCAA 8
+251 ECCAA 8 incoming 4878 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 17.7092 memory 295895040
+start EDCA 8
+251 EDCA 8 incoming 2424 hit 0 quadratic 1 both 1 expected 1 columns 3 cpu 18.6533 memory 295895040
+start EDD 8
+251 EDD 8 incoming 289 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 18.7041 memory 295895040
+start DDCB 10
+251 DDCB 10 incoming 4754 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 20.587 memory 295895040
+start ECCAA 10
+251 ECCAA 10 incoming 9025 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 26.4795 memory 295895040
+start EDCA 10
+251 EDCA 10 incoming 6214 hit 0 quadratic 1 both 1 expected 1 columns 3 cpu 28.7198 memory 295895040
+start EDD 10
+251 EDD 10 incoming 839 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 28.7993 memory 295895040
+start FCCA 10
+251 FCCA 10 incoming 4161 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 29.5836 memory 295895040
+start FDC 10
+251 FDC 10 incoming 1684 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 29.7492 memory 295895040
+start DCCAAAA 8
+251 DCCAAAA 8 incoming 22956 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 126.312 memory 1271889920
+start DDCAAA 8
+251 DDCAAA 8 incoming 14146 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 174.532 memory 1271889920
+start DDDAA 8
+251 DDDAA 8 incoming 3570 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 178.919 memory 1271889920
+start ECCAAA 8
+251 ECCAAA 8 incoming 14131 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 223.532 memory 1271889920
+start EDCAA 8
+251 EDCAA 8 incoming 9115 hit 0 quadratic 1 both 1 expected 1 columns 3 cpu 252.959 memory 1271889920
+start EDDA 8
+251 EDDA 8 incoming 1784 hit 0 quadratic 1 both 1 expected 1 columns 3 cpu 254.776 memory 1271889920
+start DCCBAA 10
+251 DCCBAA 10 incoming 58019 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 761.592 memory 1774321664
+start DDCAAA 10
+251 DDCAAA 10 incoming 32637 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 863.245 memory 1774321664
+start DDCBA 10
+251 DDCBA 10 incoming 38576 hit 0 quadratic 2 both 2 expected 2 columns 3 cpu 1019.6 memory 1774321664
+start DDDAA 10
+251 DDDAA 10 incoming 9931 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 1026.13 memory 1774321664
+start DDDB 10
+251 DDDB 10 incoming 7453 hit 1 quadratic 2 both 2 expected 2 columns 7 cpu 1029.03 memory 1774321664
+start ECCAAA 10
+251 ECCAAA 10 incoming 40374 hit 0 quadratic 2 both 2 expected 2 columns 2 cpu 1165.65 memory 1774321664
+start ECCBA 10
+251 ECCBA 10 incoming 46013 hit 0 quadratic 2 both 2 expected 2 columns 3 cpu 1358.02 memory 1774321664
+start EDCAA 10
+251 EDCAA 10 incoming 35830 hit 0 quadratic 4 both 4 expected 4 columns 5 cpu 1456.88 memory 1774321664
+start EDCB 10
+251 EDCB 10 incoming 23994 hit 0 quadratic 3 both 3 expected 3 columns 5 cpu 1490.52 memory 1774321664
+start EDDA 10
+251 EDDA 10 incoming 8676 hit 0 quadratic 4 both 4 expected 4 columns 5 cpu 1493.99 memory 1774321664
+start EECA 10
+251 EECA 10 incoming 9535 hit 0 quadratic 2 both 2 expected 2 columns 3 cpu 1498 memory 1774321664
+start EED 10
+251 EED 10 incoming 1560 hit 0 quadratic 2 both 2 expected 2 columns 2 cpu 1498.17 memory 1774321664
+start FCCAA 10
+251 FCCAA 10 incoming 22434 hit 0 quadratic 3 both 3 expected 3 columns 4 cpu 1523.31 memory 1774321664
+start FCCB 10
+251 FCCB 10 incoming 14167 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 1531.78 memory 1774321664
+start FDCA 10
+251 FDCA 10 incoming 15254 hit 0 quadratic 4 both 4 expected 4 columns 6 cpu 1541.66 memory 1774321664
+start FDD 10
+251 FDD 10 incoming 2188 hit 0 quadratic 3 both 3 expected 3 columns 4 cpu 1541.91 memory 1774321664
+start FEC 10
+251 FEC 10 incoming 2800 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 1542.28 memory 1774321664
+start GCCA 10
+251 GCCA 10 incoming 5955 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 1543.55 memory 1774321664
+start GDC 10
+251 GDC 10 incoming 2308 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 1543.79 memory 1774321664
+start EDDAA 8
+251 EDDAA 8 incoming 6799 hit 0 quadratic 1 both 1 expected 1 columns 3 cpu 1616.11 memory 1774321664
+start EDDAA 10
+251 EDDAA 10 incoming 47591 hit 0 quadratic 10 both 10 expected 10 columns 12 cpu 1778.56 memory 2069823488
+start EDDB 10
+251 EDDB 10 incoming 34231 hit 1 quadratic 7 both 7 expected 7 columns 16 cpu 1851.59 memory 2069823488
+start EECAA 10
+251 EECAA 10 incoming 50453 hit 0 quadratic 5 both 5 expected 5 columns 8 cpu 2052.81 memory 2294923264
+start EECB 10
+251 EECB 10 incoming 34078 hit 0 quadratic 4 both 4 expected 4 columns 6 cpu 2129.52 memory 2294923264
+start EEDA 10
+251 EEDA 10 incoming 15252 hit 0 quadratic 7 both 7 expected 7 columns 10 cpu 2142.42 memory 2294923264
+start EEE 10
+251 EEE 10 incoming 1144 hit 0 quadratic 2 both 2 expected 2 columns 2 cpu 2142.55 memory 2294923264
+start FDCAA 10
+251 FDCAA 10 incoming 77939 hit 0 quadratic 9 both 9 expected 9 columns 14 cpu 2720.44 memory 3670622208
+start FDCB 10
+251 FDCB 10 incoming 51684 hit 0 quadratic 4 both 4 expected 4 columns 9 cpu 2911.71 memory 3670622208
+start FDDA 10
+251 FDDA 10 incoming 18871 hit 0 quadratic 9 both 9 expected 9 columns 14 cpu 2929.1 memory 3670622208
+start FECA 10
+251 FECA 10 incoming 24486 hit 0 quadratic 4 both 4 expected 4 columns 8 cpu 2960.76 memory 3670622208
+start FED 10
+251 FED 10 incoming 4227 hit 0 quadratic 4 both 4 expected 4 columns 7 cpu 2961.57 memory 3670622208
+start GCCAA 10
+251 GCCAA 10 incoming 28164 hit 0 quadratic 2 both 2 expected 2 columns 5 cpu 2999.18 memory 3670622208
+start GCCB 10
+251 GCCB 10 incoming 17790 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 3012 memory 3670622208
+start GDCA 10
+251 GDCA 10 incoming 18602 hit 0 quadratic 3 both 3 expected 3 columns 7 cpu 3028.14 memory 3670622208
+start GDD 10
+251 GDD 10 incoming 2535 hit 0 quadratic 2 both 2 expected 2 columns 5 cpu 3028.51 memory 3670622208
+start GEC 10
+251 GEC 10 incoming 3464 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 3029.05 memory 3670622208
+start FEE 10
+251 FEE 10 incoming 3083 hit 0 quadratic 3 both 3 expected 3 columns 6 cpu 3029.65 memory 3670622208
+start FFD 10
+251 FFD 10 incoming 3155 hit 0 quadratic 1 both 1 expected 1 columns 4 cpu 3030.34 memory 3670622208
+start GED 10
+251 GED 10 incoming 4798 hit 0 quadratic 2 both 2 expected 2 columns 7 cpu 3031.84 memory 3670622208
+start FFD 12
+251 FFD 12 incoming 9932 hit 0 quadratic 0 both 0 expected 1 columns 4 cpu 3037.68 memory 3670622208
+start GED 12
+251 GED 12 incoming 17087 hit 0 quadratic 1 both 1 expected 1 columns 9 cpu 3052.52 memory 3670622208
+start HDD 12
+251 HDD 12 incoming 8743 hit 0 quadratic 0 both 0 expected 2 columns 8 cpu 3055.61 memory 3670622208
+disjoint 149 of 152 across 69 types
+Chevalley frames Sp2 36 239 0 nodes 55 two steps 785 diagrams 877
+239 bfe8bcbb7b908426d9f797e879a4ce51f01be3bbb2ebfca31754d28945b4d654
+EEE incoming 1144 outgoing 1729 quotient 4
+start DCC 8
+239 DCC 8 incoming 103 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 2.80985 memory 61652992
+start DCCA 8
+239 DCCA 8 incoming 674 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 2.8712 memory 61964288
+start DDC 8
+239 DDC 8 incoming 171 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 2.88535 memory 61964288
+start ECC 8
+239 ECC 8 incoming 205 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 2.9017 memory 61964288
+start DCCAA 8
+239 DCCAA 8 incoming 2864 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 3.60568 memory 80822272
+start DDCA 8
+239 DDCA 8 incoming 1174 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 3.76893 memory 80822272
+start DDD 8
+239 DDD 8 incoming 154 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 3.78259 memory 80822272
+start ECCA 8
+239 ECCA 8 incoming 1271 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 3.94879 memory 80822272
+start EDC 8
+239 EDC 8 incoming 383 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 3.98674 memory 80822272
+start DCCAAA 8
+239 DCCAAA 8 incoming 8864 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 11.8092 memory 297222144
+start DDCAA 8
+239 DDCAA 8 incoming 4717 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 14.5715 memory 297222144
+start DDDA 8
+239 DDDA 8 incoming 902 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 14.7579 memory 297222144
+start ECCAA 8
+239 ECCAA 8 incoming 4878 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 17.3388 memory 297222144
+start EDCA 8
+239 EDCA 8 incoming 2424 hit 0 quadratic 1 both 1 expected 1 columns 3 cpu 18.2425 memory 297222144
+start EDD 8
+239 EDD 8 incoming 289 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 18.2877 memory 297222144
+start DDCB 10
+239 DDCB 10 incoming 4754 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 20.1396 memory 297222144
+start ECCAA 10
+239 ECCAA 10 incoming 9025 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 25.8756 memory 297222144
+start EDCA 10
+239 EDCA 10 incoming 6214 hit 0 quadratic 1 both 1 expected 1 columns 3 cpu 27.9534 memory 297222144
+start EDD 10
+239 EDD 10 incoming 839 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 28.0291 memory 297222144
+start FCCA 10
+239 FCCA 10 incoming 4161 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 28.7695 memory 297222144
+start FDC 10
+239 FDC 10 incoming 1684 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 28.9298 memory 297222144
+start DCCAAAA 8
+239 DCCAAAA 8 incoming 22956 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 123.537 memory 1235795968
+start DDCAAA 8
+239 DDCAAA 8 incoming 14146 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 171.118 memory 1235795968
+start DDDAA 8
+239 DDDAA 8 incoming 3570 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 175.425 memory 1235795968
+start ECCAAA 8
+239 ECCAAA 8 incoming 14131 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 219.383 memory 1235795968
+start EDCAA 8
+239 EDCAA 8 incoming 9115 hit 0 quadratic 1 both 1 expected 1 columns 3 cpu 248.381 memory 1235795968
+start EDDA 8
+239 EDDA 8 incoming 1784 hit 0 quadratic 1 both 1 expected 1 columns 3 cpu 250.191 memory 1235795968
+start DCCBAA 10
+239 DCCBAA 10 incoming 58019 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 733.94 memory 3085205504
+start DDCAAA 10
+239 DDCAAA 10 incoming 32637 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 834.544 memory 3085205504
+start DDCBA 10
+239 DDCBA 10 incoming 38576 hit 0 quadratic 2 both 2 expected 2 columns 3 cpu 980.568 memory 3085205504
+start DDDAA 10
+239 DDDAA 10 incoming 9931 hit 0 quadratic 1 both 1 expected 1 columns 1 cpu 987.125 memory 3085205504
+start DDDB 10
+239 DDDB 10 incoming 7453 hit 1 quadratic 2 both 2 expected 2 columns 7 cpu 990.375 memory 3085205504
+start ECCAAA 10
+239 ECCAAA 10 incoming 40374 hit 0 quadratic 2 both 2 expected 2 columns 2 cpu 1128.29 memory 3085205504
+start ECCBA 10
+239 ECCBA 10 incoming 46013 hit 0 quadratic 2 both 2 expected 2 columns 3 cpu 1319.29 memory 3085205504
+start EDCAA 10
+239 EDCAA 10 incoming 35830 hit 0 quadratic 4 both 4 expected 4 columns 5 cpu 1408.79 memory 3085205504
+start EDCB 10
+239 EDCB 10 incoming 23994 hit 0 quadratic 3 both 3 expected 3 columns 5 cpu 1443.7 memory 3085205504
+start EDDA 10
+239 EDDA 10 incoming 8676 hit 0 quadratic 4 both 4 expected 4 columns 5 cpu 1447.34 memory 3085205504
+start EECA 10
+239 EECA 10 incoming 9535 hit 0 quadratic 2 both 2 expected 2 columns 3 cpu 1451.37 memory 3085205504
+start EED 10
+239 EED 10 incoming 1560 hit 0 quadratic 2 both 2 expected 2 columns 2 cpu 1451.55 memory 3085205504
+start FCCAA 10
+239 FCCAA 10 incoming 22434 hit 0 quadratic 3 both 3 expected 3 columns 4 cpu 1475.01 memory 3085205504
+start FCCB 10
+239 FCCB 10 incoming 14167 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 1482.61 memory 3085205504
+start FDCA 10
+239 FDCA 10 incoming 15254 hit 0 quadratic 4 both 4 expected 4 columns 6 cpu 1492.18 memory 3085205504
+start FDD 10
+239 FDD 10 incoming 2188 hit 0 quadratic 3 both 3 expected 3 columns 4 cpu 1492.43 memory 3085205504
+start FEC 10
+239 FEC 10 incoming 2800 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 1492.75 memory 3085205504
+start GCCA 10
+239 GCCA 10 incoming 5955 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 1493.91 memory 3085205504
+start GDC 10
+239 GDC 10 incoming 2308 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 1494.15 memory 3085205504
+start EDDAA 8
+239 EDDAA 8 incoming 6799 hit 0 quadratic 1 both 1 expected 1 columns 3 cpu 1564.6 memory 3085205504
+start EDDAA 10
+239 EDDAA 10 incoming 47591 hit 0 quadratic 10 both 10 expected 10 columns 12 cpu 1710.26 memory 3085205504
+start EDDB 10
+239 EDDB 10 incoming 34231 hit 1 quadratic 7 both 7 expected 7 columns 16 cpu 1777.54 memory 3085205504
+start EECAA 10
+239 EECAA 10 incoming 50453 hit 0 quadratic 5 both 5 expected 5 columns 8 cpu 1954.82 memory 3085205504
+start EECB 10
+239 EECB 10 incoming 34078 hit 0 quadratic 4 both 4 expected 4 columns 6 cpu 2014.99 memory 3085205504
+start EEDA 10
+239 EEDA 10 incoming 15252 hit 0 quadratic 7 both 7 expected 7 columns 10 cpu 2026.17 memory 3085205504
+start EEE 10
+239 EEE 10 incoming 1144 hit 0 quadratic 2 both 2 expected 2 columns 2 cpu 2026.28 memory 3085205504
+start FDCAA 10
+239 FDCAA 10 incoming 77939 hit 0 quadratic 9 both 9 expected 9 columns 14 cpu 2529.75 memory 4330897408
+start FDCB 10
+239 FDCB 10 incoming 51684 hit 0 quadratic 4 both 4 expected 4 columns 9 cpu 2702.92 memory 4330897408
+start FDDA 10
+239 FDDA 10 incoming 18871 hit 0 quadratic 9 both 9 expected 9 columns 14 cpu 2718.59 memory 4330897408
+start FECA 10
+239 FECA 10 incoming 24486 hit 0 quadratic 4 both 4 expected 4 columns 8 cpu 2748.34 memory 4330897408
+start FED 10
+239 FED 10 incoming 4227 hit 0 quadratic 4 both 4 expected 4 columns 7 cpu 2749.11 memory 4330897408
+start GCCAA 10
+239 GCCAA 10 incoming 28164 hit 0 quadratic 2 both 2 expected 2 columns 5 cpu 2782.23 memory 4330897408
+start GCCB 10
+239 GCCB 10 incoming 17790 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 2794.76 memory 4330897408
+start GDCA 10
+239 GDCA 10 incoming 18602 hit 0 quadratic 3 both 3 expected 3 columns 7 cpu 2810.91 memory 4330897408
+start GDD 10
+239 GDD 10 incoming 2535 hit 0 quadratic 2 both 2 expected 2 columns 5 cpu 2811.26 memory 4330897408
+start GEC 10
+239 GEC 10 incoming 3464 hit 0 quadratic 1 both 1 expected 1 columns 2 cpu 2811.79 memory 4330897408
+start FEE 10
+239 FEE 10 incoming 3083 hit 0 quadratic 3 both 3 expected 3 columns 6 cpu 2812.36 memory 4330897408
+start FFD 10
+239 FFD 10 incoming 3155 hit 0 quadratic 1 both 1 expected 1 columns 4 cpu 2813.04 memory 4330897408
+start GED 10
+239 GED 10 incoming 4798 hit 0 quadratic 2 both 2 expected 2 columns 7 cpu 2814.49 memory 4330897408
+start FFD 12
+239 FFD 12 incoming 9932 hit 0 quadratic 0 both 0 expected 1 columns 4 cpu 2820.14 memory 4330897408
+start GED 12
+239 GED 12 incoming 17087 hit 0 quadratic 1 both 1 expected 1 columns 9 cpu 2835.14 memory 4330897408
+start HDD 12
+239 HDD 12 incoming 8743 hit 0 quadratic 0 both 0 expected 2 columns 8 cpu 2838.17 memory 4330897408
+disjoint 149 of 152 across 69 types
+LATTICE PROJECTIONS THROUGH 32 PASSED
+exit 0

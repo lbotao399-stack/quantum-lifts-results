@@ -61,6 +61,8 @@ At $DDDB_{10}$ the sole remaining possible second term lies in $BBBBBB_8$. The f
 
 ## The two regular lattices
 
+[Through level 32](level32/divisors/README.md) the reduction kernels first intersect in 36 components.
+
 Through level 26 the common Laurent kernel has dimension 1,545,154. In the quotient by these common relations the image of the regular input lattice has 1,311 simple factors $\hbar$ and its remaining factors are units on each side. We now compare the positions of these factors.
 
 Let $x,y$ be the two symplectic eigenvalue coordinates. The defining eigenvalues are $\pm x,\pm y$. Under the Lie algebra isomorphism the orthogonal eigenvalues are $\pm(x+y),\pm(x-y),0$. For the defining powers $p_m$ on the symplectic side and $p'_m$ on the orthogonal side,

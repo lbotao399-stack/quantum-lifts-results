@@ -1,6 +1,6 @@
 # The common relations and the quotient by all products
 
-[Predictions](TEST.md) · [All 99 possible coefficients](data/orders.csv) · [Rank checks](planes.txt) · [Products by charge](data/proper.csv.gz)
+[Relative elementary divisors](divisors/README.md) · [Predictions](TEST.md) · [All 99 possible coefficients](data/orders.csv) · [Rank checks](planes.txt) · [Products by charge](data/proper.csv.gz)
 
 Use the [regular and Laurent comparison](../PRODUCTS.md) of the two defining traces. The regular ring is the ordered relative cohomology over $\mathbb Q[[\hbar]]$ modulo state torsion, with loop parameter $\hbar$. A constant relation is a linear combination of marked expressions with rational coefficients that vanishes in this ring. Saturating a span means intersecting its $\mathbb Q((\hbar))$-span with the regular ring.
 
