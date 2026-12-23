@@ -38,3 +38,7 @@ These 28 choices follow the cochain character calculation and partial signed dia
 | 48 | DDDBBBB | CCCBBBBB | BBBBBBBBB |
 
 A signed split bound matching a diagonal minor rules out any image by the [restriction theorem](../pro_discovery_20261211/CARTAN_IMAGE_THEOREM.md). In the remaining spaces test lowerings to earlier diagrams, products and all first images. A new nonzero map requires a surviving source, the full affine first correction, both ordered terms and an independent pairing after removing all lower images. Neither an excess nor a product relation suffices.
+
+## The level-42 singlet
+
+[The signed calculation](transfer/RECTANGLES.md) finds one new classical generator at BBBBBBBB with nine letters and negative charge conjugation. Its nonzero Cartan restriction excludes every incoming perturbative differential. Its quadratic product gives the eleven-letter class at BBBBBBBBB.

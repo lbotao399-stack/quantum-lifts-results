@@ -62,8 +62,11 @@ int main(int argc, char **argv) {
     X = zeros(data, n);
     Vec placed(n);
     if (!e) {
-      if (extra || serial(t) == "HHG" || serial(t) == "IHG") {
-        assert((extra && serial(t) == "GDD" && y == 10 && n == 1) ||
+      const bool dotted = !extra && n == 1 &&
+                          ((serial(t) == "BBBBBAAA" && y == 7) ||
+                           (serial(t) == "BBBBBBBB" && y == 9));
+      if (dotted || extra || serial(t) == "HHG" || serial(t) == "IHG") {
+        assert(dotted || (extra && serial(t) == "GDD" && y == 10 && n == 1) ||
                (extra && serial(t) == "HEE" && y == 11 && n == 2) ||
                (!extra && serial(t) == "HHG" && y == 12 && n == 1) ||
                (!extra && serial(t) == "IHG" && y == 14 && n == 6));
