@@ -1,6 +1,6 @@
 # Starting from dotted targets in three colours
 
-[Previous tests](DOTTED.md) · [Full level 36](../su3_window_20261221/level36/README.md) · [Positive differential](../../research-roadmap/README.md#u3)
+[Results for all 28 choices](transfer/DOTTED.md) · [Previous tests](DOTTED.md) · [Full level 36](../su3_window_20261221/level36/README.md) · [Positive differential](../../research-roadmap/README.md#u3)
 
 Work backwards from the second target in the ordered relative $SU(3)$ complex. Use the [transposed Taylor rows](../su_windows_20261220/PROOF.md) with $A=1,B=2,\ldots$. For every source length $Y$ the first shift retains $Y$ letters and the second has $Y-1$. At the second target the incoming first images come from the middle diagram at **$Y-1$**. Test both charge conjugations.
 
