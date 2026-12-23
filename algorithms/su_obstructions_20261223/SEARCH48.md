@@ -31,4 +31,6 @@ j & Y=15 & Y=15 & Y=14\\ \hline
 $$
 In the first row the skew shape from CCCBBB to EEEBBB is a rectangle with three rows of length two. A multiplier would have to come from BBB at length five, which vanishes in the [census](../su3_window_20261221/level36/data/su3-36.json.gz). In the second row the corresponding skew shape is CBB, which has one stable class at five. The skew shape from FFF to GFFBB allows CB and BBA at four letters, each of multiplicity one in stable cohomology. This only tests compatibility of the diagrams. Check the actual maps, all translation relations and all other possible images before attributing a differential to such a product.
 
+The [quadratic and cubic annihilator calculation](transfer/ANNIHILATOR.md) now excludes this particular product mechanism in the second row. Both four-letter factors have an untranslated quadratic in every term. Its product with the level-36 source lifts through second order.
+
 For any positive result retain the full first correction freedom, all intermediate diagrams, the separate ordered second term and the iterated contribution. Verify a detecting functional on the full quotient. A division in the product algebra alone cannot establish a differential.

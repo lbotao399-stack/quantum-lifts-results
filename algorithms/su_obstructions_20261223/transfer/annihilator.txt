@@ -1,0 +1,29 @@
+Checks on clean Cartan tables and relation records over F_251
+
+python3 -Bu annihilator.py 2 --native --compare
+table 4464e27a78661f3d52713fb8cb83ce8862669d1c03a4a94768156ad20dc60ebf
+lower13 596930fdc358a9ef7ed04cb24aba6d529af318d4e04a55452e258563ebaae84b
+maps13 6a62a160434787f16cb53869a68c92a2edbbbd1b8c81c771d7e6f32e19938006
+reduction records 39 a8b36d1bd21820051d2d403bae7cc7801f855bba37a744fef3ba7f7e6d20b57b
+horizontal 2 ['EEEBB', 'FEEBA', 'GEEB']
+Cartan inputs 871 21593 734
+Cartan operations 7596 6a62a160434787f16cb53869a68c92a2edbbbd1b8c81c771d7e6f32e19938006
+EEEB 11 138 127 11 9
+GEEB 13 1116 1087 29 29 kernel image rank 0
+FEEBA 13 2634 2567 67 67 kernel image rank 0
+EEEBB 13 1067 1046 21 21 kernel image rank 0
+All upper records agree with FLINT.
+
+python3 -Bu annihilator.py 3 --native --compare
+table ae835085e59a33e8521c001c00771fc2f9eebe30199d8157e01527bda0d37293
+lower13 c9e180bb1bf6c7a2759efea4ded6a777f8b78957e7967c068de60e1a9931cae9
+maps13 85b69d3c875e9675f914aa4a332f971686c7d61edc85214fff18bb01025b1b1a
+reduction records 82 284146b20d2397b03392dcf03812b796f6f09333a380ea6623ed414fb8c302c1
+horizontal 3 ['FEEBB', 'GEEBA', 'HEEB']
+Cartan inputs 1176 44400 1237
+Cartan operations 11619 85b69d3c875e9675f914aa4a332f971686c7d61edc85214fff18bb01025b1b1a
+EEEB 11 138 127 11 9
+HEEB 14 1783 1744 39 39 kernel image rank 0
+FEEBB 14 3149 3103 46 46 kernel image rank 0
+GEEBA 14 5106 5003 103 103 kernel image rank 0
+All upper records agree with FLINT.
