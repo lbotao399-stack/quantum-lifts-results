@@ -1,0 +1,237 @@
+--- planes.cpp
++++ planes.cpp
+@@ -1,4 +1,4 @@
+-#include "moment.cpp"
+ #include "rank.hpp"
++#include "variation.cpp"
+ #include <iostream>
+ using Target = pair<Shape, int>;
+@@ -14,11 +14,15 @@
+ map<Target, Record> history;
+ void writefile(const string &key, const Mat &X) {
+-  auto f = fopen(key.c_str(), "wb");
++  ofstream f(key);
+   assert(f);
+-  for (int n : {X.m, X.n})
+-    assert(fwrite(&n, 4, 1, f) == 1);
+-  assert(fwrite(X.buf.data(), 1, X.size(), f) == X.size());
+-  assert(!fclose(f));
++  f << X.m << " " << X.n << "\n";
++  for (int i = 0; i < X.m; i++)
++    for (int j = 0; j < X.n; j++)
++      if (X[i][j] != 0)
++        f << i << " " << j << " " << X[i][j] << "\n";
++  f.close();
++  assert(f);
+ }
++#include "probe.hpp"
+ void compute(Shape t, int y) {
+   int d = degree(t);
+@@ -62,29 +66,25 @@
+   // Choose input recipes using only scalar products and translations.
+   const int width = M.n;
+-  if (y == 14 && d == 16) {
+-    for (int op : {3, -1})
+-      for (auto &[key, v] : history) {
+-        auto &[s, k] = key;
+-        if (k != 12)
+-          continue;
+-        if (op == 3 && (degree(s) != 13 || !horizontal(s, t)))
+-          continue;
+-        if (op < 0 && (serial(s) != "HDAA" || serial(t) != "GECA"))
+-          continue;
+-        auto Z = zeros(space, v.n);
+-        Paths q(s, 0);
+-        if (op == 3)
+-          vary(q, p, v.x, Z);
+-        else
+-          moment(q, p, Shape{7, 4, 1, 1}, v.x, Z);
+-        sources.push_back({key, op});
+-        M = hcat(M, gather(Z));
+-      }
+-  }
++
++  if (y == 12 && d == 14)
++    for (auto &[key, v] : history) {
++      auto &[s, k] = key;
++      if (k != 10 || degree(s) != 11 || !horizontal(s, t))
++        continue;
++      auto Z = zeros(space, v.n);
++      Paths q(s, 0);
++      vary(q, p, v.x, Z);
++      sources.push_back({key, 3});
++      M = hcat(M, gather(Z));
++    }
++  if (unitary == 6 && y == 12 && (serial(t) == "FCCB" || serial(t) == "EDCB"))
++    probe(p, scatter(eye(n), space), n);
++  if (unitary == 6 && y == 12 && (serial(t) == "FCCB" || serial(t) == "EDCB"))
++    writefile(serial(t) + ".all", M);
+   auto z = Factor(Mat(M));
+   for (int j : z.cols)
+     assert(j < width);
+   Vec piv;
+-  if (unitary == 7) {
++  if (unitary == 6) {
+     auto f = fopen(("../pick/" + label).c_str(), "w");
+     assert(f);
+@@ -107,5 +107,5 @@
+   }
+   auto v = select_cols(M, piv);
+-  if (unitary != 7)
++  if (unitary != 6)
+     assert(Factor(Mat(v)).r == z.r);
+   if (piv.size())
+@@ -121,5 +121,5 @@
+   for (auto &t : diagrams) {
+     int n = degree(t);
+-    for (int y = 2; y <= n && y <= 14; y += 2)
++    for (int y = 2; y <= n && y <= 12; y += 2)
+       if (n - y <= 2)
+         compute(t, y);
+@@ -127,2 +127,7 @@
+   }
+ }
++
++#include "differential.cpp"
++#include "prefix.cpp"
++#include "products.cpp"
++#include "tail.cpp"
+--- variation.cpp
++++ variation.cpp
+@@ -2,14 +2,15 @@
+ #include "slots.cpp"
+ #include <fstream>
+-using Line = map<Shape, int>;
++using Line = map<Shape, Q>;
+ using Step = vector<Shape>;
+-map<int, int> power;
+-map<Pair, vector<tuple<int, int, int>>> triples;
++map<int, Q> power;
++map<Pair, vector<tuple<int, int, Q>>> triples;
+ void setup() {
+   ifstream f("../pow" + to_string(unitary));
+-  int i, j, a, b, c;
++  int i, j, a, b;
++  Q c;
+   while (f >> i && i >= 0) {
+-    f >> j;
+-    power[i] = centre(j);
++    f >> c;
++    power[i] = c;
+   }
+   while (f >> i && i >= 0) {
+@@ -59,5 +60,5 @@
+       for (int r = 0; r < k; r++)
+         d += (p[r] == j) - (p[r] == i);
+-      int q = inv(d);
++      Q q = inv(d);
+       w[p] = centre(w[p] + x * q);
+       if (abs(d) > 1) {
+@@ -82,6 +83,6 @@
+   return v;
+ }
+-int coefficient(Step p, Step q, int kind) {
+-  static map<tuple<Step, Step, int>, int> memo;
++Q coefficient(Step p, Step q, int kind) {
++  static map<tuple<Step, Step, int>, Q> memo;
+   auto [it, fresh] = memo.try_emplace({p, q, kind});
+   if (fresh) {
+@@ -106,5 +107,5 @@
+     if (!X.any())
+       continue;
+-    auto add = [&](const Shape &s, int a, View E, int kind, int weight) {
++    auto add = [&](const Shape &s, int a, View E, int kind, Q weight) {
+       bool sp = kind == 1;
+       int k = sp ? b : 0;
+@@ -134,5 +135,5 @@
+                 out.push_back(l);
+               out.push_back(v);
+-              int f = centre(centre(coefficient(p, out, kind) * weight) * z);
++              Q f = centre(centre(coefficient(p, out, kind) * weight) * z);
+               if (!f)
+                 continue;
+@@ -150,5 +151,5 @@
+     for (int i : corners(u)) {
+       auto s = drop(u, i);
+-      int weight = centre(centre(ntab(s) * inv(ntab(u))) * degree(u));
++      Q weight = centre(centre(ntab(s) * inv(ntab(u))) * degree(u));
+       auto H = one(u, b, i);
+       for (auto [a, h, r, n] : index1(s, b).choices)
+--- assembly.py
++++ assembly.py
+@@ -6,8 +6,8 @@
+ from itertools import product
+ from pathlib import Path
+-from flint import nmod_mat
++from flint import fmpq_mat,fmpq
+ import sys
+
+-ROOT = Path(__file__).resolve().parents[2]
++ROOT = Path(sys.argv[3])
+ sys.path.insert(0, str(ROOT / "so9_sp4_window_20261221"))
+ from weyl import tableaux  # noqa: E402
+@@ -52,10 +52,10 @@
+     b, k, end = t[-1]
+     d = end - k - h + i
+-    f = pow(d, -1, P) if a == b else 0
++    f = fmpq(1,d) if a == b else 0
+     v = []
+     if f:
+         v.append((t, f))
+     if a != b or abs(d) > 1:
+-        v.append((t[:-2] + (t[-1], t[-2]), (1 - f) % P))
++        v.append((t[:-2] + (t[-1], t[-2]), 1 - f))
+     return v
+
+@@ -80,5 +80,5 @@
+             for v, e in trans(b):
+                 r[v] += e * d
+-    return [(v, d % P) for v, d in r.items() if d % P]
++    return [(v, d) for v, d in r.items() if d]
+
+
+@@ -98,7 +98,7 @@
+                     for v, e in inclusion(u, j, y):
+                         z = M.setdefault((t, v, x, y), [0] * len(mids))
+-                        z[k] = (z[k] + e * d) % p
++                        z[k] = z[k]+e*d
+     zero = [0] * len(mids)
+-    a = nmod_mat([v + M.get((t, u, y, x), zero) for (t, u, x, y), v in M.items()], p)
++    a = fmpq_mat([v + M.get((t, u, y, x), zero) for (t, u, x, y), v in M.items()])
+     m = len(mids)
+     b, r = a.rref()
+@@ -106,5 +106,5 @@
+     v = b.tolist()[:m]
+     assert [z[:m] for z in v] == [[int(a == b) for a in range(m)] for b in range(m)]
+-    return [list(map(int, row[m:])) for row in v]
++    return [row[m:] for row in v]
+
+
+@@ -118,5 +118,5 @@
+ RANK = int(sys.argv[1])
+ P = int(sys.argv[2])
+-assert RANK in (4, 7) and P in (239, 251)
++assert RANK in (3, 6) and P==0
+ SIZE = factorial(RANK) * 2**RANK
+ SHAPES = [
+@@ -207,5 +207,5 @@
+
+
+-tags = ["EEEA", "FEE", "GFC", "DCCBB", "GECA", "FFCA", "HDAA"]
++tags = ['EDCB', 'FCCB', 'DBBBB', 'DDBB', 'DDD', 'EBBBA', 'ECBB', 'EDBA', 'EDC', 'EEAA', 'EEB', 'FBBB', 'FCBA', 'FCC', 'FDAA', 'FDB', 'FEA', 'GBBA', 'GCAA', 'GCB', 'GDA', 'HBAA', 'HBB', 'HCA']
+ seq = {p for t in tags for p in c.shapes(code(t))}
+ for t in list(seq):
+@@ -225,5 +225,5 @@
+     v = [i for i, m in enumerate(A) if T[0][0][:-1] in m]
+     for i in v:
+-        print(i, D[i] * pow(RANK, -1, P) % P, file=f)
++        print(i, D[i] * fmpq(1,RANK), file=f)
+     print(-1, file=f)
+     for i in range(N):
+@@ -239,5 +239,5 @@
+                     if len(A[i].keys() & A[j].keys() & A[q].keys() & A[r].keys()) == h:
+                         print(
+-                            i, j, q, r, D[q] * D[r] * pow(h * RANK, -2, P) % P, file=f
++                            i, j, q, r, D[q] * D[r] * fmpq(1,(h*RANK)**2), file=f
+                         )
+     print(-1, file=f)
