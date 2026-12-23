@@ -1,6 +1,6 @@
 # Two independent first lifts at level 44
 
-[Classical generators](../quadratic/README.md) · [Second order on the kernel](../quadratic/SECOND.md) · [Replay](verify.py) · [Receipt](receipt.txt) · [Negative fifteen-plet at 38](FIFTEEN.md) · [Product tests](PRODUCTS.md) · [New sextet after the first lift at 46](IGG.md) · [Classical singlet at 48](HHH.md)
+[Classical generators](../quadratic/README.md) · [Second order on the kernel](../quadratic/SECOND.md) · [Replay](verify.py) · [Receipt](receipt.txt) · [Negative fifteen-plet at 38](FIFTEEN.md) · [Product tests](PRODUCTS.md) · [New sextet after the first lift at 46](IGG.md) · [Two negative products at 46](IHF.md) · [Classical singlet at 48](HHH.md)
 
 In the ordered relative complex of $SU(3)$ take charge conjugation $-1$ and thirteen letters. In [transposed Taylor rows](../../su_windows_20261220/PROOF.md) write $A=1,B=2,\ldots$. The compact tops of HGG and GFFB have charges $(0,0;8,7,7)$ and $(1,1;7,6,6)$, with the two dotted counts first. On this source the first induced differential has
 $$

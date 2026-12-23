@@ -1,0 +1,18 @@
+SU(3) level 46, negative charge conjugation at IHF, field of 251 elements
+
+python3 -Bu algorithms/su_obstructions_20261223/transfer/ihf.py
+through 36 b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98
+Cartan IHF 13 4
+table 1d347b4cf1cbd1cbf81d7df4f8ee4ab6994b46da728b981d0087a47b2bda2653
+GDD 10 1822 1 5146f3469904efaa2a38cbb82923a7bef26b00ed21d548d268b171fa4333343e
+HEE 11 8977 2 faf91440ebbc531c924841d956d3b152a38632be5dfd78bc475ed4ebe1c90893
+IHF 12 7561 38812 0
+IHF 13 38812 119902 5
+IHF 14 119902 241502 2
+closed 580666 x 3 b8d20c5daceed010d6fb4ea80640e56a09e6b0b7d1bae3204685037131e27b67
+total 38812 + rank 119904 + free 6 = 158719 + 3 verified 361406
+kernel projection [[0, 0, 0, 0, 0, 0], [75, 111, -72, -42, -78, -24], [78, 5, -105, -124, -51, -35]]
+independent columns 0 and 1, column 2 = 28 times 1 mod 251
+2093.38 real      2472.33 user       150.64 sys
+732938240  maximum resident set size
+exit 0
