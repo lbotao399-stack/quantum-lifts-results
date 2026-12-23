@@ -1,0 +1,56 @@
+The four-colour second target modulo translation
+Search registration ca5d2fb95867e09e8c0ceba88f2061b63164e8de
+Source and inputs 8152aec23a569e44de17f02c6178c5914b03f829
+Python 3.13.2, python-flint 0.9.0, Apple Clang, Accelerate
+Repository root, assertions enabled
+python3 -Bu algorithms/su_obstructions_20261223/translation/verify.py --prime 251
+exit 0
+818b5c8bdea725a105ef9ececd76fa75d42b0ef86d65b61cc45f7f0f8981ab03  SHA256 of stdout, excluding timing diagnostics on stderr
+
+a1193e5815ae9ffdf18d7f9a6e8e7cb86fe3cb95c1b7dbd4bbee772145109876 cart.cpp
+3d61047b2ab3b924abf22895cf3bdb8f4965295aeddaea4bb5a807376c04860f diagonal
+251 append GBBBB 1 122 62 1 1 62
+251 append HBBBB 122 975 331 121 61 391
+4d4dd2286331323b4c64f8f6918e52cbc68515e634dd41c3ab29d63b1c5f7598 diagonal
+239 append GBBBB 1 122 62 1 1 62
+239 append HBBBB 122 975 331 121 61 391
+560e9dab86f120905a5e666820d9c950f742d959de38aa4eda73e881beb0a33a tables.py
+a003b61ed18de0f55f71aea23ad5b42e9ccc3d18e7cb1ce02ca040c778937b78 bounded.cpp
+4a0fc0f4da6fdf70ed7667bf7da19d4e8277f35cf914bb7256121f440e813b11 bounds.cpp
+ef64c5b4a738d5dcd4af73938b34f0982d0781e426f2942b59f33eeb916cb1bd endpoints.cpp
+c056fe5513f10bafef1e0e2accca9ead007929032276f88397d2b4c54fe59734 signed.cpp
+Chevalley frames SU4 36 251 1 nodes 123 two steps 2920 diagrams 175
+bf9c25bd728c0a94f08937c25999af5771d83dfbdf1173e14ea1fd752cdacfa1 table
+251 FBBBB 12 12653 9860 2792 1
+251 GBBBB 12 57176 37381 19732 63
+row GBBBB 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 731 0 7671 67 23425 0 39844 251 37381 0 19732 63 5143 0 433 0 0 0
+Euler 381 remaining 63
+251 HBBBB 12 143558 76053 67173 332
+251 IDD 13 94636 44487 50149 0
+quotient dimension 270
+
+python3 -Bu algorithms/su_obstructions_20261223/translation/verify.py --prime 239
+exit 0
+2d63699339d67a5ef857bf25e7aaefa14c12949c3cf54afba672891a58f02f6e  SHA256 of stdout, excluding timing diagnostics on stderr
+
+a1193e5815ae9ffdf18d7f9a6e8e7cb86fe3cb95c1b7dbd4bbee772145109876 cart.cpp
+3d61047b2ab3b924abf22895cf3bdb8f4965295aeddaea4bb5a807376c04860f diagonal
+251 append GBBBB 1 122 62 1 1 62
+251 append HBBBB 122 975 331 121 61 391
+4d4dd2286331323b4c64f8f6918e52cbc68515e634dd41c3ab29d63b1c5f7598 diagonal
+239 append GBBBB 1 122 62 1 1 62
+239 append HBBBB 122 975 331 121 61 391
+560e9dab86f120905a5e666820d9c950f742d959de38aa4eda73e881beb0a33a tables.py
+a003b61ed18de0f55f71aea23ad5b42e9ccc3d18e7cb1ce02ca040c778937b78 bounded.cpp
+4a0fc0f4da6fdf70ed7667bf7da19d4e8277f35cf914bb7256121f440e813b11 bounds.cpp
+ef64c5b4a738d5dcd4af73938b34f0982d0781e426f2942b59f33eeb916cb1bd endpoints.cpp
+c056fe5513f10bafef1e0e2accca9ead007929032276f88397d2b4c54fe59734 signed.cpp
+Chevalley frames SU4 36 239 1 nodes 123 two steps 2920 diagrams 175
+eac88071f89ff761d30161a19ffbd3f489fb8d398bea8a652c0875d4729052d0 table
+239 FBBBB 12 12653 9860 2792 1
+239 GBBBB 12 57176 37381 19732 63
+row GBBBB 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 731 0 7671 67 23425 0 39844 251 37381 0 19732 63 5143 0 433 0 0 0
+Euler 381 remaining 63
+239 HBBBB 12 143558 76053 67173 332
+239 IDD 13 94636 44487 50149 0
+quotient dimension 270

@@ -63,6 +63,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [SU(4) at 36, vanishing of the second differential from JDD after a 270-dimensional quotient test](su_obstructions_20261223/translation/README.md) · [Both primes](su_obstructions_20261223/translation/receipt.txt) | 2026-12-23 |
 | [Classical SU(3) triplet at 44](su_obstructions_20261223/quadratic/README.md) · [Second-order test on the translations](su_obstructions_20261223/quadratic/SECOND.md) | 2026-12-23 |
 | [Quantum fortuitous SU(3) triplet at 38](su_obstructions_20261223/triplet/README.md) · [First-order singlet lift at 42](su_obstructions_20261223/singlet/README.md) | 2026-12-23 |
 | [Two new classical SU(3) generators at levels 38 and 42](su_obstructions_20261223/primaries/README.md) · [Dual witnesses](su_obstructions_20261223/primaries/PROOF.md) | 2026-12-23 |
