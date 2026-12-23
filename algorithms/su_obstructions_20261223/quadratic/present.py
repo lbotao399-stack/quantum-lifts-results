@@ -18,8 +18,8 @@ def admissible(t, y, prior):
 targets = [(inv(s), 13) for s in ["HGG", "GFFB"]]
 
 
-def walk(prior):
-    todo = set(targets)
+def walk(prior, goals=targets):
+    todo = set(goals)
     count = 0
     while len(todo) != count:
         count = len(todo)
@@ -34,13 +34,13 @@ def walk(prior):
     return sorted(todo, key=lambda b: (sum(b[0]), b))
 
 
-def plan(z, prior):
+def plan(z, prior, goals=targets, expected=(845, 14030, 334)):
     labels = {
         v.split()[0]: v
         for v in (z / "log").read_text().splitlines()
         if v and v[0].isupper()
     }
-    todo = walk(prior)
+    todo = walk(prior, goals)
     cart = {}
     with open(z / "lower13", "w") as f:
         for t, y in todo:
@@ -53,12 +53,12 @@ def plan(z, prior):
             if h:
                 print(s, y, h, file=f)
 
-    assert (len(todo), sum(cart.values()), max(cart.values())) == (845, 14030, 334)
+    assert (len(todo), sum(cart.values()), max(cart.values())) == expected
     print("Cartan inputs", len(todo), sum(cart.values()), max(cart.values()))
     return todo, cart
 
 
-def test(z, prior, todo, cart, control):
+def reduce_all(z, prior, todo, cart, control):
     witnessed = {}
     pairs = {}
     for line in (z / "maps13").read_text().splitlines():
@@ -91,7 +91,7 @@ def test(z, prior, todo, cart, control):
         if h == stable:
             for a in parents:
                 if (a, b) in pairs:
-                    r.A[a, b] = pairs[a, b] @ D[a] % P
+                    r.A[a, b] = relproject.mm(pairs[a, b], D[a])
                 else:
                     assert not cart[a]
                     r.A[a, b] = np.zeros((h, r.H[a]), np.int64)
@@ -103,9 +103,11 @@ def test(z, prior, todo, cart, control):
             continue
         Z = np.zeros((h, size), np.int64)
         for a, sl in parents.items():
-            r.A[a, b] = np.eye(size, dtype=np.int64)[:, sl]
+            r.A[a, b] = np.eye(
+                sl.stop - sl.start, size, k=sl.start, dtype=np.int64
+            ).T.copy()
             if (a, b) in pairs:
-                Z[:, sl] = pairs[a, b] @ D[a] % P
+                Z[:, sl] = relproject.mm(pairs[a, b], D[a])
             else:
                 assert not cart[a] or h == 0
         B, free, k = relproject.reduce(b, size, Z, stable, 14, control)
@@ -124,6 +126,11 @@ def test(z, prior, todo, cart, control):
         for a, sl in parents.items():
             r.A[a, b] = B[:, sl]
 
+    return witnessed, pairs, D
+
+
+def test(z, prior, todo, cart, control):
+    witnessed, pairs, D = reduce_all(z, prior, todo, cart, control)
     expected = {
         ("HFE", 11): (27, 21, 6, 6),
         ("HFE", 13): (95, 94, 1, 1),

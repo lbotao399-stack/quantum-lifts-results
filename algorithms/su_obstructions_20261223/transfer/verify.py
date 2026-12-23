@@ -53,7 +53,7 @@ def build(d, executables=("first", "transfer", "kernel")):
     for ext in ("cpp", "inc", "hpp"):
         for f in HERE.glob("*." + ext):
             shutil.copyfile(f, d / f.name)
-    if {"parents", "words", "ancestor", "lower"} & set(executables):
+    if {"parents", "words", "ancestor", "lower", "igg"} & set(executables):
         raw = (BASE / "products.cpp").read_text()
         assert raw.count('#include "tail.hpp"') == 1
         (d / "products.cpp").write_text(
