@@ -1,0 +1,105 @@
+Full magnetic charge and two order controls
+2026-12-23 Asia/Shanghai
+
+Baseline and inherited certificates 5c578e52d3b96dd3643726ded406dde1f2068607
+Registered charges and prediction f3696bd5ac3effb8857ff3cfcf5daa76892e7e30
+Division criterion 2925652da8f9c4cab6b4503ca3ebbf6742363537
+Clean archived code and input tables 6df571f6718ce4b0446c83f0b29602e914b3ff0f
+From repository root with assertions enabled
+python3 -Bu algorithms/so_sp_magnetic_20261223/verify.py --matrices
+Python 3.13.2, python-flint 0.9.0, Apple clang 17.0.0, arm64, Accelerate
+Exit 0
+Wall 380.34 s, user 218.93 s, system 124.29 s
+Maximum resident set size 352043008 bytes
+Standard output SHA-256 626658bac17586de65f9c9d2ca97e4457ad320ac06495d84ca1147889d6e962e
+
+The ranks in minors.csv are rebuilt from the diagram labels in both fields.
+The old controls and lower-rank base complexes are checked as inputs.
+See REVIEW.md for the rational upper bounds and proof dependencies.
+
+Full standard output follows
+ec4d6ed90c8106e717678e60bf4d9e985dabd8fad54327e8e912b123124399f5 so_sp_magnetic_20261223/blocks.py
+860dcd9037472b863da184bb8d052998ff981cc8e652cc55c73f5c522ba18988 so_sp_magnetic_20261223/current.py
+91c6c369a4d01896fa52de30098d115002d5b11c0c5236de704c8e6810b2cb57 so_sp_magnetic_20261223/magnetic.py
+a2e9f8eabef50653eb6693e8675313d16bc42143dabb003fd87a646877e03ce5 so_sp_magnetic_20261223/prefix.py
+39ba125d44dfc657986a907ddab4be1a7b6f6ec55d371300ce5f9d3f83c03993 so_sp_magnetic_20261223/recompute.py
+76992d847b1431f7629f6c20c6a1dee56b29f1a61528b941a7c944b0fdded914 so_sp_magnetic_20261223/review.py
+8db6c19679e889abcaaa0bad8a0a7cc7207eb05be2a9f8c907d841fda1eb6b89 so_sp_magnetic_20261223/verify.py
+28446b620bb2f9213581c18009d6b43d9a67a7b236cd4745d81aaca9dc854e67 so_sp_magnetic_20261223/profiles.cpp
+d853054b313967246578db0667a515f56b968568f9be7b8c51ffd2b7416e365a so_sp_magnetic_20261223/four.patch
+63cc8281c0167297b4b0eaa0c162da3650c6dbf980bb89033f0caef0320a4976 so_sp_magnetic_20261223/minors.csv
+9f3a0adb937b628ed22104a4fd9558d99309eb6e8d51fbee090a3f607c559b34 so11_window_20261220/data/so11.json.gz
+e41cb46e1f1d98069556f242bc3954ee0d83d7b649d9573d2abf1fa3cec2c8eb sp4_33_20261221/data/sp4.json.gz
+88203671db05a3ba10a65ee9355716fae253fb20d4f5753d184faa145f2c7a24 sp3_window_20261221/level30/third.patch
+c35a7c3043f971f9a5d0266e3e660d7bca1bbc390726fb18e0d96a2f9f105e88 sp_product_family_20261221/skew.py
+078adc09318f772238271dbca800812809cf4678bb333a603d665685575e8583 sp_product_family_20261221/marked.py
+48017eb5f9abf530cb33d59ad71c1350c9ee0c156373347589e6b63a1f06b1a6 sp4_product_20261221/terminal.py
+90120f04054255806c63acc3862457b6966b1d38838989d54a61ce785017db4c so9_window_20261221/audit.py
+3063f6f294bda6366beff9992b6c3ba596b14a27a3622f12b8eb43b60dcce627 so9_sp4_window_20261221/products.py
+8ebd0382d5b22013b15d1f1a98669fdcc3305dafc02084a5b597e977f41a7eaa so9_sp4_marked_20261221/ideal/basis.cpp
+f76195552f20045cfae4ffc7321b6469630d2ded186d16c5983325d94551f0d2 so9_sp4_marked_20261221/ideal/block.cpp
+d5486a9d55e98dda5e4a787f554892e1720e42ec8073a1d9402f7eb1d474f51b so9_sp4_marked_20261221/ideal/colour.cpp
+7bd3a285467f536a0bcd9cba1a870c1e6181827f2f95acf8213523f586639314 so9_sp4_marked_20261221/ideal/matrices.cpp
+f2dfdfad4594aa067209675deca825f5c399da131cb65bbc328f4351c1f72bd3 so9_sp4_marked_20261221/ideal/paths.cpp
+f1468ad81d0ffcb7161f50604391997573b86ef73b6d70543b76afe2202fc1ec so9_sp4_marked_20261221/ideal/probe.cpp
+88fa35996115dad32ed70c642af2cfb8494380cea9ee48232ecdb4a48464ae6e so9_sp4_marked_20261221/ideal/tests.cpp
+3a297c9902924e701e60712084c4e2465a490884cce62c226fa6fb3f8f0612f6 so9_sp4_marked_20261221/ideal/identities.py
+4f84014e2af24336175abc031d5de801eda6f9dccffc6b8c4a7461723a82d512 so9_sp4_marked_20261221/ideal/replay.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 frontier_20261220/paths.hpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b frontier_20261220/slots.cpp
+c9c1704b2976e4e96de26969fcb3d131404b6133de3d10f936baa191aab4c516 frontier_20261220/prefix.cpp
+3f04f3dc5a2a5b0050a253a8627188409975662c7a8484be0c036554d65b0e9f frontier_20261220/field.hpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce frontier_20261220/field.cpp
+skew multiplicity tables through rank 37 2320
+rank six diagrams and weight copies [(20, 40), (37, 228), (39, 210), (21, 46)]
+validated CacheInfo(hits=0, misses=8403, maxsize=None, currsize=8403)
+validated CacheInfo(hits=0, misses=8403, maxsize=None, currsize=8403)
+B 6 0 8 32 two frames and FLINT
+B 6 1 9 36 two frames and FLINT
+B 6 2 2 6 two frames and FLINT
+B 7 0 4 16 two frames and FLINT
+B 7 1 2 8 two frames and FLINT
+B 8 0 1 4 two frames and FLINT
+C 5 0 12 49 two frames and FLINT
+C 5 1 19 76 two frames and FLINT
+C 5 2 12 36 two frames and FLINT
+C 6 0 8 32 two frames and FLINT
+C 6 1 9 36 two frames and FLINT
+C 6 2 2 6 two frames and FLINT
+C 7 0 4 16 two frames and FLINT
+C 7 1 2 8 two frames and FLINT
+C 8 0 1 4 two frames and FLINT
+verified 365 slices 63cc8281c0167297b4b0eaa0c162da3650c6dbf980bb89033f0caef0320a4976
+two scalar probes -21/32 0 -21/2 -63/4 minor 1323/128
+two scalar probes -21/32 0 -63/4 -189/8 minor 3969/256
+orthogonal rank 5 coefficients 1 0
+orthogonal rank 6 coefficients 66 1
+orthogonal rank 7 coefficients 6864 176
+orthogonal rank 8 coefficients 1029600 34320
+orthogonal rank 9 coefficients 210038400 8236800
+orthogonal rank 10 coefficients 55870214400 2450448000
+orthogonal rank 11 coefficients 18772392038400 893923430400
+orthogonal rank 12 coefficients 7771770303897600 394220232806400
+earlier magnetic and marked rows 3 2744 5 5 2734 2733 1
+earlier magnetic and marked rows 4 10540 5 9 10526 10525 1
+rank six direct hook product [86786, 9480, 14993, 59451, 50413, 1448]
+both seminormal actions, rank 4 gives 2, ranks 5 to 12 give 3
+controls from earlier certificates, Sp3 coefficient -112, SO9 secondary minors 61 and 44
+rank 5 B losses and additions at excess 3,2,1 [84, 5, 439, 10, 1447, 10]
+rank 6 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1464, 10]
+rank 7 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1465, 10]
+rank 8 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1465, 10]
+rank 4 C losses and additions at excess 3,2,1 [84, 0, 426, 1, 1349, 0]
+rank 5 C losses and additions at excess 3,2,1 [84, 0, 445, 1, 1457, 0]
+rank 6 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1474, 0]
+rank 7 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1475, 0]
+rank 8 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1475, 0]
+changed diagrams 95 {'symbols': 190, 'increment': 1317}
+rank six rows 814 1958385c9e4274099a167ca20bb3925c30af74447918ad94dfa115e1ef731471
+5 universal [39167, 30713, 23018] SO [39088, 30284, 21581] Sp [39083, 30269, 21561] units 30269 30268 survivors 30269
+6 universal [96266, 74444, 51861] SO [96187, 74012, 50407] Sp [96182, 73997, 50387] units 73997 73996 survivors 73997
+7 universal [213132, 163141, 107365] SO [213053, 162709, 105910] Sp [213048, 162694, 105890] units 162694 162693 survivors 162694
+8 universal [436769, 331723, 208581] SO [436690, 331291, 207126] Sp [436685, 331276, 207106] units 331276 331275 survivors 331276
+9 universal [843322, 636492, 385276] SO [843243, 636060, 383821] Sp [843238, 636045, 383801] units 636045 636044 survivors 636045
+10 universal [1552104, 1165429, 683039] SO [1552025, 1164997, 681584] Sp [1552020, 1164982, 681564] units 1164982 1164981 survivors 1164982
