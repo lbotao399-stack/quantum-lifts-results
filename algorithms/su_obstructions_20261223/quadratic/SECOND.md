@@ -2,7 +2,7 @@
 
 [Classical columns](README.md) · [Level-36 pair](../../su3_d1_20261221/README.md) · [Ordered Ward equations](../../n4_d2_20261219/WARD.md) · [Product hypotheses](../../su_quantum_20261221/SATURATION.md)
 
-In $SU(3)$ at negative charge conjugation and thirteen letters, the first and second induced differentials vanish on **all three HGF copies**. Consequently they also vanish on the two-dimensional translated subspace of HGG. Neither remaining HGG column is decided by this argument.
+In $SU(3)$ at negative charge conjugation and thirteen letters, the first and second induced differentials vanish on **all three HGF copies**. Consequently they also vanish on the two-dimensional translated subspace of HGG. The [separate first-map calculation](../transfer/README.md) proves that the two other HGG columns lift independently at first order.
 
 ## Straightening the level-36 pair
 

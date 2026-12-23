@@ -2,7 +2,7 @@
 
 [Level-44 test](../LEVEL44.md) · [Classical triplet](../quadratic/README.md) · [Rational check](verify.py) · [Run record](receipt.txt)
 
-In the negative charge-conjugation channel of $SU(3)$ at thirteen letters the [four source copies](../quadratic/README.md) have transposed Taylor rows $(8,7,7)$. The two induced shifts pass through $(7,6,6,2)$ and $(6,5,5,2,2)$. Here are the local coefficients of both terms in $Q_2O_0+Q_1O_1$ at the latter projection. A nonzero coefficient alone gives no induced rank.
+In the negative charge-conjugation channel of $SU(3)$ at thirteen letters the [four source copies](../quadratic/README.md) have transposed Taylor rows $(8,7,7)$. The two induced shifts pass through $(7,6,6,2)$ and $(6,5,5,2,2)$. Here are the local coefficients of both terms in $Q_2O_0+Q_1O_1$ at the latter projection. A nonzero coefficient alone gives no induced rank. The [first-page calculation](../transfer/README.md) leaves two translates here, both with zero induced second differential.
 
 ## Direct ordered path
 
