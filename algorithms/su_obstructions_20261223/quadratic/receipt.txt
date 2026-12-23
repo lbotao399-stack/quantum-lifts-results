@@ -1,0 +1,84 @@
+A classical lowest triplet in SU(3), charge conjugation -1
+Search registration df87419d3fb24124cb673a77bbe6d753094ce965
+Source and inputs bd100d03c460c3b2f6ab450f0684a529dfff9e85
+Python 3.13.2, python-flint 0.9.0, Apple Clang, Accelerate
+Repository root, assertions enabled
+python3 -Bu algorithms/su_obstructions_20261223/quadratic/verify.py --compare
+exit 0
+46530fc57820d0df749daf7d4d06faefc91b11042e72d24c89c696c733e2da26  SHA256 of stdout, excluding timing diagnostics on stderr
+
+through 36 b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98
+patching file bounds.cpp
+patching file endpoints.cpp
+patching file field.cpp
+patching file solve.cpp
+patching file bounds.cpp
+patching file rank.hpp
+patching file products.cpp
+patching file endpoints.hpp
+patching file endpoints.cpp
+patching file supplement.cpp
+table decfd01a8a138e5aa64fcfeb8360bfab6efc0b35340da4f1d5a37b29f6cc47e1
+Cartan inputs 845 14030 334
+Cartan operations 6592 f030c7d6bfb09817632326c68bcc63e0c2685c8985cca4c797ba4cecef68711f
+signed stable presentations: diagram length inputs relations upper diagonal
+HFE 11 27 21 6 6
+HFE 13 95 94 1 1
+HFF 13 38 37 1 0
+GFF 11 6 5 1 0
+GGF 11 3 3 0 0
+HGE 11 16 13 3 3
+HGE 13 77 72 5 5
+HGF 13 31 29 2 1
+HGG 13 5 4 1 0
+GEEB 13 1116 1087 29 29
+GFEB 13 1841 1732 109 109
+GFFB 13 768 722 46 41
+diagonal HGE to HGF [128, 12, 0, 0, 169]
+presentation EEEB GEEB 2 0 0
+presentation FEEB GFEB 2 0 0
+presentation FFEB GFFB 2 2 1
+solution FFF 1 11 4785 1657 3126 2 0
+solution FFE 1 11 7428 3013 4414 1 0
+solution FFE 0 10 4383 1274 3107 2 0
+identity HFF cosets 1 checked boundary columns 37628
+FFE to FFF -23 57
+FFF to HFF 57 29
+stable route 91
+solution GFE 0 10 7756 1664 6090 2 0
+solution GFF 1 11 12286 3556 8728 2 0
+identity HGF cosets 3 checked boundary columns 57431
+other quadratic 0 -35 0 120 1 -44
+solution HGE 1 11 21085 4068 17014 3 0
+solution GGF 1 11 12226 2833 9392 1 0
+images -117 48 75 -109 114 91 38 122 -5 102 -88 -106 -67 -85 103 -68 71 8 -36 -108 113 35 50 -116 -124 56 -83 33
+last dual 1 88 -89 -63
+HGG cycles 74967 dual 4 products 7 boundary columns 31025
+determinant 85, last row kills all 7 columns
+HGG.cycles a5cdc332949f26225cc73a8f5b2379cc6e39a5130881d4897d00bd949ffe065b
+HGG.dual c2dca8d4f0769dc2b6b0cd303a3aa2e2b11d1cdd988d8875cb551b889b3f0b6d
+GGE 1 10 4655 743 3912 0
+HGD 1 10 3850 486 3364 0
+GGG -1 13 26194 9818 16376 0
+GFF -1 11 12286 3556 8728 2
+GFF -1 12 22232 8728 13504 0
+GFF -1 13 27960 13504 14456 0
+GGF -1 11 12226 2833 9392 1
+GGF -1 12 28129 9392 18737 0
+GGF -1 13 43800 18737 25063 0
+HGE -1 11 21085 4068 17014 3
+HGE -1 12 57057 17014 40042 1
+HGE -1 13 100482 40042 60435 5
+HFE -1 11 22926 5617 17303 6
+HFE -1 12 48965 17303 31660 2
+HFE -1 13 69042 31660 37381 1
+HFF -1 12 37628 11579 26047 2
+HFF -1 13 63457 26047 37409 1
+HFF -1 14 73512 37409 36103 0
+HGF -1 12 57431 15147 42283 1
+HGF -1 13 117515 42283 75229 3
+HGF -1 14 167188 75229 91959 0
+HGG -1 12 31025 7048 23977 0
+HGG -1 13 74967 23977 50986 4
+HGG -1 14 124090 50986 73104 0
+HGG sign -1 at 13 letters: total 4, translations 2, proper 3, new 1
