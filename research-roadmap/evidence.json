@@ -25,10 +25,48 @@
       }
     },
     "T2": {
-      "status": "open"
+      "status": "met",
+      "outcome": "checked",
+      "finding": "The saturated identity test gives the simple Sp(3) and double SO(9) zeros. On the new rank-six magnetic charge, 74,012−5−10 and 73,996+1 give 73,997 survivors at each end, with one simple Sp(6) division and no residual quotient.",
+      "commit": "f8c27d578f0841265dd31bdbeb27b2a7021d5a2b",
+      "command": "python3 -Bu algorithms/so_sp_magnetic_20261223/verify.py --matrices",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/so_sp_magnetic_20261223/ORDERS.md",
+          "sha256": "230dbd5d0b0c9d24d571a35a163bc47a25b28f26a52c7bb49b7cd0e8a3217e01"
+        },
+        "review": {
+          "path": "algorithms/so_sp_magnetic_20261223/REVIEW.md",
+          "sha256": "a62e9ee7aecb88d848f954e0c5c77e4bf60338d4be70f8a88666000f1c4517f8"
+        },
+        "receipt": {
+          "path": "algorithms/so_sp_magnetic_20261223/receipt.txt",
+          "sha256": "49f490aec6308c94c7638334ac54e0a4171a6d06e6be13e3fd72adc9b8f90a93"
+        }
+      }
     },
     "T3": {
-      "status": "open"
+      "status": "met",
+      "outcome": "agreement",
+      "finding": "At E=2r+5, spins (1,0) and internal weights (2r−2,3,2), every r≥3 has one simple symplectic zero, all other nonzero orders are units and both Laurent product images exhaust the survivors. The new summands include three first images in (2r−1,4,3) from r=5.",
+      "commit": "f8c27d578f0841265dd31bdbeb27b2a7021d5a2b",
+      "command": "python3 -Bu algorithms/so_sp_magnetic_20261223/verify.py --matrices",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/so_sp_magnetic_20261223/README.md",
+          "sha256": "080dadefcd81f22b68c862505ba8ed89801b0d3aab7fc7e09d6f38c4e3942002"
+        },
+        "review": {
+          "path": "algorithms/so_sp_magnetic_20261223/REVIEW.md",
+          "sha256": "a62e9ee7aecb88d848f954e0c5c77e4bf60338d4be70f8a88666000f1c4517f8"
+        },
+        "receipt": {
+          "path": "algorithms/so_sp_magnetic_20261223/receipt.txt",
+          "sha256": "49f490aec6308c94c7638334ac54e0a4171a6d06e6be13e3fd72adc9b8f90a93"
+        }
+      }
     },
     "M1": {
       "status": "open"

@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-23 — Full magnetic charges at all ranks, 40/100
+
+[T2](README.md#t2) earns 12 points for the [two order mechanisms and the new rank-six block](../algorithms/so_sp_magnetic_20261223/ORDERS.md). [T3](README.md#t3) earns 20 for the [family theorem](../algorithms/so_sp_magnetic_20261223/README.md) from rank three onward. The earlier compact family supplies the only simple symplectic division. At rank six the other summands contribute 70,710 survivors, five incoming and eight outgoing orthogonal first pairs. Both Laurent cokernels vanish. The [independent checks](../algorithms/so_sp_magnetic_20261223/REVIEW.md) and [clean two-field replay](../algorithms/so_sp_magnetic_20261223/receipt.txt) are pinned with the [proof](https://github.com/lbotao399-stack/quantum-lifts-results/commit/f8c27d578f0841265dd31bdbeb27b2a7021d5a2b). This closes the quantum fortuity track in the relative theory.
+
 ## 2026-12-23 — First and second product divisions, 8/100
 
 [T1](README.md#t1) earns 8 points. The [identity criterion](../algorithms/relative_division_20261223/README.md) takes the incoming saturation before the three coefficient ranks. The [separate proof](../algorithms/relative_division_20261223/REVIEW.md) identifies the exact quotient removed by finite state torsion. [All 750 controls](../algorithms/relative_division_20261223/receipt.txt) agree with direct minors. Omitting the correction changes 403 answers. The [evidence commit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/e1e3dd5fa13b70a6f5f4264f8166bd98aff54608) follows the [prospective test](../algorithms/relative_division_20261223/TEST.md). The gauge-group applications remain separate tests.
