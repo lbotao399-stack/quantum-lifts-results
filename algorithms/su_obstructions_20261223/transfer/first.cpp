@@ -21,6 +21,17 @@ static Matrices read_columns(const string &name, const Dims &dims, int n) {
   return z;
 }
 
+static Matrices singlets(const Dims &dims) {
+  auto x = zeros(dims, 3);
+  ifstream in("HHH.seed", ios::binary);
+  int cols;
+  assert(in.read((char *)&cols, 4) && cols == 3);
+  for (auto &[w, X] : x)
+    assert(in.read((char *)X[0], X.size()));
+  assert(in.peek() == EOF);
+  return x;
+}
+
 static Matrices delta(Splits &q, const Matrices &x, int y) {
   auto hi = q.paths.spaces(y + 1);
   auto r = zeros(hi, x.begin()->second.n);
@@ -43,18 +54,23 @@ int main() {
   setvbuf(stdout, nullptr, _IOLBF, 0);
   read_tables("table");
   frame_cap = 112ull << 20;
-  assert(P == 251 && unitary == 3 && fold && cap == 22 && nodes.size() == 54);
-  Paths s({8, 7, 7}, 1), v({7, 6, 6, 2}, 1);
+  assert(P == 251 && unitary == 3 && fold);
+  bool hhh = cap == 24;
+  assert(hhh ? nodes.size() == 62 : cap == 22 && nodes.size() == 54);
+  int count = hhh ? 3 : 4;
+  Paths s(hhh ? Shape{8, 8, 8} : Shape{8, 7, 7}, 1),
+      v(hhh ? Shape{7, 7, 7, 2} : Shape{7, 6, 6, 2}, 1);
   Splits S(s), V(v);
-  auto x = read_columns("HGG.cycles", s.spaces(13), 4);
+  auto x = hhh ? singlets(s.spaces(13))
+               : read_columns("HGG.cycles", s.spaces(13), 4);
   for (auto &[w, T] : delta(S, x, 13))
     assert(!T.any());
   ifstream cas("casimir");
   Fan action(s, v, cas);
   auto target = v.spaces(13);
-  assert(size_of(target) == 2347957);
-  auto all = zeros(target, 4);
-  for (int i = 3; i >= 0; i--) {
+  assert(size_of(target) == (hhh ? 2104471 : 2347957));
+  auto all = zeros(target, count);
+  for (int i = count - 1; i >= 0; i--) {
     Matrices X;
     for (auto &[w, M] : x)
       X.emplace(w, Mat(M.col(i, 1)));
@@ -74,6 +90,6 @@ int main() {
     assert(out.write((char *)M[0], M.size()));
   out.close();
   assert(out);
-  printf("four source cycles and first images closed on %d and %d rows\n",
-         size_of(s.spaces(14)), size_of(v.spaces(14)));
+  printf("%s source cycles and first images closed on %d and %d rows\n",
+         hhh ? "three" : "four", size_of(s.spaces(14)), size_of(v.spaces(14)));
 }

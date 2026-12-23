@@ -15,7 +15,7 @@ At IHF the three signed differences after subtracting translates are $-1,-3,1$. 
 
 At negative IHF the [two fourteen-letter copies](transfer/IHF.md) are products of surviving classes. Their prefixes also give surviving products at HFE, HFF and HGF.
 
-At HHH there are [three negative singlets at thirteen letters](transfer/HHH.md). Two translations have independent first images. The remaining lowest line is a new classical generator.
+At HHH there are [three negative singlets at thirteen letters](transfer/HHH.md). Two translations have independent first images. The remaining lowest line is a new classical generator. Its [first image is independent](transfer/HHH.md#the-full-first-map), so the first kernel is zero.
 
 ## A possible role of first division
 

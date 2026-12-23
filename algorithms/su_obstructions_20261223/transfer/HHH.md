@@ -1,4 +1,4 @@
-# One new classical singlet at level 48
+# A new level-48 singlet lifts at first order
 
 [Search choice](../SEARCH48.md) · [Two first lifts at 44](README.md) · [Source calculation](hhh.py) · [Receipt](hhh.txt)
 
@@ -7,7 +7,7 @@ $$
 \mathrm{HHH}_{13}\longrightarrow\mathrm{GGGB}_{13}
 \longrightarrow\mathrm{FFFBB}_{12}.
 $$
-The subscripts count letters. There are three classical singlets. Two are translations with independent first images. The third generates a new classical line after quotienting by every proper product and translation. This singles out just one line on which to test survival.
+The subscripts count letters. There are three classical singlets. Two are translations with independent first images. The third generates a new classical line after quotienting by every proper product and translation. Its first image is independent of those of the two translations. The first differential has rank three.
 
 ## The three classical copies
 
@@ -75,12 +75,50 @@ $$
 $$
 The flavour strip on the compact tops is the antisymmetric two-flavour component. Both before and after the shift it occurs once in the product of a triplet and the dual triplet, and the Taylor append gives that component by the exterior injection. Thus the HHH first rank is at least two. Any first image of its lowest line is killed by every lowering and cannot be a nonzero linear combination of those two translates. There is no incoming positive-order differential at HHH.
 
+## The full first map
+
+Let $V$ be the three first images of $X$ in GGGB. The [ordered action](first.cpp) uses the [same five pair types](../../su3_d1_20261221/COMPONENTS.md) as at level 36. The [reverse identity](../../n4_d2_20261219/WARD.md#relative-complex-nilpotence-and-the-page-map) leaves only this top in cohomology. The products of the two classical splits with $X$ and with $V$, respectively, vanish on $79\,014$ and $3\,461\,739$ rows. To distinguish the lowest image from the two translated images, include $DV$ in the test.
+
+Write $A$ and $B$ for the two consecutive GGGB splits through length twelve. At 251 the [elimination](kernel.cpp) gives
+$$
+\dim C^{12}=891\,928,\qquad
+\operatorname{rank} A\ge209\,998,\qquad
+\operatorname{rank}(B\mid V\mid DV)=681\,933.
+$$
+Here $C^{12}$ is the twelve-letter cochain space. Omit the $209\,998$ pivot coordinates of $A$ from the domain of $B$. This leaves its image unchanged by $BA=0$. The remaining nullity is
+$$
+891\,928+6-209\,998-681\,933=3 .
+$$
+[Back substitution](tape.inc) verifies the three relations on all $2\,104\,471$ original rows. Their projection onto the added columns, in order $V,DV$, is
+$$
+\begin{pmatrix}
+-41&40&103\\
+-47&-38&-107\\
+-66&125&-64\\
+-31&36&-3\\
+51&7&-61\\
+-121&66&122
+\end{pmatrix}\pmod{251}.
+$$
+The bottom square is invertible. Thus there is no relation on $(B\mid V)$ on the retained domain. In particular
+$$
+\operatorname{rank}(B\mid V)=681\,933,\qquad
+\operatorname{rank}B=681\,930=891\,928-209\,998 .
+$$
+The negative of the top square times the inverse of the bottom square reproduces the displayed source contraction. This checks the action on the lowest line as well as the two translates.
+
+Both rank lower bounds lift over the rationals using the rational source cycles above. Nilpotence and the minor of $A$ still give $\operatorname{rank} B\le681\,930$. Hence
+$$
+\operatorname{rank}d_1=3,\qquad\dim\ker d_1=0.
+$$
+Adding any first correction changes $V$ by boundaries. None of the three copies reaches the second page.
+
 ## Replay
 
 Use the [level-36 dependencies](../../su3_window_20261221/level36/README.md#reproduce). From this directory run
 
 ~~~sh
-python3 -Bu hhh.py
+python3 -Bu hhh.py --first
 ~~~
 
-Use `--work PATH` to keep the source basis and pivots in a new directory.
+Omit `--first` to stop after isolating the lowest classical line. Use `--work PATH` to keep the bases, pivots and log files in a new directory.

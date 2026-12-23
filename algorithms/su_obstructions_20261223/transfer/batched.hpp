@@ -3,7 +3,7 @@
 #include "slots.cpp"
 #include <array>
 #include <fstream>
-// Both paths use the signed three-colour multiplicities.
+// Both paths use the signed three- or four-colour multiplicities.
 // An exposed active pair applies the five types in COMPONENTS.md.
 using PathsState = map<Shape, int>;
 static Shape erase_three(Shape z) {
@@ -83,7 +83,8 @@ struct Fan {
   Fan(Paths &H, Paths &V, istream &is) : in(H), out(V), cas(nodes.size()) {
     for (int &v : cas)
       assert(is >> v);
-    assert(cas[2] == 9 && cas[3] == 9);
+    assert((unitary == 3 || unitary == 4) && cas[2] == unitary * unitary &&
+           cas[3] == cas[2]);
   }
   // K for equal output sizes and (1+T)K for unequal sizes.
   const pair<Mat, Mat> &interaction(int a, int c) {
@@ -95,8 +96,8 @@ struct Fan {
     Mat A(n, n), K(n, n);
     assert(n);
     for (int k = 0; k < n; k++) {
-      A[k][k] = centre(cas[get<0>(l.steps[k])] - cas[a] - 9);
-      K[k][k] = centre(cas[c] - cas[a] - 18 - A[k][k]);
+      A[k][k] = centre(cas[get<0>(l.steps[k])] - cas[a] - cas[2]);
+      K[k][k] = centre(cas[c] - cas[a] - 2 * cas[2] - A[k][k]);
     }
     addmul(K, l.T, mm(A, l.T), -1);
     Mat T = mm(l.T, K);
