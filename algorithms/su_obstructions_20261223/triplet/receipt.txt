@@ -1,0 +1,33 @@
+All four outgoing bounds at the level-38 SU(3) triplet
+Search registration ca5d2fb95867e09e8c0ceba88f2061b63164e8de
+Source and inputs fc8876d0ff0f80bd6822ce8e0db1cf85515dfb62
+Python 3.13.2, python-flint 0.9.0, Apple Clang, Accelerate
+Repository root, assertions enabled
+python3 -Bu algorithms/su_obstructions_20261223/triplet/verify.py
+exit 0
+97f44a7d52b74c8534d303f025c14ff12bf0652068781dc7ebb3548c648f993b  SHA256 of stdout, excluding timing diagnostics on stderr
+
+through 36 b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98
+lowering at the fourth target 12
+patching file bounds.cpp
+patching file endpoints.cpp
+patching file field.cpp
+patching file solve.cpp
+patching file bounds.cpp
+patching file rank.hpp
+patching file products.cpp
+patching file endpoints.hpp
+patching file endpoints.cpp
+patching file supplement.cpp
+Cartan 89571847ff1efe79425bf665642b008254023742dd7fa4a2112fa56b4bc90e59
+signed 251 ea7e8678ef940344c262d0ff0c77bfd77db87a79d2a8dcc96ddb12d9311ac32f
+251 1 FEEB 12 308061 157699 150341 21 21
+251 2 EDDBB 11 584801 312891 271910 0 0
+251 3 DCCBBB 10 240951 133922 106914 115 115
+251 4 CBBBBBB 9 16847 9695 7151 1 0
+signed 239 0baa3439dee52dfda40eb061df809bba770fffe0d17b0b8e17d0452ec3c7722a
+239 1 FEEB 12 308061 157699 150341 21 21
+239 2 EDDBB 11 584801 312891 271910 0 0
+239 3 DCCBBB 10 240951 133922 106914 115 115
+239 4 CBBBBBB 9 16847 9695 7151 1 0
+all four signed bounds agree

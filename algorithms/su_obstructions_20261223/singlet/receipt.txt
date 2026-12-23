@@ -1,0 +1,43 @@
+A first-order lift at the positive level-42 SU(3) singlet
+Search registration ca5d2fb95867e09e8c0ceba88f2061b63164e8de
+Source and inputs c8956be3e28e79009f987d8975c2d9bdc0f1e26c
+Python 3.13.2, python-flint 0.9.0, Apple Clang, Accelerate
+Repository root, assertions enabled
+python3 -Bu algorithms/su_obstructions_20261223/singlet/verify.py --compare --regenerate
+exit 0
+0dc32209c63f905c6dcf72286770350d98b94819be144261176279fc06d00aea  SHA256 of stdout, excluding timing diagnostics on stderr
+
+patching file bounds.cpp
+patching file endpoints.cpp
+patching file field.cpp
+patching file solve.cpp
+patching file bounds.cpp
+patching file rank.hpp
+patching file products.cpp
+patching file endpoints.hpp
+patching file endpoints.cpp
+patching file supplement.cpp
+signed table fb75320b58c02769804241aebff4f687fdd3ee959f8131c9f60b056696aa34e4
+GGG.cycles a3cd51474b7bb03fbf38124f1703c51ceca34adaa39af3d00652a8a471b67eb5
+FFFB.dual 628faafed9bcc5a9bac2bec3de368081d379300ec1faa96044cacad6a0de84ac
+ordered first action, grouped 1 column 3
+ordered first action, grouped 1 column 2
+ordered first action, grouped 1 column 1
+action 2bb45a0d924e28288f3b61cb2a71aaa49e271d31358ee716689d1dda2b9f33a8
+three closed images
+FFFB.dual kills all 247961 columns and pairs to 0 0 1
+ordered first action, grouped 0 column 3
+ordered first action, grouped 0 column 2
+ordered first action, grouped 0 column 1
+ungrouped action agrees in all 1360647 entries
+through 36 b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98
+Cartan at FFFB 10, FEEB 10 and FEEB 12 4 59 21
+FEEB 10 145198 41094 104045 59
+FEEB 11 261748 104045 157699 4
+FEEB 12 308061 157699 150341 21
+FFFB 10 87505 16608 70893 4
+FFFB 11 247961 70893 177066 2
+ranks 70893 + 177067 => 247961 free 4 auxiliary 3
+recheck 453549 original equations, exact in field
+dual verified against 247961 original columns, pairing 0 0 1
+positive charge conjugation, length 12, rank 1 on three singlets

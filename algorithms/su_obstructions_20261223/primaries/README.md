@@ -1,5 +1,7 @@
 # Two lowest classical copies in three colours
 
+[Quantum survival of the triplet](../triplet/README.md) · [First-order lift of the singlet](../singlet/README.md)
+
 [Search](../TEST.md) · [Classical ranks and separation](PROOF.md) · [Rebuild](verify.py) · [Run record](receipt.txt) · [Representatives and duals](data/)
 
 In the undeformed relative $SU(3)$ complex there is a **new flavour triplet at level 38** and a **new singlet at level 42**, both of length twelve and charge conjugation $+1$. Here lowest means after quotienting by products of positive classes and all Taylor translations. The two compact weights, with dotted degrees first and flavour degrees last, are

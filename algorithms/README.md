@@ -63,6 +63,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [Quantum fortuitous SU(3) triplet at 38](su_obstructions_20261223/triplet/README.md) · [First-order singlet lift at 42](su_obstructions_20261223/singlet/README.md) | 2026-12-23 |
 | [Two new classical SU(3) generators at levels 38 and 42](su_obstructions_20261223/primaries/README.md) · [Dual witnesses](su_obstructions_20261223/primaries/PROOF.md) | 2026-12-23 |
 | [One source and 158 second targets in $SU(3)$ at level 38](su_higher_20261223/README.md) · [Why the direct term matters for closure](su_higher_20261223/CLOSURE.md) | 2026-12-23 |
 | [SU(5) through 27 and diagonal products](su5_window_20261222/README.md) | 2026-12-22 |
