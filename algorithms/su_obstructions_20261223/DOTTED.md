@@ -1,6 +1,6 @@
 # A two-dot source and two further undotted tests
 
-[First choices](TEST.md) · [Level 44](LEVEL44.md) · [Acceptance test](../../research-roadmap/README.md#u3)
+[First choices](TEST.md) · [Level 44](LEVEL44.md) · [Further dotted targets](DOTTED_TARGETS.md) · [Acceptance test](../../research-roadmap/README.md#u3)
 
 Extend the three-colour signed search. Apply the same [strip subtraction](LEVEL44.md) to the diagonal and alternating character differences. Below the signs are charge conjugations. The three right columns are the resulting signed differences, after subtraction, in the indicated sign. These are screening data only. The table is fixed after that diagnostic and before using new signed split ranks in these three source diagrams.
 
