@@ -69,13 +69,70 @@
       }
     },
     "M1": {
-      "status": "open"
+      "status": "met",
+      "outcome": "computed",
+      "finding": "All 18 orthogonal products have exact marked coordinates, ranks 8 and 10 and zero quotient. The two output channels use the same input lift and the same multiplication of marked changes.",
+      "commit": "f754db8e8db6e37d4e3661f39c55f8fdce11d999",
+      "command": "GMP_PREFIX=/opt/homebrew/opt/gmp python3 -Bu algorithms/so7_sp3_mixed_20261223/exact/verify.py --independent",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/so7_sp3_mixed_20261223/README.md",
+          "sha256": "9bd03e4b0d8df6c0825cdfc002a45395836c323306d0be6e0e04614c997d6e29"
+        },
+        "review": {
+          "path": "algorithms/so7_sp3_mixed_20261223/REVIEW.md",
+          "sha256": "a387b16fa98c4faa8caa2150d43f077328a87fc4c1820bb7d01f14cdcd36c05d"
+        },
+        "receipt": {
+          "path": "algorithms/so7_sp3_mixed_20261223/receipt.txt",
+          "sha256": "c221f7ace4f1f1997a35b42e7cff681bfd07b11fd4dd2482cbb5673955b9b247"
+        }
+      }
     },
     "M2": {
-      "status": "open"
+      "status": "met",
+      "outcome": "computed",
+      "finding": "The 18 symplectic products have exact marked Laurent coordinates, ranks 8 and 10 and zero quotient. Divided products determine the two final coordinates in each channel, with a single normalization on the source.",
+      "commit": "f754db8e8db6e37d4e3661f39c55f8fdce11d999",
+      "command": "GMP_PREFIX=/opt/homebrew/opt/gmp python3 -Bu algorithms/so7_sp3_mixed_20261223/exact/verify.py --independent",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/so7_sp3_mixed_20261223/README.md",
+          "sha256": "9bd03e4b0d8df6c0825cdfc002a45395836c323306d0be6e0e04614c997d6e29"
+        },
+        "review": {
+          "path": "algorithms/so7_sp3_mixed_20261223/REVIEW.md",
+          "sha256": "a387b16fa98c4faa8caa2150d43f077328a87fc4c1820bb7d01f14cdcd36c05d"
+        },
+        "receipt": {
+          "path": "algorithms/so7_sp3_mixed_20261223/receipt.txt",
+          "sha256": "c221f7ace4f1f1997a35b42e7cff681bfd07b11fd4dd2482cbb5673955b9b247"
+        }
+      }
     },
     "M3": {
-      "status": "open"
+      "status": "met",
+      "outcome": "isomorphism",
+      "finding": "A single affine change of the lowest complementary lifts matches both channels through level 30. The inverse fixes the common marked algebra. Arbitrary higher complementary bases at each charge complete the truncated formal Laurent isomorphism.",
+      "commit": "f754db8e8db6e37d4e3661f39c55f8fdce11d999",
+      "command": "GMP_PREFIX=/opt/homebrew/opt/gmp python3 -Bu algorithms/so7_sp3_mixed_20261223/exact/verify.py --independent",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/so7_sp3_mixed_20261223/README.md",
+          "sha256": "9bd03e4b0d8df6c0825cdfc002a45395836c323306d0be6e0e04614c997d6e29"
+        },
+        "review": {
+          "path": "algorithms/so7_sp3_mixed_20261223/REVIEW.md",
+          "sha256": "a387b16fa98c4faa8caa2150d43f077328a87fc4c1820bb7d01f14cdcd36c05d"
+        },
+        "receipt": {
+          "path": "algorithms/so7_sp3_mixed_20261223/receipt.txt",
+          "sha256": "c221f7ace4f1f1997a35b42e7cff681bfd07b11fd4dd2482cbb5673955b9b247"
+        }
+      }
     },
     "U1": {
       "status": "met",

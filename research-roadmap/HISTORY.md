@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-23 — One multiplication law through level 30, 84/100
+
+[M1](README.md#m1), [M2](README.md#m2) and [M3](README.md#m3) earn $8+8+14=30$. In the [paired calculation](../algorithms/so7_window_20261221/level30/README.md) there are 870 components outside the marked Laurent span at either end. The [18 first mixed products](../algorithms/so7_sp3_mixed_20261223/README.md) are independent within that span. One lift change matches both channels. This proves an isomorphism of the two truncated formal Laurent algebras. Physical S-duality remains open. The [prior test](../algorithms/so7_sp3_mixed_20261223/TEST.md), [rational reconstruction](../algorithms/so7_sp3_mixed_20261223/TENSOR.md), [independent checks](../algorithms/so7_sp3_mixed_20261223/REVIEW.md) and [receipts](../algorithms/so7_sp3_mixed_20261223/receipt.txt) are pinned at the [evidence commit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/f754db8e8db6e37d4e3661f39c55f8fdce11d999). The remaining 16 points require a [positive unitary second differential](README.md#u3).
+
 ## 2026-12-23 — A unitary second-page zero on a nonempty target, 54/100
 
 [U1](README.md#u1) earns 6 points and [U2](README.md#u2) earns 8 for [one positive-sign source and 158 targets](../algorithms/su_higher_20261223/README.md) of $SU(3)$ at level 38. The [ordered calculation](../algorithms/su_higher_20261223/CLOSURE.md) detects a nonzero classical differential on each separate term for one representative. The sum is closed and represents zero by [two arguments](../algorithms/su_higher_20261223/REVIEW.md). This leaves U3 open. A positive result must supply the first two tests on the same new example, retaining [this evidence](https://github.com/lbotao399-stack/quantum-lifts-results/commit/a09f70cf8cecad2c7bb3c0d793f6ff9f52729413) and its [receipt](../algorithms/su_higher_20261223/receipt.txt).

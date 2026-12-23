@@ -12,9 +12,10 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
-| [One source and 158 second targets in $SU(3)$ at level 38](su_higher_20261223/README.md) · [Why the direct term matters for closure](su_higher_20261223/CLOSURE.md) | 2026-12-23 |
+| [All 18 mixed products and a single isomorphism](so7_sp3_mixed_20261223/README.md) · [Rational coordinates](so7_sp3_mixed_20261223/TENSOR.md) · [Independent checks](so7_sp3_mixed_20261223/REVIEW.md) | 2026-12-23 |
+| [SO(7) and Sp(3) at 51,784 charge positions](so7_window_20261221/level30/README.md) · [Marked algebra](so7_window_20261221/level30/RING.md) | 2026-12-23 |
 | [Full magnetic charges at every rank from three](so_sp_magnetic_20261223/README.md) · [Product orders](so_sp_magnetic_20261223/ORDERS.md) · [Three orthogonal first images](so_sp_magnetic_20261223/FIRST.md) | 2026-12-23 |
-| [First and second divisions from finite identities](relative_division_20261223/README.md) · [Rank-six test](relative_division_20261223/TEST.md) · [Mixed product test](so7_sp3_mixed_20261223/TEST.md) | 2026-12-23 |
+| [First and second divisions from finite identities](relative_division_20261223/README.md) · [Rank-six test](relative_division_20261223/TEST.md) | 2026-12-23 |
 | [Sp(3) through 30](sp3_window_20261221/level30/README.md) · [Divided generator](sp3_window_20261221/level30/RING.md) | 2026-12-22 |
 | [SU(4) through 31](su4_window_20261221/level31/README.md) · [A second-division obstruction](su4_window_20261221/level31/RANKS.md) | 2026-12-22 |
 | [SO(9) and Sp(4) at compact (22,6,6,0)](so9_odd_20261222/length16/README.md) · [Length-sixteen first image](so9_odd_20261222/length16/RANKS.md) · [Both primes](so9_odd_20261222/length16/receipt.txt) | 2026-12-22 |
@@ -62,6 +63,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [One source and 158 second targets in $SU(3)$ at level 38](su_higher_20261223/README.md) · [Why the direct term matters for closure](su_higher_20261223/CLOSURE.md) | 2026-12-23 |
 | [SU(5) through 27 and diagonal products](su5_window_20261222/README.md) | 2026-12-22 |
 | [SU(4) through 30 and two second-division tests](su4_window_20261221/level30/README.md) · [Signed ranks](su4_window_20261221/level30/RANKS.md) | 2026-12-22 |
 | [SU(4) through 29, signed dimensions and 42 components outside products](su4_window_20261221/README.md) | 2026-12-22 |
