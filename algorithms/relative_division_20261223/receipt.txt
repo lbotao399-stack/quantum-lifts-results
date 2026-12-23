@@ -1,0 +1,25 @@
+Criterion for first and second divisions. 2026-12-23 Asia/Shanghai
+Reference revision 5c578e52d3b96dd3643726ded406dde1f2068607
+Prospective test f3696bd5ac3effb8857ff3cfcf5daa76892e7e30
+Code and proof 2925652da8f9c4cab6b4503ca3ebbf6742363537
+Python 3.13.2, python-flint 0.9.0
+Input consists of the split complexes in check.py, seed 20261223.
+Command from the repository root
+python3 -B algorithms/relative_division_20261223/check.py
+Exit status 0
+SHA-256 of stdout 541d06290fcadfd2ae5bbca43c1b3331f06563ce6fe19b92fc11788382e4c1a7
+Fresh git archive replay and working tree replay agree byte for byte.
+
+a7acd743446266957169515b004ff4ccc55e0f5d1d860f594d95a68b876df803 division.py
+bfb0ba8c812223888db3d181abc4695aae334d74bf7098390675199c9974a7d4 check.py
+5dacf8a16916bb8853430f7e8dbc6b79d92caad786eb16f3871ad8f101c348cb README.md
+c5e8c75f4b079a9c5aabdf09b5ae748aafd325ade7517c1a545eed1c773975b2 REVIEW.md
+01a7785a725bb9f51d958f38567450abb16a07426d541964f3fa4a8fb486e488 TEST.md
+earlier images ((1, 2, 3), (0, 0))
+earlier images ((0, 1, 2), (1, 0))
+earlier images ((1, 2, 4), (0, 1))
+earlier images ((1, 2, 3), (0, 0))
+earlier images ((1, 3, 6), (1, 1))
+incoming zero (1, 0) incoming order three (0, 0)
+unmarked state torsion removes the false simple zero
+three columns {'direct': 750, 'naive failed': 403, 'with both': 64}
