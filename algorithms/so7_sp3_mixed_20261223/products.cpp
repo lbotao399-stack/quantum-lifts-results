@@ -25,6 +25,7 @@ int main(int argc, char **argv) {
     auto target = additional(a, mm(H, J));
     assert(target.n == 1);
     save("source", target);
+    save("incoming", a);
     Ypull = cup(R, Y, target);
     assert(!mm(action(Y, Y1, SPLIT), Ypull).any());
   } else {
