@@ -1,15 +1,52 @@
 {
   "rubric_version": "2.0",
-  "assessment_date": "2026-12-22",
+  "assessment_date": "2026-12-23",
   "gates": {
-    "T1": {"status": "open"},
-    "T2": {"status": "open"},
-    "T3": {"status": "open"},
-    "M1": {"status": "open"},
-    "M2": {"status": "open"},
-    "M3": {"status": "open"},
-    "U1": {"status": "open"},
-    "U2": {"status": "open"},
-    "U3": {"status": "open"}
+    "T1": {
+      "status": "met",
+      "outcome": "criterion",
+      "finding": "On a complete relative block with closed universal basis lifts, the differential on identities enlarged by saturated incoming boundaries gives all positive product orders. Three coefficient ranks detect simple and double zeros modulo earlier images, provided the incoming saturation is certified.",
+      "commit": "e1e3dd5fa13b70a6f5f4264f8166bd98aff54608",
+      "command": "python3 -B algorithms/relative_division_20261223/check.py",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/relative_division_20261223/README.md",
+          "sha256": "5dacf8a16916bb8853430f7e8dbc6b79d92caad786eb16f3871ad8f101c348cb"
+        },
+        "review": {
+          "path": "algorithms/relative_division_20261223/REVIEW.md",
+          "sha256": "c5e8c75f4b079a9c5aabdf09b5ae748aafd325ade7517c1a545eed1c773975b2"
+        },
+        "receipt": {
+          "path": "algorithms/relative_division_20261223/receipt.txt",
+          "sha256": "97f4e059a347b27fdadd48887ed0d7bcf40e82235f5e2b0495198af8256b10a2"
+        }
+      }
+    },
+    "T2": {
+      "status": "open"
+    },
+    "T3": {
+      "status": "open"
+    },
+    "M1": {
+      "status": "open"
+    },
+    "M2": {
+      "status": "open"
+    },
+    "M3": {
+      "status": "open"
+    },
+    "U1": {
+      "status": "open"
+    },
+    "U2": {
+      "status": "open"
+    },
+    "U3": {
+      "status": "open"
+    }
   }
 }

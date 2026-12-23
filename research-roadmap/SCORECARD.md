@@ -2,20 +2,20 @@
 
 # Quantum lifts · Three research goals
 
-**0/100** · 0 of 9 tests passed · Version 2.0 · 2026-12-22 (Asia/Shanghai)
+**8/100** · 1 of 9 tests passed · Version 2.0 · 2026-12-23 (Asia/Shanghai)
 
 [Acceptance tests](README.md) · [First calculation](CURRENT_STAGE.md) · [Evidence](EVIDENCE.md)
 
 | Goal | Earned | Available |
 |---|---:|---:|
-| Quantum fortuity theorem | 0 | 40 |
+| Quantum fortuity theorem | 8 | 40 |
 | SO–Sp multiplication at level 30 | 0 | 30 |
 | Positive second differential in SU(N) | 0 | 30 |
-| **Total** | **0** | **100** |
+| **Total** | **8** | **100** |
 
 | Test | Result required | Points | Requires | Status |
 |---|---|---:|---|---|
-| [T1](README.md#t1) | Criterion for first and second divisions | 8 | — | open |
+| [T1](README.md#t1) | Criterion for first and second divisions | 8 | — | [criterion](../algorithms/relative_division_20261223/README.md) |
 | [T2](README.md#t2) | Two mechanisms and a new paired block | 12 | T1 | open |
 | [T3](README.md#t3) | Uniform theorem at unbounded rank and level | 20 | T2 | open |
 | [M1](README.md#m1) | All 18 orthogonal products | 8 | — | open |

@@ -40,7 +40,7 @@ The differentials $d_1,d_2$ act on successive cohomology pages. On the [free rad
 
 ## Scope and verification
 
-[Current scorecard](research-roadmap/SCORECARD.md) · [Three research goals](research-roadmap/README.md) · [First mixed products at level 30](research-roadmap/CURRENT_STAGE.md)
+[Current scorecard](research-roadmap/SCORECARD.md) · [Three research goals](research-roadmap/README.md) · [First mixed products at level 30](research-roadmap/CURRENT_STAGE.md) · [Criterion for product division](algorithms/relative_division_20261223/README.md)
 
 The new 100-point programme assigns 40 points to a quantum fortuity theorem, 30 to the $SO(7)$ and $Sp(3)$ multiplication test and 30 to a nonzero second differential in $SU(N)$. It starts at zero on the evidence that earned [95/100 in the earlier benchmark](research-roadmap/unified/SCORECARD.md). The [eleven-group census](research-roadmap/SCOPE.md#core-full-jet-census) and [perturbative decisions](research-roadmap/unified/MILESTONES.md#l-d10) remain incomplete.
 

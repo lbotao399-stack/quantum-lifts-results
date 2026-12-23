@@ -12,6 +12,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [First and second divisions from finite identities](relative_division_20261223/README.md) · [Rank-six test](relative_division_20261223/TEST.md) · [Mixed product test](so7_sp3_mixed_20261223/TEST.md) | 2026-12-23 |
 | [Sp(3) through 30](sp3_window_20261221/level30/README.md) · [Divided generator](sp3_window_20261221/level30/RING.md) | 2026-12-22 |
 | [SU(4) through 31](su4_window_20261221/level31/README.md) · [A second-division obstruction](su4_window_20261221/level31/RANKS.md) | 2026-12-22 |
 | [SO(9) and Sp(4) at compact (22,6,6,0)](so9_odd_20261222/length16/README.md) · [Length-sixteen first image](so9_odd_20261222/length16/RANKS.md) · [Both primes](so9_odd_20261222/length16/receipt.txt) | 2026-12-22 |

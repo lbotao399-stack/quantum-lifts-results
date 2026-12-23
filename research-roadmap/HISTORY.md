@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-23 — First and second product divisions, 8/100
+
+[T1](README.md#t1) earns 8 points. The [identity criterion](../algorithms/relative_division_20261223/README.md) takes the incoming saturation before the three coefficient ranks. The [separate proof](../algorithms/relative_division_20261223/REVIEW.md) identifies the exact quotient removed by finite state torsion. [All 750 controls](../algorithms/relative_division_20261223/receipt.txt) agree with direct minors. Omitting the correction changes 403 answers. The [evidence commit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/e1e3dd5fa13b70a6f5f4264f8166bd98aff54608) follows the [prospective test](../algorithms/relative_division_20261223/TEST.md). The gauge-group applications remain separate tests.
+
 ## 2026-12-22 — Three research goals, version 2.0
 
 The [same evidence at 2e0ac2c](https://github.com/lbotao399-stack/quantum-lifts-results/tree/2e0ac2cd5651e2ef7a943e1cf2fd8ed85d24c4ce) gives [95/100 under version 1.0](unified/SCORECARD.md) and [0/100 at the start of version 2.0](baseline-2026-12-22.json). The earlier benchmark is frozen at 62 of 67 gates. Its five open decisions remain open. No scientific credit was added or withdrawn.
