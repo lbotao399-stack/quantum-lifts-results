@@ -89,6 +89,8 @@ Columns 1, 2, 4, 5 and 6 are stable, so together they have rational rank at most
 
 The [saved cycles](data/HGG.cycles.gz) use the three actual products followed by the extra vector. The [dual rows](data/HGG.dual.gz) are supplied in column storage. The solver checks the identity pairing, the original outgoing equations on every vector and the original transpose on all 31,025 incoming columns. Lift free entries and solve the unit pivot equations over the rationals. Exact incident ranks guarantee all remaining equations. The rational product bound then extends the separating row from the three independent products to the entire span.
 
+The [ordered second-order coefficients](../angular/README.md) apply to all four copies, including their three-slot letters. The projected differential on the new copy is still open.
+
 ## Reproduce
 
 With the [level-36 dependencies](../../su3_window_20261221/level36/README.md#reproduce), run from the repository root
