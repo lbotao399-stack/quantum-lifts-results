@@ -1,0 +1,56 @@
+--- basis.cpp
++++ basis.cpp
+@@ -26 +26 @@
+-  Line v0 = move_blocks(s, joined(t, anti), 2, 2);
++  int size=degree(t[1])-degree(s); Line v0 = move_blocks(s, joined(t, anti), size, size);
+@@ -48,0 +49 @@
++    } else if(degree(t)-y==4){assert(len(t)<=3);stage({2,2,2,2});stage({2,2,3});stage({3,3});
+@@ -75 +76 @@
+-        if (w == Shape(2, 2) || w == Shape(3, 2)) {
++        if (len(w)>1 && w[0]==w[1]) {
+@@ -94,10 +95,11 @@
+-          auto X = exchange(0);
+-          Z.view().plus(X, -1);
+-          if (len(w) == 3) {
+-            auto Y = exchange(1);
+-            auto XY = mm(X, Y), YX = mm(Y, X), XYX = mm(XY, X);
+-            assert(XYX.buf == mm(YX, Y).buf);
+-            Z.view().plus(Y, -1);
+-            Z.view().plus(XY, 1);
+-            Z.view().plus(YX, 1);
+-            Z.view().plus(XYX, -1);
++
++          int r=count(w.begin(),w.end(),w[0]);
++          int normal=1;
++          for(int i=1;i<r;i++){
++               Mat sum(Z);
++               auto part=Z;
++               for(int j=i-1;j>=0;j--){
++                   part=mm(exchange(j),part);
++                   sum.view().plus(part,w[0]==2 && (i-j)%2 ? -1:1);
++               }
++               Z=std::move(sum);normal*=i+1;
+@@ -105 +107 @@
+-          auto Pi = scale(std::move(Z), inv(len(w) == 3 ? 6 : 2));
++          auto Pi=scale(std::move(Z),inv(normal));
+--- matrices.cpp
++++ matrices.cpp
+@@ -32,0 +33 @@
++      if(move==4)z={4,5,0,1,2,3,6,7};
+@@ -47,0 +49,7 @@
++  if(diff==4){
++    assert(how==SPLIT);
++    return {{{2,2,2,2},{2,2,2},0,2,0,4},
++        {{2,2,3},{2,3},0,2,0,2},
++        {{2,2,3},{2,2,2},0,1,4,-3},
++        {{3,3},{2,3},0,1,0,-6}};
++  }
+@@ -79,3 +87,3 @@
+-    auto t = (how == SPLIT) ? insert(s, p, both == 3) : interact(s, p, 0);
+-    r.a = collect_colour(s, t, both == 3);
+-    if (both && both != 3)
++    auto t = (how == SPLIT) ? insert(s, p, both==4 ? 2 : both == 3) : interact(s, p, 0);
++    r.a = collect_colour(s, t, both>=3 ? both:0);
++    if (both && both < 3)
+@@ -98,0 +107 @@
++    if(job.kind==4)v=reorder(s,v,{4,0,1,2,3,5,6});
