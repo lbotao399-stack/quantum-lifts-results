@@ -283,8 +283,8 @@ int main(int argc, char **argv) {
   int y = atoi(argv[3]), k = atoi(argv[4]), count = atoi(argv[5]);
   ifstream input("solution.bin", ios::binary);
   if (getenv("IMAGES")) {
-    assert(y == 13 && count == 4);
-    auto x = zeros(p.spaces(y), 4);
+    assert(y == 13 && (count == 3 || count == 4));
+    auto x = zeros(p.spaces(y), count);
     ifstream images("first.bin", ios::binary);
     assert(images);
     for (auto &[w, M] : x)
@@ -298,7 +298,8 @@ int main(int argc, char **argv) {
     }
     out.close();
     assert(out);
-    printf("combined %d x 8 at %.2f\n", size_of(p.spaces(y)), now());
+    printf("combined %d x %d at %.2f\n", size_of(p.spaces(y)), 2 * count,
+           now());
     return 0;
   }
   int h;

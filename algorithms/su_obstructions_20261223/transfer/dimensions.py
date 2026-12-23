@@ -34,9 +34,6 @@ def create(cap):
             nodes.append(((x, x[::-1]), 1))
 
 
-create(22)
-
-
 @cache
 def coltrace(a, u, p):
     if not p:
@@ -116,6 +113,7 @@ def load(file):
     Y = {}
     text = Path(file).read_text()
     d, P, fold, N, n = map(int, text.splitlines()[0].split())
+    create(max(d, 22))
     assert N == 3 and fold == 1 and n <= len(nodes)
     for line in text.split("\n-1\n")[-1].splitlines()[1:]:
         v = list(map(int, line.split()))

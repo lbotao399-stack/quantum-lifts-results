@@ -13,6 +13,8 @@ In the ordered relative complex for $SU(3)$ use transposed Taylor row lengths $A
 
 At IHF the three signed differences after subtracting translates are $-1,-3,1$. Start with even lengths there. At the three new level-48 tops compare translates and products of [the two first lifts at 44](transfer/README.md) with products using the [earlier singlet](singlet/README.md). The sign test does not determine lengths. Keep both signs at IHG. Check the lower sources of every translate, including the [negative fifteen-plet](transfer/FIFTEEN.md).
 
+At HHH there are [three negative singlets at thirteen letters](transfer/HHH.md). Two translations have independent first images. The remaining lowest line is a new classical generator.
+
 ## A possible role of first division
 
 A separate search starts from the [negative first image at 36](../su3_d1_20261221/README.md) and the [positive product relation at 36](../su_quantum_20261221/singlet/README.md). A product of a lifting source could have zero first image if multiplication puts its image into a classical trace relation. The first quantum correction to that relation can then enter the second obstruction. To test this possibility in negative sign, consider
