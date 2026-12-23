@@ -11,3 +11,7 @@ Extend the three-colour signed search. Apply the same [strip subtraction](LEVEL4
 | 46 | $+$ | HHG | GGFB | FFEBB | 1 | $-2$ | $-8$ |
 
 In transposed Taylor rows $A=1,B=2,\ldots$, FFFAA has a dotted highest weight of $(2,0)$ and flavour degrees $(6,6,6)$. There is no incoming positive-order differential at this top. Test the even lengths, starting at twelve. Test JFF and HHG after accounting for translates from lower diagrams, including HGG. Retain both the direct and iterated terms, all intervening diagrams and every homogeneous first correction in any obstruction calculation. A sign difference does not certify a representative, a generator or a lift.
+
+## Outcomes at the tested lengths
+
+The [product calculations](transfer/PRODUCTS.md) account for the even lengths tested at FFFAA, JFF and HHG. The two JFF copies at length twelve come from [the IEE channel](transfer/FIFTEEN.md). None of these surviving subspaces gives a positive second differential. The [positive IGG test](LEVEL46.md) uses a different source at level 46.

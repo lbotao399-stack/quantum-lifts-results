@@ -1,0 +1,37 @@
+Positive HGG and HHG over the field of 251 elements
+
+python3 -Bu algorithms/su_obstructions_20261223/transfer/products.py
+table 30759b15d0c02a118036d0f131a32f5a45f19334cecbd5c83efb91bd40215d1c
+GGF.cycles cf3d730f586b58faaadb80101df8841f3d25df3059fda7e38c952992959bfb4a
+HGG products dced727327863e9fee8191f06e345bb0fc3f3a2950a628772e06f0570d53cada
+HGG lengths 12–15 [(24037, 3), (50006, 0), (73157, 1), (77261, 0)]
+total 24037 + rank 50007 + free 0 = 74043 + 1
+HHG products e88e51579eecddfb57a2fff6ed8eeacd5b5f2695596654d25eefb4ecd8c9960b
+HHG lengths 12–15 [(21732, 1), (56504, 0), (100182, 2), (128633, 0)]
+total 21732 + rank 56506 + free 0 = 78236 + 2
+All three positive copies are products or their translates.
+696.77 real       838.18 user        51.90 sys
+570245120  maximum resident set size
+
+Negative JFF and positive FFFAA over the field of 251 elements
+
+python3 -Bu algorithms/su_obstructions_20261223/transfer/lineage.py
+through 36 b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98
+Cartan JFF 13 4
+Cartan FFFAA 10 10
+Cartan FFFAA 12 29
+table 155e33e6e0218e98436b8434e0475f76cb4ad0b08ba47cdf0d231e917dfaaee1
+casimir 87f90e12d7e3391e5f3f65818827ac1fedf56f2f0d66e6183045a5f018edb4b6
+GDD 10 1073 1822 1
+HEE 11 3582 8977 2
+JFF [(11, (3886, 0)), (12, (19700, 2)), (13, (55975, 4)), (14, (103565, 6)), (15, (130333, 0))]
+JFF14 closed JFF 233898 x 6 old product comparisons 17848 f58fed7d9465a73974e83af90078f5822954afd4ed2cf07b5e2eae3c1b9e13df
+total 19700 + rank 55981 + free 4 = 75679 + 6
+FFFAA [(9, (22497, 0)), (10, (91247, 11)), (11, (220625, 1)), (12, (341987, 33)), (13, (354422, 0))]
+FFFAA10 closed FFFAA 311873 x 11 old product comparisons 55096 172f041d4a8c503cd50660616054091985e8c06a268f3130f7651e5923fccae2
+total 2823 + rank 22508 + free 0 = 25320 + 11
+FFFAA12 closed FFFAA 696409 x 33 old product comparisons 301643 d0f707b80dac86ab9e2483469da1ae12079de3891c23fb52b934381dffb67644
+total 91247 + rank 220658 + free 1 = 311873 + 33
+All 50 columns accounted for in the three tested spaces.
+4656.74 real      5399.27 user       310.07 sys
+1755906048  maximum resident set size

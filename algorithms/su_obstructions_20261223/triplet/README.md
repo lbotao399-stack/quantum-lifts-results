@@ -1,5 +1,7 @@
 # A quantum fortuitous triplet at level 38
 
+[Second generator at the same level](../transfer/FIFTEEN.md)
+
 [Classical representative and dual](../primaries/README.md) · [Four outgoing targets](verify.py) · [Execution record](receipt.txt)
 
 Take the [ordered relative complex and protected product hypotheses](../../su_quantum_20261221/SATURATION.md#the-two-complexes) for $SU(3)$ in undeformed four-dimensional $\mathcal N=4$ super Yang–Mills. The [new lowest classical triplet](../primaries/PROOF.md) survives to every formal order and stays independent of protected products over the Laurent field in the loop parameter $\hbar$. It is one new lowest copy, with three flavour components. The argument concerns formal cohomology at the weak end.
