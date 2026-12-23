@@ -1,0 +1,5 @@
+# Mixed products at level 30
+
+Apply [M1–M3](../../research-roadmap/README.md#m1) at the two weak ends in the relative theory. Use the [comparison through 29](../so7_sp3_29_20261221/README.md) and the [symplectic containment](../sp3_window_20261221/level30/RING.md#allowing-arbitrary-positive-factors). The unpublished orthogonal tables already give the preliminary equal survivor and product dimensions through 30. Replay the tables and verify the common kernel. These ranks alone earn no points.
+
+Test the product of the three lowest quotient components with the six quadratic polarizations. In the transposed Taylor notation $A=1,B=2,\ldots$, with letter count as subscript, the inputs outside the marked span start at $DCCB_{10}$ and $CBBBB_9$. The first two channels have respective sizes eight and ten. Determine their complete marked coefficients in compatible bases. Test the effect of moving the lifts, using the same change for all six polarizations. Either an explicit simultaneous extension or an obstruction against all such changes can decide this truncation.
