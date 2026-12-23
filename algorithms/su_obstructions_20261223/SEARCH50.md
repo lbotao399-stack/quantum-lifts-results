@@ -14,3 +14,7 @@ Use the same signed, transposed Taylor rows and the ordered relative complex of 
 | $-$ | OEE | NDDB | MCCBB | $-3$ | $-1$ |
 
 The differences subtract diagonal ranks and smaller vertical strips from signed Euler counts. They can combine different lengths and can include products with zero diagonal. In particular they do not measure the number of generators. Start with lengths thirteen through fifteen at IHH, comparing products of lower survivors with translates of [the singlets](transfer/HHH.md) and products of the [level-42 singlet](singlet/README.md). Retain all lengths at which the incident shifts can act. At OEE start at fifteen. Screen the first equation before constructing the larger second map. The full test requires both ordered terms, all first images at the target and an independent detector.
+
+## IHH result
+
+The [signed calculation](transfer/IHH.md) gives eight positive triplets at fourteen letters. Six are translations and a seventh is a quadratic product. The eighth gives a new classical generator. At negative sign and thirteen letters the three triplets have independent first images. The positive first map still requires the new generator and the two product tests.
