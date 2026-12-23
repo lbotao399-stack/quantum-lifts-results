@@ -4,6 +4,7 @@
 #include "split.cpp"
 #include "closepanel.hpp"
 #include "streamcup.hpp"
+#include "repack.hpp"
 #include <fstream>
 // clang-format on
 void solve_open(View U, View D) { solve(U, D, false, false); }
@@ -70,6 +71,30 @@ int main(int argc, char **argv) {
         for (auto &[w, V] : X)
           assert(in.read((char *)V[0], V.size()));
         assert(in.peek() == EOF);
+        closed(dst, X, y);
+        continue;
+      }
+      if (t.size() == 3) {
+        assert(y == 12 && ((serial(t) == "GGF" && n == 2) ||
+                           (serial(t) == "GGG" && n == 3)));
+        Paths plain(t, 0);
+        plain.factor_runs = false;
+        auto B = zeros(plain.spaces(y), n);
+        ifstream f(serial(t) + ".cycles");
+        for (auto &[w, V] : B) {
+          string label;
+          int h, m;
+          assert(f >> label >> h >> m && label == serial(w) && h == V.m &&
+                 m == n);
+          for (auto &v : V.buf) {
+            int a;
+            assert(f >> a);
+            v = centre(a);
+          }
+        }
+        string trailing;
+        assert(!(f >> trailing) && f.eof());
+        X = Repack{plain, dst, {}}.convert(B);
         closed(dst, X, y);
         continue;
       }

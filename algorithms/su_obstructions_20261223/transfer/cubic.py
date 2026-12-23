@@ -18,12 +18,12 @@ if not __debug__:
     raise RuntimeError("enable assertions")
 
 
-def tools(d):
+def tools(d, excess=9):
     source = WINDOW / "level34"
     text = (source / "maps.cpp").read_text()
     assert text.count("y > 9") == text.count("- y > 7") == 1
     (d / "maps.cpp").write_text(
-        text.replace("y > 9", "y > 14").replace("- y > 7", "- y > 9")
+        text.replace("y > 9", "y > 14").replace("- y > 7", f"- y > {excess}")
     )
     shared = ["solve", "differential", "slots", "prefix", "tail", "products", "rank"]
     flags = [CXX, "-std=c++17", "-O3", "-I", source, "-I", BASE]

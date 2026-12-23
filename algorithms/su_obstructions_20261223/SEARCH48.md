@@ -17,6 +17,8 @@ At negative IHF the [two fourteen-letter copies](transfer/IHF.md) are products o
 
 At HHH there are [three negative singlets at thirteen letters](transfer/HHH.md). Two translations have independent first images. The remaining lowest line is a new classical generator. Its [first image is independent](transfer/HHH.md#the-full-first-map), so the first kernel is zero.
 
+The [fourteen-letter calculation](transfer/ADJOINT.md) gives two negative adjoints and six negative decuplets, all products of lower survivors. In the positive adjoint it reduces the first map to one product involving the level-42 singlet. Its twelve-letter first target at FFFB is spanned by 29 stable products.
+
 ## A possible role of first division
 
 A separate search starts from the [negative first image at 36](../su3_d1_20261221/README.md) and the [positive product relation at 36](../su_quantum_20261221/singlet/README.md). A product of a lifting source could have zero first image if multiplication puts its image into a classical trace relation. The first quantum correction to that relation can then enter the second obstruction. To test this possibility in negative sign, consider
