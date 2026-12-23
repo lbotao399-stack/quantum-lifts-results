@@ -18,3 +18,7 @@ The differences subtract diagonal ranks and smaller vertical strips from signed 
 ## IHH result
 
 The [signed calculation](transfer/IHH.md) gives eight positive triplets at fourteen letters. Six are translations and a seventh is a quadratic product. The eighth gives a new classical generator. At negative sign and thirteen letters the three triplets have independent first images. The positive first map still requires the new generator and the two product tests.
+
+## OEE at eighteen letters
+
+The [degree-six product calculation](transfer/DISCRIMINANT.md) gives six negative copies. All six are products of survivors, so this space supplies no outgoing differential. The two scalar monomials act independently on the fixed level-38 fifteen-plet. Its first multiple by the discriminant is nonzero in classical cohomology.

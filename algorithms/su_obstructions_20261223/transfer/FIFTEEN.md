@@ -1,6 +1,6 @@
 # A second quantum fortuitous generator at level 38
 
-[The positive triplet](../triplet/README.md) · [Representative](IEE.cycle.gz) · [Quadratic lowering](quadratic_lower.hpp) · [Replay](fifteen.py) · [Receipt](fifteen.txt)
+[The positive triplet](../triplet/README.md) · [Representative](IEE.cycle.gz) · [Quadratic lowering](quadratic_lower.hpp) · [Replay](fifteen.py) · [Receipt](fifteen.txt) · [Nonzero discriminant multiple at 50](DISCRIMINANT.md)
 
 In the ordered relative complex of $SU(3)$, take charge conjugation $-1$, twelve letters and the compact top with charges $(0,0;9,5,5)$ in dotted-first order. In [transposed Taylor rows](../../su_windows_20261220/PROOF.md) write $A=1,B=2,\ldots$, so this is IEE. At $j=2(9+5+5)=38$ one copy lies outside all proper products and translations. Its flavour dimension is
 $$

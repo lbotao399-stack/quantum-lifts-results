@@ -42,7 +42,8 @@ static void closed(Paths &p, const Matrices &X, int y) {
   printf("closed %s %d %d x %d\n", serial(p.t).c_str(), y, size_of(h),
          X.begin()->second.n);
 }
-int main() {
+int main(int argc, char **argv) {
+  assert(argc == 1 || (argc == 2 && string(argv[1]) == "--products"));
   setvbuf(stdout, nullptr, _IOLBF, 0);
   read_tables("table");
   frame_cap = 115ull << 20;
@@ -75,6 +76,8 @@ int main() {
   assert(input.peek() == EOF);
   closed(s, classes, 12);
   write("proper.bin", classes);
+  if (argc == 2)
+    return 0;
   ifstream cas("casimir");
   Fan action(s, v, cas);
   auto all = zeros(v.spaces(12), 5);

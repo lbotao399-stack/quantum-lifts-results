@@ -66,7 +66,8 @@ int main(int argc, char **argv) {
                           ((serial(t) == "BBBBBAAA" && y == 7) ||
                            (serial(t) == "BBBBBBBB" && y == 9));
       if (dotted || extra || serial(t) == "HHG" || serial(t) == "IHG") {
-        assert(dotted || (extra && serial(t) == "GDD" && y == 10 && n == 1) ||
+        assert(dotted || (extra && serial(t) == "IEE" && y == 12 && n == 5) ||
+               (extra && serial(t) == "GDD" && y == 10 && n == 1) ||
                (extra && serial(t) == "HEE" && y == 11 && n == 2) ||
                (!extra && serial(t) == "HHG" && y == 12 && n == 1) ||
                (!extra && serial(t) == "IHG" && y == 14 && n == 6));
