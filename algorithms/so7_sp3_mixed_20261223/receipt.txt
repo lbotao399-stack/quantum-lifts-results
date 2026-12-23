@@ -1,0 +1,114 @@
+First mixed products · test f3696bd5ac3effb8857ff3cfcf5daa76892e7e30
+Public cochain code e92fe3dd4d1cd6cb52bd88fccaf33175ee99a732
+Stored exports, results, full modular comparison d2e525b915bc4f70065b47f29aa4a771d95dd60b
+The cochain computation started with the first code revision. No cochain construction changed.
+The stored compressed exports were checked against the cold reconstruction at the second revision.
+From the repository root with Python 3.13.2, python-flint 0.9.0, GMP and Apple Clang.
+In the first command WORK is a new, empty path to create. All hashes are SHA256.
+
+GMP_PREFIX=/opt/homebrew/opt/gmp python3 -Bu algorithms/so7_sp3_mixed_20261223/exact/cochains.py "$WORK"
+exit 0
+fc846d5a9a1a473c7d38be0fe9c5d5b4fcc2b7cf073e8ca92fcd84c55fcafa07  stdout
+B.table b6e8f0f2091bdcfd132b9a5777d26e7ca28c49fb13b7c6a60e98015c240069a3
+C.table d6404d41171d40509794b1fc8cfc2119c5cfacaa203dd367a394239e17d8f8cf
+solving 982 column 0
+multiplier -29674/2083725 residue 92
+all rows verified 1179
+solving 1754 column 0
+multiplier -237392/24310125 residue 185
+all rows verified 2173
+solving 900 column 1
+multiplier -4/39 residue 90
+all rows verified 1085
+solving 1574 column 1
+multiplier -1/8 residue 94
+all rows verified 1963
+
+Uncompressed exports and regenerated incidence matrices
+a3fe4f68f0a5cf90e60af9749e329719b65a320247df77f25fdb3dfda94e2a33 B/low-X
+e5f6d3b0d6d1beb4b1e3c438fbd371ad906c4412edc4151b06b58a06dd98cab9 B/low-labels
+4a5da071de04eaecbfa2f4c0aae536f5dfe14043a251f4b54a933e7df3506651 C/source
+657fa4c63a5bd0c324f1de979687166164ad8a170334c4e6ad0d62d6c828e190 B/xt
+2813cb1fb512ed8825f13fbe88b924c8527639aa7d5ae5125d44d3b87decdbd0 B/d
+0bd96024a294ba56cb1b55339ef0b5bdac6a87188764fe53796fcc377c3089f4 B/FCCB.labels
+bf265e25480137958283d2e40d579bb1465d58e766797cc9d4421a9aa7322a89 B/FCCB.ker
+ba458b07da5eda5ad90495acecafc4063962aa7d81ddcd86f9c99aeb84adeacd B/FCCB.certificate
+ab9f8cfd43e864b7490244f8598673c1760ee123b2c57d31623141f20ea2a528 B/FCCB.traces
+8f77a3f7517637b0080d36676b9c9541d4918a9a2d1f1868bcbadb2b9e6d334b B/FCCB.first
+892424a3a1b7b4d00ebae0bf595e8a37c5fdc0145a162015dd9e81a4f5e21ff8 B/weighted-FCCB
+0102817c5d1ec24266a0bec3a86d6bc4c29144340448a3bebbb8fa19cb5113f0 C/FCCB.certificate
+64e6f3f97dde47166f71bcbfd30b3c381a501eab30ca7956432f545e44eec89a C/FCCB.traces
+19f7f30496f9515391a870f4f052d3360752c8588c1056c46baad763c75d08f0 C/FCCB.first
+377e0c480cd62dce47af13a7b5dbc9f68cebb90249c1a71cd56b7f9abebb8404 C/FCCB.incoming
+2b35b017d60b06118a96098141d32048cd2c82b396b8578b23ddb32b8b36c9e3 B/EDCB.labels
+3722262cd49fe01171b7e85cacb3518a469d26b58ea4177dbe52086c25b1a195 B/EDCB.ker
+dfbd387309cef7f07c8629b4b200e4587db207e8a33e51d68605c143c37c84e9 B/EDCB.certificate
+f42796a2f46f893874a37e5d0894936da104e49f6798d645e31f19cb330e6746 B/EDCB.traces
+ffa5d3ffecefd9cdd6845432ce5881370992d0b07d4190c94fec1685f5ace14d B/EDCB.first
+cdff34e488eda31db4e033bfed372311efa940eec55258ac536a6f1d1a71e2a4 B/weighted-EDCB
+75e16c143d41b7225427af4308bd3dca22163a046f0cc30f64dd00a46c53c6c8 C/EDCB.certificate
+80e5109dcddf78b699a0e48c4b79fc456c549c3010e12261124c3a9283eca7ca C/EDCB.traces
+18be8df6115f6dafe5a8dc0668c5cdfca2f5a63d43824a8fb74c85388f1fd21c C/EDCB.first
+1582357d4a106cfa3cf6ea1085847f07c19a641386fcdd92821490db2489136d C/EDCB.incoming
+7e8bdffd3aaa3afd1742c3c44aae450f0686999097599b44390d161dd3620836 B/EBBBB-11.dat
+36393ae5f9a2c495eac3724ce5ca035926a0feb0c98b365229e26c640b6a6812 B/DCBBB-11.dat
+bb059e935fb81ced2f6d0cbb88d23df9e3028407333dc17240024c8f1932f2db C/EBBBB-11.dat
+eb2bf413792abfb6e6f3e4414a910802b4dc9035a99cbf56ba74ebd5d25add6a C/DCBBB-11.dat
+
+GMP_PREFIX=/opt/homebrew/opt/gmp python3 -Bu algorithms/so7_sp3_mixed_20261223/exact/verify.py --independent
+exit 0
+9984bfb9140a07e691cb9a55a541dfe897210bb16fbdcd2630d61b2901e14171  combined output through the end of each line or before the first " cpu "
+pairs B 1
+pairs BB 1
+pairs BBB 1
+pairs BBBB 1
+pairs BBBBB 1
+pairs D 1
+pairs DB 4/9
+pairs DBB 5/18
+pairs DBBB 1/5
+pairs DBBBB 7/45
+pairs DD 4/9
+pairs DDB 4/27
+pairs DDBB 2/27
+pairs DDD 4/27
+pairs FB 3/10
+pairs FBB 7/50
+pairs FBBB 2/25
+pairs FDB 28/675
+pairs HBB 3/35
+FCCB before cutting 57 59 13
+FCCB after cutting 55 61 63
+FCCB source 38 38 465 1
+EDCB before cutting 55 57 13
+EDCB after cutting 55 61 63
+EDCB source 38 38 501 1
+FCCB orthogonal [0, -4/39] symplectic -29674/2083725 angle 18/35
+FCCB products [-2048/105, 0, 0, -2048/21, 4096/21, -65536/945,        131072/4725,       16384/1575]
+EDCB orthogonal [0, -1/8] symplectic -237392/24310125 angle 3/4
+EDCB products [-2048/105, 0, 0, -2048/21, 4096/21, -65536/945,        131072/4725,       16384/1575]
+common solution [-99/3143840, -2048/105, 0, 0, 0, -2048/21, 4096/21, 0, 0, -65536/945, 0, 0, 0, 0]
+so7 lower diagrams with injective diagonal 191
+sp3 lower diagrams with injective diagonal 135
+lowest factors 3 6
+six lift changes per channel, seven vanishing inputs
+3bae3cc2872efa52d2d4015045ab1a69c645475fb3acc57ee791134c8ec4c5cd recipes.json
+359cf57756507cf7f52f1146894aee56e634d166806e0d19b0f73a287d0e3738 FCCB.last
+0172ef91655d560ec3980178cd6d4a02b81e1665f4d148450e6407a41f183945 FCCB.quot
+7647096c88e661b2cea19b31fb6096d0c206fda455606755c0f5497550038d2c EDCB.last
+0172ef91655d560ec3980178cd6d4a02b81e1665f4d148450e6407a41f183945 EDCB.quot
+1c056dede41b25ba0bc3d96f705d35e657ba10a96fee7d6888a4c2d7d1c08917 solution
+all exact coordinates agree
+251 FCCB correction pivot and coefficient 104 0 136 194 0 169 constant 57 shift 6 mixed increment 1
+251 EDCB correction pivot and coefficient 212 0 64 406 0 104 constant 55 shift 6 mixed increment 1
+251 simultaneous residue-field ranks 6 7
+239 FCCB correction pivot and coefficient 104 0 221 194 0 163 constant 57 shift 6 mixed increment 1
+239 EDCB correction pivot and coefficient 212 0 155 406 0 227 constant 55 shift 6 mixed increment 1
+239 simultaneous residue-field ranks 6 7
+eight product evaluations verified
+251 FCCB symplectic source scale 1 all projected rows agree 465
+251 EDCB symplectic source scale 1 all projected rows agree 501
+239 FCCB symplectic source scale 22 all projected rows agree 465
+239 EDCB symplectic source scale 22 all projected rows agree 501
+
+f3d03a6811fe3f06a644478cc496819619070c3deae760082de67b8a0e9c0e2f  algorithms/so7_window_20261221/level30/receipt.txt

@@ -1,6 +1,6 @@
 # The same marked algebra through level 30
 
-[Classical proof](RANKS.md) · [First maps and relations](RING.md) · [Charge counts](data/levels.csv) · [Mixed products](../../so7_sp3_mixed_20261223/TEST.md) · [Replay](receipt.txt)
+[Classical proof](RANKS.md) · [First maps and relations](RING.md) · [Charge counts](data/levels.csv) · [Mixed products](../../so7_sp3_mixed_20261223/README.md) · [Replay](receipt.txt)
 
 In the [ordered relative theory](../../n4_d2_20261219/WARD.md) of undeformed four-dimensional $\mathcal N=4$ super Yang–Mills theory, compare $SO(7)$ with $Sp(3)=USp(6)$ through $j=2(E+J_L)=30$. Here $E$ is radial energy and $J_L$ the left magnetic spin. Extend the [paired calculation through 29](../../so7_sp3_29_20261221/README.md) using the [symplectic level 30 calculation](../../sp3_window_20261221/level30/README.md).
 
