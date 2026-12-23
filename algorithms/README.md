@@ -12,6 +12,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [One source and 158 second targets in $SU(3)$ at level 38](su_higher_20261223/README.md) · [Why the direct term matters for closure](su_higher_20261223/CLOSURE.md) | 2026-12-23 |
 | [Full magnetic charges at every rank from three](so_sp_magnetic_20261223/README.md) · [Product orders](so_sp_magnetic_20261223/ORDERS.md) · [Three orthogonal first images](so_sp_magnetic_20261223/FIRST.md) | 2026-12-23 |
 | [First and second divisions from finite identities](relative_division_20261223/README.md) · [Rank-six test](relative_division_20261223/TEST.md) · [Mixed product test](so7_sp3_mixed_20261223/TEST.md) | 2026-12-23 |
 | [Sp(3) through 30](sp3_window_20261221/level30/README.md) · [Divided generator](sp3_window_20261221/level30/RING.md) | 2026-12-22 |

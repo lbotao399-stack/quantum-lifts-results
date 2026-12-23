@@ -78,10 +78,53 @@
       "status": "open"
     },
     "U1": {
-      "status": "open"
+      "status": "met",
+      "outcome": "survivor",
+      "finding": "One positive-sign KDD class survives both incident first maps. It lies outside stable trace products and is a proper translate of JDD. The first equation is solved by block sections with the entire classical kernel free.",
+      "commit": "a09f70cf8cecad2c7bb3c0d793f6ff9f52729413",
+      "command": "python3 -B algorithms/su_higher_20261223/verify.py --matrices && python3 -Bu algorithms/su_higher_20261223/ordered.py",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/su_higher_20261223/README.md",
+          "sha256": "66e8b2a9652a927af9e23ab4e02e2857bf6dc6d1b56bbc74819dd4ee8b0f3259"
+        },
+        "review": {
+          "path": "algorithms/su_higher_20261223/REVIEW.md",
+          "sha256": "bc8ec93f738918c617cd0d33ff389810a8c05b04a0a08e67eb6a38d373d7ed5f"
+        },
+        "receipt": {
+          "path": "algorithms/su_higher_20261223/receipt.txt",
+          "sha256": "29cc191f83414bdc3a979ad51a015c6790cea5cfde4bd017de58ef9d0d5d5cb6"
+        }
+      },
+      "N": 3,
+      "channel": "j=38, C=+1, transposed KDD Y=13 to IBBBB Y=12, all multiplicities"
     },
     "U2": {
-      "status": "open"
+      "status": "met",
+      "outcome": "zero",
+      "finding": "IBBBB has 158 target copies after the whole first quotient. Diagonal injection and transport of a closed representative give rank zero. For one rational representative both terms are necessary for closure.",
+      "commit": "a09f70cf8cecad2c7bb3c0d793f6ff9f52729413",
+      "command": "python3 -B algorithms/su_higher_20261223/verify.py --matrices && python3 -Bu algorithms/su_higher_20261223/ordered.py",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/su_higher_20261223/README.md",
+          "sha256": "66e8b2a9652a927af9e23ab4e02e2857bf6dc6d1b56bbc74819dd4ee8b0f3259"
+        },
+        "review": {
+          "path": "algorithms/su_higher_20261223/REVIEW.md",
+          "sha256": "bc8ec93f738918c617cd0d33ff389810a8c05b04a0a08e67eb6a38d373d7ed5f"
+        },
+        "receipt": {
+          "path": "algorithms/su_higher_20261223/receipt.txt",
+          "sha256": "29cc191f83414bdc3a979ad51a015c6790cea5cfde4bd017de58ef9d0d5d5cb6"
+        }
+      },
+      "d2_rank": 0,
+      "N": 3,
+      "channel": "j=38, C=+1, transposed KDD Y=13 to IBBBB Y=12, all multiplicities"
     },
     "U3": {
       "status": "open"

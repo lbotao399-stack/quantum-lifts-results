@@ -2,7 +2,7 @@
 
 # Quantum lifts · Three research goals
 
-**40/100** · 3 of 9 tests passed · Version 2.0 · 2026-12-23 (Asia/Shanghai)
+**54/100** · 5 of 9 tests passed · Version 2.0 · 2026-12-23 (Asia/Shanghai)
 
 [Acceptance tests](README.md) · [First calculation](CURRENT_STAGE.md) · [Evidence](EVIDENCE.md)
 
@@ -10,8 +10,8 @@
 |---|---:|---:|
 | Quantum fortuity theorem | 40 | 40 |
 | SO–Sp multiplication at level 30 | 0 | 30 |
-| Positive second differential in SU(N) | 0 | 30 |
-| **Total** | **40** | **100** |
+| Positive second differential in SU(N) | 14 | 30 |
+| **Total** | **54** | **100** |
 
 | Test | Result required | Points | Requires | Status |
 |---|---|---:|---|---|
@@ -21,8 +21,8 @@
 | [M1](README.md#m1) | All 18 orthogonal products | 8 | — | open |
 | [M2](README.md#m2) | All 18 symplectic products | 8 | — | open |
 | [M3](README.md#m3) | Simultaneous extension or invariant obstruction | 14 | M1, M2 | open |
-| [U1](README.md#u1) | New first-page survivor and full correction | 6 | — | open |
-| [U2](README.md#u2) | Complete induced rank on a nonempty channel | 8 | U1 | open |
+| [U1](README.md#u1) | New first-page survivor and full correction | 6 | — | [survivor](../algorithms/su_higher_20261223/README.md) |
+| [U2](README.md#u2) | Complete induced rank on a nonempty channel | 8 | U1 | [zero](../algorithms/su_higher_20261223/README.md) |
 | [U3](README.md#u3) | Independent witness of a nonzero second differential | 16 | U2 | open |
 
 Each completed test earns its weight once. The three goals are independent. A verified obstruction settles M3. A zero on a nonempty unitary channel can reach U2. Only a positive second differential can pass U3.

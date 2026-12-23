@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-23 — A unitary second-page zero on a nonempty target, 54/100
+
+[U1](README.md#u1) earns 6 points and [U2](README.md#u2) earns 8 for [one positive-sign source and 158 targets](../algorithms/su_higher_20261223/README.md) of $SU(3)$ at level 38. The [ordered calculation](../algorithms/su_higher_20261223/CLOSURE.md) detects a nonzero classical differential on each separate term for one representative. The sum is closed and represents zero by [two arguments](../algorithms/su_higher_20261223/REVIEW.md). This leaves U3 open. A positive result must supply the first two tests on the same new example, retaining [this evidence](https://github.com/lbotao399-stack/quantum-lifts-results/commit/a09f70cf8cecad2c7bb3c0d793f6ff9f52729413) and its [receipt](../algorithms/su_higher_20261223/receipt.txt).
+
 ## 2026-12-23 — Full magnetic charges at all ranks, 40/100
 
 [T2](README.md#t2) earns 12 points for the [two order mechanisms and the new rank-six block](../algorithms/so_sp_magnetic_20261223/ORDERS.md). [T3](README.md#t3) earns 20 for the [family theorem](../algorithms/so_sp_magnetic_20261223/README.md) from rank three onward. The earlier compact family supplies the only simple symplectic division. At rank six the other summands contribute 70,710 survivors, five incoming and eight outgoing orthogonal first pairs. Both Laurent cokernels vanish. The [independent checks](../algorithms/so_sp_magnetic_20261223/REVIEW.md) and [clean two-field replay](../algorithms/so_sp_magnetic_20261223/receipt.txt) are pinned with the [proof](https://github.com/lbotao399-stack/quantum-lifts-results/commit/f8c27d578f0841265dd31bdbeb27b2a7021d5a2b). This closes the quantum fortuity track in the relative theory.
