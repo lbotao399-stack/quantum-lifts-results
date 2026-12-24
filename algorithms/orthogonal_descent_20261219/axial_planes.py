@@ -123,7 +123,7 @@ odd.update(["Y" + str(i) + k for i in range(3, 10, 2) for k in "LM"])
 
 
 @cache
-def raw(sel, r, p):
+def raw(sel, r, p, N=None):
     # r to s=r-r%2 via ordered plane values
     h = Counter(sel)
     z = p - 3 - r - sum(len(dev[q][1]) for q in sel) // 2
@@ -170,7 +170,7 @@ def raw(sel, r, p):
             * F((-1) ** tau * fact(s // 2), 2 * fact(s // 2 - tau))
         )
         if "_" in rest:
-            val *= F(p + 12, 2) - count
+            val *= F(p + 12 if N is None else N, 2) - count
         result[K] += val
     return {k: v for k, v in result.items() if v}
 

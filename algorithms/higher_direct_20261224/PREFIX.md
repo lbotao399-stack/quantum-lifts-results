@@ -111,3 +111,7 @@ The [word replay](prefix_check.py) keeps the two original adjacent-inversion cho
 | quintic | $1/8$ | $-109/10$ |
 
 In total both reductions agree with the prefix recursion on 771 split coefficients and 102 reversal coefficients. These comparisons check common inputs. The length-25 evaluations use the recursion proved above.
+
+## Additional directions for mixed targets
+
+For the [mixed eighth differential](MIXED_EIGHT.md), the transition from remaining length zero to three represents a quartic in the axial column. Use one plus quartic and one minus quadratic or the opposite pair. The two even-length blocks lower the total word length by four. Their log coefficient uses one copy of each block. Also retain one cubic and one or two quadratic blocks, doubling the coefficient with two identical quadratic blocks. These are the cubic derivatives of the one- and two-direction entries. In the [independent calculation](prefix_check.py) choose ordered disjoint cyclic blocks and contract the literal two-dimensional matrices after collapsing each to one axial letter. The log sign uses the collapsed word length. Both inversion choices agree with the prefix recursion on 93 additional split coefficients through length fifteen.

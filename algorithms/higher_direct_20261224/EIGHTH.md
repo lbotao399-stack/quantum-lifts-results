@@ -1,6 +1,6 @@
 # No first eighth differential on a pure orthogonal power
 
-[Examples](README.md) · [New residue](SEVENTH.md) · [Replay](eighth.py)
+[Examples](README.md) · [A mixed target reached at order eight](MIXED_EIGHT.md) · [New residue](SEVENTH.md) · [Replay](eighth.py)
 
 In the [relative terminal problem](../so_d4_20261220/PROOF.md#terminal-complex) of $SO(N)$, $N\ge9$, take $S=\operatorname{Tr}_N(\lambda_+\lambda_-)$. **No $[S^p]$ first receives a differential at order eight.** This concerns pure powers. It places no such restriction on general targets.
 

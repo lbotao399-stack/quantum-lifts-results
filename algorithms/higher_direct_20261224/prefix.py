@@ -194,7 +194,9 @@ def derive(log, H, W):
         terms = [(di, "", 1), ("", di, 1)] if di else [("", "", 1)]
         if di == "DD":
             terms.append(("D", "D", 2))
-        for i, j in product(range(4) if not di else range(3), repeat=2):
+        for i, j in product(
+            (range(5) if not di else range(4) if di == "D" else range(3)), repeat=2
+        ):
             t = str(min(i, j)) + str(max(i, j))
             u[i, j] = plus(
                 log[di + t],
@@ -211,6 +213,30 @@ def derive(log, H, W):
         E = plus(E, mul(v, F(1, fac(i))))
     c3 = det(logs[""], range(3))
     c4 = det(logs[""], range(4))
+
+    def mixed(last, other):
+        # Border the first three shifts by different plus and minus paths.
+        return ax.plus(
+            *(
+                mul(ax.sgn(p), *(logs[""][i, j] for i, j in zip([0, 1, 2, last], p)))
+                for p in permutations([0, 1, 2, other])
+            )
+        )
+
+    c43 = mixed(4, 3)
+    c34 = mixed(3, 4)
+    c4d = plus(
+        *(
+            det(
+                {
+                    (i, j): logs["D" if i == r else ""][i, j]
+                    for i, j in product(range(4), repeat=2)
+                },
+                range(4),
+            )
+            for r in range(4)
+        )
+    )
 
     def linear(di):
         return plus(
@@ -267,7 +293,7 @@ def derive(log, H, W):
 
     def row(j, sig, p):
         k = sig.count("w")
-        m = p - 3 - j - k - sum(sig.count(r) for r in "adqo") - sig.count("z")
+        m = p - 3 - j - k - sum(sig.count(r) for r in "aidqo") - sig.count("z")
         assert m >= 0
         wt = weight(k, m)
         # g is the scalar spectator, o the product of two odd spectators.
@@ -276,7 +302,22 @@ def derive(log, H, W):
             if "o" in sig:
                 return mul(wt, u)
             return mul(wt, plus(mul(-2, u), mul({(0, ("T200",)): 1}, P)))
+        # i,j are the plus and minus quartic directions. The singlet
+        # projection of the unequal pair is (ib+aj)/2.
+        if "ib" in sig:
+            return mul(wt, E, c43)
+        if "aj" in sig:
+            return mul(wt, E, c34)
         if "ab" in sig:
+            if "s" in sig:
+                return plus(
+                    mul(wt, E, c4d),
+                    mul(wt, Pa, log["TD"]),
+                    mul(k, log["DJ"], weight(k - 1, m), Pa),
+                    mul(m, log["DG"], weight(k, m - 1), Pa),
+                )
+            if "d" in sig:
+                return mul(wt, Pa, log["D"])
             return mul(wt, Pa)
         if "q" in sig:
             return mul(wt, log["V"], P)

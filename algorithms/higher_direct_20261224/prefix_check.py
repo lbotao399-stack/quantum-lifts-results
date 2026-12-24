@@ -18,7 +18,10 @@ def words():
         assert src.count(before) == 1
         src = src.replace(before, after)
 
-    extend('k == "L" || k == "D"', 'k == "V" || k == "DD" || k == "L" || k == "D"')
+    extend(
+        'k == "L" || k == "D"',
+        'k == "V" || k == "DD" || k == "L" || k == "D" || k=="a4" || k=="b3" || k=="34" || k=="D33"',
+    )
     # A cyclic block of three or five consecutive H matrices has the
     # same product as H. Ordered disjoint triples count the second derivative.
     extend(
@@ -39,19 +42,58 @@ def words():
       }
       return s;
     }
+    // Pick ordered, disjoint cyclic strings of H's, replace each by
+    // a single H and take the two-dimensional trace literally.
+    int direct(const W &w, int n, vector<int> order) {
+      if(n>15 || n<accumulate(order.begin(),order.end(),0))return 0;
+      auto trace=[&](unsigned skip){
+        int v=0;
+        for(int a=0;a<2;++a){
+          int j=a,x=1;
+          for(int k=0;k<n;k++)if(!(skip>>k&1)){
+            if(!w[k])x*=1-2*j;
+            else if(j==w[k]-1)j^=1;
+            else { x=0; break; }
+          }
+          if(j==a)v+=x;
+        }
+        return v;
+      };
+      auto visit=[&](auto& self, int i, unsigned used, unsigned skip)->int{
+        if(i==(int)order.size())return trace(skip);
+        int v=0;
+        for(int k=0;k<n;k++) {
+          unsigned mask=0;
+          for(int j=0;j<order[i];j++){
+            int q=(k+j)%n;
+            if(w[q] || (used>>q&1)){mask=0;break;}
+            mask|=1U<<q;
+          }
+          if(mask)v+=self(self,i+1,used|mask, skip|(mask^(1U<<k)));
+        }
+        return v;
+      };
+      return visit(visit,0,0,0);
+    }
     struct Output {""",
     )
     extend(
         'out.add("D", -sign * A.trip, v);',
         r"""out.add("D", -sign * A.trip, v);
     out.add("DD", -sign*A.sgn*marked(w,n,true),v);
-    out.add("V", -sign*A.sgn*marked(w,n,false),v);""",
+    out.add("V", -sign*A.sgn*marked(w,n,false),v);
+    out.add("a4",sign*direct(w,n,{4}),v);
+    out.add("b3",sign*direct(w,n,{2,3}),v);
+    out.add("34",sign*direct(w,n,{2,4}),v);
+    out.add("D33",sign*direct(w,n,{2,2,3}),v);""",
     )
     extend(
         'out.add("b" + to_string(i), sign * A.trip, x);',
         r"""out.add("b" + to_string(i), sign * A.trip, x);
     out.add("c"+to_string(i), sign*A.sgn*marked(u,n+1,true),x);
-    out.add("v"+to_string(i), sign*A.sgn*marked(u,n+1,false),x);""",
+    out.add("v"+to_string(i), sign*A.sgn*marked(u,n+1,false),x);
+    out.add(to_string(i)+"4",sign*direct(u,n+1,{4}),x);
+    out.add("D"+to_string(i)+"3",sign*direct(u,n+1,{2,3}),x);""",
     )
     extend(
         'out.add("D" + k, sign * A.trip, v);',
@@ -94,7 +136,8 @@ def terms(data):
 def check(data, original):
     # Use all common moment lists with complete shift coverage.
     a, b = terms(data), terms(original)
-    done = extra = 0
+    done = extra = extended = 0
+    new = {"a4", "b3", "34", "D33", "04", "14", "24", "D03", "D13", "D23"}
     for key in sorted(a.keys() | b.keys()):
         h, m, t = key
         deg = tuple(sorted(sum(map(int, v)) for v in m))
@@ -123,6 +166,11 @@ def check(data, original):
             continue
         k, w = a.get(key, (0, 0))
         old, rev = b.get(key, (0, 0))
+        if t in new:
+            if 3 * h + sum(deg) + int(t not in ("a4", "b3", "34", "D33")) <= 15:
+                assert k == old, (key, k, old)
+                extended += 1
+            continue
         assert k == old, (key, k, old)
         done += 1
         if h <= 3 or not deg:
@@ -135,7 +183,8 @@ def check(data, original):
             ):
                 assert w == rev, (key, w, rev)
                 extra += 1
-    assert (done, extra) == (771, 102)
+    print("Additional quartic and cubic combinations", extended)
+    assert (done, extra, extended) == (771, 102, 93)
     print(
         "Both word reductions",
         done,

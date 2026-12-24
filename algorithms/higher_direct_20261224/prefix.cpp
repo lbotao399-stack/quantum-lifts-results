@@ -44,8 +44,9 @@ string frac(I a, I b) {
   return decimal(a / k) + (k == b ? "" : "/" + decimal(b / k));
 }
 // S and V select one axial cubic and quintic, Q the auxiliary
-// quadratic direction for the odd pair. Store ordinary power coefficients.
-enum Mark { PLAIN, S, SS, V, Q, QQ };
+// quadratic and FOUR the auxiliary quartic direction. DQ and DQQ
+// include one derivative in S. Store ordinary power coefficients.
+enum Mark { PLAIN, S, SS, V, Q, QQ, FOUR, QFOUR, DQ, DQQ, NUM_MARKS };
 int combine(int a, int b) {
   if (!a || !b)
     return a + b;
@@ -53,6 +54,13 @@ int combine(int a, int b) {
     return SS;
   if (a == Q && b == Q)
     return QQ;
+  if ((a == Q && b == FOUR) || (b == Q && a == FOUR))
+    return QFOUR;
+  if ((a == Q && b == S) || (b == Q && a == S))
+    return DQ;
+  if ((a == QQ && b == S) || (b == QQ && a == S) || (a == Q && b == DQ) ||
+      (b == Q && a == DQ))
+    return DQQ;
   return -1;
 }
 // States 2*r+i carry i in the defining two-dimensional auxiliary
@@ -73,6 +81,7 @@ void edges() {
     put(0, i, i + 2, Q, z);
     put(0, i, i + 4, S, z);
     put(0, i, i + 8, V, z);
+    put(0, i, i + 6, FOUR, z);
     for (int r = 1; r <= 4; r++)
       put(0, i + 2 * r, i + 2 * r - 2, PLAIN, 1);
   }
@@ -402,7 +411,7 @@ void emit(int h, string m, string shift, int reversal) {
   auto &a = solve(h, both, K)[0];
   Block empty;
   auto &b = shift.empty() && h <= reversal ? solve(h, m, W)[0] : empty;
-  I klog[6] = {}, wlog[6] = {};
+  I klog[NUM_MARKS] = {}, wlog[NUM_MARKS] = {};
   for (auto x : a.e)
     if (x.a == x.b)
       klog[x.f] += x.coeff;
@@ -414,20 +423,25 @@ void emit(int h, string m, string shift, int reversal) {
     mon += symbols[j];
   if (mon.empty())
     mon = "-";
-  for (int i = 0; i < 6; i++) {
+  for (int i = 0; i < NUM_MARKS; i++) {
     if (!klog[i] && !wlog[i])
       continue;
     string s;
-    string op[] = {"L", "D", "DD", "V", "a", "44"};
-    int g = mul * (i == SS || i == QQ ? 2 : 1);
+    string op[] = {"L", "D", "DD", "V", "a", "44", "a4", "34", "b3", "D33"};
+    int g = mul * (i == SS || i == QQ || i == DQQ ? 2 : 1);
     if (k == 0)
       s = op[i];
     if (k == 1) {
-      if (i == QQ)
+      if (i == QQ || i == QFOUR || i == DQQ)
         continue;
-      s = string(1, "abcv#"[i]) + to_string(shift[0]);
+      if (i < Q)
+        s = string(1, "abcv"[i]) + to_string(shift[0]);
       if (i == Q)
         s = to_string(shift[0]) + "3";
+      if (i == FOUR)
+        s = to_string(shift[0]) + "4";
+      if (i == DQ)
+        s = "D" + to_string(shift[0]) + "3";
     }
     if (k == 2) {
       if (i >= Q)
@@ -437,8 +451,12 @@ void emit(int h, string m, string shift, int reversal) {
     }
     // Minus the two derivatives for mixed marker entries. One
     // ordinary derivative gives a single-gaugino log.
-    if (k + (i == Q ? 1 : i == QQ ? 2 : 0) == 2)
+    if (k + (i == Q || i == DQ || i == FOUR      ? 1
+             : i == QQ || i == DQQ || i == QFOUR ? 2
+                                                 : 0) ==
+        2)
       g = -g;
+    assert(!s.empty());
     cout << h << " " << mon << " " << s << " "
          << frac(-g * klog[i], 2 * n * a.den) << " "
          << frac(-g * wlog[i], 2 * n * b.den) << "\n";
