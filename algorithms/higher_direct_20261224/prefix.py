@@ -88,8 +88,8 @@ def raw(inputs=None):
 
 def arithmetic(H, W):
     # W is twice the weight in the text. The upstream pairing multiplies
-    # exterior labels with order L,M. No two odd pairs can occur at W<=8.
-    assert W <= 8
+    # exterior labels with order L,M. No two odd pairs can occur at W<=10.
+    assert W <= 10
 
     def times(a, b):
         if isinstance(a, (int, F)):
@@ -104,7 +104,7 @@ def arithmetic(H, W):
             for (i, y), w in b.items():
                 if i + j > H or not w or ax.weight(y) + f > W:
                     continue
-                t, u = ax.pair(x, y)
+                t, u = ax.pair(x, y, W)
                 if u:
                     c[i + j, t] += u * v * w
         return {k: v for k, v in c.items() if v}

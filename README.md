@@ -6,7 +6,7 @@ Which classical supersymmetric operators pair up when the coupling is turned on?
 
 ## Higher differentials
 
-[Direct terms at orders three, four and five](algorithms/higher_direct_20261224/README.md) are required for closure on explicit $SO(13)$ and $SO(19)$ products at levels 64, 96 and 98. Their induced images survive every earlier quotient. The [same construction](algorithms/higher_direct_20261224/SHORTER.md) gives unbounded orders. A [mixed eighth differential](algorithms/higher_direct_20261224/MIXED_EIGHT.md) fills the gap between the seventh and ninth examples. It keeps four copies of each scalar in $SO(39)$ at level 126 and requires the direct eighth action on an $SO(41)$ product at level 194.
+[Direct terms at orders three, four and five](algorithms/higher_direct_20261224/README.md) are required for closure on explicit $SO(13)$ and $SO(19)$ products at levels 64, 96 and 98. Their induced images survive every earlier quotient. The [same construction](algorithms/higher_direct_20261224/SHORTER.md) gives unbounded orders. A [mixed eighth differential](algorithms/higher_direct_20261224/MIXED_EIGHT.md) fills the gap between the seventh and ninth examples. It keeps four copies of each scalar in $SO(39)$ at level 126 and requires the direct eighth action on an $SO(41)$ product at level 194. The [thirteenth differential](algorithms/higher_direct_20261224/THIRTEENTH.md) first hits the twenty-second power of the gaugino bilinear in $SO(41)$ at level 132.
 
 ## The two-loop lift
 

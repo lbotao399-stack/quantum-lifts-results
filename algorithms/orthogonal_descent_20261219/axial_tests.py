@@ -58,9 +58,9 @@ def weight(keys):
 
 
 @cache
-def pair(a, b):
+def pair(a, b, limit=8):
     q = tuple(sorted(a + b))
-    if weight(q) > 8:
+    if weight(q) > limit:
         return None, 0
     if any(k[0] in "LM" for k in q) and len(set(k[0] for k in q if k[0] in "LM")) < sum(
         k[0] in "LM" for k in q
