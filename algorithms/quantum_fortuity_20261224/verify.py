@@ -31,6 +31,8 @@ PROGRAMS = (
     "flavours",
     "birth",
     "census",
+    "colour18",
+    "powers18",
     "index18",
     "primary18",
     "cusp",

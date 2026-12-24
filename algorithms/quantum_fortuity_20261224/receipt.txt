@@ -1,4 +1,4 @@
-Pinned files 98 manifest d72d5d9e1a442d95362b73e019141b1903b851e27fb7d0c1f7bd65c511bbdad1
+Pinned files 100 manifest 27aceb8eb897c544f2c4a7295a1cf356ff9dd3e65b43edbc5ba1dadabc151dfd
 Checking weights
 positions 79579 even 40019
 EEEA identity {33: 2} involution {33: 2} even {33: 2}
@@ -271,6 +271,15 @@ Undotted 0 [0, 0] [0, 0] remaining derivative, product, primitive 0 0 0 0
 C 1 (1, 2, 0) pencil [0, 178, 203] out 1586 1256 329 incoming [784, 728] direct (4, 4) second pairs 0 states 27 27 26 1
 Undotted 0 [0, 0, 0] [0, 0, 0] remaining derivative, product, primitive 0 1 0 0
 Both signs [413, 797, 403, 394, 368, 249, 85, 72, 53, 20, 227, 10, 12, 72, 2, 11, 99, 99, 21]
+Checking colour18
+C -1 (0, 0, 0) first image 3 second all universal 3 four, middle only then last only 0 2 at five and six [0, 3]
+Square replacement at four and five -1/4, -23/70. Joint ranks 3, 3, 6.
+C -1 (1, 1, 1) first image 9 second all universal 5 four, middle only then last only 0 5 at five and six [5, 5]
+C -1 (1, 2, 0) first image 3 second all universal 2 four, middle only then last only 0 2 at five and six [2, 2]
+C 1 (1, 1, 1) first image 1 second all universal 1 four, middle only then last only 0 1 at five and six [1, 1]
+First, universal second, four with last identities, five, six [31, 21, 20, 18, 21]
+Checking powers18
+Trace recurrences and the two finite sums agree through q=64.
 Checking index18
 Level 18 spin zero, C minus and plus [392, -352] swap [-10, 20]
 Negative C by phase [67, 61, 6, 43]
@@ -347,4 +356,4 @@ Sp4 ECBBB 11 before/after 1 1 [('FDCB', 12)]
 Sp4 FBBBB 11 before/after 1 1 [('GCCB', 12)]
 Sp4 GCCAA 12 before/after 1 1 [('GCCAA', 12)]
 signed kernel counts {'FCCB-12': 12, 'CCCBBA-12': 2, 'GCCAA-12': 18, 'DCCBB-12': 7, 'GCCB-12': 19, 'FDCB-12': 24, 'FCCBA-12': 26, 'FEE-14': 29, 'EEEA-14': 17}
-Passed 25 checks. The longer relation replay has a separate receipt.
+Passed 27 checks. The longer relation replay has a separate receipt.

@@ -1,6 +1,6 @@
 # Which partner was lost at finite rank?
 
-[Definition](README.md) · [Full count](CENSUS.md) · [Explicit corrections](BIRTH.md) · [Physical bounds](INDEX.md) · [Partner calculation](partners18.py)
+[Definition](README.md) · [Full count](CENSUS.md) · [All larger colours](COLOUR18.md) · [Explicit corrections](BIRTH.md) · [Physical bounds](INDEX.md) · [Partner calculation](partners18.py)
 
 In the $SU(4)$ sum-of-cubes theory the same **21 independent partners** can pair at order two before imposing trace identities and at order one after imposing them. Only **12** source directions thereby lose all their higher-colour ancestors. One of these is a product of lower survivors. The other **11** are primitive. The distinction can be tested before constructing an interacting basis.
 

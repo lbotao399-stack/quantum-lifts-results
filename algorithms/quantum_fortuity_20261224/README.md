@@ -26,6 +26,8 @@ The [full count at $(E,J_L,J_R)=(8,1,0)$](CENSUS.md) gives 797 four-colour class
 
 [All 21 universal second partners](MATCHING.md) are already first images at four colours. Nine sources have other ancestors. Of the twelve that lose every ancestor at this step, one remains a product. The other eleven are represented by the nine classical products above and **two single-trace flavour sums**. The [page-by-page test](MATCHING.md#a-test-at-any-page) removes the freedom to choose the ancestor.
 
+On these same 21 sources the [second rank](COLOUR18.md) is **zero at four colours, 18 at five and 21 at every larger dimension**. All twelve new directions require the colour identity in the first correction. The three exceptional columns at five are examples of a [scalar power identity](POWER.md) at every colour dimension.
+
 The [symmetry-resolved index](INDEX.md) gives conditional lower bounds on conformal primaries outside the comparison, including products. The tree calculation gives at least 16 bosons and 24 fermions at two different energies. With both induced maps the bounds rise to 118 and 211. No individual survival assertion follows from a signed count.
 
 ## What happens at second order?
@@ -58,7 +60,7 @@ python3 -B verify.py
 python3 -B cusp_replay.py
 ~~~
 
-[verify.py](verify.py) checks [98 pinned files](inputs.sha256) and runs [25 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
+[verify.py](verify.py) checks [100 pinned files](inputs.sha256) and runs [27 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
 
 | Calculation | Implementation |
 |---|---|
@@ -71,6 +73,7 @@ python3 -B cusp_replay.py
 | All colour dimensions | [ranks.py](ranks.py) · [dual tests](ranks.json.gz) · [direct paths](fan.py) |
 | Sum of cubes | [fermat.py](fermat.py) · [singlets.py](singlets.py) · [flavours.py](flavours.py) |
 | Level-18 operators | [birth.py](birth.py) · [rational witnesses](birth.json.gz) · [partners18.py](partners18.py) |
+| Changing the colour and scalar powers | [colour18.py](colour18.py) · [powers18.py](powers18.py) |
 | Complete sector | [census.py](census.py) · [traces18.py](traces18.py) · [ordered18.py](ordered18.py) · [products18.py](products18.py) |
 | Physical counts | [twined.py](twined.py) · [index18.py](index18.py) · [primary18.py](primary18.py) |
 | Weak limits | [cusp.py](cusp.py) · [cusp_replay.py](cusp_replay.py) |
