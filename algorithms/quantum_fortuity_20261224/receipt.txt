@@ -1,4 +1,4 @@
-Pinned files 100 manifest 27aceb8eb897c544f2c4a7295a1cf356ff9dd3e65b43edbc5ba1dadabc151dfd
+Pinned files 104 manifest 21147fa7cbba0fae272d2021de9acd4a825347044ef71ad0ca0f51372f52acdb
 Checking weights
 positions 79579 even 40019
 EEEA identity {33: 2} involution {33: 2} even {33: 2}
@@ -280,6 +280,33 @@ C 1 (1, 1, 1) first image 1 second all universal 1 four, middle only then last o
 First, universal second, four with last identities, five, six [31, 21, 20, 18, 21]
 Checking powers18
 Trace recurrences and the two finite sums agree through q=64.
+Checking third22
+Projected cochain inputs and outputs [(8980, 6547), (15393, 11374), (5381, 3123), (403, 190)]
+Polynomial corrections for coefficient -96 sizes [262, 222, 148, 30]
+Polynomial corrections for coefficient -18 sizes [211, 165, 47]
+Last singlets, outgoing and incoming [86, 11, 72] cohomology 3
+Tree and first ranks (4756, 8243, 2385, 158) (15, 13, 0)
+Second ranks (4, 1) on the two three-row intervals
+Colour 6 from row 2 identities, rank, triple, PH, third, derivative (14, 2557, 2, 1, 1, 0)
+Colour 7 from row 1 identities, rank, triple, PH, third, derivative (53, 10832, 1, 0, 0, 1)
+Colour 8 from row 1 identities, rank, triple, PH, third, derivative (7, 10807, 2, 0, 1, 1)
+Full ranks at the seven interpolation points [15576, 15576, 15576, 15576, 15576, 15576, 15576]
+Checking birth22
+Lower pairings 11 representatives 7 extra products 1
+Projected cochain inputs and outputs [(8980, 6547), (15393, 11374), (5381, 3123), (403, 190)]
+Colour 8 exchange 1 second rank on the four sources 4
+Colour 8 finite identities and gains [(7, 7), (16, 19)] remaining derivative 1
+Colour 7 exchange 1 second rank on the four sources 4
+Colour 7 finite identities and gains [(53, 31), (83, 68)] remaining derivative 1
+Colour 6 exchange 1 tail, finite relations, alternatives with products, primitive 10641 192 222 2
+Last singlets remaining at six colours 0 full test rank 10994
+Projected cochain inputs and outputs [(8718, 6719), (14875, 11297), (4499, 2748), (0, 0)]
+Tree and first ranks (4678, 8003, 2063, 0) (16, 13, 0)
+Second ranks (4, 0) on the two three-row intervals
+Colour 8 exchange -1 second rank on the four sources 4
+Colour 7 exchange -1 second rank on the four sources 4
+Colour 6 exchange -1 tail, finite relations, alternatives with products, primitive 10079 195 209 2
+Two independent directions per sign and phase, total 12
 Checking index18
 Level 18 spin zero, C minus and plus [392, -352] swap [-10, 20]
 Negative C by phase [67, 61, 6, 43]
@@ -356,4 +383,4 @@ Sp4 ECBBB 11 before/after 1 1 [('FDCB', 12)]
 Sp4 FBBBB 11 before/after 1 1 [('GCCB', 12)]
 Sp4 GCCAA 12 before/after 1 1 [('GCCAA', 12)]
 signed kernel counts {'FCCB-12': 12, 'CCCBBA-12': 2, 'GCCAA-12': 18, 'DCCBB-12': 7, 'GCCB-12': 19, 'FDCB-12': 24, 'FCCBA-12': 26, 'FEE-14': 29, 'EEEA-14': 17}
-Passed 27 checks. The longer relation replay has a separate receipt.
+Passed 29 checks. The longer relation replay has a separate receipt.

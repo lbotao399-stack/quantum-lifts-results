@@ -1,6 +1,6 @@
 # An operator that becomes fortuitous at two loops
 
-[Definition](README.md) · [All pairings](MATCHING.md) · [Index bounds](INDEX.md) · [Which state pairs with the partner?](#why-the-first-correction-has-to-change) · [Which bilinears work?](DRESSING.md) · [Comparison of reductions](CHANGE.md) · [The level-14 pair](FERMAT.md) · [Lower products](MULTIPLETS.md) · [Exact verifier](birth.py) · [Rational columns and duals](birth.json.gz) · [Receipt](receipt.txt)
+[Definition](README.md) · [Six colours at level 22](SIX.md) · [All pairings](MATCHING.md) · [Index bounds](INDEX.md) · [Which state pairs with the partner?](#why-the-first-correction-has-to-change) · [Which bilinears work?](DRESSING.md) · [Comparison of reductions](CHANGE.md) · [The level-14 pair](FERMAT.md) · [Lower products](MULTIPLETS.md) · [Exact verifier](birth.py) · [Rational columns and duals](birth.json.gz) · [Receipt](receipt.txt)
 
 In $\mathcal N=1$ Leigh–Strassler theory with $\bar W=\operatorname{Tr}(X^3+Y^3+Z^3)/3$, take $SU(4)$ and the ordered holomorphic complex. At $(E,J_L,J_R)=(8,1,0)$, level $j=2(E+J_L)=18$, **at least nine independent primitive fortuitous directions start as ordinary products that extend in colour through one loop**. At second order their leading classes still survive at four colours. No universal ancestor with any of these leading classes survives that order. The result includes every change of representative and every first correction in the charge sector.
 

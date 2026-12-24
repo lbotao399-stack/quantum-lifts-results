@@ -1,6 +1,6 @@
 # Quantum fortuity at fixed charge
 
-[Repository](../../README.md) · [Original proposal](../quantum_ring_strict_audit_20261204/QUANTUM_FORTUITY_PROPOSAL.md) · [Rank theorem](RANK.md) · [Quantum versus classical](CHANGE.md) · [Two-loop example](BIRTH.md) · [Level-18 count](CENSUS.md) · [Physical index](INDEX.md) · [Beyond maximal supersymmetry](LEIGH.md)
+[Repository](../../README.md) · [Original proposal](../quantum_ring_strict_audit_20261204/QUANTUM_FORTUITY_PROPOSAL.md) · [Rank theorem](RANK.md) · [Quantum versus classical](CHANGE.md) · [Two-loop example](BIRTH.md) · [Six colours](SIX.md) · [Third differential](THIRD.md) · [Level-18 count](CENSUS.md) · [Physical index](INDEX.md) · [Beyond maximal supersymmetry](LEIGH.md)
 
 ## Which states owe their existence to finite rank?
 
@@ -20,6 +20,11 @@ The [universal trace test](TRACE.md) works without an adjacent rank map. Lift a 
 
 **Yes.** In the $\mathcal N=1$ sum-of-cubes theory at four colours, [nine level-18 directions](BIRTH.md) begin as products that extend in colour through one loop. At two loops a constituent lifts. The partner of the composite has [already paired with a different state at one loop](BIRTH.md#why-the-first-correction-has-to-change) because of a four-colour identity. The composite survives and every higher-colour realization of its leading class fails. The [selection rule](DRESSING.md) decides exactly which nine of eighteen scalar dressings do this. The [comparison of reductions](CHANGE.md) shows why this mechanism requires a different stable spectrum from that of the three maximally supersymmetric families.
 
+At [six colours and level 22](SIX.md) there are twelve more primitive directions. For two different flavours $X,Y$, take the [lifting class](FERMAT.md#a-two-loop-cancellation-in-a-surviving-state) $O_Y$ and multiply by two scalar traces. The two choices below have the same energy and spin.
+
+* $O_Y(\operatorname{Tr}Y^2)^2$ has a [replacement](POWER.md) by a product of surviving factors. Its original ancestor has a [third differential](THIRD.md) starting at eight colours.
+* $O_Y\operatorname{Tr}Y^2\operatorname{Tr}X^2$ survives at six colours and has no extending or factored completion. Both ways of combining $O_Y$ with just one of its traces still lift. Every higher colour dimension has a nonzero second differential on the displayed expression.
+
 ## How many survive this test?
 
 The [full count at $(E,J_L,J_R)=(8,1,0)$](CENSUS.md) gives 797 four-colour classes and a 403-dimensional extending image. Of the 394 outside, 105 remain after removing proper products and translations.
@@ -37,6 +42,7 @@ Here $j=2(E+J_L)$ uses radial energy $E$ and left spin weight $J_L$. The second 
 | Example | Exact result | Interpretation |
 |---|---|---|
 | [Leigh–Strassler $SU(4)$, $j=18$](MATCHING.md) | Eleven primitive directions first fail to extend at second order. | Nine composites survive the loss of a constituent. |
+| [Leigh–Strassler $SU(6)$, $j=22$](SIX.md) | Twelve primitive directions first fail to extend at second order. | The exchange-even and exchange-odd tests give the same two linear combinations. |
 | [$SO(9)$, $j=32$](ONE_STEP.md#the-double-zero) | In one multiplicity space 10 states survive, 8 are leading products, 1 more is obtained after two divisions and 1 stays outside. | A product gains a direction. All ten states remain on the bound in the formal calculation. |
 | [$SU(3)$, $j=72$](PAIR.md) | The zero-dotted source has $972\to938\to937$ classes including both signs. The 937 split into 847 stable dimensions and 90 independent cosets in this projection. | A state pair is removed. The direct two-loop action is needed for closure. |
 | [Leigh–Strassler $SU(3)$, $j=14$](RELATION.md) | For generic couplings the primary product $3A-B$ is hit by $d_2$ and the total derivative $A+B$ survives. | A product is lost. Here the direct action vanishes and the first correction supplies the second obstruction. |
@@ -60,7 +66,7 @@ python3 -B verify.py
 python3 -B cusp_replay.py
 ~~~
 
-[verify.py](verify.py) checks [100 pinned files](inputs.sha256) and runs [27 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
+[verify.py](verify.py) checks [104 pinned files](inputs.sha256) and runs [29 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
 
 | Calculation | Implementation |
 |---|---|
@@ -75,5 +81,6 @@ python3 -B cusp_replay.py
 | Level-18 operators | [birth.py](birth.py) · [rational witnesses](birth.json.gz) · [partners18.py](partners18.py) |
 | Changing the colour and scalar powers | [colour18.py](colour18.py) · [powers18.py](powers18.py) |
 | Complete sector | [census.py](census.py) · [traces18.py](traces18.py) · [ordered18.py](ordered18.py) · [products18.py](products18.py) |
+| Level 22 | [words22.py](words22.py) · [third22.py](third22.py) · [lower22.py](lower22.py) · [birth22.py](birth22.py) |
 | Physical counts | [twined.py](twined.py) · [index18.py](index18.py) · [primary18.py](primary18.py) |
 | Weak limits | [cusp.py](cusp.py) · [cusp_replay.py](cusp_replay.py) |

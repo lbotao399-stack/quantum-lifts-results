@@ -1,6 +1,6 @@
 # The first scalar power admitting a different product ancestor
 
-[The six bilinears](DRESSING.md) · [Twenty-one two-loop pairings](MATCHING.md) · [Changing the colour](COLOUR18.md) · [Checks](powers18.py)
+[The six bilinears](DRESSING.md) · [Twenty-one two-loop pairings](MATCHING.md) · [Changing the colour](COLOUR18.md) · [The third map](THIRD.md) · [Checks](powers18.py)
 
 At what power can a product of a lifting operator be rewritten using only surviving factors? For one distinguished flavour in the sum-of-cubes theory this has an exact answer **at every $N\ge3$** for a specified replacement. Take the trace-dual fermion $A$ paired with the scalar $X$ and put
 $$
@@ -18,7 +18,7 @@ $$
  -\dfrac{9q+5}{7q(2q+1)}[t^qU] & N=2q+1.
  \end{cases}
 $$
-Thus this leading term extends by a marked product of surviving factors at level $14+4(q-1)$. At every earlier power the two displayed classes are independent. This last assertion is about the specified replacement. Other ancestors and higher obstructions require their own tests.
+Thus this leading term extends by a marked product of surviving factors at level $14+4(q-1)$. At every earlier power the two displayed classes are independent. This last assertion is about the specified replacement. Other ancestors and higher obstructions require their own tests. At $m=2$ the [full test](THIRD.md) shows why. Multiplying by the second copy of $t$ delays the first obstruction from order two to order three whenever $N\ge8$.
 
 | $N$ | First $m$ | Level | Coefficient |
 |---:|---:|---:|---:|
