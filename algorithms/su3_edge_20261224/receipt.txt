@@ -1,0 +1,83 @@
+Short products and necessity of the direct term in SU(3), 2026-12-24
+Registration 7b9134193ba8929b69e61b4ab756a8d8c52b7536
+Prior level-72 input 6052fa38b147685a9cd6e7fe876b820e42fe8286
+Extra dependency SymPy 1.14.0
+Proof and checks 6c582f9ef4422447b0a153dea93b57e0f6ef770f
+Block theorem lbotao399-stack/holomorphic-topological-feynman-diagrams 80e37571ef9e3e5f15d2292c3cfa5f3610c4165a, subject/physics/bps/tower/second.md
+Prior block check algorithms/su3_lower_20261224/receipt.txt. No external code run here.
+Python 3.13.2, python-flint 0.9.0, NumPy 2.3.2
+SHA-256 relative to repository root at proof revision:
+2170d0be8dfb2361ee8bb5e2049039e48ce778f6428e52b70ad98e08ecc56894  algorithms/centralizer_20261222/CHAIN.md
+8ac9cf92b2f3c2d5ddd77f2383e7c0118dc9269c1fc515d6f7741dfe4c783363  algorithms/centralizer_20261222/RANK.md
+2b54760cd6c74fabcf71e1d49b4edd51bb9b1dcb096abb264c3b401dc4e82d7b  algorithms/centralizer_20261222/VACUA.md
+c09a5e8d17aa16a891f3d90498701b324a92114e7a01d4d471c946db2d861f0b  algorithms/collision_multiplets_20261224/JETS.md
+5c69403354c05293d9ad0309d13cafa9f70a5a4240df38df31b524f1f60e79c8  algorithms/collision_multiplets_20261224/ORIGIN.md
+8ebd3d2562edac23add5fd7ba2886b4a27b1eb248501d3cd0dc843c73ac7a14d  algorithms/collision_multiplets_20261224/PRODUCT.md
+aaf85e65ba7c7cc7d3a1e174e193255d98d0feb75aaf80376368a9d73abd3fb2  algorithms/collision_multiplets_20261224/TRANSFER.md
+3e0327d09b250acb9d1d8c1cd1fb6ca03231ff2118b0d7c37345bcc435e234ba  algorithms/collision_multiplets_20261224/receipt.txt
+b3e916abe05d95dc89a3b12c72a1b0ee1d2e6ab08fb420d1af4f1ab34a5cbe91  algorithms/n4_d2_20261219/WARD.md
+652833d22317d9b2477e9c1ddb7c2ec14c0b4097bc45542558b528184888900a  algorithms/su3_collision_20261224/POLYNOMIAL.md
+2140b9b9ac64aad110c51559a9a7093d4405518431cc685adb69070d7dfac728  algorithms/su3_collision_20261224/README.md
+dee8398ec11ad1dbf0f04b3e8607ed171a29416235f5f0eaa11e7f4e9008a70b  algorithms/su3_collision_20261224/REVIEW.md
+a3d02909bedf3817fb836d3823abc45d22105c634e87ab43e46385291efc207d  algorithms/su3_collision_20261224/bridge.py
+b41a1169ce33544a72ae8cf9429ec3886fcdf2aa5922accccccf82b4a08e3f9f  algorithms/su3_collision_20261224/inputs.sha256
+3ff2216edfa522a420cda958ddbc6dcbc5a23cf662d80fea572ee3366876c935  algorithms/su3_edge_20261224/CUBIC.md
+a5671b511e3474d5dc4e7f40eda91b47096626f9759b4ec1838c2be129b614d6  algorithms/su3_edge_20261224/EARLIER.md
+41c12be4859ba555a6340b8dfa877b2e443f1aa0a8800d4150d1957213559451  algorithms/su3_edge_20261224/EXTENSION.md
+13b28709c949a7bc5b645bb391bb045c8f73a4d339a98ef1f1bb7aca5ddf7d9a  algorithms/su3_edge_20261224/README.md
+cfe18a26c70b1746203452a6b169347ff7fd46ec685d3da25cab133ae508e1e0  algorithms/su3_edge_20261224/TEST.md
+4fed094c0d23c828bac3ef37134082fd62e1e9e81b619d197a89c0b8715903f8  algorithms/su3_edge_20261224/check.py
+fbf3df0ca58dcce4edc25e95c35a93054bae07934c4101cd7a9e758d290d8e28  algorithms/su3_edge_20261224/dressing.py
+463f5604f746d920c22c036a1ab482ac01764d53749d4d907e7370f0fad5f7e0  algorithms/su3_edge_20261224/extension.py
+beb75e8d7f0b6a8f49ab6c0bf64d4bc43883d5c5d75c2a38a1926108bcfe07cd  algorithms/su3_edge_20261224/lowerings.tsv
+3dea63e448e3cbc9975464ee64b8a70ca03b9079442889c41c66e7f570dabe69  algorithms/su3_edge_20261224/preceding.py
+52e9befcf83b6d444b6f0ea0874809c0174bce32173d23060a73f30ece2c7b02  algorithms/su3_lower_20261224/DIRECT.md
+9fb6aa84dbf25bd7a96b67ecf0e9498d52feec52b2550c83d3231691ae3dbc24  algorithms/su3_lower_20261224/ORIGIN.md
+c5c2cde09feb890db605269a85c77741a28f145ffd1fdcb9b9a95197cee8129f  algorithms/su3_lower_20261224/README.md
+baa87a2c39dc6995dfa144b7d1ac36103ec9bb7ecdf738ed35df85bc90551cea  algorithms/su3_lower_20261224/WALLS.md
+c89d17905f0e5c4b4670b9abfb4f1d72097ed6d6ed63237bc00b0b953540425c  algorithms/su3_lower_20261224/direct.py
+d11fd469b092221698cac6035b2c369a989c3de716d70dce2bf60cd6f2079304  algorithms/su3_lower_20261224/receipt.txt
+99b02b993532a912713ddd577c6b6c3ccd35e8db16999896f305c57439d1a455  algorithms/su3_lower_20261224/walls.py
+77c45e203ece34a02d66e31e2af879457380c26f0f8a3201dd1972397cd4f758  algorithms/su3_residue_20261224/DIAGONAL.md
+7c0c0eab50391f595c3a8f1f5570390f51ff637ed9e3839fdbe26bf976ae6133  algorithms/su3_residue_20261224/FIRST.md
+29edb433a323517092e0a32afd94f159508435800d8f49815738697b612f524c  algorithms/su3_residue_20261224/RANK.md
+e03d5d86ffbfb124f53e70ea4e21fd703673044bf42b057ad9d247231da8e268  algorithms/su3_residue_20261224/README.md
+7be31f31f0e480a42d9178eb3477f26958c11915e47e0a0ff1cbb6cddb294a71  algorithms/su3_residue_20261224/SOURCE.md
+e28641f4f6cadd232d873e2908b6e17bdb3e6c01f123162dae1a3acff8d7b4a1  algorithms/su3_residue_20261224/TEST.md
+6b78df6b97bd58c0811faf28ab4a43809a3eb3e397ad643b5a7f7adb4a79f030  algorithms/su3_residue_20261224/cartan.py
+d35b9e6970c91387f7a23960d97f174e20ad1ee4f82b96138e80bfdb07750e39  algorithms/su3_residue_20261224/check.py
+2214c8dcc111e8a911357958d8484462b3ef7088d872ccb6e21270bb6a72f4e6  algorithms/su3_residue_20261224/diagonal.py
+d10ee4328fae9478456f85a6e5e94eaa5bf6c92c5d988aa5f6f7112fffaad253  algorithms/su3_residue_20261224/receipt.txt
+49470a72dd354006b696be7980837c006da0172016d234f5c1ed4849cc594b27  algorithms/su3_residue_20261224/source.py
+4789ab8e8aa46fda6e0c6a973816c38e6788b332bb6ad6fabcd9f6d1433ac31b  algorithms/su3_residue_20261224/threshold.py
+54c8a2a3e38f6fdf1bda4af8c65e16071627be8b6042f56113018061bffd011d  algorithms/su3_residue_20261224/verify.py
+e0f09e64bf02d2a335ec32d9df5d24730c5f43d27bdc1dbf52d3406412c45ca9  algorithms/su3_window_20261221/RANKS.md
+9aff66524251b3870c4035dc2c63810550046585103053377c101ba025040577  algorithms/su3_window_20261221/level36/PARTNERS.md
+9ae9c24ab845de2b48d9de63bcf6bac7f51597b9d3dce46345305767bc3c4b40  algorithms/su3_window_20261221/level36/RANKS.md
+da3c76a1568a905d345339b743179f34e8cc707e559628aa8377de89ebf5c7c3  algorithms/su3_window_20261221/level36/README.md
+8d0d204e62b74816f61b599d1a5296aec782baaf9cec1b4b06311f4b3ba69353  algorithms/su3_window_20261221/level36/data/su3-36-cartan.jsonl.gz
+971f41aa36874f87b6bd0e058c021bd34b60e8669cb596dc80869f38013e6c7d  algorithms/su3_window_20261221/level36/data/su3-36.csv.gz
+b15abc734115e04038782a130fea86779297d2c0cfe0ad4cace1d5309fc40d46  algorithms/su_quantum_20261221/SATURATION.md
+
+python3 -B algorithms/su3_edge_20261224/check.py
+exit 0
+stdout sha256 f82467f60d3d76947c86cfc9fc8340bb171a36f382993c686a3c9f0f8abe365b
+Earlier Cartan dimensions (first count, length): [((6, 8), 18), ((6, 10), 193), ((7, 9), 41), ((7, 11), 242)]
+Centralizer tests (degree, domain, range, rank, augmented): [(4, 18, 22, 16, 17), (5, 28, 34, 25, 26), (6, 38, 50, 35, 36)]
+Middle dimension, incoming and outgoing ranks: 4 3 1
+Only possible old middle terms: [(11, (0, 1, 0, 0, 4, 3, 8, 10)), (11, (1, 0, 0, 0, 3, 4, 8, 10))]
+Cubic cone degree checks passed.
+Block reduction modulo the scalar square and first translates: 9*t**4*w**2
+Restricted quadratic span versus augmented ranks, lengths 4 to 8: [(1, 2), (1, 2), (2, 3), (2, 3), (3, 3)]
+Field-strength square at a regular diagonal scalar: (a - b)**2*(a + 2*b)**2*(2*a + b)**2*(x**2 - x*y + y**2)/9
+Pure Cartan cubic ranks on the quadratic times degrees 1 through 5: [2, 3, 4, 5, 6]
+Mixed symbol on off-diagonal colour gradients: rank 6 of 6.
+New product detector at the first excitation: 17836277760
+dressing coefficients and native pairing for degree five: 9 324 160526499840
+two gradient derivative ranks, traceless matrix units: 8 8
+cubic direct, two iterated path weights: -4 -4 -8
+polarization checks on all output colours, nonzero: 4592 2361
+Length 21: lists, total rows, unpaired, free before relations, compatibility rank: 726 498208 97699 68 10
+Additional independent lowerings and swaps: 55
+Upper bound on undetected highest classes at level 70: 3
+Short product checks passed. Level 70 first image remains open.

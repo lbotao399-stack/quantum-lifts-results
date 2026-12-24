@@ -6,7 +6,7 @@ Which classical supersymmetric operators pair up when the coupling is turned on?
 
 ## The two-loop lift
 
-At [level 72 in $SU(3)$](algorithms/su3_residue_20261224/README.md), the positive charge-conjugation sector at $(20,8,8;0,0)_{23}$ has [page dimensions $125\to91\to90$](algorithms/su3_residue_20261224/RANK.md). A [product at level 80](algorithms/su3_residue_20261224/README.md#a-product-requiring-the-direct-term-at-level-80) needs $Q_2$ for closure. The [full rank including both signs](algorithms/su3_lower_20261224/README.md) is one in the specified pair at every even level from 86.
+At [level 72 in $SU(3)$](algorithms/su3_residue_20261224/README.md), the positive charge-conjugation sector at $(20,8,8;0,0)_{23}$ has [page dimensions $125\to91\to90$](algorithms/su3_residue_20261224/RANK.md). The [factored representative at 72](algorithms/su3_edge_20261224/README.md) needs the direct $Q_2$ term for closure. The [full rank including both signs](algorithms/su3_lower_20261224/README.md) is one in the specified pair at every even level from 86.
 
 [Short and long roots](algorithms/root_collision_20261224/README.md) give two independent second images in one weight pair at level 92 for $SO(5),Sp(2)$ and 124 for $G_2$. The construction extends to [every simple algebra of rank at least two](algorithms/root_collision_20261224/TRANSFER.md). For $SO(7)$ and $Sp(3)$ the [full second ranks eventually agree](algorithms/root_collision_20261224/TWO_STRATA.md) in this family.
 

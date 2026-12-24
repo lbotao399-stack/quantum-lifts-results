@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-24 — Direct action on a product at level 72
+
+The [length-eight dressing](../algorithms/su3_edge_20261224/README.md) uses the [two lower scalar degrees](../algorithms/su3_edge_20261224/EXTENSION.md) to realize the same rank-one image. The [isolated cubic](../algorithms/su3_edge_20261224/CUBIC.md) proves $Q_0Q_2U=-Q_1^2U\ne0$ on the specified products at every positive excitation, including the first at level 72. The first image at [level 70](../algorithms/su3_edge_20261224/EARLIER.md) remains open. [Proof and replay hashes](../algorithms/su3_edge_20261224/receipt.txt). No score change.
+
 ## 2026-12-24 — Three-colour lifts starting at level 72
 
 [The source residue](../algorithms/su3_residue_20261224/SOURCE.md) and [the remaining first obstruction](../algorithms/su3_residue_20261224/FIRST.md) give a two-graviton lift at $72+20(m-1)$ for each positive excitation $m$. At 72 the [opposite sign to length](../algorithms/su3_residue_20261224/RANK.md) has ranks 34 and 1. [A product at 80](../algorithms/su3_residue_20261224/README.md#a-product-requiring-the-direct-term-at-level-80) requires the direct term. [Proof and replay hashes](../algorithms/su3_residue_20261224/receipt.txt). The score and its evidence are unchanged.

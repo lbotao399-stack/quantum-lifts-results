@@ -12,6 +12,12 @@ For [the three-colour lift at level 72](../algorithms/su3_residue_20261224/READM
 python3 -B algorithms/su3_residue_20261224/check.py
 ~~~
 
+For the [short product at the same level](../algorithms/su3_edge_20261224/README.md), add SymPy. The [pinned replay](../algorithms/su3_edge_20261224/receipt.txt) checks the polynomial extension, the length-eight restriction, the cubic on field strengths and the bound of three on the [unresolved quotient at level 70](../algorithms/su3_edge_20261224/EARLIER.md).
+
+~~~sh
+python3 -B algorithms/su3_edge_20261224/check.py
+~~~
+
 With Python 3.11 or later, NumPy and python-flint, run the [rank-two wall tests](../algorithms/root_collision_20261224/README.md) and [excited product tests](../algorithms/collision_multiplets_20261224/README.md).
 
 ~~~sh
