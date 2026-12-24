@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-24 — Polynomial second images at all higher unitary ranks
+
+The [generic repeated root](../algorithms/su_collision_family_20261224/README.md) contributes multiplicity one. A [polynomial transfer](../algorithms/su_collision_family_20261224/TRANSFER.md) gives nonzero images and a partition lower bound at every $N\ge4$. The [degree and resultant tests](../algorithms/su_collision_family_20261224/receipt.txt) cover ranks four through twelve. This extends the result beyond the scored example, with no further points.
+
 ## 2026-12-24 — A rank-one second differential in three colours, 100/100
 
 The [prospective test](../algorithms/su3_collision_20261224/TEST.md) gives a [polynomial family](../algorithms/su3_collision_20261224/README.md) at every even level from 100. At level 100, among 2,744 source classes, 34 lift at first order and one more at second order. The [two-row test](../algorithms/su3_collision_20261224/REVIEW.md) detects the forced correction after eliminating every lower image. The [evidence commit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/dbfd9ff248f7eef72107d96e3a1a11d0c0d7dc5e) includes the [receipt](../algorithms/su3_collision_20261224/receipt.txt).

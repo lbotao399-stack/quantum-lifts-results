@@ -1,0 +1,24 @@
+Polynomial second images in SU(N), 2026-12-24
+Prediction e251c8c48dc932e7da4e782a7f3c90520477b98f
+Three-colour evidence dbfd9ff248f7eef72107d96e3a1a11d0c0d7dc5e
+Proof and code c1a5201a9ec0de2fa9ef70f7e0a9ea34d148bf28
+Python 3.13.2, python-flint 0.9.0
+SHA-256 relative to repository root:
+cb46460e3628343ef89a789cba99f1e859bb08e1ab0702f61d42cc22e13ef0f0  algorithms/su_collision_family_20261224/README.md
+2fc167e0a14213274b1bb8bc529e2d8de78c8e9a70d769658d5ea777f30bec26  algorithms/su_collision_family_20261224/REVIEW.md
+234c05948731cdb42da8da0e4bcc1eda4f247852afa61810413a7352972c6ec3  algorithms/su_collision_family_20261224/TRANSFER.md
+01ec760f0317bc0b8dc55d2ea98a8553b1ffb786317352c009a88243b66213fa  algorithms/su_collision_family_20261224/check.py
+
+python3 -B algorithms/su_collision_family_20261224/check.py
+exit 0
+stdout sha256 b69778b5ddb59c6cb6108244ca438bfc37b9572faad0142a1af45af37b22a97c
+N, (weight,min,max) source/image/primitive, disjoint/overlap, level, bound ten steps later: 4 (21, 8, 16) (24, 7, 16) (23, 7, 16) (1, 4) 372 6
+N, (weight,min,max) source/image/primitive, disjoint/overlap, level, bound ten steps later: 5 (21, 8, 16) (24, 7, 16) (23, 7, 16) (3, 6) 532 14
+N, (weight,min,max) source/image/primitive, disjoint/overlap, level, bound ten steps later: 6 (21, 8, 16) (24, 7, 16) (23, 7, 16) (6, 8) 692 23
+N, (weight,min,max) source/image/primitive, disjoint/overlap, level, bound ten steps later: 7 (21, 8, 16) (24, 7, 16) (23, 7, 16) (10, 10) 852 30
+N, (weight,min,max) source/image/primitive, disjoint/overlap, level, bound ten steps later: 8 (21, 8, 16) (24, 7, 16) (23, 7, 16) (15, 12) 1012 35
+N, (weight,min,max) source/image/primitive, disjoint/overlap, level, bound ten steps later: 9 (21, 8, 16) (24, 7, 16) (23, 7, 16) (21, 14) 1172 38
+N, (weight,min,max) source/image/primitive, disjoint/overlap, level, bound ten steps later: 10 (21, 8, 16) (24, 7, 16) (23, 7, 16) (28, 16) 1332 40
+N, (weight,min,max) source/image/primitive, disjoint/overlap, level, bound ten steps later: 11 (21, 8, 16) (24, 7, 16) (23, 7, 16) (36, 18) 1492 41
+N, (weight,min,max) source/image/primitive, disjoint/overlap, level, bound ten steps later: 12 (21, 8, 16) (24, 7, 16) (23, 7, 16) (45, 20) 1652 42
+Jordan, resultant, pole, trace and partition checks passed

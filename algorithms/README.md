@@ -63,6 +63,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [Second differentials at every unitary rank](su_collision_family_20261224/README.md) · [Finite-level construction](su_collision_family_20261224/TRANSFER.md) | 2026-12-24 |
 | [Rank-one second differential in $SU(3)$ at every even level from 100](su3_collision_20261224/README.md) · [Both equations](su3_collision_20261224/REVIEW.md) | 2026-12-24 |
 | [SU(4) at 36, vanishing of the second differential from JDD after a 270-dimensional quotient test](su_obstructions_20261223/translation/README.md) · [Both primes](su_obstructions_20261223/translation/receipt.txt) | 2026-12-23 |
 | [Classical SU(3) triplet at 44](su_obstructions_20261223/quadratic/README.md) · [First rank two](su_obstructions_20261223/transfer/README.md) · [Product tests at 42–46](su_obstructions_20261223/transfer/PRODUCTS.md) · [Second-order test on the translations](su_obstructions_20261223/quadratic/SECOND.md) · [Both ordered terms](su_obstructions_20261223/angular/README.md) | 2026-12-23 |
