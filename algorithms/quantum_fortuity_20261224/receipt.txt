@@ -1,4 +1,4 @@
-Pinned files 90 manifest f3c8aba86bf3e7900dd788098ead5c67211605308f6178eddd9fbfeb842f912b
+Pinned files 98 manifest d72d5d9e1a442d95362b73e019141b1903b851e27fb7d0c1f7bd65c511bbdad1
 Checking weights
 positions 79579 even 40019
 EEEA identity {33: 2} involution {33: 2} even {33: 2}
@@ -252,6 +252,55 @@ YY finite preimage 26 68 Cayley terms 30 completed singlet rows 1 24 75
 YY final identities, rank 69 49 dual on middle identity, final partner -3/16 3/16
 YY universal columns [2314, 5369, 845] finite identities 1330 incoming 914 products tested 1378 values 1 0 0, 3/16
 Independent primitive directions first lost by the comparison at order two 9
+Checking census
+Lower undotted counts [(6, 6), (0, 0), (0, 0), (2, 2), (3, 3), (3, 3), (27, 27), (3, 9), (1, 2), (21, 45)] maximal number of outside products 164
+C -1 (0, 0, 0) pencil [0, 264, 333, 335] out 1633 1246 335 incoming [1124, 1042] direct (9, 9) second pairs 3 states 18 70 18 52
+Undotted 42 [30, 30, 30, 30] [6, 6, 6, 6] remaining derivative, product, primitive 3 6 8 5
+C -1 (1, 1, 1) pencil [0, 275, 350] out 1956 1551 346 incoming [985, 940] direct (12, 12) second pairs 5 states 30 89 30 59
+Undotted 54 [28, 30, 35] [9, 9, 13] remaining derivative, product, primitive 0 12 9 3
+C -1 (2, 2, 2) pencil [0, 174] out 1294 1045 231 incoming [610, 562] direct (0, 0) second pairs 0 states 10 28 10 18
+Undotted 27 [18, 18] [9, 9] remaining derivative, product, primitive 0 0 0 0
+C -1 (1, 2, 0) pencil [0, 244, 293] out 1629 1283 304 incoming [904, 846] direct (7, 7) second pairs 2 states 18 60 18 42
+Undotted 40 [25, 26, 27] [8, 8, 9] remaining derivative, product, primitive 0 7 6 2
+C 1 (0, 0, 0) pencil [0, 171, 191, 192] out 1526 1185 341 incoming [918, 843] direct (3, 3) second pairs 0 states 22 21 21 0
+Undotted 0 [0, 0, 0, 0] [0, 0, 0, 0] remaining derivative, product, primitive 0 0 0 0
+C 1 (1, 1, 1) pencil [0, 213, 261] out 1860 1502 351 incoming [889, 838] direct (9, 9) second pairs 1 states 48 52 45 7
+Undotted 5 [1, 3, 4] [0, 2, 3] remaining derivative, product, primitive 0 3 0 0
+C 1 (2, 2, 2) pencil [0, 156] out 1364 1071 293 incoming [550, 507] direct (0, 0) second pairs 0 states 15 15 15 0
+Undotted 0 [0, 0] [0, 0] remaining derivative, product, primitive 0 0 0 0
+C 1 (1, 2, 0) pencil [0, 178, 203] out 1586 1256 329 incoming [784, 728] direct (4, 4) second pairs 0 states 27 27 26 1
+Undotted 0 [0, 0, 0] [0, 0, 0] remaining derivative, product, primitive 0 1 0 0
+Both signs [413, 797, 403, 394, 368, 249, 85, 72, 53, 20, 227, 10, 12, 72, 2, 11, 99, 99, 21]
+Checking index18
+Level 18 spin zero, C minus and plus [392, -352] swap [-10, 20]
+Negative C by phase [67, 61, 6, 43]
+Phase (0, 0, 0) top at four, stable after d1 and d2 [(25, 21, 18), (0, 6, 5), (11, 1, 1)]
+Phase (1, 1, 1) top at four, stable after d1 and d2 [(21, 35, 30), (0, 12, 9), (7, 3, 3)]
+Phase (2, 2, 2) top at four, stable after d1 and d2 [(21, 10, 10), (1, 3, 3), (6, 1, 1)]
+Phase (1, 2, 0) top at four, stable after d1 and d2 [(21, 20, 18)]
+Conditional lower bound through d1 [0, 0, 2, 2] 16
+Conditional lower bound through d2 [1, 0, 4, 4] 33
+Checking primary18
+C -1 index at (18,0), (15,1/2), (12,0) [(134, 258), (-47, -96), (-21, -48)] reduced [160, 306]
+C -1 (0, 0, 0) universal [[0, 10, 27, 50, 44], [0, 10, 21, 44, 44], [0, 10, 18, 41, 44]] translations [0, 0]
+C -1 (0, 0, 0) finite [[0, 10, 84, 32, 25], [0, 10, 70, 18, 25], [0, 10, 70, 18, 25]] translations [0, 0]
+C -1 (1, 1, 1) universal [[0, 11, 54, 97, 38], [0, 11, 35, 73, 33], [0, 11, 30, 68, 33]] translations [10, 4]
+C -1 (1, 1, 1) finite [[0, 11, 127, 80, 25], [0, 11, 89, 38, 21], [0, 11, 89, 38, 21]] translations [0, 0]
+C -1 (2, 2, 2) universal [[0, 0, 10, 89, 45], [0, 0, 10, 77, 33], [0, 0, 10, 77, 33]] translations [1, 1]
+C -1 (2, 2, 2) finite [[0, 0, 28, 48, 26], [0, 0, 28, 43, 21], [0, 0, 28, 43, 21]] translations [0, 0]
+C -1 (1, 2, 0) universal [[0, 6, 28, 75, 36], [0, 6, 20, 64, 33], [0, 6, 18, 62, 33]] translations [2, 1]
+C -1 (1, 2, 0) finite [[0, 6, 78, 52, 23], [0, 6, 60, 32, 21], [0, 6, 60, 32, 21]] translations [0, 0]
+C -1 neutral, charged gaps [[4, 32, 40], [12, 66, 78]] lower bounds [16, 98, 118]
+C 1 index at (18,0), (15,1/2), (12,0) [(-112, -240), (87, 174), (41, 72)] reduced [-158, -342]
+C 1 (0, 0, 0) universal [[1, 12, 23, 30, 105], [1, 11, 22, 15, 90], [1, 11, 22, 15, 90]] translations [0, 0]
+C 1 (0, 0, 0) finite [[1, 25, 29, 87, 47], [1, 19, 21, 54, 16], [1, 19, 21, 54, 16]] translations [7, 7]
+C 1 (1, 1, 1) universal [[0, 2, 57, 61, 92], [0, 2, 49, 28, 67], [0, 2, 48, 27, 67]] translations [4, 3]
+C 1 (1, 1, 1) finite [[0, 2, 76, 128, 49], [0, 2, 52, 67, 12], [0, 2, 52, 67, 12]] translations [1, 1]
+C 1 (2, 2, 2) universal [[0, 0, 15, 86, 106], [0, 0, 15, 54, 74], [0, 0, 15, 54, 74]] translations [9, 9]
+C 1 (2, 2, 2) finite [[0, 0, 15, 132, 45], [0, 0, 15, 96, 9], [0, 0, 15, 96, 9]] translations [0, 0]
+C 1 (1, 2, 0) universal [[0, 3, 28, 52, 91], [0, 3, 27, 31, 71], [0, 3, 27, 31, 71]] translations [3, 3]
+C 1 (1, 2, 0) finite [[0, 6, 30, 103, 39], [0, 6, 27, 71, 10], [0, 6, 27, 71, 10]] translations [2, 2]
+C 1 neutral, charged gaps [[-25, 60, 61], [24, 150, 150]] lower bounds [24, 210, 211]
 Checking cusp
 SU3 BBBBB 7 free, stable, translated relations, rest (0, 0, 0, 0)
 SU3 DDD 9 free, stable, translated relations, rest (9, 1, 6, 2)
@@ -298,4 +347,4 @@ Sp4 ECBBB 11 before/after 1 1 [('FDCB', 12)]
 Sp4 FBBBB 11 before/after 1 1 [('GCCB', 12)]
 Sp4 GCCAA 12 before/after 1 1 [('GCCAA', 12)]
 signed kernel counts {'FCCB-12': 12, 'CCCBBA-12': 2, 'GCCAA-12': 18, 'DCCBB-12': 7, 'GCCB-12': 19, 'FDCB-12': 24, 'FCCBA-12': 26, 'FEE-14': 29, 'EEEA-14': 17}
-Passed 22 checks. The longer relation replay has a separate receipt.
+Passed 25 checks. The longer relation replay has a separate receipt.

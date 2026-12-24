@@ -1,6 +1,6 @@
 # An operator that becomes fortuitous at two loops
 
-[Definition](README.md) · [Which state pairs with the partner?](#why-the-first-correction-has-to-change) · [Which bilinears work?](DRESSING.md) · [Comparison of reductions](CHANGE.md) · [The level-14 pair](FERMAT.md) · [Lower products](MULTIPLETS.md) · [Exact verifier](birth.py) · [Rational columns and duals](birth.json.gz) · [Receipt](receipt.txt)
+[Definition](README.md) · [All pairings](MATCHING.md) · [Index bounds](INDEX.md) · [Which state pairs with the partner?](#why-the-first-correction-has-to-change) · [Which bilinears work?](DRESSING.md) · [Comparison of reductions](CHANGE.md) · [The level-14 pair](FERMAT.md) · [Lower products](MULTIPLETS.md) · [Exact verifier](birth.py) · [Rational columns and duals](birth.json.gz) · [Receipt](receipt.txt)
 
 In $\mathcal N=1$ Leigh–Strassler theory with $\bar W=\operatorname{Tr}(X^3+Y^3+Z^3)/3$, take $SU(4)$ and the ordered holomorphic complex. At $(E,J_L,J_R)=(8,1,0)$, level $j=2(E+J_L)=18$, **at least nine independent primitive fortuitous directions start as ordinary products that extend in colour through one loop**. At second order their leading classes still survive at four colours. No universal ancestor with any of these leading classes survives that order. The result includes every change of representative and every first correction in the charge sector.
 
@@ -9,7 +9,7 @@ $$
  O_0 J,\qquad O_0=-\operatorname{Tr}(X^2 A X A),\qquad
  J=\operatorname{Tr}(Y^2)\quad\text{or}\quad\operatorname{Tr}(YZ).
 $$
-A matter-fermion slot carries $i$ in a rational trace column, giving the minus sign on $O_0$. Permutations of $X,Y,Z$ and their duals give six operators of the first form and three of the second. The statement concerns the entire space they span. We make no completeness claim at this level.
+A matter-fermion slot carries $i$ in a rational trace column, giving the minus sign on $O_0$. Permutations of $X,Y,Z$ and their duals give six operators of the first form and three of the second. The statement concerns the entire space they span. The [full count at these charges](CENSUS.md) and [two further single-trace examples](MATCHING.md) are given separately.
 
 ## What happens to the two factors
 

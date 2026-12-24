@@ -30,6 +30,9 @@ PROGRAMS = (
     "singlets",
     "flavours",
     "birth",
+    "census",
+    "index18",
+    "primary18",
     "cusp",
 )
 

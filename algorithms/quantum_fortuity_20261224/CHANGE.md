@@ -1,6 +1,6 @@
 # Can a class become fortuitous as the coupling is turned on?
 
-[Definition](README.md) · [Rank extension](RANK.md) · [Two-loop example with nine directions](BIRTH.md) · [Physical norm](PHYSICAL.md#a-test-using-two-point-functions-alone)
+[Definition](README.md) · [Paired states at any page](MATCHING.md#a-test-at-any-page) · [Rank extension](RANK.md) · [Two-loop example with nine directions](BIRTH.md) · [Physical norm](PHYSICAL.md#a-test-using-two-point-functions-alone)
 
 There are two distinct questions about a classical operator. Does it survive the supercharge? If so, does **some** higher-rank realization survive with the same finite leading class? The two operations can give different answers. In the three maximally supersymmetric trace families the lifting of every stable input gives a one-sided constraint. In the sum-of-cubes theory the second question can first fail at two loops.
 
@@ -55,6 +55,6 @@ The orthogonal classical product image has dimension $118\,847\,807+76\,260=118\
 
 ## What changes when a stable factor lifts
 
-At four colours in the [sum-of-cubes example](BIRTH.md), the nine independent [scalar dressings](DRESSING.md) lie in $Z\cap M_0$ and remain independent modulo $A$. Each is even a classical product on the second page, where the first differential has already been taken. The upper factor $O_0$ has a nonzero second differential. In the smaller theory its target multiplied by the spectator bilinear $J$ was already a first image. The leading product consequently survives at four colours with no higher-colour realization. The dual tests make the dimension of the **left term** at least nine in that level-18 sector.
+At four colours in the [sum-of-cubes example](BIRTH.md), the nine independent [scalar dressings](DRESSING.md) lie in $Z\cap M_0$ and remain independent modulo $A$. Each is even a classical product on the second page, where the first differential has already been taken. The upper factor $O_0$ has a nonzero second differential. In the smaller theory its target multiplied by the spectator bilinear $J$ was already a first image. The leading product consequently survives at four colours with no higher-colour realization. The [full comparison](CENSUS.md#testing-the-leading-term) gives $249-227=22$ directions in the undotted projection which extend at tree level and lose every ancestor in the final test. Ten first fail at order one and twelve at order two. Of the latter, [eleven survive the further product quotient](MATCHING.md). The nine dressings supply nine of these eleven.
 
 This is the physical distinction. In a recombining pair a positive supercharge norm removes BPS states. In the [orthogonal product zero](ONE_STEP.md#the-double-zero) a state remains short and can be prepared from protected factors at nonzero coupling. In the level-18 example the composite remains short in the formal calculation even though a constituent leaves the cohomology. A [radial Gram test](PHYSICAL.md#a-test-using-two-point-functions-alone), using the extending subspace as the comparison space, distinguishes the two surviving cases when a physical realization is available.

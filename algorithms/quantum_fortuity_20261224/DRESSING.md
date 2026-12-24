@@ -1,6 +1,6 @@
 # Which scalar bilinears make a quantum generator?
 
-[Level-18 construction](BIRTH.md) · [Lower pair](FERMAT.md) · [Linear identity test](birth.py)
+[Level-18 construction](BIRTH.md) · [All second pairs](MATCHING.md) · [Lower pair](FERMAT.md) · [Linear identity test](birth.py)
 
 Keep the $SU(4)$ sum-of-cubes theory and the same [trace phases](CUBIC.md#the-operator). Fix the lifting factor $O_0=-\operatorname{Tr}(X^2 A X A)$, where $A$ is the trace dual of the fermion paired with $X$. Multiply its classical class by **all six** scalar bilinears. Take the leading undotted projection of quantum cohomology. Divide by the projected images of all extendible classes, all proper marked products and spacetime derivatives. In this quotient the answer for a general bilinear is exact.
 

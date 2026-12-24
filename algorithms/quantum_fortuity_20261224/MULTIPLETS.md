@@ -1,6 +1,6 @@
 # Primitive states and descendants at the sum of cubes
 
-[Operators](FERMAT.md) · [Two-loop action](FAN.md) · [Ranks at all couplings](COLOURS.md) · [Reproducible calculations](receipt.txt)
+[Operators](FERMAT.md) · [Level 18](CENSUS.md) · [Two-loop action](FAN.md) · [Ranks at all couplings](COLOURS.md) · [Reproducible calculations](receipt.txt)
 
 ## Counts at fixed physical charges
 
