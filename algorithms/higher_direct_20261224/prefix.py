@@ -88,8 +88,8 @@ def raw(inputs=None):
 
 def arithmetic(H, W):
     # W is twice the weight in the text. The upstream pairing multiplies
-    # exterior labels with order L,M. No two odd pairs can occur at W<=6.
-    assert W <= 6
+    # exterior labels with order L,M. No two odd pairs can occur at W<=8.
+    assert W <= 8
 
     def times(a, b):
         if isinstance(a, (int, F)):
@@ -267,7 +267,7 @@ def derive(log, H, W):
 
     def row(j, sig, p):
         k = sig.count("w")
-        m = p - 3 - j - k - int(any(r in sig for r in "adqo")) - sig.count("z")
+        m = p - 3 - j - k - sum(sig.count(r) for r in "adqo") - sig.count("z")
         assert m >= 0
         wt = weight(k, m)
         # g is the scalar spectator, o the product of two odd spectators.
@@ -281,11 +281,14 @@ def derive(log, H, W):
         if "q" in sig:
             return mul(wt, log["V"], P)
         if "sd" in sig:
-            assert k == 0
             return plus(
                 mul(wt, plus(mul(log["DD"], P), mul(log["D"], Ps))),
                 mul(m, log["DG"], weight(k, m - 1), log["D"], P),
+                mul(k, log["DJ"], weight(k - 1, m), log["D"], P),
             )
+        if "dd" in sig:
+            # Two identical mixed cubic paths use an ordinary coefficient.
+            return mul(F(1, 2), wt, log["D"], log["D"], P)
         if "d" in sig:
             return mul(wt, log["D"], P)
         if "v" in sig or "s" in sig:
