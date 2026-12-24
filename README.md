@@ -6,6 +6,8 @@ Which classical supersymmetric operators pair up when the coupling is turned on?
 
 ## The two-loop lift
 
+[Two-graviton products at every excitation](algorithms/collision_multiplets_20261224/README.md) include [six independent lifts in the balanced $SU(3)$ weight at level 78](algorithms/collision_multiplets_20261224/FLAVOUR.md#independent-spectator-flavours). A [dotted singlet at level 88](algorithms/collision_multiplets_20261224/JETS.md#a-small-right-spin-singlet) survives removal of both total derivatives. See [single-weight growth bounds](algorithms/collision_multiplets_20261224/GROWTH.md) and [replay instructions](guide/replay.md#verify-the-two-graviton-tower).
+
 [Short and long roots](algorithms/root_collision_20261224/README.md) give two independent second images in one weight pair at level 92 for $SO(5),Sp(2)$ and 124 for $G_2$. The construction extends to [every simple algebra of rank at least two](algorithms/root_collision_20261224/TRANSFER.md). For $SO(7)$ and $Sp(3)$ the [full second ranks eventually agree](algorithms/root_collision_20261224/TWO_STRATA.md) in this family.
 
 A [three-colour example at level 74](algorithms/su3_lower_20261224/README.md) has a nonzero second differential. At level 82, [two dressings of an excited class](algorithms/su3_lower_20261224/DIRECT.md) force the direct $Q_2$ term for closure, although the detector annihilates it. At every even level from 86 the full second rank on the specified pair is one.

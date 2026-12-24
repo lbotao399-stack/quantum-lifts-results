@@ -4,6 +4,8 @@
 
 The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete window includes every allowed derivative, charge and cochain length through its endpoint. An isolated channel has the scope stated in its proof.
 
+For [two-graviton examples by weight](../algorithms/collision_multiplets_20261224/README.md) see [the role of the direct term](../algorithms/collision_multiplets_20261224/PRODUCT.md), [all simple algebras of rank at least two](../algorithms/collision_multiplets_20261224/TRANSFER.md) and [spin singlets after removing total derivatives](../algorithms/collision_multiplets_20261224/GROWTH.md).
+
 ## Special unitary
 
 | Group | Start here | What to check |

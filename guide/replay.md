@@ -4,6 +4,17 @@
 
 All commands below start at the repository root. Read the requirements in the linked calculation before running a full rank computation.
 
+## Verify the two-graviton tower
+
+With Python 3.11 or later, NumPy and python-flint, run the [rank-two wall tests](../algorithms/root_collision_20261224/README.md) and [excited product tests](../algorithms/collision_multiplets_20261224/README.md).
+
+~~~sh
+python3 -B algorithms/root_collision_20261224/check.py
+python3 -B algorithms/collision_multiplets_20261224/check.py
+~~~
+
+The [first receipt](../algorithms/root_collision_20261224/receipt.txt) includes simultaneous restrictions and the [second](../algorithms/collision_multiplets_20261224/receipt.txt) includes the determinant at level 78, total-derivative quotient and spin counts. The general proofs use the [pinned earlier block inputs](../algorithms/su3_collision_20261224/inputs.sha256).
+
 ## Read the two-loop witness
 
 The [level-36 example](../algorithms/g2_d2_20261219/README.md) gives the weights and normalisation. The short test checks the two ordered terms and all four transpose tests. It skips the costly proof that the rank bounds are saturated.

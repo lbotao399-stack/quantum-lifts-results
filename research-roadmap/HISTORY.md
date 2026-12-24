@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-24 — Excitations, independent flavour weights and total derivatives
+
+[Extending all positive excitations](../algorithms/collision_multiplets_20261224/ORIGIN.md) yields [products requiring the direct kernel](../algorithms/collision_multiplets_20261224/PRODUCT.md). [Flavour polarization](../algorithms/collision_multiplets_20261224/FLAVOUR.md) gives six independent images in a single balanced three-colour pair at 78. [Central jets](../algorithms/collision_multiplets_20261224/JETS.md) give independent maps after both total derivatives are removed and [two-sided bounds](../algorithms/collision_multiplets_20261224/GROWTH.md) on single-weight growth. [Replay](../algorithms/collision_multiplets_20261224/receipt.txt). The score and pinned evidence remain unchanged.
+
 ## 2026-12-24 — Two independent lifts in one weight pair
 
 [Root restriction](../algorithms/root_collision_20261224/SLICE.md) and [polynomial transfer](../algorithms/root_collision_20261224/TRANSFER.md) give second images on each root type. At rank two the [even](../algorithms/root_collision_20261224/RANK_TWO.md) and [odd](../algorithms/root_collision_20261224/ODD.md) calculations give alternating exact ranks two and zero beyond the bounds. The [codimension-two comparison](../algorithms/root_collision_20261224/TWO_STRATA.md) implies eventual equality for the specified $SO(7),Sp(3)$ ranks. [Finite checks](../algorithms/root_collision_20261224/receipt.txt) include the pole estimates, character computations and simultaneous diagonal systems. Score and evidence unchanged.
