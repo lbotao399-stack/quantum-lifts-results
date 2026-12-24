@@ -82,7 +82,7 @@ def words(u):
             yield v
 
 
-def types(p, length):
+def types(p, length, phase=PHASE):
     """Undifferentiated letter multisets, taking one of each Y,Z exchange pair."""
     for ghosts in range(2 * p + 1):
         for a in combinations_with_replacement(range(7), length - ghosts):
@@ -92,7 +92,7 @@ def types(p, length):
                 tuple(
                     sum(deg[i] for i in a if i < 6 and i % 3 == k) % 3 for k in range(3)
                 )
-                != PHASE
+                != phase
             ):
                 continue
             if sorted(SWAP[i] for i in a) >= list(a):
@@ -114,8 +114,8 @@ def jets(a, p):
     return sorted(v)
 
 
-def groups(p, length, sign=1):
-    for a in types(p, length):
+def groups(p, length, sign=1, *, phase=PHASE):
+    for a in types(p, length, phase):
         vs = set()
         for t in jets(a, p):
             for u in words(t):
@@ -171,11 +171,11 @@ def char(y, tr, swap, dot):
     return ans
 
 
-def count(length, p, n, sign=1):
+def count(length, p, n, sign=1, *, phase=PHASE):
     r = Fraction(0)
     for y in partitions(length, length):
         for t, s, d in product(range(2), repeat=3):
-            a = char(y, t, s, d).get((11 - 3 * p, p, p, PHASE), 0)
+            a = char(y, t, s, d).get((11 - 3 * p, p, p, phase), 0)
             r += Fraction(
                 a * sign**s * (-1) ** (t + p * d) * colour(y, n, t), 8 * centralizer(y)
             )
@@ -243,8 +243,8 @@ def identities(t, n):
             yield z
 
 
-def relations(p, length, n, sign=1):
-    for a in types(p, length):
+def relations(p, length, n, sign=1, *, phase=PHASE):
+    for a in types(p, length, phase):
         for t in jets(a, p):
             if tuple(sorted((k, j, i) for k, i, j in t)) < t:
                 continue

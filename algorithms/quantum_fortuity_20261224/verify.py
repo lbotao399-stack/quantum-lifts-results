@@ -38,6 +38,8 @@ PROGRAMS = (
     "index18",
     "primary18",
     "cusp",
+    "support",
+    "contrast",
 )
 
 

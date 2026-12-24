@@ -25,6 +25,10 @@ At [six colours and level 22](SIX.md) there are twelve more primitive directions
 * $O_Y(\operatorname{Tr}Y^2)^2$ has a [replacement](POWER.md) by a product of surviving factors. Its original ancestor has a [third differential](THIRD.md) starting at eight colours.
 * $O_Y\operatorname{Tr}Y^2\operatorname{Tr}X^2$ survives at six colours and has no extending or factored completion. Both ways of combining $O_Y$ with just one of its traces still lift. Every higher colour dimension has a nonzero second differential on the displayed expression.
 
+The [complete bilinear test](SUPPORT.md#the-spectator-experiment) has a third outcome. With $Z$ the remaining flavour, $O_Y\operatorname{Tr}Y^2\operatorname{Tr}(XZ)$ lifts at second order. At both four and six colours the same three bilinears kill the reduced leading term in the classical calculation. The other three can still have different quantum fates.
+
+At $N=2q$ the [matrix identity](SUPPORT.md) localizes the last nonzero scalar multiple of the reduced leading term to $Y=0$. There every ordinary D-flat solution of the cubic equations has [unbroken gauge rank at least $q-1$](SUPPORT.md#which-ordinary-vacua-can-support-it). The leading polynomial vanishes on all ordinary scalar solutions but remains nonzero in cohomology near an explicit solution.
+
 ## How many survive this test?
 
 The [full count at $(E,J_L,J_R)=(8,1,0)$](CENSUS.md) gives 797 four-colour classes and a 403-dimensional extending image. Of the 394 outside, 105 remain after removing proper products and translations.
@@ -66,7 +70,7 @@ python3 -B verify.py
 python3 -B cusp_replay.py
 ~~~
 
-[verify.py](verify.py) checks [104 pinned files](inputs.sha256) and runs [29 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
+[verify.py](verify.py) checks [106 pinned files](inputs.sha256) and runs [31 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
 
 | Calculation | Implementation |
 |---|---|
@@ -82,5 +86,6 @@ python3 -B cusp_replay.py
 | Changing the colour and scalar powers | [colour18.py](colour18.py) · [powers18.py](powers18.py) |
 | Complete sector | [census.py](census.py) · [traces18.py](traces18.py) · [ordered18.py](ordered18.py) · [products18.py](products18.py) |
 | Level 22 | [words22.py](words22.py) · [third22.py](third22.py) · [lower22.py](lower22.py) · [birth22.py](birth22.py) |
+| Matrix annihilator and mixed bilinear | [support.py](support.py) · [contrast.py](contrast.py) |
 | Physical counts | [twined.py](twined.py) · [index18.py](index18.py) · [primary18.py](primary18.py) |
 | Weak limits | [cusp.py](cusp.py) · [cusp_replay.py](cusp_replay.py) |
