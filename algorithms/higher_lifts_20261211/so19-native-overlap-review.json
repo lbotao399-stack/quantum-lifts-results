@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "status": "passed_complete_saved_prefix_overlap",
+  "source_sha256": "78f93728c5546e4a8fd5f18c7141e1c8b341060f063e967e9ea2b1360a8f186e",
+  "candidate_path": "algorithms/higher_lifts_20261211/so19-native-continuation-overlap-100-streamed.json.gz",
+  "candidate_sha256": "87c1fc76c6ed1df559ad4ca25d82def61c41e30349604da7e007d88f8af28b78",
+  "reference_path": "algorithms/higher_lifts_20261211/so19-source-prefix-continuation-1-43250.json.gz",
+  "reference_sha256": "da866a6c632152420a09f413b020701da0bff7bcf06d5a41e22274c4a32c39f6",
+  "inventory_sha256": "cd82d6c04fb4dc13c00040133109137459ac1680149e67d5b6d88b01241c71a0",
+  "starting_completed_orbits": 14500,
+  "completed_orbits": 14600,
+  "complete_retained_rows_compared": 10364,
+  "new_retained_rows_compared": 47,
+  "zero_action_orbits_in_overlap": 53,
+  "complete_accumulated_coordinates_compared": 152,
+  "differences": [],
+  "processor_nanoseconds": 7546783096,
+  "scope": "Every retained source/action row through orbit14600 and every accumulated coordinate agree with the authenticated original continuation. Absence of zero-action rows is checked by complete orbit positions. This is a 100-orbit overlap, not a full first-image or a separate native Q1 replay."
+}

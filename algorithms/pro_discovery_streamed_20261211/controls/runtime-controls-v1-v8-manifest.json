@@ -1,0 +1,834 @@
+{
+  "schema": "retained-runtime-controls-v1-through-v8-archive-v1",
+  "source_root": "algorithms/pro_discovery_streamed_20261211/controls",
+  "versions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "task_selected": false,
+  "score_claim": 0,
+  "files": {
+    "runtime-v1/SOURCE_MANIFEST.json": {
+      "bytes": 674131,
+      "sha256": "dc6d9eddb6a582ad8768f266d79af66d817e2087e9f56e7cdae0e9ddaf0bc479"
+    },
+    "runtime-v1/dependency_manifest.py": {
+      "bytes": 5294,
+      "sha256": "7b7b39b1c25d21a5f1d464febde2b62863b7baedee4b61df939d48d68e794ac5"
+    },
+    "runtime-v1/resource_envelope.py": {
+      "bytes": 34863,
+      "sha256": "6901b939bde9133790344b9d19bc05b544134335075abf579498123687aaefbb"
+    },
+    "runtime-v1/runtime_probe.py": {
+      "bytes": 1584,
+      "sha256": "6308711e3288013f1daadfaa772cdbd6165aa48e1d7b84ef890863c75b65c065"
+    },
+    "runtime-v1/workspace/RUNTIME_LOCK": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v1/workspace/TRIAL.json": {
+      "bytes": 681513,
+      "sha256": "fb5981dbcf253a0153813926560788b8449009b2d340ee5720d3659659f79f40"
+    },
+    "runtime-v1/workspace/stages/001-complete-dependency-import-f468f2d1/policy.jsonl": {
+      "bytes": 1319,
+      "sha256": "b5dd9b09b1ef88d7f715bc44f6b1ccd5aa9ee2e54730c7f67b7d92787d05f21c"
+    },
+    "runtime-v1/workspace/stages/001-complete-dependency-import-f468f2d1/run_receipt.json": {
+      "bytes": 4473,
+      "sha256": "46f5618a2074adbe30fc0cc8800cff444a5054911691c8eefafbf5929cd30c4e"
+    },
+    "runtime-v1/workspace/stages/001-complete-dependency-import-f468f2d1/run_start.json": {
+      "bytes": 1322,
+      "sha256": "48d4b25626b18c079f8944f07042109a1c2da1ddac45dfd4dd4d20b0d8da719f"
+    },
+    "runtime-v1/workspace/stages/001-complete-dependency-import-f468f2d1/stdout.log": {
+      "bytes": 4306,
+      "sha256": "f6faca36759ab71ce4d264bda7bc3df0d1bfaf6294757862b3e62ba7ab4ffd11"
+    },
+    "runtime-v1/workspace/stages/001-complete-dependency-import-f468f2d1/worker_context.json": {
+      "bytes": 677513,
+      "sha256": "d95b0d9a71257a2d00f5695dcd280d8baf56cf9b87d133985482fb49e53988d6"
+    },
+    "runtime-v2/SOURCE_MANIFEST.json": {
+      "bytes": 807352,
+      "sha256": "3e6a64bee596c41f0742464282802adfc09ff2d040a54f01b6708494d3adcc7b"
+    },
+    "runtime-v2/dependency_manifest.py": {
+      "bytes": 5889,
+      "sha256": "55d3b3cc66a81e47b594d090e27957c96e40bee381dc75bdb8ccaee0e2c6584e"
+    },
+    "runtime-v2/resource_envelope.py": {
+      "bytes": 34863,
+      "sha256": "6901b939bde9133790344b9d19bc05b544134335075abf579498123687aaefbb"
+    },
+    "runtime-v2/runtime_probe.py": {
+      "bytes": 1584,
+      "sha256": "6308711e3288013f1daadfaa772cdbd6165aa48e1d7b84ef890863c75b65c065"
+    },
+    "runtime-v2/workspace/RUNTIME_LOCK": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v2/workspace/TRIAL.json": {
+      "bytes": 817368,
+      "sha256": "fc4998ca9ea608a14b94a4bc50fde2d92d6527e65d32e304f03528d46f8af8e0"
+    },
+    "runtime-v2/workspace/artifacts/cancel/partial.json": {
+      "bytes": 134,
+      "sha256": "0fe75ed0eb78a1b2a8f8a76cebd1cbd1f1dd189b42432a3d6a8d7924ba4b2422"
+    },
+    "runtime-v2/workspace/artifacts/import/result.json": {
+      "bytes": 225,
+      "sha256": "12abbf68dfd3fd6d5af86731b048db736022a997ca1a743cfd859e6c77d05ef9"
+    },
+    "runtime-v2/workspace/stages/001-complete-dependency-import-d651cf1b/policy.jsonl": {
+      "bytes": 207,
+      "sha256": "34b57b1e1761150ac2a6a863bc6e9e2a27f8277bfdd5e337207f4199b6e93ba7"
+    },
+    "runtime-v2/workspace/stages/001-complete-dependency-import-d651cf1b/run_receipt.json": {
+      "bytes": 3334,
+      "sha256": "e41141dee069770f3a5fa1952f9b531a97801f9374c519615fac1aca33b28b18"
+    },
+    "runtime-v2/workspace/stages/001-complete-dependency-import-d651cf1b/run_start.json": {
+      "bytes": 1322,
+      "sha256": "494199bcc6d9cc8ca9150d3594aa9f1c578578d3e793c4900b8a72c8c03c9d43"
+    },
+    "runtime-v2/workspace/stages/001-complete-dependency-import-d651cf1b/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v2/workspace/stages/001-complete-dependency-import-d651cf1b/worker_context.json": {
+      "bytes": 810734,
+      "sha256": "ac7cf7936558e4cf5f3fb4a7756a47735c8235ab5689252556bb0f114fe338f0"
+    },
+    "runtime-v2/workspace/stages/002-cancelled-worker-bcfcab99/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v2/workspace/stages/002-cancelled-worker-bcfcab99/run_receipt.json": {
+      "bytes": 3273,
+      "sha256": "b94914322571edb9eca48c01390d9eeb54f9e7f27dff000332435c87b3523809"
+    },
+    "runtime-v2/workspace/stages/002-cancelled-worker-bcfcab99/run_start.json": {
+      "bytes": 1308,
+      "sha256": "eccf7e33c36d9d4d62313ec736511ff150b473422140fb2e0b82a72a0f58f2fd"
+    },
+    "runtime-v2/workspace/stages/002-cancelled-worker-bcfcab99/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v2/workspace/stages/002-cancelled-worker-bcfcab99/worker_context.json": {
+      "bytes": 814548,
+      "sha256": "134be4e05e8d4cc0a57141b0f3a603791892495de24187a664468717c64924a7"
+    },
+    "runtime-v3/CONTROL_FAILURE.md": {
+      "bytes": 614,
+      "sha256": "3255755922dfd7de86a683149bb422c5408f573dc0c6e3149c8fea30c793fb21"
+    },
+    "runtime-v3/SOURCE_MANIFEST.json": {
+      "bytes": 807352,
+      "sha256": "943e8e30013ed76e2e3fca4171fdbffd362b1c8049f8e2f98157da98650dca3f"
+    },
+    "runtime-v3/dependency_manifest.py": {
+      "bytes": 5889,
+      "sha256": "55d3b3cc66a81e47b594d090e27957c96e40bee381dc75bdb8ccaee0e2c6584e"
+    },
+    "runtime-v3/resource_envelope.py": {
+      "bytes": 35239,
+      "sha256": "4417728ee09648d51166b642d4bb49f044640175744d2b84e4234652cf151108"
+    },
+    "runtime-v3/runtime_probe.py": {
+      "bytes": 1584,
+      "sha256": "6308711e3288013f1daadfaa772cdbd6165aa48e1d7b84ef890863c75b65c065"
+    },
+    "runtime-v3/workspace/RUNTIME_LOCK": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v3/workspace/TRIAL.json": {
+      "bytes": 814819,
+      "sha256": "e62c3b41c769248246b9a893b3f00fe5e6f9d7e88c97bea2317f34e57f0ae022"
+    },
+    "runtime-v3/workspace/artifacts/import/result.json": {
+      "bytes": 225,
+      "sha256": "12abbf68dfd3fd6d5af86731b048db736022a997ca1a743cfd859e6c77d05ef9"
+    },
+    "runtime-v3/workspace/artifacts/signal-cancel/partial.json": {
+      "bytes": 134,
+      "sha256": "0fe75ed0eb78a1b2a8f8a76cebd1cbd1f1dd189b42432a3d6a8d7924ba4b2422"
+    },
+    "runtime-v3/workspace/stages/001-complete-dependency-import-22308eaf/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v3/workspace/stages/001-complete-dependency-import-22308eaf/run_receipt.json": {
+      "bytes": 3100,
+      "sha256": "9395ccabf01d37a8e61e634cf2b6c1b6352c02e80bef83bf03858b0bd7f91ada"
+    },
+    "runtime-v3/workspace/stages/001-complete-dependency-import-22308eaf/run_start.json": {
+      "bytes": 1322,
+      "sha256": "49325d39741b0677cd508e96f6e95bcc3955e9a8bba493840f3fc3148cc2e1f2"
+    },
+    "runtime-v3/workspace/stages/001-complete-dependency-import-22308eaf/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v3/workspace/stages/001-complete-dependency-import-22308eaf/worker_context.json": {
+      "bytes": 810734,
+      "sha256": "0f42bdcc1dda5b4c27f4cb5321953e6716640c5ee6549599f55d9394a1463f22"
+    },
+    "runtime-v3/workspace/stages/002-signal-cancelled-worker-fd28cc77/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v3/workspace/stages/002-signal-cancelled-worker-fd28cc77/run_start.json": {
+      "bytes": 1336,
+      "sha256": "46a48c097bf87f4a7d811dd8aceb8e4912404e3ad0aa5e25c10563757791dd84"
+    },
+    "runtime-v3/workspace/stages/002-signal-cancelled-worker-fd28cc77/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v3/workspace/stages/002-signal-cancelled-worker-fd28cc77/worker_context.json": {
+      "bytes": 814326,
+      "sha256": "2a982a8a3d04cd24bc7d2f9b72673479682ab839e27e1ff64e87ed5388d18715"
+    },
+    "runtime-v4/SOURCE_MANIFEST.json": {
+      "bytes": 807339,
+      "sha256": "75c3305aec52f791e3d9a7270c7644420979cca11229a901aaf356b82170f22b"
+    },
+    "runtime-v4/dependency_manifest.py": {
+      "bytes": 5889,
+      "sha256": "55d3b3cc66a81e47b594d090e27957c96e40bee381dc75bdb8ccaee0e2c6584e"
+    },
+    "runtime-v4/resource_envelope.py": {
+      "bytes": 35239,
+      "sha256": "4417728ee09648d51166b642d4bb49f044640175744d2b84e4234652cf151108"
+    },
+    "runtime-v4/review.json": {
+      "bytes": 6507,
+      "sha256": "82b28a8cd113318b0d9f9c61c798321e52dd75be8d514422e4445bbc650221e8"
+    },
+    "runtime-v4/runtime_controls.py": {
+      "bytes": 6996,
+      "sha256": "be2acb4db603459a4c4f7b839976f5ec83f94b619b4180fd9d4824d9b4c1a3e1"
+    },
+    "runtime-v4/runtime_probe.py": {
+      "bytes": 1584,
+      "sha256": "6308711e3288013f1daadfaa772cdbd6165aa48e1d7b84ef890863c75b65c065"
+    },
+    "runtime-v4/workspace/RUNTIME_LOCK": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v4/workspace/TRIAL.json": {
+      "bytes": 820906,
+      "sha256": "3f8c6535626d808fb443ac58dfcbff2c6ea07561602dd1961f49d6c3213a3332"
+    },
+    "runtime-v4/workspace/artifacts/complete-dependency-import/result.json": {
+      "bytes": 225,
+      "sha256": "12abbf68dfd3fd6d5af86731b048db736022a997ca1a743cfd859e6c77d05ef9"
+    },
+    "runtime-v4/workspace/artifacts/signal-cancel/result.json": {
+      "bytes": 134,
+      "sha256": "0fe75ed0eb78a1b2a8f8a76cebd1cbd1f1dd189b42432a3d6a8d7924ba4b2422"
+    },
+    "runtime-v4/workspace/artifacts/stdin-cancel/result.json": {
+      "bytes": 134,
+      "sha256": "0fe75ed0eb78a1b2a8f8a76cebd1cbd1f1dd189b42432a3d6a8d7924ba4b2422"
+    },
+    "runtime-v4/workspace/stages/001-complete-dependency-import-1ffcf844/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v4/workspace/stages/001-complete-dependency-import-1ffcf844/run_receipt.json": {
+      "bytes": 3160,
+      "sha256": "a82772fe2d7332622e28fcc02b6abd7c62807f4176eef10c57179e1001dff1e3"
+    },
+    "runtime-v4/workspace/stages/001-complete-dependency-import-1ffcf844/run_start.json": {
+      "bytes": 1362,
+      "sha256": "bb93393648a50478f31b189240ef098aa973f7910aca9177266a3fbbe09f5259"
+    },
+    "runtime-v4/workspace/stages/001-complete-dependency-import-1ffcf844/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v4/workspace/stages/001-complete-dependency-import-1ffcf844/worker_context.json": {
+      "bytes": 810794,
+      "sha256": "6d7c35491c3602fb68d7999285635b78d8822bf41837fbd097d84c31b1a04f1a"
+    },
+    "runtime-v4/workspace/stages/002-stdin-cancel-d0e00973/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v4/workspace/stages/002-stdin-cancel-d0e00973/run_receipt.json": {
+      "bytes": 3288,
+      "sha256": "ee15fdf898f2ca5d6cce8becdaefc8bf4cb3749b5375af5c884551ea06463962"
+    },
+    "runtime-v4/workspace/stages/002-stdin-cancel-d0e00973/run_start.json": {
+      "bytes": 1311,
+      "sha256": "ec745863c1f1b518192ab4c763271d2c5277b3e2324708b14ad61e3ba72b3e84"
+    },
+    "runtime-v4/workspace/stages/002-stdin-cancel-d0e00973/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v4/workspace/stages/002-stdin-cancel-d0e00973/worker_context.json": {
+      "bytes": 814379,
+      "sha256": "a674a62d532ebf345cdc6db01855cc0b020e32827e9f1ad2b7c5f465d8abbac3"
+    },
+    "runtime-v4/workspace/stages/003-signal-cancel-4247ecf4/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v4/workspace/stages/003-signal-cancel-4247ecf4/run_receipt.json": {
+      "bytes": 3245,
+      "sha256": "5e0e1acb8cff35e5f596e642f273438217ad5e739252bb0452cc6985bed67c88"
+    },
+    "runtime-v4/workspace/stages/003-signal-cancel-4247ecf4/run_start.json": {
+      "bytes": 1315,
+      "sha256": "4862cdd06cb3b9660e2548d46622248f0917ead3a082875e5d6b160ade1cdf41"
+    },
+    "runtime-v4/workspace/stages/003-signal-cancel-4247ecf4/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v4/workspace/stages/003-signal-cancel-4247ecf4/worker_context.json": {
+      "bytes": 818133,
+      "sha256": "55c806b5be647c9b8150de477f917a6b9f111f40638216ca8ec6ac350f51f9ce"
+    },
+    "runtime-v5/ARCHIVE_INTEGRITY.json": {
+      "bytes": 3404,
+      "sha256": "0279caf80ae2e7536f8a772489f047291ad13c9ff57c0c630dee20d9e3828a8c"
+    },
+    "runtime-v5/SOURCE_MANIFEST.json": {
+      "bytes": 807339,
+      "sha256": "a918764be4a602111c3b0ab424bf3556b5551c66eda771f6c269eaf92634fbb6"
+    },
+    "runtime-v5/dependency_manifest.py": {
+      "bytes": 6370,
+      "sha256": "2cef8ba542bf92f229507639a416b24009a814619bec03a18c828256a470690e"
+    },
+    "runtime-v5/resource_envelope.py": {
+      "bytes": 40789,
+      "sha256": "6c51e67f5bdd17696e094104b29ea36b6bfda94269bb62178ec7b3b72dcd747a"
+    },
+    "runtime-v5/review.json": {
+      "bytes": 6561,
+      "sha256": "ce3059fd674f1fa1c6e2ebb23861fb33f7a3ec4ef9322a0f1f38c611c7caee82"
+    },
+    "runtime-v5/runtime_controls.py": {
+      "bytes": 7001,
+      "sha256": "d758560c1987351966829831a5dd52a7ae3b098f8c7bead26c07569279a36633"
+    },
+    "runtime-v5/runtime_probe.py": {
+      "bytes": 1584,
+      "sha256": "6308711e3288013f1daadfaa772cdbd6165aa48e1d7b84ef890863c75b65c065"
+    },
+    "runtime-v5/workspace/RUNTIME_LOCK": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v5/workspace/TRIAL.json": {
+      "bytes": 821723,
+      "sha256": "2561e1edb39ec4455823fce6369c6201bdbda95a82d94430a149d11c9bc35ff9"
+    },
+    "runtime-v5/workspace/artifacts/complete-dependency-import/result.json": {
+      "bytes": 225,
+      "sha256": "12abbf68dfd3fd6d5af86731b048db736022a997ca1a743cfd859e6c77d05ef9"
+    },
+    "runtime-v5/workspace/artifacts/signal-cancel/result.json": {
+      "bytes": 134,
+      "sha256": "0fe75ed0eb78a1b2a8f8a76cebd1cbd1f1dd189b42432a3d6a8d7924ba4b2422"
+    },
+    "runtime-v5/workspace/artifacts/stdin-cancel/result.json": {
+      "bytes": 134,
+      "sha256": "0fe75ed0eb78a1b2a8f8a76cebd1cbd1f1dd189b42432a3d6a8d7924ba4b2422"
+    },
+    "runtime-v5/workspace/stages/001-complete-dependency-import-8e42ef60/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v5/workspace/stages/001-complete-dependency-import-8e42ef60/run_receipt.json": {
+      "bytes": 3200,
+      "sha256": "de4518caf8398405525ea8b1c20a5649de966940f8f9f57992ac077c9268720d"
+    },
+    "runtime-v5/workspace/stages/001-complete-dependency-import-8e42ef60/run_start.json": {
+      "bytes": 1370,
+      "sha256": "b2452e2c1945cb81c1b84a42de44c3528186db1c66b9051372e71d5fd5a68bdc"
+    },
+    "runtime-v5/workspace/stages/001-complete-dependency-import-8e42ef60/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v5/workspace/stages/001-complete-dependency-import-8e42ef60/worker_context.json": {
+      "bytes": 811392,
+      "sha256": "9ca3c2bcd855a153c295638426a37a2aaea32fce3ee7518071430b28cbfcbd31"
+    },
+    "runtime-v5/workspace/stages/002-stdin-cancel-7b259f7e/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v5/workspace/stages/002-stdin-cancel-7b259f7e/run_receipt.json": {
+      "bytes": 3358,
+      "sha256": "e3590d2a5dcc40dcf24dd2baaf92480dde167832639e080a1e907604fd090de7"
+    },
+    "runtime-v5/workspace/stages/002-stdin-cancel-7b259f7e/run_start.json": {
+      "bytes": 1319,
+      "sha256": "204bff39455cc6a2bcf09453ffee40e6672e1155d8c33ab702a819eceae0fcae"
+    },
+    "runtime-v5/workspace/stages/002-stdin-cancel-7b259f7e/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v5/workspace/stages/002-stdin-cancel-7b259f7e/worker_context.json": {
+      "bytes": 815025,
+      "sha256": "abd9a203c46465d9eac0dc8691ffa8abdbd16073e964a7a01998bea6562b62e9"
+    },
+    "runtime-v5/workspace/stages/003-signal-cancel-96b57565/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v5/workspace/stages/003-signal-cancel-96b57565/run_receipt.json": {
+      "bytes": 3305,
+      "sha256": "db4286144a1395299d7933fdb7f1e59eb63222a3d9de02ea92c85850309472c7"
+    },
+    "runtime-v5/workspace/stages/003-signal-cancel-96b57565/run_start.json": {
+      "bytes": 1323,
+      "sha256": "d1371369ad22b9299adc9785894ed6e7ca51390a4ef7bd1c5254823ae2dd9f6c"
+    },
+    "runtime-v5/workspace/stages/003-signal-cancel-96b57565/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v5/workspace/stages/003-signal-cancel-96b57565/worker_context.json": {
+      "bytes": 818857,
+      "sha256": "317f18c8e8af23101b7fa4b80bb13177be12daa2e645f5b1269d18919378d5d2"
+    },
+    "runtime-v6/ARCHIVE_INTEGRITY.json": {
+      "bytes": 1796,
+      "sha256": "e8811917a4447ae0b84e93d0a49d0314df3ea2d331edb6b69d8baac8e280fdaf"
+    },
+    "runtime-v6/SOURCE_MANIFEST.json": {
+      "bytes": 807738,
+      "sha256": "20459cf09da29aad628012d90b7f12ed41c3d2f51bcba89982303f9826a2f2b8"
+    },
+    "runtime-v6/allocation.py": {
+      "bytes": 4448,
+      "sha256": "4122b8d0dba61d0da8343e686203dda4fe5c0deca4335537bb962440a9cbc70b"
+    },
+    "runtime-v6/dependency_manifest.py": {
+      "bytes": 6370,
+      "sha256": "2cef8ba542bf92f229507639a416b24009a814619bec03a18c828256a470690e"
+    },
+    "runtime-v6/failure.json": {
+      "bytes": 614,
+      "sha256": "ab62f7083c9f11bbdf83f1e0fae38f390072cdb466ca4c716c4c098e8224ce28"
+    },
+    "runtime-v6/resource_envelope.py": {
+      "bytes": 49087,
+      "sha256": "5163f501b52022f751dc582adbb04503301f6a97f37c130be46475b450b7d4b0"
+    },
+    "runtime-v6/runtime_controls.py": {
+      "bytes": 10338,
+      "sha256": "fed9ed3ff083f68ff49d544745126af552a9f06a0dbe8a4a3e6c7dd920e090d8"
+    },
+    "runtime-v6/runtime_probe.py": {
+      "bytes": 6854,
+      "sha256": "feba143a48993c0ee9b2965c0cd4f6fa51259269497a904b589bce9be99910a3"
+    },
+    "runtime-v6/storage.py": {
+      "bytes": 6854,
+      "sha256": "d07f25508260a101995ea84c439bbe958c6a66159c846014dd9779372ad2711a"
+    },
+    "runtime-v6/workspace/RUNTIME_LOCK": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v6/workspace/TRIAL.json": {
+      "bytes": 814211,
+      "sha256": "3aab8e6c38fcc08d5a054f9d63f2af2e1bcdefe54ab0a65e1cff89b22502b14c"
+    },
+    "runtime-v6/workspace/stages/001-complete-dependency-import-72b766f0/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v6/workspace/stages/001-complete-dependency-import-72b766f0/run_receipt.json": {
+      "bytes": 2485,
+      "sha256": "9ab8474ccd658273170dc420cc7c67151e58d7be4cf9e32e3bd9808d5d86715d"
+    },
+    "runtime-v6/workspace/stages/001-complete-dependency-import-72b766f0/run_start.json": {
+      "bytes": 2095,
+      "sha256": "19867d9dc8c163ac599c4f0b477e06848ec6fc186debcc8d8a6a6b23ca143d7d"
+    },
+    "runtime-v6/workspace/stages/001-complete-dependency-import-72b766f0/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v6/workspace/stages/001-complete-dependency-import-72b766f0/worker_context.json": {
+      "bytes": 814351,
+      "sha256": "cad81d306c88c96b0c8120ff5812bc4c1e13a9d4897277b5576e515ccefaaa1c"
+    },
+    "runtime-v7/ARCHIVE_INTEGRITY.json": {
+      "bytes": 6259,
+      "sha256": "1cbc181efa5f5925d11f7a691cd7075327d90743cf75b2f1ab30ef52144275c3"
+    },
+    "runtime-v7/SOURCE_MANIFEST.json": {
+      "bytes": 807738,
+      "sha256": "aa92e7fb86fe85295e387373f19afe7e22854d05396f08ee0b97ec33a52c1b69"
+    },
+    "runtime-v7/allocation.py": {
+      "bytes": 4448,
+      "sha256": "4122b8d0dba61d0da8343e686203dda4fe5c0deca4335537bb962440a9cbc70b"
+    },
+    "runtime-v7/dependency_manifest.py": {
+      "bytes": 6370,
+      "sha256": "2cef8ba542bf92f229507639a416b24009a814619bec03a18c828256a470690e"
+    },
+    "runtime-v7/resource_envelope.py": {
+      "bytes": 50003,
+      "sha256": "8379448cd1ce2b9268a56c1acd31da52eb63bc103c9ccb1758eb27455834ca2e"
+    },
+    "runtime-v7/review.json": {
+      "bytes": 16544,
+      "sha256": "04a33e8a0b16294f2ef28c445f97f2a392bacade1906226cce7f1823ac3dcdbe"
+    },
+    "runtime-v7/runtime_controls.py": {
+      "bytes": 10338,
+      "sha256": "81f1b0a23f1cb5fa7d516778432ece6f3bf0bc2e39111d7266377da11e9614d8"
+    },
+    "runtime-v7/runtime_probe.py": {
+      "bytes": 6854,
+      "sha256": "feba143a48993c0ee9b2965c0cd4f6fa51259269497a904b589bce9be99910a3"
+    },
+    "runtime-v7/storage.py": {
+      "bytes": 6854,
+      "sha256": "d07f25508260a101995ea84c439bbe958c6a66159c846014dd9779372ad2711a"
+    },
+    "runtime-v7/workspace/RUNTIME_LOCK": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v7/workspace/TRIAL.json": {
+      "bytes": 839277,
+      "sha256": "1f5b51a7b451336d56f9560b16dee6fc2aca211cb261324e30a6802c25f0d765"
+    },
+    "runtime-v7/workspace/artifacts/complete-dependency-import/result.json": {
+      "bytes": 225,
+      "sha256": "12abbf68dfd3fd6d5af86731b048db736022a997ca1a743cfd859e6c77d05ef9"
+    },
+    "runtime-v7/workspace/artifacts/retained-worker-failure/result.json": {
+      "bytes": 129,
+      "sha256": "fbd1a581e9f0e2c67504c98b1d9c4b772177bae3e06038401e7ab6af86c7a136"
+    },
+    "runtime-v7/workspace/artifacts/signal-cancel/result.json": {
+      "bytes": 134,
+      "sha256": "0fe75ed0eb78a1b2a8f8a76cebd1cbd1f1dd189b42432a3d6a8d7924ba4b2422"
+    },
+    "runtime-v7/workspace/artifacts/sqlite-atomic-stream/atomic-output.txt": {
+      "bytes": 36,
+      "sha256": "1afc15f96d863ef3c120cdbc5b2aaafd70c12bccf4e9fb180275836777636862"
+    },
+    "runtime-v7/workspace/artifacts/sqlite-atomic-stream/control.sqlite": {
+      "bytes": 28672,
+      "sha256": "4d62c64499071c7b80af3834be05a972e860e35bf44eb91c371d03ff1a2cdf64"
+    },
+    "runtime-v7/workspace/artifacts/sqlite-atomic-stream/result.json": {
+      "bytes": 1084,
+      "sha256": "28ba030c1ec1cb9f1249c666626838bbeffda8c051002f5eccab222ee14bcb17"
+    },
+    "runtime-v7/workspace/artifacts/sqlite-atomic-stream/zero-filled-stream.bin.gz": {
+      "bytes": 1044673,
+      "sha256": "09bd4d3dc294650a2b8f95bcdfaab697865a5d47584de0508c9a636d41fc1753"
+    },
+    "runtime-v7/workspace/artifacts/stdin-cancel/result.json": {
+      "bytes": 134,
+      "sha256": "0fe75ed0eb78a1b2a8f8a76cebd1cbd1f1dd189b42432a3d6a8d7924ba4b2422"
+    },
+    "runtime-v7/workspace/stages/001-complete-dependency-import-a18a90a3/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v7/workspace/stages/001-complete-dependency-import-a18a90a3/run_receipt.json": {
+      "bytes": 3935,
+      "sha256": "05a521a4a81bd8d544f83a352bacfb0539d07924d3a10928f7cc3338ce3a77b4"
+    },
+    "runtime-v7/workspace/stages/001-complete-dependency-import-a18a90a3/run_start.json": {
+      "bytes": 2095,
+      "sha256": "4b6239cad52531b8968d3418fcc2d549278411c4ddc213227663ea1fec56493e"
+    },
+    "runtime-v7/workspace/stages/001-complete-dependency-import-a18a90a3/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v7/workspace/stages/001-complete-dependency-import-a18a90a3/worker_context.json": {
+      "bytes": 814635,
+      "sha256": "d8b479fd7d92a67a96f302627f74fef496da8651e25a939ad0a346cf009dcf36"
+    },
+    "runtime-v7/workspace/stages/002-retained-worker-failure-452e400f/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v7/workspace/stages/002-retained-worker-failure-452e400f/run_receipt.json": {
+      "bytes": 3920,
+      "sha256": "e05a122fd87adb2d3011e73a6269ec2d370d78f4726a5fb8bf45e23cd2f40978"
+    },
+    "runtime-v7/workspace/stages/002-retained-worker-failure-452e400f/run_start.json": {
+      "bytes": 2083,
+      "sha256": "96e2a27fa4f4af660688f3a76ebcb4aa5be9c378d7af047d0af72f82695ae3bd"
+    },
+    "runtime-v7/workspace/stages/002-retained-worker-failure-452e400f/stdout.log": {
+      "bytes": 1055,
+      "sha256": "a6af625bf54d59f62e430dd78a2ccf2a7a541a8e2f890a81840289bdd8fdb59b"
+    },
+    "runtime-v7/workspace/stages/002-retained-worker-failure-452e400f/worker_context.json": {
+      "bytes": 820314,
+      "sha256": "b7421523bcff9827ffe3c3bf1cd0f81d9230639f2794170cdf308e6f0026abd7"
+    },
+    "runtime-v7/workspace/stages/003-stdin-cancel-b0d98b19/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v7/workspace/stages/003-stdin-cancel-b0d98b19/run_receipt.json": {
+      "bytes": 4083,
+      "sha256": "2379d304e398dee2b4350edad8bf8b080f60dfa5e657121e8f47e581707ab59b"
+    },
+    "runtime-v7/workspace/stages/003-stdin-cancel-b0d98b19/run_start.json": {
+      "bytes": 2044,
+      "sha256": "f9ecb399e41b731c8e1abb75a9d0d6d96ccc6451378da86ac82108b2b16ef3f1"
+    },
+    "runtime-v7/workspace/stages/003-stdin-cancel-b0d98b19/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v7/workspace/stages/003-stdin-cancel-b0d98b19/worker_context.json": {
+      "bytes": 825187,
+      "sha256": "c333870d8625ad63560d3483dc817bc4a71c879ca23fc1ef80305191a25d4748"
+    },
+    "runtime-v7/workspace/stages/004-signal-cancel-73349304/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v7/workspace/stages/004-signal-cancel-73349304/run_receipt.json": {
+      "bytes": 4019,
+      "sha256": "703f8d8687e3b3ce9b1a2482fc9c1e751daeb2755a9aa3efeefbf4bf332487cc"
+    },
+    "runtime-v7/workspace/stages/004-signal-cancel-73349304/run_start.json": {
+      "bytes": 2048,
+      "sha256": "80bfb547fc37a02a7d1c71620b09a7703e827959566ceaff37d6af312886dd34"
+    },
+    "runtime-v7/workspace/stages/004-signal-cancel-73349304/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v7/workspace/stages/004-signal-cancel-73349304/worker_context.json": {
+      "bytes": 830351,
+      "sha256": "5f931f0e35bb0bddf8f5ddf9da0a8f31cf4410286d76a4069fb518646d7b32fe"
+    },
+    "runtime-v7/workspace/stages/005-sqlite-atomic-stream-f77a91d3/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v7/workspace/stages/005-sqlite-atomic-stream-f77a91d3/run_receipt.json": {
+      "bytes": 4430,
+      "sha256": "9da70c9ca41a78190a5a7359bf27fa4aee37d9233db7222c17d205e1335046e2"
+    },
+    "runtime-v7/workspace/stages/005-sqlite-atomic-stream-f77a91d3/run_start.json": {
+      "bytes": 2084,
+      "sha256": "68150b70a0a62a57385d168ef6f8f5295a17bdbab1827da054e8146b2f70023e"
+    },
+    "runtime-v7/workspace/stages/005-sqlite-atomic-stream-f77a91d3/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v7/workspace/stages/005-sqlite-atomic-stream-f77a91d3/worker_context.json": {
+      "bytes": 835527,
+      "sha256": "a917eda9dd1767c4039f6560b749aa107c99f79a1ba7b6ad98b2c77b32396cae"
+    },
+    "runtime-v8/ARCHIVE_INTEGRITY.json": {
+      "bytes": 6259,
+      "sha256": "77a80c07fc99d49157c3ff998e6725c94de7af508f518a8805b303811cf6bb56"
+    },
+    "runtime-v8/SOURCE_MANIFEST.json": {
+      "bytes": 807738,
+      "sha256": "cfeea0908f75e3f942a8aec54cf973bbe6fe55e9695dbce1f9c83c78e937f6b6"
+    },
+    "runtime-v8/allocation.py": {
+      "bytes": 4448,
+      "sha256": "4122b8d0dba61d0da8343e686203dda4fe5c0deca4335537bb962440a9cbc70b"
+    },
+    "runtime-v8/dependency_manifest.py": {
+      "bytes": 6370,
+      "sha256": "2cef8ba542bf92f229507639a416b24009a814619bec03a18c828256a470690e"
+    },
+    "runtime-v8/resource_envelope.py": {
+      "bytes": 51349,
+      "sha256": "e2e8f38b53c7c278c1cacce08c12d88b9ef787a2c1db828d2dcd1bf6cdf2ab72"
+    },
+    "runtime-v8/review.json": {
+      "bytes": 17444,
+      "sha256": "204a2405bf8bd44705c8de08d64ddbefa33764e587c1676dbd98071a5c79d2e1"
+    },
+    "runtime-v8/runtime_controls.py": {
+      "bytes": 10775,
+      "sha256": "7b6bd70173f2f215a962084b94a98d54292379bf8465f8b56d05abed6add0ebb"
+    },
+    "runtime-v8/runtime_probe.py": {
+      "bytes": 6854,
+      "sha256": "feba143a48993c0ee9b2965c0cd4f6fa51259269497a904b589bce9be99910a3"
+    },
+    "runtime-v8/storage.py": {
+      "bytes": 6854,
+      "sha256": "d07f25508260a101995ea84c439bbe958c6a66159c846014dd9779372ad2711a"
+    },
+    "runtime-v8/workspace/RUNTIME_LOCK": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v8/workspace/TRIAL.json": {
+      "bytes": 840374,
+      "sha256": "1d515efe3632b125dfb3fa256e0460e071a8e9738fe891a0914666cea42e489b"
+    },
+    "runtime-v8/workspace/artifacts/complete-dependency-import/result.json": {
+      "bytes": 225,
+      "sha256": "12abbf68dfd3fd6d5af86731b048db736022a997ca1a743cfd859e6c77d05ef9"
+    },
+    "runtime-v8/workspace/artifacts/retained-worker-failure/result.json": {
+      "bytes": 129,
+      "sha256": "fbd1a581e9f0e2c67504c98b1d9c4b772177bae3e06038401e7ab6af86c7a136"
+    },
+    "runtime-v8/workspace/artifacts/signal-cancel/result.json": {
+      "bytes": 134,
+      "sha256": "0fe75ed0eb78a1b2a8f8a76cebd1cbd1f1dd189b42432a3d6a8d7924ba4b2422"
+    },
+    "runtime-v8/workspace/artifacts/sqlite-atomic-stream/atomic-output.txt": {
+      "bytes": 36,
+      "sha256": "1afc15f96d863ef3c120cdbc5b2aaafd70c12bccf4e9fb180275836777636862"
+    },
+    "runtime-v8/workspace/artifacts/sqlite-atomic-stream/control.sqlite": {
+      "bytes": 28672,
+      "sha256": "4d62c64499071c7b80af3834be05a972e860e35bf44eb91c371d03ff1a2cdf64"
+    },
+    "runtime-v8/workspace/artifacts/sqlite-atomic-stream/result.json": {
+      "bytes": 1084,
+      "sha256": "86b90591f9c54c4fe4aec2dc3d27b783ba6cf688dc490511487e19997ef8150d"
+    },
+    "runtime-v8/workspace/artifacts/sqlite-atomic-stream/zero-filled-stream.bin.gz": {
+      "bytes": 1044673,
+      "sha256": "09bd4d3dc294650a2b8f95bcdfaab697865a5d47584de0508c9a636d41fc1753"
+    },
+    "runtime-v8/workspace/artifacts/stdin-cancel/result.json": {
+      "bytes": 134,
+      "sha256": "0fe75ed0eb78a1b2a8f8a76cebd1cbd1f1dd189b42432a3d6a8d7924ba4b2422"
+    },
+    "runtime-v8/workspace/stages/001-complete-dependency-import-fca6995f/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v8/workspace/stages/001-complete-dependency-import-fca6995f/run_receipt.json": {
+      "bytes": 3935,
+      "sha256": "c707900c24370ae5837a224e0a852333c5e081c899d362d0d99bdfb3d5388893"
+    },
+    "runtime-v8/workspace/stages/001-complete-dependency-import-fca6995f/run_start.json": {
+      "bytes": 2095,
+      "sha256": "ed3d7cecab89a4061a3294e3d1058febd805ca13a680f429ae31934b84e6db04"
+    },
+    "runtime-v8/workspace/stages/001-complete-dependency-import-fca6995f/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v8/workspace/stages/001-complete-dependency-import-fca6995f/worker_context.json": {
+      "bytes": 814957,
+      "sha256": "24522f88981ef6141a328ffe43772db444ff578a71871254726572e9da2430c8"
+    },
+    "runtime-v8/workspace/stages/002-retained-worker-failure-af70b0e2/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v8/workspace/stages/002-retained-worker-failure-af70b0e2/run_receipt.json": {
+      "bytes": 3909,
+      "sha256": "b949f94b40286864ae727ab498b11c3d60b0e854ffd9371f2d2f5bc8a4fbf8ce"
+    },
+    "runtime-v8/workspace/stages/002-retained-worker-failure-af70b0e2/run_start.json": {
+      "bytes": 2083,
+      "sha256": "6a747270096ed3f6dae7636e3c95a40a6b3e57870c28c27210309781c3c00128"
+    },
+    "runtime-v8/workspace/stages/002-retained-worker-failure-af70b0e2/stdout.log": {
+      "bytes": 1055,
+      "sha256": "756a5e1c78be5fc9f5f398dbc033abb0f9e14e42b4c24feb30a1ce6a796def0a"
+    },
+    "runtime-v8/workspace/stages/002-retained-worker-failure-af70b0e2/worker_context.json": {
+      "bytes": 820898,
+      "sha256": "33297a8d71703e32fc540b28887332a3ed27d961f07d2b72ba44b8568a6ece23"
+    },
+    "runtime-v8/workspace/stages/003-stdin-cancel-a038faf8/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v8/workspace/stages/003-stdin-cancel-a038faf8/run_receipt.json": {
+      "bytes": 4082,
+      "sha256": "12e2eecb7174e3b9cccbf7199cbf9919fed0be31d1f1afadf27324a5cef4bdfb"
+    },
+    "runtime-v8/workspace/stages/003-stdin-cancel-a038faf8/run_start.json": {
+      "bytes": 2044,
+      "sha256": "1bd63e765bedfb8ba2090002b4075363fed08b2a0538b421b7957196db8ef66e"
+    },
+    "runtime-v8/workspace/stages/003-stdin-cancel-a038faf8/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v8/workspace/stages/003-stdin-cancel-a038faf8/worker_context.json": {
+      "bytes": 825885,
+      "sha256": "5618dc9a8180963c9c074b697c9b3223ae009e069e28e37fe4b420693705276b"
+    },
+    "runtime-v8/workspace/stages/004-signal-cancel-0371584a/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v8/workspace/stages/004-signal-cancel-0371584a/run_receipt.json": {
+      "bytes": 4009,
+      "sha256": "77bfcd344a2d32732d8d4924546ef321c0b45da927b79ed8bd19e0e052496872"
+    },
+    "runtime-v8/workspace/stages/004-signal-cancel-0371584a/run_start.json": {
+      "bytes": 2048,
+      "sha256": "1ae7c3fa5242dc6b8ff274dc70f080ee34303d5de60bb8fcd3e8e0806606d4ed"
+    },
+    "runtime-v8/workspace/stages/004-signal-cancel-0371584a/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v8/workspace/stages/004-signal-cancel-0371584a/worker_context.json": {
+      "bytes": 831161,
+      "sha256": "890f2d4fa9f7aebd798f148cc72610977a801298e5f8e8406b4a3973a4ece5bf"
+    },
+    "runtime-v8/workspace/stages/005-sqlite-atomic-stream-efcbf97c/policy.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v8/workspace/stages/005-sqlite-atomic-stream-efcbf97c/run_receipt.json": {
+      "bytes": 4438,
+      "sha256": "91e319f982c3a541680e8aef1feba20d2fc5f5a0ada5e351e7c4d08eb773acac"
+    },
+    "runtime-v8/workspace/stages/005-sqlite-atomic-stream-efcbf97c/run_start.json": {
+      "bytes": 2084,
+      "sha256": "a1f57369b6fc20a9df007b721637c5bded9d05d23f3153911e5e494d21fe3570"
+    },
+    "runtime-v8/workspace/stages/005-sqlite-atomic-stream-efcbf97c/stdout.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "runtime-v8/workspace/stages/005-sqlite-atomic-stream-efcbf97c/worker_context.json": {
+      "bytes": 836442,
+      "sha256": "6ec62429a1e76d5ff0c6703ac7ed3d063431568ccd6ffb405c50b5153adae4b8"
+    }
+  }
+}

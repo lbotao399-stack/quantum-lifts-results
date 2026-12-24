@@ -16,6 +16,15 @@ same 59169 ordered coordinates. It checks the producer's source snapshots
 before and after execution against the actual source files, and verifies
 that the completed output stays unchanged throughout review.
 
+`first_image_provenance.py` additionally pins the accepted original
+10501-orbit checkpoint, acceleration control, source-switch receipt, and
+continuation code version. It checks the complete ordered segment history,
+each immutable input checkpoint, all source/control hashes, and unchanged
+prefix contractions. Every saved boundary is independently summed in exact
+rationals and checked against its position in the complete native orbit
+order. The original writer log and all code versions remain available.
+`SOURCE_CONTINUATION_REVIEW.md` states the static acceptance and its scope.
+
 ## Independent structural inventory
 
 `first_image_inventory.py` imports no producer module and evaluates no
