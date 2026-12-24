@@ -1,0 +1,7 @@
+# How early can the input have dots after total derivatives are removed?
+
+Use the [level-72 product](../su3_edge_20261224/README.md) and the [published block theorem](https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams/blob/80e37571ef9e3e5f15d2292c3cfa5f3610c4165a/subject/physics/bps/tower/second.md) at the first excitation. Keep every first correction, both total spacetime derivatives and all relative jets. No new simple-block scan.
+
+* Replace one first-flavour slot by a plus dot. Test for a nonzero second image at $(19,8,8;1,0)_{23}$, level 73. Replace one more first flavour by a minus dot and test the right-spin singlet at $(18,8,8;1,1)_{23}$, level 74. In both cases require a test modulo the two total derivatives on the full second page.
+* Test $Q_0Q_2$ separately on these specified representatives. A nonzero page image does not imply this property. Check the three-form map obtained by differentiating the isolated cubic in the first scalar and wedging with two first ghost derivatives, including all finite-colour relations.
+* Test the full six forward shears and three odd translations on the 91 flavour components. Predict $91(1+x)^6(1+x^2)^3$ for the ranks on this span after removing total derivatives, with the power of $x$ the increase above level 72. In particular test for nine independent images in the balanced weight $(12,11,11;1,1)_{23}$. Compare by a separate character calculation. Distinguish descendants from generators and rank on a constructed span from the full rank.
