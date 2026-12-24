@@ -90,7 +90,7 @@ For each line take every row in (1) permitted at $d=3$ through the indicated gra
 | 13 | 10 | none | 27 | $-63922176$ | 36 |
 | 15 | 11 | $(j,w,t)=(11,4,1)$ | 27 | $642292205486080$ | 63 |
 
-At $c=8$ the determinant is $d^2(d-2)(d+1)(d+2)^2(d+9)/45$. This gives a second independent choice of sixth-order rows with [the same full earlier exclusion](SIXTH.md#all-earlier-images). At $c=13$ the determinant at $d=4$ is $-303613083648$. Starting at $d=5$ for this case, and $d=3$ for the others, all forward differences up to the degree bound are nonnegative and the initial values are positive. This proves nonsingularity by the binomial expansion. The [integer and rational checks](seventh.py) compute all the necessary values. For $c=13,15$ this yields upper bounds **ten and eleven**. The [earlier-image calculation for $c=15$](ELEVENTH.md) attains the second bound.
+At $c=8$ the determinant is $d^2(d-2)(d+1)(d+2)^2(d+9)/45$. This gives a second independent choice of sixth-order rows with [the same full earlier exclusion](SIXTH.md#all-earlier-images). At $c=13$ the determinant at $d=4$ is $-303613083648$. Starting at $d=5$ for this case, and $d=3$ for the others, all forward differences up to the degree bound are nonnegative and the initial values are positive. This proves nonsingularity by the binomial expansion. The [integer and rational checks](seventh.py) compute all the necessary values. For $c=13,15$ this yields upper bounds **ten and eleven**. The earlier-image calculations for [$c=13$](TENTH.md) and [$c=15$](ELEVENTH.md) prove both bounds sharp.
 
 ## Check with the original words
 

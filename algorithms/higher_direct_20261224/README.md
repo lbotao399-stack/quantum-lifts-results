@@ -18,13 +18,16 @@ Write $S=\operatorname{Tr}_N(\lambda_+\lambda_-)$ in the defining trace and $D=L
 | $SO(28)$ | 160 | 9 | $(29,18,18;5,5)_{56}$ | $(20,9,9;14,14)_{48}$ | $128[S^{14}]$ |
 | $SO(31)$ | 172 | [9](EIGHTH.md#two-ninth-order-families) | $(29,18,18;7,7)_{60}$ | $(20,9,9;16,16)_{52}$ | $128[S^{16}]$ |
 | $SO(33)$ | 178 | [9](EIGHTH.md#two-ninth-order-families) | $(29,18,18;8,8)_{62}$ | $(20,9,9;17,17)_{54}$ | $128[S^{17}]$ |
+| $SO(35)$ | 192 | [10](TENTH.md) | $(32,20,20;8,8)_{67}$ | $(22,10,10;18,18)_{58}$ | $256[S^{18}]$ |
 | $SO(39)$ | 212 | [11](ELEVENTH.md) | $(35,22,22;9,9)_{74}$ | $(24,11,11;20,20)_{64}$ | $512[S^{20}]$ |
 
 The [sixth order](SIXTH.md) uses two additional cubic variations. The new retained family is $SO(20+d)$ acting on $S^{10+d}$ for every $d\ge3$. Its first example is the undressed map $d_6[V]=2[S^{13}]/65$ at level 78 in $SO(23)$. The direct test applies after transfer and multiplication, at level 130.
 
-The [second seventh-order family](SEVENTH.md) uses the sum of two odd quadratic paths and a cubic mixed path. For $SO(24+d)$ the first incoming order of $S^{12+d}$ changes from nine at $d=1,2$ to seven for every $d\ge3$. In particular $SO(28)$ at power sixteen is already hit before page eight. The [new resolvent identity](PAIRED.md) gives an upper bound of ten for $N-p-2=13$, $2p-N\ge3$. At $N-p-2=15$, $2p-N\ge3$ the [full earlier-image calculation](ELEVENTH.md) gives first order eleven.
+The [second seventh-order family](SEVENTH.md) uses the sum of two odd quadratic paths and a cubic mixed path. For $SO(24+d)$ the first incoming order of $S^{12+d}$ changes from nine at $d=1,2$ to seven for every $d\ge3$. In particular $SO(28)$ at power sixteen is already hit before page eight. The [new resolvent identity](PAIRED.md) also supplies the two longest chains in the table.
 
 The [eighth-order exclusion](EIGHTH.md) holds for **all** pure powers $[S^p]$ in $SO(N)$ for $N\ge9$. None first receives $d_8$. At $N-p-2=11,12$ and $2p-N\ge3$ the first order is nine. Other types of target at order eight remain open.
+
+For $2p-N\ge3$ the first order is [ten](TENTH.md) at $N-p-2=13$ and [eleven](ELEVENTH.md) at $N-p-2=15$. The [symmetric prefix recursion](PREFIX.md) sums the trace words through length 25 for the tenth-order exclusion. Its two independent prefix variables retain the orthogonal reversal term.
 
 For the six rows without a linked page number the [first construction](DIRECT.md) uses $D^{r+1}V$ at levels $72,104,106,128,162,168$ respectively. Its corresponding free-plane coefficient has one more power each of $t_c,f_c$ and twice the displayed value. The [even-order follow-up](EVEN.md) records the additional tests.
 
@@ -68,7 +71,7 @@ On $r+1$ copies of the field-strength term of $D$, the extreme divided jets give
 
 ## Replay
 
-In this directory of a full checkout use Python 3.13, SymPy 1.14 and NumPy for the upstream colour routines. The eighth-order replay also uses a C++17 compiler supporting the signed-overflow sanitizer.
+In this directory of a full checkout use Python 3.13, SymPy 1.14 and NumPy for the upstream colour routines. The eighth- and tenth-order replays also use a C++17 compiler supporting the signed-overflow sanitizer.
 
 ~~~sh
 python3 -B -S planes.py
@@ -78,7 +81,9 @@ python3 -B sixth.py
 python3 -B paired.py
 python3 -B seventh.py
 python3 -B eighth.py
+python3 -B tenth.py
+python3 -B prefix_check.py
 python3 -B eleventh.py
 ~~~
 
-[planes.py](planes.py) checks the polynomial determinant identity by monomial differentiation, reconstructs the original rows by rational elimination, then replays all transferred coefficients by convolution. [direct.py](direct.py) contracts the two orthogonal completeness terms per edge, compares the native orders one and two, integrates each carried derivative in the original variables and expands the successive operations on noncommuting words. [shorter.py](shorter.py) tests the mixed placements, the native two- and three-input actions, the root eigenvalues and the exterior-variable selection. [sixth.py](sixth.py) replays the grade-four determinant tests and the [two full trace reductions](CUTS.md) in different word bases. [paired.py](paired.py) and [seventh.py](seventh.py) check the Pauli contractions, the axial expansion, the full determinants and two reductions with eight odd directions. [eighth.py](eighth.py) checks the pole equations, angular ranks, grade-six subtractions and scalar quartic in two word orders, then tests the remaining minors and both ninth-order families. [eleventh.py](eleventh.py) checks the 85 ordered dimensions, thirteen polarizations, four residual rows and the upper determinant. The proofs of the retained earlier-image bounds are the linked block calculations.
+[planes.py](planes.py) checks the polynomial determinant identity by monomial differentiation, reconstructs the original rows by rational elimination, then replays all transferred coefficients by convolution. [direct.py](direct.py) contracts the two orthogonal completeness terms per edge, compares the native orders one and two, integrates each carried derivative in the original variables and expands the successive operations on noncommuting words. [shorter.py](shorter.py) tests the mixed placements, the native two- and three-input actions, the root eigenvalues and the exterior-variable selection. [sixth.py](sixth.py) replays the grade-four determinant tests and the [two full trace reductions](CUTS.md) in different word bases. [paired.py](paired.py) and [seventh.py](seventh.py) check the Pauli contractions, the axial expansion, the full determinants and two reductions with eight odd directions. [eighth.py](eighth.py) checks the pole equations, angular ranks, grade-six subtractions and scalar quartic in two word orders, then tests the remaining minors and both ninth-order families. [tenth.py](tenth.py) tests the full $80+19=99$ earlier directions and the tenth-order determinant. [prefix_check.py](prefix_check.py) compares the recurrence with two direct word reductions. [eleventh.py](eleventh.py) checks the 85 ordered dimensions, thirteen polarizations, four residual rows and the upper determinant. The proofs of the retained earlier-image bounds are the linked block calculations.
