@@ -1,0 +1,39 @@
+name: Native F4 compatibility witness
+on:
+  push:
+    branches:
+      - research/f4-compatibility-20261213
+    paths:
+      - '.github/workflows/f4-compatibility.yml'
+      - 'algorithms/f4_compatibility_20261213/*.py'
+      - 'algorithms/f4_compatibility_20261213/*.cpp'
+      - 'algorithms/f4_compatibility_20261213/*.js'
+permissions:
+  contents: read
+jobs:
+  native-witness:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replay the original native basis and test both compatibility rows
+        shell: bash
+        run: |
+          set -euo pipefail
+          node algorithms/f4_compatibility_20261213/colour_check.js
+          python3 algorithms/f4_compatibility_20261213/run.py --work "$RUNNER_TEMP/f4-compatibility"
+          python3 algorithms/f4_compatibility_20261213/exact_review.py --work "$RUNNER_TEMP/f4-compatibility-exact"
+      - name: Preserve actual output
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: f4-compatibility
+          path: |
+            ${{ runner.temp }}/f4-compatibility/receipt.json
+            ${{ runner.temp }}/f4-compatibility/mix-*.log
+            ${{ runner.temp }}/f4-compatibility/trace-*.txt
+            ${{ runner.temp }}/f4-compatibility/normalized-*.txt
+            ${{ runner.temp }}/f4-compatibility-exact/exact-receipt.json
+            ${{ runner.temp }}/f4-compatibility-exact/trace-exact.txt
+            ${{ runner.temp }}/f4-compatibility-exact/exact/*
+          if-no-files-found: warn
