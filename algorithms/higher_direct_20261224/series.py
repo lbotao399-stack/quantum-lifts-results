@@ -178,7 +178,7 @@ class Polynomial:
         return {m: F(v, self.den) for (m, i), v in terms.items()}
 
 
-def prepare(ring, data, n):
+def prepare(ring, data, n, fourth=False):
     logs = defaultdict(Counter)
     for key, items in data.items():
         for (j, mon), v in items.items():
@@ -199,38 +199,42 @@ def prepare(ring, data, n):
         lambda: ring.zero, {k: ring.collect(a) for k, a in logs.items()}
     )
     matrix = {}
-    for i, j in product("012", repeat=2):
+    for i, j in product("0123" if fourth else "012", repeat=2):
         ij = "".join(sorted(i + j))
         matrix[i, j, False] = terms[ij] - ring.pair * terms["L" + i] * terms["M" + j]
         matrix[i, j, True] = terms["D" + ij] - ring.pair * (
             terms["DL" + i] * terms["M" + j] + terms["L" + i] * terms["DM" + j]
         )
 
-    def determinant(column):
+    def determinant(column, directions="012"):
         z = ring.zero
-        for p in permutations("012"):
-            factors = [matrix[i, j, i == column] for i, j in zip("012", p)]
+        for p in permutations(directions):
+            factors = [matrix[i, j, i == column] for i, j in zip(directions, p)]
             z += parity(p) * prod(sorted(factors, key=len))
         return z
 
     det = determinant("").singles()
     variation = sum(map(determinant, "012")).singles()
-    return terms, det, variation
+    extra = determinant("", "0123").singles() if fourth else ring.zero
+    return terms, det, variation, extra
 
 
 def evaluate(r, s, k, n, p, rows, data):
     ring = Ring(r, s, k)
-    terms, det, ds = prepare(ring, data, n)
+    fourth = any("ab" in tag for _, tag in rows)
+    terms, det, ds, extra = prepare(ring, data, n, fourth)
     marks = terms["J"].divided(max(tag.count("w") for _, tag in rows))
     mixed = (terms["G"] * 2).divided(p - 3 - min(j for j, _ in rows))
-    a = b = ring.zero
+    a = b = ab = ring.zero
     for (j, tag), weight in rows.items():
         w = tag.count("w")
-        m = p - 3 - j - w - tag.count("d")
+        m = p - 3 - j - w - tag.count("d") - tag.count("ab")
         assert m >= 0
         coeff = ring.term(h=r - j) * weight
         base = coeff * marks[w] * mixed[m]
-        if "s" in tag:
+        if "ab" in tag:
+            ab += base
+        elif "s" in tag:
             b += base
             if m:
                 a += coeff * marks[w] * mixed[m - 1] * (2 * terms["DG"])
@@ -240,7 +244,7 @@ def evaluate(r, s, k, n, p, rows, data):
             a += base * terms["D"]
         else:
             a += base
-    term = det * (a + b * terms["TD"]) + ds * b
+    term = det * (a + b * terms["TD"]) + ds * b + extra * ab
     result = term
     for i in range(1, sum(ring.target) + 2):
         term = term * terms["TL"] * F(1, i)

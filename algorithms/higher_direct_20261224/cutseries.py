@@ -146,13 +146,13 @@ class Cuts:
             f.cache_clear()
 
 
-def alternating(c, first=""):
+def alternating(c, first="", collapse=False):
     """Auxiliary words with nonzero trace, with optional fixed first letter."""
     n = sum(c)
     if c[1] != c[2]:
         return
     if not c[1]:
-        if not n % 2 and first not in ("1", "2"):
+        if n % 2 == int(collapse) and first not in ("1", "2"):
             yield "0" * n, 2
         return
     for js in combinations(range(n), 2 * c[1]):
@@ -177,12 +177,33 @@ def raised(c, i):
     return tuple(v + int(k == int(i)) for k, v in enumerate(c))
 
 
-def necklaces(c, odd):
+def pairs(w):
+    """A marked adjacent HH becomes H. Keep the auxiliary sign change."""
+    n = len(w)
+    start = next((int(i) - 1 for i in w if i != "0"), 0)
+    single = count = 0
+    for i, ch in enumerate(w):
+        if ch != "0":
+            start ^= 1
+        elif n >= 2 and w[(i + 1) % n] == "0":
+            single += (-1) ** start
+            count += 1
+    # Remove equal and overlapping choices from all ordered pairs.
+    double = single * single - count - 2 * triples(w) if n >= 4 else 0
+    return single, double
+
+
+def necklaces(c, odd, fourth=False):
     n = sum(c)
     out = defaultdict(Counter)
+    if fourth and n and odd:
+        for w, sg in alternating(c, collapse=True):
+            out["U3", 2 * n][rotate(w)] += (-1) ** n * sg * pairs(w)[0]
     if n and not odd:
         for w, sg in alternating(c):
             key = rotate(w)
+            if fourth:
+                out["33", 2 * n][key] += (-1) ** n * sg * pairs(w)[1]
             out["L", 2 * n][key] += (-1) ** (n + 1) * sg
             out["D", 2 * n][key] += (-1) ** (n + 1) * sg * triples(w)
     for i in "012":
@@ -192,6 +213,9 @@ def necklaces(c, odd):
                 out["U" + i, 2][key] += (-1) ** n * sg
                 out["DU" + i, 2][key] += (-1) ** n * sg * triples(w)
         else:
+            if fourth and n:
+                for w, sg in alternating(raised(c, i), i, collapse=True):
+                    out[i + "3", 2][rotate(w[1:])] += (-1) ** n * sg * pairs(w)[0]
             for j in "012":
                 if j < i:
                     continue
@@ -207,19 +231,25 @@ def necklaces(c, odd):
     return out
 
 
-def logs(s, review=False, display=False):
+def logs(s, review=False, display=False, fourth=False):
     z = defaultdict(Counter)
     alg = Cuts(review)
-    for h in range({0: 6, 2: 4, 4: 3}[s]):
-        # The two-cut factor in the grade-four test has no H left.
-        for p in range(1 + (0 if h == 2 and s == 4 else s)):
-            for u in range(s + 2):
-                for v in range(max(0, u - 2), min(s + 1, u + 2) + 1):
+    transverse = s if fourth else s + 1
+    for h in range({0: 6, 2: 4 + int(fourth), 4: 3}[s]):
+        # See CUTS for the cubic row and SEVENTH for the fourth direction.
+        axial = s
+        if fourth and (h, s) in ((2, 4), (4, 2)):
+            axial -= 2
+        elif not fourth and (h, s) == (2, 4):
+            axial = 0
+        for p in range(1 + axial):
+            for u in range(transverse + 1):
+                for v in range(max(0, u - 2), min(transverse, u + 2) + 1):
                     if p + u + v == 1:
                         continue
                     c = (p + h, u + h, v + h)
                     odd = (p + u + v) % 2
-                    for (key, den), ws in necklaces(c, odd).items():
+                    for (key, den), ws in necklaces(c, odd, fourth).items():
                         for w, mult in ws.items():
                             if not mult:
                                 continue
