@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-24 — Three-colour lifts starting at level 72
+
+[The source residue](../algorithms/su3_residue_20261224/SOURCE.md) and [the remaining first obstruction](../algorithms/su3_residue_20261224/FIRST.md) give a two-graviton lift at $72+20(m-1)$ for each positive excitation $m$. At 72 the [opposite sign to length](../algorithms/su3_residue_20261224/RANK.md) has ranks 34 and 1. [A product at 80](../algorithms/su3_residue_20261224/README.md#a-product-requiring-the-direct-term-at-level-80) requires the direct term. [Proof and replay hashes](../algorithms/su3_residue_20261224/receipt.txt). The score and its evidence are unchanged.
+
 ## 2026-12-24 — Excitations, independent flavour weights and total derivatives
 
 [Extending all positive excitations](../algorithms/collision_multiplets_20261224/ORIGIN.md) yields [products requiring the direct kernel](../algorithms/collision_multiplets_20261224/PRODUCT.md). [Flavour polarization](../algorithms/collision_multiplets_20261224/FLAVOUR.md) gives six independent images in a single balanced three-colour pair at 78. [Central jets](../algorithms/collision_multiplets_20261224/JETS.md) give independent maps after both total derivatives are removed and [two-sided bounds](../algorithms/collision_multiplets_20261224/GROWTH.md) on single-weight growth. [Replay](../algorithms/collision_multiplets_20261224/receipt.txt). The score and pinned evidence remain unchanged.

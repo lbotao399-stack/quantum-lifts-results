@@ -168,6 +168,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [$SU(3)$ at level 72](su3_residue_20261224/README.md) · [Source extension](su3_residue_20261224/SOURCE.md) · [First obstruction](su3_residue_20261224/FIRST.md) · [Threshold and ranks](su3_residue_20261224/RANK.md) · [Checks](su3_residue_20261224/receipt.txt) | 2026-12-24 |
 | [Excited two-graviton products](collision_multiplets_20261224/README.md) · [Flavour weights](collision_multiplets_20261224/FLAVOUR.md) · [Translation quotient](collision_multiplets_20261224/JETS.md) · [Rank growth](collision_multiplets_20261224/GROWTH.md) · [Checks](collision_multiplets_20261224/receipt.txt) | 2026-12-24 |
 | [Maximal dotted shifts in N=4](n4_current_20261221/README.md) | 2026-12-21 |
 | [Instanton current](instanton_current_20261220/README.md) | 2026-12-20 |

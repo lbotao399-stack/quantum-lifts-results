@@ -6,6 +6,12 @@ All commands below start at the repository root. Read the requirements in the li
 
 ## Verify the two-graviton tower
 
+For [the three-colour lift at level 72](../algorithms/su3_residue_20261224/README.md), run the following command with Python 3.11 or later, NumPy and python-flint. Compare the [pinned output](../algorithms/su3_residue_20261224/receipt.txt), including the exact determinants $560/9$ and $3762339840$.
+
+~~~sh
+python3 -B algorithms/su3_residue_20261224/check.py
+~~~
+
 With Python 3.11 or later, NumPy and python-flint, run the [rank-two wall tests](../algorithms/root_collision_20261224/README.md) and [excited product tests](../algorithms/collision_multiplets_20261224/README.md).
 
 ~~~sh

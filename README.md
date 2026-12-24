@@ -6,11 +6,11 @@ Which classical supersymmetric operators pair up when the coupling is turned on?
 
 ## The two-loop lift
 
-[Two-graviton products at every excitation](algorithms/collision_multiplets_20261224/README.md) include [six independent lifts in the balanced $SU(3)$ weight at level 78](algorithms/collision_multiplets_20261224/FLAVOUR.md#independent-spectator-flavours). A [dotted singlet at level 88](algorithms/collision_multiplets_20261224/JETS.md#a-small-right-spin-singlet) survives removal of both total derivatives. See [single-weight growth bounds](algorithms/collision_multiplets_20261224/GROWTH.md) and [replay instructions](guide/replay.md#verify-the-two-graviton-tower).
+At [level 72 in $SU(3)$](algorithms/su3_residue_20261224/README.md), the positive charge-conjugation sector at $(20,8,8;0,0)_{23}$ has [page dimensions $125\to91\to90$](algorithms/su3_residue_20261224/RANK.md). A [product at level 80](algorithms/su3_residue_20261224/README.md#a-product-requiring-the-direct-term-at-level-80) needs $Q_2$ for closure. The [full rank including both signs](algorithms/su3_lower_20261224/README.md) is one in the specified pair at every even level from 86.
 
 [Short and long roots](algorithms/root_collision_20261224/README.md) give two independent second images in one weight pair at level 92 for $SO(5),Sp(2)$ and 124 for $G_2$. The construction extends to [every simple algebra of rank at least two](algorithms/root_collision_20261224/TRANSFER.md). For $SO(7)$ and $Sp(3)$ the [full second ranks eventually agree](algorithms/root_collision_20261224/TWO_STRATA.md) in this family.
 
-A [three-colour example at level 74](algorithms/su3_lower_20261224/README.md) has a nonzero second differential. At level 82, [two dressings of an excited class](algorithms/su3_lower_20261224/DIRECT.md) force the direct $Q_2$ term for closure, although the detector annihilates it. At every even level from 86 the full second rank on the specified pair is one.
+The [excited family](algorithms/su3_residue_20261224/README.md#every-positive-excitation) gives six independent images in one three-colour weight at 76 and a dotted singlet at 86 after both total derivatives are removed. See [products and spectators](algorithms/collision_multiplets_20261224/README.md), [single-weight growth bounds](algorithms/collision_multiplets_20261224/GROWTH.md) and [replay instructions](guide/replay.md#verify-the-two-graviton-tower).
 
 For [every $SU(N)$ with $N\ge4$](algorithms/su_collision_family_20261224/README.md) there are nonzero second differentials at every even level from $52+160(N-2)$. The [polynomial construction](algorithms/su_collision_family_20261224/TRANSFER.md) gives a partition lower bound on their ranks. The onset bound can exceed the first actual lift.
 
