@@ -4,16 +4,18 @@
 
 In the relative ordered complex of four-dimensional $\mathcal N=4$ SYM, two properties hold together for these $SO(N)$ products. The displayed differential $d_r$ is nonzero modulo **every earlier image**. For these leading representatives, omitting the direct action $Q_r$ spoils classical closure for **every solution of the earlier equations**.
 
-Write $S=\operatorname{Tr}_N(\lambda_+\lambda_-)$ in the defining trace and $D=L_3L_2(\operatorname{Tr}_N(x_1^2)/2)$ for the twice-translated scalar quadratic. The $L_i$ insert flavour $i$. Use the leading polynomial $U=D^{r+1}V$ with the one-second-jet cycle $V$ from [the finite identities](PLANES.md). The table uses flavour counts first, then the two dotted counts and the length as subscript. In the last column extract $t_c^{r+3} f_c^{r+1}$ on one free plane, with $t_c,f_c$ the first scalar and field-strength coordinates there. The remaining $S$ uses the retained defining block.
+Write $S=\operatorname{Tr}_N(\lambda_+\lambda_-)$ in the defining trace and $D=L_3L_2(\operatorname{Tr}_N(x_1^2)/2)$ for the twice-translated scalar quadratic. The $L_i$ insert flavour $i$. Use the leading polynomial $U=D^r V$ with the one-second-jet cycle $V$ from [the finite identities](PLANES.md). The [mixed-input calculation](SHORTER.md) uses its second jet as an active input. The table gives flavour counts, dotted orders and length. For the last column extract $t_c^{r+2}f_c^r$ on a free plane, where $t_c,f_c$ are the scalar and field-strength coordinates. The remaining $S$ uses the retained block.
 
 | Group | Level | Page | Source | Target | Extracted image |
 |---|---:|---:|---|---|---|
-| $SO(13)$ | 72 | 3 | $(13,7,7;3,3)_{24}$ | $(10,4,4;6,6)_{22}$ | $4[S^6]$ |
-| $SO(19)$ | 104 | 4 | $(16,9,9;6,6)_{35}$ | $(12,5,5;10,10)_{32}$ | $8[S^{10}]$ |
-| $SO(19)$ | 106 | 5 | $(19,11,11;4,4)_{36}$ | $(14,6,6;9,9)_{32}$ | $16[S^9]$ |
-| $SO(21)$ | 128 | 7 | $(25,15,15;3,3)_{44}$ | $(18,8,8;10,10)_{38}$ | $64[S^{10}]$ |
-| $SO(27)$ | 162 | 9 | $(31,19,19;4,4)_{56}$ | $(22,10,10;13,13)_{48}$ | $256[S^{13}]$ |
-| $SO(28)$ | 168 | 9 | $(31,19,19;5,5)_{58}$ | $(22,10,10;14,14)_{50}$ | $256[S^{14}]$ |
+| $SO(13)$ | 64 | 3 | $(11,6,6;3,3)_{22}$ | $(8,3,3;6,6)_{20}$ | $2[S^6]$ |
+| $SO(19)$ | 96 | 4 | $(14,8,8;6,6)_{33}$ | $(10,4,4;10,10)_{30}$ | $4[S^{10}]$ |
+| $SO(19)$ | 98 | 5 | $(17,10,10;4,4)_{34}$ | $(12,5,5;9,9)_{30}$ | $8[S^9]$ |
+| $SO(21)$ | 120 | 7 | $(23,14,14;3,3)_{42}$ | $(16,7,7;10,10)_{36}$ | $32[S^{10}]$ |
+| $SO(27)$ | 154 | 9 | $(29,18,18;4,4)_{54}$ | $(20,9,9;13,13)_{46}$ | $128[S^{13}]$ |
+| $SO(28)$ | 160 | 9 | $(29,18,18;5,5)_{56}$ | $(20,9,9;14,14)_{48}$ | $128[S^{14}]$ |
+
+The [first construction](DIRECT.md) uses $D^{r+1}V$ at levels $72,104,106,128,162,168$ respectively. Its corresponding free-plane coefficient has one more power each of $t_c,f_c$ and twice the displayed value. The [even-order follow-up](EVEN.md) records the additional tests.
 
 ## Reconstructing the source
 
@@ -28,7 +30,7 @@ For the six rows respectively use the following coefficients in [equation (1)](P
 | $SO(25),13$ | [ninth](../orthogonal_descent_20261219/NINTH.md) | $50521,-47570,16795,-2635,155$ |
 | $SO(26),14$ | [ninth](../orthogonal_descent_20261219/NINTH.md) | $691/2,-916/3,1217/12,-15,5/6$ |
 
-The [plane argument](PLANES.md#unbounded-orders-without-a-minimality-assumption-on-1) proves the two properties together at **unbounded orders**. For every integer $a\ge3$ it realizes an order between $a$ and $2a-1$ at level at most $32a+12$. It does not assume that the first successful marked minor always gives the first incoming order.
+The [plane argument](PLANES.md#unbounded-orders-without-a-minimality-assumption-on-1) proves the two properties together at **unbounded orders**. For every integer $a\ge3$ it realizes an order between $a$ and $2a-1$ at level at most [$32a+4$](SHORTER.md#consequences). It does not assume that the first successful marked minor always gives the first incoming order.
 
 ## The registered products
 
@@ -60,6 +62,7 @@ In this directory of a full checkout use Python 3.13 and NumPy for the upstream 
 ~~~sh
 python3 -B -S planes.py
 python3 -B direct.py
+python3 -B shorter.py
 ~~~
 
-[planes.py](planes.py) checks the polynomial determinant identity by monomial differentiation, reconstructs the original rows by rational elimination, then replays all transferred coefficients by convolution. [direct.py](direct.py) contracts the two orthogonal completeness terms per edge, compares the native orders one and two, integrates each carried derivative in the original variables and expands the successive operations on noncommuting words. The proofs of the retained earlier-image bounds are the linked block calculations.
+[planes.py](planes.py) checks the polynomial determinant identity by monomial differentiation, reconstructs the original rows by rational elimination, then replays all transferred coefficients by convolution. [direct.py](direct.py) contracts the two orthogonal completeness terms per edge, compares the native orders one and two, integrates each carried derivative in the original variables and expands the successive operations on noncommuting words. [shorter.py](shorter.py) tests the mixed placements, the native two- and three-input actions, the root eigenvalues and the exterior-variable selection. The proofs of the retained earlier-image bounds are the linked block calculations.

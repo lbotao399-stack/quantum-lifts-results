@@ -4,6 +4,10 @@ Botao Li · [Results by gauge group](guide/README.md) · [All calculations](algo
 
 Which classical supersymmetric operators pair up when the coupling is turned on? These calculations keep finite-colour identities, all allowed Taylor derivatives and the freedom to correct an operator at each order.
 
+## Higher differentials
+
+[Direct terms at orders three, four and five](algorithms/higher_direct_20261224/README.md) are required for closure on explicit $SO(13)$ and $SO(19)$ products at levels 64, 96 and 98. Their induced images survive every earlier quotient. The [same construction](algorithms/higher_direct_20261224/SHORTER.md) gives unbounded orders.
+
 ## The two-loop lift
 
 At [level 72 in $SU(3)$](algorithms/su3_residue_20261224/README.md), the positive charge-conjugation sector at $(20,8,8;0,0)_{23}$ has [page dimensions $125\to91\to90$](algorithms/su3_residue_20261224/RANK.md). The [factored representative at 72](algorithms/su3_edge_20261224/README.md) needs the direct $Q_2$ term for closure. The [full rank including both signs](algorithms/su3_lower_20261224/README.md) is one in the specified pair at every even level from 86.

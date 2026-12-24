@@ -106,6 +106,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [Delayed lifts requiring the direct action](higher_direct_20261224/README.md) · [Mixed inputs](higher_direct_20261224/SHORTER.md) · [Unbounded orders](higher_direct_20261224/PLANES.md) | 2026-12-24 |
 | [SO(8) through 24 and triality](so8_window_20261222/README.md) | 2026-12-22 |
 | [SO(9) through 33 and degree 16 through 36](so9_window_20261221/README.md) | 2026-12-21 |
 | [Orthogonal current](orthogonal_current_20261220/README.md) | 2026-12-20 |
