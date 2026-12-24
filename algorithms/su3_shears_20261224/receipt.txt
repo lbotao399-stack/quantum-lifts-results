@@ -1,0 +1,81 @@
+Dotted two-loop lifts and the derivative quotient, 2026-12-24
+Registration 03b66a8012845ead610a55f0e661b514d15a1795
+Input product and replay 1ab8a329ae461642ddcb1799e7720b1ed56c70db
+The local replay tests the displayed finite identities and counts. No new block scan.
+Only Python and python-flint are required for this replay.
+Proof and checks d7a2b9950ce444f7ed76e521820bd9c00867930b
+Block theorem lbotao399-stack/holomorphic-topological-feynman-diagrams 80e37571ef9e3e5f15d2292c3cfa5f3610c4165a, subject/physics/bps/tower/second.md
+Prior block check algorithms/su3_lower_20261224/receipt.txt. No external code run here.
+Python 3.13.2, python-flint 0.9.0, NumPy 2.3.2
+SHA-256 relative to repository root at proof revision:
+2170d0be8dfb2361ee8bb5e2049039e48ce778f6428e52b70ad98e08ecc56894  algorithms/centralizer_20261222/CHAIN.md
+8ac9cf92b2f3c2d5ddd77f2383e7c0118dc9269c1fc515d6f7741dfe4c783363  algorithms/centralizer_20261222/RANK.md
+d3d2fc40e659a9b38805033d7a4520490bbd69637930e36eb1d2804c8846048b  algorithms/collision_multiplets_20261224/FLAVOUR.md
+c09a5e8d17aa16a891f3d90498701b324a92114e7a01d4d471c946db2d861f0b  algorithms/collision_multiplets_20261224/JETS.md
+5c69403354c05293d9ad0309d13cafa9f70a5a4240df38df31b524f1f60e79c8  algorithms/collision_multiplets_20261224/ORIGIN.md
+8ebd3d2562edac23add5fd7ba2886b4a27b1eb248501d3cd0dc843c73ac7a14d  algorithms/collision_multiplets_20261224/PRODUCT.md
+aaf85e65ba7c7cc7d3a1e174e193255d98d0feb75aaf80376368a9d73abd3fb2  algorithms/collision_multiplets_20261224/TRANSFER.md
+3e0327d09b250acb9d1d8c1cd1fb6ca03231ff2118b0d7c37345bcc435e234ba  algorithms/collision_multiplets_20261224/receipt.txt
+b3e916abe05d95dc89a3b12c72a1b0ee1d2e6ab08fb420d1af4f1ab34a5cbe91  algorithms/n4_d2_20261219/WARD.md
+878ef001c8a3799b2f89bc64502d9b97dc44c72e6e83071e44bd955546308244  algorithms/root_collision_20261224/RANK_TWO.md
+a992174f920361aed695b6c90859c21f9226e1cb008ef9590324aa4c522f52cb  algorithms/root_collision_20261224/README.md
+138e57865937600d3e779b3b64d402cb0f860e2f0608e872f6818bc681af27ff  algorithms/root_collision_20261224/TRANSFER.md
+ee0297d7c46cfa5703adf63f12a6ef150b016955558fe94dda391bf070ea970c  algorithms/root_collision_20261224/receipt.txt
+dee8398ec11ad1dbf0f04b3e8607ed171a29416235f5f0eaa11e7f4e9008a70b  algorithms/su3_collision_20261224/REVIEW.md
+a3d02909bedf3817fb836d3823abc45d22105c634e87ab43e46385291efc207d  algorithms/su3_collision_20261224/bridge.py
+b41a1169ce33544a72ae8cf9429ec3886fcdf2aa5922accccccf82b4a08e3f9f  algorithms/su3_collision_20261224/inputs.sha256
+3ff2216edfa522a420cda958ddbc6dcbc5a23cf662d80fea572ee3366876c935  algorithms/su3_edge_20261224/CUBIC.md
+a5671b511e3474d5dc4e7f40eda91b47096626f9759b4ec1838c2be129b614d6  algorithms/su3_edge_20261224/EARLIER.md
+41c12be4859ba555a6340b8dfa877b2e443f1aa0a8800d4150d1957213559451  algorithms/su3_edge_20261224/EXTENSION.md
+13b28709c949a7bc5b645bb391bb045c8f73a4d339a98ef1f1bb7aca5ddf7d9a  algorithms/su3_edge_20261224/README.md
+cfe18a26c70b1746203452a6b169347ff7fd46ec685d3da25cab133ae508e1e0  algorithms/su3_edge_20261224/TEST.md
+7fbb460a24154efe016876ab5c142ef258e2baa8f155e69b6265eedfbd5cecbb  algorithms/su3_edge_20261224/receipt.txt
+52e9befcf83b6d444b6f0ea0874809c0174bce32173d23060a73f30ece2c7b02  algorithms/su3_lower_20261224/DIRECT.md
+c89d17905f0e5c4b4670b9abfb4f1d72097ed6d6ed63237bc00b0b953540425c  algorithms/su3_lower_20261224/direct.py
+d11fd469b092221698cac6035b2c369a989c3de716d70dce2bf60cd6f2079304  algorithms/su3_lower_20261224/receipt.txt
+77c45e203ece34a02d66e31e2af879457380c26f0f8a3201dd1972397cd4f758  algorithms/su3_residue_20261224/DIAGONAL.md
+7c0c0eab50391f595c3a8f1f5570390f51ff637ed9e3839fdbe26bf976ae6133  algorithms/su3_residue_20261224/FIRST.md
+29edb433a323517092e0a32afd94f159508435800d8f49815738697b612f524c  algorithms/su3_residue_20261224/RANK.md
+e03d5d86ffbfb124f53e70ea4e21fd703673044bf42b057ad9d247231da8e268  algorithms/su3_residue_20261224/README.md
+7be31f31f0e480a42d9178eb3477f26958c11915e47e0a0ff1cbb6cddb294a71  algorithms/su3_residue_20261224/SOURCE.md
+e28641f4f6cadd232d873e2908b6e17bdb3e6c01f123162dae1a3acff8d7b4a1  algorithms/su3_residue_20261224/TEST.md
+d10ee4328fae9478456f85a6e5e94eaa5bf6c92c5d988aa5f6f7112fffaad253  algorithms/su3_residue_20261224/receipt.txt
+6fa0496ed78d6858e400d92118c36fcede1cb79cc7046e0a1e39abfc8bbbe11c  algorithms/su3_shears_20261224/COUNTS.md
+147eb46b15b7c7aa342fe7ffe04d5caabc94b569401ac294cfa02e1e7f4980f4  algorithms/su3_shears_20261224/DIRECT.md
+16136e5d5b7e0de793e9a29bc8de77833f8b1725a169903bc863cbaabf937b00  algorithms/su3_shears_20261224/QUOTIENT.md
+aa1bd08db231032614b36edee97ccf37a69b4d990786a0d8c0650431f42335d8  algorithms/su3_shears_20261224/README.md
+37a7b202d6e23d3cf50360f770d25a9024b7ee0e734d4411dc4f9363a44931da  algorithms/su3_shears_20261224/TEST.md
+c721ff85d6ba41213257267290dbf81ea4120814454b2ae283446e645a441923  algorithms/su3_shears_20261224/characters.py
+8a5006078c7bb1febbc36a620567960929e86fc40268d8fea34a0c9a6cb380ad  algorithms/su3_shears_20261224/check.py
+1ed774185adc36cddd7a2359c6f6cd17ffb5b3084148da24e6a3693019157a7a  algorithms/su3_shears_20261224/slots.py
+a604880a8de0fabee02c14c7a78cec5175935e7f433b65aad526d144b949d93f  algorithms/su3_shears_20261224/wedge.py
+69466c01048807ed6ba7293d23b56bc127a66f4536ee3b5fd55c3e9091754be2  algorithms/su3_window_20261221/PHYSICAL.md
+e0f09e64bf02d2a335ec32d9df5d24730c5f43d27bdc1dbf52d3406412c45ca9  algorithms/su3_window_20261221/RANKS.md
+b15abc734115e04038782a130fea86779297d2c0cfe0ad4cace1d5309fc40d46  algorithms/su_quantum_20261221/SATURATION.md
+44285eb6fdd25882a5c03ad2826012ab593392beb41431d3f1784286c7a7202a  algorithms/su_windows_20261220/PROOF.md
+
+python3 -B algorithms/su3_shears_20261224/check.py
+exit 0
+stdout sha256 f9203f5c911e22a341baeec50bb408b741a7e2a6cce29974bfcce4889e23579b
+Three-colour projected pairings before the derivative quotient, j=72,73,74: (17836277760, -178362777600, 1605264998400)
+Divided-jet commutators and adjoints through degree six: 3625
+Old/new exchange signs for two old slots and one to three new: 925
+cubic direct, two iterated path weights: -4 -4 -8
+polarization checks on all output colours, nonzero: 4592 2361
+Bracket wedge, augmented by the symmetric part, inner directions: 56 56 8
+Differentiated wedge, rows, unknowns, rank: 448 288 288
+Differentiated mixed symmetry rank, absolute determinant: 288 2^120
+Residual counts, shift, separated, base, ranks by level: 8 10 False 91 [91, 546, 1638, 3458, 5733, 7644, 8372, 7644, 5733, 3458, 1638, 546, 91]
+Balanced (12,11,11), dots (1,1): 9 including singlets 6
+Residual counts, shift, separated, base, ranks by level: 8 12 True 546 [546, 3276, 9828, 20748, 34398, 45864, 50232, 45864, 34398, 20748, 9828, 3276, 546]
+Residual counts, shift, separated, base, ranks by level: 10 14 False 153 [153, 918, 2754, 5814, 9639, 12852, 14076, 12852, 9639, 5814, 2754, 918, 153]
+Level, weight, length, dots (1,1) rank, singlets: 74 (12, 11, 11) 23 9 6
+Level, weight, length, dots (1,1) rank, singlets: 78 (12, 12, 12) 25 54 36
+Level, weight, length, dots (1,1) rank, singlets: 80 (13, 12, 12) 25 162 108
+Level, weight, length, dots (1,1) rank, singlets: 84 (13, 13, 13) 26 162 108
+Level, weight, length, dots (1,1) rank, singlets: 94 (15, 15, 14) 33 18 12
+Level, weight, length, dots (1,1) rank, singlets: 126 (20, 20, 20) 49 18 12
+Coxeter number, levels 3 72 to 84 [91, 546, 1743, 4088, 8169, 14910, 25445, 40992, 61851, 86402, 111951, 135576, 155305]
+Coxeter number, levels 4 92 to 104 [552, 3312, 9936, 20976, 38088, 66240, 110400, 172224, 247332, 322584, 384840, 429720, 459444]
+Coxeter number, levels 6 124 to 136 [1560, 9360, 28080, 59280, 107640, 187200, 312000, 486720, 698292, 907512, 1075176, 1188216, 1253508]
+Dotted products and character checks passed.

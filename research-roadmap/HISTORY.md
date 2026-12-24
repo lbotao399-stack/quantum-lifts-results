@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-24 — Dotted input lifts from the first excitation
+
+The [three-colour examples at 73 and 74](../algorithms/su3_shears_20261224/README.md) survive both total derivatives. The [colour three-form](../algorithms/su3_shears_20261224/DIRECT.md) forces the direct term on the six displayed singlet representatives in the balanced weight at 74. The [translation argument](../algorithms/su3_shears_20261224/QUOTIENT.md) and [counts](../algorithms/su3_shears_20261224/COUNTS.md) give 46592 components from the first 91, and eighteen independent images in one weight at 94 for each of the two isomorphic rank-two algebras. [Pins and replay](../algorithms/su3_shears_20261224/receipt.txt). No score change.
+
 ## 2026-12-24 — Direct action on a product at level 72
 
 The [length-eight dressing](../algorithms/su3_edge_20261224/README.md) uses the [two lower scalar degrees](../algorithms/su3_edge_20261224/EXTENSION.md) to realize the same rank-one image. The [isolated cubic](../algorithms/su3_edge_20261224/CUBIC.md) proves $Q_0Q_2U=-Q_1^2U\ne0$ on the specified products at every positive excitation, including the first at level 72. The first image at [level 70](../algorithms/su3_edge_20261224/EARLIER.md) remains open. [Proof and replay hashes](../algorithms/su3_edge_20261224/receipt.txt). No score change.

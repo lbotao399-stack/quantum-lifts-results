@@ -18,6 +18,12 @@ For the [short product at the same level](../algorithms/su3_edge_20261224/README
 python3 -B algorithms/su3_edge_20261224/check.py
 ~~~
 
+For the [dotted products at 73 and 74](../algorithms/su3_shears_20261224/README.md), run the following with Python 3.11 or later and python-flint. The [pinned output](../algorithms/su3_shears_20261224/receipt.txt) includes the two colour-rank tests, three coefficient pairings and the counts in the quotient by both total derivatives.
+
+~~~sh
+python3 -B algorithms/su3_shears_20261224/check.py
+~~~
+
 With Python 3.11 or later, NumPy and python-flint, run the [rank-two wall tests](../algorithms/root_collision_20261224/README.md) and [excited product tests](../algorithms/collision_multiplets_20261224/README.md).
 
 ~~~sh

@@ -10,6 +10,7 @@ For [two-graviton examples by weight](../algorithms/collision_multiplets_2026122
 
 | Group | Start here | What to check |
 |---|---|---|
+| $SU(3)$ | [Dotted lifts at 73 and 74](../algorithms/su3_shears_20261224/README.md) · [Six singlets at 74](../algorithms/su3_shears_20261224/README.md#a-balanced-example-with-six-singlets) | [Both total derivatives](../algorithms/su3_shears_20261224/QUOTIENT.md) · [Direct term](../algorithms/su3_shears_20261224/DIRECT.md) |
 | $SU(3)$ | [Level 72](../algorithms/su3_residue_20261224/README.md) · [Exact first and second ranks in one sign](../algorithms/su3_residue_20261224/RANK.md) | [Direct term required on a product at 72](../algorithms/su3_edge_20261224/README.md) · [Both signs from 86](../algorithms/su3_lower_20261224/README.md) |
 | $SU(N)$, $N\ge4$ | [Positive second differential and rank growth](../algorithms/su_collision_family_20261224/README.md) | [Polynomial transfer](../algorithms/su_collision_family_20261224/TRANSFER.md) · [Checks](../algorithms/su_collision_family_20261224/REVIEW.md) |
 | $SU(3)$ | [Rank-one second differential from level 100](../algorithms/su3_collision_20261224/README.md) | [Polynomial extension](../algorithms/su3_collision_20261224/POLYNOMIAL.md) · [All lower images](../algorithms/su3_collision_20261224/WALLS.md) · [Paired equations](../algorithms/su3_collision_20261224/REVIEW.md) |
@@ -28,6 +29,8 @@ For [two-graviton examples by weight](../algorithms/collision_multiplets_2026122
 | Other $SU(N)$ | [Earlier levels](reference.md#theories) | [Full census required for $SU(5)$](../research-roadmap/SCOPE.md#core-full-jet-census) |
 
 ## Orthogonal and symplectic
+
+The [balanced dotted example at 94](../algorithms/su3_shears_20261224/README.md#other-single-weights) gives eighteen second images in one weight of each of $SO(5)$ and $Sp(2)$, twelve of them right-spin singlets.
 
 [Two independent lifts at level 92](../algorithms/root_collision_20261224/RANK_TWO.md) and [the full-rank comparison at the two weak ends](../algorithms/root_collision_20261224/TWO_STRATA.md) use the same family of weights.
 
