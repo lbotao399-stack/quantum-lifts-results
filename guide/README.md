@@ -8,6 +8,7 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 
 | Group | Start here | What to check |
 |---|---|---|
+| $SU(3)$ | [Lift at 74 and full rank from 86](../algorithms/su3_lower_20261224/README.md) | [Direct term required at 82](../algorithms/su3_lower_20261224/DIRECT.md) · [Proof at the origin](../algorithms/su3_lower_20261224/ORIGIN.md) |
 | $SU(N)$, $N\ge4$ | [Positive second differential and rank growth](../algorithms/su_collision_family_20261224/README.md) | [Polynomial transfer](../algorithms/su_collision_family_20261224/TRANSFER.md) · [Checks](../algorithms/su_collision_family_20261224/REVIEW.md) |
 | $SU(3)$ | [Rank-one second differential from level 100](../algorithms/su3_collision_20261224/README.md) | [Polynomial extension](../algorithms/su3_collision_20261224/POLYNOMIAL.md) · [All lower images](../algorithms/su3_collision_20261224/WALLS.md) · [Paired equations](../algorithms/su3_collision_20261224/REVIEW.md) |
 | $SU(3)$ | [Every charge through 36](../algorithms/su3_window_20261221/level36/README.md) | [One first differential](../algorithms/su3_d1_20261221/README.md), [all subsequent channels](../algorithms/su3_window_20261221/level36/PARTNERS.md) |

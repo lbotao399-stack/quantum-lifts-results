@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-24 — Lower three-colour lifts and a necessary direct term
+
+[Reducing the scalar fibre](../algorithms/su3_lower_20261224/ORIGIN.md) and [testing the smaller diagonal spaces](../algorithms/su3_lower_20261224/WALLS.md) lower the [sufficient levels](../algorithms/su3_lower_20261224/README.md) to 74 for a positive image and 86 for exact full rank. On [the product at 82](../algorithms/su3_lower_20261224/DIRECT.md) the separate terms fail classical closure and their sum defines the nonzero class. The [replay](../algorithms/su3_lower_20261224/receipt.txt) includes the two independent path calculations. The original score and evidence remain fixed.
+
 ## 2026-12-24 — Polynomial second images at all higher unitary ranks
 
 The [generic repeated root](../algorithms/su_collision_family_20261224/README.md) contributes multiplicity one. A [polynomial transfer](../algorithms/su_collision_family_20261224/TRANSFER.md) gives nonzero images and a partition lower bound at every $N\ge4$. The [degree and resultant tests](../algorithms/su_collision_family_20261224/receipt.txt) cover ranks four through twelve. This extends the result beyond the scored example, with no further points.

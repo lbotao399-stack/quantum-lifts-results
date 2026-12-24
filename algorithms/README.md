@@ -63,6 +63,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
+| [Three-colour second lift at 74](su3_lower_20261224/README.md) · [Necessary direct term in the product at 82](su3_lower_20261224/DIRECT.md) · [Checks](su3_lower_20261224/receipt.txt) | 2026-12-24 |
 | [Second differentials at every unitary rank](su_collision_family_20261224/README.md) · [Finite-level construction](su_collision_family_20261224/TRANSFER.md) | 2026-12-24 |
 | [Rank-one second differential in $SU(3)$ at every even level from 100](su3_collision_20261224/README.md) · [Both equations](su3_collision_20261224/REVIEW.md) | 2026-12-24 |
 | [SU(4) at 36, vanishing of the second differential from JDD after a 270-dimensional quotient test](su_obstructions_20261223/translation/README.md) · [Both primes](su_obstructions_20261223/translation/receipt.txt) | 2026-12-23 |

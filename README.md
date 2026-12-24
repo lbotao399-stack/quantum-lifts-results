@@ -6,6 +6,8 @@ Which classical supersymmetric operators pair up when the coupling is turned on?
 
 ## The two-loop lift
 
+A [three-colour example at level 74](algorithms/su3_lower_20261224/README.md) has a nonzero second differential. At level 82, [two dressings of an excited class](algorithms/su3_lower_20261224/DIRECT.md) force the direct $Q_2$ term for closure, although the detector annihilates it. At every even level from 86 the full second rank on the specified pair is one.
+
 For [every $SU(N)$ with $N\ge4$](algorithms/su_collision_family_20261224/README.md) there are nonzero second differentials at every even level from $52+160(N-2)$. The [polynomial construction](algorithms/su_collision_family_20261224/TRANSFER.md) gives a partition lower bound on their ranks. The onset bound can exceed the first actual lift.
 
 In [$SU(3)$ at level 100](algorithms/su3_collision_20261224/README.md), 34 of 2,744 classes in the specified source lift at first order. One more lifts at second order. Two copies of a translated scalar discriminant delay the lift of the excited class. The [same rank-one map](algorithms/su3_collision_20261224/WALLS.md) occurs in one full weight pair at every even level from 100. [Coefficient test](algorithms/su3_collision_20261224/REVIEW.md) · [Replay](algorithms/su3_collision_20261224/receipt.txt)
