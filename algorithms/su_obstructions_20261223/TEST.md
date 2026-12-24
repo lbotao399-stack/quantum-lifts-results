@@ -15,3 +15,8 @@ Resolve the source lengths, especially thirteen to twelve. At JDD the signed Eul
 Also test $SU(3)$ at the two signs, prioritizing the small source multiplicity spaces GGF and HFF at 40, GGG and HGF at 42. Retain the full three-flavour determinant removal, the two dotted insertions and **all** intermediate diagrams. The compact shift subtracts the order from each of the first three rows and inserts that many twos after the third. An order-two destination is one letter shorter.
 
 Each viable candidate requires its own complete first-page test, nonempty second target, full correction freedom and an exact rank. To claim a positive result exhibit both terms on the same representative and an independent witness annihilating the whole lower image. A signed excess, a translated zero, a nonzero raw contact or an isolated nonclosed term cannot supply that witness. The earlier points cannot be counted again.
+
+
+## Four-colour singlet result
+
+The [FFF calculation](projected/README.md) gives one quantum fortuitous generator at thirteen letters in the formal relative theory. All 220 homogeneous classes in the EEEB projection are products. The [two ordered terms](projected/WARD.md) have nonzero, opposite classical differentials on the chosen representative. Their sum maps to zero in the 92-dimensional second target.
