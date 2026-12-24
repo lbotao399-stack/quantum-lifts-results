@@ -1,6 +1,6 @@
 # What the two-loop calculations measure in radial quantization
 
-[The two signs](PAIR.md) · [Leigh–Strassler index bounds](INDEX.md) · [A surviving composite with a lifting factor](BIRTH.md) · [The product at 32](ONE_STEP.md#the-double-zero) · [Product ranks near the cusp](CUSP.md) · [Scope of the definition](RANK.md)
+[The two signs](PAIR.md) · [Closure without pairing](CLOSURE.md) · [Leigh–Strassler index bounds](INDEX.md) · [A surviving composite with a lifting factor](BIRTH.md) · [The product at 32](ONE_STEP.md#the-double-zero) · [Product ranks near the cusp](CUSP.md) · [Scope of the definition](RANK.md)
 
 ## A second differential and the sixth power of the coupling
 

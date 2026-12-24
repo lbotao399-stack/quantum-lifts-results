@@ -1,6 +1,6 @@
 # Quantum fortuity at fixed charge
 
-[Repository](../../README.md) · [Original proposal](../quantum_ring_strict_audit_20261204/QUANTUM_FORTUITY_PROPOSAL.md) · [Rank theorem](RANK.md) · [Quantum versus classical](CHANGE.md) · [Two-loop example](BIRTH.md) · [Six colours](SIX.md) · [Eight colours](EIGHT.md) · [Third differential](THIRD.md) · [Level-18 count](CENSUS.md) · [Physical index](INDEX.md) · [Beyond maximal supersymmetry](LEIGH.md)
+[Repository](../../README.md) · [Original proposal](../quantum_ring_strict_audit_20261204/QUANTUM_FORTUITY_PROPOSAL.md) · [Rank theorem](RANK.md) · [Quantum versus classical](CHANGE.md) · [Survival with a direct two-loop term](CLOSURE.md) · [Two-loop failure of extension](BIRTH.md) · [Six colours](SIX.md) · [Eight colours](EIGHT.md) · [Third differential](THIRD.md) · [Level-18 count](CENSUS.md) · [Physical index](INDEX.md) · [Beyond maximal supersymmetry](LEIGH.md)
 
 ## Which states owe their existence to finite rank?
 
@@ -15,6 +15,12 @@ $$
 If a least $k$ exists, it is the least pole order of a higher-rank ancestor of this representative. A combination of products can vanish at the free end while still spanning the state at nonzero coupling. Dividing by $\hbar$ recovers the direction without changing any charge. Dividing by a scalar field generally changes the allowed local operators.
 
 The [universal trace test](TRACE.md) works without an adjacent rank map. Lift a representative to trace words before imposing finite-colour identities and apply the quantum differential. The obstruction is its cohomology class **inside the identities**, with all changes of lift allowed. In the three Yang–Mills families both tests give the same image. In a general theory the family and comparison are additional physical input. [Changing the family](GAUGING.md#how-the-family-changes-the-answer) can change the answer.
+
+## Why can a protected state need a direct two-loop term?
+
+The [$SU(2)$ threshold at level 24](CLOSURE.md) satisfies $Q_0Q_2U=-Q_1^2U\ne0$ for **every** classical representative $U$. The direct action cancels a failure of closure. The sum of this term and the contribution of the first correction is a boundary for a suitable chain. Consequently the state survives, and no protected trace product gives its odd-length undotted part.
+
+One, two and four gravitons force the third, fourth and fifth direct terms respectively. The [uniform upper bound](HARMONIC.md) lets one choose a leading representative killed by every direct action from order six onwards. For the [three-colour level-30 operator](BRANE.md) an explicit double-ghost coefficient at second order is $-1440$ in the native convention.
 
 ## Can a classical product become a quantum generator?
 
@@ -47,6 +53,7 @@ Here $j=2(E+J_L)$ uses radial energy $E$ and left spin weight $J_L$. The second 
 
 | Example | Exact result | Interpretation |
 |---|---|---|
+| [$SU(2)$, $j=24$](CLOSURE.md) | The threshold stays outside every stable product and $d_2$ vanishes on it. | Direct $Q_2$ is forced on the whole classical class. |
 | [Leigh–Strassler $SU(4)$, $j=18$](MATCHING.md) | Eleven primitive directions first fail to extend at second order. | Nine composites survive the loss of a constituent. |
 | [Leigh–Strassler $SU(6)$, $j=22$](SIX.md) | Twelve primitive directions first fail to extend at second order. | The exchange-even and exchange-odd tests give the same two linear combinations. |
 | [Leigh–Strassler $SU(8)$, $j=26$](EIGHT.md) | Three primitive directions first fail to extend at second order. | A third-order equation fixes the relative coefficient on each line. |
@@ -73,7 +80,7 @@ python3 -B verify.py
 python3 -B cusp_replay.py
 ~~~
 
-[verify.py](verify.py) checks [106 pinned files](inputs.sha256) and runs [31 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. The separate [level-26 calculation](EIGHT.md#reproduction) uses `python3 -B level26/verify.py` for the [three projections](level26/receipt.txt). Run `python3 -B locus.py` for the [scalar checks](locus.txt). [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
+[verify.py](verify.py) checks [106 pinned files](inputs.sha256) and runs [31 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. The [threshold and brane checks](closure/receipt.txt) run with `python3 -B closure/verify.py`. The separate [level-26 calculation](EIGHT.md#reproduction) uses `python3 -B level26/verify.py` for the [three projections](level26/receipt.txt). Run `python3 -B locus.py` for the [scalar checks](locus.txt). [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
 
 | Calculation | Implementation |
 |---|---|

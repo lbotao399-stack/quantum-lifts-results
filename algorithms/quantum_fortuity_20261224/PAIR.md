@@ -1,6 +1,6 @@
 # A second differential on the part outside stable products
 
-[Extension criterion](RANK.md) · [The product zero at 32](ONE_STEP.md#the-double-zero) · [Radial energy](PHYSICAL.md) · [Scalar actions](pairs.py) · [Cartan tests](cartans.py) · [Run record](receipt.txt)
+[Extension criterion](RANK.md) · [A survivor requiring the direct term](CLOSURE.md) · [The product zero at 32](ONE_STEP.md#the-double-zero) · [Radial energy](PHYSICAL.md) · [Scalar actions](pairs.py) · [Cartan tests](cartans.py) · [Run record](receipt.txt)
 
 ## Both signs at level 72
 
