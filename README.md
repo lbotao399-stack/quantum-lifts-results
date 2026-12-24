@@ -4,13 +4,21 @@ Botao Li · [Results by gauge group](guide/README.md) · [All calculations](algo
 
 Which classical supersymmetric operators pair up when the coupling is turned on? These calculations keep finite-colour identities, all allowed Taylor derivatives and the freedom to correct an operator at each order.
 
+## Quantum fortuity
+
+[Can a BPS state extend to arbitrarily large rank at the same charges?](algorithms/quantum_fortuity_20261224/README.md) In the three classical rank families studied here the [formal rank image](algorithms/quantum_fortuity_20261224/RANK.md) equals the protected product span after division by the loop parameter. At [$SO(9)$ level 32](algorithms/quantum_fortuity_20261224/ONE_STEP.md#the-double-zero) one of two missing directions returns after two divisions. The other remains fortuitous. [Radial interpretation](algorithms/quantum_fortuity_20261224/PHYSICAL.md) · [Conditional physical ranks](algorithms/quantum_fortuity_20261224/CUSP.md)
+
+At [level 18 in $SU(4)$ Leigh–Strassler theory](algorithms/quantum_fortuity_20261224/BIRTH.md), nine classical products become primitive and quantum fortuitous at second order. A factor lifts and the composite survives. The [scalar dressing rule](algorithms/quantum_fortuity_20261224/DRESSING.md) and [comparison with maximal supersymmetry](algorithms/quantum_fortuity_20261224/CHANGE.md) give the precise scope.
+
+In Leigh–Strassler theory, a [four-colour trace identity](algorithms/quantum_fortuity_20261224/DIRECTIONS.md) allows a state to survive a broken flavour symmetry. The same cubic controls a [three-colour product lost at two loops](algorithms/quantum_fortuity_20261224/RELATION.md) and its [orders along deformations](algorithms/quantum_fortuity_20261224/ARCS.md). In [orthogonal SQCD](algorithms/quantum_fortuity_20261224/SQCD.md) a residual photon accounts for the entire odd Hall–Littlewood sector of the first interacting differential.
+
 ## Higher differentials
 
 [Direct terms at orders three, four and five](algorithms/higher_direct_20261224/README.md) are required for closure on explicit $SO(13)$ and $SO(19)$ products at levels 64, 96 and 98. Their induced images survive every earlier quotient. The [same construction](algorithms/higher_direct_20261224/SHORTER.md) gives unbounded orders. A [mixed eighth differential](algorithms/higher_direct_20261224/MIXED_EIGHT.md) fills the gap between the seventh and ninth examples. It keeps four copies of each scalar in $SO(39)$ at level 126 and requires the direct eighth action on an $SO(41)$ product at level 194. The [thirteenth differential](algorithms/higher_direct_20261224/THIRTEENTH.md) first hits the twenty-second power of the gaugino bilinear in $SO(41)$ at level 132.
 
 ## The two-loop lift
 
-At [level 72 in $SU(3)$](algorithms/su3_residue_20261224/README.md), the positive charge-conjugation sector at $(20,8,8;0,0)_{23}$ has [page dimensions $125\to91\to90$](algorithms/su3_residue_20261224/RANK.md). The [factored representative at 72](algorithms/su3_edge_20261224/README.md) needs the direct $Q_2$ term for closure. The [full rank including both signs](algorithms/su3_lower_20261224/README.md) is one in the specified pair at every even level from 86.
+At [level 72 in $SU(3)$](algorithms/su3_residue_20261224/README.md), the positive charge-conjugation sector at $(20,8,8;0,0)_{23}$ has [page dimensions $125\to91\to90$](algorithms/su3_residue_20261224/RANK.md). The [factored representative at 72](algorithms/su3_edge_20261224/README.md) needs the direct $Q_2$ term for closure. The [full rank including both signs](algorithms/quantum_fortuity_20261224/PAIR.md) is one in the specified pair at every even level from 72, improving the [previous bound of 86](algorithms/su3_lower_20261224/README.md).
 
 [Short and long roots](algorithms/root_collision_20261224/README.md) give two independent second images in one weight pair at level 92 for $SO(5),Sp(2)$ and 124 for $G_2$. The construction extends to [every simple algebra of rank at least two](algorithms/root_collision_20261224/TRANSFER.md). For $SO(7)$ and $Sp(3)$ the [full second ranks eventually agree](algorithms/root_collision_20261224/TWO_STRATA.md) in this family.
 

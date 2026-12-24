@@ -1,0 +1,144 @@
+3eca77fef35cc3231c9b4448cab1556bac4ca0b25e7b7fbf88984cdfe4224317 quantum_fortuity_20261224/cusp_replay.py
+54020fe49d0be4db35fe3ea1f819ecc1ff2510154e3bd9bc4fe5e8b4a51bf4d8 quantum_fortuity_20261224/cusp.py
+0c4bfb81f40682f23cdfc4cd67e5a3d029b16d93faae0a4f35e1fba3c08f0605 so9_sp4_marked_20261221/common/generate.py
+901a0a18072a731a7afa5542f50f74884d8e77071e888518d8a6b199d6c68748 so9_sp4_marked_20261221/planes/span.py
+37e16d45cdf4ac9145084b79f119689c1c5b425910d75274a2c4e8b800533554 su_quantum_20261221/relations.py
+d947b55874ee946a8d2ac6d3d9bb32907879a306eabbd0b61a6e6a0d2b998077 su_quantum_20261221/primary.py
+signed verified inputs 9
+prime 251
+planes 7 757b3fac97b18f4501cb98fe637963f42ecc8ad20fd45388e33d95f24bb0dae7
+planes 4 35c1143eed38b79b36ae58766694a4992d780f7f47a0c6823a0b9a6f70983758
+CCCBBA-12 input 3 diagonal kernel 2 common at most 2 generated [2]
+DCCBB-12 input 15 diagonal kernel 7 common at most 7 generated [7]
+FCCB-12 input 77 diagonal kernel 12 common at most 12 generated [12]
+FCCBA-12 input 336 diagonal kernel 26 common at most 26 generated [26]
+FDCB-12 input 385 diagonal kernel 24 common at most 24 generated [24]
+GCCAA-12 input 415 diagonal kernel 18 common at most 18 generated [18]
+GCCB-12 input 294 diagonal kernel 19 common at most 19 generated [19]
+EEEA-14 input 44 diagonal kernel 18 common at most 17 generated [17, 17]
+FEE-14 input 66 diagonal kernel 31 common at most 30 generated [28, 29]
+prime 239
+planes 7 32ab923fcec02a520b3128004c2244d5ba73e6a3dfb7e24da8ee7efaf012dc81
+planes 4 392dc4d48704cfc33973dcba768009303fe06963779fe70667d481b0ca46996a
+CCCBBA-12 input 3 diagonal kernel 2 common at most 2 generated [2]
+DCCBB-12 input 15 diagonal kernel 7 common at most 7 generated [7]
+FCCB-12 input 77 diagonal kernel 12 common at most 12 generated [12]
+FCCBA-12 input 336 diagonal kernel 26 common at most 26 generated [26]
+FDCB-12 input 385 diagonal kernel 24 common at most 24 generated [24]
+GCCAA-12 input 415 diagonal kernel 18 common at most 18 generated [18]
+GCCB-12 input 294 diagonal kernel 19 common at most 19 generated [19]
+EEEA-14 input 44 diagonal kernel 18 common at most 17 generated [17, 17]
+FEE-14 input 66 diagonal kernel 31 common at most 30 generated [28, 29]
+verified 9
+unitary verified inputs 39
+SU 3
+SU 4
+SU 3 1000003 reverse basis False
+relation (4, 4, 2) free 75 diagonal 39 cumulative rank 1
+relation (4, 4, 1) free 9 diagonal 7 cumulative rank 2
+SU 3 1000033 reverse basis True
+relation (4, 4, 1) free 9 diagonal 7 cumulative rank 1
+relation (4, 4, 2) free 75 diagonal 39 cumulative rank 2
+SU 4 1000003 reverse basis False
+relation (6, 4, 2) free 420 diagonal 287 cumulative rank 12
+relation (6, 4, 1) free 61 diagonal 45 cumulative rank 15
+relation (5, 4, 3) free 821 diagonal 532 cumulative rank 17
+relation (5, 4, 2) free 222 diagonal 168 cumulative rank 18
+relation (5, 4, 1) free 29 diagonal 26 cumulative rank 19
+SU 4 1000033 reverse basis True
+relation (5, 4, 1) free 29 diagonal 26 cumulative rank 1
+relation (5, 4, 2) free 222 diagonal 168 cumulative rank 9
+relation (5, 4, 3) free 821 diagonal 532 cumulative rank 19
+relation (6, 4, 1) free 61 diagonal 45 cumulative rank 19
+relation (6, 4, 2) free 420 diagonal 287 cumulative rank 19
+prime 251 39
+table 8a8988cd9a97f36e2556f4c49b60f3625c2a71309e45d02cf3eef658edfdcd5a
+routes 40904be821caca31e3373d3139b97f7c42272c02ec50a3438279d4238ae51210
+operations 217d2c7be8cf9e7b4e4e992f63948a7b79bfdcb5073545a59c93120eee728ad6
+nodes, nonempty maps, all maps 1165 9383 9427
+end DDD 9 columns, independent relations, finite, slack 5 4 1 0
+end CBBBBAAA 9 columns, independent relations, finite, slack 13 10 3 0
+end CBBBBBA 8 columns, independent relations, finite, slack 40 21 19 0
+end CCBBBB 9 columns, independent relations, finite, slack 23 17 6 0
+end DBBBBAA 9 columns, independent relations, finite, slack 80 53 27 0
+end DCCBB 9 columns, independent relations, finite, slack 143 94 49 0
+end FCCB 9 columns, independent relations, finite, slack 221 140 81 0
+end CCCBBAA 9 columns, independent relations, finite, slack 144 91 53 0
+end CCCBBB 10 columns, independent relations, finite, slack 49 42 6 1
+end DCBBBAA 9 columns, independent relations, finite, slack 493 305 188 0
+end DCCBBA 9 columns, independent relations, finite, slack 497 303 194 0
+end EBBBBB 9 columns, independent relations, finite, slack 153 90 63 0
+end ECCBB 10 columns, independent relations, finite, slack 451 347 104 0
+end FCCBA 10 columns, independent relations, finite, slack 895 667 228 0
+end GCCB 10 columns, independent relations, finite, slack 391 268 123 0
+end EDCBAA 10 columns, independent relations, finite, slack 2804 2055 749 0
+end EDCBB 10 columns, independent relations, finite, slack 1375 982 393 0
+end EDDAAA 11 columns, independent relations, finite, slack 643 594 49 0
+end EDDBA 10 columns, independent relations, finite, slack 850 634 216 0
+end EEDB 11 columns, independent relations, finite, slack 259 242 17 0
+end FCCBB 10 columns, independent relations, finite, slack 1211 817 394 0
+end FCCBB 11 columns, independent relations, finite, slack 1015 855 160 0
+end FDCBA 10 columns, independent relations, finite, slack 2347 1654 693 0
+end FDDAA 11 columns, independent relations, finite, slack 660 597 63 0
+end FEE 11 columns, independent relations, finite, slack 20 19 1 0
+end GCCBA 11 columns, independent relations, finite, slack 1676 1339 337 0
+end GDCB 10 columns, independent relations, finite, slack 813 566 247 0
+end HCCB 11 columns, independent relations, finite, slack 656 483 173 0
+end EEEAA 11 columns, independent relations, finite, slack 187 170 17 0
+end EEEB 12 columns, independent relations, finite, slack 126 125 1 0
+end FEDAA 11 columns, independent relations, finite, slack 1139 971 168 0
+end FEEA 11 columns, independent relations, finite, slack 127 117 10 0
+end GDDB 11 columns, independent relations, finite, slack 806 631 175 0
+end GEE 12 columns, independent relations, finite, slack 40 40 0 0
+end HDCB 11 columns, independent relations, finite, slack 1447 1065 382 0
+end ICCB 12 columns, independent relations, finite, slack 955 733 222 0
+end GFE 12 columns, independent relations, finite, slack 49 48 1 0
+end HEE 12 columns, independent relations, finite, slack 50 49 1 0
+end HEE 13 columns, independent relations, finite, slack 61 61 0 0
+verified 251
+prime 239 39
+table 44f67f99a66a9f3da358dcd79bc1d549449a3fbe8df6e09e472bec84c18573c9
+routes 40904be821caca31e3373d3139b97f7c42272c02ec50a3438279d4238ae51210
+operations 83ddaa738479d6e4409f9fd22bf0f6badaff222d26005bd15a1536b3582f578d
+nodes, nonempty maps, all maps 1165 9383 9427
+end DDD 9 columns, independent relations, finite, slack 5 4 1 0
+end CBBBBAAA 9 columns, independent relations, finite, slack 13 10 3 0
+end CBBBBBA 8 columns, independent relations, finite, slack 40 21 19 0
+end CCBBBB 9 columns, independent relations, finite, slack 23 17 6 0
+end DBBBBAA 9 columns, independent relations, finite, slack 80 53 27 0
+end DCCBB 9 columns, independent relations, finite, slack 143 94 49 0
+end FCCB 9 columns, independent relations, finite, slack 221 140 81 0
+end CCCBBAA 9 columns, independent relations, finite, slack 144 91 53 0
+end CCCBBB 10 columns, independent relations, finite, slack 49 42 6 1
+end DCBBBAA 9 columns, independent relations, finite, slack 493 305 188 0
+end DCCBBA 9 columns, independent relations, finite, slack 497 303 194 0
+end EBBBBB 9 columns, independent relations, finite, slack 153 90 63 0
+end ECCBB 10 columns, independent relations, finite, slack 451 347 104 0
+end FCCBA 10 columns, independent relations, finite, slack 895 667 228 0
+end GCCB 10 columns, independent relations, finite, slack 391 268 123 0
+end EDCBAA 10 columns, independent relations, finite, slack 2804 2055 749 0
+end EDCBB 10 columns, independent relations, finite, slack 1375 982 393 0
+end EDDAAA 11 columns, independent relations, finite, slack 643 594 49 0
+end EDDBA 10 columns, independent relations, finite, slack 850 634 216 0
+end EEDB 11 columns, independent relations, finite, slack 259 242 17 0
+end FCCBB 10 columns, independent relations, finite, slack 1211 817 394 0
+end FCCBB 11 columns, independent relations, finite, slack 1015 855 160 0
+end FDCBA 10 columns, independent relations, finite, slack 2347 1654 693 0
+end FDDAA 11 columns, independent relations, finite, slack 660 597 63 0
+end FEE 11 columns, independent relations, finite, slack 20 19 1 0
+end GCCBA 11 columns, independent relations, finite, slack 1676 1339 337 0
+end GDCB 10 columns, independent relations, finite, slack 813 566 247 0
+end HCCB 11 columns, independent relations, finite, slack 656 483 173 0
+end EEEAA 11 columns, independent relations, finite, slack 187 170 17 0
+end EEEB 12 columns, independent relations, finite, slack 126 125 1 0
+end FEDAA 11 columns, independent relations, finite, slack 1139 971 168 0
+end FEEA 11 columns, independent relations, finite, slack 127 117 10 0
+end GDDB 11 columns, independent relations, finite, slack 806 631 175 0
+end GEE 12 columns, independent relations, finite, slack 40 40 0 0
+end HDCB 11 columns, independent relations, finite, slack 1447 1065 382 0
+end ICCB 12 columns, independent relations, finite, slack 955 733 222 0
+end GFE 12 columns, independent relations, finite, slack 49 48 1 0
+end HEE 12 columns, independent relations, finite, slack 50 49 1 0
+end HEE 13 columns, independent relations, finite, slack 61 61 0 0
+verified 239
+verified 39

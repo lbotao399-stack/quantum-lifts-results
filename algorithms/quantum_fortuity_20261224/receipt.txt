@@ -1,0 +1,301 @@
+Pinned files 90 manifest f3c8aba86bf3e7900dd788098ead5c67211605308f6178eddd9fbfeb842f912b
+Checking weights
+positions 79579 even 40019
+EEEA identity {33: 2} involution {33: 2} even {33: 2}
+FEE identity {32: 3, 33: 18} involution {32: -1, 33: 2} even {32: 1, 33: 10}
+j input survivors SO9_leading Sp4_leading SO9_double Sp4_simple Laurent relations quotient
+28 1880040 1805307 1805307 1805298 0 9 1805307 74733 0
+29 3195154 3046380 3046380 3046314 0 66 3046380 148774 0
+30 5415233 5125389 5125385 5125193 0 192 5125385 289848 4
+31 9153712 8594244 8594212 8593804 0 408 8594212 559500 32
+32 15434138 14361056 14360935 14360068 1 868 14360936 1073202 120
+33 25955156 23922106 23921766 23919936 12 1842 23921778 2033378 328
+total 63672542 59424010 59423513 59420141 13 3385 59423526 4249016 484
+scalar evaluations [[0, 4, 0], [2, 4, 4], [4, 16, 0]] determinant 64
+Checking hook
+SO11 vertical strips [('GCC', 12), ('EEC', 12), ('ECCB', 8)] SO9 outside [(('CCCBBA', 12), 1), (('DCCBB', 12), 2), (('FCCB', 12), 1), (('FCCBA', 12), 1), (('FDCB', 12), 1), (('GCCAA', 12), 1), (('GCCB', 12), 1)]
+251 matrix 9b90af9caca701f2dbc72bbdb407c01981dabe16814dbc10c8bbd18545f847c7
+251 EDDB 25 rank 6 columns 24 22 18 12 11 8 det 168
+251 EDDB 25 rank 9 columns 24 22 18 12 11 8 4 3 2 det 117
+251 DDDBA 13 rank 3 columns 12 11 8 det 112
+251 DDDBA 13 rank 6 columns 12 11 8 4 3 2 det 78
+239 matrix 0fae2a71ac95c7bcf3ca435923b8da82237995990ee2cc1fcba39f65ace69f5e
+239 EDDB 25 rank 6 columns 24 22 18 12 11 8 det 199
+239 EDDB 25 rank 9 columns 24 22 18 12 11 8 4 3 2 det 50
+239 DDDBA 13 rank 3 columns 12 11 8 det 202
+239 DDDBA 13 rank 6 columns 12 11 8 4 3 2 det 106
+Checking blocks
+A 6 m 2 Jacobian 512 assignments 20 nonzero 2 wrong parity 0 e 83 level 1566
+SU6 251 local residual 139 signed tensor pairing 127
+SU6 239 local residual 5 signed tensor pairing 233
+A 8 m 2 Jacobian 1492992 assignments 1120 nonzero 4 wrong parity 0 e 83 level 3726
+A 9 m 3 Jacobian 40353607000000000 assignments 1680 nonzero 6 wrong parity 0 e 125 level 6858
+B 6 m 2 Jacobian 5159780352 assignments 1280 nonzero 8 wrong parity 0 e 83 level 5052
+B 7 m 2 Jacobian 1981355655168000 assignments 17920 nonzero 16 wrong parity 0 e 83 level 7212
+C 6 m 2 Jacobian 5159780352 assignments 1280 nonzero 8 wrong parity 0 e 83 level 5052
+C 7 m 2 Jacobian 1981355655168000 assignments 17920 nonzero 16 wrong parity 0 e 83 level 7212
+degree-24 recovery unitary OK
+degree-24 recovery signed OK
+Checking visible
+common denominator 2687385600
+outside at j=24,28,30,32 with h=5 [(24, 2, 7, -1, 1), (28, 4, 7, -1, 1)]
+native row (24, 2, 2, 2, 2, 2, 7, -1) (59443, 28482, 28733, 2228, 2227, 2227)
+native row (28, 4, 4, 2, 0, 0, 7, -1) (3604, 2244, 1331, 29, 28, 28)
+DDD and BBBBB Cartan cochain dimensions 0 1
+rows 231 columns 67 input support 194 ranks 28 29
+four simultaneous nonzeros [-96, 192, 96, -192]
+rows 442 columns 67 input support 394 ranks 28 29
+terms before and after restriction 88204 4444
+ordered return, coefficients and difference -716800/9 -102400/9 -204800/3
+Checking threshold
+h 2 theta1 9 lists 12 rows 103 cyclic columns 194 rational rank full
+h 2 theta1 10 lists 12 rows 103 cyclic columns 227 rational rank full
+h 3 theta1 6 lists 13 rows 92 cyclic columns 175 rational rank full
+h 3 theta1 7 lists 13 rows 92 cyclic columns 216 rational rank full
+omitted chart rows by minimum degree [(2, 10), (3, 40), (4, 24), (5, 4)]
+compatible diagonal dimensions 97 138 183 229 270 315 361 402 447
+both signs theta1 4..10, stable Cartan minors 20 54 97 138 183 229 270
+R-007 pairing 0 31104 next variation coefficient 5
+Checking survivors
+cost 8 h 5 truncation 3 cone exponent 33
+cost 8 h 3 truncation 5 cone exponent 65
+triple A 4 k 102 split 3 other block 0 match 1 trace factor 1
+triple A 6 k 306 split 18 other block 1 match 1 trace factor 1
+triple A 8 k 510 split 45 other block 10 match 1 trace factor 1
+walls A 3 k 132 ordered coefficient matrix 1
+walls A 4 k 330 ordered coefficient matrix 2
+walls A 6 k 924 ordered coefficient matrix 24
+triple B 3 k 205 split 6 other block 0 match 2 trace factor 6
+triple B 5 k 613 split 78 other block 0 match 2 trace factor 6
+triple B 6 k 817 split 150 other block 8 match 2 trace factor 6
+walls B 2 k 198 ordered coefficient matrix 2 0 0 2
+walls B 4 k 990 ordered coefficient matrix 16 0 0 48
+walls B 5 k 1584 ordered coefficient matrix 96 0 0 384
+triple C 3 k 205 split 6 other block 0 match 2 trace factor 6
+triple C 5 k 613 split 78 other block 0 match 2 trace factor 6
+triple C 6 k 817 split 150 other block 8 match 2 trace factor 6
+walls C 2 k 198 ordered coefficient matrix 2 0 0 2
+walls C 4 k 990 ordered coefficient matrix 16 0 0 48
+walls C 5 k 1584 ordered coefficient matrix 96 0 0 384
+unitary degrees 0..6, s=3 1 1 2 3 4 5 7
+signed degrees 0..12, rank four walls 2 0 3 0 6 0 9 0 13 0 17 0 23
+Checking cartans
+cyclic 1000003 first count 20 rows 847 occupied columns 1761 rank 847
+cyclic 1000003 first count 21 rows 972 occupied columns 1886 rank 972
+cyclic 1000003 first count 22 rows 1099 occupied columns 2013 rank 1099
+cyclic 1000003 first count 23 rows 1227 occupied columns 2141 rank 1227
+cyclic 1000003 first count 24 rows 1352 occupied columns 2266 rank 1352
+split 1000033 first count 20 rows 847 occupied columns 4632 rank 847
+split 1000033 first count 21 rows 972 occupied columns 5012 rank 972
+split 1000033 first count 22 rows 1099 occupied columns 5392 rank 1099
+split 1000033 first count 23 rows 1227 occupied columns 5772 rank 1227
+split 1000033 first count 24 rows 1352 occupied columns 6152 rank 1352
+Checking pairs
+cubic cone, column one upper shift 24, last possible error 19
+compatibility 20 lists 13 deficit rows columns 0 928 1761
+compatibility 21 lists 13 deficit rows columns 0 928 1886
+first count 20 trace 10560 0 3 stable 847 source 972 938 937
+first count 21 trace 11320 0 -2 stable 972 source 1097 1063 1062
+first count 22 trace 12080 0 -1 stable 1099 source 1224 1190 1189
+first count 23 trace 12840 0 3 stable 1227 source 1352 1318 1317
+first count 24 trace 13600 0 -2 stable 1352 source 1477 1443 1442
+first count 25 trace 14360 0 -1 stable 1479 source 1604 1570 1569
+level 72 second pairing 17836277760 even images 49
+simple translation sets [((0, 0, 0), 9), ((0, 0, 1), 4), ((0, 1, 0), 4), ((0, 1, 1), 7), ((1, 0, 0), 21), ((1, 0, 1), 15), ((1, 1, 0), 15), ((1, 1, 1), 15)]
+k 10 p q discriminant square ranks 90 90 22 0 nonzero entries 22 of value 324
+k 11 p q discriminant square ranks 90 90 22 0 nonzero entries 22 of value 324
+k 19 p q discriminant square ranks 90 90 22 0 nonzero entries 22 of value 324
+scalar divisor, length two 22 length one 46
+Checking so_hl
+SO 5 even 1 21 216 1470 7539 31374 111103 odd from 5 14 216 1716 9430 signed at 5 -14
+three exact character evaluations through 12 OK
+SO 6 even 1 36 638 7455 64917 451374 2621066 odd from 6 42 1155 16029 150282 signed at 6 7413
+three exact character evaluations through 12 OK
+SO 7 even 1 55 1495 26829 358325 3806946 33582405 odd from 7 132 5720 124200 signed at 7 -132
+three exact character evaluations through 12 OK
+degree-eight even dimensions 49686 551616 247247 543400 75582
+SO 8 even 1 78 3015 77077 1467531 22220055 278982066 odd from 8 429 27027 850850 signed at 8 1467102
+three exact character evaluations through 12 OK
+Checking mesons
+weight (0, 0, 0, 0, 0, 0) orbit 1 columns 1302 rank 1173
+weight (1, 1, 0, 0, 0, 0) orbit 60 columns 537 rank 495
+weight (1, 1, 1, 1, 0, 0) orbit 240 columns 186 rank 177
+weight (1, 1, 1, 1, 1, 1) orbit 64 columns 45 rank 45
+weight (2, 0, 0, 0, 0, 0) orbit 12 columns 316 rank 297
+weight (2, 1, 1, 0, 0, 0) orbit 480 columns 107 rank 103
+weight (2, 1, 1, 1, 1, 0) orbit 960 columns 24 rank 24
+weight (2, 2, 0, 0, 0, 0) orbit 60 columns 62 rank 61
+weight (2, 2, 1, 1, 0, 0) orbit 1440 columns 13 rank 13
+weight (2, 2, 2, 0, 0, 0) orbit 160 columns 6 rank 6
+weight (3, 1, 0, 0, 0, 0) orbit 120 columns 44 rank 43
+weight (3, 1, 1, 1, 0, 0) orbit 960 columns 9 rank 9
+weight (3, 2, 1, 0, 0, 0) orbit 960 columns 5 rank 5
+weight (3, 3, 0, 0, 0, 0) orbit 60 columns 2 rank 2
+weight (4, 0, 0, 0, 0, 0) orbit 12 columns 16 rank 16
+weight (4, 1, 1, 0, 0, 0) orbit 480 columns 3 rank 3
+weight (4, 2, 0, 0, 0, 0) orbit 120 columns 1 rank 1
+weight (5, 1, 0, 0, 0, 0) orbit 120 columns 1 rank 1
+degree four 1663740 rank at least 196209 remaining at most 1467531
+Checking leigh
+P14 input, recorded pairing -4816124282247264439155875567051262497939343448821305332118325063457723617737271582720/91473134300122639561581610964353826397987773138806075831519417869567002589347257350193
+N 3 P14 (257, 67, 185, 5) middle (22, 16) products (22, 16) j11 (8, 8, 8)
+N 4 P14 (349, 74, 275, 0) middle (29, 22) products (26, 20) j11 (14, 12, 13)
+N 5 P14 (364, 74, 290, 0) middle (27, 21) products (26, 20) j11 (13, 12, 13)
+N 6 P14 (364, 74, 290, 0) middle (27, 21) products (26, 20) j11 (13, 12, 13)
+Classical product ranks, singlets, trace restriction defect passed
+Checking cayley
+Polynomial identity 25 points plus P14. Matched pairs at P14 8
+Nonzero modulo products and translations at 11, new descendant at 14
+Cubic singularities. Current and boundary identities verified
+The other spin-half row is generated by one derivative
+h variation -3889/4341 N 3 boundary rank 52 gains 1 1 2
+h variation -3889/4341 N 4 boundary rank 50 gains 0 1 1
+h variation -3889/4341 N 5 boundary rank 45 gains 1 1 2
+h variation 1 N 3 boundary rank 41 gains 1 1 2
+h variation 1 N 4 boundary rank 34 gains 1 1 2
+h variation 1 N 5 boundary rank 29 gains 1 1 2
+Checking directions
+Cubic limits. Incoming, with limits, with translations and all double traces, with limits 22 26 60 61
+Variation ranks 29 29 32 33
+Variation ranks 34 34 37 37
+Separate trace profiles cancel. Colour transport checked in 4,5,7 colours
+Checking couplings
+Active triples, cyclic signs and anticommutators verified on 864 words. Lowering 0 4
+Polynomial preimage plane 8490 coefficients, residual trace ranks 327 201 1
+Polynomial preimage q=1 925 coefficients, residual trace ranks 327 201 1
+Functional first validated 306 coefficients
+Functional total1 validated 2234 coefficients
+Functional total2 validated 1664 coefficients
+Functional betaP validated 2319 coefficients
+Functional betaT validated 827 coefficients
+Functional plusP validated 2446 coefficients
+Functional plusT validated 465 coefficients
+Functional triangleP validated 1920 coefficients
+Functional triangleT validated 1880 coefficients
+Functional origin validated 556 coefficients
+At -3889/4341 976546/421077 ranks 512 498 13 1013 511 1027 1 1 second 1
+At 0 -1 ranks 508 488 13 999 503 1015 1 0 second 1
+At -1 1 ranks 508 495 13 1005 509 1019 0 1 second 0
+Checking arcs
+Chart preimage 6880 coefficients, residual trace ranks 327 201 1
+Contact test 1509 correction coefficients. P: [((2, 0), Fraction(9, 1)), ((3, 0), Fraction(18, 1)), ((4, 0), Fraction(15, 1)), ((5, 0), Fraction(6, 1)), ((6, 0), Fraction(1, 1))] T: 0
+Checking fermat
+Three independent identities at 11. First coefficients -8,16,16
+3 level 11 classes and universal 3 3 two blocks (24, 24, 25) (25, 25, 26)
+3 level 14 (186, 218, 13, 405, 232, 419) (0, 1, 1) (0, 1, 1) second 0
+4 level 11 classes and universal 9 6 two blocks (22, 23, 23) (17, 17, 18)
+4 level 14 (130, 174, 12, 306, 188, 321) (1, 0, 1) (0, 0, 0) second 1
+5 level 11 classes and universal 6 6 two blocks (22, 22, 23) (17, 17, 18)
+5 level 14 (116, 164, 12, 281, 176, 294) (1, 1, 2) (0, 1, 1) second 1
+6 level 11 classes and universal 6 6 two blocks (22, 22, 23) (17, 17, 18)
+6 level 14 (107, 164, 12, 272, 176, 285) (1, 1, 2) (0, 1, 1) second 1
+7 level 14 (107, 164, 12, 272, 176, 285) (1, 1, 2) (0, 1, 1) second 1
+8 level 14 (107, 164, 12, 272, 176, 285) (1, 1, 2) (0, 1, 1) second 1
+Universal adjacent ranks, diagonal N and 1/N 0 (271, 272, 271)
+Universal adjacent ranks, diagonal N and 1/N 1 (176, 176, 176)
+Checking ranks
+4p 1500 terms tested on 1057 columns
+4t 1479 terms tested on 1057 columns
+4l 850 terms tested on 1057 columns
+4u 745 terms tested on 1057 columns
+5p 1335 terms tested on 885 columns
+5t 1063 terms tested on 885 columns
+5l 742 terms tested on 885 columns
+np 1608 terms tested on 864 columns
+nt 1020 terms tested on 864 columns
+nl 772 terms tested on 864 columns
+Three-colour first hit on SG at (0,-1) [54, 55, 55]
+Checking fan
+Direct two-loop paths and squared triangle 3 78 words, 6 points and pure cubes
+Direct two-loop paths and squared triangle 4 78 words, 6 points and pure cubes
+Direct two-loop paths and squared triangle 5 78 words, 6 points and pure cubes
+Checking singlets
+Three independent identities at 11. First coefficients -8,16,16
+Five primitive lifts. Two disjoint inputs first hit 16P/3 on page two.
+3 products at 11, middle magnetic ranks at 14 [2, 9, 6] undotted gains [3, 3, 3, 3, 4, 4]
+3 magnetic 0 [5, 12, 1] classical and final (18, 16) universal 16 with descendants 16 leading 4 rank D 285
+3 magnetic 1 [7, 1] classical and final (8, 8) universal 8 with descendants 8 leading 0 rank D 103
+3 singlets, pages one, two, final, extendible (10, 8, 8, 8)
+4 products at 11, middle magnetic ranks at 14 [5, 12, 9] undotted gains [3, 3, 3, 4, 4, 5]
+4 magnetic 0 [12, 20, 1] classical and final (33, 28) universal 19 with descendants 21 leading 4 rank D 285
+4 magnetic 1 [13, 1] classical and final (14, 13) universal 11 with descendants 11 leading 0 rank D 103
+4 singlets, pages one, two, final, extendible (19, 16, 15, 8)
+5 products at 11, middle magnetic ranks at 14 [5, 12, 9] undotted gains [3, 3, 3, 4, 4, 5]
+5 magnetic 0 [6, 14, 1] classical and final (21, 19) universal 19 with descendants 19 leading 4 rank D 285
+5 magnetic 1 [10, 1] classical and final (11, 11) universal 11 with descendants 11 leading 0 rank D 103
+5 singlets, pages one, two, final, extendible (10, 9, 8, 8)
+6 products at 11, middle magnetic ranks at 14 [5, 12, 9] undotted gains [3, 3, 3, 4, 4, 5]
+6 magnetic 0 [6, 14, 1] classical and final (21, 19) universal 19 with descendants 19 leading 4 rank D 285
+6 magnetic 1 [10, 1] classical and final (11, 11) universal 11 with descendants 11 leading 0 rank D 103
+6 singlets, pages one, two, final, extendible (10, 9, 8, 8)
+7 products at 11, middle magnetic ranks at 14 [5, 12, 9] undotted gains [3, 3, 3, 4, 4, 5]
+8 products at 11, middle magnetic ranks at 14 [5, 12, 9] undotted gains [3, 3, 3, 4, 4, 5]
+Checking flavours
+(0, 2, 2) 3 level 11 and products, undotted and products, magnetic counts and products, first (3, 3, 2, 2, 6, 5, 6, 5, 0)
+(2, 1, 1) 3 level 11 and products, undotted and products, magnetic counts and products, first (4, 4, 2, 1, 8, 6, 8, 6, 1)
+3 all flavours, 11 first and final, 14 first second final and extendible (33, 33, 51, 42, 42, 42)
+(0, 2, 2) 4 level 11 and products, undotted and products, magnetic counts and products, first (4, 3, 4, 2, 7, 6, 6, 5, 0)
+(2, 1, 1) 4 level 11 and products, undotted and products, magnetic counts and products, first (5, 4, 2, 1, 9, 7, 8, 6, 0)
+4 all flavours, 11 first and final, 14 first second final and extendible (57, 54, 84, 75, 72, 42)
+(0, 2, 2) 5 level 11 and products, undotted and products, magnetic counts and products, first (4, 3, 2, 2, 7, 6, 6, 5, 0)
+(2, 1, 1) 5 level 11 and products, undotted and products, magnetic counts and products, first (5, 4, 1, 1, 9, 7, 8, 6, 0)
+5 all flavours, 11 first and final, 14 first second final and extendible (48, 48, 48, 45, 42, 42)
+(0, 2, 2) 6 level 11 and products, undotted and products, magnetic counts and products, first (4, 3, 2, 2, 7, 6, 6, 5, 0)
+(2, 1, 1) 6 level 11 and products, undotted and products, magnetic counts and products, first (5, 4, 1, 1, 9, 7, 8, 6, 0)
+6 all flavours, 11 first and final, 14 first second final and extendible (48, 48, 48, 45, 42, 42)
+Checking birth
+Shared-flavour identity 46 31 11 directions among all 18 bilinears 9
+YZ finite preimage 46 39 Cayley terms 46 completed singlet rows 1 44 43
+YZ final identities, rank 102 76 dual on middle identity, final partner -3/16 3/16
+YZ universal columns [2517, 6469, 1329] finite identities 1353 incoming 924 products tested 1378 values 1 0 0, 3/16
+YY finite preimage 26 68 Cayley terms 30 completed singlet rows 1 24 75
+YY final identities, rank 69 49 dual on middle identity, final partner -3/16 3/16
+YY universal columns [2314, 5369, 845] finite identities 1330 incoming 914 products tested 1378 values 1 0 0, 3/16
+Independent primitive directions first lost by the comparison at order two 9
+Checking cusp
+SU3 BBBBB 7 free, stable, translated relations, rest (0, 0, 0, 0)
+SU3 DDD 9 free, stable, translated relations, rest (9, 1, 6, 2)
+SU4 DBBBB 9 free, stable, translated relations, rest (11, 8, 3, 0)
+SU4 FDD 11 free, stable, translated relations, rest (139, 30, 90, 19)
+SU3 24 BBBBB 7 -1 [('BBBBB', 7), ('DDD', 9)]
+SU3 30 GDD 10 -1 [('FCCB', 9)]
+SU3 32 DCCBB 9 -1 [('DCCBB', 9), ('FEE', 11)]
+SU3 32 EDDB 10 -1 [('DCCBB', 9), ('FEE', 11)]
+SU3 32 HDD 11 1 [('GCCB', 10)]
+SU3 33 GDDA 11 1 [('FCCBA', 10)]
+SU3 34 CCBBBB 9 -1 [('CCBBBB', 9), ('EEDB', 11)]
+SU3 34 DBBBBAA 9 -1 [('DBBBBAA', 9), ('FDDAA', 11)]
+SU3 34 FDDB 11 1 [('ECCBB', 10), ('GEE', 12)]
+SU3 34 HED 11 1 [('GDCB', 10)]
+SU3 34 IDD 12 -1 [('HCCB', 11)]
+SU3 35 CBBBBAAA 9 -1 [('CBBBBAAA', 9), ('EDDAAA', 11)]
+SU3 35 DCCBBA 9 -1 [('DCCBBA', 9), ('FEEA', 11)]
+SU3 35 FEEA 11 1 [('CBBBBBA', 8), ('EDDBA', 10)]
+SU3 35 GEDA 11 1 [('FDCBA', 10)]
+SU3 35 HDDA 12 -1 [('GCCBA', 11)]
+SU3 36 BBBBBBB 9 1 [('CCCBBB', 10), ('EEEB', 12)]
+SU3 36 CCCBBAA 9 -1 [('CCCBBAA', 9), ('EEEAA', 11)]
+SU3 36 DCBBBAA 9 -1 [('DCBBBAA', 9), ('FEDAA', 11)]
+SU3 36 FEDAA 11 1 [('EDCBAA', 10)]
+SU3 36 FEDB 11 1 [('EDCBB', 10), ('GFE', 12)]
+SU3 36 GDDB 11 1 [('FCCBB', 10), ('HEE', 12)]
+SU3 36 GDDB 12 -1 [('FCCBB', 11), ('HEE', 13)]
+SU3 36 HEE 12 -1 [('EBBBBB', 9), ('GDDB', 11)]
+SU3 36 IED 12 -1 [('HDCB', 11)]
+SU3 36 JDD 13 1 [('ICCB', 12)]
+SU3 inputs, closure 39 1165
+SO9 CCCBBA 12 before/after 1 0 [('CCCBBA', 12), ('EEEA', 14)]
+SO9 DCCBB 12 before/after 2 1 [('DCCBB', 12), ('FEE', 14)]
+SO9 FCCB 12 before/after 1 1 [('FCCB', 12)]
+SO9 FCCBA 12 before/after 1 1 [('FCCBA', 12)]
+SO9 FDCB 12 before/after 1 1 [('FDCB', 12)]
+SO9 GCCAA 12 before/after 1 1 [('GCCAA', 12)]
+SO9 GCCB 12 before/after 1 1 [('GCCB', 12)]
+Sp4 CBBBBB 11 before/after 1 1 [('DCCBB', 12), ('FEE', 14)]
+Sp4 EBBBB 11 before/after 1 1 [('FCCB', 12)]
+Sp4 EBBBBA 11 before/after 1 1 [('FCCBA', 12)]
+Sp4 ECBBB 11 before/after 1 1 [('FDCB', 12)]
+Sp4 FBBBB 11 before/after 1 1 [('GCCB', 12)]
+Sp4 GCCAA 12 before/after 1 1 [('GCCAA', 12)]
+signed kernel counts {'FCCB-12': 12, 'CCCBBA-12': 2, 'GCCAA-12': 18, 'DCCBB-12': 7, 'GCCB-12': 19, 'FDCB-12': 24, 'FCCBA-12': 26, 'FEE-14': 29, 'EEEA-14': 17}
+Passed 22 checks. The longer relation replay has a separate receipt.

@@ -1,0 +1,66 @@
+# Quantum fortuity at fixed charge
+
+[Repository](../../README.md) · [Original proposal](../quantum_ring_strict_audit_20261204/QUANTUM_FORTUITY_PROPOSAL.md) · [Rank theorem](RANK.md) · [Quantum versus classical](CHANGE.md) · [Two-loop example](BIRTH.md) · [Beyond maximal supersymmetry](LEIGH.md)
+
+## Which states owe their existence to finite rank?
+
+Fix a family of theories and the comparison of their local operators. Ask whether a surviving class can be obtained at the **same charges** from a closed family at arbitrarily large rank. Take the quotient by all such classes. A nonzero coset is quantum fortuitous for that comparison. Its dimension counts independent directions, including products and descendants.
+
+For $\mathcal N=4$ Yang–Mills with $SU(N),SO(2r+1),Sp(r)$, [corrected restriction](RANK.md) gives a strict covering of the formal relative complexes. The stable cohomology has a basis of protected trace products. Their restrictions are the actual marked products, including their contact terms. This proves the product prescription for these complexes without using S-duality.
+
+Write $H_{\rm fr}$ for regular quantum cohomology with states killed by powers of the loop parameter $\hbar$ removed. Write $M$ for the regular image from stable rank. A surviving regular class $x$ gives a nonzero fortuitous coset precisely when
+$$
+ \hbar^k x\notin M\qquad\text{for every integer } k\ge0 .
+$$
+If a least $k$ exists, it is the least pole order of a higher-rank ancestor of this representative. A combination of products can vanish at the free end while still spanning the state at nonzero coupling. Dividing by $\hbar$ recovers the direction without changing any charge. Dividing by a scalar field generally changes the allowed local operators.
+
+The [universal trace test](TRACE.md) works without an adjacent rank map. Lift a representative to trace words before imposing finite-colour identities and apply the quantum differential. The obstruction is its cohomology class **inside the identities**, with all changes of lift allowed. In the three Yang–Mills families both tests give the same image. In a general theory the family and comparison are additional physical input. [Changing the family](GAUGING.md#how-the-family-changes-the-answer) can change the answer.
+
+## Can a classical product become a quantum generator?
+
+**Yes.** In the $\mathcal N=1$ sum-of-cubes theory at four colours, [nine level-18 directions](BIRTH.md) begin as products that extend in colour through one loop. At two loops a constituent lifts. The partner of the composite has [already paired with a different state at one loop](BIRTH.md#why-the-first-correction-has-to-change) because of a four-colour identity. The composite survives and every higher-colour realization of its leading class fails. The [selection rule](DRESSING.md) decides exactly which nine of eighteen scalar dressings do this. The [comparison of reductions](CHANGE.md) shows why this mechanism requires a different stable spectrum from that of the three maximally supersymmetric families.
+
+## What happens at second order?
+
+Here $j=2(E+J_L)$ uses radial energy $E$ and left spin weight $J_L$. The second differential $d_2$ acts after taking cohomology of the first differential.
+
+| Example | Exact result | Interpretation |
+|---|---|---|
+| [Leigh–Strassler $SU(4)$, $j=18$](BIRTH.md) | Nine independent classical products become primitive and fortuitous. | The composite remains after losing a constituent. |
+| [$SO(9)$, $j=32$](ONE_STEP.md#the-double-zero) | In one multiplicity space 10 states survive, 8 are leading products, 1 more is obtained after two divisions and 1 stays outside. | A product gains a direction. All ten states remain on the bound in the formal calculation. |
+| [$SU(3)$, $j=72$](PAIR.md) | The zero-dotted source has $972\to938\to937$ classes including both signs. The 937 split into 847 stable dimensions and 90 independent cosets in this projection. | A state pair is removed. The direct two-loop action is needed for closure. |
+| [Leigh–Strassler $SU(3)$, $j=14$](RELATION.md) | For generic couplings the primary product $3A-B$ is hit by $d_2$ and the total derivative $A+B$ survives. | A product is lost. Here the direct action vanishes and the first correction supplies the second obstruction. |
+
+A [ratio of radial Gram determinants](PHYSICAL.md#a-test-using-two-point-functions-alone) measures the squared norm left after subtracting every protected product. A supercharge matrix element enters the positive energy bound. Under the [current and Ward assumptions](PHYSICAL.md) the $SO(9)$ product at level 32 gives a Gram eigenvalue starting at $g_{\rm YM}^4$ and the $SU(3)$ pair at level 72 gives a positive departure from the bound starting at $g_{\rm YM}^6$. The [conditional weak-coupling ranks](CUSP.md) give 986 outside dimensions each for $SO(9)$ and $Sp(4)$ through 33. The two weak ends are tested separately.
+
+## Other theories and tests of the definition
+
+* In $\mathcal N=1$ [Leigh–Strassler theory](LEIGH.md) one row of the [flavour deformation matrix](DIRECTIONS.md) vanishes by a four-colour identity. An [explicit polynomial](CUBIC.md) continues a state after its flavour current ceases to be conserved. The [order of failure of extension](ARCS.md) also controls the three-colour two-loop relation along every deformation through the enhanced point.
+* The [sum of cubes](FERMAT.md) gives a product that vanishes at four colours and survives at three and five. The [complete counts](MULTIPLETS.md) include six primitive fortuitous directions at level 11 and 24 at level 14. The [direct two-loop kernel](FAN.md) and [two product lines at all couplings](COLOURS.md) are computed separately.
+* In $\mathcal N=2$ [orthogonal SQCD](SQCD.md) quark expectation values leave a photon. The gaugino on the residual two-plane gives the first fermionic Hall–Littlewood multiplet. Its weight increases with the number of colours. The [finite gauging](GAUGING.md) tests a different issue. Two projected-out constituents can have an invariant product which extends regularly.
+* The [$SU(3)$ singlet at 24](CARTAN.md) is visible on separated eigenvalues. Two scalar multiples extend, but their [rational expressions cannot be glued](GLUING.md) at stable rank. A [second projected family](THRESHOLD.md) is detected by coinciding eigenvalues.
+* [Survivors in all three families](SURVIVORS.md) remain outside after every division. In contrast, [products of arbitrary order](BLOCKS.md) require a specified finite number of divisions as the gauge group varies.
+
+## Reproduction
+
+Use a full checkout and run from this directory. The calculations use Python 3.13, python-flint, NumPy, C++20 and Accelerate or OpenBLAS. Keep assertions enabled.
+
+~~~sh
+python3 -B verify.py
+python3 -B cusp_replay.py
+~~~
+
+[verify.py](verify.py) checks [90 pinned files](inputs.sha256) and runs [22 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
+
+| Calculation | Implementation |
+|---|---|
+| Rank step and finite gauging | [hook.py](hook.py) · [hook.cpp](hook.cpp) · [weights.py](weights.py) |
+| Diagonal tests and higher ranks | [visible.py](visible.py) · [threshold.py](threshold.py) · [survivors.py](survivors.py) · [blocks.py](blocks.py) |
+| Level 72 | [cartans.py](cartans.py) · [pairs.py](pairs.py) · [product columns](products.json.gz) |
+| Orthogonal SQCD | [so_hl.py](so_hl.py) · [mesons.py](mesons.py) |
+| Leigh–Strassler operators | [leigh.py](leigh.py) · [cayley.py](cayley.py) · [directions.py](directions.py) |
+| Two-loop relation | [triangle.py](triangle.py) · [couplings.py](couplings.py) · [arcs.py](arcs.py) · [plane certificate](couplings.json.gz) · [curve certificate](arcs.json.gz) |
+| All colour dimensions | [ranks.py](ranks.py) · [dual tests](ranks.json.gz) · [direct paths](fan.py) |
+| Sum of cubes | [fermat.py](fermat.py) · [singlets.py](singlets.py) · [flavours.py](flavours.py) |
+| Level 18 | [birth.py](birth.py) · [rational witnesses](birth.json.gz) |
+| Weak limits | [cusp.py](cusp.py) · [cusp_replay.py](cusp_replay.py) |
