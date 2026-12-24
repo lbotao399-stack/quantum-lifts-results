@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-24 — Two independent lifts in one weight pair
+
+[Root restriction](../algorithms/root_collision_20261224/SLICE.md) and [polynomial transfer](../algorithms/root_collision_20261224/TRANSFER.md) give second images on each root type. At rank two the [even](../algorithms/root_collision_20261224/RANK_TWO.md) and [odd](../algorithms/root_collision_20261224/ODD.md) calculations give alternating exact ranks two and zero beyond the bounds. The [codimension-two comparison](../algorithms/root_collision_20261224/TWO_STRATA.md) implies eventual equality for the specified $SO(7),Sp(3)$ ranks. [Finite checks](../algorithms/root_collision_20261224/receipt.txt) include the pole estimates, character computations and simultaneous diagonal systems. Score and evidence unchanged.
+
 ## 2026-12-24 — Lower three-colour lifts and a necessary direct term
 
 [Reducing the scalar fibre](../algorithms/su3_lower_20261224/ORIGIN.md) and [testing the smaller diagonal spaces](../algorithms/su3_lower_20261224/WALLS.md) lower the [sufficient levels](../algorithms/su3_lower_20261224/README.md) to 74 for a positive image and 86 for exact full rank. On [the product at 82](../algorithms/su3_lower_20261224/DIRECT.md) the separate terms fail classical closure and their sum defines the nonzero class. The [replay](../algorithms/su3_lower_20261224/receipt.txt) includes the two independent path calculations. The original score and evidence remain fixed.

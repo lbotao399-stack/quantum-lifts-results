@@ -27,6 +27,8 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 
 ## Orthogonal and symplectic
 
+[Two independent lifts at level 92](../algorithms/root_collision_20261224/RANK_TWO.md) and [the full-rank comparison at the two weak ends](../algorithms/root_collision_20261224/TWO_STRATA.md) use the same family of weights.
+
 [Follow the S-duality comparison](duality.md) across ranks and levels. At all ranks see [scalar collisions and the regular ring obstruction](../algorithms/centralizer_20261222/README.md).
 
 | Group | Start here | What to check |
@@ -51,6 +53,7 @@ The level is $j=2(E+J_L)$, with energy $E$ and left spin $J_L$. A complete windo
 
 | Group | Start here | What to check |
 |---|---|---|
+| $G_2,F_4,E_6,E_7,E_8$ | [Root hyperplane lifts](../algorithms/root_collision_20261224/README.md) | [Two $G_2$ images at 124](../algorithms/root_collision_20261224/RANK_TWO.md) · [General polynomial transfer](../algorithms/root_collision_20261224/TRANSFER.md) |
 | $G_2$ | [Second differential at 36](../algorithms/g2_d2_20261219/README.md) | [Harmonic primary](../algorithms/g2_harmonic_20261221/README.md), [physical current](../algorithms/g2_current_20261220/CURRENT.md) |
 | $G_2$ | [Full jets through 31](../algorithms/g2_window_20261221/level31/README.md), [first image at 28](../algorithms/g2_window_20261221/ARROW.md) | [Derivative-free comparison with $Sp(3)$ at 30](../algorithms/bmn_level_census_20261205/README.md) |
 | $F_4$ | [First image and six lowest copies through 27](../algorithms/f4_window_20261222/README.md) | [Nilpotent scalar](../algorithms/f4_window_20261222/RANKS.md#a-nonzero-nilpotent-class) · [Casimir recurrence](../algorithms/adjoint_paths_20261222/README.md) |

@@ -12,6 +12,8 @@ The [global restriction](../algorithms/so_sp_product_map_20261221/LOCALIZATION.m
 
 ## What survives at collisions?
 
+For the [two-graviton second differential](../algorithms/root_collision_20261224/README.md), one component comes from a vanishing pair and the other from an equal pair up to sign. [All simultaneous collisions of codimension two](../algorithms/root_collision_20261224/TWO_STRATA.md) give equal local error lengths at the two ends. Consequently the full second ranks in this weight family agree eventually for $SO(7),Sp(3)$. The proof gives no starting level of equality.
+
 The [all-order restriction](../algorithms/centralizer_20261222/RANK.md) composes through intermediate ranks. Ordinary restriction on cochains misses a [nonzero second-order term](../algorithms/centralizer_20261222/TWO.md). At a semisimple scalar orbit the [completed ring](../algorithms/centralizer_20261222/VACUA.md) reduces to the simultaneous centralizer, with state torsion included.
 
 If $s$ of the $r$ eigenvalue pairs have zero scalar triple, every other block is common. For $s\le2$ the completed regular rings are isomorphic. The low-rank Lie isomorphisms can change the named traces. For $s\ge3$ the first vanishing powers of the [quadratic gaugino trace](../algorithms/centralizer_20261222/POWERS.md) are $r+s-1$ and $r+1$. The first discrepancy therefore occurs in codimension nine. At the origin this excludes every charge-preserving regular isomorphism. After inverting the loop parameter both first vanish at $r+1$. This leaves the comparison at inverse couplings open.
