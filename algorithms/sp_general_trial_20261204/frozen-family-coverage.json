@@ -1,0 +1,791 @@
+{
+  "all_positive_descendants_required": true,
+  "all_proper_products_required": true,
+  "complete_formal_image_required": true,
+  "frozen_inventory_baseline": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+  "group": "Sp",
+  "inventory_inputs": {
+    "advertised-native-inputs.json": "3fac5429a4604e8ad99ed7c64236005908315104efcd9fd84b5e3edb21367e46",
+    "claims.json": "ac0b371203325cc6a6ef53eb184b0d6c0272b79a05aa039ccfc98d8bc5de29b4",
+    "inventory/manifest.json": "294242e04a3e298c958e4aca6baff6748e82a9362a76b83174284b60cb1244c3",
+    "inventory/public_sources.json.gz": "0443ebe0967b39dd856c69a591a3fa9df9258673ed604485c9cb2c8754d4eb6d"
+  },
+  "length": 11,
+  "limitation": "This declares the additional known native images in the reviewed frozen domain; an empty list is not an award of C04. Full closure/nonexactness/fortuity/products/descendants and actual-candidate family identification remain mandatory. A later proved identification reopens the gate.",
+  "lineage_decision_deferred_until_candidate": true,
+  "lower_target_inventory": {
+    "path": "algorithms/sp_general_trial_20261204/lower-target-inventory.json",
+    "sha256": "355b609409ee872bf6e9572f1efe42151ac97867fba37c0dc3035d27c4f138d3"
+  },
+  "novelty_claim": false,
+  "other_group_rule": "A class in a nonisomorphic gauge group is not a native Sp4 cochain. No cross-group transport is inferred. Any explicit accepted transport/construction found to contain a future candidate must be added and the quotient/novelty review recomputed.",
+  "rank": 4,
+  "same_group_additional_known_nonformal_images": [],
+  "schema": "reviewed-public-family-input-v1",
+  "symplectic_claims_reviewed": [
+    {
+      "claim_id": "historical-class-sp2-threshold",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ],
+      "scope": {
+        "completeness": "stated complete block",
+        "description": "Sp2 threshold classical claim",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "stated_group": "Sp(2)=USp(4)"
+    },
+    {
+      "claim_id": "historical-class-sp3-threshold",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ],
+      "scope": {
+        "completeness": "stated complete block",
+        "description": "Sp3 threshold classical claim",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "stated_group": "Sp(3)=USp(6)"
+    },
+    {
+      "claim_id": "historical-class-sp3-omega",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ],
+      "scope": {
+        "completeness": "stated complete block",
+        "description": "Known omega classical claim",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "stated_group": "Sp(3)=USp(6)"
+    },
+    {
+      "claim_id": "sp3-omega-exact-fortuity",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "algorithms/fortuitous_duals_20261123/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "stated complete block",
+        "description": "Complete known-omega finite-colour relation quotient",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "stated_group": "Sp(3)=USp(6)"
+    },
+    {
+      "claim_id": "sp-rank-window",
+      "decision": "The only proved all-rank Sp result fixes theta(5,0,0),dots(3,3),L9 and gives H=0 at rank>=4. It supplies no nonzero Sp4 family image in the proposed lower block.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "algorithms/fortuitous_duals_20261123/rank_persistence/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/rank_persistence/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "stated complete block",
+        "description": "One fixed complete native grading. Source injectivity at rank four and symplectic block embedding prove the unbounded-rank exclusion.",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "stated_group": "Sp(N), N>=1"
+    },
+    {
+      "claim_id": "historical-survival-sp2-threshold",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ],
+      "scope": {
+        "completeness": "stated complete block",
+        "description": "The historical table advertises a formal all-order result; this record retains its finite-field certification level.",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "stated_group": "Sp(2)=USp(4)"
+    },
+    {
+      "claim_id": "historical-survival-sp3-threshold",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ],
+      "scope": {
+        "completeness": "stated complete block",
+        "description": "The historical table advertises a formal all-order result; this record retains its finite-field certification level.",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "stated_group": "Sp(3)=USp(6)"
+    },
+    {
+      "claim_id": "bmn-j30-index-screen",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "algorithms/bmn_rank_certificates_20261117/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/bmn_rank_certificates_20261117/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "complete stated screen, not complete cohomology",
+        "description": "Index minus certified product-rank bounds; cancelling classes remain unresolved.",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "stated_group": [
+        "Sp(3)=USp(6)",
+        "G2"
+      ]
+    },
+    {
+      "claim_id": "usp4-four-odd-generator-bound",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "d4608bf0270b7692dff90f154241ac44db9538f0",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/bmn_primary/second_odd_generator.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d4608bf0270b7692dff90f154241ac44db9538f0/algorithms/dual_singlets_20261118/bmn_primary/second_odd_generator.md"
+        }
+      ],
+      "scope": {
+        "completeness": "stated complete block",
+        "description": "Index constraints require at least four odd generators by level 48",
+        "physical_identification": "not inferred from a formal result"
+      },
+      "stated_group": "Sp(2)=USp(4)"
+    },
+    {
+      "claim_id": "np-index-n4-konishi",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "anchor": "np-516d83e0f53cc864-1",
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/research/22-n4-sym.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/research/22-n4-sym.md#np-516d83e0f53cc864-1"
+        },
+        {
+          "anchor": "np-87f770bad4f64cbb-1",
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/research/22-n4-sym.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/research/22-n4-sym.md#np-87f770bad4f64cbb-1"
+        },
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/sources/notes/duality_nonpert/n4_nonpert_constraints.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/sources/notes/duality_nonpert/n4_nonpert_constraints.md"
+        },
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/sources/LITERATURE.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/sources/LITERATURE.md"
+        }
+      ],
+      "scope": {
+        "completeness": "Exactly the stated quantified theorem and hypotheses; no extension to all nonscalar classes.",
+        "description": "Specified tree classes in the dual pair; a distinct long-multiplet anomalous dimension",
+        "physical_identification": "As explicitly stated in the source claim, including its conditions."
+      },
+      "stated_group": [
+        "SO(7)",
+        "Sp(3)=USp(6)",
+        "SU(N)"
+      ]
+    },
+    {
+      "claim_id": "all-loop-historical-census",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "anchor": "L282-L414",
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/sources/all-loop/main.tex",
+          "sha256": "6be4980a75ef4af7985f67a8663e4c1cfd008336175e4e156a8a0285d4c8f697",
+          "source_anchor": "L282-L414",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/sources/all-loop/main.tex#L282-L414"
+        },
+        {
+          "anchor": "sec-conclusion",
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "nonperturbative-lift/sources/all-loop/main.tex",
+          "sha256": "6be4980a75ef4af7985f67a8663e4c1cfd008336175e4e156a8a0285d4c8f697",
+          "source_anchor": "sec-conclusion",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/sources/all-loop/main.tex#sec-conclusion"
+        }
+      ],
+      "scope": {
+        "completeness": "Historical aggregate in its stated finite windows only.",
+        "description": "Immutable all-loop manuscript census at the pinned source version, including its repeated conclusion count.",
+        "physical_identification": "Formal holomorphic perturbative statements; physical composite matching is not inferred."
+      },
+      "stated_group": "SU2, SU3, SU4, SO7, SO9, SO11, Sp2, Sp3 and G2 in the manuscript scan windows"
+    },
+    {
+      "claim_id": "public-fortuity-sp3-detector-diagnostics",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "anchor": "L3-L190",
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "algorithms/fortuitous_duals_20261123/enumeration/README.md",
+          "sha256": "681b4aaa41e5b37fbfbaa96c8d434b84ba25fea297d2f00cf1c5441effa7607c",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/enumeration/README.md#L3-L190"
+        },
+        {
+          "anchor": "L1-L26",
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "algorithms/fortuitous_duals_20261123/transpose_detector/README.md",
+          "sha256": "83ea5dbb59e87454d006919824e01cd05cda5e189d3dd8accd328ab1f2446683",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/algorithms/fortuitous_duals_20261123/transpose_detector/README.md#L1-L26"
+        }
+      ],
+      "scope": {
+        "completeness": "Exactly the stated block, input family or finite benchmark; no enlargement beyond its advertised completeness.",
+        "description": "The complete highest-weight block at spacetime-first tuple (3,3,5,0,0), equivalently theta-first (5,0,0;3,3), source length nine. All partition ranks and rational annihilation checks are complete for this block; the modular direct-factorization result retains its distinct field.",
+        "physical_identification": "A formal coefficient certificate or arithmetic benchmark only; no physical Wick bra, Hilbert metric or untwisted matrix element is inferred."
+      },
+      "stated_group": "Sp(3)=USp(6)"
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-bmn-primary-readme-md",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "6e113333b76629fc72efe2f0eec86c138ba27b2a",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/bmn_primary/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6e113333b76629fc72efe2f0eec86c138ba27b2a/algorithms/dual_singlets_20261118/bmn_primary/README.md"
+        },
+        {
+          "commit": "d4608bf0270b7692dff90f154241ac44db9538f0",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/bmn_primary/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d4608bf0270b7692dff90f154241ac44db9538f0/algorithms/dual_singlets_20261118/bmn_primary/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Each table and representation-theoretic argument in the complete public document. Earlier candidate lists are historical and refined by second_odd_generator.md; cochain dimensions are not quantum-map ranks.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "G2",
+        "Sp(2)=USp(4)",
+        "SO(7)",
+        "Sp(3)=USp(6)",
+        "SO(8)",
+        "F4",
+        "SU(3)"
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-b2-level36-readme-md",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "0b2e1a6724361fb2666089bfbe0c1a36a23d48a1",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/b2_level36/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0b2e1a6724361fb2666089bfbe0c1a36a23d48a1/algorithms/dual_singlets_20261118/b2_level36/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Full classical lower-product and raising-parent exclusions, all exact adjacent-rank tables, and the conditional restriction coefficient; the trial-polynomial zero applies only to its stated ansatz.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": "Sp(2)=USp(4)"
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-bmn-primary-second-odd-generator-md",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "6e113333b76629fc72efe2f0eec86c138ba27b2a",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/bmn_primary/second_odd_generator.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6e113333b76629fc72efe2f0eec86c138ba27b2a/algorithms/dual_singlets_20261118/bmn_primary/second_odd_generator.md"
+        },
+        {
+          "commit": "d4608bf0270b7692dff90f154241ac44db9538f0",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/bmn_primary/second_odd_generator.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d4608bf0270b7692dff90f154241ac44db9538f0/algorithms/dual_singlets_20261118/bmn_primary/second_odd_generator.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "All complete odd-column exclusions, exact primary-index inequalities and conditional finite two-generator candidate search. Old version retaining one candidate is superseded by the longer version; it is not a contradictory active bound.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "G2",
+        "Sp(2)=USp(4)"
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-bmn-primary-symplectic-655-readme-md",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "6e113333b76629fc72efe2f0eec86c138ba27b2a",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/bmn_primary/symplectic_655/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6e113333b76629fc72efe2f0eec86c138ba27b2a/algorithms/dual_singlets_20261118/bmn_primary/symplectic_655/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "The complete specified odd source column is zero over Q without a Ward hypothesis. The independent target and proper-connected-subgroup restrictions retain the conditional filtered Taylor interpretation.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": "Sp(2)=USp(4)"
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-bmn-primary-axis-blocks-readme-md",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "6e113333b76629fc72efe2f0eec86c138ba27b2a",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/bmn_primary/axis_blocks/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6e113333b76629fc72efe2f0eec86c138ba27b2a/algorithms/dual_singlets_20261118/bmn_primary/axis_blocks/README.md"
+        },
+        {
+          "commit": "d4608bf0270b7692dff90f154241ac44db9538f0",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/bmn_primary/axis_blocks/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d4608bf0270b7692dff90f154241ac44db9538f0/algorithms/dual_singlets_20261118/bmn_primary/axis_blocks/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "The stated finite classical filtrations, every single-axis and colour-multiplicity table, and their conditional physical interpretation. Later refinement of nine to zero is separately recorded.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "G2",
+        "Sp(2)=USp(4)"
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-taylor-hooks-readme-md",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "0b2e1a6724361fb2666089bfbe0c1a36a23d48a1",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/taylor_hooks/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0b2e1a6724361fb2666089bfbe0c1a36a23d48a1/algorithms/dual_singlets_20261118/taylor_hooks/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "The explicit hook-character inversion, each finite classical table, and conditional physical interpretation under filtered Taylor equivariance. The raw finite-field multiplicities alone are not rational equalities until matching lower bounds are supplied.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "SU(3)",
+        "Sp(2)=USp(4)",
+        "Sp(3)=USp(6)",
+        "SO(7)"
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-taylor-hooks-bmn-633-readme-md",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/taylor_hooks/bmn_633/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/taylor_hooks/bmn_633/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Both complete length-ten classical blocks, rational finite-frame primitive, exact first quantum product relation, all eleven lower-sector Cartan-kernel controls, and stated incoming-degree exclusion.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "SO(7)",
+        "Sp(3)=USp(6)"
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-taylor-hooks-cartan-products-readme-md",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "0b2e1a6724361fb2666089bfbe0c1a36a23d48a1",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/taylor_hooks/cartan_products/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0b2e1a6724361fb2666089bfbe0c1a36a23d48a1/algorithms/dual_singlets_20261118/taylor_hooks/cartan_products/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "The three indicated Taylor components and their exact colour parities; assigning a physical source uses filtered Taylor equivariance. The formal Cartan-image theorem is recorded separately.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "SU(3)",
+        "Sp(2)=USp(4)"
+      ]
+    },
+    {
+      "claim_id": "public-cartan-image-all-groups",
+      "decision": "This is a localization/Cartan-image theorem, not an additional primitive seed. Its graviton products are in the complete formal-H image already included in the joint span.",
+      "immutable_references": [
+        {
+          "commit": "0b2e1a6724361fb2666089bfbe0c1a36a23d48a1",
+          "kind": "git",
+          "path": "algorithms/perturbative_cartan_targets.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0b2e1a6724361fb2666089bfbe0c1a36a23d48a1/algorithms/perturbative_cartan_targets.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "The proof uses the classical localized invariant identity and closed quantum graviton products. The general Cartan-image statement does not use Taylor selection; the three physical source assignments do.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "SU(n+1)",
+        "SO(2n+1)",
+        "USp(2n)",
+        "SO(2n)",
+        "G2",
+        "F4"
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-sp3-omega-readme-md",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/sp3_omega/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/sp3_omega/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Every full incoming derivative grade and all four physical outgoing grades. Formal survival uses exact product spans and degree exclusions; instanton conclusions additionally require exact primary products and filtered superconformal Ward actions.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "Sp(3)=USp(6)",
+        "SO(7)"
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-so7-level24-633-readme-md",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/so7_level24_633/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/so7_level24_633/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Exact source and target pairing plus complete stated finite-field intervals. Equality of150 survivors in the two groups is not a nonperturbative proof.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "SO(7)",
+        "Sp(3)=USp(6)"
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-rank-four-readme-md",
+      "decision": "The Sp4 results are complete terminal level30 blocks with injective Cartan restriction and the vanishing fifth gaugino power; the extra zero-Cartan classes and positive sources are SO9/SO8. No positive Sp4 seed at level<=28 is supplied. Terminal graviton classes are already formal and the level30 states cannot be positive descendants of a level28 state.",
+      "immutable_references": [
+        {
+          "commit": "03fc9a5d8a68a1b70072242a0770335df1d862d3",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/rank_four/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/03fc9a5d8a68a1b70072242a0770335df1d862d3/algorithms/dual_singlets_20261118/rank_four/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Every stated level30 terminal derivative grade and both SO8 reflection parities, rational sources and complete mixed first images. The sixth-power source is an explicit product; the source\u2019s independent-generator status remains open.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "SO(8)",
+        "SO(9)",
+        "Sp(4)=USp(8)"
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-su2-one-second-jet-readme-md",
+      "decision": "The all-rank USp assertion is terminal first-jet Cartan injectivity; the one-second-jet proof is restricted to SU2. It supplies no new primitive Sp4 family. No SU2 calculation is run.",
+      "immutable_references": [
+        {
+          "commit": "0b2e1a6724361fb2666089bfbe0c1a36a23d48a1",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/su2_one_second_jet/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0b2e1a6724361fb2666089bfbe0c1a36a23d48a1/algorithms/dual_singlets_20261118/su2_one_second_jet/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "The complete historical syzygy and finite-degree-generation proof with its exact4 multilinear controls, plus the stated53-block historical scan. No new SU2 calculation is performed.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "SU(2)",
+        "SU(N)",
+        "USp(2N)"
+      ]
+    },
+    {
+      "claim_id": "public-supplement-supplement-tex",
+      "decision": "All explicit Sp threshold rows are fixed Sp2/Sp3. The broader group label does not turn them into an all-rank construction. The explicit lower-weight quantum strip is SO7/Sp3, not Sp4.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "supplement/supplement.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/supplement/supplement.tex"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Complete undeformed-N4 content in Sections S1-S5, the explicit N4point controls inside S6, and Sections S8.2-S8.3; all original rows are preserved and linked. The current canonical status supersedes dated campaign statements.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "SU(2)",
+        "SU(3)",
+        "SU(4)",
+        "SU(N),5<=N<=15",
+        "SO(2N+1)",
+        "Sp(N)",
+        "G2",
+        "all simple Lie algebras for the Gram theorem"
+      ]
+    },
+    {
+      "claim_id": "public-algorithms-dual-singlets-20261118-readme-md",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9",
+          "kind": "git",
+          "path": "algorithms/dual_singlets_20261118/README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9a554a6dbf1792b4f3d552cd24bf1fc6aaaee6e9/algorithms/dual_singlets_20261118/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Every complete terminal and adjacent block and all displayed rank tables. Fixed physical grades, terminal top degree and highest-weight singlet scope are kept distinct.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "SO(7)",
+        "Sp(3)=USp(6)"
+      ]
+    },
+    {
+      "claim_id": "public-readme-md",
+      "decision": "The aggregate Sp4 census has no positive fortuitous seed. The partial j28 row is retained without inferring missing charge-specific answers.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "path": "README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/README.md"
+        },
+        {
+          "commit": "2f268a0fb47a7b17119cda86a95f2fac574648cf",
+          "kind": "git",
+          "path": "README.md",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f268a0fb47a7b17119cda86a95f2fac574648cf/README.md"
+        }
+      ],
+      "scope": {
+        "completeness": "The exact complete/selected/conditional limits are preserved in the full attributed statement and in limitations.",
+        "description": "Every undeformed-N4 root table row, Notes assertion and campaign paragraph. The shared SU4 physical charges and its derivative-free summands are distinguished exactly.",
+        "physical_identification": "No formal result is upgraded to an unconditional physical statement."
+      },
+      "stated_group": [
+        "SU(N),2<=N<=15",
+        "SO(2N+1),1<=N<=5",
+        "Sp(N),1<=N<=5",
+        "G2"
+      ]
+    },
+    {
+      "claim_id": "np-so7-sp3-frame-bound",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "location": "Section 3, handle B; section 7 methods",
+          "path": "nonperturbative-lift/sources/claude/ledger.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/sources/claude/ledger.tex"
+        }
+      ],
+      "scope": {
+        "completeness": "Only the exact quantified domain, objects and hypotheses stated here.",
+        "description": "Attributed November 11 ledger comparison of two perturbative frames. Retain the row wording rather than interpreting its zero lower bound as an equality of exact physical cohomologies.",
+        "physical_identification": "No new physical comparison is inferred by this semantic review."
+      },
+      "stated_group": [
+        "SO(7)",
+        "Sp(3)=USp(6)"
+      ]
+    },
+    {
+      "claim_id": "np-so9-sp4-frame-bound",
+      "decision": "This historical comparison gives a zero forced-lift lower bound only through level19; it is not an explicit Sp4 cohomology family.",
+      "immutable_references": [
+        {
+          "commit": "19cd8718b752b04104d6ff0becee42d580b27ca3",
+          "kind": "git",
+          "location": "Section 3, handle B; section 7 methods",
+          "path": "nonperturbative-lift/sources/claude/ledger.tex",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/19cd8718b752b04104d6ff0becee42d580b27ca3/nonperturbative-lift/sources/claude/ledger.tex"
+        }
+      ],
+      "scope": {
+        "completeness": "Only the exact quantified domain, objects and hypotheses stated here.",
+        "description": "Attributed November 11 ledger comparison of two perturbative frames. Retain the row wording rather than interpreting its zero lower bound as an equality of exact physical cohomologies.",
+        "physical_identification": "No new physical comparison is inferred by this semantic review."
+      },
+      "stated_group": [
+        "SO(9)",
+        "Sp(4)=USp(8)"
+      ]
+    },
+    {
+      "claim_id": "usp4-complete-leading-physical-block",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "b362a657a92a929d13fba7ef102dc29753edcbc9",
+          "kind": "git",
+          "path": "algorithms/physical_block_20261124/README.md",
+          "sha256": "affd6d10cd1a616bdabd05df6d9ae4f9cfabafc821237377b3adac67db7a7618",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b362a657a92a929d13fba7ef102dc29753edcbc9/algorithms/physical_block_20261124/README.md"
+        },
+        {
+          "commit": "b362a657a92a929d13fba7ef102dc29753edcbc9",
+          "kind": "git",
+          "path": "algorithms/physical_block_20261124/MANIFEST.json",
+          "sha256": "0051093d0b36582d8d0a81bb5d59a735421407156041d6804d65c37f917ed2ae",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b362a657a92a929d13fba7ef102dc29753edcbc9/algorithms/physical_block_20261124/MANIFEST.json"
+        },
+        {
+          "commit": "b362a657a92a929d13fba7ef102dc29753edcbc9",
+          "kind": "git",
+          "path": "algorithms/physical_block_20261124/physical_f02_root_review.json",
+          "sha256": "c61a2e5a37045f05b8655909bdee01ea0d7aceb2cfebcb7669ab71a68c833e7a",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b362a657a92a929d13fba7ef102dc29753edcbc9/algorithms/physical_block_20261124/physical_f02_root_review.json"
+        }
+      ],
+      "scope": {
+        "completeness": "The complete explicitly declared finite spaces and every stated equation; limits are recorded separately.",
+        "description": "Full finite-rank SU3-fundamental, dotted-spin-zero block at E=9 and J_L=1. Completeness is for this declared compact symmetry block, including all multiplicities and weights, at its stated coupling order.",
+        "physical_identification": "Only the stated physical coupling order and channel are identified; no instanton or chaos conclusion is inferred."
+      },
+      "stated_group": "USp4 (Sp2)"
+    },
+    {
+      "claim_id": "usp4-first-quantum-physical-comparison",
+      "decision": "The stated constructive/quantum domain is a different fixed group or rank (principally Sp2/Sp3), or an index/control statement. No source cited here supplies a native Sp4 family image at the proposed lower charges. Existing same-group formal classes, proper products and positive descendants are included independently by the complete joint-span engine.",
+      "immutable_references": [
+        {
+          "commit": "b362a657a92a929d13fba7ef102dc29753edcbc9",
+          "kind": "git",
+          "path": "algorithms/physical_block_20261124/f03/REVIEW.md",
+          "sha256": "f63947b35090252489139ee1c607616a2044685a78871c44f1891eba5b2b8e53",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b362a657a92a929d13fba7ef102dc29753edcbc9/algorithms/physical_block_20261124/f03/REVIEW.md"
+        },
+        {
+          "commit": "b362a657a92a929d13fba7ef102dc29753edcbc9",
+          "kind": "git",
+          "path": "algorithms/physical_block_20261124/f03/README.md",
+          "sha256": "8ea583fa15b63670dbc536192d292ee6c736da1b89a418a5a5eaaf817ecd18d2",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b362a657a92a929d13fba7ef102dc29753edcbc9/algorithms/physical_block_20261124/f03/README.md"
+        },
+        {
+          "commit": "b362a657a92a929d13fba7ef102dc29753edcbc9",
+          "kind": "git",
+          "path": "algorithms/physical_block_20261124/f03/channel_receipt.json",
+          "sha256": "d73736dc96ee12866e8d29879d8dfd008aa7293eac0ed7c4b3f125408e81accd",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b362a657a92a929d13fba7ef102dc29753edcbc9/algorithms/physical_block_20261124/f03/channel_receipt.json"
+        },
+        {
+          "commit": "b362a657a92a929d13fba7ef102dc29753edcbc9",
+          "kind": "git",
+          "path": "algorithms/physical_block_20261124/f03/MANIFEST.json",
+          "sha256": "97c383df48f9257742fd4091f82057e18712bcc61dc981c1ac5eb83fa30c9e78",
+          "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b362a657a92a929d13fba7ef102dc29753edcbc9/algorithms/physical_block_20261124/f03/MANIFEST.json"
+        }
+      ],
+      "scope": {
+        "completeness": "The complete explicitly declared finite spaces and every stated equation; limits are recorded separately.",
+        "description": "A complete charge-specific physical composite/current comparison, with every finite-colour relation and relevant mixing through the displayed coupling powers. The independent local contact/dimension Ward argument fixes the full target residue.",
+        "physical_identification": "Only the stated physical coupling order and channel are identified; no instanton or chaos conclusion is inferred."
+      },
+      "stated_group": "USp4 (Sp2)"
+    }
+  ],
+  "weight_dot_first": [
+    1,
+    1,
+    7,
+    2,
+    2
+  ]
+}

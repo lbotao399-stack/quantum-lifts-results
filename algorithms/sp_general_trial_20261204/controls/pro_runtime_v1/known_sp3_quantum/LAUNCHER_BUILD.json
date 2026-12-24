@@ -1,0 +1,26 @@
+{
+  "compile_command": [
+    "cc",
+    "-O2",
+    "-std=c11",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "/workspace/scratch/5464ebb5158b/quantum-lifts-results/algorithms/sp_general_trial_20261204/pro_resource_launcher.c",
+    "-o",
+    "/workspace/scratch/5464ebb5158b/runs/pro-known-sp3-quantum-launcher-01",
+    "-lrt"
+  ],
+  "dependency_bytes": 250434243,
+  "dependency_files": 2708,
+  "dependency_manifest_sha256": "51642a5f92633583c64d90ce1ef60d9ab4558cc2e53b6062446dd1ea4951426d",
+  "does_not_launch_trial": true,
+  "input_manifest_sha256": "0a1ccfacbbc4fd319806ee02f3daa6c2165c83b1d1afc1acd7c6bf4fa8a853a6",
+  "input_root": "/workspace/scratch/5464ebb5158b/runs/pro-known-sp3-quantum-input-01",
+  "launcher": "/workspace/scratch/5464ebb5158b/runs/pro-known-sp3-quantum-launcher-01",
+  "launcher_sha256": "c596b2e441dcdbcecc88158ebbfb8351f326d515f02b34867b33821b604b86e2",
+  "launcher_source_sha256": "83f7a237fa2638b86db0faaeb8b94f8d8062d5094e2a87ff9fa9a7619475ff06",
+  "prepare_source_sha256": "157677d9a4e950a7f263ad4c57eab64f67487f3c8dcb82ff9e482f8666e3ccc7",
+  "schema": "generic-pro-preparation-v1",
+  "target_calculations": 0
+}

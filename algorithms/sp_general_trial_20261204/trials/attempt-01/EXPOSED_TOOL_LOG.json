@@ -1,0 +1,47 @@
+{
+  "schema": "bounded-pro-exposed-tool-log-v1",
+  "seal_commit": "2becb0f49b3a9b3208a885d6d6019bfbce95c96c",
+  "complete_mathematical_tool_calls_during_attempt": [
+    {
+      "tool": "exec_command",
+      "arguments": {
+        "cmd": "exec taskset --cpu-list 0,1,2,3 /workspace/scratch/5464ebb5158b/runs/pro-sp4-attempt-01-launcher /workspace/scratch/5464ebb5158b/runs/pro-sp4-attempt-01-input /workspace/scratch/5464ebb5158b/runs/pro-sp4-attempt-01-output /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python 3a6bc10cac7326f83018b56d6b42d124f64c01fc41c86c887a6b59a868d63799 formal",
+        "workdir": "/workspace/scratch/5464ebb5158b/runs",
+        "yield_time_ms": 1000,
+        "max_output_tokens": 8000
+      },
+      "call_started_utc": "2026-12-03T21:11:24.066Z",
+      "call_returned_utc": "2026-12-03T21:11:25.257Z",
+      "result": {
+        "chunk_id": "1b1e9a",
+        "wall_time_seconds": 1.001276403,
+        "session_id": 80863,
+        "original_token_count": 0,
+        "output": ""
+      }
+    },
+    {
+      "tool": "write_stdin",
+      "arguments": {
+        "session_id": 80863,
+        "chars": "",
+        "yield_time_ms": 45000,
+        "max_output_tokens": 8000
+      },
+      "call_started_utc": "2026-12-03T21:11:44.215Z",
+      "call_returned_utc": "2026-12-03T21:11:58.821Z",
+      "result": {
+        "chunk_id": "e75a52",
+        "wall_time_seconds": 14.501773623,
+        "exit_code": 1,
+        "original_token_count": 430,
+        "output": "bounded trial: elapsed_ns=30035234160 simultaneous_RSS_sample=225542144 tmpfs_allocated=40960\n{\"status\":\"failed_not_accepted\",\"control_mode\":false,\"scientific_gate_award\":0,\"input_manifest_sha256\":\"3a6bc10cac7326f83018b56d6b42d124f64c01fc41c86c887a6b59a868d63799\",\"disclosure_boottime_ns\":22860004811359,\"disclosure_realtime_ns\":1796332284150977118,\"completed_boottime_ns\":22894543478739,\"elapsed_ns\":34538667380,\"worker_cpu_ns\":34489097000,\"supervisor_cpu_ns\":64375000,\"aggregate_cpu_ns\":34553472000,\"worker_exit_code\":1,\"worker_signal\":0,\"enforcement_violation\":false,\"available_cores\":4,\"exact_process_count\":2,\"fork_and_clone_denied\":true,\"worker_AS_hard_bytes\":10737418240,\"supervisor_AS_hard_bytes\":134217728,\"aggregate_RSS_hard_upper_bytes\":10871635968,\"aggregate_RSS_plus_tmpfs_hard_upper_bytes\":15183380480,\"root_metadata_tmpfs_hard_bytes\":16777216,\"simultaneous_RSS_sample_peak_lower_bytes\":322048000,\"sample_count\":349,\"workspace_tmpfs_hard_bytes\":4294967296,\"workspace_allocated_sample_peak_bytes\":311296,\"archive_hard_bytes\":4294967296,\"archive_bytes\":317440,\"engine_bytes\":1160448,\"task_data_hard_upper_bytes\":9144631296,\"worker_CPU_hard_seconds\":14000,\"supervisor_CPU_hard_seconds\":60,\"worker_deadline_seconds\":3540,\"private_network_and_PID_namespaces\":true,\"memory_accounting\":\"simultaneous two-process RSS plus both bounded private tmpfs mounts; unmapped external read-only dependency page cache and kernel slab are not called process RSS; this is a hard upper bound, not an exact cgroup or physical-memory peak\",\"measurement_boundary\":\"launcher entry through verified-output archive fsync; every scientific stage and checker must execute in the sole worker; no external agent tool work is admitted\"}\n"
+      }
+    }
+  ],
+  "functions_wait": "The yielded write_stdin wrapper was resumed with functions.wait; this did not start another process or mathematical tool.",
+  "other_agent_tool_calls_during_attempt": [],
+  "human_interventions_during_attempt": [],
+  "trial_status": "failed_not_accepted",
+  "points_awarded": 0
+}
