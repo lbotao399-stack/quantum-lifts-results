@@ -1,0 +1,173 @@
+{
+  "schema": "su3-constructive-minors-direct-colour-review-v1",
+  "implementation_sha256": "d1895979b9bf7c0f1a4901ce73c612e85ee3e0dc6d8bdb6e16d34017f41f6d35",
+  "seven_archive_sha256": "d76e4a25ffe330d4dac34f5c1ec223d1d0b668a535388ad1354c739aca6aeda6",
+  "seven_decompressed_sha256": "aefb23516122402b65d374dd784d11e7f09e9329c6190ee5c8d203302b662261",
+  "eight_receipt_sha256": "f061ecdd19138b9a149bd0e44722ffd161782aae370c29b993f5eebb578cbc28",
+  "elementary_colour_metric_controls": 3,
+  "cases": [
+    {
+      "length": 7,
+      "selected_columns_zero_based": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "complete_trace_terms_checked": 46186,
+      "matrix_recomputed_from_literal_three_colour_traces": [
+        [
+          0,
+          0,
+          72,
+          0,
+          0,
+          0,
+          -7776,
+          15552
+        ],
+        [
+          -36,
+          0,
+          120,
+          12,
+          24,
+          0,
+          -2592,
+          10368
+        ],
+        [
+          -30,
+          0,
+          0,
+          -6,
+          24,
+          0,
+          2592,
+          -10368
+        ],
+        [
+          0,
+          -6,
+          36,
+          24,
+          -6,
+          6,
+          0,
+          5184
+        ],
+        [
+          -48,
+          0,
+          288,
+          -48,
+          48,
+          0,
+          0,
+          10368
+        ],
+        [
+          0,
+          0,
+          384,
+          -96,
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          -48,
+          -96,
+          48,
+          96,
+          48,
+          0,
+          0
+        ],
+        [
+          -8,
+          8,
+          16,
+          4,
+          -16,
+          -20,
+          0,
+          2592
+        ]
+      ],
+      "exact_determinant_by_permutations": 369768517790072832,
+      "coefficient_method": "Direct three-colour assignments and occupied exterior-coordinate matching; no prior diagonal routine."
+    },
+    {
+      "length": 8,
+      "selected_columns_zero_based": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        12
+      ],
+      "complete_trace_terms_checked": 243,
+      "matrix_recomputed_from_literal_three_colour_traces": [
+        [
+          -576,
+          -144,
+          0,
+          0,
+          216,
+          0
+        ],
+        [
+          -216,
+          -108,
+          0,
+          -36,
+          90,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -288,
+          -144,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -72,
+          -144,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -252,
+          36,
+          -36
+        ],
+        [
+          144,
+          0,
+          240,
+          -120,
+          48,
+          -24
+        ]
+      ],
+      "exact_determinant_by_permutations": 8358844170240,
+      "coefficient_method": "Direct three-colour assignments and occupied exterior-coordinate matching; no prior diagonal routine."
+    }
+  ],
+  "score_change": 0
+}

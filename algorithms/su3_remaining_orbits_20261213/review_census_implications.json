@@ -1,0 +1,52 @@
+{
+  "schema": "independent-su3-census-consequence-review-v1",
+  "passed": true,
+  "implementation_sha256": "004c327f50c7f3fe63f59dda1cce2be26b23c969ab07a424804bc5cfe902940b",
+  "reviewed_packet_sha256": "3266bba1bad5c5bdffd84f8d76ff2acc0bb53987b75e308bf2068401e8fcb693",
+  "complete_native_charge_grid": 7364,
+  "recovered_complete_charges": 6014,
+  "recovered_complete_dimension": 4171675,
+  "new_complete_charges": 0,
+  "unresolved_classical_charges": 1350,
+  "missing_diagram_counts": {
+    "12": 22,
+    "13": 41,
+    "14": 25
+  },
+  "exact_diagram_multiplicities": [
+    {
+      "diagram": [
+        7,
+        5
+      ],
+      "total": 8,
+      "dimensions_by_physical_level": {
+        "30": 24
+      }
+    },
+    {
+      "diagram": [
+        6,
+        6
+      ],
+      "total": 3,
+      "dimensions_by_physical_level": {
+        "30": 3
+      }
+    },
+    {
+      "diagram": [
+        6,
+        5,
+        1
+      ],
+      "total": 28,
+      "dimensions_by_physical_level": {
+        "29": 168,
+        "30": 1008
+      }
+    }
+  ],
+  "scope": "Independent positive strip recurrence and raw complete CSV checks; formal permanence proof reviewed in REVIEW_CENSUS_IMPLICATIONS.md. No claim of a larger complete census.",
+  "score_change": 0
+}

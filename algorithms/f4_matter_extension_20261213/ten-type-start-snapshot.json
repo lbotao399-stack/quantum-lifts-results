@@ -1,0 +1,230 @@
+{
+  "status": "running; no coupled rank or score claim",
+  "snapshot_utc": "2026-12-13T17:08:44.256032+00:00",
+  "local_registration_utc": "2026-12-13T16:55:52Z",
+  "manifest_creation_utc": "2026-12-13T17:01:29.433443439Z",
+  "manifest_write_utc": "2026-12-13T17:01:29.435885987Z",
+  "start_time_precision": "The driver did not record an absolute launch timestamp. These are filesystem timestamps for its initial campaign manifest, written before any native preparation or mathematical stage.",
+  "publication_scope": "Local registration predates the campaign. Public publication follows its start.",
+  "actual_elapsed_cap_seconds": 2700,
+  "work_directory": "/workspace/scratch/7bb92351d208/f4-ten-type-full",
+  "active_command": "python -B algorithms/f4_matter_extension_20261213/ten_type_run.py --work /workspace/scratch/7bb92351d208/f4-ten-type-full --seconds 2700",
+  "campaign_manifest": {
+    "types": [
+      "0006",
+      "0008",
+      "0015",
+      "0024",
+      "0104",
+      "1014",
+      "1015",
+      "1104",
+      "2004",
+      "2006"
+    ],
+    "seconds": 2700,
+    "resource_ceiling": {
+      "simultaneous_cpu_cores": 1,
+      "per_process_address_space_bytes": 12884901888,
+      "total_elapsed_seconds": 3600,
+      "task_data_bytes": 10737418240,
+      "single_file_bytes": 2147483648
+    },
+    "source_sha256": {
+      "algorithms/f4_matter_extension_20261213/ten_type_scalar.cpp": "2ba34bef254e0fc9428b3575ded396dd1c6f6565b5d6fb03f17ab36d6b04233e",
+      "algorithms/f4_matter_extension_20261213/ten_type_kernel.py": "236eed295ad7487fa02b166adfc99a24e57c33d9a66bff5566888f0f177adef3",
+      "algorithms/f4_matter_extension_20261213/ten_type_run.py": "6a244b7d284614916a561c73d8931fd9f5aa1f8f9ed6770bc0138a42fa4724d9",
+      "algorithms/f4_matter_extension_20261213/scalar_pilot.cpp": "7d69dfbcb90010ab24fad8369962d79af9dcf83e4b1d111946f5b30f10af966d",
+      "algorithms/f4_seventh_extension_20261212/core.h": "1abd55299af8a525e12540c1ea37d5641eb1ab4925874e459bb953135dfd0392",
+      "algorithms/f4_seventh_extension_20261212/big.h": "e2fad3db110d8dc7e23fc3c03567e0b93222f89d440f0624e1bf433757c58180",
+      "algorithms/f4_seventh_extension_20261212/exactscalar.h": "40de0c28ee83a251132cbd042e48c8fe450f6a77f2efc3da2aea65fe49b95954"
+    },
+    "score_credit": 0
+  },
+  "control_campaign": {
+    "producer_passed": true,
+    "types": [
+      "0008"
+    ],
+    "measurements": [
+      {
+        "stage": "native",
+        "exit_code": 0,
+        "resource_stop": null,
+        "elapsed_nanoseconds": 7355698745,
+        "reported_user_seconds": "5.267565",
+        "reported_system_seconds": "0.055689999999999996",
+        "children_peak_resident_kib": 18924
+      },
+      {
+        "stage": "compile",
+        "exit_code": 0,
+        "resource_stop": null,
+        "elapsed_nanoseconds": 10501290401,
+        "reported_user_seconds": "9.039622999999999",
+        "reported_system_seconds": "0.712807",
+        "children_peak_resident_kib": 403852
+      },
+      {
+        "stage": "0008-generate",
+        "exit_code": 0,
+        "resource_stop": null,
+        "elapsed_nanoseconds": 369118056,
+        "reported_user_seconds": "0.3245640000000005",
+        "reported_system_seconds": "0.016093000000000024",
+        "children_peak_resident_kib": 403852
+      },
+      {
+        "stage": "0008-select",
+        "exit_code": 0,
+        "resource_stop": null,
+        "elapsed_nanoseconds": 66137510,
+        "reported_user_seconds": "0.03137100000000004",
+        "reported_system_seconds": "0.011762999999999968",
+        "children_peak_resident_kib": 403852
+      },
+      {
+        "stage": "0008-kernel",
+        "exit_code": 0,
+        "resource_stop": null,
+        "elapsed_nanoseconds": 117695477,
+        "reported_user_seconds": "0.07046000000000063",
+        "reported_system_seconds": "0.02740599999999993",
+        "children_peak_resident_kib": 403852
+      },
+      {
+        "stage": "0008-assemble",
+        "exit_code": 0,
+        "resource_stop": null,
+        "elapsed_nanoseconds": 65669257,
+        "reported_user_seconds": "0.027730999999999284",
+        "reported_system_seconds": "0.011476000000000042",
+        "children_peak_resident_kib": 403852
+      },
+      {
+        "stage": "0008-mark",
+        "exit_code": 0,
+        "resource_stop": null,
+        "elapsed_nanoseconds": 32351872685,
+        "reported_user_seconds": "27.404168999999996",
+        "reported_system_seconds": "0.690609",
+        "children_peak_resident_kib": 403852
+      }
+    ],
+    "complete_ten_types": false,
+    "scope": "Native scalar and marked-factor construction. Coupled ghost factors and independent complete equation-rank verification remain mandatory.",
+    "score_credit": 0
+  },
+  "completed_stage_receipts": {
+    "0006-assemble-resource.json": {
+      "stage": "0006-assemble",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 86895106851,
+      "reported_user_seconds": "78.59315900000001",
+      "reported_system_seconds": "5.060179999999999",
+      "children_peak_resident_kib": 1332960
+    },
+    "0006-generate-resource.json": {
+      "stage": "0006-generate",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 178117137752,
+      "reported_user_seconds": "169.06656",
+      "reported_system_seconds": "1.973479",
+      "children_peak_resident_kib": 403728
+    },
+    "0006-kernel-resource.json": {
+      "stage": "0006-kernel",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 517509663,
+      "reported_user_seconds": "0.41922800000000393",
+      "reported_system_seconds": "0.0547740000000001",
+      "children_peak_resident_kib": 403728
+    },
+    "0006-mark-resource.json": {
+      "stage": "0006-mark",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 10352240222,
+      "reported_user_seconds": "7.840665000000001",
+      "reported_system_seconds": "1.328697",
+      "children_peak_resident_kib": 1332960
+    },
+    "0006-select-resource.json": {
+      "stage": "0006-select",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 22614800097,
+      "reported_user_seconds": "21.536588999999992",
+      "reported_system_seconds": "0.4887299999999999",
+      "children_peak_resident_kib": 403728
+    },
+    "0008-assemble-resource.json": {
+      "stage": "0008-assemble",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 108108173,
+      "reported_user_seconds": "0.03641299999998182",
+      "reported_system_seconds": "0.021714999999998597",
+      "children_peak_resident_kib": 1332960
+    },
+    "0008-generate-resource.json": {
+      "stage": "0008-generate",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 217000246,
+      "reported_user_seconds": "0.1651149999999575",
+      "reported_system_seconds": "0.00417500000000004",
+      "children_peak_resident_kib": 1332960
+    },
+    "0008-kernel-resource.json": {
+      "stage": "0008-kernel",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 187785243,
+      "reported_user_seconds": "0.12384500000001708",
+      "reported_system_seconds": "0.03591900000000159",
+      "children_peak_resident_kib": 1332960
+    },
+    "0008-mark-resource.json": {
+      "stage": "0008-mark",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 26299338426,
+      "reported_user_seconds": "24.714968999999996",
+      "reported_system_seconds": "0.3245450000000005",
+      "children_peak_resident_kib": 1332960
+    },
+    "0008-select-resource.json": {
+      "stage": "0008-select",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 39214124,
+      "reported_user_seconds": "0.03209500000002663",
+      "reported_system_seconds": "0.0040399999999998215",
+      "children_peak_resident_kib": 1332960
+    },
+    "compile-resource.json": {
+      "stage": "compile",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 13226287190,
+      "reported_user_seconds": "10.584094",
+      "reported_system_seconds": "0.649697",
+      "children_peak_resident_kib": 403728
+    },
+    "native-resource.json": {
+      "stage": "native",
+      "exit_code": 0,
+      "resource_stop": null,
+      "elapsed_nanoseconds": 5434594544,
+      "reported_user_seconds": "4.644139",
+      "reported_system_seconds": "0.07449",
+      "children_peak_resident_kib": 18924
+    }
+  },
+  "pending_requirement": "Complete all ten scalar types, all native ghost contractions, every marked row, then independent rational coupled rank/kernel verification. Retain all 1117 variables, two old homogeneous freedoms, and both compatibility rows.",
+  "score_credit": 0
+}

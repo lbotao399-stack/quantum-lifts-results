@@ -1,0 +1,95 @@
+{
+  "registered_utc": "2026-12-13T17:27:05.002114+00:00",
+  "objective": "Obtain nonzero literal minors of the unchanged full native classical map by evaluating prospectively fixed source columns only after constructing and certifying the entire native source basis. All6006 source dimensions, all original generators and all complete target-skeleton dimensions remain. The selected coordinates serve only to certify an actual submatrix determinant of that full map.",
+  "native_source_commit": "0b2e1a6724361fb2666089bfbe0c1a36a23d48a1",
+  "native_source_sha256": {
+    "su2_cartan_kernel.cpp": "dbf93c451502ec920ff36817eda29fe6284965e75b37bf1d8097f16fb3a017af",
+    "unitary_parity.cpp": "b84e5afc7d3164867917d37c653bd425487c45eeec2c743bdbcc3316d9c1185c",
+    "native/sha256.json": "e9b4b27cc87fc4970ea43b65db417227695c90c9569a8d065f7c660bfec8f525",
+    "native/core.h": "99d7f3a7defa28bc7856d805afcdcacee00de886c93d66c89debaf2e1e22f226",
+    "native/levels.h": "ea2d3498ff69cdd3ff8d0ae3abd39db797caab2746555b51b34cb1c9158b4161",
+    "native/batch.h": "e14ebe2d7af80db3eab7ffd4d28e41c51a27d703796169a3afa86ebcbe2edf19",
+    "native/trace.h": "57eaf1989bf2dd2fdd7861a896c0095bae5effd17f20aad940922655ba95d900",
+    "native/q1.h": "4f278a520159d500e5d94ecf5cff512d03e5e976e1f3d511fbf9bbaa43b03ead",
+    "native/linalg.h": "1db225bdc51d3c1fce0647a70b9eb77dcacdd522b7c06bf691eb410b0a338777",
+    "native/engine.cpp": "70696f6615383c3d88e585b69570cd4256145da2db58e222faec29aa21ed12ae",
+    "native/d1.h": "8f67e1241a80a345e168ebe88ae854895c933d66499920ac41aa6936ce553aec"
+  },
+  "source_sha256": {
+    "algorithms/su3_remaining_orbits_20261213/native_minor_columns.cpp": "76a2504790a9640a9806190c18028cde6d8f69a1d7de67782ea5fe6591083316",
+    "algorithms/su3_remaining_orbits_20261213/run_minor_columns.py": "7c5a37d7052a1c0d425ba56ab8e78e9e773b4307a98d01533c11f06dccdb3a3e"
+  },
+  "input_sha256": {
+    "algorithms/su3_remaining_orbits_20261213/minor_column_inputs/selection-plan.json": "e53937dead40981e2e01eccdf610e1251d0ca8676143d2295fb683177098d384",
+    "algorithms/su3_remaining_orbits_20261213/minor_column_inputs/length-8-complete-plan.json": "37136b771b0b73ab26d728428f810adfa54a0a4a206cf23b5bc2da8c3b7b0487",
+    "algorithms/su3_remaining_orbits_20261213/minor_column_inputs/length-8-pivot-selection-snapshot.json": "59c761328619d0be1931ab0be483446b8de81436df5be9a346512728cb26bcb9",
+    "algorithms/su3_remaining_orbits_20261213/minor_column_inputs/length-3-complete-plan.json": "2ce616b3f38bc1c091dfb74462277f98b30cdcfc6cdfd1f71d80c9a07f31d0ae",
+    "algorithms/su3_native_continuation_20261213/data/minor-goal-control-y3/attempt-001.stdout.json": "975305d44275740058c1687ba6b61a732f3820b66e66d0cbe2da8d1a27e24bc7",
+    "algorithms/su3_remaining_orbits_20261213/dimension_receipt.json": "8ed348c2d26007f3571979e986a2ed3180cb2554781cce980d2e2173d191e1af"
+  },
+  "cases": {
+    "control-length-3": {
+      "weight": [
+        6,
+        5,
+        1,
+        0,
+        0
+      ],
+      "length": 3,
+      "prime": 1000003,
+      "seed": 1070910198,
+      "selection_plan": "length-3",
+      "evaluated_columns": 36,
+      "complete_source_dimension": 44,
+      "complete_target_dimension": 488,
+      "minor_goal": 20,
+      "same_evidence_reference": "algorithms/su3_native_continuation_20261213/data/minor-goal-control-y3/attempt-001.stdout.json"
+    },
+    "length-8-prime1000003": {
+      "weight": [
+        6,
+        5,
+        1,
+        0,
+        0
+      ],
+      "length": 8,
+      "prime": 1000003,
+      "seed": 874747288,
+      "selection_plan": "length-8",
+      "evaluated_columns": 3180,
+      "complete_source_dimension": 6006,
+      "complete_target_dimension": 2832,
+      "minor_goal": 2180
+    },
+    "length-8-prime1000033": {
+      "weight": [
+        6,
+        5,
+        1,
+        0,
+        0
+      ],
+      "length": 8,
+      "prime": 1000033,
+      "seed": 3596917837,
+      "selection_plan": "length-8",
+      "evaluated_columns": 3180,
+      "complete_source_dimension": 6006,
+      "complete_target_dimension": 2832,
+      "minor_goal": 2180
+    }
+  },
+  "resources": {
+    "cpu_cores": 1,
+    "native_cpu_seconds": 1760,
+    "native_elapsed_seconds": 1800,
+    "address_space_bytes": 6442450944
+  },
+  "resource_provenance": "Same additional scientific-run profile as EXTENDED_REGISTRATION.json. Compilation and total wrapper wall time are recorded separately; no original benchmark or original failed pass is relabelled successful.",
+  "source_frame": "The source-building loop, generator selection, checks and random state match the frozen full-column driver. Selecting already built generators consumes no randomness; target probes and literal q0_rows are unchanged. Final determinant columns are remapped to sorted full-source coordinate indices.",
+  "control_acceptance": "At full source dimension44, evaluate36 registered existing columns including every original21 pivot column, using the exact same native seed and target functional sequence as the independent minor-goal reference. Every outgoing mathematical field and the full-coordinate21 by21 determinant must match.",
+  "acceptance": "A validated nonzero determinant supplies only a rational rank lower bound on the unchanged complete native map. Complete cochain dimensions remain6006 and2832. Claim the2180 lower bound only if actually witnessed; a smaller valid minor is retained as partial evidence. Independent small-control/submatrix audit and registered two-prime replay remain separate prerequisites for the full-map claim.",
+  "score_change": 0
+}

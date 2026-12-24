@@ -1,0 +1,33 @@
+{
+  "schema": "su3-independent-resource-profile-comparison-v1",
+  "original_registration_sha256": "104ae0842d8458dd11af0a1109fe486f6df8d286347c78d3e689e4725e78b63c",
+  "extended_registration_sha256": "27be40793240a687f60a364869b326c5571e61722984728e9d5414f6706b7409",
+  "unchanged_native_cpp_sha256": "20734fe81770058b65f4b8f828d293515b6b2f315591c553db3493b68c950ca3",
+  "wrapper_only_changes_registration_filename": true,
+  "original_resources": {
+    "cpu_cores": 1,
+    "cpu_seconds": 880,
+    "elapsed_seconds": 900,
+    "address_space_bytes": 6442450944
+  },
+  "extended_resources": {
+    "cpu_cores": 1,
+    "cpu_seconds": 1760,
+    "elapsed_seconds": 1800,
+    "address_space_bytes": 6442450944
+  },
+  "same_evidence_all_mathematical_fields_equal": true,
+  "unchanged_original_stopping_goals": {
+    "6-5-1-0-0/3": 20,
+    "6-5-1-0-0/7": 3820
+  },
+  "newly_declared_lower_bound_goals": {
+    "6-5-1-0-0/8": 2180,
+    "6-5-1-0-0/9": 652
+  },
+  "control_complete_source": 44,
+  "control_outgoing_lower_rank": 21,
+  "control_joint_lower_rank": 32,
+  "scope": "Additional unscored scientific runs only. Original failed runs, benchmark budgets and acceptance gates remain unchanged.",
+  "score_change": 0
+}

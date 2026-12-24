@@ -32,19 +32,59 @@ can receive 1117 variables from ten input types. Preserve all of them:
 the two pilot columns cannot be removed before their cross-type
 cancellations are resolved.
 
-The next task is the **full differentiated-scalar and matter map**. Build
-complete scalar highest tensors with all multiplicities and impose the
-literal marked equations. The exact generation through all existing
-shape `(2,2,2)` copies and a full exterior cube reduces the ten-type raw
-seed domain from 710347 to 16576 before the remaining transfer. Complete
-that transfer and the whole coupled output equation, then extend to the
-other output types. Retain both
+The next task is the **full differentiated-scalar and matter map**. The
+[complete spectator representation](../../algorithms/f4_matter_extension_20261213/TEN_TYPE_SPECTATOR_PROOF.md)
+retains all 53 types and 202 copies of shape `(2,2,2)`, with an exact
+inverse into the original exterior coordinates. The two-copy and
+37-copy controls reproduce every expanded native marked coefficient.
+For the ten coupled input types, the complete source has 5208 highest
+columns and its scalar kernel must contain exactly 525 copies. The
+entire ghost-front map has rank 525 on the 1117 original variables;
+all 592 explicit ghost-null directions remain in the calculation.
+
+The published independent compact review has verified all scalar and
+marked equations for the first four complete types, containing
+`37+2+44+39=122` scalar copies. Read the latest immutable receipts before
+repeating later types: phase2 continues the full native transfer checks.
+The [frozen coefficient archive](../../algorithms/f4_matter_extension_20261213/FIRST_FOUR_CERTIFICATE.md)
+contains all exact basis, highest-seed, kernel and marked coefficients
+for these four types, together with all 115 original logs. Its complete
+two-copy restoration reproduces all six dictionaries, all 60 expanded
+precursor files and every native scalar and marked coefficient using
+only archived sources. Large precursor files omitted from the archive
+are explicitly distinguished from the actual coefficient payloads.
+The original one-hour profile closed incomplete and stays failed. Its
+[closeout](../../algorithms/f4_matter_extension_20261213/ten-type-original-budget-closeout.json)
+and the separate prospective
+[phase2 registration](../../algorithms/f4_matter_extension_20261213/TEN_TYPE_PHASE2_REGISTRATION.json)
+preserve the original resource accounting. The first 118-copy independent
+review failed at Python's integer rendering limit; its separately
+registered encoding retry changes no rational entry or resource cap.
+
+A proposed full-kernel dimension-saturation method is under independent
+review. It may replace a redundant full transfer replay only after the
+complete native source frame, literal selected entries, full rational
+kernel, and independently known Schur character all pass. Retain all
+original coordinates and failed profiles. Complete the whole coupled
+output equation, then extend to the other output types. Retain both
 homogeneous dual freedoms and both composed compatibility rows. One
 formulation has `30112+2=30114` dual variables. Equivalently retain all
 five old kernel columns as parameters and solve the full family with
 `30112+5=30117` coefficients; surjectivity onto the three old scalar values
 is a sufficient zero-map certificate. Failure of that sufficient test is
 not automatically a nonzero differential for the specified target.
+
+The [independently verified global plan](../../algorithms/f4_matter_extension_20261213/GLOBAL_PLAN_REVIEW.md)
+contains 159737 complete highest columns across all 190 scalar types,
+including 126002 columns in the 97 ghost-active types. It retains all
+30112 coupled variables. There are 190 possible adjoint output labels;
+97 have nonzero literal exterior-four weight spaces and 93 vanish by
+that exact selection rule. Shared variables must remain coupled across
+all outputs. Independent block ranks cannot be summed as if their
+variables were disjoint. The full
+[dual-witness criterion](../../algorithms/f4_matter_extension_20261213/DUAL_WITNESS_ACCEPTANCE.md)
+states the required exact equations and preserves the entire affine
+correction family for the following order.
 
 The original augmented membership problem remains `(658486+2) by
 5584247`, with the rank of the two composed rows still unknown. Only after
@@ -53,35 +93,45 @@ of dimension 16449134 decide the next incoming map. A positive fourth
 differential must certify both endpoint pages and every earlier image.
 The ghost-domain result alone earns zero points.
 
-## SU3: five remaining routed second maps
+## SU3: second-order window complete; remaining census and first maps
 
-The registered level-29 chain is completely zero at all lengths and both parities ([PR20](../../algorithms/su3_ward_full_chain_20261213/README.md)). The latest [degree-eleven/twelve continuation](../../algorithms/su3_ward_next_20261213/RESULTS.md) completes the full native Ward identity through twelve active slots, with independent rational checks. Three weight exclusions and six further exclusions using the already proved closed width-three source modules leave five routed orbits. At the two possible length-four source charges the complete classical kernel vanishes by the literal field-strength commutator argument. Thus no length-four source contributes and the Ward bound of twelve suffices at all remaining lengths.
+The [accepted complete two-prime proof](../../algorithms/su3_remaining_orbits_20261213/REVIEW_FIVE_ORBIT_ACCEPTANCE.md)
+settles the last five source orbits and all 27 raw charge arrows. Together
+with the earlier disjoint batches, `3+4+9+5=21` rotation orbits and all
+150 raw arrows have zero second-page rank. The complete SU3 second-order
+inventory through physical level 30 is exhausted. Do not rerun these
+maps or treat a supporting zero result as the positive-map gate F-E05.
 
-The five remaining source weights are (1,0,5,4,4), (2,0,5,4,3), (2,0,4,4,4), (1,1,5,4,3), (1,1,4,4,4). The three possible nonzero diagram pairs are (5,3,3,3)->(7,5), (4,4,3,3)->(6,6), (4,3,3,3,1)->(6,5,1). Prioritize an actual complete native page-map or closed-source/target argument on these three pairs, preserving all homogeneous corrections and earlier images. A negative result is not a new F-E05 point. Do not rerun the already complete registered chain or another terminal rank.
+At auxiliary ordinary highest weight `(6,5,1,0,0)`, the exact complete
+classical dimensions by lengths one through twelve are
+`0,0,0,4,2,19,8,6,0,0,0,0`. Every Cartan kernel is zero. The decisive
+length-eight native minor has order 2180 at both registered primes
+1000003 and 1000033, with determinants 570788 and 95008. Exact classes
+and complete cross-length dimension saturation promote the modular
+lower bounds to characteristic-zero ranks. All input coordinates,
+finite-colour relations, source corrections and earlier images remain.
+The detecting weight has physical level 35; this auxiliary proof does
+not establish a complete census at that physical level.
 
-The [complete mixed target method](../../algorithms/su3_remaining_orbits_20261213/CARTAN_METHOD.md)
-uses ordinary highest weight `(6,5,1,0,0)`, which contains every copy of
-the three remaining target diagrams. Complete target lengths one through
-six and eleven through twelve have zero Cartan kernel. The new mixed
-length-five and six certificates are
-`2166-442-1724=0` and `5292-1722-3570=0`, independently reproduced at both
-primes. Their [two](../../algorithms/su3_native_continuation_20261213/CLOSED_CLASSES.md)
-and [nineteen](../../algorithms/su3_native_continuation_20261213/CLOSED_SIX.md)
-explicit classes form complete bases. All coefficients and exact Cartan
-determinants are published. Earlier length-four and pure-dotted controls
-remain attributed to their prior public branch.
+The [independent census audit](../../algorithms/su3_remaining_orbits_20261213/REVIEW_CENSUS_IMPLICATIONS.md)
+fixes total multiplicities 8, 3 and 28 for Taylor diagrams `(7,5)`,
+`(6,6)` and `(6,5,1)`. All three are formally permanent. Their 1203
+dimensions in the existing window are not asserted as an additive
+increase over earlier partially known protected subspaces. No new whole
+charge block is completed: coverage remains **6014/7364**, with 1350
+incomplete charges. All 52 candidate first-order rotation orbits retain
+an unclassified Ward partner. The exact remaining Taylor list contains
+22 degree-twelve, 41 degree-thirteen and 25 degree-fourteen diagrams;
+every missing diagram is listed for each native charge in the
+[complete census receipt](../../algorithms/su3_remaining_orbits_20261213/census_implications_20261213.json).
 
-At this pinned checkpoint, target lengths seven through ten remain open.
-Cartan restriction is identically zero on the full cochain spaces at
-length at least nine. The already certified final edge has rank 92;
-a preceding outgoing minor of order 652 would therefore settle length ten
-by `744-652-92=0`. Check the latest branch receipts before another run.
-The selected-native-minor driver retains the complete source and records
-lower bounds only; unused target evaluation functionals never turn a
-partial rank into an exact answer. Preserve every timed-out attempt and
-its recorded cap. Any separate prospective resource profile must include
-a versioned same-evidence comparison and must not change an original
-benchmark budget or earn a performance point.
+For census progress, solve those complete missing multiplicity and
+first-page spaces, then all proper-product and translation quotients.
+SU4 through level 28 and the named other-group targets remain mandatory.
+For a positive second differential, first register a new candidate
+outside the exhausted SU3-through-30 window, including its complete
+endpoint pages and every lower image. Preserve all earlier resource
+failures and use prospective versioned profiles for any new calculation.
 
 ## Orthogonal and other eligible gates
 

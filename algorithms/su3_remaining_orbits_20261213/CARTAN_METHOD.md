@@ -51,10 +51,39 @@ are the immutable eleven source files listed in `CARTAN_REGISTRATION.json`.
 The filename of the historical driver does not choose the gauge group:
 the command explicitly passes `SU3`. Every attempt has a fixed seed and
 retains its output, exit status, timings and hashes. The resource limits
-are prospective. Incomplete attempts are retained and do not certify a
-length block. `cumulative_peak_rss_kib` is the maximum of all previously
+are prospective. Incomplete attempts are retained. A finalized, hashed
+checkpoint containing a nonzero native minor can certify its rank lower
+bound, even when later rows were not evaluated. A changing live checkpoint
+is excluded from the combined proof. A timeout without a selected minor
+does not certify a map rank. `cumulative_peak_rss_kib` is the maximum of all previously
 completed children, including compilation, rather than a separate peak
 measurement of one mathematical solve.
+
+Complete explicit cocycles give a second exact route to the joint bound.
+The rank of the joint outgoing map equals the outgoing classical rank plus
+the rank of Cartan restricted to the classical kernel. Consequently, if
+complete closed representatives have independent Cartan images, their
+number adds to any witnessed outgoing-rank lower bound. This keeps the
+complete native domain and needs no additional native Cartan row sweep.
+The registered literal calculations currently give independent counts
+`2,19,8,6` at lengths `5,6,7,8`, respectively. Their exact integer Cartan
+determinants are `-663552`, `-84495767949234467194240606666752`,
+`369768517790072832`, and `8358844170240`. The length-seven certificate
+retains the inherited primitive's full finite-colour residual identities;
+it does not claim their unreduced free-trace polynomials vanish.
+
+The aggregation script authenticates the complete coefficient receipts,
+reconstructs each selected Cartan matrix from its saved polynomials, and
+recomputes its integer determinant over the rationals. The two closed
+classes fix length-five cohomology exactly at two, and the nineteen closed
+classes fix length-six cohomology exactly at nineteen. Length seven is
+also complete at both registered primes: the incoming rank `3551`, outgoing
+rank `3820` and eight independent closed Cartan images give
+`7379-3551-3820=8` and zero Cartan kernel. The finalized length-eight
+outgoing lower bound is `2174`; a witnessed rank `2180` would settle both
+length eight and length nine. The separately registered selected-column
+calculations retain the full `6006`-coordinate source and are described in
+[MINOR_COLUMNS.md](MINOR_COLUMNS.md).
 
 ## Consequence for the full second page
 
@@ -103,11 +132,12 @@ cohomology. This preserves every trace relation and both parities.
 
 Thus the joint rank at these lengths equals the outgoing classical rank.
 For example, the original completed length-eleven and twelve minors give
-the exact ranks `92` and `6` on the last two nonzero edges. An independently
-certified rank `652` at the preceding edge would imply the complete
-length-ten equality `744-652-92=0`; until that preceding edge is computed,
-this implication is conditional. It is unnecessary to regenerate an
-already certified tail edge merely to append identically zero Cartan rows.
+the exact ranks `92` and `6` on the last two nonzero edges. The preceding
+rank `652` is now independently certified at both registered primes, so
+length ten is settled by the complete equality `744-652-92=0`. Length nine
+still depends on its incoming edge from length eight. It is unnecessary
+to regenerate an already certified tail edge merely to append identically
+zero Cartan rows.
 
 ## Reproduction
 
