@@ -12,6 +12,8 @@ At [level 18 in the $SU(4)$ sum-of-cubes theory](algorithms/quantum_fortuity_202
 
 At [level 22 in the same theory with six colours](algorithms/quantum_fortuity_20261224/SIX.md), twelve more independent classical products or sums of products become primitive at second order. A [different choice of scalar traces](algorithms/quantum_fortuity_20261224/THIRD.md) delays pairing until third order at all dimensions from eight on. At six and seven colours that class has an alternative product ancestor. The [six scalar bilinears](algorithms/quantum_fortuity_20261224/SUPPORT.md#the-spectator-experiment) distinguish extension, fortuity and lifting.
 
+At [level 26 with eight colours](algorithms/quantum_fortuity_20261224/EIGHT.md), the second equation leaves two candidates and the third selects one linear combination in the ratio $88:-3$. Permuting the flavours gives three primitive classes. The [scalar backgrounds](algorithms/quantum_fortuity_20261224/LOCUS.md) explain the subtraction of two traces. Both candidates have [the same support](algorithms/quantum_fortuity_20261224/VACUA.md), so the final ratio needs the quantum calculation.
+
 In Leigh–Strassler theory, a [four-colour trace identity](algorithms/quantum_fortuity_20261224/DIRECTIONS.md) allows a state to survive a broken flavour symmetry. The same cubic controls a [three-colour product lost at two loops](algorithms/quantum_fortuity_20261224/RELATION.md) and its [orders along deformations](algorithms/quantum_fortuity_20261224/ARCS.md). In [orthogonal SQCD](algorithms/quantum_fortuity_20261224/SQCD.md) a residual photon accounts for the entire odd Hall–Littlewood sector of the first interacting differential.
 
 ## Higher differentials

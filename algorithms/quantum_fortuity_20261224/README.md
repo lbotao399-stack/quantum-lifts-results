@@ -1,6 +1,6 @@
 # Quantum fortuity at fixed charge
 
-[Repository](../../README.md) · [Original proposal](../quantum_ring_strict_audit_20261204/QUANTUM_FORTUITY_PROPOSAL.md) · [Rank theorem](RANK.md) · [Quantum versus classical](CHANGE.md) · [Two-loop example](BIRTH.md) · [Six colours](SIX.md) · [Third differential](THIRD.md) · [Level-18 count](CENSUS.md) · [Physical index](INDEX.md) · [Beyond maximal supersymmetry](LEIGH.md)
+[Repository](../../README.md) · [Original proposal](../quantum_ring_strict_audit_20261204/QUANTUM_FORTUITY_PROPOSAL.md) · [Rank theorem](RANK.md) · [Quantum versus classical](CHANGE.md) · [Two-loop example](BIRTH.md) · [Six colours](SIX.md) · [Eight colours](EIGHT.md) · [Third differential](THIRD.md) · [Level-18 count](CENSUS.md) · [Physical index](INDEX.md) · [Beyond maximal supersymmetry](LEIGH.md)
 
 ## Which states owe their existence to finite rank?
 
@@ -25,9 +25,11 @@ At [six colours and level 22](SIX.md) there are twelve more primitive directions
 * $O_Y(\operatorname{Tr}Y^2)^2$ has a [replacement](POWER.md) by a product of surviving factors. Its original ancestor has a [third differential](THIRD.md) starting at eight colours.
 * $O_Y\operatorname{Tr}Y^2\operatorname{Tr}X^2$ survives at six colours and has no extending or factored completion. Both ways of combining $O_Y$ with just one of its traces still lift. Every higher colour dimension has a nonzero second differential on the displayed expression.
 
-The [complete bilinear test](SUPPORT.md#the-spectator-experiment) has a third outcome. With $Z$ the remaining flavour, $O_Y\operatorname{Tr}Y^2\operatorname{Tr}(XZ)$ lifts at second order. At both four and six colours the same three bilinears kill the reduced leading term in the classical calculation. The other three can still have different quantum fates.
+The [complete bilinear test](SUPPORT.md#the-spectator-experiment) has a third outcome. With $Z$ the remaining flavour, $O_Y\operatorname{Tr}Y^2\operatorname{Tr}(XZ)$ lifts at second order. At four, six and eight colours the same three bilinears containing the active flavour kill its last nonzero reduced scalar multiple in classical cohomology. The other three bilinears can still have different quantum fates.
 
-At $N=2q$ the [matrix identity](SUPPORT.md) localizes the last nonzero scalar multiple of the reduced leading term to $Y=0$. There every ordinary D-flat solution of the cubic equations has [unbroken gauge rank at least $q-1$](SUPPORT.md#which-ordinary-vacua-can-support-it). The leading polynomial vanishes on all ordinary scalar solutions but remains nonzero in cohomology near an explicit solution.
+At [eight colours and level 26](EIGHT.md) two linear combinations survive the first two equations. Each separately pairs at third order. The ratio $88:-3$ cancels the two images, giving **three primitive directions** under flavour permutations. They first lose their higher-colour ancestors at second order.
+
+At $N=2q$ the [matrix identity](SUPPORT.md) localizes the last nonzero scalar multiple of the reduced leading term to $Y=0$. There every ordinary D-flat solution of the cubic equations has [unbroken gauge rank at least $q-1$](SUPPORT.md#which-ordinary-vacua-can-support-it). The leading polynomial vanishes on all ordinary scalar solutions but its cohomology is nonzero [near every such vacuum with $Y=0$](VACUA.md). At earlier scalar powers one can [reduce the calculation by two colours for each unit of matrix rank](LOCUS.md). A second six-colour generator can be detected near a fully broken vacuum. At eight colours the two candidates have identical support even though only one combination survives.
 
 ## How many survive this test?
 
@@ -47,6 +49,7 @@ Here $j=2(E+J_L)$ uses radial energy $E$ and left spin weight $J_L$. The second 
 |---|---|---|
 | [Leigh–Strassler $SU(4)$, $j=18$](MATCHING.md) | Eleven primitive directions first fail to extend at second order. | Nine composites survive the loss of a constituent. |
 | [Leigh–Strassler $SU(6)$, $j=22$](SIX.md) | Twelve primitive directions first fail to extend at second order. | The exchange-even and exchange-odd tests give the same two linear combinations. |
+| [Leigh–Strassler $SU(8)$, $j=26$](EIGHT.md) | Three primitive directions first fail to extend at second order. | A third-order equation fixes the relative coefficient on each line. |
 | [$SO(9)$, $j=32$](ONE_STEP.md#the-double-zero) | In one multiplicity space 10 states survive, 8 are leading products, 1 more is obtained after two divisions and 1 stays outside. | A product gains a direction. All ten states remain on the bound in the formal calculation. |
 | [$SU(3)$, $j=72$](PAIR.md) | The zero-dotted source has $972\to938\to937$ classes including both signs. The 937 split into 847 stable dimensions and 90 independent cosets in this projection. | A state pair is removed. The direct two-loop action is needed for closure. |
 | [Leigh–Strassler $SU(3)$, $j=14$](RELATION.md) | For generic couplings the primary product $3A-B$ is hit by $d_2$ and the total derivative $A+B$ survives. | A product is lost. Here the direct action vanishes and the first correction supplies the second obstruction. |
@@ -70,7 +73,7 @@ python3 -B verify.py
 python3 -B cusp_replay.py
 ~~~
 
-[verify.py](verify.py) checks [106 pinned files](inputs.sha256) and runs [31 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
+[verify.py](verify.py) checks [106 pinned files](inputs.sha256) and runs [31 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. The separate [level-26 calculation](EIGHT.md#reproduction) uses `python3 -B level26/verify.py` for the [three projections](level26/receipt.txt). Run `python3 -B locus.py` for the [scalar checks](locus.txt). [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
 
 | Calculation | Implementation |
 |---|---|

@@ -1,6 +1,6 @@
 # Two scalar traces postpone the pairing by one order
 
-[Quantum fortuity](README.md) · [Twelve six-colour generators](SIX.md) · [One scalar trace](COLOUR18.md) · [The replacement at all colours](POWER.md) · [Calculation](third22.py)
+[Quantum fortuity](README.md) · [Twelve six-colour generators](SIX.md) · [Eight-colour cancellation](EIGHT.md) · [One scalar trace](COLOUR18.md) · [The replacement at all colours](POWER.md) · [Calculation](third22.py)
 
 Use the same $\mathcal N=1$ interaction $\bar W=\operatorname{Tr}(X^3+Y^3+Z^3)/3$. For the trace dual $A$ paired with $X$ set
 $$
@@ -16,6 +16,8 @@ $$
  \end{aligned}
 $$
 The first two statements use [level 14](FERMAT.md#a-two-loop-cancellation-in-a-surviving-state) and [level 18](COLOUR18.md). The last is the entire third differential in the phase and charge-conjugation sector below, before imposing finite identities. Its direct $Q_3$ and $Q_2$ terms vanish. The first correction to the supercharge acts three times, with two intervening solutions of the lower equations.
+
+After multiplication by $\operatorname{Tr}(YZ)$ the third partner persists at eight colours. The [level-26 calculation](EIGHT.md) finds a different source for this partner in the finite theory. Their combination survives.
 
 ## The two independent derivative combinations
 

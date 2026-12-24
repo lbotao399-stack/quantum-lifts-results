@@ -1,6 +1,6 @@
 # Where the leading class can survive
 
-[Scalar power theorem](POWER.md) · [Four colours](DRESSING.md) · [Six colours](SIX.md) · [Trace verification](support.py) · [Mixed spectator](contrast.py)
+[Scalar power theorem](POWER.md) · [Four colours](DRESSING.md) · [Six colours](SIX.md) · [Eight colours](EIGHT.md) · [Exact scalar support](LOCUS.md) · [Trace verification](support.py) · [Mixed spectator](contrast.py)
 
 In the cubic theory take $N=2q\ge4$ and a scalar $X$ with trace-dual fermion $A$. With the [original phases](CUBIC.md#the-operator) write
 $$
@@ -27,15 +27,15 @@ $$
 $$
 To see this in the full tree complex, specialize $Z=-X$ with its dual equal to $A$, put $Y$ diagonal with $q$ entries of each sign $+1,-1$, and set its dual and the gauge antifield to zero. The commutators in the variation of the gauge antifield cancel. The split of the dual of $Y$ vanishes, and the displayed class becomes $N^k[t^{q-2}R_X]$ in the one-flavour test. Exactness in the full complex would imply exactness there. This also explains why a scalar expectation value in a *different* flavour can be harmless.
 
-For each $X$ multiply $t^{q-2}O_0$ by any of the six scalar bilinears. The table concerns leading classes in the ordered quantum complex. The first row has an alternative completion by surviving factors, from the boxed relation. The second row gives new generators. The last row distinguishes the two ranks.
+For each $X$ multiply $t^{q-2}O_0$ by any of the six scalar bilinears. The table concerns leading classes in the ordered quantum complex. The first row has an alternative completion by surviving factors, from the boxed relation. The second and third rows distinguish the three ranks.
 
-| Bilinear | $N=4$, level 18 | $N=6$, level 22 |
-|---|---|---|
-| $\operatorname{Tr}X^2,\operatorname{Tr}(XY),\operatorname{Tr}(XZ)$ | Extends | Extends |
-| $\operatorname{Tr}Y^2,\operatorname{Tr}Z^2$ | Primitive fortuitous | Primitive fortuitous |
-| $\operatorname{Tr}(YZ)$ | Primitive fortuitous | Lifts at order two |
+| Bilinear | $N=4$, level 18 | $N=6$, level 22 | $N=8$, level 26 |
+|---|---|---|---|
+| $\operatorname{Tr}X^2,\operatorname{Tr}(XY),\operatorname{Tr}(XZ)$ | Extends | Extends | Extends |
+| $\operatorname{Tr}Y^2,\operatorname{Tr}Z^2$ | Primitive fortuitous | Primitive fortuitous | Lifts at order three |
+| $\operatorname{Tr}(YZ)$ | Primitive fortuitous | Lifts at order two | Lifts at order three |
 
-All entries in the first row are nonzero. Use the [two opposite eigenvalues](POWER.md#why-the-replacement-is-nonzero), setting the second participating scalar equal to $X$ and its dual equal to $-A$. Use the same two-flavour assignment for the square. In the second and third rows the nonzero classes with $R_X$ substituted for $O_0$ follow from [four colours](DRESSING.md), [six colours](SIX.md), or the nonzero differential below. The six bilinears have distinct cube-root characters. Thus the first row is the **entire bilinear annihilator** of $[t^{q-2}R_X]$ at both ranks.
+All entries in the first row are nonzero. Use the [two opposite eigenvalues](POWER.md#why-the-replacement-is-nonzero), setting the second participating scalar equal to $X$ and its dual equal to $-A$. Use the same two-flavour assignment for the square. In the second and third rows the nonzero classes with $R_X$ substituted for $O_0$ follow from [four colours](DRESSING.md), [six colours](SIX.md), [eight colours](EIGHT.md) or the nonzero differential below. The six bilinears have distinct cube-root characters. Thus the first row is the **entire bilinear annihilator** of $[t^{q-2}R_X]$ at all three ranks.
 
 At six colours the [mixed calculation](contrast.py) gives, for the [level-14 partner](FERMAT.md#a-two-loop-cancellation-in-a-surviving-state) $P$ and the tree and triangle factors $c_0,c_1$,
 $$
@@ -45,7 +45,7 @@ $$
 $$
 This is the phase $(0,1,1)$, with negative charge conjugation and positive $Y,Z$ exchange. On the two correction rows of [the level-22 test](SIX.md#survival-and-alternatives), there are 16,764 and 6,761 columns. The rank before identities is 12,061. Subtracting eight times the displayed target from the triangle on the source gives a column in this span. The 19 independent identities in the last output add 17 to the rank. Including the 402 in the middle output brings this increment to 228. The target adds one more. The source and all possible corrections have too few active slots for a direct $Q_2$ contribution.
 
-The last two rows have identical behaviour under the tree annihilator test. Their partners have different first preimages. Hence deciding where a classical class can be seen on scalar backgrounds does not decide quantum fortuity.
+The last two rows have identical behaviour under the tree annihilator test. At six colours their partners have different first preimages. At eight colours only the distinct spectators permit [a cancellation with the trace difference](EIGHT.md#repeating-the-spectator-flavour) in the two-source test. Hence deciding where a classical class can be seen on scalar backgrounds does not decide quantum fortuity.
 
 ## Which ordinary vacua can support it?
 
@@ -60,7 +60,7 @@ Every ordinary D-flat background on this locus leaves a continuous gauge group. 
 $$
  \operatorname{rank}(\text{unbroken gauge group})\ge q-1 .
 $$
-The bound is sharp on the displayed scalar locus. In block $i$ take $Y=\operatorname{diag}(1,-1)$ and $Z$ real symmetric with diagonal $(\cos\theta_i,-\cos\theta_i)$ and off-diagonal entries $\sin\theta_i$. Choose distinct $\theta_i$ in $(0,\pi)$. The blocks are irreducible and inequivalent by their anticommutator eigenvalues $2\cos\theta_i$. This proves sharpness for the locus, without claiming the class has a nonzero germ on every block configuration.
+The bound is sharp on the displayed scalar locus. In block $i$ take $Y=\operatorname{diag}(1,-1)$ and $Z$ real symmetric with diagonal $(\cos\theta_i,-\cos\theta_i)$ and off-diagonal entries $\sin\theta_i$. Choose distinct $\theta_i$ in $(0,\pi)$. The blocks are irreducible and inequivalent by their anticommutator eigenvalues $2\cos\theta_i$. This proves sharpness for the locus. The [local cohomology calculation](VACUA.md) further proves that the reduced class itself has a nonzero germ at every point of this locus. For the [earlier powers](LOCUS.md) the allowed matrix ranks of $X$ are larger.
 
 In particular the six-colour leading class with the extending product removed is invisible to evaluation on ordinary scalar solutions. It can remain nonzero **near** a solution with unbroken gauge symmetry. The distinction is between substituting the field equations and taking cohomology of their supercharge variations.
 

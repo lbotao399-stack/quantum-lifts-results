@@ -1,6 +1,6 @@
 # Twelve quantum fortuitous generators at six colours
 
-[Definition](README.md) · [Four-colour example](BIRTH.md) · [Third differential](THIRD.md) · [Which spectators work?](SUPPORT.md#the-spectator-experiment) · [Product exclusion](lower22.py) · [Rank test](birth22.py)
+[Definition](README.md) · [Four-colour example](BIRTH.md) · [Third differential](THIRD.md) · [Eight colours](EIGHT.md) · [Which spectators work?](SUPPORT.md#the-spectator-experiment) · [Product exclusion](lower22.py) · [Rank test](birth22.py)
 
 In the $\mathcal N=1$ sum-of-cubes theory take **any ordered pair** of distinct scalar flavours $X,Y$ with trace-dual fermions $A,B$. Write
 $$
@@ -42,7 +42,7 @@ On **every ordinary solution of the scalar F-term equations** this polynomial va
 $$
  [t_Xt_Y R_Y]\ne0,\qquad [t_Xt_Y^2R_Y]=0 .
 $$
-The first follows from exclusion of all alternate ancestors below, the second from the [power identity](POWER.md). In fact [every matrix entry of $Y$ kills the first class](SUPPORT.md), and the class has a nonzero germ on a locus with continuous unbroken gauge symmetry. Likewise one can replace both $O_X,O_Y$ in the other generator by $R_X,R_Y$ without changing its coset. These statements describe the leading terms. They do not identify ordinary multiplication with the interacting product. In [orthogonal SQCD](SQCD.md) the odd class can instead be detected directly at a Higgs background by the residual gaugino.
+The first follows from exclusion of all alternate ancestors below, the second from the [power identity](POWER.md). In fact [every matrix entry of $Y$ kills the first class](SUPPORT.md), and the class has a nonzero germ on a locus with continuous unbroken gauge symmetry. Likewise one can replace both $O_X,O_Y$ in the other generator by $R_X,R_Y$ without changing its coset. This second reduced expression has [a nonzero germ on a fully broken vacuum](LOCUS.md#two-quantum-tests-on-the-same-background). The first has [a nonzero germ throughout the $Y=0$ locus](VACUA.md). These statements describe the leading terms. They do not identify ordinary multiplication with the interacting product. In [orthogonal SQCD](SQCD.md) the odd class can instead be detected directly at a Higgs background by the residual gaugino.
 
 ## The four pairings
 
