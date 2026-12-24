@@ -6,6 +6,8 @@ Which classical supersymmetric operators pair up when the coupling is turned on?
 
 ## The two-loop lift
 
+In [$SU(3)$ at level 100](algorithms/su3_collision_20261224/README.md), 34 of 2,744 classes in the specified source lift at first order. One more lifts at second order. Two copies of a translated scalar discriminant delay the lift of the excited class. The [same rank-one map](algorithms/su3_collision_20261224/WALLS.md) occurs in one full weight pair at every even level from 100. [Coefficient test](algorithms/su3_collision_20261224/REVIEW.md) · [Replay](algorithms/su3_collision_20261224/receipt.txt)
+
 In undeformed four-dimensional $\mathcal N=4$ super Yang–Mills, the [$G_2$ singlet at level 36](algorithms/g2_d2_20261219/README.md) has thirteen letters. For the classical supercharge $Q_0$ and its ordered corrections $Q_1,Q_2$, a representative $O_0$ and first correction $O_1$ obey
 
 $$
@@ -43,6 +45,8 @@ The differentials $d_1,d_2$ act on successive cohomology pages. On the [free rad
 [Holomorphic and topological Feynman diagrams](https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams) derives and evaluates graph kernels. Its [excited $SU(2)$ tower](https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams/blob/main/subject/physics/bps/tower/second.md) has a functional that annihilates the direct two-loop term. Here the [first $G_2$ functional](algorithms/g2_d2_20261219/README.md) detects both terms. This repository holds the finite-colour complexes, charge tables, lift certificates and duality tests. [All-loop holomorphic kernels](https://github.com/lbotao399-stack/All-loop-holomorphic-kernels) supplies the operator conventions.
 
 ## Scope and verification
+
+[All nine version 2.0 tests](research-roadmap/SCORECARD.md) now pass. The tests concern three specific formal results. The full BPS spectrum and physical S-duality remain open.
 
 [Current scorecard](research-roadmap/SCORECARD.md) · [Three research goals](research-roadmap/README.md) · [First mixed products at level 30](algorithms/so7_sp3_mixed_20261223/README.md) · [Criterion for product division](algorithms/relative_division_20261223/README.md) · [All-rank magnetic theorem](algorithms/so_sp_magnetic_20261223/README.md) · [Second-order closure in $SU(3)$](algorithms/su_higher_20261223/README.md)
 

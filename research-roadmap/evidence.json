@@ -1,6 +1,6 @@
 {
   "rubric_version": "2.0",
-  "assessment_date": "2026-12-23",
+  "assessment_date": "2026-12-24",
   "gates": {
     "T1": {
       "status": "met",
@@ -137,54 +137,76 @@
     "U1": {
       "status": "met",
       "outcome": "survivor",
-      "finding": "One positive-sign KDD class survives both incident first maps. It lies outside stable trace products and is a proper translate of JDD. The first equation is solved by block sections with the entire classical kernel free.",
-      "commit": "a09f70cf8cecad2c7bb3c0d793f6ff9f52729413",
-      "command": "python3 -B algorithms/su_higher_20261223/verify.py --matrices && python3 -Bu algorithms/su_higher_20261223/ordered.py",
+      "finding": "No incoming first map. The complete undotted source has dimension 2744 and outgoing rank 34. Two translated discriminants times the polynomial extension of the first block excitation give a first-page survivor. The split section plus the full kernel solves the correction equation.",
+      "commit": "dbfd9ff248f7eef72107d96e3a1a11d0c0d7dc5e",
+      "command": "python3 -B algorithms/su3_collision_20261224/check.py",
       "exit_code": 0,
       "artifacts": {
         "proof": {
-          "path": "algorithms/su_higher_20261223/README.md",
-          "sha256": "66e8b2a9652a927af9e23ab4e02e2857bf6dc6d1b56bbc74819dd4ee8b0f3259"
+          "path": "algorithms/su3_collision_20261224/README.md",
+          "sha256": "2140b9b9ac64aad110c51559a9a7093d4405518431cc685adb69070d7dfac728"
         },
         "review": {
-          "path": "algorithms/su_higher_20261223/REVIEW.md",
-          "sha256": "bc8ec93f738918c617cd0d33ff389810a8c05b04a0a08e67eb6a38d373d7ed5f"
+          "path": "algorithms/su3_collision_20261224/REVIEW.md",
+          "sha256": "dee8398ec11ad1dbf0f04b3e8607ed171a29416235f5f0eaa11e7f4e9008a70b"
         },
         "receipt": {
-          "path": "algorithms/su_higher_20261223/receipt.txt",
-          "sha256": "29cc191f83414bdc3a979ad51a015c6790cea5cfde4bd017de58ef9d0d5d5cb6"
+          "path": "algorithms/su3_collision_20261224/receipt.txt",
+          "sha256": "29289c4fc3446ad9e43e2ac19a76a84e0eb6a9f728b2897128dca83e33577ac0"
         }
       },
       "N": 3,
-      "channel": "j=38, C=+1, transposed KDD Y=13 to IBBBB Y=12, all multiplicities"
+      "channel": "j=100, (theta1,theta2,theta3;n+,n-)=(34,8,8;0,0) Y=37 to (32,6,6;2,2) Y=36, both C signs, all multiplicities"
     },
     "U2": {
       "status": "met",
-      "outcome": "zero",
-      "finding": "IBBBB has 158 target copies after the whole first quotient. Diagonal injection and transport of a closed representative give rank zero. For one rational representative both terms are necessary for closure.",
-      "commit": "a09f70cf8cecad2c7bb3c0d793f6ff9f52729413",
-      "command": "python3 -B algorithms/su_higher_20261223/verify.py --matrices && python3 -Bu algorithms/su_higher_20261223/ordered.py",
+      "outcome": "positive",
+      "finding": "On the full weight pair the second differential has rank one. Polynomial restriction is injective on both images, including the quotient by every first image at the second target. The upper bound uses both charge conjugations.",
+      "commit": "dbfd9ff248f7eef72107d96e3a1a11d0c0d7dc5e",
+      "command": "python3 -B algorithms/su3_collision_20261224/check.py",
       "exit_code": 0,
       "artifacts": {
         "proof": {
-          "path": "algorithms/su_higher_20261223/README.md",
-          "sha256": "66e8b2a9652a927af9e23ab4e02e2857bf6dc6d1b56bbc74819dd4ee8b0f3259"
+          "path": "algorithms/su3_collision_20261224/README.md",
+          "sha256": "2140b9b9ac64aad110c51559a9a7093d4405518431cc685adb69070d7dfac728"
         },
         "review": {
-          "path": "algorithms/su_higher_20261223/REVIEW.md",
-          "sha256": "bc8ec93f738918c617cd0d33ff389810a8c05b04a0a08e67eb6a38d373d7ed5f"
+          "path": "algorithms/su3_collision_20261224/REVIEW.md",
+          "sha256": "dee8398ec11ad1dbf0f04b3e8607ed171a29416235f5f0eaa11e7f4e9008a70b"
         },
         "receipt": {
-          "path": "algorithms/su_higher_20261223/receipt.txt",
-          "sha256": "29cc191f83414bdc3a979ad51a015c6790cea5cfde4bd017de58ef9d0d5d5cb6"
+          "path": "algorithms/su3_collision_20261224/receipt.txt",
+          "sha256": "29289c4fc3446ad9e43e2ac19a76a84e0eb6a9f728b2897128dca83e33577ac0"
         }
       },
-      "d2_rank": 0,
       "N": 3,
-      "channel": "j=38, C=+1, transposed KDD Y=13 to IBBBB Y=12, all multiplicities"
+      "channel": "j=100, (theta1,theta2,theta3;n+,n-)=(34,8,8;0,0) Y=37 to (32,6,6;2,2) Y=36, both C signs, all multiplicities",
+      "d2_rank": 1
     },
     "U3": {
-      "status": "open"
+      "status": "met",
+      "outcome": "positive",
+      "finding": "A dual on both three-colour equations kills the entire lower image. In native divided jets it pairs to zero on the direct term and 208042343792640 on the forced correction. The same rank holds throughout the indicated family at every even level from 100.",
+      "commit": "dbfd9ff248f7eef72107d96e3a1a11d0c0d7dc5e",
+      "command": "python3 -B algorithms/su3_collision_20261224/check.py",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/su3_collision_20261224/README.md",
+          "sha256": "2140b9b9ac64aad110c51559a9a7093d4405518431cc685adb69070d7dfac728"
+        },
+        "review": {
+          "path": "algorithms/su3_collision_20261224/REVIEW.md",
+          "sha256": "dee8398ec11ad1dbf0f04b3e8607ed171a29416235f5f0eaa11e7f4e9008a70b"
+        },
+        "receipt": {
+          "path": "algorithms/su3_collision_20261224/receipt.txt",
+          "sha256": "29289c4fc3446ad9e43e2ac19a76a84e0eb6a9f728b2897128dca83e33577ac0"
+        }
+      },
+      "N": 3,
+      "channel": "j=100, (theta1,theta2,theta3;n+,n-)=(34,8,8;0,0) Y=37 to (32,6,6;2,2) Y=36, both C signs, all multiplicities",
+      "d2_rank": 1
     }
   }
 }
