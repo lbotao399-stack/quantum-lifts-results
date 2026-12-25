@@ -1,9 +1,10 @@
 # Instantons in the integrated stress-tensor four-point function
 
-[Question](../FOUR_POINT_TEST.md) · [Zero mode](ZERO.md) · [Charge one](ONE.md) · [Independent residues](CLASSICAL.md) · [Printed factors](SIGNS.md)
+[All charges for SU(N)](UNITARY.md) · [Question](../FOUR_POINT_TEST.md) · [Zero mode](ZERO.md) · [Charge one](ONE.md) · [Independent residues](CLASSICAL.md) · [Printed factors](SIGNS.md)
 
 For the sphere observable of [Dorigoni and Vallarino, JHEP 09 (2023) 203](https://arxiv.org/abs/2308.15252), write $\tau=\tau_1+i\tau_2$, $y=\pi\tau_2>0$. We compare coefficients of $e^{2\pi i k\tau}$ at positive instanton number $k$ in $\frac14\Delta_\tau\partial_m^2\log Z_G|_{m=0}$, where $m$ is the physical sphere mass and $\Delta_\tau=\tau_2^2(\partial_{\tau_1}^2+\partial_{\tau_2}^2)$. The conjugate mode occurs separately.
 
+* For $SU(N)$ at arbitrary rank, [the instanton pole argument](POLES.md) derives the contribution of every divisor pair. [The Gaussian integral](UNITARY.md) matches every Fourier coefficient with no duality assumption. [Two separate tests](DIAGRAMS.md) compare 148 diagram profiles and 730 complete integrals.
 * For every compact simple gauge algebra, the perturbative Gaussian integral equals the zero Fourier mode of the lattice sum constructed below. The long and short root contributions exchange under root–coroot duality.
 * At charge one and every $y>0$, the long-root formula with the equivariant mass continued to $i m$ gives exactly the positive lattice mode. We derive this equality before summing the odd oscillator levels. The literal right side of (2.52) gives its negative.
 * For the classical algebras an independent calculation from the one-instanton measure gives the continued formula up to constants annihilated by $\Delta_\tau$. The exceptional comparison uses a proposed instanton input. The sign discrepancy is internal to the displayed equations. It does not supply a counterexample to duality.

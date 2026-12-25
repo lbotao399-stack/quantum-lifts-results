@@ -71,7 +71,7 @@ F_k(y)=8y\sqrt{y/\pi}\int_0^\infty
 $$
 
 Set $w=t+t^{-1}-2$ with $t\ge1$. Since
-$(w/(4+w))^{k+1}/\sqrt w=\sqrt t A_{2k+1}(t)$ on this branch, integrate by parts, then use $A_n(1/t)=-t A_n(t)$ to extend the integral to $t>0$:
+$(w/(4+w))^{k+1}/\sqrt w=\sqrt t A_{2k+1}(t)$ on this branch, integrate by parts, then use $A_n(1/t)=-t A_n(t)$ to extend the integral to $t>0$.
 
 $$
 F_k(y)=4\sqrt{y/\pi}\int_0^\infty
