@@ -5,7 +5,7 @@ from functools import cache
 from math import factorial
 
 from classical import G2
-from marginal import marginal, weak, moment
+from marginal import marginal, weak, moment, kernel, multiply
 
 
 # Key (e,b) represents y^e [sqrt(pi y) exp(4y) erfc(2 sqrt(y))]^b
@@ -76,6 +76,38 @@ def main():
             assert g == -h
     print("G2: (2.60) = (2.52) by 11 x 11 rational interpolation")
     tests = [
+        (
+            "E",
+            6,
+            Q(-13, 216466351718400),
+            [
+                12157131999069225,
+                18934598296463850,
+                9483953753164905,
+                2203639597269720,
+                274167552296250,
+                19598615078220,
+                832047379170,
+                21069931512,
+                308720493,
+                2386970,
+                7429,
+            ],
+            [
+                3428445324655575,
+                22782924235560825,
+                25748332503460875,
+                11286279339248025,
+                2445570512724150,
+                292291551180090,
+                20391438408390,
+                852523189650,
+                21373952355,
+                311092605,
+                2394399,
+                7429,
+            ],
+        ),
         ("G", 2, Q(21, 128), [175, 62, 3], [81, 231, 65, 3]),
         (
             "F",
@@ -111,7 +143,7 @@ def main():
         w = a[max(a)]
         c = charge(w)
         assert asymptotic(c, 6) == weak(w, 6)
-        if g in "GF":
+        if g in "GFE":
             p = printed(
                 n,
                 [-4 * 8**j * y for j, y in enumerate(u)],
@@ -128,7 +160,21 @@ def main():
             *asymptotic(p, 4),
         )
         assert not add((1, p), (-k, c)), add((1, p), (-k, c))
-        assert k == (-1 if g in "GF" else 2)
+        assert k == (-1 if g in "GF" else (1 if g == "E" else 2))
+        if g == "C":
+            poly = [0, 3, -(8 * r + 2), 3, 0]
+            for _ in range(2 * r - 2):
+                poly = multiply(poly, -1, 1)
+            assert kernel(w) == [v * Q(r * (2 * r + 1), 2) for v in poly]
+        if g == "B":
+            assert kernel(w) == [
+                21 * z for z in (0, 3, -37, 123, -207, 220, -207, 123, -37, 3, 0)
+            ]
+        if g == "D":
+            assert kernel(w) == [
+                126 * z
+                for z in (0, 1, -12, 47, -122, 167, -182, 167, -122, 47, -12, 1, 0)
+            ]
     assert weak(marginal("E", 6, (1,) * 6)[1], 2) == [
         Q(-1971567, 4194304),
         Q(-2485431, 4194304),

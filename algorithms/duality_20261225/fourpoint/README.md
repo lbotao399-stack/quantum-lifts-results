@@ -1,0 +1,25 @@
+# Instantons in the integrated stress-tensor four-point function
+
+[Question](../FOUR_POINT_TEST.md) · [Zero mode](ZERO.md) · [Charge one](ONE.md) · [Independent residues](CLASSICAL.md) · [Printed factors](SIGNS.md)
+
+For the sphere observable of [Dorigoni and Vallarino, JHEP 09 (2023) 203](https://arxiv.org/abs/2308.15252), write $\tau=\tau_1+i\tau_2$, $y=\pi\tau_2>0$. We compare coefficients of $e^{2\pi i k\tau}$ at positive instanton number $k$ in $\frac14\Delta_\tau\partial_m^2\log Z_G|_{m=0}$, where $m$ is the physical sphere mass and $\Delta_\tau=\tau_2^2(\partial_{\tau_1}^2+\partial_{\tau_2}^2)$. The conjugate mode occurs separately.
+
+* For every compact simple gauge algebra, the perturbative Gaussian integral equals the zero Fourier mode of the lattice sum constructed below. The long and short root contributions exchange under root–coroot duality.
+* At charge one and every $y>0$, the long-root formula with the equivariant mass continued to $i m$ gives exactly the positive lattice mode. We derive this equality before summing the odd oscillator levels. The literal right side of (2.52) gives its negative.
+* For the classical algebras an independent calculation from the one-instanton measure gives the continued formula up to constants annihilated by $\Delta_\tau$. The exceptional comparison uses a proposed instanton input. The sign discrepancy is internal to the displayed equations. It does not supply a counterexample to duality.
+
+For $SO(9)$ and $USp(8)$ the first nonzero coefficients after removing $e^{2\pi i\tau}$ are respectively $-135/256$ at power $y^0$ and $-945/1024$ at power $y^{-3}$. Equality at the same weak coupling is not the duality test. The two full lattices are exchanged by $\tau\mapsto-1/(2\tau)$. A perturbative function alone cannot meet this identity for varying $\tau_1$. It is independent of $\tau_1$ whereas the imaginary part of the dual coupling ranges over an interval. The weak-coupling coefficient of the zero mode is nonzero. Charge one detects a required nonperturbative effect on this observable. It gives no matrix element of the supercharge between BPS states.
+
+## Reproduction
+
+Python 3.11 or later, standard library. From this directory run
+
+~~~sh
+set -eo pipefail
+for test in marginal classical printed
+do
+    python3 -BSu "$test.py" | diff -u "$test.txt" -
+done
+~~~
+
+[Root weights](marginal.py) and [results](marginal.txt) use the [Cartan matrix and orbit generator](../../root_collision_20261224/roots.py). Two regular vectors give the same weights. Independent monomial and Laplace operations give the same rational numerator. The output column “height” counts the odd Hermite components through the largest one. [Classical residues](classical.py) and [values](classical.txt) compare the original Cartesian rational functions with simple-root evaluations. [Printed polynomials](printed.py) and [values](printed.txt) compare eight complete functions. Finite evaluations check the conventions. The proofs below cover unbounded rank.
