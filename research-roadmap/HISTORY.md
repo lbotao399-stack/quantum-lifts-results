@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-25 — The relations between extending operators
+
+At four colours in the sum-of-cubes theory the [generalized Konishi calculation](../algorithms/quantum_fortuity_20261224/massey/ANOMALY.md) gives two independent relations lost at every higher colour dimension. [Secondary products](../algorithms/quantum_fortuity_20261224/massey/README.md) give 15 primitive singlets at level 14 and 11 doublets at level 15. The full counts in these charge sectors are 36 and 20 primitive fortuitous multiplets. At level 18 the [mixed first and second orders](../algorithms/quantum_fortuity_20261224/massey/SECOND.md) account for 16 of the known 105. Nine are detected on the leading row. Seven more appear after subtracting a product completion. [Input, output and colour checks](../algorithms/quantum_fortuity_20261224/massey/receipt.txt). Score unchanged.
+
 ## 2026-12-25 — Matching coefficients with a higher-rank state
 
 The [coefficient theorem](../algorithms/quantum_fortuity_20261224/filtration/MATCH.md) separates the order at which a leading class loses every ancestor from the order at which its correction has to change. In the [four-colour calculation](../algorithms/quantum_fortuity_20261224/filtration/CHECKS.md) all 403 extending directions have regular ancestors. Of 394 fortuitous directions, 22 extend at tree level, 12 through one loop and none through two. An additional class multiplied by the loop parameter matches two coefficients by starting with an identity. [Two rank calculations](../algorithms/quantum_fortuity_20261224/filtration/receipt.txt). Score unchanged.

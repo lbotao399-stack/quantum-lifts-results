@@ -9,7 +9,7 @@ Keep the $SU(4)$ sum-of-cubes theory and the same [trace phases](CUBIC.md#the-op
 | $\operatorname{Tr}(X^2),\operatorname{Tr}(XY),\operatorname{Tr}(XZ)$ | Each admits a quantum completion by a product of surviving factors. |
 | $\operatorname{Tr}(Y^2),\operatorname{Tr}(YZ),\operatorname{Tr}(Z^2)$ | Three independent primitive fortuitous directions. Their leading terms first fail to extend at order two. |
 
-Cycling the lifting factor gives exactly nine independent directions from eighteen independent classical products. This statement concerns the specified eighteen leading classes. Adding a higher-order finite state to one chosen completion is a different operation.
+Cycling the lifting factor gives exactly nine independent directions from eighteen independent classical products. This statement concerns the specified eighteen leading classes. Adding a higher-order finite state to one chosen completion is a different operation. The [completed secondary operations](massey/SECOND.md) fix the higher coefficients by two boundary equations. They give seven more directions after the product replacements are subtracted.
 
 ## The identity behind the first row
 
