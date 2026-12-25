@@ -65,6 +65,14 @@ void test(Part t) {
   assert(a.h() == 1);
   Mat v = transgress(eval, s, 4, a);
   assert(v.n == 1);
+  // Also append every path in the forward order. Check the unreduced
+  // differential before using the projected column in the joint minor.
+  auto src = unpack(a.w, a.R);
+  auto all = Loop(s, 4, 2, 0, src).get(t);
+  assert(all.size() == 1 && all[0].size() == 22);
+  assert(mm(b.L, pack(b.w, all[0], 1)).buf == v.buf);
+  assert(actop(t, all[0], 2).empty());
+  zeroOperator(actop(t, all[0], 0), t);
   M = hcat(M, v);
   Factor f{Mat(M)};
   cout << "higher " << serial(t) << " " << before << " " << f.r << " rows";

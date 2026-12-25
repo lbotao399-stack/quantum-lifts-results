@@ -1,0 +1,45 @@
+input FECB 14 322 189 190 189 191 131
+input FFE 14 104 74 75 75 76 28
+input GDCB 14 422 261 262 261 262 160
+input GEE 14 197 132 133 133 134 63
+input GFD 14 403 302 303 302 303 100
+input GGC 14 279 206 207 206 207 72
+input HCCAA 12 1116 1084 1085 1084 1085 31
+input HCCB 14 289 195 196 195 196 93
+input HED 14 559 425 427 425 427 132
+input HFC 14 697 538 541 538 541 156
+input IDD 12 129 127 128 127 128 1
+input IDD 14 385 314 316 314 316 69
+input IEC 14 850 665 668 665 668 182
+input JDC 14 681 560 563 560 563 118
+input KCC 14 332 274 275 274 275 57
+nonempty shifts 86 new 36
+gain SO9 FFE 14 2 DDCBB 12 1
+gain Sp4 FFE 14 1 EEDB 13 1
+gain SO9 GEE 14 2 ECCBB 12 1
+gain Sp4 GEE 14 1 FDDB 13 1
+gain Sp4 HCCAA 12 1 GBBBAA 11 1
+gain Sp4 IDD 12 1 HCCB 11 1
+gain SO9 FECB 14 1 EDBBB 13 1
+gain Sp4 FECB 14 1 EDBBB 13 2
+gain Sp4 HCCB 14 1 GBBBB 13 1
+gain Sp4 GDCB 14 1 FCBBB 13 1
+gain Sp4 GFD 14 1 FECB 13 1
+gain Sp4 GGC 14 1 FFBB 13 1
+gain Sp4 HED 14 1 GDCB 13 2
+gain Sp4 HFC 14 1 GEBB 13 3
+gain Sp4 IDD 14 1 HCCB 13 2
+gain Sp4 IEC 14 1 HDBB 13 3
+gain Sp4 JDC 14 1 ICBB 13 3
+gain Sp4 KCC 14 1 JBBB 13 1
+length 12 relation FCC 0 0
+length 12 relation GCB 2 2
+length 12 relation HBB 3 3
+length 12 relation HCA 1 1
+length 12 relation GCC 3 1
+length 12 relation HCB 9 3
+length 12 relation HCC 10 1
+outside SO9 ('DCCBB', 12, 1) ('DDCBB', 12, 1) ('ECCBB', 12, 1) ('FCCB', 12, 1) ('FCCBA', 12, 1) ('FDCB', 12, 1) ('FDDB', 12, 1) ('GCCAA', 12, 1) ('GCCB', 12, 1) ('GDCAA', 12, 1) ('GDCB', 12, 1) ('GDCB', 14, 1) ('HCCAA', 12, 1) ('HCCB', 14, 1)
+bottom SO9 ('DCCBB', 12, 1) ('FCCB', 12, 1) ('GCCAA', 12, 1) ('GDCB', 14, 1) ('HCCB', 14, 1)
+outside Sp4 ('CBBBBB', 11, 1) ('CCBBBB', 11, 1) ('DBBBBB', 11, 1) ('EBBBB', 11, 1) ('EBBBBA', 11, 1) ('ECBBB', 11, 1) ('ECCBB', 11, 1) ('FBBBB', 11, 1) ('FCBBB', 11, 1) ('FCBBB', 13, 1) ('GBBBB', 13, 1) ('GCCAA', 12, 1) ('GDCAA', 12, 1) ('HCCAA', 12, 1)
+bottom Sp4 ('CBBBBB', 11, 1) ('EBBBB', 11, 1) ('FCBBB', 13, 1) ('GBBBB', 13, 1) ('GCCAA', 12, 1)

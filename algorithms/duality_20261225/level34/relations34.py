@@ -99,7 +99,7 @@ def basis(M):
     return columns(A.transpose(), range(n))
 
 
-def build(r):
+def build(r, goals=None, currents=None):
     done = {}
     diag = {}
     for row in Path("l7").read_text().splitlines():
@@ -109,6 +109,8 @@ def build(r):
         k = int(s)
         key = (t, y)
         tag = a + "-" + b
+        if goals is not None and level(t) == 34 and tag not in goals:
+            continue
         if not k or (r == 3 and (level(t) > 30 or y > 12)):
             continue
         S = THREE if r == 3 else C
@@ -146,6 +148,13 @@ def build(r):
             R = done[diagram(c), int(i)]
             if h in ("3", "-1") and act is None:
                 act = cat(k, parts).rank()
+            if (
+                currents is not None
+                and h in ("3", "-1")
+                and c not in currents.get(tag, ())
+            ):
+                off += R.nrows()
+                continue
             if R.ncols():
                 I = range(off, off + R.nrows())
                 parts.append(columns(A, I) * R)
@@ -166,7 +175,9 @@ def build(r):
             K.ncols() - L.ncols(),
         )
         assert L.ncols() <= q and (r == 4 or L.ncols() == q), (r, tag, q, L.ncols())
-        if r == 4 and level(t) == 34:
+        if goals is not None and tag in goals:
+            assert L.ncols() == goals[tag], (tag, L.ncols())
+        elif r == 4 and level(t) == 34:
             assert K.ncols() - L.ncols() == (EXTRA.get(a, 0) if y == 14 else 0)
         done[key] = L
     return done, diag

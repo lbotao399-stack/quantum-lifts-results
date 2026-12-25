@@ -1,0 +1,34 @@
+692 diagrams 9476 positions 7676 physical labels
+state SO9 FDDB 12 1 shift 1 ECCBB 12 88 86
+state SO9 FDDB 12 1 shift -1 GEE 14 133 132
+state SO9 GDCB 12 1 shift -1 HED 14 427 425
+SO9 choices 28 nonempty 12 with kernel 3
+state Sp4 ECCBB 11 1 shift 1 DBBBBB 11 1 0
+state Sp4 ECCBB 11 1 shift -1 FDDB 13 1 0
+state Sp4 ECCBB 11 1 shift -2 GEE 14 133 132
+state Sp4 FCBBB 11 1 shift -1 GDCB 13 2 0
+state Sp4 FECB 13 1 shift 1 EDBBB 13 2 0
+state Sp4 GDCB 13 2 shift 1 FCBBB 13 2 0
+state Sp4 HCCB 13 2 shift 1 GBBBB 13 2 0
+Sp4 choices 60 nonempty 31 with kernel 7
+product SO9 DDCBB 12 from DDCBB 12 shift 0 free 62 leading kernel 10 used 0 generated 10
+product SO9 DDCBB 12 from FFE 14 shift 2 free 104 leading kernel 29 used 1 generated 28
+product SO9 ECCBB 12 from ECCBB 12 shift 0 free 102 leading kernel 16 used 0 generated 16
+product SO9 ECCBB 12 from GEE 14 shift 2 free 197 leading kernel 64 used 1 generated 63
+product SO9 FDDB 12 from FDDB 12 shift 0 free 546 leading kernel 12 used 0 generated 12
+product SO9 GDCAA 12 from GDCAA 12 shift 0 free 1730 leading kernel 45 used 0 generated 45
+product SO9 GDCB 12 from GDCB 12 shift 0 free 1142 leading kernel 23 used 0 generated 23
+product SO9 GDCB 14 from GDCB 14 shift 0 free 422 leading kernel 160 used 0 generated 160
+product SO9 HCCAA 12 from HCCAA 12 shift 0 free 1116 leading kernel 31 used 0 generated 31
+product SO9 HCCB 14 from HCCB 14 shift 0 free 289 leading kernel 93 used 0 generated 93
+product Sp4 CCBBBB 11 from DDCBB 12 shift 1 free 62 leading kernel 10 used 0 generated 10
+product Sp4 CCBBBB 11 from FFE 14 shift 3 free 104 leading kernel 29 used 1 generated 28
+product Sp4 DBBBBB 11 from ECCBB 12 shift 1 free 102 leading kernel 16 used 0 generated 16
+product Sp4 DBBBBB 11 from GEE 14 shift 3 free 197 leading kernel 64 used 1 generated 63
+product Sp4 ECCBB 11 from FDDB 12 shift 1 free 546 leading kernel 12 used 0 generated 12
+product Sp4 FCBBB 11 from GDCB 12 shift 1 free 1142 leading kernel 23 used 0 generated 23
+product Sp4 FCBBB 13 from GDCB 14 shift 1 free 422 leading kernel 161 used 1 generated 160
+product Sp4 GBBBB 13 from HCCB 14 shift 1 free 289 leading kernel 94 used 1 generated 93
+product Sp4 GDCAA 12 from GDCAA 12 shift 0 free 1730 leading kernel 45 used 0 generated 45
+product Sp4 HCCAA 12 from HCCAA 12 shift 0 free 1116 leading kernel 32 used 1 generated 31
+distinct extra input tests 10
