@@ -20,7 +20,7 @@ The [universal trace test](TRACE.md) works without an adjacent rank map. Lift a 
 
 The [$SU(2)$ threshold at level 24](CLOSURE.md) satisfies $Q_0Q_2U=-Q_1^2U\ne0$ for **every** classical representative $U$. The direct action cancels a failure of closure. The sum of this term and the contribution of the first correction is a boundary for a suitable chain. Consequently the state survives, and no protected trace product gives its odd-length undotted part.
 
-One, two and four gravitons force the third, fourth and fifth direct terms respectively. The [uniform upper bound](HARMONIC.md) lets one choose a leading representative killed by every direct action from order six onwards. For the [three-colour level-30 operator](BRANE.md) an explicit double-ghost coefficient at second order is $-1440$ in the native convention.
+One, two and four gravitons force the third, fourth and fifth direct terms respectively. The [uniform upper bound](HARMONIC.md) lets one choose a leading representative killed by every direct action from order six onwards. For the [three-colour level-30 operator](BRANE.md) an explicit double-ghost coefficient at second order is $-1440$ in the native convention. The [full multiplet test](THREE.md) proves that no classical boundary removes $Q_2$ on any of its ten components, eight translates or their graviton dressings. The proof uses commuting scalar colours to reduce the incoming test to just four field strengths.
 
 ## Can a classical product become a quantum generator?
 
@@ -53,6 +53,7 @@ Here $j=2(E+J_L)$ uses radial energy $E$ and left spin weight $J_L$. The second 
 
 | Example | Exact result | Interpretation |
 |---|---|---|
+| [$SU(3)$, $j=30$ and its tower](THREE.md) | At graviton degree $m$ all $80\binom{m+2}2$ projected directions survive. | No change of classical representative removes the direct second action. |
 | [$SU(2)$, $j=24$](CLOSURE.md) | The threshold stays outside every stable product and $d_2$ vanishes on it. | Direct $Q_2$ is forced on the whole classical class. |
 | [Leigh–Strassler $SU(4)$, $j=18$](MATCHING.md) | Eleven primitive directions first fail to extend at second order. | Nine composites survive the loss of a constituent. |
 | [Leigh–Strassler $SU(6)$, $j=22$](SIX.md) | Twelve primitive directions first fail to extend at second order. | The exchange-even and exchange-odd tests give the same two linear combinations. |
@@ -80,7 +81,7 @@ python3 -B verify.py
 python3 -B cusp_replay.py
 ~~~
 
-[verify.py](verify.py) checks [106 pinned files](inputs.sha256) and runs [31 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. The [threshold and brane checks](closure/receipt.txt) run with `python3 -B closure/verify.py`. The separate [level-26 calculation](EIGHT.md#reproduction) uses `python3 -B level26/verify.py` for the [three projections](level26/receipt.txt). Run `python3 -B locus.py` for the [scalar checks](locus.txt). [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
+[verify.py](verify.py) checks [106 pinned files](inputs.sha256) and runs [31 tests](receipt.txt) serially. The second command separately regenerates the longer [signed and unitary relation checks](cusp-receipt.txt) with the upstream engines. The [threshold and brane checks](closure/receipt.txt) run with `python3 -B closure/verify.py`. The [three-colour test](brane/receipt.txt) runs with `python3 -B brane/verify.py`. The separate [level-26 calculation](EIGHT.md#reproduction) uses `python3 -B level26/verify.py` for the [three projections](level26/receipt.txt). Run `python3 -B locus.py` for the [scalar checks](locus.txt). [Initial questions](TEST.md) include an incorrect projection estimate corrected in [the character calculation](GAUGING.md#an-order-two-example-and-the-entire-quotient).
 
 | Calculation | Implementation |
 |---|---|

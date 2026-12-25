@@ -2,7 +2,7 @@
 
 [Two-colour result](CLOSURE.md) · [The threshold projection](THRESHOLD.md) · [Three-colour coefficient check](closure/three.py) · [A second-order state lift](PAIR.md)
 
-Take the [6,139-term $SU(3)$ representative R-007](../../nonperturbative-lift/contributions/dot-r007-exact-input/README.md) at level 30, denoted here by $V$. It uses the highest component of [de Mello Koch et al., Eq. (2.24)](https://arxiv.org/abs/2412.08695) with the signs and trace subtractions of the linked certificate. This is a known class. The calculation below concerns the direct terms on this specified choice of polynomial.
+Take the [6,139-term $SU(3)$ representative R-007](../../nonperturbative-lift/contributions/dot-r007-exact-input/README.md) at level 30, denoted here by $V$. It uses the highest component of [de Mello Koch et al., Eq. (2.24)](https://arxiv.org/abs/2412.08695) with the signs and trace subtractions of the linked certificate. This is a known class. The calculation below concerns the direct terms on this specified choice of polynomial. A [separate calculation](THREE.md) proves necessity at order two for every representative, including all flavour components and translations at every graviton degree.
 
 ## Survival and the obstruction to stable rank
 

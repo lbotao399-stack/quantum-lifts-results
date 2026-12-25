@@ -1,6 +1,6 @@
 # A surviving state for which the direct two-loop term is unavoidable
 
-[Quantum fortuity](README.md) · [Proof of the upper bound](HARMONIC.md) · [Three-colour brane operator](BRANE.md) · [A nonzero second differential](PAIR.md) · [Verification](closure/verify.py)
+[Quantum fortuity](README.md) · [Proof of the upper bound](HARMONIC.md) · [Three-colour coefficient](BRANE.md) · [Every three-colour representative](THREE.md) · [A nonzero second differential](PAIR.md) · [Verification](closure/verify.py)
 
 ## Which loop orders does a state require?
 

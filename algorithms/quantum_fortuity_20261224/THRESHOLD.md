@@ -1,6 +1,6 @@
 # An exact family of quantum fortuitous directions in three colours
 
-[Rank definition](RANK.md) · [Direct brane coefficient](BRANE.md) · [Higher ranks](SURVIVORS.md) · [Finite checks](threshold.py) · [Execution record](receipt.txt)
+[Rank definition](RANK.md) · [Direct brane coefficient](BRANE.md) · [All brane representatives](THREE.md) · [Higher ranks](SURVIVORS.md) · [Finite checks](threshold.py) · [Execution record](receipt.txt)
 
 ## What the projection measures
 
