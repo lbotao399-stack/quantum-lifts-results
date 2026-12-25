@@ -16,6 +16,12 @@ If a least $k$ exists, it is the least pole order of a higher-rank ancestor of t
 
 The [universal trace test](TRACE.md) works without an adjacent rank map. Lift a representative to trace words before imposing finite-colour identities and apply the quantum differential. The obstruction is its cohomology class **inside the identities**, with all changes of lift allowed. In the three Yang–Mills families both tests give the same image. In a general theory the family and comparison are additional physical input. [Changing the family](GAUGING.md#how-the-family-changes-the-answer) can change the answer.
 
+## Can a measurement at one rank detect the failure?
+
+In the [extremal Schur sector of superconformal $SU(N)$ QCD](baryons/README.md), the answer is yes. An operator extends precisely if its product with the baryon current has no pole. The determinant of an old meson matrix extends. The relative derivative of its two baryon factors has charge zero and a double pole. It gives the first of [infinitely many neutral conformal primaries](baryons/PRIMARY.md).
+
+Testing the same chiral current expressions at two ranks before fixing their four-dimensional charges would [miss the entire neutral quotient](baryons/PROJECTION.md). [Two-point subtraction](baryons/GRAM.md) measures the part of a given primary outside the mesons. [Gauging a finite subgroup](baryons/GAUGING.md) preserves the obstruction and removes the two constituents. This separates extension, conformal primarity and generation in one family.
+
 ## Why can a protected state need a direct two-loop term?
 
 The [$SU(2)$ threshold at level 24](CLOSURE.md) satisfies $Q_0Q_2U=-Q_1^2U\ne0$ for **every** classical representative $U$. The direct action cancels a failure of closure. The sum of this term and the contribution of the first correction is a boundary for a suitable chain. Consequently the state survives, and no protected trace product gives its odd-length undotted part.
@@ -96,6 +102,7 @@ python3 -B cusp_replay.py
 | Rank step and finite gauging | [hook.py](hook.py) · [hook.cpp](hook.cpp) · [weights.py](weights.py) |
 | Diagonal tests and higher ranks | [visible.py](visible.py) · [threshold.py](threshold.py) · [survivors.py](survivors.py) · [blocks.py](blocks.py) |
 | Level 72 | [cartans.py](cartans.py) · [pairs.py](pairs.py) · [product columns](products.json.gz) |
+| Unitary SQCD | [Independent integrals and current tests](baryons/CHECKS.md) · [Seven tests](baryons/receipt.txt) via `python3 -B baryons/verify.py` |
 | Orthogonal SQCD | [so_hl.py](so_hl.py) · [mesons.py](mesons.py) |
 | Leigh–Strassler operators | [leigh.py](leigh.py) · [cayley.py](cayley.py) · [directions.py](directions.py) |
 | Two-loop relation | [triangle.py](triangle.py) · [couplings.py](couplings.py) · [arcs.py](arcs.py) · [plane certificate](couplings.json.gz) · [curve certificate](arcs.json.gz) |

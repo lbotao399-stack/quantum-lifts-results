@@ -4,6 +4,14 @@
 
 All commands below start at the repository root. Read the requirements in the linked calculation before running a full rank computation.
 
+## Test whether a neutral primary extends in colour
+
+The [baryon current calculation](../algorithms/quantum_fortuity_20261224/baryons/README.md) uses Python 3.13 and python-flint. It checks seven calculations, including gauge integrals and current matrix elements. Compare with the [exact output](../algorithms/quantum_fortuity_20261224/baryons/receipt.txt).
+
+~~~sh
+python3 -B algorithms/quantum_fortuity_20261224/baryons/verify.py
+~~~
+
 ## Verify the two-graviton tower
 
 For [the three-colour lift at level 72](../algorithms/su3_residue_20261224/README.md), run the following command with Python 3.11 or later, NumPy and python-flint. Compare the [pinned output](../algorithms/su3_residue_20261224/receipt.txt), including the exact determinants $560/9$ and $3762339840$.
