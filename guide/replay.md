@@ -4,6 +4,14 @@
 
 All commands below start at the repository root. Read the requirements in the linked calculation before running a full rank computation.
 
+## Count generators after finite flavour gauging
+
+The [level-18 calculation](../algorithms/quantum_fortuity_20261224/discrete/CHECKS.md) uses Python 3.13 and python-flint. The check compares the complete run with the [recorded transcript](../algorithms/quantum_fortuity_20261224/discrete/receipt.txt). Omit `--check` for progress by charge sector.
+
+~~~sh
+python3 -B algorithms/quantum_fortuity_20261224/discrete/verify.py --check
+~~~
+
 ## Test whether a neutral primary extends in colour
 
 The [baryon current calculation](../algorithms/quantum_fortuity_20261224/baryons/README.md) uses Python 3.13 and python-flint. It checks seven calculations, including gauge integrals and current matrix elements. Compare with the [exact output](../algorithms/quantum_fortuity_20261224/baryons/receipt.txt).

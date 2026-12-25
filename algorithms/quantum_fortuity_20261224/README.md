@@ -61,6 +61,8 @@ On these same 21 sources the [second rank](COLOUR18.md) is **zero at four colour
 
 The [symmetry-resolved index](INDEX.md) gives conditional lower bounds on conformal primaries outside the comparison, including products. The tree calculation gives at least 16 bosons and 24 fermions at two different energies. With both induced maps the bounds rise to 118 and 211. No individual survival assertion follows from a signed count.
 
+[Gauging the common flavour phase](discrete/README.md) keeps the entire 797-dimensional space with its 403-dimensional rank image. Only two proper products remain in the outside space modulo translations, so 320 directions are primitive. The [first-correction test](discrete/PARTNERS.md) now distinguishes all twelve second-order failures. Also gauging a flavour exchange leaves seven of the twelve. The [physical index](discrete/PHYSICAL.md) bounds the number of generators under successively stronger assumptions on the comparison.
+
 ## What happens at second order?
 
 Here $j=2(E+J_L)$ uses radial energy $E$ and left spin weight $J_L$. The second differential $d_2$ acts after taking cohomology of the first differential.
@@ -102,6 +104,7 @@ python3 -B cusp_replay.py
 | Rank step and finite gauging | [hook.py](hook.py) · [hook.cpp](hook.cpp) · [weights.py](weights.py) |
 | Diagonal tests and higher ranks | [visible.py](visible.py) · [threshold.py](threshold.py) · [survivors.py](survivors.py) · [blocks.py](blocks.py) |
 | Level 72 | [cartans.py](cartans.py) · [pairs.py](pairs.py) · [product columns](products.json.gz) |
+| Finite flavour gaugings | [Derivative, product and index ranks](discrete/CHECKS.md) · [Transcript](discrete/receipt.txt) via `python3 -B discrete/verify.py --check` |
 | Unitary SQCD | [Independent integrals and current tests](baryons/CHECKS.md) · [Seven tests](baryons/receipt.txt) via `python3 -B baryons/verify.py` |
 | Orthogonal SQCD | [so_hl.py](so_hl.py) · [mesons.py](mesons.py) |
 | Leigh–Strassler operators | [leigh.py](leigh.py) · [cayley.py](cayley.py) · [directions.py](directions.py) |
