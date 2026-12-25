@@ -22,6 +22,12 @@ In the [extremal Schur sector of superconformal $SU(N)$ QCD](baryons/README.md),
 
 Testing the same chiral current expressions at two ranks before fixing their four-dimensional charges would [miss the entire neutral quotient](baryons/PROJECTION.md). [Two-point subtraction](baryons/GRAM.md) measures the part of a given primary outside the mesons. [Gauging a finite subgroup](baryons/GAUGING.md) preserves the obstruction and removes the two constituents. This separates extension, conformal primarity and generation in one family.
 
+## What does a broken flavour current measure?
+
+At [level twelve in four-colour $\mathcal N=1$ theory](protected/README.md) with three adjoints and any symmetric cubic $\bar W$, the negative charge-conjugation quotient at $(11/2,1/2,0)$ is the space of infinitesimal changes $L\bar W$. Classically $L$ is arbitrary. The [two-gaugino anomaly](protected/PROOF.md#the-trace-of-the-change-of-variables) requires it to be traceless in the quantum answer. Every outside direction is primitive.
+
+On the symmetric Leigh–Strassler pencil all 70 finite fermions survive. [Restoring two currents](protected/WALL.md) increases the extending space from 62 to 64. The [physical index](protected/PHYSICAL.md) independently forces the 64 finite fermions in the eight nontrivial characters and gives a conditional bound on the number of generators.
+
 ## Why can a protected state need a direct two-loop term?
 
 The [$SU(2)$ threshold at level 24](CLOSURE.md) satisfies $Q_0Q_2U=-Q_1^2U\ne0$ for **every** classical representative $U$. The direct action cancels a failure of closure. The sum of this term and the contribution of the first correction is a boundary for a suitable chain. Consequently the state survives, and no protected trace product gives its odd-length undotted part.
@@ -104,6 +110,7 @@ python3 -B cusp_replay.py
 | Rank step and finite gauging | [hook.py](hook.py) · [hook.cpp](hook.cpp) · [weights.py](weights.py) |
 | Diagonal tests and higher ranks | [visible.py](visible.py) · [threshold.py](threshold.py) · [survivors.py](survivors.py) · [blocks.py](blocks.py) |
 | Level 72 | [cartans.py](cartans.py) · [pairs.py](pairs.py) · [product columns](products.json.gz) |
+| Symmetric cubic and broken currents | [Orbit proof](protected/PROOF.md) · [Ten checks](protected/receipt.txt) via `python3 -B protected/verify.py --check` |
 | Finite flavour gaugings | [Derivative, product and index ranks](discrete/CHECKS.md) · [Transcript](discrete/receipt.txt) via `python3 -B discrete/verify.py --check` |
 | Unitary SQCD | [Independent integrals and current tests](baryons/CHECKS.md) · [Seven tests](baryons/receipt.txt) via `python3 -B baryons/verify.py` |
 | Orthogonal SQCD | [so_hl.py](so_hl.py) · [mesons.py](mesons.py) |

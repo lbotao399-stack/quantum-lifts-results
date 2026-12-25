@@ -4,6 +4,14 @@
 
 All commands below start at the repository root. Read the requirements in the linked calculation before running a full rank computation.
 
+## Test the broken flavour currents
+
+The [four-colour calculation at level twelve](../algorithms/quantum_fortuity_20261224/protected/CHECKS.md) uses Python 3.13 and python-flint. It compares all ten tests, including the matrix Jacobian and the torus-refined index, with the [archived transcript](../algorithms/quantum_fortuity_20261224/protected/receipt.txt).
+
+~~~sh
+python3 -B algorithms/quantum_fortuity_20261224/protected/verify.py --check
+~~~
+
 ## Count generators after finite flavour gauging
 
 The [level-18 calculation](../algorithms/quantum_fortuity_20261224/discrete/CHECKS.md) uses Python 3.13 and python-flint. The check compares the complete run with the [recorded transcript](../algorithms/quantum_fortuity_20261224/discrete/receipt.txt). Omit `--check` for progress by charge sector.
