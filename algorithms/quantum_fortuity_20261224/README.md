@@ -34,6 +34,10 @@ The [$SU(2)$ threshold at level 24](CLOSURE.md) satisfies $Q_0Q_2U=-Q_1^2U\ne0$ 
 
 One, two and four gravitons force the third, fourth and fifth direct terms respectively. The [uniform upper bound](HARMONIC.md) lets one choose a leading representative killed by every direct action from order six onwards. For the [three-colour level-30 operator](BRANE.md) an explicit double-ghost coefficient at second order is $-1440$ in the native convention. The [full multiplet test](THREE.md) proves that no classical boundary removes $Q_2$ on any of its ten components, eight translates or their graviton dressings. The proof uses commuting scalar colours to reduce the incoming test to just four field strengths.
 
+## Can we identify a specific state that stays short?
+
+At level 18 in four-colour $\mathcal N=1$ theory, [a sum of products and three nested sphere integrals](ward/README.md) give explicit operators at $(E,J_L,J_R,r)=(8,1,0,-4)$. Under the [weak spectral and Ward hypotheses](ward/PHYSICAL.md), all four stay short. With the specified current and regular rank comparison all four are outside the image. For the product, the same [explicit partner](ward/OPERATORS.md#the-missing-partner-of-the-product) is a second image at large colour and already a first image at four colours. Finite gauging removes its factors.
+
 ## Can a classical product become a quantum generator?
 
 [Two vanishing products](massey/README.md) give a short construction. Each scalar bilinear times the gaugino bilinear is a first image at four colours. Subtracting two preimages with the same variation gives fifteen primitive singlets at $(13/2,1/2,0)$. The corresponding [doublet construction](massey/SPIN.md) accounts for all eleven negative charge-conjugation generators at $(7,1/2,1/2)$. One doublet only becomes visible in the product quotient after its leading product has been subtracted.

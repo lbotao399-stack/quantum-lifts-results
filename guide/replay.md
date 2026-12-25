@@ -4,6 +4,14 @@
 
 All commands below start at the repository root. Read the requirements in the linked calculation before running a full rank computation.
 
+## Test the separated states and their second obstruction
+
+The [four-colour Ward calculation](../algorithms/quantum_fortuity_20261224/ward/CHECKS.md) uses Python 3.13 and python-flint. It compares all five checks with the [full transcript](../algorithms/quantum_fortuity_20261224/ward/receipt.txt).
+
+~~~sh
+python3 -B algorithms/quantum_fortuity_20261224/ward/verify.py --check
+~~~
+
 ## Test the broken flavour currents
 
 The [four-colour calculation at level twelve](../algorithms/quantum_fortuity_20261224/protected/CHECKS.md) uses Python 3.13 and python-flint. It compares all ten tests, including the matrix Jacobian and the torus-refined index, with the [archived transcript](../algorithms/quantum_fortuity_20261224/protected/receipt.txt).
