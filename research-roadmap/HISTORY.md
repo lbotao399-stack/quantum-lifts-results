@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-25 — The Schur spectrum of orthogonal SQCD
+
+The [current and pole calculation](../algorithms/quantum_fortuity_20261224/tower/README.md) gives the minimum Schur weight at every abelian charge in interacting $SO(n)$ SQCD with $n-2$ flavours under the stated Schur inputs. The [orientation projection](../algorithms/quantum_fortuity_20261224/orient/README.md) removes the two fermions and keeps their first differentiated product as a bosonic generator in $O(n)$. [Affine and index checks](../algorithms/quantum_fortuity_20261224/tower/receipt.txt) · [Spin and reflection checks](../algorithms/quantum_fortuity_20261224/orient/receipt.txt). No score change.
+
 ## 2026-12-24 — Dotted input lifts from the first excitation
 
 The [three-colour examples at 73 and 74](../algorithms/su3_shears_20261224/README.md) survive both total derivatives. The [colour three-form](../algorithms/su3_shears_20261224/DIRECT.md) forces the direct term on the six displayed singlet representatives in the balanced weight at 74. The [translation argument](../algorithms/su3_shears_20261224/QUOTIENT.md) and [counts](../algorithms/su3_shears_20261224/COUNTS.md) give 46592 components from the first 91, and eighteen independent images in one weight at 94 for each of the two isomorphic rank-two algebras. [Pins and replay](../algorithms/su3_shears_20261224/receipt.txt). No score change.

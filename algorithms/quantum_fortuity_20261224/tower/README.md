@@ -1,6 +1,6 @@
 # How the residual photon generates the Schur sector
 
-[Quantum fortuity](../README.md) · [Proof](PROOF.md) · [Two-point coefficients](OPE.md) · [Finite checks](CHECKS.md)
+[Quantum fortuity](../README.md) · [Proof](PROOF.md) · [Two-point coefficients](OPE.md) · [Finite checks](CHECKS.md) · [Four-dimensional spins and orientation gauging](../orient/README.md)
 
 Consider the interacting four-dimensional $\mathcal N=2$ superconformal $SO(n)$ theory with $m=n-2$ full vector hypermultiplets, $n\ge5$. Use Schur weight $h=E-R$ for radial energy $E$ and $SU(2)_R$ weight $R$. The abelian $R$ charge is $r=j_2-j_1$ in terms of the two spins. Under the [Schur correspondence and current identities](PROOF.md#physical-inputs), the minimum weight at **any** fixed $r$ is
 
