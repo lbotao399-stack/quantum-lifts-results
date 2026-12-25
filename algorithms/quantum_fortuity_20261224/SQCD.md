@@ -1,6 +1,6 @@
 # A residual photon in conformal orthogonal SQCD
 
-[Extension in rank](RANK.md) · [Other theories](GAUGING.md) · [Signed integral](so_hl.py) · [Meson relations](mesons.py) · [Checks](receipt.txt)
+[Extension in rank](RANK.md) · [Physical Schur weight at every colour](SCHUR.md) · [A loop on the Higgs branch](PHOTON.md) · [Other theories](GAUGING.md) · [Signed integral](so_hl.py) · [Meson relations](mesons.py) · [Checks](receipt.txt)
 
 In four-dimensional $\mathcal N=2$ superconformal $SO(n)$ gauge theory with $m=n-2$ full vector hypermultiplets and $n\ge5$, the **entire odd Hall–Littlewood cohomology** of the first interacting differential is generated over the mesons by one flavour multiplet. Under graded restriction from larger theories the image consists of the even sector alone. Allowing a Higgs background of strength $v$ brings back the odd sector with exactly one factor of $v$ per extra colour. This example does not descend from a finite projection of $\mathcal N=4$.
 
@@ -80,7 +80,7 @@ In particular at least one copy of the fermions is required, including the first
 
 There is a sharp weak-coupling consequence under a further spectral condition. Fix the ranks and finitely many weights. Assume every state at the bound near the cusp lies in a finite spectral subspace converging to the free one, with nonsingular radial metric and the leading interacting charge and adjoint of [the Hall–Littlewood truncation](https://arxiv.org/abs/1312.5344), §3.4.1. Then the table gives the **exact physical multiplicities** at sufficiently weak nonzero coupling in that window. Indeed any orthonormal set on the bound has a subsequence limiting to an orthonormal set in the simultaneous kernel of the first interacting differential and its adjoint. The latter is the polynomial homology above. This bounds both physical multiplicities from above. For every weight and flavour representation, at most one parity occurs there. The refined index attains that upper bound, leaving no room for another pair.
 
-At weight $n$ the theory with $n+1$ colours has no fermion in the resulting window. Thus the first odd class in the smaller theory has no ancestor there under **any** parity- and weight-preserving comparison, even before choosing how to embed the flavour group. For an odd class at weight $w$ use the two finite ranks $n$ and any $n+s>w$. This statement needs no common weak interval for infinitely many ranks. Neither the index nor this spectral bound specifies a physical map between different theories.
+At weight $n$ the theory with $n+1$ colours has no fermion in the resulting window. Thus the first odd class in the smaller theory has no ancestor there under **any** parity- and weight-preserving comparison, even before choosing how to embed the flavour group. For an odd class at weight $w$ use the two finite ranks $n$ and any $n+s>w$. This statement needs no common weak interval for infinitely many ranks. Neither the index nor this spectral bound specifies a physical map between different theories. The [Schur current argument](SCHUR.md) excludes the larger-colour fermions below a sharp threshold at an interacting point without assuming this spectral limit.
 
 ## Extension, with and without the vacuum
 
