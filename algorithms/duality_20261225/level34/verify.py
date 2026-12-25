@@ -49,5 +49,13 @@ if __name__ == "__main__":
     if not options.short:
         for s in ("arrows12", "relations34", "weakrelations"):
             verify(s)
-    for s in ("open34", "states34", "marked34", "physical34", "contour34", "weights34"):
+    for s in (
+        "open34",
+        "states34",
+        "marked34",
+        "physical34",
+        "contour34",
+        "weights34",
+        "review34",
+    ):
         verify(s)

@@ -41,3 +41,9 @@ support/checks.txt 91bfb0ee9ccc64687df1f918206dc142d97105b7a6d0b3d980f35e3da67a1
 * In `lengths.csv` the letters `A,B,C,...` encode transposed row sizes $1,2,3,\ldots$. `Y` is the number of letters of the cochain. `dots` is the number of each dotted label at the last magnetic weight. `copies` is the multiplicity there. Each loss, outside or map column is per copy. The first state map preserves $Y$. A first product remainder lowers it by one.
 
 The rank arguments use modular minors as lower bounds. They require the [character and containment proofs](PROOF.md#forcing-equality) and the [diagonal argument](PLANES.md). Agreement of two primes alone would be insufficient. Inputs include the [rank-three](../../so7_sp3_window_20261221/README.md#replay), [rank-four](../../so9_sp4_window_20261221/README.md), [orthogonal rank-five](../../so11_window_20261220/README.md) and [previous magnetic](../../so_sp_magnetic_20261223/REVIEW.md) results. Their larger censuses have separate replays. The [weak-ray assumptions](WEAK.md#inputs) are physical hypotheses.
+
+## Clean runs
+
+With one local worker, the sixteen checks took 920.52 seconds and the separate rebuild took 15,206.30 seconds, with a maximum resident size of 1,305,903,104 bytes for the latter. The [matrix table](minors.csv) agreed on all 1,361 slices, SHA-256 `9ba5f854cec5686145e8481353a99fbb8f54bcf2142c958ed96979f1bfd0161b`.
+
+The additional command `python3 -Bu verify_products.py --full` in the parent directory passed from an export of `caa135f` in 4,303.51 seconds with a maximum resident size of 1,754,300,416 bytes. It covers the [two adjacent maps](../descent/README.md), [scalar restrictions](../scalar/README.md) and [mixed products](../mixed/README.md). These measurements refer to the individual invocations on the development machine.
