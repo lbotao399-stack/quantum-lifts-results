@@ -39,7 +39,7 @@ At $N=2q$ the [matrix identity](SUPPORT.md) localizes the last nonzero scalar mu
 
 ## How many survive this test?
 
-The [full count at $(E,J_L,J_R)=(8,1,0)$](CENSUS.md) gives 797 four-colour classes and a 403-dimensional extending image. Of the 394 outside, 105 remain after removing proper products and translations.
+The [full count at $(E,J_L,J_R)=(8,1,0)$](CENSUS.md) gives 797 four-colour classes and a 403-dimensional extending image. Of the 394 outside, 105 remain after removing proper products and translations. Among all 394 the [first failure of extension](filtration/README.md) occurs at tree level for 372, at first order for 10 and at second order for 12. The [coefficient test](filtration/MATCH.md) explains why counting powers in the connecting map alone misses one case.
 
 [All 21 universal second partners](MATCHING.md) are already first images at four colours. Nine sources have other ancestors. Of the twelve that lose every ancestor at this step, one remains a product. The other eleven are represented by the nine classical products above and **two single-trace flavour sums**. The [page-by-page test](MATCHING.md#a-test-at-any-page) removes the freedom to choose the ancestor.
 

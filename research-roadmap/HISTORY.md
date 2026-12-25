@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-25 — Matching coefficients with a higher-rank state
+
+The [coefficient theorem](../algorithms/quantum_fortuity_20261224/filtration/MATCH.md) separates the order at which a leading class loses every ancestor from the order at which its correction has to change. In the [four-colour calculation](../algorithms/quantum_fortuity_20261224/filtration/CHECKS.md) all 403 extending directions have regular ancestors. Of 394 fortuitous directions, 22 extend at tree level, 12 through one loop and none through two. An additional class multiplied by the loop parameter matches two coefficients by starting with an identity. [Two rank calculations](../algorithms/quantum_fortuity_20261224/filtration/receipt.txt). Score unchanged.
+
 ## 2026-12-25 — Which state pairs at first order?
 
 In the four-colour sum-of-cubes theory the [complete first image on the correction row](../algorithms/quantum_fortuity_20261224/exchange/README.md) has rank 94. Removing classical products and translations leaves two directions. The [vacuum calculation](../algorithms/quantum_fortuity_20261224/exchange/VACUUM.md) detects their gauge terms using the two photons left by a noncommuting scalar block. Only the alternating test remains independent after subtracting the surviving product in the source. [Multiplet interpretation](../algorithms/quantum_fortuity_20261224/exchange/MULTIPLETS.md) · [Replay](../algorithms/quantum_fortuity_20261224/exchange/receipt.txt). Score unchanged.
