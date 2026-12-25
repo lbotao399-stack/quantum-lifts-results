@@ -2,26 +2,26 @@
 
 # Current unified research score
 
-**76/100**; raw earned points **76/100**; **46/67** gates met.
+**95/100**; raw earned points **95/100**; **62/67** gates met.
 
-Rubric 1.0 · 2026-12-13 · Asia/Shanghai
+Rubric 1.0 · 2026-12-22 · Asia/Shanghai
 
 lbt 试图测试利用 GPT 的刷题能力进行一些探索。
 
-New scientific gate points after the merger: **31**. Net official change from the fixed baseline: **+31**.
+New scientific gate points after the merger: **50**. Net official change from the fixed baseline: **+50**.
 
 The merger itself earned zero points. Older rubrics are retired histories, not additional current scores.
 
 | Area | Earned | Maximum |
 |---|---:|---:|
 | A · Scientific foundation / 可信基础 | 13 | 13 |
-| B · Algorithms and Pro discovery / 算法 | 22 | 23 |
-| C · Independent families and frontier / 发现与前沿 | 14 | 17 |
-| D · Physical understanding and prediction / 物理 | 11 | 13 |
-| E · Perturbative lifts / 微扰提升 | 12 | 20 |
-| F · Physical instanton programme / 非微扰 | 2 | 8 |
-| G · Physical chaos programme / 混沌 | 2 | 6 |
-| **Total** | **76** | **100** |
+| B · Algorithms and Pro discovery / 算法 | 23 | 23 |
+| C · Independent families and frontier / 发现与前沿 | 16 | 17 |
+| D · Physical understanding and prediction / 物理 | 12 | 13 |
+| E · Perturbative lifts / 微扰提升 | 19 | 20 |
+| F · Physical instanton programme / 非微扰 | 6 | 8 |
+| G · Physical chaos programme / 混沌 | 6 | 6 |
+| **Total** | **95** | **100** |
 
 ## High-score thresholds
 
@@ -29,7 +29,7 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 |---:|---|---|
 | 69 | F-B06 | All met |
 | 79 | F-D04 | All met |
-| 89 | F-C05, F-E05, F-E06 | F-C05, F-E05, F-E06 |
+| 89 | F-C05, F-E05, F-E06 | All met |
 
 ## All scored gates
 
@@ -55,18 +55,18 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-C07](MILESTONES.md#l-c07) | Peak memory improves by a factor of at least ten | 1 / 1 | met |
 | [L-C08](MILESTONES.md#l-c08) | Group and charges alone drive a complete discovery run | 1 / 1 | met |
 | [L-C09](MILESTONES.md#l-c09) | The same engine runs across three gauge families | 1 / 1 | met |
-| [L-C10](MILESTONES.md#l-c10) | The improved framework moves the completed frontier | 0 / 1 | open |
+| [L-C10](MILESTONES.md#l-c10) | The improved framework moves the completed frontier | 1 / 1 | met |
 | [F-C01](MILESTONES.md#f-c01) | A complete finite-rank fortuitous quotient | 3 / 3 | met |
 | [F-C02](MILESTONES.md#f-c02) | An explicit primitive generator beyond all proper products | 3 / 3 | met |
 | [F-C03](MILESTONES.md#f-c03) | Exact rank dependence and a complete control column | 3 / 3 | met |
 | [F-C04](MILESTONES.md#f-c04) | One new primitive fortuitous seed | 1 / 1 | met |
-| [F-C05](MILESTONES.md#f-c05) | Raise a complete full-jet frontier by fifty percent | 0 / 1 | open |
+| [F-C05](MILESTONES.md#f-c05) | Raise a complete full-jet frontier by fifty percent | 1 / 1 | met |
 | [F-C06](MILESTONES.md#f-c06) | Ten independent new primitive families | 1 / 1 | met |
-| [L-B06](MILESTONES.md#l-b06) | The existing SU3 and SU4 full-jet frontiers are uniformly certified | 0 / 1 | partial |
+| [L-B06](MILESTONES.md#l-b06) | The existing SU3 and SU4 full-jet frontiers are uniformly certified | 1 / 1 | met |
 | [L-B07](MILESTONES.md#l-b07) | Unseeded discovery completes two gauge-family level scans | 1 / 1 | met |
 | [L-B08](MILESTONES.md#l-b08) | Autonomous discovery finds a new independent generator family | 1 / 1 | met |
 | [L-B09](MILESTONES.md#l-b09) | A new family has an exact rank/charge classification | 1 / 1 | met |
-| [L-B10](MILESTONES.md#l-b10) | The full census meets both 99-percent discovery thresholds | 0 / 1 | open |
+| [L-B10](MILESTONES.md#l-b10) | The full census meets both 99-percent discovery thresholds | 0 / 1 | partial |
 | [F-D01](MILESTONES.md#f-d01) | A physical sector with its complete leading inner product | 3 / 3 | met |
 | [F-D02](MILESTONES.md#f-d02) | One complete formal-to-physical channel | 2 / 2 | met |
 | [F-D03](MILESTONES.md#f-d03) | Extract one explicit rule from the existing data | 1 / 1 | met |
@@ -76,40 +76,36 @@ The merger itself earned zero points. Older rubrics are retired histories, not a
 | [L-F05](MILESTONES.md#l-f05) | Quantum products predict lifts beyond undressed classes | 1 / 1 | met |
 | [L-F06](MILESTONES.md#l-f06) | S-duality makes successful new operator-level predictions | 0 / 1 | partial |
 | [L-F07](MILESTONES.md#l-f07) | A giant-graviton description reproduces a fortuitous result | 1 / 1 | met |
-| [L-F08](MILESTONES.md#l-f08) | One physical mechanism explains and predicts the observed patterns | 0 / 1 | open |
+| [L-F08](MILESTONES.md#l-f08) | One physical mechanism explains and predicts the observed patterns | 1 / 1 | met |
 | [F-E01](MILESTONES.md#f-e01) | A uniform first-differential lift family | 2 / 2 | met |
 | [F-E02](MILESTONES.md#f-e02) | Three certified orthogonal third-differential targets | 4 / 4 | met |
 | [F-E03](MILESTONES.md#f-e03) | Formal all-order survival with every allowed source controlled | 2 / 2 | met |
 | [F-E04](MILESTONES.md#f-e04) | A complete negative second-differential decision | 2 / 2 | met |
-| [F-E05](MILESTONES.md#f-e05) | First positive undeformed-N4 d2 certificate in the stated complex | 0 / 2 | open |
-| [F-E06](MILESTONES.md#f-e06) | First positive undeformed-N4 d4 certificate in the stated complex | 0 / 3 | open |
+| [F-E05](MILESTONES.md#f-e05) | First positive undeformed-N4 d2 certificate in the stated complex | 2 / 2 | met |
+| [F-E06](MILESTONES.md#f-e06) | First positive undeformed-N4 d4 certificate in the stated complex | 3 / 3 | met |
 | [L-D04](MILESTONES.md#l-d04) | The F4 seventh-power second differential is decided | 1 / 1 | met |
-| [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 0 / 1 | partial |
+| [L-D05](MILESTONES.md#l-d05) | The three high-order orthogonal targets reach their final page | 1 / 1 | met |
 | [L-D06](MILESTONES.md#l-d06) | The higher-page engine has no hard-coded order ceiling | 1 / 1 | met |
-| [L-D09](MILESTONES.md#l-d09) | The first incoming order is predicted uniformly for orthogonal powers | 0 / 1 | open |
+| [L-D09](MILESTONES.md#l-d09) | The first incoming order is predicted uniformly for orthogonal powers | 1 / 1 | met |
 | [L-D10](MILESTONES.md#l-d10) | Almost all perturbative lifts in the frozen region are decided | 0 / 1 | partial |
 | [L-E01](MILESTONES.md#l-e01) | Known protected sectors are rigorously removed from the instanton search | 1 / 1 | met |
 | [L-E02](MILESTONES.md#l-e02) | The instanton normalization machinery passes a physical control | 1 / 1 | met |
-| [L-E03](MILESTONES.md#l-e03) | One complete physical instanton source/target channel is fixed | 0 / 1 | open |
-| [L-E04](MILESTONES.md#l-e04) | The charge-one microscopic Ward insertion is complete | 0 / 1 | open |
-| [L-E05](MILESTONES.md#l-e05) | One genuine N4 instanton channel is decided | 0 / 1 | open |
-| [L-E06](MILESTONES.md#l-e06) | A second method independently checks the instanton decision | 0 / 1 | open |
-| [L-E07](MILESTONES.md#l-e07) | The complete charge-one matrix is known in the instanton window | 0 / 1 | open |
-| [L-E08](MILESTONES.md#l-e08) | Higher instanton orders are controlled by a theorem | 0 / 1 | open |
+| [L-E03](MILESTONES.md#l-e03) | One complete physical instanton source/target channel is fixed | 1 / 1 | met |
+| [L-E04](MILESTONES.md#l-e04) | The charge-one microscopic Ward insertion is complete | 1 / 1 | met |
+| [L-E05](MILESTONES.md#l-e05) | One genuine N4 instanton channel is decided | 1 / 1 | met |
+| [L-E06](MILESTONES.md#l-e06) | A second method independently checks the instanton decision | 1 / 1 | met |
+| [L-E07](MILESTONES.md#l-e07) | The complete charge-one matrix is known in the instanton window | 0 / 1 | partial |
+| [L-E08](MILESTONES.md#l-e08) | Higher instanton orders are controlled by a theorem | 0 / 1 | partial |
 | [L-G01](MILESTONES.md#l-g01) | A permitted physical chaos diagnostic is defined | 1 / 1 | met |
 | [L-G02](MILESTONES.md#l-g02) | The chaos-analysis pipeline passes matched controls | 1 / 1 | met |
-| [L-G03](MILESTONES.md#l-g03) | Two physical probes are fully computed on usable survivor blocks | 0 / 1 | open |
-| [L-G04](MILESTONES.md#l-g04) | A finite-block chaos test has reproducible statistical conclusions | 0 / 1 | open |
-| [L-G05](MILESTONES.md#l-g05) | Rank, charge and coupling dependence are resolved | 0 / 1 | open |
-| [L-G06](MILESTONES.md#l-g06) | Fortuity, lifting and chaos are connected by a controlled predictive test | 0 / 1 | open |
+| [L-G03](MILESTONES.md#l-g03) | Two physical probes are fully computed on usable survivor blocks | 1 / 1 | met |
+| [L-G04](MILESTONES.md#l-g04) | A finite-block chaos test has reproducible statistical conclusions | 1 / 1 | met |
+| [L-G05](MILESTONES.md#l-g05) | Rank, charge and coupling dependence are resolved | 1 / 1 | met |
+| [L-G06](MILESTONES.md#l-g06) | Fortuity, lifting and chaos are connected by a controlled predictive test | 1 / 1 | met |
 
 ## Next calculations
 
 | Gate | Unmet prerequisites | Required next result |
 |---|---|---|
-| F-E05 | None | Finish the complete target Cartan-kernel proof at ordinary highest weight (6,5,1,0,0), or the full coupled page maps, on the remaining lengths seven through ten. Use the latest immutable continuation and retain all source corrections and earlier images. Do not rerun the already complete old level-29 chain. A complete zero answer does not satisfy this positive-map gate. |
-| F-E06 | None | Construct and solve the complete coupled ten-type output (1,0,0,6) using every one of its 1117 original input variables, then extend the same exact scalar/matter equations to all 30112 paired coordinates. Reuse the complete scalar tensors only through an exact full presentation. Preserve both old homogeneous dual freedoms and both compatibility rows before deciding the third and fourth maps. |
-| F-C05 | None | Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint. |
-| L-E03 | None | Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization. |
 
 Validation covers policy, source-test preservation, mapping, dependencies, arithmetic and generated text. It does not certify the mathematics. [Scientific protocol](README.md).

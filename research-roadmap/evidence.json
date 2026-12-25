@@ -1,5 +1,212 @@
 {
-  "status": "retired_redirect",
-  "active_file": "unified/evidence.json",
-  "historical_file": "history/retired-2026-12-04/legacy/evidence.json"
+  "rubric_version": "2.0",
+  "assessment_date": "2026-12-24",
+  "gates": {
+    "T1": {
+      "status": "met",
+      "outcome": "criterion",
+      "finding": "On a complete relative block with closed universal basis lifts, the differential on identities enlarged by saturated incoming boundaries gives all positive product orders. Three coefficient ranks detect simple and double zeros modulo earlier images, provided the incoming saturation is certified.",
+      "commit": "e1e3dd5fa13b70a6f5f4264f8166bd98aff54608",
+      "command": "python3 -B algorithms/relative_division_20261223/check.py",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/relative_division_20261223/README.md",
+          "sha256": "5dacf8a16916bb8853430f7e8dbc6b79d92caad786eb16f3871ad8f101c348cb"
+        },
+        "review": {
+          "path": "algorithms/relative_division_20261223/REVIEW.md",
+          "sha256": "c5e8c75f4b079a9c5aabdf09b5ae748aafd325ade7517c1a545eed1c773975b2"
+        },
+        "receipt": {
+          "path": "algorithms/relative_division_20261223/receipt.txt",
+          "sha256": "97f4e059a347b27fdadd48887ed0d7bcf40e82235f5e2b0495198af8256b10a2"
+        }
+      }
+    },
+    "T2": {
+      "status": "met",
+      "outcome": "checked",
+      "finding": "The saturated identity test gives the simple Sp(3) and double SO(9) zeros. On the new rank-six magnetic charge, 74,012−5−10 and 73,996+1 give 73,997 survivors at each end, with one simple Sp(6) division and no residual quotient.",
+      "commit": "f8c27d578f0841265dd31bdbeb27b2a7021d5a2b",
+      "command": "python3 -Bu algorithms/so_sp_magnetic_20261223/verify.py --matrices",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/so_sp_magnetic_20261223/ORDERS.md",
+          "sha256": "230dbd5d0b0c9d24d571a35a163bc47a25b28f26a52c7bb49b7cd0e8a3217e01"
+        },
+        "review": {
+          "path": "algorithms/so_sp_magnetic_20261223/REVIEW.md",
+          "sha256": "a62e9ee7aecb88d848f954e0c5c77e4bf60338d4be70f8a88666000f1c4517f8"
+        },
+        "receipt": {
+          "path": "algorithms/so_sp_magnetic_20261223/receipt.txt",
+          "sha256": "49f490aec6308c94c7638334ac54e0a4171a6d06e6be13e3fd72adc9b8f90a93"
+        }
+      }
+    },
+    "T3": {
+      "status": "met",
+      "outcome": "agreement",
+      "finding": "At E=2r+5, spins (1,0) and internal weights (2r−2,3,2), every r≥3 has one simple symplectic zero, all other nonzero orders are units and both Laurent product images exhaust the survivors. The new summands include three first images in (2r−1,4,3) from r=5.",
+      "commit": "f8c27d578f0841265dd31bdbeb27b2a7021d5a2b",
+      "command": "python3 -Bu algorithms/so_sp_magnetic_20261223/verify.py --matrices",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/so_sp_magnetic_20261223/README.md",
+          "sha256": "080dadefcd81f22b68c862505ba8ed89801b0d3aab7fc7e09d6f38c4e3942002"
+        },
+        "review": {
+          "path": "algorithms/so_sp_magnetic_20261223/REVIEW.md",
+          "sha256": "a62e9ee7aecb88d848f954e0c5c77e4bf60338d4be70f8a88666000f1c4517f8"
+        },
+        "receipt": {
+          "path": "algorithms/so_sp_magnetic_20261223/receipt.txt",
+          "sha256": "49f490aec6308c94c7638334ac54e0a4171a6d06e6be13e3fd72adc9b8f90a93"
+        }
+      }
+    },
+    "M1": {
+      "status": "met",
+      "outcome": "computed",
+      "finding": "All 18 orthogonal products have exact marked coordinates, ranks 8 and 10 and zero quotient. The two output channels use the same input lift and the same multiplication of marked changes.",
+      "commit": "f754db8e8db6e37d4e3661f39c55f8fdce11d999",
+      "command": "GMP_PREFIX=/opt/homebrew/opt/gmp python3 -Bu algorithms/so7_sp3_mixed_20261223/exact/verify.py --independent",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/so7_sp3_mixed_20261223/README.md",
+          "sha256": "9bd03e4b0d8df6c0825cdfc002a45395836c323306d0be6e0e04614c997d6e29"
+        },
+        "review": {
+          "path": "algorithms/so7_sp3_mixed_20261223/REVIEW.md",
+          "sha256": "a387b16fa98c4faa8caa2150d43f077328a87fc4c1820bb7d01f14cdcd36c05d"
+        },
+        "receipt": {
+          "path": "algorithms/so7_sp3_mixed_20261223/receipt.txt",
+          "sha256": "c221f7ace4f1f1997a35b42e7cff681bfd07b11fd4dd2482cbb5673955b9b247"
+        }
+      }
+    },
+    "M2": {
+      "status": "met",
+      "outcome": "computed",
+      "finding": "The 18 symplectic products have exact marked Laurent coordinates, ranks 8 and 10 and zero quotient. Divided products determine the two final coordinates in each channel, with a single normalization on the source.",
+      "commit": "f754db8e8db6e37d4e3661f39c55f8fdce11d999",
+      "command": "GMP_PREFIX=/opt/homebrew/opt/gmp python3 -Bu algorithms/so7_sp3_mixed_20261223/exact/verify.py --independent",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/so7_sp3_mixed_20261223/README.md",
+          "sha256": "9bd03e4b0d8df6c0825cdfc002a45395836c323306d0be6e0e04614c997d6e29"
+        },
+        "review": {
+          "path": "algorithms/so7_sp3_mixed_20261223/REVIEW.md",
+          "sha256": "a387b16fa98c4faa8caa2150d43f077328a87fc4c1820bb7d01f14cdcd36c05d"
+        },
+        "receipt": {
+          "path": "algorithms/so7_sp3_mixed_20261223/receipt.txt",
+          "sha256": "c221f7ace4f1f1997a35b42e7cff681bfd07b11fd4dd2482cbb5673955b9b247"
+        }
+      }
+    },
+    "M3": {
+      "status": "met",
+      "outcome": "isomorphism",
+      "finding": "A single affine change of the lowest complementary lifts matches both channels through level 30. The inverse fixes the common marked algebra. Arbitrary higher complementary bases at each charge complete the truncated formal Laurent isomorphism.",
+      "commit": "f754db8e8db6e37d4e3661f39c55f8fdce11d999",
+      "command": "GMP_PREFIX=/opt/homebrew/opt/gmp python3 -Bu algorithms/so7_sp3_mixed_20261223/exact/verify.py --independent",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/so7_sp3_mixed_20261223/README.md",
+          "sha256": "9bd03e4b0d8df6c0825cdfc002a45395836c323306d0be6e0e04614c997d6e29"
+        },
+        "review": {
+          "path": "algorithms/so7_sp3_mixed_20261223/REVIEW.md",
+          "sha256": "a387b16fa98c4faa8caa2150d43f077328a87fc4c1820bb7d01f14cdcd36c05d"
+        },
+        "receipt": {
+          "path": "algorithms/so7_sp3_mixed_20261223/receipt.txt",
+          "sha256": "c221f7ace4f1f1997a35b42e7cff681bfd07b11fd4dd2482cbb5673955b9b247"
+        }
+      }
+    },
+    "U1": {
+      "status": "met",
+      "outcome": "survivor",
+      "finding": "No incoming first map. The complete undotted source has dimension 2744 and outgoing rank 34. Two translated discriminants times the polynomial extension of the first block excitation give a first-page survivor. The split section plus the full kernel solves the correction equation.",
+      "commit": "dbfd9ff248f7eef72107d96e3a1a11d0c0d7dc5e",
+      "command": "python3 -B algorithms/su3_collision_20261224/check.py",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/su3_collision_20261224/README.md",
+          "sha256": "2140b9b9ac64aad110c51559a9a7093d4405518431cc685adb69070d7dfac728"
+        },
+        "review": {
+          "path": "algorithms/su3_collision_20261224/REVIEW.md",
+          "sha256": "dee8398ec11ad1dbf0f04b3e8607ed171a29416235f5f0eaa11e7f4e9008a70b"
+        },
+        "receipt": {
+          "path": "algorithms/su3_collision_20261224/receipt.txt",
+          "sha256": "29289c4fc3446ad9e43e2ac19a76a84e0eb6a9f728b2897128dca83e33577ac0"
+        }
+      },
+      "N": 3,
+      "channel": "j=100, (theta1,theta2,theta3;n+,n-)=(34,8,8;0,0) Y=37 to (32,6,6;2,2) Y=36, both C signs, all multiplicities"
+    },
+    "U2": {
+      "status": "met",
+      "outcome": "positive",
+      "finding": "On the full weight pair the second differential has rank one. Polynomial restriction is injective on both images, including the quotient by every first image at the second target. The upper bound uses both charge conjugations.",
+      "commit": "dbfd9ff248f7eef72107d96e3a1a11d0c0d7dc5e",
+      "command": "python3 -B algorithms/su3_collision_20261224/check.py",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/su3_collision_20261224/README.md",
+          "sha256": "2140b9b9ac64aad110c51559a9a7093d4405518431cc685adb69070d7dfac728"
+        },
+        "review": {
+          "path": "algorithms/su3_collision_20261224/REVIEW.md",
+          "sha256": "dee8398ec11ad1dbf0f04b3e8607ed171a29416235f5f0eaa11e7f4e9008a70b"
+        },
+        "receipt": {
+          "path": "algorithms/su3_collision_20261224/receipt.txt",
+          "sha256": "29289c4fc3446ad9e43e2ac19a76a84e0eb6a9f728b2897128dca83e33577ac0"
+        }
+      },
+      "N": 3,
+      "channel": "j=100, (theta1,theta2,theta3;n+,n-)=(34,8,8;0,0) Y=37 to (32,6,6;2,2) Y=36, both C signs, all multiplicities",
+      "d2_rank": 1
+    },
+    "U3": {
+      "status": "met",
+      "outcome": "positive",
+      "finding": "A dual on both three-colour equations kills the entire lower image. In native divided jets it pairs to zero on the direct term and 208042343792640 on the forced correction. The same rank holds throughout the indicated family at every even level from 100.",
+      "commit": "dbfd9ff248f7eef72107d96e3a1a11d0c0d7dc5e",
+      "command": "python3 -B algorithms/su3_collision_20261224/check.py",
+      "exit_code": 0,
+      "artifacts": {
+        "proof": {
+          "path": "algorithms/su3_collision_20261224/README.md",
+          "sha256": "2140b9b9ac64aad110c51559a9a7093d4405518431cc685adb69070d7dfac728"
+        },
+        "review": {
+          "path": "algorithms/su3_collision_20261224/REVIEW.md",
+          "sha256": "dee8398ec11ad1dbf0f04b3e8607ed171a29416235f5f0eaa11e7f4e9008a70b"
+        },
+        "receipt": {
+          "path": "algorithms/su3_collision_20261224/receipt.txt",
+          "sha256": "29289c4fc3446ad9e43e2ac19a76a84e0eb6a9f728b2897128dca83e33577ac0"
+        }
+      },
+      "N": 3,
+      "channel": "j=100, (theta1,theta2,theta3;n+,n-)=(34,8,8;0,0) Y=37 to (32,6,6;2,2) Y=36, both C signs, all multiplicities",
+      "d2_rank": 1
+    }
+  }
 }

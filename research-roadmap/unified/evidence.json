@@ -1835,5 +1835,1189 @@
     "path": "algorithms/f4_matter_extension_20261213/PILOT_RESULTS.md",
     "finding": "All 1080 raw highest seeds yield 11 coordinates after the first conditions; the remaining transfer has rank 9, giving the complete 2 scalar copies of type (0,0,0,8). Their native marked map has rank 2 with determinant 1326476736/21175. The complete output (1,0,0,6) can receive 1117 variables from 10 input types; cross-type cancellation is retained and the pilot does not eliminate variables from the global 30112-coordinate solve.",
     "review": "An independently written rational calculation checks every highest and transfer equation, all 60235 native marked rows, the full 52-colour ghost reconstruction and the exact rational minor. The published CI also rebuilds all candidate files before the independent check."
+  },
+  "n4_reverse_ward_and_exact_chain_20261219": {
+    "title": "Arbitrary-jet reverse Ward identity and a correction requiring the three-input kernel",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106/algorithms/n4_d2_20261219/README.md",
+    "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+    "path": "algorithms/n4_d2_20261219/README.md",
+    "finding": "For SU(N), N at least three, Q2 and Q0 Q2 give -4 and -14/3 in literal matrix tests. The full second residual is a classical boundary. All-order Taylor transport gives the terminal cutoff p-3.",
+    "review": "Ordered fan and nested-bracket replay, literal matrix evaluations and the boundary calculation in WARD.md. The native colour operations are shared."
+  },
+  "orthogonal_resolvent_20261219": {
+    "title": "Full orthogonal trace identity and uniform existence of incoming maps",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106/algorithms/orthogonal_descent_20261219/FIRST_INVISIBLE.md",
+    "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+    "path": "algorithms/orthogonal_descent_20261219/FIRST_INVISIBLE.md",
+    "finding": "In the relative complex every classically nonzero Cartan-invisible pure power at N at least nine is hit at some order. The first invisible power is hit by order 2 ceil((N-p-2)/2)-1.",
+    "review": "Native internal cuts and spectator joins, independent paired-variable expansion and reflected-binomial determinant, nine third-order controls. The comparison and product hypotheses are retained."
+  },
+  "orthogonal_first_seventh_20261219": {
+    "title": "First hit of the SO(19) tenth power",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106/algorithms/orthogonal_descent_20261219/LOWER.md",
+    "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+    "path": "algorithms/orthogonal_descent_20261219/LOWER.md",
+    "finding": "The proposed fifth-order source has third obstruction 38556000 on three distinct bilinears times S^8. The actual first incoming order on S^10 is seven with coefficient 73741860864000/17.",
+    "review": "Full relation bounds and ordered character tests, two first-action calculations, independent moment tests and a rational dual on eleven columns."
+  },
+  "orthogonal_first_ninth_20261219": {
+    "title": "First hits at SO(25) and SO(26)",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106/algorithms/orthogonal_descent_20261219/NINTH.md",
+    "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+    "path": "algorithms/orthogonal_descent_20261219/NINTH.md",
+    "finding": "The first incoming order on the thirteenth and fourteenth powers is nine. The native coefficients are -2628159921192960000/31 and -15768959527157760000.",
+    "review": "The 26 independent grade-six projections are checked by complete matchings and angular cycles. The possible extra grade-eight kernel is included. Two cut orders give identical integer tables. All six positive tests are independent on the eight and nine remaining columns."
+  },
+  "orthogonal_three_hits_review_20261219": {
+    "title": "Rational matrix review and altered-packet controls",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106/algorithms/orthogonal_descent_20261219/review_hits.py",
+    "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+    "path": "algorithms/orthogonal_descent_20261219/review_hits.py",
+    "finding": "Three native row identities and three earlier-image annihilators pass. Four altered packets fail.",
+    "review": "Standard-library reconstruction from the raw evaluation arrays. The finite relation proof and raw data are common inputs. Separate raw checks in verify_first_hit.py and verify_ninth.py include direct determinant expansions, alternate sort orders and symbolic moment checks."
+  },
+  "orthogonal_prospective_orders_20261219": {
+    "title": "Prospective first-hit rule and three held-out tests",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9ad884d72f74ff914f00f947030ea87a219680bf/algorithms/orthogonal_descent_20261219/PREDICTIONS.md",
+    "commit": "9ad884d72f74ff914f00f947030ea87a219680bf",
+    "path": "algorithms/orthogonal_descent_20261219/PREDICTIONS.md",
+    "finding": "Predicted orders 15, 17 and 21 at (35,18), (40,21) and (47,24).",
+    "review": "Registration only. Further validation is required."
+  },
+  "n4_positive_second_registration_20261219": {
+    "title": "Prospective second differential search",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ee068e2bd04597ee2036ec837dd522723e528009/algorithms/n4_d2_20261219/REGISTRATION.md",
+    "commit": "ee068e2bd04597ee2036ec837dd522723e528009",
+    "path": "algorithms/n4_d2_20261219/REGISTRATION.md",
+    "finding": "Includes every length for mixed targets of input Taylor degree at most 22 in G2, with the direct and corrected terms tested separately.",
+    "review": "Fixed before the discovery at degree 18. The earlier exclusion at length fifteen is distinct."
+  },
+  "g2_positive_second_20261220": {
+    "title": "G2 at level 36 with an essential Q2 and nonzero d2",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2/algorithms/g2_d2_20261219/README.md",
+    "commit": "d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2",
+    "path": "algorithms/g2_d2_20261219/README.md",
+    "finding": "The length-thirteen singlet has classical multiplicity one. It survives the first page and has a nonzero corrected second obstruction. The rank on the Taylor copy is 64 in 54 weights at levels 36 through 42. The length-eleven source has zero multiplicity.",
+    "review": "The full replay checks 29 saved minor profiles, all homogeneous corrections, the classical endomorphism on two adjacent lengths and a saturation argument over the rationals localized at 251. Native supercharge order under the recorded comparison hypotheses."
+  },
+  "g2_positive_second_review_20261220": {
+    "title": "Independent G2 component and dual checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2/algorithms/g2_d2_20261219/receipt.txt",
+    "commit": "d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2",
+    "path": "algorithms/g2_d2_20261219/receipt.txt",
+    "finding": "The independent weighted direct and iterated pairings on the first dual are 18 and 130 modulo 251. Their sum is 148. Each separate term fails closure in 41313 coordinates.",
+    "review": "Direct adjoint tensors and tableau permutations match the full arrays. Exact rational local tests cover 1932 inputs. A separate split and transpose checks all four duals on 347938 columns each. The two evaluations share the declared cochain frames."
+  },
+  "orthogonal_fourth_registration_20261219": {
+    "title": "Prospective orthogonal terminal search",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b0ab5c136704f8279777dfff9eb470f7069bcaa2/algorithms/orthogonal_descent_20261219/REGISTRATION.md",
+    "commit": "b0ab5c136704f8279777dfff9eb470f7069bcaa2",
+    "path": "algorithms/orthogonal_descent_20261219/REGISTRATION.md",
+    "finding": "Includes both positive second and fourth differentials in the full reflection-even orthogonal terminal complex.",
+    "review": "The source has only one second jet. All higher bare kernels are excluded by the active-slot count."
+  },
+  "orthogonal_fourth_source_20261219": {
+    "title": "Specific SO(17) source before testing its second obstruction",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/d6919140920ae3cc386b6fc51d8777b9d0666dd0/algorithms/orthogonal_descent_20261219/EVEN_TEST.md",
+    "commit": "d6919140920ae3cc386b6fc51d8777b9d0666dd0",
+    "path": "algorithms/orthogonal_descent_20261219/EVEN_TEST.md",
+    "finding": "Registers the length-23 weight (6,6;4,4,4) and the intermediate length-22 test. The possible excess dimension was known.",
+    "review": "The second obstruction is removable. The earlier orthogonal registration includes the fourth map."
+  },
+  "so_positive_fourth_20261220": {
+    "title": "First incoming fourth differential in SO(N) for p=N-7 and N at least 17",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/4362451ed8f5f533d163c9520a8f08e6c1d16a35/algorithms/so_d4_20261220/README.md",
+    "commit": "4362451ed8f5f533d163c9520a8f08e6c1d16a35",
+    "path": "algorithms/so_d4_20261220/README.md",
+    "finding": "At SO(17), level 60, the unscaled determinant primitive has d4 equal to -14400 times the tenth pure power. The grade-three corrections use 5 times the difference of the two stated finite relations.",
+    "review": "The complete lower relation quotient has two directions with independent grade-two images. The six shifts, congruences and path bound include every homogeneous correction. The active-slot count, endpoint nontriviality and comparison assumptions are in the proof."
+  },
+  "so_positive_fourth_review_20261220": {
+    "title": "SO(17) literal jet calculation and shear replay",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/4362451ed8f5f533d163c9520a8f08e6c1d16a35/algorithms/so_d4_20261220/receipt.txt",
+    "commit": "4362451ed8f5f533d163c9520a8f08e6c1d16a35",
+    "path": "algorithms/so_d4_20261220/receipt.txt",
+    "finding": "All 15 rational entries agree. The earlier minor is 1/1536. Adding the difference of the first two divided rows over 24 to the third leaves 1/72 on the pure target.",
+    "review": "The second method imports only the original letter and pair operations. It uses 2718 native pair actions, 7464 word values and 18504 adjacent checks. The first checks 13232 shear values and 79 exact row specializations. The methods share the terminal and projection proof."
+  },
+  "orthogonal_general_upper_20261220": {
+    "title": "Incoming order bound at every orthogonal power",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/aa1ec69865f6b67c7f9da526424d70ea29109df4/algorithms/orthogonal_descent_20261219/ALL_POWERS.md",
+    "commit": "aa1ec69865f6b67c7f9da526424d70ea29109df4",
+    "path": "algorithms/orthogonal_descent_20261219/ALL_POWERS.md",
+    "finding": "The reciprocal coefficient matrices are invertible for every admissible c and d. The proposed first order remains an upper bound at every invisible nonzero power. Equality fails at SO(17), p=10, and along its fourth-order family.",
+    "review": "576 exact coefficient matrices agree with both reciprocity reductions and the leading minors. The registered orders 15, 17 and 21 have only been established as upper bounds."
+  },
+  "su_windows_20261220": {
+    "title": "Complete SU3 through 30 and SU4 through 28 with both dotted directions",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c758df6a3c6fa7387c848e04d3b55734cdb25fe/algorithms/su_windows_20261220/README.md",
+    "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+    "path": "algorithms/su_windows_20261220/README.md",
+    "finding": "All 172270 and 121682 length and conjugation blocks on the frozen charge lists are resolved, including zero positions and the vacuum. The quotients by products and translations have dimensions 417 and 239. Removing the stable image as well leaves 312 and 6.",
+    "review": "The finite character and the two parity Euler bounds certify the rational ranks together with the exceptional lowering calculation and the full four-colour stable-kernel bound. Unit minors lift the representatives and separating duals."
+  },
+  "su_windows_rational_20261220": {
+    "title": "Rational rank bounds, stable image, products and total derivatives",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c758df6a3c6fa7387c848e04d3b55734cdb25fe/algorithms/su_windows_20261220/PROOF.md",
+    "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+    "path": "algorithms/su_windows_20261220/PROOF.md",
+    "finding": "All eight three-colour excess multiplicities and the four-colour multiplicity have explicit reduced representatives and full duals. The product and translation intersections are computed at each native block. All classes survive formally under the specified relative comparison hypotheses.",
+    "review": "The weight check uses a separate permutation character calculation and matches every frozen charge, length and parity. The historical comparison agrees on all 6013 and 4402 previously classified positive charges."
+  },
+  "su4_kernel_20261220": {
+    "title": "The stable image on the four-colour length-nine class",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c758df6a3c6fa7387c848e04d3b55734cdb25fe/algorithms/su_windows_20261220/FOUR.md",
+    "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+    "path": "algorithms/su_windows_20261220/FOUR.md",
+    "finding": "At shape (4,2,2,2,2) the classical dimension is 8638 - 5308 - 3321 = 9. Eleven stable columns have at least three independent relations by Taylor lowering. Eight products and one complement span. The six native weights are one known multiplet.",
+    "review": "Two free-character constructions agree at all twelve relevant diagrams. The separate 239 calculation verifies rank 8 in dimension 9, resolving the initial failed attempt to span all nine by products."
+  },
+  "su_windows_checks_20261220": {
+    "title": "Full-jet cold generation, second prime and exact checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/9c758df6a3c6fa7387c848e04d3b55734cdb25fe/algorithms/su_windows_20261220/receipt.txt",
+    "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+    "path": "algorithms/su_windows_20261220/receipt.txt",
+    "finding": "The two cold passes cover 424 and 325 diagrams. Separate prime-239 replays cover 128 and 102 subdiagrams and a further overlapping set of 50. The two initial failures and their resolutions remain visible.",
+    "review": "The independent dense elimination builds full matrices, reverses incoming colour edges and tests all generating columns without the primary pivots. It shares the Chevalley construction, split signs and Taylor and multiplication formulas. All block and product checks pass."
+  },
+  "orthogonal_power_new_registration": {
+    "title": "Prospective replacement rule and three new held-out powers",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c88b631de52dccebb61c0721303876af8136483a/algorithms/power_rule_20261220/REGISTRATION.md",
+    "commit": "c88b631de52dccebb61c0721303876af8136483a",
+    "path": "algorithms/power_rule_20261220/REGISTRATION.md",
+    "finding": "After failure of the earlier odd-only formula, fixes the polynomial rank rule, marked row extraction and first orders 5, 5 and 7 for SO(53), SO(62) and SO(73).",
+    "review": "These three rank and power pairs are outside the development and public calibration data. The previous predictions of 15, 17 and 21 are retained as upper bounds only."
+  },
+  "orthogonal_power_rule_20261220": {
+    "title": "First incoming order from finite univariate polynomials at fixed N-p-2",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6f30947896b998c2203d1250a064f833d1790062/algorithms/power_rule_20261220/RULE.md",
+    "commit": "6f30947896b998c2203d1250a064f833d1790062",
+    "path": "algorithms/power_rule_20261220/RULE.md",
+    "finding": "For every defining dimension at least nine the classical and Cartan tests dispose of both outer ranges. Otherwise a finite family of polynomials independent of d=2p-N gives the generic first order at fixed c=N-p-2 and every exceptional integer d by a divisor test.",
+    "review": "The path bound limits the remaining gaugino pairs to 2r-c+3 after extraction of all bare mixed paths. Polynomial row factors vanish automatically for missing small ranks. Complete terminal equations and all lower grades give both implications. The upper termination bound is the earlier reciprocal determinant theorem."
+  },
+  "orthogonal_power_marked_20261220": {
+    "title": "Marked resolvent, exact chains and full earlier-image exclusion",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6f30947896b998c2203d1250a064f833d1790062/algorithms/power_rule_20261220/MARKED.md",
+    "commit": "6f30947896b998c2203d1250a064f833d1790062",
+    "path": "algorithms/power_rule_20261220/MARKED.md",
+    "finding": "The registered tests give first orders five at SO(53) power 45 and SO(62) power 53 and seven at SO(73) power 62. The same proof gives order 5 at c=6 for all d and c=7 for d at least 3, and order 7 at c=9 for d at least 3.",
+    "review": "Even earlier relation ranks 5, 2 and 13 exhaust the congruence bounds. All remaining odd directions have independent leading ordered tests. The three marked minors have strictly one-signed nonzero forward differences from the respective origins. The witnesses contain native factorials and the full sorting primitive."
+  },
+  "orthogonal_power_tests_20261220": {
+    "title": "Cofactors, direct trace calculations and every exceptional parameter in the first four families",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6f30947896b998c2203d1250a064f833d1790062/algorithms/power_rule_20261220/receipt.txt",
+    "commit": "6f30947896b998c2203d1250a064f833d1790062",
+    "path": "algorithms/power_rule_20261220/receipt.txt",
+    "finding": "Both methods match all 210 entries and the 22 native row coefficients, including the undivided determinant pairings. Direct core polynomials agree with 13128 adjacent exchanges and both projections. At c=3 the only candidate d=1 has unchanged ranks 35 and 35.",
+    "review": "Independent series products, alternant multiplicities, exterior products and cofactor checks use no producer imports. The two routes share the analytic trace, Ward and plane identities. The general algorithm can be expensive at large deficit."
+  },
+  "matched_scope_20261220": {
+    "title": "Two pairs of whole physical levels before measuring the new algorithm",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/dc97f9d51fcc7711380d7092a8db6edf863bc3b0/algorithms/frontier_20261220/REGISTRATION.md",
+    "commit": "dc97f9d51fcc7711380d7092a8db6edf863bc3b0",
+    "path": "algorithms/frontier_20261220/REGISTRATION.md",
+    "finding": "Freeze every charge, derivative sector, length and conjugation sign for SU3 levels 31 and 32 and G2 levels 24 and 25, with the complete dependency closure and checks charged separately for each group.",
+    "review": "The independent coverage check includes empty positions and the vacuum. Earlier individual classes in these windows were counted as prior information."
+  },
+  "matched_baseline_20261220": {
+    "title": "Cold complete reference runs through SU3 level 30 and G2 level 23",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/07707f23004d7b24d67182b796a271c43e7a828c/algorithms/frontier_20261220/BASELINE.md",
+    "commit": "07707f23004d7b24d67182b796a271c43e7a828c",
+    "path": "algorithms/frontier_20261220/BASELINE.md",
+    "finding": "The frozen limits are 3111.40 CPU seconds and 4652679168 peak resident bytes for SU3 and 52.01 CPU seconds and 229261312 bytes for G2.",
+    "review": "The reference calculations include compilation, the lower levels, proofs, parent routes, dense second-prime checks and all native charge counts. The baseline receipt and data predate the extension trials."
+  },
+  "matched_su3_20261220": {
+    "title": "The extra product at length nine and complete SU3 through level 32",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ad9e2238152d6a9d0782c2e9962403b3685d42ee/algorithms/frontier_20261220/SU3.md",
+    "commit": "ad9e2238152d6a9d0782c2e9962403b3685d42ee",
+    "path": "algorithms/frontier_20261220/SU3.md",
+    "finding": "At (4,3,3,2,2) there are 50 negative length-nine multiplicities. The stable rank is 143 minus 94, and the missing product is the length-seven complement times the quadratic. All 239218 native sign and length blocks are certified. There are 40460461 classical dimensions and 822 modulo proper products and dotted translations.",
+    "review": "The signed rational bounds use Euler, the Cartan restrictions and the Taylor lowering identity. Full maps at 239 include all 144 columns of the exceptional product calculation. The four positive obstruction targets have Cartan ranks 18, 28, 58 and 96 and the other eight vanish."
+  },
+  "matched_g2_20261220": {
+    "title": "Two exceptional length-nine multiplicities and complete G2 through level 25",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ad9e2238152d6a9d0782c2e9962403b3685d42ee/algorithms/frontier_20261220/G2.md",
+    "commit": "ad9e2238152d6a9d0782c2e9962403b3685d42ee",
+    "path": "algorithms/frontier_20261220/G2.md",
+    "finding": "All 34449 native length blocks give 626356 classes. The only excess multiplicities have shapes (5,2,2,2) and (4,3,2,2), contributing 18 and 108 ordinary dimensions in the new levels. There are 447 dimensions modulo proper products and dotted translations.",
+    "review": "Both primes cover all 207 diagrams. Independent Python paths and FLINT give the two exceptional dimensions 472 - 322 - 149 = 1 and 790 - 549 - 240 = 1. Even-length generation on smaller parents excludes proper factors."
+  },
+  "matched_receipt_20261220": {
+    "title": "Cold verification within both resource limits for both groups",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ad9e2238152d6a9d0782c2e9962403b3685d42ee/algorithms/frontier_20261220/replay.txt",
+    "commit": "ad9e2238152d6a9d0782c2e9962403b3685d42ee",
+    "path": "algorithms/frontier_20261220/replay.txt",
+    "finding": "The final SU3 passes use 2549.18 CPU seconds and 3839492096 resident bytes. G2 uses 39.27 CPU seconds and 189972480 bytes. The independent checks and a repeat compilation for the SU3 target test are included.",
+    "review": "The native Weyl denominator, separate power sums, dense prime-239 ranks, Cartan evaluations and product tests provide checks distinct from the filtered elimination at 251. Both calculations share the representation formulas and split conventions. All 424 and 153 control diagrams match. Earlier overruns and failed checks are recorded separately."
+  },
+  "so11_scope_20261220": {
+    "title": "Complete SO(11) full-jet trial from the fixed reference 24 to 36",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/8e727ba6c10da1ebf64163f52e1fa625f55bd24f/algorithms/so11_window_20261220/REGISTRATION.md",
+    "commit": "8e727ba6c10da1ebf64163f52e1fa625f55bd24f",
+    "path": "algorithms/so11_window_20261220/REGISTRATION.md",
+    "finding": "Freeze 15834 charges, every derivative profile, every length and every zero block in the original level convention. The SO(11) window alone must meet the threshold.",
+    "review": "The scope generator and the separate native count reproduce the positive reflection sign and the complete 219464-row order. The earlier individual witnesses are prior information."
+  },
+  "so11_full_window_20261220": {
+    "title": "All SO(11) jets through 36 with products, descendants and earlier families",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b05127c29e966cec72d4ce2ed7450e73eef19850/algorithms/so11_window_20261220/README.md",
+    "commit": "b05127c29e966cec72d4ce2ed7450e73eef19850",
+    "path": "algorithms/so11_window_20261220/README.md",
+    "finding": "The 776593472591 finite cochains yield 593499017 classical dimensions. The stable image has dimension 593292538. Proper products have dimension 593403083 and their intersection with the stable image has dimension 593250004. Removing both leaves 53400 dimensions or 24964 after dotted derivatives. The quotient by the known families and products has dimension 28004, or 12242 including inferred factors.",
+    "review": "The historical multiplicity 23 is reproduced on the highest type. At its native weight 1130 classes include 1129 stable classes. The scalar singlet relation and the three independent first images give the earlier product and two further starting copies. The larger convention also removes the parents of two known products."
+  },
+  "so11_resolution_20261220": {
+    "title": "Resolve the full finite-colour ideal and compute the map into the stable trace complex",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b05127c29e966cec72d4ce2ed7450e73eef19850/algorithms/so11_window_20261220/RESOLUTION.md",
+    "commit": "b05127c29e966cec72d4ce2ed7450e73eef19850",
+    "path": "algorithms/so11_window_20261220/RESOLUTION.md",
+    "finding": "The two endpoint colours present every relation with all syzygies retained by the shift equations. Joining packets reduces 2738947 relation cochains to 1157193 coordinates. The open-path and hook characters agree with the full orthogonal character throughout.",
+    "review": "Three independent character computations and the open-word count cover all 877 diagrams. The two field calculations use different endpoint equations. Literal marked words test the contraction and spectator signs."
+  },
+  "so11_ranks_20261220": {
+    "title": "Saturate the rational cohomology bound and the product images",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b05127c29e966cec72d4ce2ed7450e73eef19850/algorithms/so11_window_20261220/RANKS.md",
+    "commit": "b05127c29e966cec72d4ce2ed7450e73eef19850",
+    "path": "algorithms/so11_window_20261220/RANKS.md",
+    "finding": "Nine transgressions reduce 9919 coordinates to 9901. The stable restriction and raising operations certify all 9425 even copies. Top, one-leg and translated solutions certify all 476 odd copies. The 373 quadratic candidates have 49 kernel copies. Fifteen primitive copies remain after removing all Taylor translations.",
+    "review": "At 239 the transposed differential is factored with the trace shift removed. The unreduced rational calculations solve all 29 scalar and 43 one-leg systems. Every lifted solution is checked against the integer rows. The cut rule and Young conventions are shared."
+  },
+  "so11_replay_20261220": {
+    "title": "Cold full verification, native and literal checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/b05127c29e966cec72d4ce2ed7450e73eef19850/algorithms/so11_window_20261220/receipt.txt",
+    "commit": "b05127c29e966cec72d4ce2ed7450e73eef19850",
+    "path": "algorithms/so11_window_20261220/receipt.txt",
+    "finding": "The cold run used 6118.007337 child CPU seconds with a peak child resident size of 2783002624 bytes. The independent native replay agrees on all 219464 rows, including 95342 zero cochain blocks.",
+    "review": "All submitted source and data digests agree. A separate readback without recording, a direct check of the public inventories, and literal edge and power-sum calculations pass. Prior failures and the dependence of the two differential calculations are stated."
+  },
+  "su3_primary_scope_20261220": {
+    "title": "Fix the entire SU(3) R-007 channel and the two separated tests",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/4deb92670b0c7efa3f2ea6f563a198ee81cc7a6e/algorithms/su3_primary_20261220/REGISTRATION.md",
+    "commit": "4deb92670b0c7efa3f2ea6f563a198ee81cc7a6e",
+    "path": "algorithms/su3_primary_20261220/REGISTRATION.md",
+    "finding": "Include the length-seven quotient, all derivatives and homogeneous mixing, all ten flavour components and every allowed partner. Multiplicities 1, 14, 8 were preliminary information.",
+    "review": "The declared physical charges and the previous full census fix the three complete spaces. There is no prediction credit."
+  },
+  "su3_primary_20261220": {
+    "title": "Complete physical primaries, representatives and comparison in the R-007 sector",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/README.md",
+    "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+    "path": "algorithms/su3_primary_20261220/README.md",
+    "finding": "At j=30 the three adjacent survivor multiplicities are 268, 560 and 644. Their lowest spaces have dimensions 1, 14 and 8, respectively. The superconformal parents have their radial forms multiplied by 6, 5 and 4. All ten flavour components of each copy are retained.",
+    "review": "Compact subtraction and a separate character calculation agree. The primary construction admits all homogeneous perturbative corrections and distinguishes the formal lift parameter from the physical coupling."
+  },
+  "su3_primary_dictionary_20261220": {
+    "title": "Physical supercharge, radial adjoints and every compact partner",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/CHANNEL.md",
+    "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+    "path": "algorithms/su3_primary_20261220/CHANNEL.md",
+    "finding": "Every native cochain in the three compact spaces is included, with dimensions 42725, 100623 and 130080. The incoming and outgoing primary matrices have shapes 14 by 1 and 8 by 14.",
+    "review": "The independent singleton action verifies all 410 letters through level 30, including the gauge commutator and the right radial adjoint. The full superconformal primaries are obtained from the harmonic lowest weights by the complementary S."
+  },
+  "su3_primary_forms_20261220": {
+    "title": "Rational Wick forms and every mixing column in the physical frame",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/RADIAL.md",
+    "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+    "path": "algorithms/su3_primary_20261220/RADIAL.md",
+    "finding": "The five exact systems fix all physical forms, the length-seven return and the eight coefficients of the earlier dotted candidate. The length-seven generator returns with coefficient 1920 modulo boundaries and products. It descends from the level-24 singlet.",
+    "review": "The original R-007 norm 2404682560 agrees on 268924032 literal matchings. A separate Fierz calculation gives 5171748864 for the raw dotted candidate. Dense solves at 251 and 239 and a direct unpartitioned integer check agree with the rational matrices. Path and radial conventions are shared."
+  },
+  "su3_primary_ward_20261220": {
+    "title": "Separated physical insertions exclude a first perturbative charge through level 30",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/WARD.md",
+    "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+    "path": "algorithms/su3_primary_20261220/WARD.md",
+    "finding": "Stable sources are killed by separated short factors. At fixed transverse charges the nonstable quotient is a finite module killed by a power of the scalar discriminant. Independent dressings exclude every first image that is nonzero on the Cartan. The two extra lowest sources are then exhausted. The constant-rank normal-product recursion retains all physical mixing and transports the full positive form.",
+    "review": "At level 24 there is no adjacent lowest partner. At level 30 all 18 target columns, including ten translations, are independent on the Cartan. This proof assumes the perturbative unitary SCFT Ward identities. The additional weak-cusp continuity statement is separate and gives no microscopic insertion credit."
+  },
+  "su3_primary_replay_20261220": {
+    "title": "Cold reproduction of the channel and independent exact checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/299e58073a5ee74a4fb1752e7997328d4b61acf3/algorithms/su3_primary_20261220/receipt.txt",
+    "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+    "path": "algorithms/su3_primary_20261220/receipt.txt",
+    "finding": "Five full systems, 72584 zero equations and 236 radial matrix entries pass. The recorded cold run used 1037.779853 child CPU seconds and at most 1936637952 resident bytes in a child.",
+    "review": "Every submitted input and source checksum was checked. The direct review reads the complete serialized coefficient arrays and uses the original integer triangle without the production solver. Earlier sign and extension failures are retained."
+  },
+  "su3_probes_plan_20261220": {
+    "title": "Fixed direct energy and internal probes in SU(3) with a 143-level matched validation",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ecc91f109f0e77a4035b2ff86fefc9bea57a4837/algorithms/physical_probes_20261220/REGISTRATION.md",
+    "commit": "ecc91f109f0e77a4035b2ff86fefc9bea57a4837",
+    "path": "algorithms/physical_probes_20261220/REGISTRATION.md",
+    "finding": "The full 145 multiplicities, separate singletons, both currents, physical order of limits, fixed 4096 seeds, exact thresholds, both statistics and the eight-test decision are registered before spectra.",
+    "review": "The first eligible SU(3) level follows from the prior census. The original USp(4) product experiment is distinct and cannot supply the sample size. No target-dependent threshold or discarded seed enters."
+  },
+  "su3_probes_domain_20261220": {
+    "title": "Physical survival, normalization and the complete compact charge block",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/PHYSICAL.md",
+    "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+    "path": "algorithms/physical_probes_20261220/PHYSICAL.md",
+    "finding": "At level 26 the exact weak branch has 435 states. The five lengths give 1, 0, 143, 0, 1 copies. At length seven 142 stable directions mix with the additional direction. The physical energy and internal charge densities with angular derivatives have diagonal one-particle insertions in their weak limit.",
+    "review": "The discrete weak-cusp and Ward assumptions are explicit. Separated short factors and the absence of a neighboring lowest partner at 24 exclude even nonanalytic splittings on this branch. The two limiting contractions prove the length selection without treating native length as an exact charge."
+  },
+  "su3_probes_matrices_20261220": {
+    "title": "Every radial entry of the two direct physical probes",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/MARKS.md",
+    "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+    "path": "algorithms/physical_probes_20261220/MARKS.md",
+    "finding": "The exact frames satisfy 183387 harmonic equations. The rational metric and two three-point forms at all lengths retain every coupling. The two probes have scalar common commutant on the 143-dimensional space and each has 145 distinct levels before flavour repetition.",
+    "review": "Full signed words reproduce every terminal coupling. Reversing the contraction order leaves the rational arrays unchanged. Kronecker products at 1000033 verify all 61353 within-length entries. The independent residual test uses the unrounded rational pencil in two bases."
+  },
+  "su3_probes_result_20261220": {
+    "title": "Mixed physical spacing test at fixed rank in the weak limit",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/README.md",
+    "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+    "path": "algorithms/physical_probes_20261220/README.md",
+    "finding": "Both adjacent statistics exceed 12/25 and reject the structured model. Both long statistics reject the random model. The registered conjunction is mixed or inconclusive.",
+    "review": "Each of the four rejections has two-sided rank probability 2/2049 below the familywise cutoff 1/160. None of the other four comparisons rejects. All six isolated flavour copies remain excluded from the spacing test exactly as registered."
+  },
+  "su3_probes_statistics_20261220": {
+    "title": "Matched reference validation, residual bounds and eight statistical decisions",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/STATISTICS.md",
+    "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+    "path": "algorithms/physical_probes_20261220/STATISTICS.md",
+    "finding": "At 143 levels the held-out control gives 0 structured false positives and 70 random misses in 2048 trials each. The stronger joint miss cutoff is 83. Both probes retain 141 adjacent ratios and all 123 long windows.",
+    "review": "The independent checker reconstructs both reference ensembles and sums 577818 ratio intervals and 504054 long intervals over 4098 spectra. Integer and interval tests agree. Replays use the same seeds and do not add statistical trials."
+  },
+  "su3_probes_replay_20261220": {
+    "title": "Complete cold replay and immutable input and output records",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533/algorithms/physical_probes_20261220/receipt.txt",
+    "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+    "path": "algorithms/physical_probes_20261220/receipt.txt",
+    "finding": "The fresh reproduction used 239.794745 child CPU seconds and at most 658898944 bytes in a child. All eight decompressed data files match the original calculation.",
+    "review": "The initial missing-library failure and identical structured rows are recorded. The independent methods share the original gauge conventions and the fixed physical scope. Both published files and the regenerated data pass the arithmetic checks."
+  },
+  "r007_mark_plan_20261220": {
+    "title": "Microscopic current, chirality, size faces and separate check",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c308369c51d4b36fb974f50af6c484c712d8fe0c/algorithms/instanton_current_20261220/REGISTRATION.md",
+    "commit": "c308369c51d4b36fb974f50af6c484c712d8fe0c",
+    "path": "algorithms/instanton_current_20261220/REGISTRATION.md",
+    "finding": "The two methods were fixed for the full charge-one R-007 channel before comparing them. The perturbative result and its continuity variant were prior information.",
+    "review": "The registration keeps both matrices and all ten flavour weights, all orders in the fluctuation fields, and the physical orientation of the unbarred current."
+  },
+  "r007_mark_20261220": {
+    "title": "Complete chiral variation of the microscopic Ward surface",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/INSERTION.md",
+    "commit": "6b677a09c929df66d1c13eec0e5a7ea301d7c888",
+    "path": "algorithms/instanton_current_20261220/INSERTION.md",
+    "finding": "A mark on every current graph, measure and subtraction term yields a homogeneous equation after cancellation against the derivative of the output form. The two size charts, local extension, current normalization and full endpoint freedom are included.",
+    "review": "An arbitrary local extension is reduced by its derivative contacts. The linking residue vanishes by chirality. The remaining conserved charge is fixed up to the supercurrent line. The argument requires the ordinary local action principle, locality of short-distance sewing and restored Ward identities of the simple interacting theory."
+  },
+  "r007_current_20261220": {
+    "title": "Zero charge-one cohomology matrix for all physical R-007 partners",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/README.md",
+    "commit": "6b677a09c929df66d1c13eec0e5a7ea301d7c888",
+    "path": "algorithms/instanton_current_20261220/README.md",
+    "finding": "The transferred matrices of sizes 14 by 1 and 8 by 14 vanish in each of ten components. The full descendant matrices of sizes 560 by 268 and 644 by 560 vanish as well.",
+    "review": "The topological derivative contributes 2 pi i on the first coefficient. All unknown instanton contacts multiply perturbative boundaries or cycles killed by the perturbative charge. Perturbative frame terms raise coupling power. A negative answer on this channel is not a positive instanton lift."
+  },
+  "r007_scalar_20261220": {
+    "title": "Independent exclusion by two scalar generators",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/DRESSINGS.md",
+    "commit": "6b677a09c929df66d1c13eec0e5a7ea301d7c888",
+    "path": "algorithms/instanton_current_20261220/DRESSINGS.md",
+    "finding": "The exact separated Ward test would need 563410041 independent columns at a finite shift where the rank is at most 563410040. All 18 possible target directions before removing translations have independent diagonal restrictions.",
+    "review": "This uses the same physical frame and coupling with constant sources, no marginal mark. The two torus computations and the independent native primary subtraction agree. The proof uses the ordinary weak-cusp sector expansion and includes both orientations under those hypotheses."
+  },
+  "r007_mark_check_20261220": {
+    "title": "Instanton coefficient, independent native checks and resolved development error",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6b677a09c929df66d1c13eec0e5a7ea301d7c888/algorithms/instanton_current_20261220/receipt.txt",
+    "commit": "6b677a09c929df66d1c13eec0e5a7ea301d7c888",
+    "path": "algorithms/instanton_current_20261220/receipt.txt",
+    "finding": "All 72584 radial equations and 236 form entries passed again. The ordered-word check covers 12, 33 and 78 marked terms at the first three charges. Four altered identities fail.",
+    "review": "The original transverse counter overcounted repeated exterior flavours. Direct root factors and a traceless logarithmic derivative now give the same corrected five ranks. Both routes share the physical channel and Ward inputs. Numerical tests alone do not establish the physics."
+  },
+  "rank_current_freeze_20261220": {
+    "title": "Three prospective rank changes of the physical first map",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/803a12603165b628020a1a043bce4daa2c99f1bf/algorithms/orthogonal_current_20261220/REGISTRATION.md",
+    "commit": "803a12603165b628020a1a043bce4daa2c99f1bf",
+    "path": "algorithms/orthogonal_current_20261220/REGISTRATION.md",
+    "finding": "In the odd-row three-flavour family each prescribed transition predicts one early hit, survival at one colour more and absence at two more, with the full marked first coefficient.",
+    "review": "Registered before the new cases. The previous SO7 physical channel, SO11 census, even-rank protection, root formula and scalar and instanton proofs are stated prior inputs."
+  },
+  "rank_current_identities_20261220": {
+    "title": "The extra ordinary edge and all compact spin partners",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c661932e26f2910288a0431e8b03c62ebe6cf4c7/algorithms/orthogonal_current_20261220/IDENTITIES.md",
+    "commit": "c661932e26f2910288a0431e8b03c62ebe6cf4c7",
+    "path": "algorithms/orthogonal_current_20261220/IDENTITIES.md",
+    "finding": "For N at least d minus two the primitive count outside the stable image is one at each of d minus two and d minus one, then zero. The extra identity space has one more generator than the marked second-jet space.",
+    "review": "One-edge character, congruence and the independent nonzero test determine the whole quotient. All earlier ranks in the declared window including equal rows are retained."
+  },
+  "rank_current_pair_20261220": {
+    "title": "An ordered first image and a four-row functional",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c661932e26f2910288a0431e8b03c62ebe6cf4c7/algorithms/orthogonal_current_20261220/PAIR.md",
+    "commit": "c661932e26f2910288a0431e8b03c62ebe6cf4c7",
+    "path": "algorithms/orthogonal_current_20261220/PAIR.md",
+    "finding": "The same determinant supplies the class and the mixed current residue. With d=a+b+c its multiplier is (N-d+1)c(b+1)(a+2).",
+    "review": "The four-row Gram annihilator kills every first identity. The native word check uses the actual twisted pair rule with all cubic and quintic logarithm terms, without the root sum."
+  },
+  "rank_current_physical_20261220": {
+    "title": "The physical contact, instanton and large-charge limits",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c661932e26f2910288a0431e8b03c62ebe6cf4c7/algorithms/orthogonal_current_20261220/PHYSICAL.md",
+    "commit": "c661932e26f2910288a0431e8b03c62ebe6cf4c7",
+    "path": "algorithms/orthogonal_current_20261220/PHYSICAL.md",
+    "finding": "At each fixed rank the physical charge pairs precisely one line at d minus two. At d minus one the terminal image is excluded perturbatively and in the topological expansion.",
+    "review": "All derivative and spin branches are included. The compact covariance halves the native reconnection and the defining-trace long-root core carries two fundamental traces. The scalar rank test and the microscopic chiral insertion have separate hypotheses. There is no continuation claim at macroscopic charge."
+  },
+  "rank_current_controls_20261220": {
+    "title": "Three verified predictions, exact matched counts and two independent calculations",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c661932e26f2910288a0431e8b03c62ebe6cf4c7/algorithms/orthogonal_current_20261220/receipt.txt",
+    "commit": "c661932e26f2910288a0431e8b03c62ebe6cf4c7",
+    "path": "algorithms/orthogonal_current_20261220/receipt.txt",
+    "finding": "The three native first coefficients are -840, -1650 and -2604, followed by zero, then disappearance. Two count methods agree on 90 multiplicities.",
+    "review": "Independent factorial sums, native coefficients including reversal and the original SO7 calibration, spin characters through d=47 and semistandard hook checks passed. The physical argument is separate from the arithmetic."
+  },
+  "orientation_freeze_20261220": {
+    "title": "Fixed rank transitions, three probe tensors and an orientation test",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/48cd4227fa5e1bfe0801a149c23f67fd74ed86c9/algorithms/orthogonal_probes_20261220/REGISTRATION.md",
+    "commit": "48cd4227fa5e1bfe0801a149c23f67fd74ed86c9",
+    "path": "algorithms/orthogonal_probes_20261220/REGISTRATION.md",
+    "finding": "The count selection and finite reference models precede the measurements. Prior inputs are the physical first map, the weak-cusp hypotheses and stable counts.",
+    "review": "The first proposed ordered alternative had an empty one-dot band. It earned no test. See the pre-measurement correction."
+  },
+  "orientation_control_20261220": {
+    "title": "Feasible bands at every k registered before the run",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2977a7b83775c1b9dc80616c1302c0872d793479/algorithms/orthogonal_probes_20261220/CONTROL.md",
+    "commit": "2977a7b83775c1b9dc80616c1302c0872d793479",
+    "path": "algorithms/orthogonal_probes_20261220/CONTROL.md",
+    "finding": "Full perturbation at most 1/128 in window units, simultaneous power one from contrast at least 15/64.",
+    "review": "The correction applies to all 54 comparisons. The prior rank, charge, probe, size, cutoff, orientation null and error budgets did not change."
+  },
+  "orientation_blocks_20261220": {
+    "title": "All physical multiplicities at six ranks and three growing charges per rank",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/BLOCKS.md",
+    "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+    "path": "algorithms/orthogonal_probes_20261220/BLOCKS.md",
+    "finding": "The complete compact blocks have one special length with an extra state at the smaller defining dimension. All others are stable.",
+    "review": "Paired endpoint relations, the separate auxiliary spin character, a stable hook product and a logarithmic derivative check all multiplicities. Physical survival uses the separated Ward test."
+  },
+  "orientation_scaling_20261220": {
+    "title": "Finite test and iterated scaling limit",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/TEST.md",
+    "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+    "path": "algorithms/orthogonal_probes_20261220/TEST.md",
+    "finding": "The three contrasts tend to 1/2, 1/2 and 3/10 for each k. The invariant orientation variance tends to zero.",
+    "review": "Two independent variance bounds hold conditionally on the full joint spectra and symmetries. The preparations grow by two algebraically independent stable invariants. The order of limits is fixed rank first. No spacing or strong-chaos claim."
+  },
+  "orientation_response_20261220": {
+    "title": "Exact mixed three-point amplitudes and their population change",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/RESPONSE.md",
+    "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+    "path": "algorithms/orthogonal_probes_20261220/RESPONSE.md",
+    "finding": "The contrasts on both sides agree. Losing the extra state drops each weighted response by the contrast times (m-h)/(m(m-1)) in the smaller-dimension counts.",
+    "review": "Polarized pairs and individual Wick marks give the response. The two original probes become affine on this spin sector. The right rotation gives a new direction at k=2,3. No matrix entry is removed by the fortuity label."
+  },
+  "orientation_measurements_20261220": {
+    "title": "All registered comparisons and the rank change",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/data.json",
+    "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+    "path": "algorithms/orthogonal_probes_20261220/data.json",
+    "finding": "All 54 exact contrasts exceed 1/5. All 27 declines are strictly positive. The unweighted response persists without the fortuitous state.",
+    "review": "The change of gauge rank has other physical effects. The test establishes the predicted response and the dilution of a single lost state, without causal attribution or extrapolation to black-hole microstates."
+  },
+  "orientation_review_20261220": {
+    "title": "Cold counts and independent branching, insertions and control calculations",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/e69be3b7c0aa80102d62757fdb8cd44116093296/algorithms/orthogonal_probes_20261220/receipt.txt",
+    "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+    "path": "algorithms/orthogonal_probes_20261220/receipt.txt",
+    "finding": "Both counting algorithms agree. All decisions, shears, protected derivatives and contrasts pass independent checks.",
+    "review": "The hook-length and adjacent exchange computation does not use rectangular transposition sums. A dot-placement check and magnetic trace recover the two ensembles. Traceless symmetric covariance gives a simultaneous false-positive bound below 1/10000000. A draft minor simplification was corrected. Ward and Wick inputs are shared."
+  },
+  "su3_to33": {
+    "title": "All SU3 jets through level 33",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0003c38b2b5690e5c77e47a6b19937b3166e0f15/algorithms/su3_window_20261221/RANKS.md",
+    "commit": "0003c38b2b5690e5c77e47a6b19937b3166e0f15",
+    "path": "algorithms/su3_window_20261221/RANKS.md",
+    "finding": "There are 64808 nonzero ordered sign and length blocks of classical dimension 64050185. The level adds 886 dimensions outside the stable image. The only new opposite signs occur at (7,4,4,1) at lengths ten and eleven. Both second-order target restrictions are injective.",
+    "review": "Rational saturation uses signed Euler counts and two stable kernels under translation in addition to the Cartan columns. Survival in the relative complex assumes the listed kernel identities. The eleven-group coverage denominator is open."
+  },
+  "su3_to33_review": {
+    "title": "Two primes and independent full weight and charge checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0003c38b2b5690e5c77e47a6b19937b3166e0f15/algorithms/su3_window_20261221/receipt.txt",
+    "commit": "0003c38b2b5690e5c77e47a6b19937b3166e0f15",
+    "path": "algorithms/su3_window_20261221/receipt.txt",
+    "finding": "The 1838 signed rank values at 251 and 239 agree. Separate cochain counts, native restoration and incident-rank checks cover all 279174 rows.",
+    "review": "The node order changes at 239. Both runs share the split construction. The control kernels, development failures, input hashes, read-only verification and output hashes are recorded."
+  },
+  "su34_physical_windows": {
+    "title": "SU3 and SU4 induced physical charges through 33 and 28",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/0003c38b2b5690e5c77e47a6b19937b3166e0f15/algorithms/su3_window_20261221/PHYSICAL.md",
+    "commit": "0003c38b2b5690e5c77e47a6b19937b3166e0f15",
+    "path": "algorithms/su3_window_20261221/PHYSICAL.md",
+    "finding": "The 61 and 3 permitted shifts on extra multiplicities give 23 and 1 nonempty destinations respectively. Cartan restriction is injective on each one. The graph charge vanishes perturbatively and the marked current gives zero at charge one.",
+    "review": "Uses the full Ward, normal-product, weak-cusp and sector assumptions in the proof. Independent direct charge matching includes nonpositive shifts. Compact inversion checks the 53047 and 25624 nonempty magnetic spaces. SU3 levels 34 to 36 remain required."
+  },
+  "mixed_third_20261220": {
+    "title": "Third maps on mixed orthogonal targets",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/77a5a0a6845f8c28a09c30bbb28af76a847f356d/algorithms/orthogonal_mixed_20261220/README.md",
+    "commit": "77a5a0a6845f8c28a09c30bbb28af76a847f356d",
+    "path": "algorithms/orthogonal_mixed_20261220/README.md",
+    "finding": "The two one-scalar ranks and the SO13 quadratic rank are 1, 1, 2. The SO14 power-eight coefficient is 25920.",
+    "review": "Includes the lower-page quotients and the two quadratic directions. No new percentage of full perturbative coverage is inferred."
+  },
+  "exceptional_partner_exclusion_20261220": {
+    "title": "All partners of G2 and F4 first invisible powers",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/90dc97c1f4d63accf2ed7c5eaaeb21025766453f/algorithms/exceptional_partners_20261220/README.md",
+    "commit": "90dc97c1f4d63accf2ed7c5eaaeb21025766453f",
+    "path": "algorithms/exceptional_partners_20261220/README.md",
+    "finding": "Both incoming and outgoing physical matrices vanish for G2 power three and F4 power five by the partner exclusion.",
+    "review": "The finite ranks and radial forms use the specified weak-coupling hypotheses. This exclusion applies only in the indicated channels."
+  },
+  "su3_to35": {
+    "title": "Complete relative SU3 window through 35",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5af6e810a5307cd27557b1eaadcca23ad252d288/algorithms/su3_window_20261221/level35/README.md",
+    "commit": "5af6e810a5307cd27557b1eaadcca23ad252d288",
+    "path": "algorithms/su3_window_20261221/level35/README.md",
+    "finding": "All 158642489 classical dimensions in 87986 nonzero blocks have both image decisions. At levels 34 and 35 all eight and seven corrected second-order targets are nonempty. Every relative differential through this window vanishes under the stated formal hypotheses.",
+    "review": "The rank proof uses signed unit minors, Cartan frames, independent translations and augmented product columns. Seven of the new level-34 physical channels require translation. At level 35 all target Cartan ranks are full."
+  },
+  "su3_to35_check": {
+    "title": "Signed profiles and independent ordered weight audit",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5af6e810a5307cd27557b1eaadcca23ad252d288/algorithms/su3_window_20261221/level35/receipt.txt",
+    "commit": "5af6e810a5307cd27557b1eaadcca23ad252d288",
+    "path": "algorithms/su3_window_20261221/level35/receipt.txt",
+    "finding": "Both prime runs match at 2254 new signed length entries, followed by the signed Weyl audit on all 378252 ordered rows.",
+    "review": "One HECA sample missed a pivot. Replaying every row of the prefix with kernel checks at both primes gave 24917. The final census matched the stored data after decompression."
+  },
+  "su3_to35_physical": {
+    "title": "SU3 physical charge-one matrices through 35",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5af6e810a5307cd27557b1eaadcca23ad252d288/algorithms/su3_window_20261221/level35/PARTNERS.md",
+    "commit": "5af6e810a5307cd27557b1eaadcca23ad252d288",
+    "path": "algorithms/su3_window_20261221/level35/PARTNERS.md",
+    "finding": "There are 45096 adjacent magnetic and 4873 adjacent highest-weight rectangles. Every transferred charge-one coefficient is zero in this range.",
+    "review": "Uses the prior unitary Ward, radial and sector-expansion hypotheses. The range ends before the new length-eleven singlet pairing."
+  },
+  "su3_d1_36": {
+    "title": "SU3 first map on the length-eleven singlets at 36",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2b75da8e06a9f49ef6d42756e2bed1a068eca748/algorithms/su3_d1_20261221/README.md",
+    "commit": "2b75da8e06a9f49ef6d42756e2bed1a068eca748",
+    "path": "algorithms/su3_d1_20261221/README.md",
+    "finding": "The map has rank one on a two-dimensional source and eleven-dimensional target. Its physical energy coefficient at power four is strictly positive on the pair under the current hypotheses.",
+    "review": "Both primes give augmented rank 30912. An independent target functional at 251 has residues 1 and 198 on the two source images. This is a first differential. It makes no claim about the full level-36 perturbative quotient."
+  },
+  "n4_max_shift": {
+    "title": "Physical maximal dotted shift on arbitrary holomorphic jets",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/78f805f18772b1c8a3ec3d541501a376563c9fd3/algorithms/n4_current_20261221/README.md",
+    "commit": "78f805f18772b1c8a3ec3d541501a376563c9fd3",
+    "path": "algorithms/n4_current_20261221/README.md",
+    "finding": "The maximal shifts of the physical charge through power three of the Yang-Mills coupling give the ordered kernels through Q2 with fixed coefficients.",
+    "review": "Conditional on the prescribed normal product, current residue and weak-cusp Ward hypotheses. Lower shifts and higher orders do not follow from this comparison alone."
+  },
+  "g2_radial": {
+    "title": "G2 harmonic source and the indispensable direct kernel",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6701ee2d6b108467ce3ea84225e259f007e8cb3b/algorithms/g2_harmonic_20261221/README.md",
+    "commit": "6701ee2d6b108467ce3ea84225e259f007e8cb3b",
+    "path": "algorithms/g2_harmonic_20261221/README.md",
+    "finding": "At level 36 the free radial representative satisfies Q0 Q2 O0 = -Q0 Q1 O1 nonzero for every first solution. The corrected second differential has rank one.",
+    "review": "The full classical image Gram has rank 21437. A four-row minor separates the three-pair contribution from the three allowed ordered colour tensors of the other signature. The individual terms do not define cohomology classes."
+  },
+  "g2_radial_check": {
+    "title": "Cold Wick projection and adjoint colour check",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6701ee2d6b108467ce3ea84225e259f007e8cb3b/algorithms/g2_harmonic_20261221/receipt.txt",
+    "commit": "6701ee2d6b108467ce3ea84225e259f007e8cb3b",
+    "path": "algorithms/g2_harmonic_20261221/receipt.txt",
+    "finding": "The replay tests all 39069 closure rows and 34070 transpose rows. The determinant of the four displayed residue columns is 91302090, congruent to 87 modulo 251.",
+    "review": "Literal Taylor exchanges and native 14-dimensional colour tensors check the path calculation. The previously pinned lower-image quotient is used for the second-page rank."
+  },
+  "su3_through_36": {
+    "title": "Every SU3 length, sign and charge through level 36",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/62bf2599d2e5fdc4bf231d17162fe56d4ee17127/algorithms/su3_window_20261221/level36/README.md",
+    "commit": "62bf2599d2e5fdc4bf231d17162fe56d4ee17127",
+    "path": "algorithms/su3_window_20261221/level36/README.md",
+    "finding": "All 248278033 classical dimensions in 102308 nonzero blocks have stable-image and proper-product decisions. The single rank-one first differential removes two dimensions. All later maps vanish in the relative complex, leaving 248278031.",
+    "review": "The proof exhausts the 118 new Taylor diagrams, with 16 nonempty second-order targets for 22 extra copies. Thirteen tests use full Cartan rank and three use translation."
+  },
+  "su3_through_36_checks": {
+    "title": "Two signed field computations, augmentation and Weyl checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/62bf2599d2e5fdc4bf231d17162fe56d4ee17127/algorithms/su3_window_20261221/level36/receipt.txt",
+    "commit": "62bf2599d2e5fdc4bf231d17162fe56d4ee17127",
+    "path": "algorithms/su3_window_20261221/level36/receipt.txt",
+    "finding": "All 4156 new signed length entries agree. The strongest HGC positive prefix reaches 9839. The rational proof uses lower bounds on cohomology and excludes missed ranks at adjacent endpoints.",
+    "review": "All nine augmented ranks were reconstructed. The generated and reloaded tables match the first-field preflight after decompression."
+  },
+  "su3_physical_36": {
+    "title": "Charge one on the full SU3 perturbative quotient through level 36",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/62bf2599d2e5fdc4bf231d17162fe56d4ee17127/algorithms/su3_window_20261221/level36/PARTNERS.md",
+    "commit": "62bf2599d2e5fdc4bf231d17162fe56d4ee17127",
+    "path": "algorithms/su3_window_20261221/level36/PARTNERS.md",
+    "finding": "After the singlet quotient the 52141 adjacent magnetic and 5681 compact highest rectangles give vanishing charge-one matrices under the stated assumptions.",
+    "review": "The argument uses the weak-coupling current, perturbative transfer and the insertion Ward identity. Both incident multiplicities are corrected. The prerequisite L-D10 is separate."
+  },
+  "cartan_two_columns": {
+    "title": "Two Cartan axes of the two weak cusps in every degree",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5885236ea0be59ab5a2ae7c3fc76c3437258eaee/algorithms/so_sp_cartan_20261221/TWO.md",
+    "commit": "5885236ea0be59ab5a2ae7c3fc76c3437258eaee",
+    "path": "algorithms/so_sp_cartan_20261221/TWO.md",
+    "finding": "For SO(2n+1) and Sp(n) at n at least three, joint moments with two specified Cartan axes on one side agree for arbitrary directions on the other side.",
+    "review": "The angular substitution is exact. The registered powers (4,4), (6,4) and (6,6) agree with separate real and complex frame contractions."
+  },
+  "cartan_three_scalar": {
+    "title": "All-rank squared norm of the scalar determinant in B, C and A",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5885236ea0be59ab5a2ae7c3fc76c3437258eaee/algorithms/so_sp_cartan_20261221/README.md",
+    "commit": "5885236ea0be59ab5a2ae7c3fc76c3437258eaee",
+    "path": "algorithms/so_sp_cartan_20261221/README.md",
+    "finding": "The free radial cohomology norm of the chiral Gram determinant divided by the corresponding quadratic norms differs strictly for every SO and Sp dual pair of rank at least three. The SO7 to Sp3 squared-norm ratio is 413/400. SU4 gives 84/65 in quadratic units.",
+    "review": "The three-direction discrepancy was exploratory. Under the weak-cusp assumptions it obstructs a constant product norm together with S-duality. The comparison alone cannot exclude a coupling-dependent isometry at dual couplings."
+  },
+  "cartan_three_check": {
+    "title": "Independent Wick contractions and Haar projectors",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5885236ea0be59ab5a2ae7c3fc76c3437258eaee/algorithms/so_sp_cartan_20261221/receipt.txt",
+    "commit": "5885236ea0be59ab5a2ae7c3fc76c3437258eaee",
+    "path": "algorithms/so_sp_cartan_20261221/receipt.txt",
+    "finding": "Five trace polynomials and all boundaries give the harmonic projection. The second calculation uses permutations and pair tensors including the singular small-rank systems. The all-rank expressions agree symbolically.",
+    "review": "Registration at dc0f4c59abf466989c3e6a0cb770ae28b348d8ec. All 90 labellings tested per B and C family. The independent SU(N) calculation includes both determinant permutation factors."
+  },
+  "so9_16": {
+    "title": "SO(9) full charges through level 33 and Taylor degree 16 through level 36",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/a2da66e70bdb78bb5e2d1f4c5cebf35a0d8280ed/algorithms/so9_window_20261221/README.md",
+    "commit": "a2da66e70bdb78bb5e2d1f4c5cebf35a0d8280ed",
+    "path": "algorithms/so9_window_20261221/README.md",
+    "finding": "All 199924 admitted length blocks give 484738505 classical components. Exactly 36985 remain modulo stable classes and proper products together, before taking translations.",
+    "review": "Rational lifts for the two incident maps and the product intersections. The first odd length comes from a 14-to-13 restriction at level 34. The 19540 blocks of degree 17 or 18 are still open."
+  },
+  "so9_16_check": {
+    "title": "Rebuilt colour relations, restrictions and characters for SO(9)",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/a2da66e70bdb78bb5e2d1f4c5cebf35a0d8280ed/algorithms/so9_window_20261221/receipt.txt",
+    "commit": "a2da66e70bdb78bb5e2d1f4c5cebf35a0d8280ed",
+    "path": "algorithms/so9_window_20261221/receipt.txt",
+    "finding": "Both modular computations and the rational lifts reproduce the data. A separate tableau recursion counts 375 odd components.",
+    "review": "The ordered table and the exclusions exhaust the same native charge and length rows as SO(11). All 55 reconstruction tests passed."
+  },
+  "sp4_marked": {
+    "title": "A protected product divided by one power at Sp(4)",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6de9253d2b1799545410ed94220ee1e4e88abb5f/algorithms/sp4_product_20261221/PRODUCT.md",
+    "commit": "6de9253d2b1799545410ed94220ee1e4e88abb5f",
+    "path": "algorithms/sp4_product_20261221/PRODUCT.md",
+    "finding": "An integral combination of 34 marked recipes gives −69120/72 = −960 on the completed length-eleven class after one division. All 441 changes of completion modulo boundaries belong to the protected image.",
+    "review": "The direct ordered rule and its transpose agree on 60539 words. Orthogonal and symplectic reductions of the same leading polynomial differ by a nonzero stable class at SO(9)."
+  },
+  "bc_28": {
+    "title": "SO(9) and Sp(4) at level 28",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6de9253d2b1799545410ed94220ee1e4e88abb5f/algorithms/sp4_product_20261221/README.md",
+    "commit": "6de9253d2b1799545410ed94220ee1e4e88abb5f",
+    "path": "algorithms/sp4_product_20261221/README.md",
+    "finding": "Two independent first images on the orthogonal side give 528−2 = 526 formal survivors per highest component, equal to the symplectic answer. The matched basis has 11046 components.",
+    "review": "Checks of the full adjacent compact spaces, two current projections and the product determinant. The weak-ray physical conclusion uses the stated spectral and Ward inputs."
+  },
+  "bc_product_all": {
+    "title": "One SO and Sp BPS sector at every rank from four",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c5689efe9db39214757590cbef330f363c481699/algorithms/sp_product_family_20261221/README.md",
+    "commit": "c5689efe9db39214757590cbef330f363c481699",
+    "path": "algorithms/sp_product_family_20261221/README.md",
+    "finding": "At level 4r+12 with internal charges (2r−1,2,2) and spins (1,0), both formal multiplicities are the stable character less 17. The symplectic product has order one where the orthogonal product has order zero.",
+    "review": "Ranks four and five are checked directly. The rank derivative includes both contact contributions. This comparison over the Laurent field imposes no identification of the two weak metrics."
+  },
+  "bc_product_check": {
+    "title": "First-order identity test with both contact terms",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c5689efe9db39214757590cbef330f363c481699/algorithms/sp_product_family_20261221/receipt.txt",
+    "commit": "c5689efe9db39214757590cbef330f363c481699",
+    "path": "algorithms/sp_product_family_20261221/receipt.txt",
+    "finding": "At rank five forward and transposed contractions give 18247680 on the marked column. The contact terms give 1929416380 and −1929416380.",
+    "review": "The two methods use common native pairing and sign conventions. All eleven closed identities, the adjacent systems and the short-row counts are checked."
+  },
+  "su_quantum_quotient": {
+    "title": "Protected products in three and four colours after Laurent division",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f6ce53a26304519fd8a98924865b6ea1d76a46b6/algorithms/su_quantum_20261221/README.md",
+    "commit": "f6ce53a26304519fd8a98924865b6ea1d76a46b6",
+    "path": "algorithms/su_quantum_20261221/README.md",
+    "finding": "Through level 36 at SU(3) the formal product quotient has dimension 13739. One negative stable line is hit and a different positive primitive is absorbed after exactly one division. At SU(4) through 28 all six extra components stay outside the saturated image.",
+    "review": "The ordered action, marked product and protected universal trace inputs are specified. No identification with a physical finite-coupling ring is inferred."
+  },
+  "su_quantum_relation": {
+    "title": "All candidate product relations at SU(3) and the two lower windows",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f6ce53a26304519fd8a98924865b6ea1d76a46b6/algorithms/su_quantum_20261221/receipt.txt",
+    "commit": "f6ce53a26304519fd8a98924865b6ea1d76a46b6",
+    "path": "algorithms/su_quantum_20261221/receipt.txt",
+    "finding": "On the 750 necessary spaces the fourteen input tests leave one possible gain at CCCBBB of length ten. Two independent lower calculations give ranks 2 and 19 modulo translations.",
+    "review": "The two fields agree. The separate character expansion verifies the 2495 nonzero quotient rows."
+  },
+  "su_quantum_mark": {
+    "title": "A marked product with leading component outside all classical proper products",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f6ce53a26304519fd8a98924865b6ea1d76a46b6/algorithms/su_quantum_20261221/singlet/receipt.txt",
+    "commit": "f6ce53a26304519fd8a98924865b6ea1d76a46b6",
+    "path": "algorithms/su_quantum_20261221/singlet/receipt.txt",
+    "finding": "In the positive singlet sector the nine classical relations have a rank-one first remainder after the complete parent and contact test.",
+    "review": "The left functional kills 2030 incoming columns, 428 correction columns and 60 contact columns. Reversed elimination at 239 and raw coefficient extraction on 4869 labelled input pairs verify the test."
+  },
+  "so7_native": {
+    "title": "All seven-colour Taylor jets through level 27",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5a5590ba93ab036c37ba1375db5c3fb0c22cf072/algorithms/so7_window_20261221/README.md",
+    "commit": "5a5590ba93ab036c37ba1375db5c3fb0c22cf072",
+    "path": "algorithms/so7_window_20261221/README.md",
+    "finding": "The 12706 nonempty blocks have dimension 4444514. The stable image has dimension 4442807. Of 1707 extra components 423 are proper products. There are 64 components after both quotients and Taylor lowering.",
+    "review": "Classical test only. A Weyl character calculation checks the opened edges. A separate expansion verifies all 50482 rows, including the empty blocks."
+  },
+  "so_sp_full_kernel": {
+    "title": "The kernel of every protected product in the paired spin sector",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5a5590ba93ab036c37ba1375db5c3fb0c22cf072/algorithms/so_sp_product_map_20261221/README.md",
+    "commit": "5a5590ba93ab036c37ba1375db5c3fb0c22cf072",
+    "path": "algorithms/so_sp_product_map_20261221/README.md",
+    "finding": "At every rank from three, identical marked expressions give an isomorphism of formal survivors at internal charges (2r-1,2,2) and spins (1,0). There are 16 independent relations at rank three and 17 thereafter.",
+    "review": "The rank-three test uses both adjacent spaces. A reverse Taylor operation excludes second-order remainders. The regular images differ and physical S-duality remains open."
+  },
+  "so_sp_three_ranks": {
+    "title": "Orthogonal and symplectic multiplicities, relations and reverse operations",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/5a5590ba93ab036c37ba1375db5c3fb0c22cf072/algorithms/so_sp_product_map_20261221/receipt.txt",
+    "commit": "5a5590ba93ab036c37ba1375db5c3fb0c22cf072",
+    "path": "algorithms/so_sp_product_map_20261221/receipt.txt",
+    "finding": "The classical dimensions 151 and 150 give 150 common formal survivors at rank three. The first remainder has rank one on ten undotted relations.",
+    "review": "The comparison was registered at 945e703. The reverse operation is checked on every Cartan column at ranks three and four."
+  },
+  "sp3_native": {
+    "title": "The symplectic trace ideal through thirteen letters",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cfec56540a43f3bfafe355f76018f82bb9431c41/algorithms/sp3_window_20261221/README.md",
+    "commit": "cfec56540a43f3bfafe355f76018f82bb9431c41",
+    "path": "algorithms/sp3_window_20261221/README.md",
+    "finding": "At level at most 27 there are 12927 nonzero blocks and 4441142 classical dimensions. The quotient by ordinary products and stable classes has dimension 671.",
+    "review": "Every cochain dimension is checked by the independent Weyl formula. Two endpoint sections and two fields reach the rational bounds."
+  },
+  "paired_three_fates": {
+    "title": "Every SO7 and Sp3 charge through level 27",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cfec56540a43f3bfafe355f76018f82bb9431c41/algorithms/so7_sp3_window_20261221/README.md",
+    "commit": "cfec56540a43f3bfafe355f76018f82bb9431c41",
+    "path": "algorithms/so7_sp3_window_20261221/README.md",
+    "finding": "Of 32198 positions, 739 differ classically. The orthogonal first rank is 1284 plus 402 and the symplectic first rank is zero. No discrepancy remains.",
+    "review": "The seven product ranks were registered at 1159256. Two independent projections give the double image and the full physical comparison is recomputed from native slots."
+  },
+  "paired_three_kernel": {
+    "title": "The full marked product kernel through level 27",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cfec56540a43f3bfafe355f76018f82bb9431c41/algorithms/so7_sp3_window_20261221/SATURATION.md",
+    "commit": "cfec56540a43f3bfafe355f76018f82bb9431c41",
+    "path": "algorithms/so7_sp3_window_20261221/SATURATION.md",
+    "finding": "The two Laurent kernels have the same 837072 relations, with common image dimension 4441121. Of 671 extra symplectic directions, 650 appear after one division. The other 21 survive outside all products on both sides.",
+    "review": "Three-axis and four-point Weyl frames agree throughout. Mixed insertions and scalar deletion have independent rank tests at 251 and 239. The operator comparison concerns the relative product under its bracket and Ward hypotheses."
+  },
+  "paired_three_physical": {
+    "title": "The rank-three current and all physical partners through level 27",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/cfec56540a43f3bfafe355f76018f82bb9431c41/algorithms/so7_sp3_window_20261221/PHYSICAL.md",
+    "commit": "cfec56540a43f3bfafe355f76018f82bb9431c41",
+    "path": "algorithms/so7_sp3_window_20261221/PHYSICAL.md",
+    "finding": "The physical first correction has the orthogonal ranks under the stated current and short-insertion hypotheses. All residual destinations are absent or diagonal-injective. Separated Ward tests exclude further lifts at the two weak ends under the stated spectral limits.",
+    "review": "The compact table checks both neighbours and inverts all weight multiplicities. The proof gives no operator transport at inverse couplings."
+  },
+  "sp4_native": {
+    "title": "The complete symplectic trace ideal through fifteen letters",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/db1d64d3a73423f7e08e2000408ee5a988d4571a/algorithms/sp4_window_20261221/README.md",
+    "commit": "db1d64d3a73423f7e08e2000408ee5a988d4571a",
+    "path": "algorithms/sp4_window_20261221/README.md",
+    "finding": "Through level 31 there are 26113 nonzero blocks and 42281388 classical dimensions, of which 1435 lie outside both stable traces and proper products.",
+    "review": "Both endpoint frames at 251 and 239 attain the rational bounds with the independent compact minors at 1000003. The five length-eleven types all have third row two."
+  },
+  "paired_four_fates": {
+    "title": "Every SO9 and Sp4 charge through 31",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/337d750db8032615063790646a23ddfa4b41130c/algorithms/so9_sp4_window_20261221/README.md",
+    "commit": "337d750db8032615063790646a23ddfa4b41130c",
+    "path": "algorithms/so9_sp4_window_20261221/README.md",
+    "finding": "Of 59914 positions, 2486 differ classically. The 22147 orthogonal first images remove all differences. Each side has 42281388 surviving dimensions.",
+    "review": "Registered at 02bc20e. The two primitive Hessians, stable projections, hook products and rational content recursions give ranks 4 into FCCB and 3 out. All incoming and outgoing tests use their own native weights."
+  },
+  "paired_four_kernel": {
+    "title": "The common Laurent product kernel in rank four",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/337d750db8032615063790646a23ddfa4b41130c/algorithms/so9_sp4_window_20261221/SATURATION.md",
+    "commit": "337d750db8032615063790646a23ddfa4b41130c",
+    "path": "algorithms/so9_sp4_window_20261221/SATURATION.md",
+    "finding": "Identical protected products account for 42281318 dimensions. There are 2285064 common relations, 1365 simple zeros at Sp4 and 70 components outside all proper products on both sides.",
+    "review": "The two diagonal expansions agree on 1332 rows. Two deletion tests and the forced DDCA relation decide the apparent extra gains including FCCB. The argument uses the marked-product hypotheses."
+  },
+  "paired_four_physical": {
+    "title": "Physical current and weak-coupling partner tests at rank four",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/337d750db8032615063790646a23ddfa4b41130c/algorithms/so9_sp4_window_20261221/PHYSICAL.md",
+    "commit": "337d750db8032615063790646a23ddfa4b41130c",
+    "path": "algorithms/so9_sp4_window_20261221/PHYSICAL.md",
+    "finding": "The level-30 highest space has 883 minus 9 minus 16 equal to 858 orthogonal copies and 858 symplectic copies. Under the stated hypotheses the separated Ward tests exclude further lifts through 31 at either weak end.",
+    "review": "The compact comparison checks both neighbours. Every nonempty residual target injects on the diagonal. The current, sector and spectral limits are hypotheses. Transport at inverse couplings remains open."
+  },
+  "sp4_native_33": {
+    "title": "All Sp(4) charges through 33 and the first extra even copy",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6026aa3e42823e79d9541f5b521c329ad2a5e0d5/algorithms/sp4_33_20261221/README.md",
+    "commit": "6026aa3e42823e79d9541f5b521c329ad2a5e0d5",
+    "path": "algorithms/sp4_33_20261221/README.md",
+    "finding": "There are 36523 nonempty blocks among 139587 and 118848816 classical dimensions. The 7717 outside the stable image include 315 in the even GCCAA type and 1008 obtained by multiplying the odd GBBB generator.",
+    "review": "The double exterior-pair substitution exhausts rank 21 on 17 diagrams. Both primes cancel the two projected cut terms on all 3590 columns. The EDDB and CBBBBB predictions at 02bc20e hold."
+  },
+  "paired_four_33": {
+    "title": "SO(9) and Sp(4) spectra through 33",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/71a16369c857d2ee7264b0b660695dc65d5763fa/algorithms/so9_sp4_33_20261221/README.md",
+    "commit": "71a16369c857d2ee7264b0b660695dc65d5763fa",
+    "path": "algorithms/so9_sp4_33_20261221/README.md",
+    "finding": "All 79579 positions agree after 76260 orthogonal first pairs and zero symplectic losses. The 4120 initial differences disappear. The predicted successive EDDB and DCCBB ranks are six and one.",
+    "review": "The 97 arrows are bounded by the separate classical kernels and four-plane tests. Two seminormal recursions, two primes for the length-fourteen probes and all prior overlapping tables agree."
+  },
+  "paired_four_33_products": {
+    "title": "Five matched families outside the Laurent product spans",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/71a16369c857d2ee7264b0b660695dc65d5763fa/algorithms/so9_sp4_33_20261221/PRODUCTS.md",
+    "commit": "71a16369c857d2ee7264b0b660695dc65d5763fa",
+    "path": "algorithms/so9_sp4_33_20261221/PRODUCTS.md",
+    "finding": "At least 965 common components lie outside all proper products. Upper bounds are 1009 and 1249. There is a unique compact reversal of leading ranks at level 33, with 404 and 405 leading copies among 407 survivors.",
+    "review": "The shift test keeps mixed corrections and all earlier images. It proves 6468 symplectic simple zeros. The higher product remainders registered at 0fb67b2 remain separate."
+  },
+  "paired_four_33_physical": {
+    "title": "Full weak-end partner tests through 33",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/71a16369c857d2ee7264b0b660695dc65d5763fa/algorithms/so9_sp4_33_20261221/PHYSICAL.md",
+    "commit": "71a16369c857d2ee7264b0b660695dc65d5763fa",
+    "path": "algorithms/so9_sp4_33_20261221/PHYSICAL.md",
+    "finding": "Among 77 possible physical targets 37 are nonempty. Of these 36 inject on diagonal jets and one has a translated source with vanishing image.",
+    "review": "The exclusion of additional lifts uses the current, separated Ward and centralizer hypotheses. Ordered sectors and actual weak limits require the stated extra assumptions. There is no assertion at inverse couplings."
+  },
+  "marked_four_33": {
+    "title": "Equal Laurent product ranks and six pairs outside the images",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ace2044a0f6090a23ea9fced054875c9509a3ec6/algorithms/so9_sp4_marked_20261221/README.md",
+    "commit": "ace2044a0f6090a23ea9fced054875c9509a3ec6",
+    "path": "algorithms/so9_sp4_marked_20261221/README.md",
+    "finding": "The product maps at SO9 and Sp4 have equal rank 118847830 on 127344996 inputs through 33, with 986 components outside each image. The ranks agree at each of 79579 positions. Regular product quotients after removing state torsion have 23 double and 6731 simple factors respectively.",
+    "review": "An independent two-strip character calculation checks 318 positions with nonzero quotient. The reversed compact row gives 404+2=405+1=406 among 407 survivors. The kernel dimension does not supply a common Laurent kernel."
+  },
+  "marked_four_33_ideal": {
+    "title": "The two orthogonal second remainders and four new symplectic first remainders",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ace2044a0f6090a23ea9fced054875c9509a3ec6/algorithms/so9_sp4_marked_20261221/REMAINDERS.md",
+    "commit": "ace2044a0f6090a23ea9fced054875c9509a3ec6",
+    "path": "algorithms/so9_sp4_marked_20261221/REMAINDERS.md",
+    "finding": "EEEA and FEE produce second-order zeros on SO9. FEE, GFC, GECA and FFCA give first-order zeros on Sp4. The no-gain FEE prediction at 0fb67b2 fails at both ends. The two image predictions at 106bc4c hold.",
+    "review": "Two prime reductions attain all required classical split ranks. The matching test checks all diagrams on up to ten defining endpoints. The opposite triple sign gives rank 694 in place of zero in the first anticommutator. These are product valuations, separate from state differentials."
+  },
+  "marked_four_33_current": {
+    "title": "The quartic current on lifted leading relations",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/ace2044a0f6090a23ea9fced054875c9509a3ec6/algorithms/so9_sp4_marked_20261221/CURRENT.md",
+    "commit": "ace2044a0f6090a23ea9fced054875c9509a3ec6",
+    "path": "algorithms/so9_sp4_marked_20261221/CURRENT.md",
+    "finding": "The quartic current supplies the 29th common liftable direction on FEE, ruling out the third-order possibility at CBBBBB. Seven DCCBB relations exclude its first-order predecessor.",
+    "review": "Identical scalar and translated recipes on seven and four planes, with both signed permutation tables and two primes, give 17 common liftable directions at EEEA, 90 at GFC, 191 at GECA and at least 83 of 84 at FFCA."
+  },
+  "g2_through_30": {
+    "title": "G2 full relative cohomology and proper products through 30",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f058554ba163ef193be3810125e4993c2f574c9c/algorithms/g2_window_20261221/RANKS.md",
+    "commit": "f058554ba163ef193be3810125e4993c2f574c9c",
+    "path": "algorithms/g2_window_20261221/RANKS.md",
+    "finding": "The 424 Taylor diagrams give 6487600 classical dimensions in 21566 nonzero blocks. The quadratic and sextic rows generate 6478749. The proper products span 6472306, including all length-eleven classes. At length ten the new EBBBB quotient is one copy on ten components.",
+    "review": "The 23 odd copies at length nine are exhausted by vertical strips from the two earlier classes. At EBBBB the lower rank five and 15 independent identities on 20 inputs give equal bounds."
+  },
+  "g2_through_30_image": {
+    "title": "G2 first images at lengths ten and levels 28 through 30",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f058554ba163ef193be3810125e4993c2f574c9c/algorithms/g2_window_20261221/ARROW.md",
+    "commit": "f058554ba163ef193be3810125e4993c2f574c9c",
+    "path": "algorithms/g2_window_20261221/ARROW.md",
+    "finding": "The ECCAA to DBBBAA prediction at b858d97 holds. This map and both translated maps have rank one and pair 450 components, giving 6486700 formal survivors. All higher targets are empty or sources are already completed.",
+    "review": "The ordered kernel raises the full incoming rank from 1772 to 1773. Each omission breaks closure. The two one-box lowering scalars are eight and eleven. This calculation is separate from the level-36 second differential."
+  },
+  "g2_through_30_checks": {
+    "title": "Two fields, root-denominator audit and independent source at G2",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f058554ba163ef193be3810125e4993c2f574c9c/algorithms/g2_window_20261221/receipt.txt",
+    "commit": "f058554ba163ef193be3810125e4993c2f574c9c",
+    "path": "algorithms/g2_window_20261221/receipt.txt",
+    "finding": "Both fields agree at all 5162 Taylor positions and all 2092 earlier ones. A root character audit checks 86135 native positions. Both replayed product matrices have rank five modulo all 3656 boundaries.",
+    "review": "The independent Python paths with a fresh 9619-entry cycle and FLINT give the same rank increase as the C++ test. Leading generator dimensions do not decide the Laurent product quotient."
+  },
+  "rank_three_classical_29": {
+    "title": "Full SO7 and Sp3 cohomology and proper products through 29",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/280942e0a9b206f7a4571da5f7a9be5685f0cdcd/algorithms/so7_sp3_29_20261221/CLASSICAL.md",
+    "commit": "280942e0a9b206f7a4571da5f7a9be5685f0cdcd",
+    "path": "algorithms/so7_sp3_29_20261221/CLASSICAL.md",
+    "finding": "Two sections on each of 358 diagrams in each group give 12423506 and 12412940 classical dimensions. Proper products span 12411110 and 12400233. Every earlier row through 27 is retained.",
+    "review": "The simultaneous reverse kernels at ECCAA give 887 minus ranks 345 and 541 over the rationals. The two extra classical drops on Sp3 at FDD and EDDA include the corrected quadratic circle. Both fields test all four terms."
+  },
+  "rank_three_first_29": {
+    "title": "The complete first matrix at both ends through 29",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/280942e0a9b206f7a4571da5f7a9be5685f0cdcd/algorithms/so7_sp3_29_20261221/FIRST.md",
+    "commit": "280942e0a9b206f7a4571da5f7a9be5685f0cdcd",
+    "path": "algorithms/so7_sp3_29_20261221/FIRST.md",
+    "finding": "Orthogonal ranks of 2139 and 3144 pair off the entire difference. The symplectic map vanishes. No later differential acts under the ordered relative hypotheses.",
+    "review": "The two seminormal choices agree on the lower bounds. Products of the first image attain the diagonal upper bounds. An interlacing calculation independently checks the decomposition of all 1312 discrepancies at 44348 physical positions."
+  },
+  "rank_three_ring_29": {
+    "title": "Common marked relations and the truncated Laurent rings through 29",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/280942e0a9b206f7a4571da5f7a9be5685f0cdcd/algorithms/so7_sp3_29_20261221/RING.md",
+    "commit": "280942e0a9b206f7a4571da5f7a9be5685f0cdcd",
+    "path": "algorithms/so7_sp3_29_20261221/RING.md",
+    "finding": "Under the marked hypotheses all 3015888 relations agree and the product spans have dimension 12412619. The graded ring identification extends noncanonically to 321 further dimensions. The regular images have 345 and 2975 simple zeros.",
+    "review": "All three translates registered at d2eb460 survive. The extra common ECCAA was exploratory. The polarized quartic bracket and independent colour contractions test the remaining coefficients. This is a formal truncated isomorphism."
+  },
+  "rank_three_physical_29": {
+    "title": "Weak-end physical partner spaces at SO7 and Sp3 through 29",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/280942e0a9b206f7a4571da5f7a9be5685f0cdcd/algorithms/so7_sp3_29_20261221/PHYSICAL.md",
+    "commit": "280942e0a9b206f7a4571da5f7a9be5685f0cdcd",
+    "path": "algorithms/so7_sp3_29_20261221/PHYSICAL.md",
+    "finding": "Of 59 allowed shifts on the remaining sources the only nonempty diagonal kernel at a destination is killed by translations. Both residual graphs have 15341 nonempty magnetic spaces.",
+    "review": "Conditional on the physical mixing, separated-product and expansion assumptions. No statement at inverse couplings follows from these two weak limits."
+  },
+  "sp2_census_31": {
+    "title": "Full Sp(2) census with both classical quotients through 31",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/79e97a553b8c5cb99ca7bdc4286e52767829c4a0/algorithms/sp2_window_20261221/RANKS.md",
+    "commit": "79e97a553b8c5cb99ca7bdc4286e52767829c4a0",
+    "path": "algorithms/sp2_window_20261221/RANKS.md",
+    "finding": "All 466 diagrams give 25814 nonempty blocks among 101339, with 16103640 classical dimensions. The stable and proper images have dimensions 16080725 and 16088920.",
+    "review": "Independent native weight and root denominator reconstruction. Length induction uses lowering at seven and eight, the singlet first rank and 186 relations with two first gains at ECCBA. The isomorphic SO5 is counted only once."
+  },
+  "sp2_singlet_30": {
+    "title": "A level-30 first differential and all homogeneous corrections through 31",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/79e97a553b8c5cb99ca7bdc4286e52767829c4a0/algorithms/sp2_window_20261221/first.txt",
+    "commit": "79e97a553b8c5cb99ca7bdc4286e52767829c4a0",
+    "path": "algorithms/sp2_window_20261221/first.txt",
+    "finding": "The full four-dimensional singlet maps with rank one after all incoming boundaries. The one plus six pairs leave 16103626 survivors.",
+    "review": "Singlet registration at 9c9c7e6. The all-pairs sector gives only one class. The two dense bases, defining matrix-unit tests and closure checks include triples. A physical interpretation requires the separately stated current assumptions."
+  },
+  "sp2_marked_31": {
+    "title": "Two defining traces at rank two",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/79e97a553b8c5cb99ca7bdc4286e52767829c4a0/algorithms/sp2_window_20261221/PRODUCTS.md",
+    "commit": "79e97a553b8c5cb99ca7bdc4286e52767829c4a0",
+    "path": "algorithms/sp2_window_20261221/PRODUCTS.md",
+    "finding": "The 9068655 Laurent relations agree through 29. Through 31 each side has 20139 simple product gains and 2769 survivors outside the marked algebra. Identical labels fail to give a regular isomorphism.",
+    "review": "Product registration at 0ba0a6e. The full Laurent ring comparison holds through 27. Two possible differences at DDDB remain open. This concerns the formal marked product at isomorphic Lie algebras."
+  },
+  "sp2_paths_30": {
+    "title": "Three rank-two product paths and two controls",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/79e97a553b8c5cb99ca7bdc4286e52767829c4a0/algorithms/sp2_window_20261221/PATHS.md",
+    "commit": "79e97a553b8c5cb99ca7bdc4286e52767829c4a0",
+    "path": "algorithms/sp2_window_20261221/PATHS.md",
+    "finding": "Both registered three-column comparisons give rank two and the identical rational relation with coefficients -3, -15 and 10.",
+    "review": "Registration at 2470084. The Pieri weights and the vanishing of the omitted intermediate spaces give exact upper bounds. Dense images of both paths exclude any further relation."
+  },
+  "sp2_mixed_28": {
+    "title": "A Cartan-visible class outside the marked algebra at 24",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/79e97a553b8c5cb99ca7bdc4286e52767829c4a0/algorithms/sp2_window_20261221/MIXED.md",
+    "commit": "79e97a553b8c5cb99ca7bdc4286e52767829c4a0",
+    "path": "algorithms/sp2_window_20261221/MIXED.md",
+    "finding": "The full three-dimensional source maps injectively by the quadratic modulo the one-dimensional Cartan kernel. Stable restriction has rank two.",
+    "review": "Registration at d51d7fd. Independent dense pivots against every incoming column give determinants 207 and 15 at the two primes. The shifted mixed term remains open."
+  },
+  "sp2_lower_31": {
+    "title": "All marked relations at rank two through 31",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/bd7fcb92aad7ec65a9f52a39a4a8ccc839b0ef41/algorithms/sp2_window_20261221/boundary/README.md",
+    "commit": "bd7fcb92aad7ec65a9f52a39a4a8ccc839b0ef41",
+    "path": "algorithms/sp2_window_20261221/boundary/README.md",
+    "finding": "Two lowerings separate the two invisible leading directions and both possible first gains at DDDB. The kernel of dimension 28465525 agrees over the Laurent field through 31.",
+    "review": "Two independent pairs of determinants are units at 251 and at 239. The conclusion uses the marked Ward identities. Regular lattices still differ. The full mixed extension remains open."
+  },
+  "sp2_second_30": {
+    "title": "Three-input contribution to both presentations of the first image",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/bd7fcb92aad7ec65a9f52a39a4a8ccc839b0ef41/algorithms/sp2_window_20261221/boundary/SECOND.md",
+    "commit": "bd7fcb92aad7ec65a9f52a39a4a8ccc839b0ef41",
+    "path": "algorithms/sp2_window_20261221/boundary/SECOND.md",
+    "finding": "For the specified EEE cycle, omission of Q2 leaves a nonclosed cochain with both signs. The full divided remainder is exact in the two-dimensional classical quotient.",
+    "review": "Predictions at 1112c08 and 73f6548. Both sign bounds follow over the rationals from the common relation space. The ordered component and colour calculations give the coefficient 84 independently of the rank-three defect. The source has nonzero first image."
+  },
+  "sp2_all_32": {
+    "title": "All rank-two states through level 32",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3aadd48a0e1746e20eb5708670136dfa73545d94/algorithms/sp2_window_20261221/level32/RANKS.md",
+    "commit": "3aadd48a0e1746e20eb5708670136dfa73545d94",
+    "path": "algorithms/sp2_window_20261221/level32/RANKS.md",
+    "finding": "The 542 Taylor diagrams give 30449 nonzero blocks. The translated first image has rank one at FEE. The three levels give 25 magnetic pairs and 25476343 formal survivors.",
+    "review": "Full-length upper bounds in two colour frames, generation by products and lowering, and independent root counts. Registration at 219ebfa. The physical conclusion additionally requires current and weak-end hypotheses."
+  },
+  "sp2_cart_32": {
+    "title": "Restriction of the entire ECBBB quotient",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3aadd48a0e1746e20eb5708670136dfa73545d94/algorithms/sp2_window_20261221/level32/CARTAN.md",
+    "commit": "3aadd48a0e1746e20eb5708670136dfa73545d94",
+    "path": "algorithms/sp2_window_20261221/level32/CARTAN.md",
+    "finding": "The full Cartan test at ECBBB gives stable rank 36, proper rank 37 and total rank 38. The last direction gives 15 components outside products.",
+    "review": "Both primes test all 38 columns modulo the scalar commutator ideal. The scalar ranks coincide with the diagonal bounds. Registration at c8a9f6d."
+  },
+  "sp2_ring_32": {
+    "title": "All product ranks and common marked relations at rank two through 32",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/3aadd48a0e1746e20eb5708670136dfa73545d94/algorithms/sp2_window_20261221/level32/PRODUCTS.md",
+    "commit": "3aadd48a0e1746e20eb5708670136dfa73545d94",
+    "path": "algorithms/sp2_window_20261221/level32/PRODUCTS.md",
+    "finding": "The two defining traces have 49962625 common Laurent relations. Among 4260 surviving dimensions outside the marked algebra 120 are mixed products. The three predicted second gains vanish.",
+    "review": "Test at c8a9f6d. All 99 positive destinations on 75 inputs, including two translations of the earlier relation space. The mixed calculation uses the ordered Ward identities. The inverse-coupling map remains open."
+  },
+  "su4_all_29": {
+    "title": "All signed SU4 states and both product quotients through 29",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/7e9b7beb10851aa2d6914e0813211c79a4f42b23/algorithms/su4_window_20261221/README.md",
+    "commit": "7e9b7beb10851aa2d6914e0813211c79a4f42b23",
+    "path": "algorithms/su4_window_20261221/README.md",
+    "finding": "The 358 diagrams give 35348 nonzero blocks of dimension 30681131. All survive. The one negative multiplicity outside marked products contributes 6 and 36 components.",
+    "review": "All 716 signed Euler tests, independent Weyl expansion and full inverse compact check. All earlier physical rows agree. The weak-end statement requires the indicated Ward and expansion assumptions."
+  },
+  "rank_four_ring_33": {
+    "title": "The rank-four Laurent rings and their relative lattices through 33",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/8b9acf25e42bdfe19f133b8f50fa9ef8c5057e8d/algorithms/so9_sp4_marked_20261221/common/README.md",
+    "commit": "8b9acf25e42bdfe19f133b8f50fa9ef8c5057e8d",
+    "path": "algorithms/so9_sp4_marked_20261221/common/README.md",
+    "finding": "The 8497166 common relations extend the marked identification through level 33. The complements of dimension 986 first occur at 30. The orthogonal-to-symplectic trace map has 23 double poles and 6731 simple zeros on the saturated marked spaces.",
+    "review": "The 107-column quadratic restriction minor gives 41 and 3 at 251 and 239. The first-order homotopy proves descent for the marked kernel. Signed projections separate both 30-dimensional kernels at FEE. The 50 target checks exclude changes into earlier images. These are formal Laurent statements."
+  },
+  "centralizer_map": {
+    "title": "All-order semisimple restriction and completed scalar comparison",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/82c99925b64412382e4230e34eb0aabfcf005f92/algorithms/centralizer_20261222/README.md",
+    "commit": "82c99925b64412382e4230e34eb0aabfcf005f92",
+    "path": "algorithms/centralizer_20261222/README.md",
+    "finding": "A filtered chain map in the ordered relative complex descends to a regular multiplicative restriction on all classes. It is transitive and induces an isomorphism at the completed orbit. The two signed groups have isomorphic regular completed rings at orbits with at most two zero pairs. SU(N) reduces to traceless blocks.",
+    "review": "The two independent scalar directions remove background denominators on cohomology. The common-root identity is applied with coefficient complexes to include torsion. The Lie isomorphisms on the first two zero blocks change the defining traces. The proof assumes the marked graph identities and does not compare inverse couplings."
+  },
+  "centralizer_powers": {
+    "title": "The regular SO–Sp obstruction and four incoming orders for one operator",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/82c99925b64412382e4230e34eb0aabfcf005f92/algorithms/centralizer_20261222/POWERS.md",
+    "commit": "82c99925b64412382e4230e34eb0aabfcf005f92",
+    "path": "algorithms/centralizer_20261222/POWERS.md",
+    "finding": "At the origin the unique quadratic gaugino trace line has nilpotence indices 2r-1 and r+1 for the signed groups at r at least three. After loop inversion both indices are r+1. The excess orthogonal power r+k has nonzero germ exactly at k+2 or more zero pairs. The SU(N) index is N.",
+    "review": "Classical two-odd-matrix nilpotence and the earlier full pure-power lifts enter separately. Extracting the free top exterior coefficient excludes any earlier mixed boundary. The obstruction excludes charge-preserving regular isomorphisms and disappears in the Laurent power algebra."
+  },
+  "centralizer_checks": {
+    "title": "Charged and full matrix tests and the 139 orbit types",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/82c99925b64412382e4230e34eb0aabfcf005f92/algorithms/centralizer_20261222/receipt.txt",
+    "commit": "82c99925b64412382e4230e34eb0aabfcf005f92",
+    "path": "algorithms/centralizer_20261222/receipt.txt",
+    "finding": "Direct brackets and off-block trace cycles give restriction defects -40/3, 40/3 and 20/3. The 139 rank-ten multiplicity partitions give the registered orders 0,1,3,4,5 for the twelfth power, with fifth-order minors 5270 and -440.",
+    "review": "The matrix calculations share the ordered integral. The exterior tests cover 12288 weighted anticommutators. The orbit count uses single-factor orders with the listed full terminal replays. Cochain defects alone do not assert an induced lift."
+  },
+  "two_regular_positions": {
+    "title": "Rank-two elementary divisors through level 32",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/c03b32f8fd7c02c8e11490ff76729ba545ba530d/algorithms/sp2_window_20261221/level32/divisors/README.md",
+    "commit": "c03b32f8fd7c02c8e11490ff76729ba545ba530d",
+    "path": "algorithms/sp2_window_20261221/level32/divisors/README.md",
+    "finding": "The two kernels requiring one division first intersect at level 32. The 36 common components give 35637 simple poles, 25400809 units and 35637 simple zeros on the 25472083-dimensional saturated marked images.",
+    "review": "The first disjointness attempt failed on FFD and HDD at length twelve, where the Cartan rank equals the whole leading rank. Independent reductions at 251 and 239 give all 149 other directions after removing the two first-image lines. A character determinant checks the strip-weight expansion. The statement concerns named defining recipes only."
+  },
+  "sp4_degree17": {
+    "title": "Sp(4) through 34 and the two odd copies of EDBBB",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f8b2e53746d8b25c898ab5092e910b19ac5b79fa/algorithms/so9_odd_20261222/symplectic/README.md",
+    "commit": "f8b2e53746d8b25c898ab5092e910b19ac5b79fa",
+    "path": "algorithms/so9_odd_20261222/symplectic/README.md",
+    "finding": "All 198308979 dimensions in 42979 nonempty blocks survive formally. The new length-thirteen classical generators FCBBB, EDBBB and GEBB have 24, 15 and 42 components. One of the two EDBBB copies is a proper classical product. Both are simple divided products under the marked hypotheses.",
+    "review": "The registered single-copy prediction failed. The two-prime endpoint, restriction, product and plane checks reproduce all 600 previous diagrams. The two first-coefficient minors are 242 modulo 251 and 87 modulo 239. The SO9 source and the full level-34 duality comparison remain separate."
+  },
+  "so9_odd_compact": {
+    "title": "A level-34 compact test of the two rank-four theories",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/6e9071d9e951681a8f1203ab26de714001ef7d39/algorithms/so9_odd_20261222/README.md",
+    "commit": "6e9071d9e951681a8f1203ab26de714001ef7d39",
+    "path": "algorithms/so9_odd_20261222/README.md",
+    "finding": "The SO(9) GFD source contributes first ranks two and three at lengths twelve and fourteen. Its second source into EDBBB at thirteen is exhausted. One SO(9) and two Sp(4) copies there are divided products. The full compact multiplicities at (14,12,8,0) agree at all ten spins after 142 orthogonal pairs. Each side leaves three copies outside all products.",
+    "review": "At both primes the orthogonal even ideal bounds 102, 100 and 1 are saturated. The two source bounds use product minors and rational translations. Pieri and magnetic-weight counts agree separately. The 2664 common relations and determinant order five use the marked assumptions. This is one compact family, not an identification at inverse couplings."
+  },
+  "g2_through_31": {
+    "title": "Two new first images and all G2 relative classes through 31",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/42a320224b2b80ccd4b1792f0b984c5b5100df4d/algorithms/g2_window_20261221/level31/README.md",
+    "commit": "42a320224b2b80ccd4b1792f0b984c5b5100df4d",
+    "path": "algorithms/g2_window_20261221/level31/README.md",
+    "finding": "The 466 diagrams give 10230364 classical dimensions in 25538 nonempty blocks. The first map pairs 1170 components. There are 10228024 formal survivors under the ordered hypotheses.",
+    "review": "Two clean field replays of the four decisive diagrams and their subdiagrams match 1465 lengths each. The Weyl denominator counts all 101339 native blocks. Translation and the product minors attain the adjacent rank bounds. No Laurent quotient claim is needed here."
+  },
+  "so9_length_sixteen": {
+    "title": "The first pair at length sixteen and a second rank-four compact comparison",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/8ab26f274dd8da6f89483eb4cfcb5f81c5d935bf/algorithms/so9_odd_20261222/length16/README.md",
+    "commit": "8ab26f274dd8da6f89483eb4cfcb5f81c5d935bf",
+    "path": "algorithms/so9_odd_20261222/length16/README.md",
+    "finding": "At level 34 the KCC to JBBB first map has rank one at length sixteen. All seven spins at (22,6,6,0) agree after two orthogonal pairs. Two simple divisions give symplectic marked rank 6840 with no surviving quotient.",
+    "review": "The two decompositions of the compact character agree. Full dual restriction ranks 79 and 57 and the upper bound one on the source are attained. The earlier ICC map is included. With the marked hypotheses the 1008 common reductions include 57 forced by lower relations at KCC. This is a second compact comparison within level 34."
+  },
+  "so9_length_sixteen_replay": {
+    "title": "Two reductions of the length-sixteen product",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/8ab26f274dd8da6f89483eb4cfcb5f81c5d935bf/algorithms/so9_odd_20261222/length16/receipt.txt",
+    "commit": "8ab26f274dd8da6f89483eb4cfcb5f81c5d935bf",
+    "path": "algorithms/so9_odd_20261222/length16/receipt.txt",
+    "finding": "The polar sextic, the two ordered quadratic and quartic products, and three quadratics give the same one-dimensional image. Both unit-minor checks attain the rank bound.",
+    "review": "Rebuilt six lower parent systems and compared the open ranks against the earlier table. The endpoint character agrees with the independent spin count. The four nonzero evaluations do not fix the normalization of the current."
+  },
+  "four_colour_level_thirty": {
+    "title": "Two lowest SU(4) generators at 30 and no second-division gain",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f1726056ff3dcfc3e52530e7c505521689f760e5/algorithms/su4_window_20261221/level30/README.md",
+    "commit": "f1726056ff3dcfc3e52530e7c505521689f760e5",
+    "path": "algorithms/su4_window_20261221/level30/README.md",
+    "finding": "All 51790921 classical dimensions survive under the relative hypotheses. BBBBBB at length nine and EBBBB at length ten contribute 1 and 10 new components. The marked Laurent quotient has cumulative dimension 161.",
+    "review": "Two explicit cycles pair to one with functionals killing every boundary and product at 251 and 239. The residual relations at DDDB and GDD have dimensions 120-103-17 and 362-310-52. The physical partner check uses the separate current and insertion hypotheses."
+  },
+  "four_colour_level_thirty_checks": {
+    "title": "Signed tables, finite cohomology images and both SU(4) relations",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/f1726056ff3dcfc3e52530e7c505521689f760e5/algorithms/su4_window_20261221/level30/receipt.txt",
+    "commit": "f1726056ff3dcfc3e52530e7c505521689f760e5",
+    "path": "algorithms/su4_window_20261221/level30/receipt.txt",
+    "finding": "The 10324 signed multiplicity positions give 42001 nonzero native blocks. At GDD the last two finite ranks are 75 and 52, each one above the diagonal rank.",
+    "review": "Independent Schur and Weyl counts, independent scalar quotient, column reconstruction at five exceptional positions and a second elimination of the relation columns. The GEC and HDC terminal ranks at 239 use the commuting quotient, also checked against the 251 split."
+  },
+  "adjoint_square_checks": {
+    "title": "Recoupling by the Casimir and independent first-map checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/93b0c994597d1dfc11e06874e2b8f88c3d0d297c/algorithms/adjoint_paths_20261222/receipt.txt",
+    "commit": "93b0c994597d1dfc11e06874e2b8f88c3d0d297c",
+    "path": "algorithms/adjoint_paths_20261222/receipt.txt",
+    "finding": "Projection onto the initial highest line reduces an adjacent exchange and split to two adjoints. The independent D4 and F4 first ranks are zero, one and one.",
+    "review": "Full weight-space recouplings were compared after edge basis changes for G2, A3, D4 and F4. Python Taylor paths and FLINT check the C++ first maps at both primes with the same Chevalley input."
+  },
+  "triality_through_24": {
+    "title": "SO(8) triality and the first lifted singlets",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/93b0c994597d1dfc11e06874e2b8f88c3d0d297c/algorithms/so8_window_20261222/README.md",
+    "commit": "93b0c994597d1dfc11e06874e2b8f88c3d0d297c",
+    "path": "algorithms/so8_window_20261222/README.md",
+    "finding": "There are 1753749 classical components. The marked Pfaffian algebra has dimension 1699502, distinct from the stable trace span of 1017620. The quartic quadratic product survives and the fifth power is hit at level 24.",
+    "review": "Both fields check all signed and trace-only rows and the finite product routes. The triality character excludes the preceding arrow over the rationals."
+  },
+  "triality_receipt_24": {
+    "title": "Two orthogonal product presentations through 24",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/93b0c994597d1dfc11e06874e2b8f88c3d0d297c/algorithms/so8_window_20261222/receipt.txt",
+    "commit": "93b0c994597d1dfc11e06874e2b8f88c3d0d297c",
+    "path": "algorithms/so8_window_20261222/receipt.txt",
+    "finding": "The proper-product span has dimension 1740397. The additional marked bounds include eight length-ten positions.",
+    "review": "Reconstructed tables at 251 and 239, signed Weyl counts, marked relations and incoming-column checks."
+  },
+  "exceptional_through_27": {
+    "title": "First F4 differential and six additional lowest copies",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/93b0c994597d1dfc11e06874e2b8f88c3d0d297c/algorithms/f4_window_20261222/README.md",
+    "commit": "93b0c994597d1dfc11e06874e2b8f88c3d0d297c",
+    "path": "algorithms/f4_window_20261222/README.md",
+    "finding": "The GCC to FBBB first map pairs 105 components, leaving 2140743 formal survivors. The CCC length-nine scalar is nonzero and nilpotent in the classical commuting-triple ring.",
+    "review": "Both field computations check the incident ranks, product columns and first map. The scalar has 11 cochains and ten independent boundaries. Vanishing on all complex points uses the longest Weyl element and contraction in a common Borel."
+  },
+  "exceptional_receipt_27": {
+    "title": "Complete F4 multiplicities and local checks through 27",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/93b0c994597d1dfc11e06874e2b8f88c3d0d297c/algorithms/f4_window_20261222/receipt.txt",
+    "commit": "93b0c994597d1dfc11e06874e2b8f88c3d0d297c",
+    "path": "algorithms/f4_window_20261222/receipt.txt",
+    "finding": "All 2994 multiplicity positions give 13358 nonempty native blocks and 2118255 proper-product components.",
+    "review": "Fresh reconstruction in both primes and independent Euclidean character and diagonal evaluations. The augmented target rank increases from 149 to 150."
+  },
+  "five_through_27": {
+    "title": "No five-colour fortuity through 27",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/93b0c994597d1dfc11e06874e2b8f88c3d0d297c/algorithms/su5_window_20261222/README.md",
+    "commit": "93b0c994597d1dfc11e06874e2b8f88c3d0d297c",
+    "path": "algorithms/su5_window_20261222/README.md",
+    "finding": "All 16613879 dimensions are generated by the protected rows and their translated products. The proper-product dimension is 16604441.",
+    "review": "All 5988 signed multiplicity positions checked using both signed split tables and the terminal scalar identity. Upper bounds vanish in the opposite parity. Independent pinned-transpose and permutation characters agree."
+  },
+  "five_receipt_27": {
+    "title": "Five-colour scalar and signed checks",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/93b0c994597d1dfc11e06874e2b8f88c3d0d297c/algorithms/su5_window_20261222/receipt.txt",
+    "commit": "93b0c994597d1dfc11e06874e2b8f88c3d0d297c",
+    "path": "algorithms/su5_window_20261222/receipt.txt",
+    "finding": "Both S5 multiplicity frames attain the complete rational upper bounds at every position.",
+    "review": "The two diagonal reconstructions reverse the order of the operations and vary the top seeds. Direct and analytic signed replays on the same seven diagrams agree."
+  },
+  "sp3_30_generator": {
+    "title": "Symplectic full jets through 30 and one new classical generator",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/147e22b817a0c517807892dce9b6c945e46daf02/algorithms/sp3_window_20261221/level30/RANKS.md",
+    "commit": "147e22b817a0c517807892dce9b6c945e46daf02",
+    "path": "algorithms/sp3_window_20261221/level30/RANKS.md",
+    "finding": "22480 nonzero native blocks have 20623082 dimensions. The stable and proper-product ranks are 20616249 and 20607057. EEBB has one lowest copy at length eleven, with ten components.",
+    "review": "Two independent endpoint sections, adjacent finite minors, commuting restriction and a rational horizontal-strip calculation of the product upper bound. The previous 72265 rows agree."
+  },
+  "sp3_30_division": {
+    "title": "A simple product zero reaches the new length-eleven generator",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/147e22b817a0c517807892dce9b6c945e46daf02/algorithms/sp3_window_20261221/level30/RING.md",
+    "commit": "147e22b817a0c517807892dce9b6c945e46daf02",
+    "path": "algorithms/sp3_window_20261221/level30/RING.md",
+    "finding": "The 6833 classical directions outside the stable image through 30 reduce to 870 after 5963 simple product zeros. There is no state lift in this range.",
+    "review": "Full source pivots lift the restricted three-pair minor. Full tests at EDCB and FCCB and constant kernel bounds at every relevant Taylor input. The dual comparison at 30 is a separate question."
+  },
+  "sp3_30_replay": {
+    "title": "Sp(3) through 30 in two fields",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/147e22b817a0c517807892dce9b6c945e46daf02/algorithms/sp3_window_20261221/level30/receipt.txt",
+    "commit": "147e22b817a0c517807892dce9b6c945e46daf02",
+    "path": "algorithms/sp3_window_20261221/level30/receipt.txt",
+    "finding": "Every length rank, full quotient and 41 positive coefficient tests on 36 inputs are included.",
+    "review": "Complete endpoint, charge, product and independent signed colour replays at 251 and 239. All earlier marked charges are checked."
+  },
+  "su4_31_last": {
+    "title": "Fourth SU(4) generator and finite second-division test",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/147e22b817a0c517807892dce9b6c945e46daf02/algorithms/su4_window_20261221/level31/RANKS.md",
+    "commit": "147e22b817a0c517807892dce9b6c945e46daf02",
+    "path": "algorithms/su4_window_20261221/level31/RANKS.md",
+    "finding": "49453 nonzero signed native blocks have 87038125 dimensions through 31. The new positive length-ten DBBBBA copy contributes twelve. The 99 finite directions at FDDA and 761 relations exhaust all 860 columns.",
+    "review": "Two signed rank tables, exact multiplication identities and an explicit cycle and annihilator. Physical partner exclusions assume the specified current and weak-cusp statements."
+  },
+  "su4_31_checks": {
+    "title": "Signed SU(4) certificates and partner tests through 31",
+    "url": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/147e22b817a0c517807892dce9b6c945e46daf02/algorithms/su4_window_20261221/level31/receipt.txt",
+    "commit": "147e22b817a0c517807892dce9b6c945e46daf02",
+    "path": "algorithms/su4_window_20261221/level31/receipt.txt",
+    "finding": "All 87038125 dimensions survive formally. The marked quotient has 479 dimensions.",
+    "review": "Independent field reductions select the same 99 parent columns. Generator pairing one, 1999 maps and a physical charge check with both directions of shift."
   }
 }

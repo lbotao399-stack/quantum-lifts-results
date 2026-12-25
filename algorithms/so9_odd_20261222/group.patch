@@ -1,0 +1,49 @@
+--- core.hpp
++++ core.hpp
+@@ -149,7 +149,13 @@
+   Mat E, D;
+ };
+ using Pull = map<State, Lift>;
++int nextkey(int key, const Part&s) {
++ static map<pair<int,Part>,int> table;
++ return table.try_emplace({key,s},int(table.size())+1).first->second;
++}
+ struct Basis {
++  vector<int> group;
++
+   int n = 0;
+   Mat E, D;
+   map<State, Pos> ranges;
+@@ -171,6 +177,9 @@
+   assert(!mod(t - n));
+   if (!n || n == m)
+     return;
++  Vec part;
++  for(auto j:f.cols)part.push_back(b.group[j]);
++  b.group=std::move(part);
+   b.E = select_cols(q, f.cols);
+   f.A.clear();
+   f.rows.resize(n);
+@@ -194,6 +203,7 @@
+     return b;
+   if (w.empty()) {
+     b.n = t.s.empty() && !t.j;
++    if(b.n)b.group.push_back(0);
+     return b;
+   }
+   if (w.back() == 7 && len(t.s) > 3)
+@@ -204,6 +214,14 @@
+   for (auto &u : parents(t, i)) {
+     int n = basis(q, u).n;
+     if (n) {
++      auto &f=basis(q,u);
++      assert(int(f.group.size())==n);
++      bool tail=q.size()&&widthw(i)!=0&&(widthw(i)!=widthw(q.back())||
++        (G[i].name=='L')!=(G[int(q.back())].name=='L'));
++      if(tail){
++        int last=-1,z=0;
++        for(auto a:f.group){if(last!=a){last=a;z=nextkey(a,u.s);}b.group.push_back(z);}
++      }else b.group.insert(b.group.end(),f.group.begin(),f.group.end());
+       b.ranges[u] = {off, n};
+       off += n;
+     }

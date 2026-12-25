@@ -1,0 +1,14 @@
+--- cart.cpp
++++ cart.cpp
+@@ -1 +1 @@
+-// Expand translations and even multipliers on the three independent planes.
++// Expand translations and multipliers of degrees two, three and four.
+@@ -12 +12 @@
+-    for (int y = 2; y <= d; y += 2) {
++    for (int y = 2; y <= d; y++) {
+@@ -18 +18 @@
+-      if (y == d && (P == 239 || (len(t) == 1 && d <= 6)))
++      if (y == d && (P == 239 || (len(t) == 1 && d <= 4)))
+@@ -25 +25 @@
+-          if (n < 1 || n > 6 || (n != 1 && n % 2) ||
++          if (n < 1 || n > 4 ||

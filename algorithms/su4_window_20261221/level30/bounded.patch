@@ -1,0 +1,155 @@
+--- bounded.cpp
++++ bounded.cpp
+@@ -53,0 +54 @@
++static long long stamp=0;
+@@ -54,0 +56 @@
++  long long seq; size_t cost;
+@@ -79 +81 @@
+-  frames[z] = {f, pending.begin()};
++  frames[z] = {++stamp,n,f, pending.begin()};
+@@ -83,0 +86,19 @@
++  static size_t used=0;
++  size_t need=f->E.size()+f->D.size();
++  const size_t budget = size_t(getenv("CACHE_MIB") ? atoi(getenv("CACHE_MIB")) : 13312)<<20;
++  if(used+need>budget) {
++    vector<pair<long long,Label>> by_age;
++    for(const auto& [label,entry] : frames) {
++      if(!entry.item) by_age.emplace_back(entry.seq,label);
++    }
++    sort(by_age.begin(),by_age.end());
++    for(const auto& [seq,key]:by_age) {
++      if(used+need<budget-budget/16)break;
++      assert(used>=frames.at(key).cost);
++      assert(remove(filename(key).c_str())==0);
++      used-=frames.at(key).cost;
++      frames.erase(key);
++    }
++    printf("LRU %zu MiB, incoming %zu MiB\n",used>>20,need>>20);
++  }
++  used+=need;
+@@ -91 +112 @@
+-static void prepare(const Shape &t, int b) {
++static pair<int,int> choose_first(const Shape &t, int b) {
+@@ -104,15 +125,4 @@
+-  // Construct all parents before the large local exchanges.
+-  for (int j : choices) {
+-    auto s = drop(t, j);
+-    if (s.empty())
+-      continue;
+-    for (auto row : index1(s, b).choices)
+-      if (!frames.count({s, row.a, corners(s).front()}))
+-        prepare(s, row.a);
+-  }
+-  Shape s = drop(t, i);
+-  auto f = make_shared<Frames>();
+-  if (d == n) {
+-    f->E = eye(n);
+-    f->D = eye(n);
+-  } else {
++
++  return {i,n};
++}
++static int second(const Shape &s,int b) {
+@@ -130,0 +141,26 @@
++
++  return j;
++}
++static void prepare(const Shape &t,int b,int wanted){
++  int d=dim(t,b);
++  auto [i,n]=choose_first(t,b);
++  Shape s=drop(t,i);
++  if(i!=wanted){
++    auto f=one(t,b,i);
++    int j=wanted;
++      int x = inv(content(t, i) - content(t, j));
++      Shape u = drop(t, j), p = drop(s, j);
++      assert(p == drop(u, i));
++      auto g = make_shared<Frames>();
++      g->E = scale(mm(pair_matrix(s, u, p, b, i, j), f->E), inv(1 + x));
++      g->D = scale(mm(f->D, pair_matrix(u, s, p, b, j, i)), inv(1 - x));
++      assert(mm(g->D, g->E).view().isId());
++      save_frame(t, b, j, g);
++
++    return;
++  }
++  auto f=make_shared<Frames>();
++  if(d==n){
++    f->E=eye(n);f->D=eye(n);
++  }else{
++    int j=second(s,b);
+@@ -144,11 +180 @@
+-  for (int j : choices)
+-    if (i != j) {
+-      int x = inv(content(t, i) - content(t, j));
+-      Shape u = drop(t, j), p = drop(s, j);
+-      assert(p == drop(u, i));
+-      auto g = make_shared<Frames>();
+-      g->E = scale(mm(pair_matrix(s, u, p, b, i, j), f->E), inv(1 + x));
+-      g->D = scale(mm(f->D, pair_matrix(u, s, p, b, j, i)), inv(1 - x));
+-      assert(mm(g->D, g->E).view().isId());
+-      save_frame(t, b, j, g);
+-    }
++
+@@ -159 +185 @@
+-    prepare(t, b);
++    prepare(t, b, i);
+@@ -160,0 +187 @@
++  e.seq=++stamp;
+@@ -193,0 +221,57 @@
++
++#ifdef BUDGET
++set<Label> wanted;
++long long total=0,direct=0;
++map<int,long long> sizes;
++void request(Shape t,int b,int j){
++  if(!wanted.emplace(t,b,j).second)return;
++  int d=dim(t,b);
++  assert(d);
++  long long cost=2LL*d*index1(drop(t,j),b).size;
++  total+=cost;sizes[degree(t)]+=cost;
++  auto [i,n]=choose_first(t,b);
++  Shape s=drop(t,i);
++  if(i==j){
++    if(d==n)return;
++    int q=second(s,b);
++    for(auto x:index1(s,b).choices)request(s,x.a,q);
++  }else{
++    request(t,b,i);
++    for(auto x:index1(s,b).choices)request(s,x.a,j);
++    Shape u=drop(t,j);
++    for(auto x:index1(u,b).choices)request(u,x.a,i);
++  }
++}
++int main(int argc,char**argv){
++ read_tables(argv[1]);
++ for(int i=2;i<argc;i++){
++  Shape t=argv[i];for(auto &c:t)c-=64;
++  total=direct=0;sizes.clear();wanted.clear();
++  for(auto &[s,z]:info)if(inside(s,t)&&s.size())for(int b=0;b<nodes.size();++b){
++    if(!dim(s,b)||degree(s)+2*nodes[b].dist>degree(t)+1||degree(s)+nodes[b].dist>degree(t))continue;
++    for(int j:corners(s)){
++      direct+=2LL*dim(s,b)*index1(drop(s,j),b).size;
++      request(s,b,j);
++    }
++  }
++  printf("%s %lld %lld",argv[i],total>>20,direct>>20);
++  for(auto [s,v]:sizes)if(v>>20)printf(" %d:%lld",s,v>>20);
++  puts("");
++ }
++}
++#endif
++
++
++// Across one sign boundary retain up to 4 GiB of recently used frames.
++void release_large_frames(){
++ trim_frames(0);
++ vector<pair<long long,Label>> v;
++ for(auto &[k,q]:frames)v.emplace_back(q.seq,k);
++ sort(v.rbegin(),v.rend());
++ size_t used=0;
++ for(auto &[_,k]:v){
++   if(used+frames[k].cost<=(4ull<<30)){used+=frames[k].cost;continue;}
++   assert(remove(filename(k).c_str())==0);
++   frames.erase(k);
++ }
++}

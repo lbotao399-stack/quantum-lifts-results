@@ -1,0 +1,199 @@
+--- pages.py
++++ pages.py
+@@ -1 +1 @@
+-"""Length induction, the unique first pair, and marked product ranks at rank two."""
++"""Length induction, the first pairs, and marked product ranks at rank two."""
+@@ -10,2 +10,4 @@
+-HERE = Path(__file__).resolve().parent
+-DATA = HERE / "data"
++import os
++
++HERE = Path(os.environ["PARENT"])
++DATA = Path(os.environ["DATA32"])
+@@ -30 +32 @@
+-    return {tuple(v["t"]): v for v in json.load(gzip.open(DATA / "sp2-31.json.gz"))}
++    return {tuple(v["t"]): v for v in json.load(gzip.open(DATA / "sp2-32.json.gz"))}
+@@ -38 +40 @@
+-        if 2 * sum(t) + sum(q[3:]) <= 31
++        if 2 * sum(t) + sum(q[3:]) <= 32
+@@ -47 +49 @@
+-    assert len(d) == 466
++    assert len(d) == 542
+@@ -61 +63 @@
+-            elif y == 9:
++            elif y in (9, 11):
+@@ -62,0 +65,12 @@
++            elif y == 10 and code(t) in ("FEE", "DCCBAA", "DCCBB", "EDDAA", "ECBBB"):
++                assert (n, b, p) == {
++                    "FEE": (7, 6, 6),
++                    "DCCBAA": (17, 16, 17),
++                    "DCCBB": (10, 9, 10),
++                    "EDDAA": (68, 67, 68),
++                    "ECBBB": (38, 36, 37),
++                }[code(t)]
++                if code(t) in ("FEE", "ECBBB"):
++                    assert not v["H"][11]
++                if code(t) == "FEE":
++                    assert not v["H"][9]
+@@ -80 +94 @@
+-            if y != 9 and (code(t), y) != ("ECCBA", 10):
++            if y not in (9, 10, 11):
+@@ -83,0 +98,2 @@
++            if y == 10:
++                assert p == n - int(code(t) in ("EEE", "FEE", "ECBBB"))
+@@ -103,2 +119,2 @@
+-                        assert y in (9, 10)
+-                        assert (g, m) in ((2, 7), (1, 9), (2, 8))
++                        assert y in (9, 10, 11)
++                        assert (g, m) in ((2, 7), (1, 9), (2, 8), (2, 9), (4, 7))
+@@ -108 +124 @@
+-            assert count == (p if y == 9 or (code(t), y) == ("ECCBA", 10) else b)
++            assert count == (p if y in (9, 10, 11) else b)
+@@ -110 +126,8 @@
+-    for s, y in (("CBBB", 7), ("CBBBB", 8), ("CCCAA", 8), ("EEE", 10)):
++    for s, y in (
++        ("CBBB", 7),
++        ("CBBBB", 8),
++        ("CCCAA", 8),
++        ("EEE", 10),
++        ("FEE", 10),
++        ("ECBBB", 10),
++    ):
+@@ -120 +143 @@
+-            if s != "EEE"
++            if s not in ("EEE", "FEE")
+@@ -121,0 +145,2 @@
++            if s == "EEE"
++            else [(1, "EDDB", 10, 43), (2, "DCCBB", 9, 7), (3, "CBBBBB", 8, 6)]
+@@ -123,0 +149,13 @@
++    t = shape("ECBBB")
++    for k in (1, 2):
++        parents = [
++            code(a)
++            for a in d
++            if len(a) <= len(t)
++            and sum(t) - sum(a) == k
++            and all(x >= z >= w for x, z, w in zip(t, a + (0,) * len(t), t[1:] + (0,)))
++        ]
++        y = 10 if k == 1 else 8
++        outside = {s for s in parents if h[shape(s), y] != d[shape(s)]["stable"][y]}
++        assert outside == (set() if k == 1 else {"CCBBB", "DBBBB"})
++        print("ECBBB incoming strip", k, sorted(parents), "extra", sorted(outside))
+@@ -137,2 +175,2 @@
+-            src = int((code(t), i) == ("EEE", 10))
+-            dst = int((code(t), i) == ("DDDB", 10))
++            src = int(i == 10 and code(t) in ("EEE", "FEE"))
++            dst = int(i == 10 and code(t) in ("DDDB", "EDDB"))
+@@ -159 +197 @@
+-                assert (y, y - r) in ((8, 7), (10, 9))
++                assert (y, y - r) in ((8, 7), (10, 9), (12, 11))
+@@ -170 +208,4 @@
+-    assert all(y == 8 or (code(t), y) == ("ECCBA", 10) for t, y in outside)
++    assert all(
++        y == 8 or y == 10 and code(t) in ("ECCBA", "ECBBB", "EDDAA", "DCCBB", "DCCBAA")
++        for t, y in outside
++    )
+@@ -212,3 +253,4 @@
+-    take = expand({(shape("EEE"), 10): 1})
+-    give = expand({(shape("DDDB"), 10): 1})
+-    assert take.total() == give.total() == 7
++    take = expand({(shape(s), 10): 1 for s in ("EEE", "FEE")})
++    give = expand({(shape(s), 10): 1 for s in ("DDDB", "EDDB")})
++    assert take.total() == give.total()
++    print("pairs", take.total())
+@@ -248 +290 @@
+-    for j in (26, 29, 30, 31):
++    for j in (26, 29, 30, 31, 32):
+@@ -251,3 +293,8 @@
+-    assert v["survivors"] == 16103626 and v["outside"] == 2769
+-    assert v["simple"] == 20139 and v["Laurent_image"] == 16100857
+-    assert v["inputs"] == 44566382
++    assert take.total() == 25 and len(steps) == 99 and len({a[:2] for a in steps}) == 75
++    assert v["survivors"] == 25476343 and v["outside"] == 4260
++    assert (
++        v["simple"] == 35673
++        and v["Laurent_image"] == 25472083
++        and v["Laurent_kernel"] == 49962625
++    )
++    assert v["inputs"] == 75434708
+--- physical.py
++++ physical.py
+@@ -41 +41,7 @@
+-        if tag in bottom or tag == ("EEE", 10):
++        if tag == ("ECBBB", 10):
++            assert [(code(a), k, H[a, k], R[a, k]) for a, k in sorted(candidates)] == [
++                ("ECBBB", 11, 0, 0),
++                ("FDCB", 12, 3, 3),
++                ("GED", 13, 0, 0),
++            ]
++        if tag in bottom or tag in (("EEE", 10), ("FEE", 10), ("ECBBB", 10)):
+@@ -62 +68 @@
+-    for f in (Path(__file__), path, HERE / "pages.py", DATA / "physical.csv.gz"):
++    for f in (path,):
+@@ -113,0 +120,11 @@
++        print(
++            tag,
++            "spaces",
++            len(a),
++            "adjacent",
++            sum(bool(row[8]) for row in rows),
++            "survivor spaces",
++            len(z),
++            "residual adjacent",
++            sum(bool(row[13] and row[15]) for row in rows),
++        )
+--- plane_check.py
++++ plane_check.py
+@@ -8 +8,2 @@
+-HERE = Path(__file__).resolve().parent
++HERE = Path(os.environ["PARENT"])
++DATA = Path(os.environ["DATA32"])
+@@ -27 +28 @@
+-        HERE / "data/sp2-31.json.gz",
++        HERE / "level32/data/sp2-32.json.gz",
+@@ -72 +73 @@
+-        + """    c.LIMIT["C2"]=31
++        + """    c.LIMIT["C2"]=32
+@@ -95 +96 @@
+-        assert v == (HERE / "data/cartan.txt").read_bytes()
++        assert v == (DATA / "cartan.txt").read_bytes()
+@@ -101 +102,5 @@
+-            | ({"CBBBB", "CCCAA", "ECCBA", "DDAA"} if W == 5 else set())
++            | (
++                {"CBBBB", "CCCAA", "ECCBA", "DDAA", "ECBBB", "DCCBB"}
++                if W == 5
++                else set()
++            )
+@@ -128 +133 @@
+-            .replace("n - y <= 2", "n - y <= " + ("6" if W == 5 else "3"))
++            .replace("n - y <= 2", "n - y <= " + ("7" if W == 5 else "4"))
+@@ -172 +177,7 @@
+-            call(sys.executable, "-Bu", HERE / "relations.py", p, str(W))
++            call(
++                sys.executable,
++                "-Bu",
++                Path(__file__).with_name("relations.py"),
++                p,
++                str(W),
++            )
+--- relations.py
++++ relations.py
+@@ -1 +1 @@
+-"""Common marked columns and all positive-order gains through level 31."""
++"""Common marked columns and all positive-order gains through level 32."""
+@@ -67 +67,3 @@
+-        need.update({("CCCAA", 8), ("CBBBB", 8), ("ECCBA", 10)})
++        need.update(
++            {("CCCAA", 8), ("CBBBB", 8), ("ECCBA", 10), ("ECBBB", 10), ("DCCBB", 10)}
++        )
+@@ -102,0 +105,3 @@
++            if name == "EDDB-10" and a == "DDDB":
++                assert c == "10" and op == "1" and Z.nrows() == 42
++                extra = cols(A, indices)
+@@ -133 +138,5 @@
+-        assert excess == (2 if name == "DDDB-10" else 0)
++        if name == "EDDB-10":
++            full = concatenate(k, parts + [extra]).rank()
++            assert r == 103 and full == 111 and full - 6 == k - b - G[t, i]
++            print("with full DDDB", full, "relations at least", full - 6)
++        assert excess == (2 if name in ("DDDB-10", "EDDB-10") else 0)

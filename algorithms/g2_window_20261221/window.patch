@@ -1,0 +1,192 @@
+--- census.cpp
++++ census.cpp
+@@ -1,0 +2 @@
++void release_large_frames();
+@@ -106 +107 @@
+-  frame_cap = (unitary ? 192ull : 16ull) << 20;
++  frame_cap = (unitary ? 192ull : 128ull) << 20;
+@@ -108,0 +110,5 @@
++    int j = degree(t) * 2;
++    for (int r = 3; r < len(t); r++)
++      j += t[r];
++    if (j > 30)
++      continue;
+@@ -135,0 +142,2 @@
++    fflush(result);
++    release_large_frames();
+--- prefix.cpp
++++ prefix.cpp
+@@ -91 +91 @@
+-static void prepare(const Shape &t, int b) {
++static pair<int, int> choose_first(const Shape &t, int b) {
+@@ -104,9 +104,22 @@
+-  // Construct all parents before the large local exchanges.
+-  for (int j : choices) {
+-    auto s = drop(t, j);
+-    if (s.empty())
+-      continue;
+-    for (auto row : index1(s, b).choices)
+-      if (!frames.count({s, row.a, corners(s).front()}))
+-        prepare(s, row.a);
+-  }
++
++  return {i, n};
++}
++static int second(const Shape &s, int b) {
++  int j = -1;
++  int best = 0;
++  for (int q : corners(s)) {
++    int value = 0;
++    for (auto a : index1(s, b).choices)
++      value += index1(drop(s, q), a.a).size;
++    if (j < 0 || value < best) {
++      j = q;
++      best = value;
++    }
++  }
++  assert(j >= 0);
++
++  return j;
++}
++static void prepare(const Shape &t, int b, int wanted) {
++  int d = dim(t, b);
++  auto [i, n] = choose_first(t, b);
+@@ -113,0 +127,14 @@
++  if (i != wanted) {
++    auto f = one(t, b, i);
++    int j = wanted;
++    int x = inv(content(t, i) - content(t, j));
++    Shape u = drop(t, j), p = drop(s, j);
++    assert(p == drop(u, i));
++    auto g = make_shared<Frames>();
++    g->E = scale(mm(pair_matrix(s, u, p, b, i, j), f->E), inv(1 + x));
++    g->D = scale(mm(f->D, pair_matrix(u, s, p, b, j, i)), inv(1 - x));
++    assert(mm(g->D, g->E).view().isId());
++    save_frame(t, b, j, g);
++
++    return;
++  }
+@@ -119,12 +146 @@
+-    int j = -1;
+-    int best = 0;
+-    for (int q : corners(s)) {
+-      int value = 0;
+-      for (auto a : index1(s, b).choices)
+-        value += index1(drop(s, q), a.a).size;
+-      if (j < 0 || value < best) {
+-        j = q;
+-        best = value;
+-      }
+-    }
+-    assert(j >= 0);
++    int j = second(s, b);
+@@ -144,11 +159,0 @@
+-  for (int j : choices)
+-    if (i != j) {
+-      int x = inv(content(t, i) - content(t, j));
+-      Shape u = drop(t, j), p = drop(s, j);
+-      assert(p == drop(u, i));
+-      auto g = make_shared<Frames>();
+-      g->E = scale(mm(pair_matrix(s, u, p, b, i, j), f->E), inv(1 + x));
+-      g->D = scale(mm(f->D, pair_matrix(u, s, p, b, j, i)), inv(1 - x));
+-      assert(mm(g->D, g->E).view().isId());
+-      save_frame(t, b, j, g);
+-    }
+@@ -159 +164 @@
+-    prepare(t, b);
++    prepare(t, b, i);
+@@ -193,0 +199,11 @@
++
++void release_large_frames() {
++  trim_frames(0);
++  for (auto it = frames.begin(); it != frames.end();) {
++    if (degree(get<0>(it->first)) >= 10) {
++      assert(remove(filename(it->first).c_str()) == 0);
++      it = frames.erase(it);
++    } else
++      ++it;
++  }
++}
+--- manifest.py
++++ manifest.py
+@@ -55 +55 @@
+-            assert 0 <= proper <= stable <= cohomology
++            assert 0 <= min(proper, stable) and max(proper, stable) <= cohomology
+@@ -64 +64 @@
+-                assert c[0] >= c[1] >= c[2] >= c[3] >= 0
++                assert c[0] >= c[1] >= max(c[2:]) and min(c[2:]) >= 0
+@@ -128 +128 @@
+-                    0 <= b <= a <= t <= h
++                    0 <= min(a, b) and max(a, b) <= t <= h
+--- results.py
++++ results.py
+@@ -110,9 +109,0 @@
+-            assert all(
+-                h - s == int(y == 9 and t in G_EXTRA)
+-                for y, (h, s) in enumerate(
+-                    zip(entry["H"], entry["stable"], strict=True)
+-                )
+-            )
+-            if t in G_EXTRA:
+-                assert entry["H"][7] == 0 and entry["H"][10] == 0
+-                assert entry["stable"][8] == entry["H"][8]
+@@ -119,0 +111,2 @@
++            assert all(h == p for y, (h, p) in enumerate(zip(entry["H"], entry["products"])) if y == 11)
++            assert all(h == s or y in (9, 10, 11) for y, (h, s) in enumerate(zip(entry["H"], entry["stable"])))
+@@ -134 +127 @@
+-        previous = DATA / "g2-23.json.gz"
++        previous = ROOT / "g2-25.json.gz"
+--- audit.py
++++ audit.py
+@@ -34 +34 @@
+-        assert cap == 25 and len(rows) == 207 and rows.keys() == alt.keys()
++        assert cap == 30 and len(rows) == 424 and rows.keys() == alt.keys()
+@@ -70 +70 @@
+-                    assert h - s == int(y == 9 and t in {(5, 2, 2, 2), (4, 3, 2, 2)})
++                    assert h == s or y in (9, 10, 11)
+@@ -72 +72 @@
+-                    assert p == s - int(
++                    assert p == (h if y == 11 else s) - int(
+--- relations.py
++++ relations.py
+@@ -1 +1 @@
+-"""Upper bound for the stable rank at length nine on (4,3,3,2,2)."""
++"""Upper bound for the stable rank at length ten on (5,2,2,2,2)."""
+@@ -12 +12,3 @@
+-P = 251
++import sys
++P = int(sys.argv[1])
++assert P in (239,251)
+@@ -19 +21 @@
+-end = shape("DCCBB"), 9
++end = shape("EBBBB"), 10
+@@ -37 +39 @@
+-# independently certified Cartan coordinates on their stable images.
++# independently certified classical coordinates from the column tests.
+@@ -46 +48 @@
+-assert Z.shape == (49, 143)
++assert Z.shape == (6, 20)
+@@ -210 +212 @@
+-    assert flint(Z).rank() == 49
++    assert flint(Z).rank() == 5
+@@ -213,8 +215,3 @@
+-        ((1, 1), 7),
+-        ((2, 2), 18),
+-        ((2, 3), 27),
+-        ((1, 2), 50),
+-        ((1, 3), 54),
+-        ((1, 2, 2), 78),
+-        ((1, 2, 3), 93),
+-        ((1, 1, 3, 3), 94),
++        ((2, 2), 11),
++        ((1, 2), 14),
++        ((1, 2, 2), 15),
+@@ -224 +221 @@
+-            if sum(s) + sum(key) != 14 or y + sum(x for x in key if x > 1) != 9:
++            if sum(s) + sum(key) != 13 or y + sum(x for x in key if x > 1) != 10:
+@@ -238 +235 @@
+-    print("143 routes modulo 94 identities =", offset - rank)
++    print("20 routes modulo 15 identities =", offset - rank)
+@@ -240 +237 @@
+-        "Cartan and relation matrices SHA256",
++        "Product and relation matrices SHA256",

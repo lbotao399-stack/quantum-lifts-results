@@ -2,7 +2,7 @@
   "schema_version": 1,
   "benchmark": "lbt-unified-research",
   "rubric_version": "1.0",
-  "assessment_date": "2026-12-13",
+  "assessment_date": "2026-12-22",
   "timezone": "Asia/Shanghai",
   "owner": "lbt",
   "purpose": "lbt 试图测试利用 GPT 的刷题能力进行一些探索。 One active score for the combined research programme.",
@@ -936,12 +936,17 @@
     {
       "title": "The improved framework moves the completed frontier",
       "scope": "SU3 and one of G2 or Sp3, relative to a frozen completed baseline.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "optimization",
-        "conventions"
+        "conventions",
+        "matched_scope_20261220",
+        "matched_baseline_20261220",
+        "matched_su3_20261220",
+        "matched_g2_20261220",
+        "matched_receipt_20261220"
       ],
-      "next_action": "Freeze the baseline frontier and resource receipt, then run the next two whole levels.",
+      "next_action": "The full increase to a fixed F-C05 endpoint remains separate.",
       "id": "L-C10",
       "track": "B",
       "points": 1,
@@ -954,8 +959,64 @@
         "L-C08",
         "L-C09"
       ],
-      "receipts": [],
-      "assessment": "No matched-resource complete-frontier advance has been established by the new optimizations."
+      "receipts": [
+        {
+          "command": "cd algorithms/frontier_20261220 && python3 -B -S -u run.py SU3",
+          "commit": "ad9e2238152d6a9d0782c2e9962403b3685d42ee",
+          "path": "algorithms/frontier_20261220/replay.txt",
+          "sha256": "8ed869bb2f49f0fd6ee3c5bb138190ac6ea3899e5ed80c8eda4995eb8d87ca8b",
+          "exit_code": 0,
+          "independent_review": "The signed rational bounds use Euler, the Cartan restrictions and the Taylor lowering identity. Full maps at 239 include all 144 columns of the exceptional product calculation. The four positive obstruction targets have Cartan ranks 18, 28, 58 and 96 and the other eight vanish.",
+          "other_sha256": {
+            "run.py": "415a12d6a0b40e162f5bff71a566e181573241d5c004ffca1580c8493e9d7e08",
+            "audit.py": "6247fe1c89d1753910dce0c1657f2a21aa7b94c51390e3f94c5b1f6103f45883",
+            "verify_su.py": "cdd9bb64140826da10aa460782cdd5a470ce11f46976f6c517e5dfdd9897acef",
+            "SU3.md": "21abd7c0f86c35d22e4a74dbd29f9568ac877444baef8048d99d0ba67ca1ae07",
+            "data/su3-32.csv.gz": "baaed159234ee70460755361c89f3e24e02b32a951df79e5d6b8dadc8a2119e9",
+            "data/su3-32.json.gz": "9bc3dabd5a308324d0a49aa8e24798bc787f0ab70d2f35d76daebe428b505aaa",
+            "data/su3-32-cartan.jsonl.gz": "e125ed872eaa513e5a854224269056b80d023b914f4d1c1225cba92aa95925c7",
+            "data/su3-32-239.json": "ceec8c491985973bd1478226158a99ae8a6077d6c331eb9e36b2fda93ca2b655",
+            "data/su3-32-summary.json": "cba50e24a3bc7bec57eb625e047fe6cb33d83a24efc906ad9db36a9c7bf6e0b9",
+            "relations.py": "3712e8a8a3d71a13eec7e1777e44ff12b634182d4ca39714b89a31db04949584",
+            "verify_product.cpp": "220cd9ed306c587ab9a8dc0798eba571b47c76f95439d6ecdf29b47721cbbcda",
+            "baseline.txt": "ac767904d96a32a8fc84c97dbf9ba3d10b2f7f0cc0482bd306734cd4ffb5ecb7"
+          }
+        },
+        {
+          "command": "cd algorithms/frontier_20261220 && python3 -B -S -u targets.py",
+          "commit": "ad9e2238152d6a9d0782c2e9962403b3685d42ee",
+          "path": "algorithms/frontier_20261220/replay.txt",
+          "sha256": "8ed869bb2f49f0fd6ee3c5bb138190ac6ea3899e5ed80c8eda4995eb8d87ca8b",
+          "exit_code": 0,
+          "independent_review": "The native Weyl denominator, separate power sums, dense prime-239 ranks, Cartan evaluations and product tests provide checks distinct from the filtered elimination at 251. Both calculations share the representation formulas and split conventions. All 424 and 153 control diagrams match. Earlier overruns and failed checks are recorded separately.",
+          "other_sha256": {
+            "targets.py": "bdaac1701b7d0c1b947e6e5fd518c97750de8fa9fa4216b7ee29de41a90ac704",
+            "cartan.py": "7059223b6a5d08b3cbac10833f3c7975a8ab75f42eabf5fd2b8948bf1ce619bb",
+            "cartan.cpp": "5e02211cfb2b2add11f19a21688f4dee273e9b4dca768f80880763cbf7ecf366",
+            "incidence.cpp": "c6791d448ee6b3c8f5b4b395f5b720f668ecb0b9a1d400b4a64e5760ccbc1776"
+          }
+        },
+        {
+          "command": "cd algorithms/frontier_20261220 && python3 -B -S -u run.py G2",
+          "commit": "ad9e2238152d6a9d0782c2e9962403b3685d42ee",
+          "path": "algorithms/frontier_20261220/replay.txt",
+          "sha256": "8ed869bb2f49f0fd6ee3c5bb138190ac6ea3899e5ed80c8eda4995eb8d87ca8b",
+          "exit_code": 0,
+          "independent_review": "Both primes cover all 207 diagrams. Independent Python paths and FLINT give the two exceptional dimensions 472 - 322 - 149 = 1 and 790 - 549 - 240 = 1. Even-length generation on smaller parents excludes proper factors.",
+          "other_sha256": {
+            "run.py": "415a12d6a0b40e162f5bff71a566e181573241d5c004ffca1580c8493e9d7e08",
+            "G2.md": "08e5c86f8023608e038c5b969c9028e9c69865660fa35142c8ebaa7f552c77bc",
+            "g2_control.py": "18dca0d04bc710e27f810cb0c101fa4cefd3bfb2a27b9330157d396527fea3bb",
+            "data/g2-25.csv.gz": "e2b63544d7dbe2e4c966467adfe0566b588dc82f1282a77e78cc8c3c6091fab8",
+            "data/g2-25.json.gz": "2e1705ff848a9e1ee54a8d3815896448a03c959f021adec5130ad0e3d45a1d5b",
+            "data/g2-25-239.json": "ecce0e306b519a2dd3b38bf89ee4bd33a6bb97c696149e2146671221ca81df92",
+            "data/g2-25-summary.json": "81170d3f016898e6fa854483f5a2a05512667a99f461cb38e7cd5046eaa45ff6",
+            "g2-run.txt": "630b863262e8f6b93577d738919c20b285f130aa1bb3436a253bf1756c79713f",
+            "baseline.txt": "ac767904d96a32a8fc84c97dbf9ba3d10b2f7f0cc0482bd306734cd4ffb5ecb7"
+          }
+        }
+      ],
+      "assessment": "The two new complete levels in each group fit within the frozen CPU and resident-memory limits. SU3 levels 31 and 32 cover 30408 and 36540 blocks, with 9508926 and 15005595 classical dimensions. G2 levels 24 and 25 cover 5484 and 6054 blocks, with 148963 and 239184 classical dimensions. The independent checks, complete lower windows, all products and derivatives are included."
     },
     {
       "title": "A complete finite-rank fortuitous quotient",
@@ -1089,11 +1150,87 @@
     {
       "title": "Raise a complete full-jet frontier by fifty percent",
       "scope": "Complete at least one fixed track: SO(11) through j=36; SU(3) through j=45; or SU(4) through j=42.",
-      "status": "open",
-      "evidence": [],
-      "receipts": [],
-      "assessment": "Not yet established under this benchmark. No partial points.",
-      "next_action": "Expand the selected track's full sector manifest and certify every old gap before claiming the new endpoint.",
+      "status": "met",
+      "evidence": [
+        "so11_scope_20261220",
+        "so11_full_window_20261220",
+        "so11_resolution_20261220",
+        "so11_ranks_20261220",
+        "so11_replay_20261220"
+      ],
+      "receipts": [
+        {
+          "command": "cd algorithms/so11_window_20261220 && python3 -B -u run.py",
+          "commit": "b05127c29e966cec72d4ce2ed7450e73eef19850",
+          "path": "algorithms/so11_window_20261220/receipt.txt",
+          "sha256": "219be94f64deb66aab6deef3d276a55d9ed26fb2b9d3aa6b468e177f3b14d567",
+          "exit_code": 0,
+          "independent_review": "At 239 the transposed differential is factored with the trace shift removed. The unreduced rational calculations solve all 29 scalar and 43 one-leg systems. Every lifted solution is checked against the integer rows. The cut rule and Young conventions are shared.",
+          "other_sha256": {
+            "OPERATIONS.md": "4ac4a9998092a6a5c80f24541b83aebfc459191eeacb4daba249d9ff3734cbd1",
+            "RANKS.md": "f41c899a2dbe8d4725bb27c130afb20cd5efa54710fdf16928b84400b934d1b7",
+            "README.md": "04474e2d442fc01be1025b066e122703492146f30bf2bbf3a177f0d98fc56ce3",
+            "REGISTRATION.md": "675dc181db213f797b09ef87489b847661c6016699f3843a6d67fa369e350f8e",
+            "RESOLUTION.md": "d300af504cd9d9e8f8f9ecfba38330c21084212963ae36ec4d9ae4f9b6b61aa9",
+            "alternate.hpp": "4b9dbfead72014a655b381cee7e8b515b7ba7d2c540e4dabeac26c0692be519d",
+            "base.cpp": "8dfb9c02646a7e48fdefd1f97d2399357eb6c158e5ba3b60d97dce039dff924c",
+            "core.hpp": "e6713637e9b506de3f9750608a01021dcc8f04e8aa6689e4a941289671fb9afa",
+            "data/levels.csv": "6cb1b25e1b171018138602dffac9cc15d6eb519b0fb033a63613622529dce04b",
+            "data/so11.csv.gz": "c559cb9dc57e0bb241acb69873b4859a9b8f3cb694763e1d70a73188c7ca3b2e",
+            "data/so11.json.gz": "9f3a0adb937b628ed22104a4fd9558d99309eb6e8d51fbee090a3f607c559b34",
+            "data/summary.json": "2434e6dd12b38c9a1c24413099e6d098c0c5b0ed17b866649a8b005de4638847",
+            "deform.hpp": "cbd2c41679b8e9216b7c15e1cbf53795c092517f7e40eb309efccc26a6b35a3b",
+            "delete.cpp": "78eb03283acbc9b482966decd74138f7156e330ee8873cbb1958ead86c9d7b8f",
+            "delete.hpp": "458898a2ed7f884e556833d3ed2cf58205e62fb767922d59d444f6461e64d6d1",
+            "disk.hpp": "1f92e15a47063f61450410e00edf7f205c9a4b100a45eede977a6460a3a111c6",
+            "edges.py": "507457e913eb26f20afce229b9b48292c034ed2d48b2e40b2b8b02df37c2caae",
+            "endone.py": "ecfa60c9d4da9dfaf4d46ae90ef0f351cbc93827c05a7511b79e78f480227009",
+            "fast.cpp": "7b7cf6cf99df9db0e03ba31070def2539731c3f8f13c2d9cf307eaa776653c54",
+            "frame.hpp": "24e923c219c97e100433d5225f88075313f2a0d0d0fff1e231ebcd7e2c9faa1e",
+            "gauge.py": "351c49a4addc094fa73a5a94776c0cb5388a257a881a8fa663f89455c930aa95",
+            "hook.hpp": "1c05454ab6a8654d445fbb97176f0ba92ab30d9e0f22398729310e3d32ca6c53",
+            "ident.cpp": "05411696bdce60222c983f309814de13e3501088f4f4e83d2debd572120ef383",
+            "insert.hpp": "992337d8ccb3a228249c48ed5d52430c55778f72b90e1d04a4350372a7c581c7",
+            "insert.py": "cc7567b0e972dcb0206bc6236bdc9a5f3e47751c420c32998ebfe382722e4f64",
+            "local.py": "99c5ab5ace61e0ae9e6e405676e3dc0be4364a5005092d2fc84fff019a588bd3",
+            "loop.py": "ea6d03451a15a654bdeba0bdce4ae30ff1b6f2dfc39ebb9840682580d452b491",
+            "manifest.py": "d2bb7a40dc5c21d52392b75c0069045b84b64e0f97edfa29ac31f8e3301e0e01",
+            "pages.py": "18f211b116aa4edf9184e08ee71d7e8d368ddf080853eedbab7d3150bfae90ca",
+            "quotient.cpp": "ed3635eea85195dc651a90d0537ebbd8ef2b240bd9d0482c0fd0efce07557bf5",
+            "rational.py": "d8a05df04c8ac94bf4df43854ad7c23808437846b17721844689275a4d61d08d",
+            "review_native.py": "3816d230cac9fb627be1c8a4afc8f83beb285e57bdaa5046502617d27b7ba479",
+            "review_old.py": "0a2c35a4e28487ba9b442e2baaaccfb398e937f313f8dfc45d66ff9eb7162c1c",
+            "run.py": "cdf955122a1d14620e6ec1329df00221d321523df9dbf7ecaf380837a597eb1c",
+            "scalar.cpp": "5daa99d00edc93afcba7bca54e8e961cf6ad8940a3275562266d2f6dff6e4521",
+            "scalar.hpp": "8f54d8fa1e7608b1781c9cc7854ce3d18ff16151efb630d540a1f650a911a886",
+            "scope.csv.gz": "b87f0c924633405fb1757f4f1c0ff1cafe7f7f0edfa2fac4b5edb21ef1e4568f",
+            "scope.py": "1243689d94085ed1d267fd2c1ff2ab237a60d0ed78c7a7a35712135a8ab6c2fe",
+            "single.cpp": "0928cad71c8f8988838fc2234d2567a82eeddb9639ddde3863d74835f0cead97",
+            "spectrum.py": "1369e70a378fa7018dfa282916931afee3d7e7fe13e06f7080a38af3af53b60c",
+            "spin.py": "85121210ffaa9929473597ba3b32bc3889e216df8a1e9a3f9ce63aaa9e61a225",
+            "splitflow.hpp": "79b0e2f4479c5f970d48c5ddf0fe53a0425ab880c38d9528d9c16dec7a43bdeb",
+            "transpose.hpp": "5d217f60f120a3ba1c8dca34cc217fd22cc501cbd51b6de5ba070de665cbd2e3"
+          }
+        },
+        {
+          "command": "cd algorithms/so11_window_20261220 && python3 -B -S scope.py && python3 -B -S edges.py && python3 -B -u review_native.py && python3 -B -S review_old.py",
+          "commit": "b05127c29e966cec72d4ce2ed7450e73eef19850",
+          "path": "algorithms/so11_window_20261220/receipt.txt",
+          "sha256": "219be94f64deb66aab6deef3d276a55d9ed26fb2b9d3aa6b468e177f3b14d567",
+          "exit_code": 0,
+          "independent_review": "All submitted source and data digests agree. A separate readback without recording, a direct check of the public inventories, and literal edge and power-sum calculations pass. Prior failures and the dependence of the two differential calculations are stated.",
+          "other_sha256": {
+            "scope.py": "1243689d94085ed1d267fd2c1ff2ab237a60d0ed78c7a7a35712135a8ab6c2fe",
+            "edges.py": "507457e913eb26f20afce229b9b48292c034ed2d48b2e40b2b8b02df37c2caae",
+            "review_native.py": "3816d230cac9fb627be1c8a4afc8f83beb285e57bdaa5046502617d27b7ba479",
+            "review_old.py": "0a2c35a4e28487ba9b442e2baaaccfb398e937f313f8dfc45d66ff9eb7162c1c",
+            "data/so11.csv.gz": "c559cb9dc57e0bb241acb69873b4859a9b8f3cb694763e1d70a73188c7ca3b2e",
+            "data/levels.csv": "6cb1b25e1b171018138602dffac9cc15d6eb519b0fb033a63613622529dce04b"
+          }
+        }
+      ],
+      "assessment": "The SO(11) track reaches 36 from the fixed reference 24. The full 15834 charges and 219464 length blocks include all derivatives, finite identities and zero sectors. The 593499017 classical dimensions leave 53400 after the stable image and proper products, 28004 after the known families or 12242 including inferred factors. The rational bounds and independent native checks close the entire window.",
+      "next_action": "The SO(11) endpoint completes this test. The eleven-group census and perturbative fate tests have their own denominators.",
       "id": "F-C05",
       "track": "C",
       "points": 1,
@@ -1145,7 +1282,7 @@
     {
       "title": "The existing SU3 and SU4 full-jet frontiers are uniformly certified",
       "scope": "All native charge blocks through level 30 for SU3 and level 28 for SU4.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
         "conventions",
         "discussion",
@@ -1195,9 +1332,13 @@
         "su4_high_spin_120_charges",
         "su4_level24_complete_products",
         "su3_two_degree_fourteen_product_ranks",
-        "su3_second_reverse_ward_and_narrow_survival"
+        "su3_second_reverse_ward_and_narrow_survival",
+        "su_windows_20261220",
+        "su_windows_rational_20261220",
+        "su4_kernel_20261220",
+        "su_windows_checks_20261220"
       ],
-      "next_action": "Resolve the remaining three-colour level-27 and four-colour level-25 charges with their product and translation ranks.",
+      "next_action": "Use these complete diagrams and the exact descendant ranks as the lower windows for the larger registered frontiers.",
       "id": "L-B06",
       "track": "C",
       "points": 1,
@@ -1208,8 +1349,91 @@
         "F-A02",
         "F-A05"
       ],
-      "receipts": [],
-      "assessment": "Exact classical and final dimensions are known on 6014 of 7364 three-colour charges and 4403 of 5543 four-colour charges, including each unit. Every classified positive charge has stable, proper-product and translation ranks. The latest 75 three-colour blocks are exhausted by 63168 stable-product dimensions. The separately pinned second reverse Ward calculation also settles the two narrow degree-twelve incoming channels, retaining all 64 components; its earlier seven-dimensional improvement is not added twice to later census totals."
+      "receipts": [
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B verify.py --colours 3",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "The finite character and the two parity Euler bounds certify the rational ranks together with the exceptional lowering calculation and the full four-colour stable-kernel bound. Unit minors lift the representatives and separating duals.",
+          "other_sha256": {
+            "verify.py": "5e2956ed50290f791304e91ecaeaac6f71f9fc080af32ce6d31ec866f1a1b6f0",
+            "classical.py": "6e4b46eae91beabfea0ade49597ec4d52d637e4476e3e20e8dddf92d22df347d",
+            "PROOF.md": "44285eb6fdd25882a5c03ad2826012ab593392beb41431d3f1784286c7a7202a",
+            "data/su3.csv.gz": "1810d98a1ff8333b060a2978216a788d202c4ee15fa8fbdad83ebb21ca415344",
+            "data/su3.json.gz": "ccf4026c5029a3325d02200d8ef408ef4fb59fbf0f33b9f9c037dca39c1f4aa6",
+            "data/su3-levels.csv": "00eed25fbcbc7579f39e38c94da33bd1c7f3b5b22e344b888a2a5f3468e45d09"
+          }
+        },
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B checks/alternate.py --colours 3",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "The independent dense elimination builds full matrices, reverses incoming colour edges and tests all generating columns without the primary pivots. It shares the Chevalley construction, split signs and Taylor and multiplication formulas. All block and product checks pass.",
+          "other_sha256": {
+            "checks/alternate.py": "1c8a584e3b70e49277e49d0e9a21d7c1f01782f76edf90d1d3c36281fedf51f5",
+            "checks/su3-239.json": "3f939e63ca409262b871720214d13cc43cee7379314f684d015e318362c98019"
+          }
+        },
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B verify.py --colours 4",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "The finite character and the two parity Euler bounds certify the rational ranks together with the exceptional lowering calculation and the full four-colour stable-kernel bound. Unit minors lift the representatives and separating duals.",
+          "other_sha256": {
+            "verify.py": "5e2956ed50290f791304e91ecaeaac6f71f9fc080af32ce6d31ec866f1a1b6f0",
+            "classical.py": "6e4b46eae91beabfea0ade49597ec4d52d637e4476e3e20e8dddf92d22df347d",
+            "PROOF.md": "44285eb6fdd25882a5c03ad2826012ab593392beb41431d3f1784286c7a7202a",
+            "data/su4.csv.gz": "cd86d6a7a3ce8d8829713429e4e891300ca029b440d72e3cd939061623d26448",
+            "data/su4.json.gz": "ba7f249611e6f5bb0eaff50ef2f3d8e643397a42de365a54121e49a26d049d76",
+            "data/su4-levels.csv": "f7d38b9bfbfdce9598097a771ce4df519c55b8da1647b2854a7f4d5a86a9c097"
+          }
+        },
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B checks/alternate.py --colours 4",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "The independent dense elimination builds full matrices, reverses incoming colour edges and tests all generating columns without the primary pivots. It shares the Chevalley construction, split signs and Taylor and multiplication formulas. All block and product checks pass.",
+          "other_sha256": {
+            "checks/alternate.py": "1c8a584e3b70e49277e49d0e9a21d7c1f01782f76edf90d1d3c36281fedf51f5",
+            "checks/su4-239.json": "e8c40740959d2552657fa63c7f46d306e7fdd7d4750e1e4b08db01d86af6ebbb"
+          }
+        },
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B checks/alternate.py --extra",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "Two free-character constructions agree at all twelve relevant diagrams. The separate 239 calculation verifies rank 8 in dimension 9, resolving the initial failed attempt to span all nine by products.",
+          "other_sha256": {
+            "checks/su4-excess-239.json": "c06dc00a7d54caa48ca5ef708bb271cb1ec8dd6ad971658329a8976ca218e3c1",
+            "FOUR.md": "cf675c43802e910acbd34e405cc828761973fe0dc8e6aa16c5e2a068a519bfca",
+            "checks/relations.py": "9ccb572dca381f4060e7baac58bad5976cd281ddb2438e4b274d241ef55b16ff"
+          }
+        },
+        {
+          "command": "cd algorithms/su_windows_20261220 && python3 -B -S review.py && python3 -B -S checks/windows.py && python3 -B -S checks/relations.py && python3 -B -S checks/relations.py --alternate",
+          "commit": "9c758df6a3c6fa7387c848e04d3b55734cdb25fe",
+          "path": "algorithms/su_windows_20261220/receipt.txt",
+          "sha256": "d19b1127f9db2e89623797aa641b3cac2de11437c1e503e9bde7a7646ca80caa",
+          "exit_code": 0,
+          "independent_review": "The weight check uses a separate permutation character calculation and matches every frozen charge, length and parity. The historical comparison agrees on all 6013 and 4402 previously classified positive charges.",
+          "other_sha256": {
+            "review.py": "7a8a97169ff04c535616ca6121fb8815c56eede3306df1bfa0d1510b11c8c9a5",
+            "checks/windows.py": "55c7643a2af571c2e113d14092d29349de69887f16cfbf3232aa8e543a3449ea",
+            "checks/relations.py": "9ccb572dca381f4060e7baac58bad5976cd281ddb2438e4b274d241ef55b16ff"
+          }
+        }
+      ],
+      "assessment": "The complete original lists of 7364 and 5543 charges, including both conjugation signs, all lengths and all derivatives, have exact characteristic-zero classical dimensions 15945940 and 18092279. Stable images span 15945499 and 18092273, proper products 15941603 and 18085838. Quotienting by products and total derivatives leaves 417 and 239. The four-colour stable kernel and all other previous gaps are resolved."
     },
     {
       "title": "Unseeded discovery completes two gauge-family level scans",
@@ -1349,7 +1573,7 @@
     {
       "title": "The full census meets both 99-percent discovery thresholds",
       "scope": "Every block in the core full-jet region of SCOPE.md.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "conventions",
         "discussion",
@@ -1359,9 +1583,54 @@
         "unitary_higher_product_quotients",
         "su4_high_spin_120_charges",
         "su4_level24_complete_products",
-        "su3_two_degree_fourteen_product_ranks"
+        "su3_two_degree_fourteen_product_ranks",
+        "su_windows_20261220",
+        "su_windows_rational_20261220",
+        "su4_kernel_20261220",
+        "su_windows_checks_20261220",
+        "matched_su3_20261220",
+        "matched_g2_20261220",
+        "matched_receipt_20261220",
+        "su3_to33",
+        "su3_to33_review",
+        "su3_to35",
+        "su3_to35_check",
+        "su3_through_36",
+        "su3_through_36_checks",
+        "so9_16",
+        "so9_16_check",
+        "so7_native",
+        "sp3_native",
+        "sp4_native",
+        "sp4_native_33",
+        "g2_through_30",
+        "g2_through_30_checks",
+        "rank_three_classical_29",
+        "sp2_census_31",
+        "sp2_all_32",
+        "sp2_cart_32",
+        "su4_all_29",
+        "sp4_degree17",
+        "so9_odd_compact",
+        "g2_through_31",
+        "so9_length_sixteen",
+        "so9_length_sixteen_replay",
+        "four_colour_level_thirty",
+        "four_colour_level_thirty_checks",
+        "adjoint_square_checks",
+        "triality_through_24",
+        "triality_receipt_24",
+        "exceptional_through_27",
+        "exceptional_receipt_27",
+        "five_through_27",
+        "five_receipt_27",
+        "sp3_30_generator",
+        "sp3_30_division",
+        "sp3_30_replay",
+        "su4_31_last",
+        "su4_31_checks"
       ],
-      "next_action": "Complete the unresolved finite charge/length/parity dimensions and classify their stable and proper-product ranks before forming the two coverage fractions.",
+      "next_action": "Finish the remaining groups and higher levels with exact cohomology and both classification quotients. Keep all zero blocks out of the nonzero denominators.",
       "id": "L-B10",
       "track": "C",
       "points": 1,
@@ -1374,7 +1643,7 @@
         "L-B07"
       ],
       "receipts": [],
-      "assessment": "The classified positive charges include 5990 nonzero three-colour blocks of total dimension 4171674 and 4381 nonzero four-colour blocks of total dimension 3912044. The full-window nonzero-block and dimension denominators remain open."
+      "assessment": "The complete SU3, SU4 and G2 windows through 36, 31 and 31 contain 102308, 49453 and 25538 nonzero blocks of dimensions 248278033, 87038125 and 10230364 including the units. Their proper-product and fortuity decisions are complete. At SO9 all levels through 33 and all degree-at-most-16 rows through 36 give 52287 nonzero blocks of dimension 484738505. At SO9 degree 17, GFD has stable image ranks 42 and 303 after the restrictions of ranks 102 and 100, and five additional product directions. The KCC diagram at degree 17 adds 54, 275 and 88 copies at lengths 12, 14 and 16. Its one extra class is a proper product. The full degree 17 and 18 tables remain open. SO7 through 29 adds 18154 nonempty blocks of dimension 12423506 with both classical quotients. Sp3 through 30 adds 22480 nonempty blocks of dimension 20623082 with both classical quotients. At Sp4 through 34 there are 42979 nonzero blocks of dimension 198308979. The three new classical generators have 81 components at their lowest level. Sp2 through 32 contributes 30449 nonempty blocks of dimension 25476393. SU5 through 27 contributes 25059 nonempty signed blocks of dimension 16613879, all stable. SO8 through 24 gives 13131 nonempty signed blocks of dimension 1753749. The stable trace and Pfaffian-marked ranks are 1017620 and 1699502. F4 through 27 gives 13358 nonempty blocks of dimension 2140953 with 2118255 proper products. The full eleven-group level-36 denominators remain open."
     },
     {
       "title": "A physical sector with its complete leading inner product",
@@ -1571,9 +1840,12 @@
         "mixed_orthogonal",
         "su4_schur_products_20261212",
         "physical_products_independent_review_20261212",
-        "score_integration_review_20261212"
+        "score_integration_review_20261212",
+        "su_quantum_quotient",
+        "su_quantum_mark",
+        "su_quantum_relation"
       ],
-      "next_action": "Extend to a sector allowing marked corrections. The present table concerns only the specified protected subring.",
+      "next_action": "Test the physical normalization and coupling dependence of the marked singlet product.",
       "id": "L-F05",
       "track": "D",
       "points": 1,
@@ -1600,7 +1872,7 @@
           "independent_review": "https://github.com/lbotao399-stack/quantum-lifts-results/blob/2f7e6519e1ec44210b48e5326112531ac422198a/algorithms/physical_products_20261212/README.md"
         }
       ],
-      "assessment": "In the registered SU(4) window of 28 charges, 116 finite cochains modulo 86 boundaries give 30 survivors. All 151 ordered products and 454 triples are matched in the transported Schur frame. Three distinct pair predictions and the triple survive, with squared norms 720, 1260, 9450 and 75600. The ancillary norm-loss prediction failed and is retained. No positive lift is inferred."
+      "assessment": "In the registered SU(4) window of 28 charges, 116 finite cochains modulo 86 boundaries give 30 survivors. All 151 ordered products and 454 triples are matched in the transported Schur frame. Three distinct pair predictions and the triple survive, with squared norms 720, 1260, 9450 and 75600. The ancillary norm-loss prediction failed and is retained. No positive lift is inferred. In the full formal windows a marked product after one division absorbs one SU(3) primitive at level 36. The generic product quotients have dimensions 13739 through SU(3) level 36 and six through SU(4) level 28."
     },
     {
       "title": "S-duality makes successful new operator-level predictions",
@@ -1609,7 +1881,49 @@
       "evidence": [
         "conventions",
         "discussion",
-        "so7_sp3_protected_scalar_pairings"
+        "so7_sp3_protected_scalar_pairings",
+        "cartan_two_columns",
+        "cartan_three_scalar",
+        "cartan_three_check",
+        "sp4_marked",
+        "bc_28",
+        "bc_product_all",
+        "bc_product_check",
+        "so_sp_full_kernel",
+        "so_sp_three_ranks",
+        "paired_three_fates",
+        "paired_three_kernel",
+        "paired_three_physical",
+        "paired_four_fates",
+        "paired_four_kernel",
+        "paired_four_physical",
+        "paired_four_33",
+        "paired_four_33_products",
+        "paired_four_33_physical",
+        "marked_four_33",
+        "marked_four_33_ideal",
+        "marked_four_33_current",
+        "rank_three_first_29",
+        "rank_three_ring_29",
+        "rank_three_physical_29",
+        "sp2_marked_31",
+        "sp2_paths_30",
+        "sp2_mixed_28",
+        "sp2_lower_31",
+        "sp2_second_30",
+        "sp2_ring_32",
+        "sp2_cart_32",
+        "rank_four_ring_33",
+        "centralizer_map",
+        "centralizer_powers",
+        "centralizer_checks",
+        "two_regular_positions",
+        "sp4_degree17",
+        "so9_odd_compact",
+        "so9_length_sixteen",
+        "so9_length_sixteen_replay",
+        "sp3_30_division",
+        "sp3_30_replay"
       ],
       "next_action": "Complete the perturbative census required by L-D10 before crediting this gate.",
       "id": "L-F06",
@@ -1624,7 +1938,7 @@
         "L-D10"
       ],
       "receipts": [],
-      "assessment": "The protected operator dictionary, complete single-scalar survivor dimensions through degree eight, and three prospectively fixed off-diagonal physical pairings are checked in both SO7 and Sp3. The scored prerequisite L-D10 remains partial."
+      "assessment": "The protected operator dictionary, complete single-scalar survivor dimensions through degree eight, and three prospectively fixed off-diagonal physical pairings are checked in both SO7 and Sp3. At all ranks from three, the two-axis moments agree. The three-scalar product has unequal weak-cusp squared norms, testing the required coupling dependence of a duality dictionary. For each rank from four a complete compact block matches after two orthogonal first images. A symplectic primitive becomes a protected product after one division. The regular product quotients differ at the weak ends. The entire marked-product kernel in this sector agrees over the Laurent field from rank three, with 16 independent relations there and 17 thereafter. Through 29 the rank-three spectra agree at all 44348 positions. The 3015888 marked relations agree over Laurent series. The quotient of dimension 321 starts at level 26, giving a noncanonical graded ring identification under the marked hypotheses. Its continuation to inverse couplings remains open. Through 31 the rank-four spectra agree at all 59914 positions, with 70 components outside the two common product images of dimension 42281318. Through 33 all 79579 positions agree after 76260 orthogonal pairs, and 986 components escape each Laurent product span. The marked ranks agree at 118847830, with 23 double product zeros on SO9 and 6731 simple zeros on Sp4. The no-gain FEE prediction fails at both ends. The 8497166 constant relations coincide through 33 and the marked map extends noncanonically to the full truncated Laurent rings. Its determinant order on the saturated marked spaces is 6685. At Sp4 level 34 two copies of EDBBB at length thirteen survive, contradicting the prediction of one. Both are simple divided products. Both orthogonal predictions pass. One divided product survives at EDBBB. At compact (14,12,8,0) the ten spins agree with 30485 copies after 142 orthogonal pairs. The marked ranks are 30482 with the same 2664 relations, determinant order five and three copies outside all products on each side. At compact (22,6,6,0) the seven spins agree with 6840 copies, 1008 common relations and no quotient after two symplectic divisions. At rank two the 49962625 Laurent relations agree through 32, including both harmonic presentations of the first image. Of 4260 surviving components outside the marked algebra 120 are mixed products. The regular marked lattices differ by 35637 simple poles and as many zeros. Their reduction kernels first intersect in 36 components at 32. At level 24 a surviving class has nonzero Cartan value outside the marked image. At every rank from three the nilpotence indices of the quadratic gaugino trace rule out a charge-preserving regular isomorphism at the origin. Its excess powers disappear after loop inversion. Semisimple restriction identifies the completed local rings with at most two zero pairs under the marked assumptions. The scored prerequisite L-D10 remains partial."
     },
     {
       "title": "A giant-graviton description reproduces a fortuitous result",
@@ -1662,13 +1976,18 @@
     {
       "title": "One physical mechanism explains and predicts the observed patterns",
       "scope": "Fortuity, rank dependence, perturbative first-hit orders and at least one physical instanton decision.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "discussion",
         "np_open",
-        "fortuity_paper"
+        "fortuity_paper",
+        "rank_current_freeze_20261220",
+        "rank_current_identities_20261220",
+        "rank_current_pair_20261220",
+        "rank_current_physical_20261220",
+        "rank_current_controls_20261220"
       ],
-      "next_action": "Compare independently certified patterns only after operator matching, and record falsifiable predictions before calculations.",
+      "next_action": "Use the proved transition as a controlled test of physical probes. No large-rank or black-hole extrapolation follows.",
       "id": "L-F08",
       "track": "D",
       "points": 1,
@@ -1681,8 +2000,30 @@
         "L-E06",
         "L-F04"
       ],
-      "receipts": [],
-      "assessment": "Several exact mechanisms and strong clues exist; a single physically validated predictive account is not established."
+      "receipts": [
+        {
+          "command": "cd algorithms/orthogonal_current_20261220 && c++ -std=c++17 -O3 counts.cpp -o counts && c++ -std=c++17 -O3 alternate.cpp -o alternate && ./counts > table && cmp table counts.txt && ./alternate < counts.txt && python3 -B -S verify.py && python3 -B -S review.py",
+          "commit": "c661932e26f2910288a0431e8b03c62ebe6cf4c7",
+          "path": "algorithms/orthogonal_current_20261220/receipt.txt",
+          "sha256": "54f4734e03e381e8a0e47d8d83ce1a3aee01a43ed0ac4dd6ace7cfc717d4a4f5",
+          "exit_code": 0,
+          "independent_review": "Independent factorial sums, native coefficients including reversal and the original SO7 calibration, spin characters through d=47 and semistandard hook checks passed. The physical argument is separate from the arithmetic.",
+          "other_sha256": {
+            "REGISTRATION.md": "38f4048c0d6346953b31f7083b5a4aaad0776609e8685f2323f76edf45a9b024",
+            "IDENTITIES.md": "cace609fd2fd719a7b9ac08a86824a49988f5ac9c6246de069b205867bda9247",
+            "PAIR.md": "562f52913a76b1a9c1c965d3db7019c1474c9a74a376d02219c104a05028c3e5",
+            "PHYSICAL.md": "57a9ecf80bcd22eea79e46dfb451b7833a60d238785572cbb3dbe6ad187f87b8",
+            "README.md": "40df1b6f776fd33f5ed07bdf69734c4f04b2e93de432fc93c7e5850872994e3d",
+            "counts.cpp": "8e266accbab35b66c9e0c401d424f503c06e1c53460a04da7d9349295b66b61a",
+            "counts.txt": "41804acfedb614313de57211f15dfe96c8fbbbf456ca4509ee4357d8ad2c0afe",
+            "alternate.cpp": "0852dcbe52848023dcfed25bfc15b6c6590da379080ca1af207d02eced74bcda",
+            "data.json": "b8a019ea024521a0ee981e18205725a87894a616da491df41217faf03e86d47e",
+            "verify.py": "4d2ffad9856a3ff980fbe12cf5544825257bad1c8ed0b1e89b9bd17ff809fe7a",
+            "review.py": "e213d4ad795b9ba517adee64d8084586a07b77377edc44a69599e986b01278f9"
+          }
+        }
+      ],
+      "assessment": "The finite determinant gives a primitive at the last two colours and its current residue distinguishes first-order pairing from survival. Three registered transitions and the exact coefficients agree. The even partner is protected against a physical instanton map by the scalar test and the current insertion under the stated assumptions."
     },
     {
       "title": "A uniform first-differential lift family",
@@ -1788,7 +2129,7 @@
     {
       "title": "First positive undeformed-N4 d2 certificate in the stated complex",
       "scope": "One new nonzero d2 in the same relative holomorphic complex and conventions used by the repository.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "unitary_full_jet_quantum_through16",
         "unitary_full_jet_level17",
@@ -1802,11 +2143,48 @@
         "su3_second_complete_charge_routing_20261212",
         "su3_complete_second_columns_20261213",
         "su3_complete_twelve_slot_second_ward_20261213",
-        "su3_complete_mixed_target_bases_20261213"
+        "su3_complete_mixed_target_bases_20261213",
+        "n4_reverse_ward_and_exact_chain_20261219",
+        "n4_positive_second_registration_20261219",
+        "g2_positive_second_20261220",
+        "g2_positive_second_review_20261220"
       ],
-      "receipts": [],
-      "assessment": "Every three-colour second differential through physical level 28 vanishes. The selected complete level-29 chain is now zero at all source lengths. The complete twelve-slot reverse-Ward identity and source exclusions leave five routed source orbits into three target diagrams. Complete native mixed target blocks at lengths five and six have Cartan kernel zero and exact cohomology dimensions two and nineteen, with full explicit bases and independent verification. Target lengths seven through ten remain open in this pinned assessment. No positive second differential is certified.",
-      "next_action": "Finish the complete target Cartan-kernel proof at ordinary highest weight (6,5,1,0,0), or the full coupled page maps, on the remaining lengths seven through ten. Use the latest immutable continuation and retain all source corrections and earlier images. Do not rerun the already complete old level-29 chain. A complete zero answer does not satisfy this positive-map gate.",
+      "receipts": [
+        {
+          "command": "cd algorithms/n4_d2_20261219 && python3 -B verify.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/n4_d2_20261219/receipt.json",
+          "sha256": "b73b6a6a9340fb6ba81d097ba9d4fc0e12ea614a751b3c1e99b1a0667c10b34b",
+          "exit_code": 0,
+          "independent_review": "Ordered fan and nested-bracket replay, literal matrix evaluations and the boundary calculation in WARD.md. The native colour operations are shared."
+        },
+        {
+          "command": "cd algorithms/g2_d2_20261219 && VECLIB_MAXIMUM_THREADS=2 OPENBLAS_NUM_THREADS=1 python3 -B -u verify.py",
+          "commit": "d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2",
+          "path": "algorithms/g2_d2_20261219/receipt.txt",
+          "sha256": "3dee60ec55f8f3782bb6cede473d334acafe0177a074e8eaafd33351d3c42090",
+          "exit_code": 0,
+          "independent_review": "The full replay checks 29 saved minor profiles, all homogeneous corrections, the classical endomorphism on two adjacent lengths and a saturation argument over the rationals localized at 251. Native supercharge order under the recorded comparison hypotheses.",
+          "other_sha256": {
+            "witness.npz": "5f1072514e76ab428732b900560a5ccb7d2aa74ce2f2a56f549cf3d25d1119c8",
+            "minors.npz": "684f2cc3e9564475961d06df3e4d381fe2e187bf87313f595d7c9092ca3e2339"
+          }
+        },
+        {
+          "command": "cd algorithms/g2_d2_20261219 && VECLIB_MAXIMUM_THREADS=2 OPENBLAS_NUM_THREADS=1 python3 -B -u checks/run.py",
+          "commit": "d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2",
+          "path": "algorithms/g2_d2_20261219/receipt.txt",
+          "sha256": "3dee60ec55f8f3782bb6cede473d334acafe0177a074e8eaafd33351d3c42090",
+          "exit_code": 0,
+          "independent_review": "Direct adjoint tensors and tableau permutations match the full arrays. Exact rational local tests cover 1932 inputs. A separate split and transpose checks all four duals on 347938 columns each. The two evaluations share the declared cochain frames.",
+          "other_sha256": {
+            "witness.npz": "5f1072514e76ab428732b900560a5ccb7d2aa74ce2f2a56f549cf3d25d1119c8",
+            "minors.npz": "684f2cc3e9564475961d06df3e4d381fe2e187bf87313f595d7c9092ca3e2339"
+          }
+        }
+      ],
+      "assessment": "The G2 singlet at level 36, length 13, has multiplicity one, d1 zero and d2 of rank one on multiplicities. Both endpoints are nonzero on page two. Unit-minor inverses specify a rational chain and dual. The direct coefficient is -672/5 relative to the iterated kernel after extracting their common factor. The two terms give 18 + 130 = 148 modulo 251 on the first dual. Each alone fails closure in 41313 rows. All 149079 first-correction directions and 347938 second-correction columns are controlled. Saturation gives rational rank 167213. The claim concerns the native supercharge filtration under the pinned comparison hypotheses.",
+      "next_action": "Use the length-thirteen lift as a positive control when computing the fourth-page lower quotient. A physical energy coefficient requires a separate comparison.",
       "id": "F-E05",
       "track": "E",
       "points": 2,
@@ -1823,7 +2201,7 @@
     {
       "title": "First positive undeformed-N4 d4 certificate in the stated complex",
       "scope": "One new nonzero d4 in the same relative holomorphic complex and conventions used by the repository.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "unitary_fourth_through27",
         "unitary_bmn_complete_sources",
@@ -1832,11 +2210,40 @@
         "f4_complete_higher_inventory_20261212",
         "f4_complete_ghost_spin_20261213",
         "f4_complete_marked_factors_20261213",
-        "f4_complete_scalar_pilot_20261213"
+        "f4_complete_scalar_pilot_20261213",
+        "orthogonal_fourth_registration_20261219",
+        "orthogonal_fourth_source_20261219",
+        "so_positive_fourth_20261220",
+        "so_positive_fourth_review_20261220"
       ],
-      "receipts": [],
-      "assessment": "All registered unitary fourth-order maps remain zero. The complete F4 ghost/spin kernel has dimension 30112. All 182 native differentiated-scalar ghost factors are now constructed and independently verified. The entire two-copy scalar type (0,0,0,8) has native marked rank two, with exact determinant 1326476736/21175, but its output couples to 1117 possible variables across ten types. The full global scalar/matter solve, both homogeneous dual freedoms, both composed compatibility rows and higher endpoint pages remain open. No gate credit.",
-      "next_action": "Construct and solve the complete coupled ten-type output (1,0,0,6) using every one of its 1117 original input variables, then extend the same exact scalar/matter equations to all 30112 paired coordinates. Reuse the complete scalar tensors only through an exact full presentation. Preserve both old homogeneous dual freedoms and both compatibility rows before deciding the third and fourth maps.",
+      "receipts": [
+        {
+          "command": "cd algorithms/so_d4_20261220 && python3 -B -S -u verify.py",
+          "commit": "4362451ed8f5f533d163c9520a8f08e6c1d16a35",
+          "path": "algorithms/so_d4_20261220/receipt.txt",
+          "sha256": "41c989b851c481094b6c0690eb1eab5f96dbfec438ad78be625f12956c2fa891",
+          "exit_code": 0,
+          "independent_review": "The complete lower relation quotient has two directions with independent grade-two images. The six shifts, congruences and path bound include every homogeneous correction. The active-slot count, endpoint nontriviality and comparison assumptions are in the proof.",
+          "other_sha256": {
+            "PROOF.md": "818fe25c20a5850d7f289f9ae1965901e77fe6ab27637e750a7415704435780b",
+            "verify.py": "a9100dc074d347d6a88c843768774540dc1fcc8794e14d3f9009bfeccf9a8912"
+          }
+        },
+        {
+          "command": "cd algorithms/so_d4_20261220 && python3 -B -S -u native.py",
+          "commit": "4362451ed8f5f533d163c9520a8f08e6c1d16a35",
+          "path": "algorithms/so_d4_20261220/receipt.txt",
+          "sha256": "41c989b851c481094b6c0690eb1eab5f96dbfec438ad78be625f12956c2fa891",
+          "exit_code": 0,
+          "independent_review": "The second method imports only the original letter and pair operations. It uses 2718 native pair actions, 7464 word values and 18504 adjacent checks. The first checks 13232 shear values and 79 exact row specializations. The methods share the terminal and projection proof.",
+          "other_sha256": {
+            "PROOF.md": "818fe25c20a5850d7f289f9ae1965901e77fe6ab27637e750a7415704435780b",
+            "native.py": "a02b876b8bfb6be37a74aa10830369c281af02e4430b4e20bc0c50718468843a"
+          }
+        }
+      ],
+      "assessment": "At SO(17), j=60, the length-23 source of weight (6,6;4,4,4) and S^10 both survive to page four. The four-step chain gives -14400 times the pure target. The full earlier identity space after projection has at most two directions and their ordered images have minor 1/1536. Two exact methods agree on all 15 coefficients. The theorem extends to every N at least 17 with p=N-7. These are relative supercharge orders under the stated hypotheses. The separate coupled F4 computation remains open.",
+      "next_action": "Use the fourth-order family to test the full earlier-image exclusion for general orthogonal powers. Keep the F4 matter sector separate.",
       "id": "F-E06",
       "track": "E",
       "points": 3,
@@ -1904,13 +2311,18 @@
     {
       "title": "The three high-order orthogonal targets reach their final page",
       "scope": "SO19 tenth power, SO25 thirteenth power and SO26 fourteenth power.",
-      "status": "partial",
+      "status": "met",
       "evidence": [
         "discussion",
         "so19_first_image_inventory_20261208",
-        "so19_complete_ordered_relation_image_20261211"
+        "so19_complete_ordered_relation_image_20261211",
+        "n4_reverse_ward_and_exact_chain_20261219",
+        "orthogonal_resolvent_20261219",
+        "orthogonal_first_seventh_20261219",
+        "orthogonal_first_ninth_20261219",
+        "orthogonal_three_hits_review_20261219"
       ],
-      "next_action": "Compute the complete native first image against the certified three-dimensional ordered relation span; construct its native correction retaining every homogeneous direction, and finish all three named orthogonal targets with complete order cutoffs.",
+      "next_action": "Use the three proved first orders as controls for L-D09. They are excluded from its prospective validation set.",
       "id": "L-D05",
       "track": "E",
       "points": 1,
@@ -1938,9 +2350,61 @@
           "independent_review": "research-roadmap/unified/reviews/2026-12-11-higher-lifts/README.md",
           "exit_code": 0,
           "scope": "Complete invariant frames and exact ordered finite-relation rank; no native source first-image or final-page decision."
+        },
+        {
+          "command": "cd algorithms/n4_d2_20261219 && python3 -B verify.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/n4_d2_20261219/receipt.json",
+          "sha256": "b73b6a6a9340fb6ba81d097ba9d4fc0e12ea614a751b3c1e99b1a0667c10b34b",
+          "exit_code": 0,
+          "independent_review": "Ordered fan and nested-bracket replay, literal matrix evaluations and the boundary calculation in WARD.md. The native colour operations are shared."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_descent.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/verification.json",
+          "sha256": "60d0ef6a4aeb5a71c5e34bccdacb33e95b959a0da35d8b1c19f6e040bca277b4",
+          "exit_code": 0,
+          "independent_review": "All nine native first coordinates and the complete ordered vector, congruence dependencies, literal merged-jet replay and trace-log expansion."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_upper.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/upper.json",
+          "sha256": "6ec6f87dce4f21fa54acff4a50d23d9a128d8f967e0ced7748ef56961f3f3ef9",
+          "exit_code": 0,
+          "independent_review": "Native internal cuts and spectator joins, independent paired-variable expansion and reflected-binomial determinant, nine third-order controls. The comparison and product hypotheses are retained."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_first_hit.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/first_hit.json",
+          "sha256": "0e1d273ffa4af2c2f9993f9197643ed5282a753c8f18be3b7f52ffdc3b196ba0",
+          "exit_code": 0,
+          "independent_review": "Full relation bounds and ordered character tests, two first-action calculations, independent moment tests and a rational dual on eleven columns."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_ninth.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/ninth.json",
+          "sha256": "347414b1fe8e9ab959504553edd648bfe640d963282bb405ff3d909716dddf61",
+          "exit_code": 0,
+          "independent_review": "The 26 independent grade-six projections are checked by complete matchings and angular cycles. The possible extra grade-eight kernel is included. Two cut orders give identical integer tables. All six positive tests are independent on the eight and nine remaining columns."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B review_hits.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/ninth.json",
+          "sha256": "347414b1fe8e9ab959504553edd648bfe640d963282bb405ff3d909716dddf61",
+          "exit_code": 0,
+          "independent_review": "Standard-library reconstruction from the raw evaluation arrays. The finite relation proof and raw data are common inputs. Separate raw checks in verify_first_hit.py and verify_ninth.py include direct determinant expansions, alternate sort orders and symbolic moment checks.",
+          "other_sha256": {
+            "first_hit.json": "0e1d273ffa4af2c2f9993f9197643ed5282a753c8f18be3b7f52ffdc3b196ba0",
+            "upper.json": "6ec6f87dce4f21fa54acff4a50d23d9a128d8f967e0ced7748ef56961f3f3ef9"
+          }
         }
       ],
-      "assessment": "The inherited SO19 fifth-page and SO25/SO26 sixth-page survival statements remain scoped inputs. The complete SO19 ordered target has 59169 coordinates; independently verified scalar and joint invariant frames have dimensions 211 and 152. Every entry of the 56-by-211 finite-relation table passes a separate literal replay; its exact ordered image rank is 3 with 53 homogeneous relation directions. This does not assign a raw 195-to-81 differential rank. The complete native first image, correction freedom and three final-page decisions remain open."
+      "assessment": "For SO(19), SO(25) and SO(26) at p = 10, 13 and 14 the Taylor cutoffs p-3 are 7, 10 and 11. In the native defining trace the first incoming maps have orders 7, 9 and 9 with coefficients 73741860864000/17, -2628159921192960000/31 and -15768959527157760000. The Pfaffian combinations eliminate entire trace coefficients. The finite-identity filtration retains all earlier freedoms, including the possible SO(26) grade-eight kernel. Rational duals kill the entire earlier image on 11, 8 and 9 remaining columns. This is a relative perturbative result under the recorded product and comparison hypotheses."
     },
     {
       "title": "The higher-page engine has no hard-coded order ceiling",
@@ -1989,12 +2453,24 @@
     {
       "title": "The first incoming order is predicted uniformly for orthogonal powers",
       "scope": "Every classically nonzero pure-glueball power in SO(N), N at least nine.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "discussion",
-        "orthogonal_d3"
+        "orthogonal_d3",
+        "orthogonal_prospective_orders_20261219",
+        "orthogonal_resolvent_20261219",
+        "orthogonal_first_seventh_20261219",
+        "orthogonal_first_ninth_20261219",
+        "orthogonal_three_hits_review_20261219",
+        "so_positive_fourth_20261220",
+        "so_positive_fourth_review_20261220",
+        "orthogonal_general_upper_20261220",
+        "orthogonal_power_new_registration",
+        "orthogonal_power_rule_20261220",
+        "orthogonal_power_marked_20261220",
+        "orthogonal_power_tests_20261220"
       ],
-      "next_action": "Use the resolved high-order targets to derive and then independently test a rank-dependent mechanism.",
+      "next_action": "Use the proved rule to simplify the remaining large-deficit cases. Keep the separate physical comparison and instanton prerequisites of L-F08 explicit.",
       "id": "L-D09",
       "track": "E",
       "points": 1,
@@ -2006,8 +2482,92 @@
         "F-E02",
         "L-D05"
       ],
-      "receipts": [],
-      "assessment": "A first-order family and several third-order cases exist; they do not determine the higher-order pattern."
+      "receipts": [
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_upper.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/upper.json",
+          "sha256": "6ec6f87dce4f21fa54acff4a50d23d9a128d8f967e0ced7748ef56961f3f3ef9",
+          "exit_code": 0,
+          "independent_review": "Native internal cuts and spectator joins, independent paired-variable expansion and reflected-binomial determinant, nine third-order controls. The comparison and product hypotheses are retained."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_first_hit.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/first_hit.json",
+          "sha256": "0e1d273ffa4af2c2f9993f9197643ed5282a753c8f18be3b7f52ffdc3b196ba0",
+          "exit_code": 0,
+          "independent_review": "Full relation bounds and ordered character tests, two first-action calculations, independent moment tests and a rational dual on eleven columns."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B verify_ninth.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/ninth.json",
+          "sha256": "347414b1fe8e9ab959504553edd648bfe640d963282bb405ff3d909716dddf61",
+          "exit_code": 0,
+          "independent_review": "The 26 independent grade-six projections are checked by complete matchings and angular cycles. The possible extra grade-eight kernel is included. Two cut orders give identical integer tables. All six positive tests are independent on the eight and nine remaining columns."
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B review_hits.py",
+          "commit": "b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106",
+          "path": "algorithms/orthogonal_descent_20261219/ninth.json",
+          "sha256": "347414b1fe8e9ab959504553edd648bfe640d963282bb405ff3d909716dddf61",
+          "exit_code": 0,
+          "independent_review": "Standard-library reconstruction from the raw evaluation arrays. The finite relation proof and raw data are common inputs. Separate raw checks in verify_first_hit.py and verify_ninth.py include direct determinant expansions, alternate sort orders and symbolic moment checks.",
+          "other_sha256": {
+            "first_hit.json": "0e1d273ffa4af2c2f9993f9197643ed5282a753c8f18be3b7f52ffdc3b196ba0",
+            "upper.json": "6ec6f87dce4f21fa54acff4a50d23d9a128d8f967e0ced7748ef56961f3f3ef9"
+          }
+        },
+        {
+          "command": "cd algorithms/orthogonal_descent_20261219 && python3 -B -S check_all_powers.py",
+          "commit": "aa1ec69865f6b67c7f9da526424d70ea29109df4",
+          "path": "algorithms/orthogonal_descent_20261219/power_bounds.txt",
+          "sha256": "08414af3b008bc83ef753898aeb0bf7cb2b30e7d7b3c87eddb55248c7864d9ae",
+          "exit_code": 0,
+          "independent_review": "576 exact coefficient matrices agree with both reciprocity reductions and the leading minors. The registered orders 15, 17 and 21 have only been established as upper bounds."
+        },
+        {
+          "command": "cd algorithms/power_rule_20261220 && python3 -B -S marked.py",
+          "commit": "6f30947896b998c2203d1250a064f833d1790062",
+          "path": "algorithms/power_rule_20261220/receipt.txt",
+          "sha256": "b42e79d60529c56b60450a9c3337221b8cfbd50a3c84cb1721e75838e6b73673",
+          "exit_code": 0,
+          "independent_review": "Even earlier relation ranks 5, 2 and 13 exhaust the congruence bounds. All remaining odd directions have independent leading ordered tests. The three marked minors have strictly one-signed nonzero forward differences from the respective origins. The witnesses contain native factorials and the full sorting primitive.",
+          "other_sha256": {
+            "marked.py": "17b20502f7674165e73daeeceeddbea6d505a07295227bf579f528894b79e2f6",
+            "tests.json": "a8870508d77d183a700be3dc35600c38f04ad7e8b826c15dfdc138cba1320792",
+            "MARKED.md": "47752b6aa27ccbd979cab49a562a8ccbacf908fc3048b6f152bcf96ebb80ae3a"
+          }
+        },
+        {
+          "command": "cd algorithms/power_rule_20261220 && python3 -B -S review.py",
+          "commit": "6f30947896b998c2203d1250a064f833d1790062",
+          "path": "algorithms/power_rule_20261220/receipt.txt",
+          "sha256": "b42e79d60529c56b60450a9c3337221b8cfbd50a3c84cb1721e75838e6b73673",
+          "exit_code": 0,
+          "independent_review": "Independent series products, alternant multiplicities, exterior products and cofactor checks use no producer imports. The two routes share the analytic trace, Ward and plane identities. The general algorithm can be expensive at large deficit.",
+          "other_sha256": {
+            "review.py": "82a434918ed71d69970f2b63f6d66278d3cf4c7d8a4e53afc3cfa07c978b55ea",
+            "tests.json": "a8870508d77d183a700be3dc35600c38f04ad7e8b826c15dfdc138cba1320792"
+          }
+        },
+        {
+          "command": "cd algorithms/power_rule_20261220 && python3 -B -S check_cores.py && python3 -B family.py 1 2 3 4",
+          "commit": "6f30947896b998c2203d1250a064f833d1790062",
+          "path": "algorithms/power_rule_20261220/receipt.txt",
+          "sha256": "b42e79d60529c56b60450a9c3337221b8cfbd50a3c84cb1721e75838e6b73673",
+          "exit_code": 0,
+          "independent_review": "The path bound limits the remaining gaugino pairs to 2r-c+3 after extraction of all bare mixed paths. Polynomial row factors vanish automatically for missing small ranks. Complete terminal equations and all lower grades give both implications. The upper termination bound is the earlier reciprocal determinant theorem.",
+          "other_sha256": {
+            "check_cores.py": "575979810fdd1d73ca8e9983fdac0b3b893c82f0eb3213552b3f5889655b23f7",
+            "cores.py": "9aa41142fff8ce8bf004d5380a2508d80df29b83c234808e466a4ffae8eecea9",
+            "family.py": "4daba83e6b1edee5a42bc7f3e7674086300a598439806a2423f07c41db1056d0",
+            "RULE.md": "18a4121363b3505538c48fb9873f7ad14e3f5789089428dc082431053d292e71"
+          }
+        }
+      ],
+      "assessment": "A polynomial rule gives the first incoming order for every classically nonzero orthogonal pure power at defining dimension at least nine, including all exceptional integers by a finite test at fixed deficit. The three separately registered native witnesses have first orders 5, 5 and 7, with the complete earlier-image argument. The old odd-only rule remains false and its three upper bounds are excluded from validation."
     },
     {
       "title": "Almost all perturbative lifts in the frozen region are decided",
@@ -2060,9 +2620,65 @@
         "su3_second_reverse_ward_and_narrow_survival",
         "su3_complete_second_columns_20261213",
         "su3_complete_twelve_slot_second_ward_20261213",
-        "su3_complete_mixed_target_bases_20261213"
+        "su3_complete_mixed_target_bases_20261213",
+        "g2_positive_second_20261220",
+        "g2_positive_second_review_20261220",
+        "su_windows_20261220",
+        "su_windows_rational_20261220",
+        "su4_kernel_20261220",
+        "su_windows_checks_20261220",
+        "matched_su3_20261220",
+        "matched_g2_20261220",
+        "matched_receipt_20261220",
+        "su3_to33",
+        "su3_to33_review",
+        "mixed_third_20261220",
+        "su3_to35",
+        "su3_to35_check",
+        "su3_d1_36",
+        "g2_radial",
+        "g2_radial_check",
+        "su3_through_36",
+        "su3_through_36_checks",
+        "bc_28",
+        "bc_product_all",
+        "so_sp_three_ranks",
+        "paired_three_fates",
+        "paired_three_physical",
+        "paired_four_fates",
+        "paired_four_physical",
+        "paired_four_33",
+        "paired_four_33_physical",
+        "g2_through_30",
+        "g2_through_30_image",
+        "g2_through_30_checks",
+        "rank_three_classical_29",
+        "rank_three_first_29",
+        "sp2_census_31",
+        "sp2_singlet_30",
+        "sp2_all_32",
+        "su4_all_29",
+        "sp4_degree17",
+        "so9_odd_compact",
+        "g2_through_31",
+        "so9_length_sixteen",
+        "so9_length_sixteen_replay",
+        "four_colour_level_thirty",
+        "four_colour_level_thirty_checks",
+        "adjoint_square_checks",
+        "triality_through_24",
+        "triality_receipt_24",
+        "exceptional_through_27",
+        "exceptional_receipt_27",
+        "five_through_27",
+        "five_receipt_27",
+        "sp3_30_generator",
+        "sp3_30_division",
+        "sp3_30_replay",
+        "su4_31_last",
+        "su4_31_checks"
       ],
-      "next_action": "Compute the residual ranks on the determinant-partner multiplicity spaces and the possible second-order maps with their complete homogeneous corrections.",
+      "next_action": "Complete the remaining level-36 windows and check every named frontier record against the exact lower-page quotients.",
       "id": "L-D10",
       "track": "E",
       "points": 1,
@@ -2077,7 +2693,7 @@
         "L-D06"
       ],
       "receipts": [],
-      "assessment": "Including the unit, the exact final dimensions total 4171675 on 6014 of 7364 three-colour charges and 3912045 on 4403 of 5543 four-colour charges. The 75 latest three-colour charges are permanent. The other full-window blocks and the named targets remain open. The separately pinned second reverse Ward calculation also settles the two narrow degree-twelve incoming channels, retaining all 64 components; its earlier seven-dimensional improvement is not added twice to later census totals."
+      "assessment": "Through SU3 level 36 the sole rank-one first differential on a pair of length-eleven singlets leaves 248278031 of 248278033 dimensions. All 87038125 dimensions survive through SU4 level 31 under the formal hypotheses. The marked Laurent quotient has dimension 479. Through G2 level 31 five first maps pair 1170 components, leaving 10228024 of 10230364. At G2 level 36 the length-eleven singlet is absent and the length-thirteen singlet is lifted by d2. Its free radial representative requires Q2 even for classical closure of the second residual. The mixed SO11 and SO13 third-map ranks are 1, 1 and 2. The paired sector at level 4r+12 has first ranks two and zero in SO(2r+1) and Sp(r) at every rank r from four. At rank three the paired sector gives first ranks one and zero. The full SO7 and Sp3 windows through 29 agree after 5283 orthogonal pairs and no symplectic lifts. All 20623082 dimensions at Sp3 through 30 survive, with marked Laurent quotient 870. At rank four the full windows through 33 agree after 76260 orthogonal pairs and no symplectic lifts. At Sp4 all 198308979 dimensions through 34 survive, including two copies of EDBBB at length thirteen. At SO9 level 34 the first ranks from GFD are two and three at lengths twelve and fourteen. The single copy at EDBBB of length thirteen survives. At length sixteen the KCC to JBBB first rank is one, leaving 87 and 5 copies. The Sp2 first differential gives 1, 6 and 18 pairs at levels 30, 31 and 32, leaving 25476343 dimensions. Through 27 all 16613879 SU5 classes survive formally. The SO8 triality zero and the first pair at 24 leave 1753747 survivors. For F4 the first rank one at GCC pairs 15 components at 26 and 90 at 27, leaving 2140743. The full eleven-group census and all named decisions remain required."
     },
     {
       "title": "Known protected sectors are rigorously removed from the instanton search",
@@ -2119,14 +2735,20 @@
     {
       "title": "One complete physical instanton source/target channel is fixed",
       "scope": "SU3 R-007 and every allowed incoming/outgoing primary in its charge channels, including the new length-seven quotient.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "r007_all_order",
         "generator_count",
         "np_open",
-        "explicit_su3_generator"
+        "explicit_su3_generator",
+        "su3_primary_scope_20261220",
+        "su3_primary_20261220",
+        "su3_primary_dictionary_20261220",
+        "su3_primary_forms_20261220",
+        "su3_primary_ward_20261220",
+        "su3_primary_replay_20261220"
       ],
-      "next_action": "Use the explicit B05 generator and all-order formal source data to solve the full SU3 physical primary/mixing conditions in one normalization.",
+      "next_action": "Use the entire normalized channel in the microscopic current calculation, including all 126 primary entries before flavour repetition.",
       "id": "L-E03",
       "track": "F",
       "points": 1,
@@ -2139,18 +2761,87 @@
         "F-D02",
         "F-E03"
       ],
-      "receipts": [],
-      "assessment": "R-007 and several targets survive formally. B05 now supplies the explicit remaining algebraic generator, but the completed SU3 physical primaries, complete mixing, forms and all symmetry-compatible partners remain open."
+      "receipts": [
+        {
+          "command": "cd algorithms/su3_primary_20261220 && python3 -B -u run.py --scratch /tmp/su3-primary-cold",
+          "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+          "path": "algorithms/su3_primary_20261220/receipt.txt",
+          "sha256": "07842a8d986910dad2d9115cd11a55bfcd00c8d19b26160ecb4eaf08da5093bf",
+          "exit_code": 0,
+          "independent_review": "The original R-007 norm 2404682560 agrees on 268924032 literal matchings. A separate Fierz calculation gives 5171748864 for the raw dotted candidate. Dense solves at 251 and 239 and a direct unpartitioned integer check agree with the rational matrices. Path and radial conventions are shared.",
+          "other_sha256": {
+            "CHANNEL.md": "a65e9549d346e8a3b9e898b2587f17045ea424a844885943af1b299a870e9cfb",
+            "RADIAL.md": "11e4584007258f276d917b66354bfb3775a21e5208b98d2fcc97a5492ca40602",
+            "README.md": "78e64047372e2666f1fdc6f673168b74ff8553b686e0d7ca9a06c8c5e60ce5ca",
+            "REGISTRATION.md": "a0ef11f2d0a0d045f079750519d215a8a82cea3867369494998292f0c7e05633",
+            "WARD.md": "aa12e09ccf5bb7facf24c697b02ffdde039499ecb847affd4c0232b30c892444",
+            "anchors.cpp": "b14e1dbe75c420893ef41d68bd5a26b8a076025e62bf26cbce0fcc07746109c6",
+            "batch.hpp": "18fa6e01f07ade7d770c43eb752af957c0c3aca094ab6e65220704f975ddb67c",
+            "census.json": "0c32fbdaa6ce178e8bcba35838beaff49b0bc8497f635b7a074bc94672064ea3",
+            "census.py": "7bd9b7e5a72c298dd4192cdfa2754a44356536a1fe36f94811a6091fa0be24c5",
+            "checks/review.cpp": "9ce6ea15ac5dbcca6dc888d3d5c2354ed5c3434bbec559fa2a0c5681f59e9582",
+            "checks/review.py": "773e7793c076e7c3ae066fb31633500b945037ba8aa95e283843bdbfce7d72d0",
+            "checks/sector.py": "4a4970a39bf90e41c05ae8d830e6d0da2fafe3df985e8391c4ad12c68deb88ea",
+            "colour_norm.py": "9aa63c8cc88c58b8613934f5852ceb77dda2ad4dde3d61623326770e9cfe92e5",
+            "comparison/candidate.py": "caaba5f1277500d4017610a0439a006e927f5c8862c6a0ec10dd390e45b20243",
+            "comparison/check.py": "32fae1d1af50062ebb22cf3d1a4cbe859ab33b490cd70345e1431118edd49e0b",
+            "comparison/fierz.py": "4ed3ac66ea45a26147345b4d936adede3d9a2860d351e5a90c9d64e35afb04ca",
+            "comparison/partner.cpp": "e59b6e882e924a3f58b9e1721b6e18114f6dd130990bb3a7cae2cb77f3f17683",
+            "comparison/result.json": "785c0a74073fb470cffe505ed2942bc11f04ef9493d436ec3a88cd3d0864ae44",
+            "controls.hpp": "fb9daa2476b7673dcd1e530bd90ea3db249138507da8e7709b77afae33205c1a",
+            "form.cpp": "7f26b7592f3a84bdf9ee15719b432f56ee1db32c9b26c4142159422567cfd264",
+            "form.hpp": "ec8507805ed62ff27c72557e5d44823a722214eebad90e33b66abaf860532fce",
+            "ingest.hpp": "9a18907cd810352be40ae856ddd9ec79776337997a9f9e96128887d374bf8f31",
+            "lines.cpp": "5d93739db228576538b361dbbea0224a9c5f03c8636fec9d3a76159cd622c873",
+            "ordered.py": "27f779d1d086be0abe61493b4b1b0975c0afc0eb8bf52bee639bed3402d05f7a",
+            "parent.py": "08df7725dd51183849e1efc80700a11fc5c7637603a27c5b7ddce4404e2b38c9",
+            "qpanel.cpp": "c103d19d3604d93fbba1e48b173af0ccb9896253d32f642acc96ac5561de299c",
+            "radial.json": "096e595748711bf2a7dc2ce8c8cd6c56216db1dfd38c2b7916fbbd448d601385",
+            "radial.py": "5169bff8ac6a6491ed3cc2b1e9d52627172461c15c07a75e20391ad8b35d936b",
+            "rational.hpp": "efe01d48d8824f3bfb676294930441e99c55ee0f12cb7c39d4b26e780ee9a461",
+            "rbuild.py": "8347ac13bd13f38c6f8867c50c65556af6130016c97ba6090905dedbb8f0b96b",
+            "rcolour.py": "7e97dac4b2f7b6d35e26035bc8088c5083f0de8421706e8e106eefc6a4f1464a",
+            "recipes.hpp": "7411bdf817091d6ae73948c83550354d05daf81a9e60fa1f1e11f3cf81390d01",
+            "return.json": "c662eddd8fc5edb342660a12e5238620c6e97471bd523a670a3a40026deddd0a",
+            "return_test.py": "8864580840d9c30531cc8b2a5433d3356f413c3f8d0c8efea1e46d5ed6f00500",
+            "review.py": "68721753ec73f186658e1f8d085c01c03cbf7b0737061d10299cb876899d7160",
+            "run.py": "a508d25e9af719c0b24cdee0022abe287b6961156b42e7f2dd1fe4f8e1d22924",
+            "seed.py": "9299465530d013f8231a5e461be910186514a647dffd1ba56dc3331c354045b5",
+            "singletons.py": "8ccca9f3d923276f8d0ea6a8fc0e1a2f2d46281c9ce9310e9fa35103128acf09"
+          }
+        },
+        {
+          "command": "cd algorithms/su3_primary_20261220 && python3 -B checks/sector.py && python3 -B checks/review.py /tmp/su3-primary-cold",
+          "commit": "299e58073a5ee74a4fb1752e7997328d4b61acf3",
+          "path": "algorithms/su3_primary_20261220/receipt.txt",
+          "sha256": "07842a8d986910dad2d9115cd11a55bfcd00c8d19b26160ecb4eaf08da5093bf",
+          "exit_code": 0,
+          "independent_review": "Every submitted input and source checksum was checked. The direct review reads the complete serialized coefficient arrays and uses the original integer triangle without the production solver. Earlier sign and extension failures are retained.",
+          "other_sha256": {
+            "checks/sector.py": "4a4970a39bf90e41c05ae8d830e6d0da2fafe3df985e8391c4ad12c68deb88ea",
+            "checks/review.py": "773e7793c076e7c3ae066fb31633500b945037ba8aa95e283843bdbfce7d72d0",
+            "checks/review.cpp": "9ce6ea15ac5dbcca6dc888d3d5c2354ed5c3434bbec559fa2a0c5681f59e9582",
+            "radial.json": "096e595748711bf2a7dc2ce8c8cd6c56216db1dfd38c2b7916fbbd448d601385",
+            "comparison/result.json": "785c0a74073fb470cffe505ed2942bc11f04ef9493d436ec3a88cd3d0864ae44"
+          }
+        }
+      ],
+      "assessment": "The SU3 R-007 channel has complete physical survivor multiplicities 268, 560 and 644, with 1, 14 and 8 lowest weights and ten flavour components per copy. All forms and mixing columns are fixed by the rational calculation and their physical perturbative continuation. The length-seven quotient returns with coefficient 1920 from a level-24 singlet. The separated Ward proof covers all charges through 30 under the stated perturbative physical hypotheses."
     },
     {
       "title": "The charge-one microscopic Ward insertion is complete",
       "scope": "The physical channel fixed in E03.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "np_open",
-        "np_physics"
+        "np_physics",
+        "r007_mark_plan_20261220",
+        "r007_mark_20261220",
+        "r007_current_20261220",
+        "r007_scalar_20261220",
+        "r007_mark_check_20261220"
       ],
-      "next_action": "Write a complete insertion/face/contact inventory before evaluating another isolated topology.",
+      "next_action": "Retain the common subtraction and chirality when extending to other physical sectors.",
       "id": "L-E04",
       "track": "F",
       "points": 1,
@@ -2161,17 +2852,39 @@
         "L-E02",
         "L-E03"
       ],
-      "receipts": [],
-      "assessment": "Zero-mode and selected-topology controls exist. The full microscopic current action is absent."
+      "receipts": [
+        {
+          "command": "cd algorithms/instanton_current_20261220 && python3 -B -S verify.py && python3 -B -S review.py",
+          "commit": "6b677a09c929df66d1c13eec0e5a7ea301d7c888",
+          "path": "algorithms/instanton_current_20261220/receipt.txt",
+          "sha256": "fb0e7028451364bb679fa6c5387a697d7b14e392217392d146dbfe5ff88dc48a",
+          "exit_code": 0,
+          "independent_review": "This uses the same physical frame and coupling with constant sources, no marginal mark. The two torus computations and the independent native primary subtraction agree. The proof uses the ordinary weak-cusp sector expansion and includes both orientations under those hypotheses.",
+          "other_sha256": {
+            "REGISTRATION.md": "b6394490f4c34299a7e845c5b82755f310df830606872cea64d32d0b23fef22b",
+            "README.md": "82000cd6efd41923f5e0c8a455e5bbcc4d651484944faf1232da56aa8deaa12e",
+            "INSERTION.md": "746c82c18bf590508717a5bbbd0ada1a248e93f3f939c1f63a2e43117b247603",
+            "DRESSINGS.md": "73990160f987dd6f91dba950b1374a31ba22f1ad4b0f8bfce9bf87de19b58b9f",
+            "verify.py": "024fab9a58cec8c0ede770da67d0481509c2805f6d967909931891f9eb711c79",
+            "review.py": "35431356dcea5e7931bc145860550198286d841f4a719b53bd605b8ca2436cde"
+          }
+        }
+      ],
+      "assessment": "The regulated marked insertion evaluates the complete sum of current graphs, contact and face terms on the physical R-007 channel. The annular Ward extension leaves only the two endpoint connections and the conserved current line. All their contributions are controlled after transfer under the stated local SCFT hypotheses."
     },
     {
       "title": "One genuine N4 instanton channel is decided",
       "scope": "The complete physical source-target sector from E03 and E04.",
-      "status": "open",
+      "status": "met",
       "evidence": [
-        "np_open"
+        "np_open",
+        "r007_current_20261220",
+        "r007_mark_plan_20261220",
+        "r007_mark_20261220",
+        "r007_scalar_20261220",
+        "r007_mark_check_20261220"
       ],
-      "next_action": "Evaluate the complete insertion on the normalized physical channel and reduce only by proved boundaries.",
+      "next_action": "Keep the distinction between the chiral selection and the opposite orientation outside this channel.",
       "id": "L-E05",
       "track": "F",
       "points": 1,
@@ -2181,18 +2894,40 @@
       "dependencies": [
         "L-E04"
       ],
-      "receipts": [],
-      "assessment": "No microscopic nonzero BPS instanton pairing is certified. A complete zero result earns a channel-resolution point but never a positive-lift label."
+      "receipts": [
+        {
+          "command": "cd algorithms/instanton_current_20261220 && python3 -B -S verify.py && python3 -B -S review.py",
+          "commit": "6b677a09c929df66d1c13eec0e5a7ea301d7c888",
+          "path": "algorithms/instanton_current_20261220/receipt.txt",
+          "sha256": "fb0e7028451364bb679fa6c5387a697d7b14e392217392d146dbfe5ff88dc48a",
+          "exit_code": 0,
+          "independent_review": "This uses the same physical frame and coupling with constant sources, no marginal mark. The two torus computations and the independent native primary subtraction agree. The proof uses the ordinary weak-cusp sector expansion and includes both orientations under those hypotheses.",
+          "other_sha256": {
+            "REGISTRATION.md": "b6394490f4c34299a7e845c5b82755f310df830606872cea64d32d0b23fef22b",
+            "README.md": "82000cd6efd41923f5e0c8a455e5bbcc4d651484944faf1232da56aa8deaa12e",
+            "INSERTION.md": "746c82c18bf590508717a5bbbd0ada1a248e93f3f939c1f63a2e43117b247603",
+            "DRESSINGS.md": "73990160f987dd6f91dba950b1374a31ba22f1ad4b0f8bfce9bf87de19b58b9f",
+            "verify.py": "024fab9a58cec8c0ede770da67d0481509c2805f6d967909931891f9eb711c79",
+            "review.py": "35431356dcea5e7931bc145860550198286d841f4a719b53bd605b8ca2436cde"
+          }
+        }
+      ],
+      "assessment": "The full positive charge-one matrices are zero on 1, 14 and 8 primary multiplicities with ten weights each, and on all corresponding descendants. This is a zero-channel decision. It supplies no positive instanton lift."
     },
     {
       "title": "A second method independently checks the instanton decision",
       "scope": "The same normalized channel decided in E05.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "np_open",
-        "np_physics"
+        "np_physics",
+        "r007_scalar_20261220",
+        "r007_mark_check_20261220",
+        "r007_mark_plan_20261220",
+        "r007_mark_20261220",
+        "r007_current_20261220"
       ],
-      "next_action": "Choose the independent method after the first channel is fully specified, before comparing its outcome.",
+      "next_action": "Use the matched physical tests on the remaining instanton window once the perturbative partners are known.",
       "id": "L-E06",
       "track": "F",
       "points": 1,
@@ -2202,19 +2937,49 @@
       "dependencies": [
         "L-E05"
       ],
-      "receipts": [],
-      "assessment": "No physical channel has yet reached the stage where such an independent check is possible."
+      "receipts": [
+        {
+          "command": "cd algorithms/instanton_current_20261220 && python3 -B -S verify.py && python3 -B -S review.py",
+          "commit": "6b677a09c929df66d1c13eec0e5a7ea301d7c888",
+          "path": "algorithms/instanton_current_20261220/receipt.txt",
+          "sha256": "fb0e7028451364bb679fa6c5387a697d7b14e392217392d146dbfe5ff88dc48a",
+          "exit_code": 0,
+          "independent_review": "This uses the same physical frame and coupling with constant sources, no marginal mark. The two torus computations and the independent native primary subtraction agree. The proof uses the ordinary weak-cusp sector expansion and includes both orientations under those hypotheses.",
+          "other_sha256": {
+            "REGISTRATION.md": "b6394490f4c34299a7e845c5b82755f310df830606872cea64d32d0b23fef22b",
+            "README.md": "82000cd6efd41923f5e0c8a455e5bbcc4d651484944faf1232da56aa8deaa12e",
+            "INSERTION.md": "746c82c18bf590508717a5bbbd0ada1a248e93f3f939c1f63a2e43117b247603",
+            "DRESSINGS.md": "73990160f987dd6f91dba950b1374a31ba22f1ad4b0f8bfce9bf87de19b58b9f",
+            "verify.py": "024fab9a58cec8c0ede770da67d0481509c2805f6d967909931891f9eb711c79",
+            "review.py": "35431356dcea5e7931bc145860550198286d841f4a719b53bd605b8ca2436cde"
+          }
+        }
+      ],
+      "assessment": "Independently, the separated scalar Ward identity and exact one-matrix count exclude all images visible on the Cartan. The charge-compatible lowest targets are absent or completely visible in the same normalized R-007 channel."
     },
     {
       "title": "The complete charge-one matrix is known in the instanton window",
       "scope": "SU3 full-jet targets through level 36, SU4 through level 28, plus the named G2/F4 targets in SCOPE.md.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "np_open",
         "np_physics",
-        "generator_count"
+        "generator_count",
+        "su34_physical_windows",
+        "su3_to33_review",
+        "exceptional_partner_exclusion_20261220",
+        "su3_to35_physical",
+        "su3_d1_36",
+        "n4_max_shift",
+        "su3_physical_36",
+        "su3_through_36_checks",
+        "su4_all_29",
+        "four_colour_level_thirty",
+        "four_colour_level_thirty_checks",
+        "su4_31_last",
+        "su4_31_checks"
       ],
-      "next_action": "Extend the first checked channel to all admissible primary pairs in the frozen instanton manifest.",
+      "next_action": "Complete the perturbative census and named frontier in L-D10 before scoring the charge-one window.",
       "id": "L-E07",
       "track": "F",
       "points": 1,
@@ -2227,17 +2992,20 @@
         "L-E06"
       ],
       "receipts": [],
-      "assessment": "Several channels and protected subspaces are excluded, but the complete physical matrix is open."
+      "assessment": "Under the physical current, weak-cusp and Ward assumptions the charge-one matrices vanish for SU3 through 36 and SU4 through 31. The named G2 third power and F4 fifth power have no physical partners. The scored prerequisite L-D10 remains open."
     },
     {
       "title": "Higher instanton orders are controlled by a theorem",
       "scope": "One explicitly fixed nontrivial nonscalar survivor family, starting with the R-007 channel if nontrivial.",
-      "status": "open",
+      "status": "partial",
       "evidence": [
         "np_open",
-        "np_physics"
+        "np_physics",
+        "r007_current_20261220",
+        "r007_scalar_20261220",
+        "r007_mark_check_20261220"
       ],
-      "next_action": "Derive a multi-instanton recursion or exact physical identity and test the first two new charges independently.",
+      "next_action": "Complete the prerequisite L-E07 matrix before crediting this gate.",
       "id": "L-E08",
       "track": "F",
       "points": 1,
@@ -2249,7 +3017,7 @@
         "L-E07"
       ],
       "receipts": [],
-      "assessment": "There is no all-instanton control of a general nonscalar family in the public record."
+      "assessment": "At R-007 the ordered charge-two and charge-three corrections and all positive-order recursion are proved. The scalar method also excludes both orientations and mixed orders there. L-E07 still awaits its perturbative prerequisite."
     },
     {
       "title": "A permitted physical chaos diagnostic is defined",
@@ -2381,12 +3149,17 @@
     {
       "title": "Two physical probes are fully computed on usable survivor blocks",
       "scope": "The prospectively fixed complete blocks from G01; sample sizes follow the power requirement in G02.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "fortuity",
-        "chaos_paper"
+        "chaos_paper",
+        "su3_probes_plan_20261220",
+        "su3_probes_domain_20261220",
+        "su3_probes_matrices_20261220",
+        "su3_probes_result_20261220",
+        "su3_probes_replay_20261220"
       ],
-      "next_action": "Generate a complete survivor block large enough for the predeclared test and evaluate both physical observables.",
+      "next_action": "Use the same physical probes on prospectively selected blocks for the separate scaling test.",
       "id": "L-G03",
       "track": "G",
       "points": 1,
@@ -2398,17 +3171,61 @@
         "L-G01",
         "L-G02"
       ],
-      "receipts": [],
-      "assessment": "No complete physical probe matrices are public. The one-dimensional omega block has zero adjacent gaps and cannot provide a spacing sample."
+      "receipts": [
+        {
+          "command": "cd algorithms/physical_probes_20261220 && python3 -B -u run.py /tmp/su3-physical-probes",
+          "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+          "path": "algorithms/physical_probes_20261220/receipt.txt",
+          "sha256": "129fd063d706790895027a0b7634b1ca5c02d9ecdf97f7e7605dde407cfa6807",
+          "exit_code": 0,
+          "independent_review": "Full signed words reproduce every terminal coupling. Reversing the contraction order leaves the rational arrays unchanged. Kronecker products at 1000033 verify all 61353 within-length entries. The independent residual test uses the unrounded rational pencil in two bases.",
+          "other_sha256": {
+            "MARKS.md": "e784facec7f16d5fe5902c199d9fcb3ef5a312e79e8bc1f515e2e9d44fbb525d",
+            "PHYSICAL.md": "a299d88957f3647d313634740f2bf9de1c3f3b7deb329c1407b1a04232f4bb4d",
+            "README.md": "a52c5ad54a230d6f629030d43a2b548627c6ce4d10d6059a6f940e6170962c09",
+            "REGISTRATION.md": "df6603f91b184bdd15243e9c45f63f81f27599f09f442544c95a9c673efcefd0",
+            "STATISTICS.md": "dd38afc6d229b7e99301176543ab87873feacfc8f0082bd1cc37e1e0e29dec7f",
+            "branch.py": "1cb0667267d45278044f7382262d38c950ed5f6dfe613d1554d1ff73e2371038",
+            "check_words.py": "7ac265a9173f71f393471516fade566aad0d2ccf891f2c50039a4bc17fafa954",
+            "data/branch.json": "3d394f8e454180d22a3302dd9d51da6d7df01aaaa2e590940812a3d0948c5a08",
+            "data/energy.vectors.gz": "c5293a4561ae0f9af6a817eb5739d4dfcab00cd870f18d24a10acd79926f4807",
+            "data/forms.json.gz": "9f74861a65abda694c706848bfa0cd2da9e791891f2785e2812f0198f9185dff",
+            "data/internal.vectors.gz": "5e9302e01ee78cc1dc8c76313cf10f3e58c5db00952e06bc59b7873f67fc6c1f",
+            "data/random.jsonl.gz": "68f2360545eff329f1dcbb3a6b6b9c29ea1e545c55079162e499d0462a5f2f84",
+            "data/references.json": "c437eae21c5044ec7e4bffffacced1e1442c935546cd017e2a9634dc2bcb2534",
+            "data/spectrum.json": "0b31d145956f3389564307ebcae431db5a1523703de91f2d8392b522b3973d0a",
+            "data/structured.jsonl.gz": "19da2f63614a66ea7f62f44cb21e76badda86aacdc846bb9a0b5d9a3aa27860e",
+            "forms.py": "91fdacecf54a79e9d14f3e456f7dd4daf12db2d685ef75b49b5749bbb2674421",
+            "inputs.json": "feb111336eee9452f2f3c9c273fc6f3c98dc37508978b3f668fea77835d70765",
+            "marks.cpp": "c36927d5f4188eb55453b1b2178c2d66c3daf8a4dacf926fb1b09e204d6000c2",
+            "reference.py": "98cbd604cff055e4cf69987c1ce938ddb1203595ca85615d357ee660c391d6ac",
+            "residual.cpp": "f7cf799e56b8cf026267ce9f6e13131c0058d0eac70d6482ce03d0ff22e5c415",
+            "review_forms.py": "0038fe50bb1926cecb852387d0b33bf1c81b5ce727c2de695dc06a37ac9d68ca",
+            "review_statistics.py": "361e5476c795ed1c646e4ad20a77ab594d991b16b08f3ce160c48bf8a788d7f7",
+            "run.py": "e61c7cc223a6ef5aa09dd1bc0c558668cb64f2acb1378fb3782de53de509936b",
+            "seeds.txt": "0ce4d9aa0c5e3cea505a559a3372447cdd3ace142ea62a47274c62344cef91b7",
+            "solve.py": "7420a8a190714252f45a7fb81ab3efa7b5e308d65f85da2f1655fbc7f577d943",
+            "spectrum.py": "b151c02eae1291179bfa91954714d544f53b4ecb4d6e42177e2b365d4876f9a6",
+            "states.cpp": "52fc0875ffe10d19abf16024c6951f45445f4c7c2b2408b6604ab1410cc44b65",
+            "statistics143.py": "282161befc662d7204e63071fe48e5e1cb9fe37ed7b19790d1ab098fd3dd8d4d"
+          }
+        }
+      ],
+      "assessment": "The registered SU(3) level-26 direct correlators include all 145 multiplicities with three flavour components and the complete physical Gram in the fixed-rank weak limit. Each probe has 143 distinct levels in the scalar-commutant sector and two distinct isolated levels. Limiting length selection, all mixed entries, renormalization and the discrete weak-cusp hypotheses are explicit."
     },
     {
       "title": "A finite-block chaos test has reproducible statistical conclusions",
       "scope": "The complete target and control datasets from G02/G03.",
-      "status": "open",
+      "status": "met",
       "evidence": [
-        "chaos_paper"
+        "chaos_paper",
+        "su3_probes_result_20261220",
+        "su3_probes_statistics_20261220",
+        "su3_probes_replay_20261220",
+        "su3_probes_plan_20261220",
+        "su3_probes_matrices_20261220"
       ],
-      "next_action": "Run the frozen analysis once on the complete dataset and preserve every result, including failed hypotheses.",
+      "next_action": "Retain the mixed outcome. A scaling result requires the independent L-G05 coverage and control.",
       "id": "L-G04",
       "track": "G",
       "points": 1,
@@ -2419,18 +3236,64 @@
         "L-G02",
         "L-G03"
       ],
-      "receipts": [],
-      "assessment": "No target spectra or statistical analysis were located in the audited public files."
+      "receipts": [
+        {
+          "command": "cd algorithms/physical_probes_20261220 && python3 -B -u run.py /tmp/su3-physical-probes",
+          "commit": "6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533",
+          "path": "algorithms/physical_probes_20261220/receipt.txt",
+          "sha256": "129fd063d706790895027a0b7634b1ca5c02d9ecdf97f7e7605dde407cfa6807",
+          "exit_code": 0,
+          "independent_review": "The independent checker reconstructs both reference ensembles and sums 577818 ratio intervals and 504054 long intervals over 4098 spectra. Integer and interval tests agree. Replays use the same seeds and do not add statistical trials.",
+          "other_sha256": {
+            "MARKS.md": "e784facec7f16d5fe5902c199d9fcb3ef5a312e79e8bc1f515e2e9d44fbb525d",
+            "PHYSICAL.md": "a299d88957f3647d313634740f2bf9de1c3f3b7deb329c1407b1a04232f4bb4d",
+            "README.md": "a52c5ad54a230d6f629030d43a2b548627c6ce4d10d6059a6f940e6170962c09",
+            "REGISTRATION.md": "df6603f91b184bdd15243e9c45f63f81f27599f09f442544c95a9c673efcefd0",
+            "STATISTICS.md": "dd38afc6d229b7e99301176543ab87873feacfc8f0082bd1cc37e1e0e29dec7f",
+            "branch.py": "1cb0667267d45278044f7382262d38c950ed5f6dfe613d1554d1ff73e2371038",
+            "check_words.py": "7ac265a9173f71f393471516fade566aad0d2ccf891f2c50039a4bc17fafa954",
+            "data/branch.json": "3d394f8e454180d22a3302dd9d51da6d7df01aaaa2e590940812a3d0948c5a08",
+            "data/energy.vectors.gz": "c5293a4561ae0f9af6a817eb5739d4dfcab00cd870f18d24a10acd79926f4807",
+            "data/forms.json.gz": "9f74861a65abda694c706848bfa0cd2da9e791891f2785e2812f0198f9185dff",
+            "data/internal.vectors.gz": "5e9302e01ee78cc1dc8c76313cf10f3e58c5db00952e06bc59b7873f67fc6c1f",
+            "data/random.jsonl.gz": "68f2360545eff329f1dcbb3a6b6b9c29ea1e545c55079162e499d0462a5f2f84",
+            "data/references.json": "c437eae21c5044ec7e4bffffacced1e1442c935546cd017e2a9634dc2bcb2534",
+            "data/spectrum.json": "0b31d145956f3389564307ebcae431db5a1523703de91f2d8392b522b3973d0a",
+            "data/structured.jsonl.gz": "19da2f63614a66ea7f62f44cb21e76badda86aacdc846bb9a0b5d9a3aa27860e",
+            "forms.py": "91fdacecf54a79e9d14f3e456f7dd4daf12db2d685ef75b49b5749bbb2674421",
+            "inputs.json": "feb111336eee9452f2f3c9c273fc6f3c98dc37508978b3f668fea77835d70765",
+            "marks.cpp": "c36927d5f4188eb55453b1b2178c2d66c3daf8a4dacf926fb1b09e204d6000c2",
+            "reference.py": "98cbd604cff055e4cf69987c1ce938ddb1203595ca85615d357ee660c391d6ac",
+            "residual.cpp": "f7cf799e56b8cf026267ce9f6e13131c0058d0eac70d6482ce03d0ff22e5c415",
+            "review_forms.py": "0038fe50bb1926cecb852387d0b33bf1c81b5ce727c2de695dc06a37ac9d68ca",
+            "review_statistics.py": "361e5476c795ed1c646e4ad20a77ab594d991b16b08f3ce160c48bf8a788d7f7",
+            "run.py": "e61c7cc223a6ef5aa09dd1bc0c558668cb64f2acb1378fb3782de53de509936b",
+            "seeds.txt": "0ce4d9aa0c5e3cea505a559a3372447cdd3ace142ea62a47274c62344cef91b7",
+            "solve.py": "7420a8a190714252f45a7fb81ab3efa7b5e308d65f85da2f1655fbc7f577d943",
+            "spectrum.py": "b151c02eae1291179bfa91954714d544f53b4ecb4d6e42177e2b365d4876f9a6",
+            "states.cpp": "52fc0875ffe10d19abf16024c6951f45445f4c7c2b2408b6604ab1410cc44b65",
+            "statistics143.py": "282161befc662d7204e63071fe48e5e1cb9fe37ed7b19790d1ab098fd3dd8d4d"
+          }
+        }
+      ],
+      "assessment": "Both SU(3) probes reject the structured reference in the adjacent statistic and the random reference in the long statistic. The fixed result is mixed or inconclusive. All 4096 matched references, 4098 spectra, eight comparisons and integer residual checks are supplied. The claim is confined to the fixed-rank weak limit."
     },
     {
       "title": "Rank, charge and coupling dependence are resolved",
       "scope": "At least three distinct non-Abelian ranks, three growing-charge blocks per rank and both physical probes.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "chaos_paper",
-        "fortuity_paper"
+        "fortuity_paper",
+        "orientation_freeze_20261220",
+        "orientation_control_20261220",
+        "orientation_blocks_20261220",
+        "orientation_scaling_20261220",
+        "orientation_response_20261220",
+        "orientation_measurements_20261220",
+        "orientation_review_20261220"
       ],
-      "next_action": "Extend the same normalized physical observable along the frozen rank/charge sequence.",
+      "next_action": "Keep the fixed-rank weak limit separate from any claim at simultaneous finite coupling and large rank. The earlier SU3 spacing test remains mixed.",
       "id": "L-G05",
       "track": "G",
       "points": 1,
@@ -2441,18 +3304,49 @@
         "F-D02",
         "L-G04"
       ],
-      "receipts": [],
-      "assessment": "There is no growing physical chaos dataset, and no controlled continuation from weak coupling to the black-hole regime."
+      "receipts": [
+        {
+          "command": "cd algorithms/orthogonal_probes_20261220 && tmp=$(mktemp -d) && c++ -std=c++17 -O3 selection.cpp -o \"$tmp/selection\" && c++ -std=c++17 -O3 branches.cpp -o \"$tmp/branches\" && \"$tmp/selection\" > \"$tmp/count\" && cmp \"$tmp/count\" selection.txt && \"$tmp/branches\" < \"$tmp/count\" > \"$tmp/checked\" && cmp \"$tmp/checked\" branches.txt && python3 -B -S measure.py && python3 -B -S review.py",
+          "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+          "path": "algorithms/orthogonal_probes_20261220/receipt.txt",
+          "sha256": "8467357fe4e0b80c6de6a738174b9903f5be5dbc043fe69d42316ba489097a52",
+          "exit_code": 0,
+          "independent_review": "The hook-length and adjacent exchange computation does not use rectangular transposition sums. A dot-placement check and magnetic trace recover the two ensembles. Traceless symmetric covariance gives a simultaneous false-positive bound below 1/10000000. A draft minor simplification was corrected. Ward and Wick inputs are shared.",
+          "other_sha256": {
+            "REGISTRATION.md": "95f9d612268c3d4da34267dae974fb40ace08c1c081f7b03b08264123c0c044a",
+            "CONTROL.md": "781c0371c48ccc79d42da9edf97d26f022f156b47fec6f3ee690b4a23c636333",
+            "BLOCKS.md": "0e1595699414a975f93276ae231789d72c39bed354cae4588f97ffb3837fa6ff",
+            "RESPONSE.md": "f1ff9d806077f378bec1c6393142fcf13722bd366d45801d404e846c6dfd819d",
+            "README.md": "6b6be4fd6219f639aac08e908e9fec157af330e20380213f3673c50823ac6969",
+            "TEST.md": "f90d084e77bc2f455f0158ccaba1694efed684f720305d249cd7442d826bcbde",
+            "selection.cpp": "0f19b5dfd2278073c0c8d2743895645d579336f64176fd1ea791f87d6df686a9",
+            "selection.txt": "5655aa14d64de194f309828dbaf849f2a05b61ebad1648f69e2a5d0a662821f9",
+            "branches.cpp": "7fa022aede58cbeabaf193ba71ce8954a39c9b4bbdcd4a41d09389548671f526",
+            "branches.txt": "2cc4d660e0e048938895e832aa9ada3219d4813c6427f85b9b4f74e9c2c8c789",
+            "data.json": "38e248a83d0b73f7b58a2126736608382dc5fed5b4a293d3490f9a38be036077",
+            "measure.py": "aa4d9c42d90fbe9f61a3fa21cd180b0377be91a1fce2232dfafd5cda8b2b6829",
+            "review.py": "5cfaeeac99f9470fbe9305516ea17fa77d692ab41d281fdb0345f72b1f32b06e"
+          }
+        }
+      ],
+      "assessment": "The registered rank pairs 19/20, 22/23 and 25/26 give 54 exact rejections of invariant orientation on three growing charges per rank. The normalized mean contrasts tend to 1/2, 1/2 and 3/10 while the random variance tends to zero. The two original probes coincide in window units here. The angular control supplies another independent probe for k=2 and 3."
     },
     {
       "title": "Fortuity, lifting and chaos are connected by a controlled predictive test",
       "scope": "Complete physical blocks containing classified fortuitous and monotone states, with controlled rank or coupling variation.",
-      "status": "open",
+      "status": "met",
       "evidence": [
         "fortuity_paper",
-        "chaos_paper"
+        "chaos_paper",
+        "orientation_response_20261220",
+        "orientation_measurements_20261220",
+        "orientation_review_20261220",
+        "orientation_freeze_20261220",
+        "orientation_control_20261220",
+        "orientation_blocks_20261220",
+        "orientation_scaling_20261220"
       ],
-      "next_action": "Choose a rank/coupling transition with known state fate and derive its observable prediction before measurement.",
+      "next_action": "Do not infer causal effects of fortuity or a level-spacing law from the tested rank changes.",
       "id": "L-G06",
       "track": "G",
       "points": 1,
@@ -2465,8 +3359,32 @@
         "L-F08",
         "L-G05"
       ],
-      "receipts": [],
-      "assessment": "The connection is motivated by primary literature, but no repository calculation tests it physically."
+      "receipts": [
+        {
+          "command": "cd algorithms/orthogonal_probes_20261220 && tmp=$(mktemp -d) && c++ -std=c++17 -O3 selection.cpp -o \"$tmp/selection\" && c++ -std=c++17 -O3 branches.cpp -o \"$tmp/branches\" && \"$tmp/selection\" > \"$tmp/count\" && cmp \"$tmp/count\" selection.txt && \"$tmp/branches\" < \"$tmp/count\" > \"$tmp/checked\" && cmp \"$tmp/checked\" branches.txt && python3 -B -S measure.py && python3 -B -S review.py",
+          "commit": "e69be3b7c0aa80102d62757fdb8cd44116093296",
+          "path": "algorithms/orthogonal_probes_20261220/receipt.txt",
+          "sha256": "8467357fe4e0b80c6de6a738174b9903f5be5dbc043fe69d42316ba489097a52",
+          "exit_code": 0,
+          "independent_review": "The hook-length and adjacent exchange computation does not use rectangular transposition sums. A dot-placement check and magnetic trace recover the two ensembles. Traceless symmetric covariance gives a simultaneous false-positive bound below 1/10000000. A draft minor simplification was corrected. Ward and Wick inputs are shared.",
+          "other_sha256": {
+            "REGISTRATION.md": "95f9d612268c3d4da34267dae974fb40ace08c1c081f7b03b08264123c0c044a",
+            "CONTROL.md": "781c0371c48ccc79d42da9edf97d26f022f156b47fec6f3ee690b4a23c636333",
+            "BLOCKS.md": "0e1595699414a975f93276ae231789d72c39bed354cae4588f97ffb3837fa6ff",
+            "RESPONSE.md": "f1ff9d806077f378bec1c6393142fcf13722bd366d45801d404e846c6dfd819d",
+            "README.md": "6b6be4fd6219f639aac08e908e9fec157af330e20380213f3673c50823ac6969",
+            "TEST.md": "f90d084e77bc2f455f0158ccaba1694efed684f720305d249cd7442d826bcbde",
+            "selection.cpp": "0f19b5dfd2278073c0c8d2743895645d579336f64176fd1ea791f87d6df686a9",
+            "selection.txt": "5655aa14d64de194f309828dbaf849f2a05b61ebad1648f69e2a5d0a662821f9",
+            "branches.cpp": "7fa022aede58cbeabaf193ba71ce8954a39c9b4bbdcd4a41d09389548671f526",
+            "branches.txt": "2cc4d660e0e048938895e832aa9ada3219d4813c6427f85b9b4f74e9c2c8c789",
+            "data.json": "38e248a83d0b73f7b58a2126736608382dc5fed5b4a293d3490f9a38be036077",
+            "measure.py": "aa4d9c42d90fbe9f61a3fa21cd180b0377be91a1fce2232dfafd5cda8b2b6829",
+            "review.py": "5cfaeeac99f9470fbe9305516ea17fa77d692ab41d281fdb0345f72b1f32b06e"
+          }
+        }
+      ],
+      "assessment": "The one disappearing fortuitous direction changes the weighted contrasts by the registered positive amount at all nine transitions. All mixed terms are retained. The unweighted contrast persists and the absolute population effect tends to zero. This delimits the connection to eigenvector statistics under the physical weak-limit hypotheses."
     }
   ],
   "priority_queue": [

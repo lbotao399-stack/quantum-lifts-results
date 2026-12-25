@@ -1,0 +1,170 @@
+SU(3) and SU(4) protected product image, 21 December 2026, Asia/Shanghai
+From algorithms/su_quantum_20261221/singlet with assertions enabled
+SHA256 paths relative to algorithms
+$ python3 -Bu run.py
+Darwin arm64 3.13.2 0.9.0 2.3.2
+Apple clang version 17.0.0 (clang-1700.6.4.2)
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e frontier_20261220/differential.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce frontier_20261220/field.cpp
+3f04f3dc5a2a5b0050a253a8627188409975662c7a8484be0c036554d65b0e9f frontier_20261220/field.hpp
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 frontier_20261220/paths.hpp
+c9c1704b2976e4e96de26969fcb3d131404b6133de3d10f936baa191aab4c516 frontier_20261220/prefix.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 frontier_20261220/products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 frontier_20261220/rank.cpp
+5d86852c92ed474fa1f2c0bb7cead1a1cf4d6d3f425ec401dd91a6afc60a264c frontier_20261220/rank.hpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b frontier_20261220/slots.cpp
+db36e4052a575a37de765ce54419318e5d82223ec4ccf4673f1571f067a915aa frontier_20261220/tables.py
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe frontier_20261220/tail.cpp
+990dcf667230bac990c7fa4481e5e60598f3c47e2711d09030c5bf2b6fc5ce5b frontier_20261220/tail.hpp
+ec5201888f6ceaa8e73c2010e2def7a4d6f4de1e0c5e9724dad9a8e01e46a3da frontier_20261220/unitary.py
+94e7d886d259d1a1eb31ae1a7cddd6bb3dce34315818dbfe61aa7bcc46e38d10 g2_d2_20261219/checks/components.py
+a808d419bc8b4c4ea282856502aa57fa0c2684fbe193754e923dbcec42b9e800 su3_d1_20261221/verify.py
+b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98 su3_window_20261221/level36/data/su3-36.json.gz
+b32721ff46d5802c05afd57489f4b6fcfd775e241eb8157b9fd4a7a09df99fe1 su3_window_20261221/replay.py
+e77f41d7dbacda855d061dfdb6dccab318611599f54534381d83839239674ef7 su3_window_20261221/solve.cpp
+a02ace663ce66afa32d39b3575e1499683efdf73f7eebcb0b84561cdf72556ee su3_window_20261221/window.py
+6a91d00ba49c31b6b109126a684dd4932855f18cdb664d7989948da08e404797 su_quantum_20261221/singlet/action.cpp
+1ff6f4c80dc5025ed364307b618e44e7e108c110bfc566ab4fff36cc72e93d85 su_quantum_20261221/singlet/contact.hpp
+435059c9b21f278a7c003997d43a8228a0413f455581c14fa69ee8d856d81a71 su_quantum_20261221/singlet/dotted.hpp
+8e22b977c30e2dca5aea5f8c65e0edd6bc321b1e828ce65d0b2896770f6fd936 su_quantum_20261221/singlet/dual.py
+02be69068878acd4a996927abb7c8487b93a26f3460a3147c4dad729bf3d2b48 su_quantum_20261221/singlet/labelled.py
+23a8aeceb8b96eff84c6119d7687fa8995ee44eef65672b9586c7bcae408f092 su_quantum_20261221/singlet/products.cpp
+d7c3479d3f10f4c25189e436d927a3384f854410f343fe351d940516626342da su_quantum_20261221/singlet/run.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+1f872f8eb01d4ae69f2643eb87cdf6b952d78acec40b57b1d83fe723cbe10de0 su_windows_20261220/colour.py
+1 1 25 0 0
+1 2 85 3 6
+1 3 185 14 50
+1 4 325 33 178
+1 5 505 60 450
+1 6 725 95 934
+2 2 869 113 1006
+2 3 1109 158 1324
+2 4 1445 230 2124
+2 5 1877 329 3688
+2 6 2405 455 6344
+3 3 2805 554 7488
+3 4 3365 707 10096
+3 5 4085 914 14908
+4 4 4869 1148 20500
+python3 -B cumulative CPU 2.934 maxrss 21053440
+c++ -std=c++17 cumulative CPU 3.676 maxrss 135577600
+c++ -std=c++17 cumulative CPU 4.344 maxrss 153108480
+c++ -std=c++17 cumulative CPU 5.344 maxrss 190349312
+c++ -std=c++17 cumulative CPU 6.07 maxrss 190349312
+c++ -std=c++17 cumulative CPU 6.982 maxrss 190349312
+c++ -std=c++17 cumulative CPU 8.009 maxrss 190349312
+c++ -std=c++17 cumulative CPU 9.641 maxrss 234225664
+c++ -std=c++17 cumulative CPU 11.816 maxrss 268124160
+Chevalley frames SU3 36 251 1 nodes 40 two steps 470 diagrams 877
+python3 -B cumulative CPU 14.774 maxrss 268124160
+251 finite table 497beafafb3d185d93b362f31683b8c3f9368a68150e8ef887985924211311f5
+CCCBB BBBBB 598 67 rank 0
+CCCBB BBBC 2623 823 rank 8
+CCCBB BBD 3189 1204 rank 10
+CCCBB BCC 4055 1890 rank 15
+mark 3 -> 2 2 via BBBBBAA nonempty 1
+mark 4 -> 2 3 via BBBBAAA nonempty 0
+mark 5 -> 2 4 via BBBAAAA nonempty 0
+mark 5 -> 3 3 via BBBBAAA nonempty 0
+quadratic input 428 with contacts 0 rank 1185 out 227 ambiguity 0
+quadratic input 428 with contacts 1 rank 1192 out 234 ambiguity 0
+product 27710 by 15 on cochains
+earlier rank 0 0 at 2.4 sec 125632512
+earlier rank 1 0 at 2.4 sec 125632512
+earlier rank 2 0 at 2.4 sec 125632512
+earlier rank 3 3 at 2.5 sec 125632512
+earlier rank 4 85 at 2.8 sec 125632512
+earlier rank 5 802 at 8.0 sec 179863552
+earlier rank 6 4587 at 25.2 sec 454262784
+earlier rank 7 12285 at 37.8 sec 864862208
+earlier rank 8 19214 at 43.7 sec 1070120960
+factoring 27710 17846 at 44.3 secs 1070120960
+Last product rank 6, relations 9
+K 37060 by 9 time 64.0 peak 1070120960
+products table cumulative CPU 78.814 maxrss 1070120960
+allow 1192, out 234
+sample 9.4 target entries 1 1
+anticommutator errors 0 at 9.4
+residue 0 out increment 0 total increment 1 time 11.0 peak 162267136
+residue 1 out increment 0 total increment 1 time 12.5 peak 162545664
+residue 2 out increment 0 total increment 1 time 14.6 peak 162545664
+residue 3 out increment 0 total increment 1 time 16.7 peak 162545664
+residue 4 out increment 0 total increment 1 time 18.9 peak 162545664
+residue 5 out increment 0 total increment 1 time 21.0 peak 162545664
+residue 6 out increment 0 total increment 1 time 23.3 peak 162545664
+residue 7 out increment 0 total increment 1 time 25.7 peak 162611200
+residue 8 out increment 0 total increment 1 time 27.9 peak 162611200
+ranks 0 1
+action table cumulative CPU 106.794 maxrss 1070120960
+251 parent 4238 15 d044cce0c7d3795ac813d96f1bacf2713636c53e082d9481971660b6c434c54e
+251 E 15 9 71c73d9b27d8e761f66dc7971ecaf7d1a880212cc95dafe0aeddc4075fe41d1a
+251 K 37060 9 c35ddf64bdb264075ca1d654402ebf8e2bfbe53b8b3c6eec69f7cdcdbce5df6a
+251 P 27710 15 720d398b894b34cda1a86d56abe368c1fcab8d068e383dde070857a22d3c8f2a
+251 image 1481 9 b5d0047259af5050a0e65a7c896d6a16daacb56dbd8fca65e7f07a3badf22f7e
+251 marked 1481 60 e38cd0677b3cd793aba7d9cbc8049c9ec242c8abf67a2bc04c154565131aa180
+251 T 1481 428 0f59ce76cfab589c4c14fd01ffa59bdedea21e11e2af4f962f4d93b67d61062d
+251 boundary 1481 2030 0c1890831a58e54700e428591a9bdab8441aaed54e3b464a8a89e14a7f1ed10b
+251 outgoing 658 1481 86ef4f7a2f242b01832c1cb997f35eaa177e655c3e298d3adda82236f5f1a63c
+251 left nullity 289 column 155 residues [112, 44, 231, 74, 76, 160, 144, 85, 30]
+witness-251.json.gz uncompressed 473ceeba55e1ee14416813a8b4774747dce920e8099fb047d0d88d9920323608
+python3 -B cumulative CPU 110.14 maxrss 1070120960
+Chevalley frames SU3 36 239 1 nodes 40 two steps 470 diagrams 877
+python3 -B cumulative CPU 113.292 maxrss 1070120960
+239 finite table 512c3d6a82159eb59bf9b1733a1a8b339a3e6cc8faecceca32ba9eb55de741ed
+CCCBB BBBBB 598 67 rank 0
+CCCBB BBBC 2623 823 rank 8
+CCCBB BBD 3189 1204 rank 10
+CCCBB BCC 4055 1890 rank 15
+mark 3 -> 2 2 via BBBBBAA nonempty 1
+mark 4 -> 2 3 via BBBBAAA nonempty 0
+mark 5 -> 2 4 via BBBAAAA nonempty 0
+mark 5 -> 3 3 via BBBBAAA nonempty 0
+quadratic input 428 with contacts 0 rank 1185 out 227 ambiguity 0
+quadratic input 428 with contacts 1 rank 1192 out 234 ambiguity 0
+product 27710 by 15 on cochains
+earlier rank 0 0 at 2.7 sec 122978304
+earlier rank 1 0 at 2.7 sec 122978304
+earlier rank 2 0 at 2.7 sec 122978304
+earlier rank 3 3 at 2.7 sec 122978304
+earlier rank 4 85 at 3.1 sec 122978304
+earlier rank 5 802 at 8.6 sec 174817280
+earlier rank 6 4587 at 26.7 sec 527138816
+earlier rank 7 12285 at 40.0 sec 807124992
+earlier rank 8 19214 at 46.3 sec 1051967488
+factoring 27710 17846 at 47.0 secs 1051967488
+Last product rank 6, relations 9
+K 37060 by 9 time 66.6 peak 1051967488
+products table cumulative CPU 179.92 maxrss 1070120960
+allow 1192, out 234
+sample 9.0 target entries 1 1
+anticommutator errors 0 at 9.0
+residue 0 out increment 0 total increment 1 time 10.5 peak 161300480
+residue 1 out increment 0 total increment 1 time 12.0 peak 161464320
+residue 2 out increment 0 total increment 1 time 14.1 peak 161464320
+residue 3 out increment 0 total increment 1 time 16.3 peak 161464320
+residue 4 out increment 0 total increment 1 time 18.4 peak 161464320
+residue 5 out increment 0 total increment 1 time 20.6 peak 161595392
+residue 6 out increment 0 total increment 1 time 22.9 peak 161611776
+residue 7 out increment 0 total increment 1 time 25.3 peak 161611776
+residue 8 out increment 0 total increment 1 time 27.5 peak 161611776
+ranks 0 1
+action table cumulative CPU 207.553 maxrss 1070120960
+239 parent 4238 15 4ae0077ab0d22d77d2f9d610980dc17a2f70f36925642615e68695584afddcda
+239 E 15 9 c31f37cf42a8d85af878e6c8152f8244e595258994426e1e04820cc4bc9af5b8
+239 K 37060 9 e789c1c8564aaeba34503508dd4722ee958bd913dc1b6cd0bb13aff04494eb40
+239 P 27710 15 7da2e5b467b78279f78925bfb5ee0f338a1c951420ffb28cfffe86127076ab09
+239 image 1481 9 72d855749b97edb087d9b71b72ca04a370156136d2d9fedaacebac8b6a0e99b5
+239 marked 1481 60 8033a21d5dc1dac1fbd38ed74b92ded8cdbdb5f3d011d06e453777366db0ba81
+239 T 1481 428 4234e110cc2b641585fb77f81d83c01bbb05a62560855e322cb370eaf8a8f768
+239 boundary 1481 2030 615716cedcaff36a6e80b39c785004f8aaf583598ef1be02e1052fda2853cf65
+239 outgoing 658 1481 d94af30b1f56a76e5686a6e40383031d4bb2fb7ebfebd3be9d9dea6893ef5898
+239 left nullity 289 column 161 residues [234, 30, 114, 137, 226, 188, 227, 204, 213]
+witness-239.json.gz uncompressed a5f621de8d05ad8c0814122379371b2c02800a49bc7ba11056fdfcf324d2e536
+python3 -B cumulative CPU 211.208 maxrss 1070120960
+verified two signed systems
+exit 0
+
+Additional SHA256 digests relative to algorithms
+d5576f98f7c5104b233fe76861a884e83e95198571cb2aa8caddf7b1bd6bb0ad su_quantum_20261221/singlet/witness-239.json.gz
+97d9ea913de227b235f2c9e8f5bed62b26c0037ba6e1782fd577b2dfda9c6241 su_quantum_20261221/singlet/witness-251.json.gz

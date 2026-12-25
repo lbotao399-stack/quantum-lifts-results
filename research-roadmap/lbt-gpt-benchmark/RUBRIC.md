@@ -1,6 +1,6 @@
 # Retired gate IDs
 
-The only active tests are in [the unified programme](../unified/MILESTONES.md). Old links resolve below.
+The [three research goals](../README.md) define the current tests. Old links below resolve to the frozen unified programme.
 
 ### A01
 

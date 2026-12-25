@@ -1,0 +1,77 @@
+F4 through level 27. The full reconstruction includes both scalar
+evaluation checks. Independent Python reconstructions of the first maps
+are in ../adjoint_paths_20261222/receipt.txt.
+
+$ python3 -Bu replay.py full
+81370c45ba885a7730b014b034dff4f9262b13c42ad624f165647d9bbd8daf61 casimir.py
+74ad40650f09036a297b65f498836da8c54dc0d3d32d40e49382c42aae4e6dba ordinary.py
+db61fe017c7280074176cceb304809c622c90342a6932693deee11daf3d09122 replay.py
+ebde652b6d23d96fbf0f05e34d864e45dcc54140e020ae923f738ddc250aafb2 verify.py
+12552cd1cfd55149df30adc96b0533032948c39d1f6ed981ba651bf50e11b87a weyl.py
+8 4 7 7 [8]
+12 3 16 16 [16, 17, 17, 16, 17, 17, 16]
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+351851d4a4f5f30c49533bfdb98791320810317bad4f472004b9f98864c5c521 prefix.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 rank.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+8eb1a001fe11e2bf735f599b5bc3855821c6979f4139ad92a9d1f86ba4bc21db products.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+f991d5cab92dd6334e7ce021dbdb0642bba6c6b5cee2f66b595660ed45ad6ad5 generated.cpp
+0c36b06b5d68317555c483b4ab9f4d1ab7f36c77efc58f31ad27609749bb6346 census.cpp
+c5d613c0528d0649c737b119f687b2cdd33f1602ec9b7b7dcf806b09a5c0c1c4 first.cpp
+a82a54a19aef7d7e5381aa742bab812c275a461d6f581b53d5fcbc4cc5a30c03 fan.patch
+F4 14 127 36
+9d52c4082b1ea9e2457979305b269fe621b4147964e2f71fb7b1a8918c9bc889 cas
+F4 28 251 127 3853 21556 coupled 2.051548
+F4 28 251 325 shapes 2.566769
+b1d37e7cb6c43f203bb9f6361c3d6f69a9d205c490deda6b035eca521f7f591d unsigned
+251 GCC -> FBBB n 969 incoming 705 outgoing 259 source 5 target 151 incoming 149 H 2 augmented 150 rank 1 first -48
+PASS 275 diagrams prime 251 in 909.810 CPU seconds, 857751552 bytes
+97be3a7df3abebeefe88ca6f423da04f00e9b4c6e11377de8bf4694ef193da08 rows-251.jsonl.gz 2994 multiplicities
+F4 28 239 127 3853 21556 coupled 2.166512
+F4 28 239 325 shapes 2.702283
+f41862f0313018c6a5b11bfbb359209e403622a649ebf70e219930e8b4703543 unsigned
+239 GCC -> FBBB n 969 incoming 705 outgoing 259 source 5 target 151 incoming 149 H 2 augmented 150 rank 1 first 43
+PASS 275 diagrams prime 239 in 852.617 CPU seconds, 906264576 bytes
+07a999a1ed2434b824353b3dee30ecfffcc6eeb7b83d7657fe87e1f5d562a076 rows-239.jsonl.gz 2994 multiplicities
+
+$ python3 -Bu verify.py
+ebde652b6d23d96fbf0f05e34d864e45dcc54140e020ae923f738ddc250aafb2 verify.py
+97be3a7df3abebeefe88ca6f423da04f00e9b4c6e11377de8bf4694ef193da08 rows-251.jsonl.gz 2994 multiplicities
+07a999a1ed2434b824353b3dee30ecfffcc6eeb7b83d7657fe87e1f5d562a076 rows-239.jsonl.gz 2994 multiplicities
+FDC cochains 1649 H 7 marked 4 translated DD 3 translated quadratic 2 relations 2 1 products 6
+HDA cochains 626 H 17 marked 14 translated DD 2 translated quadratic 1 relations 1 0 products 16
+GCC cochains 969 H 5 marked 4 translated DD 0 translated quadratic 0 relations 0 0 products 4
+lowest DD 8 6 2 1 1
+lowest CCC 9 11 1 0 0
+lowest IC 12 17 4 3 3
+lowest FDC 12 1649 7 4 6
+lowest GCC 12 969 5 4 4
+lowest HDA 12 626 17 14 16
+DD scalar slots 6 incoming 4 Weyl 2 H 2
+CCC scalar slots 11 incoming 10 Weyl 0 H 1
+IC scalar slots 17 incoming 13 Weyl 4 H 4
+DCCA scalar slots 67 incoming 66 Weyl 0 H 1
+FBBB scalar slots 151 incoming 149 Weyl 1 H 2
+Possible state shifts from the lowest generators [('GCC', 12, 1, 'FBBB')]
+Full weight check 28085
+{'charges': 4763, 'cochains': 229448143, 'H': 2140953, 'stable': 2058019, 'marked': 2058019, 'outside_proper': 22698, 'primitive_mod_dotted': 7738, 'survivors': 2140743, 'blocks': 50482, 'nonzero': 13358, 'nonzero_cochains': 28085, 'Q0_out': 113653595, 'Q0_in': 113653595, 'dotted': 836781, 'proper': 2118255, 'stable_proper': 2048033, 'dotted_proper': 821821, 'outside_stable': 82934, 'outside_marked': 82934, 'outside_stable_and_proper': 12712, 'd1_out': 105, 'd1_in': 105}
+27 {'charges': 660, 'cochains': 124919392, 'Q0_out': 62036304, 'H': 846784, 'stable': 808496, 'marked': 808496, 'proper': 840610, 'stable_proper': 806784, 'd1_out': 90, 'd1_in': 90, 'Q0_in': 62036304, 'outside_stable': 38288, 'outside_marked': 38288, 'outside_proper': 6174, 'outside_stable_and_proper': 4462, 'dotted': 335486, 'dotted_proper': 332190, 'primitive_mod_dotted': 2878, 'survivors': 846604, 'blocks': 8404, 'nonzero': 2346, 'nonzero_cochains': 4806}
+f59fd85d0d4bbe0f8c5419777b3a41f5097c8fa7a6a2705cd2301f2aea0d2a6f native.csv.gz
+9b03a93aa0d775cb87a00aa27194f12bfc69d161920f0b5f815678d92f3acd5f levels.json
+
+File SHA-256, compressed bytes for .gz files
+6b35c3c83feb2958a9435cb22e82924e2e3dbcead1e9b11ec6c88403b83cf2b1  RANKS.md
+732da6456bdb6bf7ce0efd31f8576e3848e187e9cb924b5ba24853153df939b2  README.md
+81370c45ba885a7730b014b034dff4f9262b13c42ad624f165647d9bbd8daf61  casimir.py
+9b03a93aa0d775cb87a00aa27194f12bfc69d161920f0b5f815678d92f3acd5f  data/levels.json
+48af474d3c70ed2e81e3b8d0ccbdad134d99aae1af1834d5bdea0b2a81a4cd19  data/native.csv.gz
+39af16387bd6d10e77a418c9e0b87873f3e8afeca8bd15d9e6a68e53f050c58e  data/rows-239.jsonl.gz
+7f7c122b05d98476a3a51a98a4b9d927c190154d91f8d2ec2107a38804c41c50  data/rows-251.jsonl.gz
+a82a54a19aef7d7e5381aa742bab812c275a461d6f581b53d5fcbc4cc5a30c03  fan.patch
+c5d613c0528d0649c737b119f687b2cdd33f1602ec9b7b7dcf806b09a5c0c1c4  first.cpp
+74ad40650f09036a297b65f498836da8c54dc0d3d32d40e49382c42aae4e6dba  ordinary.py
+db61fe017c7280074176cceb304809c622c90342a6932693deee11daf3d09122  replay.py
+ebde652b6d23d96fbf0f05e34d864e45dcc54140e020ae923f738ddc250aafb2  verify.py
+12552cd1cfd55149df30adc96b0533032948c39d1f6ed981ba651bf50e11b87a  weyl.py

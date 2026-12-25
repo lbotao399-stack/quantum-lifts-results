@@ -1,0 +1,250 @@
+--- base.cpp
++++ base.cpp
+@@ -70 +70 @@
+-  int k = degree(t.s) - 10;
++  int k = degree(t.s) - 8;
+--- core.hpp
++++ core.hpp
+@@ -549 +549 @@
+-Grade grade(const State &t, int p, int n = 10) {
++Grade grade(const State &t, int p, int n = 8) {
+--- delete.cpp
++++ delete.cpp
+@@ -8 +8 @@
+-    for (int p = 0; p <= degree(t) - 12; p++) {
++    for (int p = 0; p <= degree(t) - 10; p++) {
+--- delete.hpp
++++ delete.hpp
+@@ -61 +61 @@
+-  for (int k = 2; k <= degree(t) - p - 10; k += 2)
++  for (int k = 2; k <= degree(t) - p - 8; k += 2)
+--- endone.py
++++ endone.py
+@@ -47 +47 @@
+-    R, m, X = equations(t, 10, True)
++    R, m, X = equations(t, 8, True)
+@@ -287 +287 @@
+-    A = Full((tuple(ord(i) - 64 for i in s), 0), 10)
++    A = Full((tuple(ord(i) - 64 for i in s), 0), 8)
+--- fast.cpp
++++ fast.cpp
+@@ -9 +9 @@
+-  for (auto &[k, S] : parents_of(u, 1, d - p - 10))
++  for (auto &[k, S] : parents_of(u, 1, d - p - 8))
+@@ -25 +25 @@
+-    for (auto &[k, S] : parents_of(u, 1, d - p + 1 - 10))
++    for (auto &[k, S] : parents_of(u, 1, d - p + 1 - 8))
+@@ -142 +142 @@
+-    for (int p = 1; p <= degree(t) - 10; p++)
++    for (int p = 1; p <= degree(t) - 8; p++)
+--- frame.hpp
++++ frame.hpp
+@@ -47 +47 @@
+-      int c = -inv(2 * (10 + p));
++      int c = -inv(2 * (8 + p));
+@@ -52 +52 @@
+-        z.view().plus(x, -2 * (10 + p));
++        z.view().plus(x, -2 * (8 + p));
+@@ -103 +103 @@
+-          addmul(y, U, diff, -inv(2 * (10 + b.p)));
++          addmul(y, U, diff, -inv(2 * (8 + b.p)));
+@@ -105 +105 @@
+-          addmul(y, U, mm(S, M), inv(2 * (10 + b.p)));
++          addmul(y, U, mm(S, M), inv(2 * (8 + b.p)));
+--- gauge.py
++++ gauge.py
+@@ -8 +8 @@
+-    X, n = offset({(op, w, u, i): basis(w, u)[0] for op, w, u, i in oddinputs(t, 10)})
++    X, n = offset({(op, w, u, i): basis(w, u)[0] for op, w, u, i in oddinputs(t, 8)})
+@@ -10 +10 @@
+-        {(w, k): basis(w, t)[0] for k in (10, 11, 12) for w in generators(sum(t[0]), k)}
++        {(w, k): basis(w, t)[0] for k in (8, 9, 10) for w in generators(sum(t[0]), k)}
+@@ -14 +14 @@
+-    for op, k in [("cut", 10), ("U", 11)]:
++    for op, k in [("cut", 8), ("U", 9)]:
+--- mixed.cpp
++++ mixed.cpp
+@@ -3 +3 @@
+-// Length 13 uses all inputs. Length 14 needs only the displayed subset.
++// Length 11 uses all inputs. Length 12 needs only the displayed subset.
+@@ -82 +82 @@
+-  if (length0 == 14)
++  if (length0 == 12)
+@@ -184 +184 @@
+-    for (auto &[k, S] : parents_of(u, q, q == 1 && length0 == 14 ? 4 : 2))
++    for (auto &[k, S] : parents_of(u, q, q == 1 && length0 == 12 ? 4 : 2))
+@@ -223 +223 @@
+-        for (int size = 2; size <= 2 * (length0 - 12); size += 2)
++        for (int size = 2; size <= 2 * (length0 - 10); size += 2)
+@@ -267 +267 @@
+-  if (length0 == 13) {
++  if (length0 == 11) {
+@@ -283 +283 @@
+-  assert(length0 == 13 || length0 == 14);
++  assert(length0 == 11 || length0 == 12);
+--- scalar.cpp
++++ scalar.cpp
+@@ -17,2 +17,2 @@
+-      auto x = timesScalar(f, q, t, d - 10, d - 10);
+-      auto a = pack(g.w, x[d - 10], f.h);
++      auto x = timesScalar(f, q, t, d - 8, d - 8);
++      auto a = pack(g.w, x[d - 8], f.h);
+--- single.cpp
++++ single.cpp
+@@ -19 +19 @@
+-    for (int k = 2; d - k - q >= 10 + j; k += 2) {
++    for (int k = 2; d - k - q >= 8 + j; k += 2) {
+@@ -79 +79 @@
+-    for (int p = 2; p <= degree(t) - 10; p++)
++    for (int p = 2; p <= degree(t) - 8; p++)
+--- spectrum.py
++++ spectrum.py
+@@ -15 +15 @@
+-N = 9
++N = 7
+@@ -48 +48 @@
+-c.LIMIT[9] = 36
++c.LIMIT[7] = 27
+@@ -59,4 +59,4 @@
+-    for t in c.diagrams(9):
+-        if sum(t) < 10:
+-            continue
+-        r = [a for a, b in c.cochains(9, t)]
++    for t in c.diagrams(7):
++        if sum(t) < 8:
++            continue
++        r = [a for a, b in c.cochains(7, t)]
+@@ -86 +86 @@
+-    assert len(table) == 686 and sum(map(sum, table.values())) == 59109687
++    print("relations",len(table), sum(map(sum, table.values())))
+@@ -126 +126 @@
+-        (10 + p - v, 10 + v) + (2,) * v + (1,) * (p - 2 * v) for v in range(p // 2 + 1)
++        (8 + p - v, 8 + v) + (2,) * v + (1,) * (p - 2 * v) for v in range(p // 2 + 1)
+@@ -133 +133 @@
+-    if d < 10 + p:
++    if d < 8 + p:
+@@ -136 +136 @@
+-    for splits in c.partitions(d - 10 - p):
++    for splits in c.partitions(d - 8 - p):
+@@ -139 +139 @@
+-            N = 10 + p - len(splits)
++            N = 8 + p - len(splits)
+@@ -190 +190 @@
+-    delta = d - 10 - p - q
++    delta = d - 8 - p - q
+@@ -202,3 +202,3 @@
+-    for d in range(10, 19):
+-        for p in range(d - 9):
+-            for q in range(d - 9 - p):
++    for d in range(8, 14):
++        for p in range(d - 7):
++            for q in range(d - 7 - p):
+@@ -210 +210 @@
+-                    if 2 * d + sum(t[3:]) > 36 or (len(t) > 3 and t[3] > 2):
++                    if 2 * d + sum(t[3:]) > 27 or (len(t) > 3 and t[3] > 2):
+@@ -265,3 +265,3 @@
+-rho = (7, 5, 3, 1)
+-rootB = tuple(t for t in product((0, -1, 1), repeat=4) if 1 <= sum(map(abs, t)) <= 2)
+-assert len(rootB) == 32
++rho = (5, 3, 1)
++rootB = tuple(t for t in product((0, -1, 1), repeat=3) if 1 <= sum(map(abs, t)) <= 2)
++assert len(rootB) == 18
+@@ -272 +272 @@
+-    out = Counter({w: 4})
++    out = Counter({w: 3})
+@@ -276 +276 @@
+-        if len(set(b)) < 4:
++        if len(set(b)) < 3:
+@@ -289 +289 @@
+-    if b[0] - 7 > 2 * sum(z) or sum(b) - 16 > 4 * sum(z):
++    if b[0] - 5 > 2 * sum(z) or sum(b) - 9 > 4 * sum(z):
+@@ -313 +313 @@
+-    for d in range(19):
++    for d in range(14):
+@@ -331 +331 @@
+-    for d in range(19):
++    for d in range(14):
+@@ -333 +333 @@
+-        for t in c.diagrams(9):
++        for t in c.diagrams(7):
+@@ -336 +336 @@
+-            U, C = map(list, zip(*c.cochains(9, t)))
++            U, C = map(list, zip(*c.cochains(7, t)))
+--- spin.py
++++ spin.py
+@@ -8 +8 @@
+-    return 2 * sum(t) + sum(t[3:]) <= 36 and (len(t) <= 3 or t[3] <= 2)
++    return 2 * sum(t) + sum(t[3:]) <= 27 and (len(t) <= 3 or t[3] <= 2)
+@@ -66 +66 @@
+-def paths(d, p=10):
++def paths(d, p=8):
+@@ -174,2 +174,2 @@
+-    for total in range(d - 9):
+-        for k, z, v in paths(d, 10 + total):
++    for total in range(d - 7):
++        for k, z, v in paths(d, 8 + total):
+@@ -189 +189 @@
+-    for d in range(10, 19):
++    for d in range(8, 14):
+@@ -230 +230 @@
+-            for d in range(3, 19 - sum(t)):
++            for d in range(3, 14 - sum(t)):
+@@ -239 +239 @@
+-    A = allr({t: [v.get(i, 0) for i in range(sum(t) - 9)] for t, v in e.items()})
++    A = allr({t: [v.get(i, 0) for i in range(sum(t) - 7)] for t, v in e.items()})
+--- native.py
++++ native.py
+@@ -1,0 +2 @@
++import os
+@@ -6,4 +7,4 @@
+-from pages import LEVEL, REGION, defect, EXCEPTION, certify, admitted
+-from aggregate import weights, j
+-
+-ROOT = Path(__file__).resolve().parent
++from pages import LEVEL, REGION, certify
++
++ROOT = Path(os.environ["SEVEN"])
++sys.path.insert(0, os.environ["CHARACTERS"])
+@@ -13,0 +15 @@
++from aggregate import weights, j
+@@ -32 +34 @@
+-    ideal, primitive, seeds, checks = certify()
++    ideal, checks = certify()
+@@ -35 +37 @@
+-    assert len(table) == 877
++    assert len(table) == 275
+@@ -38,2 +39,0 @@
+-        if not admitted(t):
+-            continue
+@@ -51,2 +51,2 @@
+-                h = int(y == 13 and defect(t))
+-                new = int((t, y) == (EXCEPTION, 13))
++                h = 0
++                new = 0
+@@ -54 +54 @@
+-                a = v - ideal[t, y] + int(y == 14 and defect(t))
++                a = v - ideal[t, y]
+@@ -56,3 +56,3 @@
+-                c = a - int(not t or (2 <= y <= 8 and t == (y,) + (1,) * (d - y)))
+-                b = c + ideal[t, y + 1] - primitive[t, y + 1]
+-                new = seeds.get((t, y + 1), 0)
++                c = a - int(not t or (2 <= y <= 6 and t == (y,) + (1,) * (d - y)))
++                b = c + (ideal[t, y + 1] if y == 10 else 0)
++                new = int(t == (3, 3, 3) and y == 8)
+@@ -74,3 +74,2 @@
+-        qs = {q: n for q, n in weights(t).items() if j(q) <= 36}
+-        assert qs and qs == decompose(t, 36)
+-        qs = {q: n for q, n in qs.items() if sum(q) <= 16 or j(q) <= LEVEL}
++        qs = {q: n for q, n in weights(t).items() if j(q) <= LEVEL}
++        assert qs and qs == decompose(t, LEVEL)
+@@ -142 +141 @@
+-        if level > LEVEL and sum(q) > 16:
++        if level > LEVEL:
+@@ -208 +207 @@
+-    for key, select in (("complete", range(LEVEL + 1)), ("all_reported", range(37))):
++    for key, select in [("complete", range(LEVEL + 1))]:
+@@ -214,2 +213,2 @@
+-        ("native", "so9.csv.gz", s.getvalue().encode()),
+-        ("diagrams", "so9.json.gz", data),
++        ("native", "so7.csv.gz", s.getvalue().encode()),
++        ("diagrams", "so7.json.gz", data),

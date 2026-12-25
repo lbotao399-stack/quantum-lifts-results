@@ -1,0 +1,13 @@
+allowed state destinations CBBB 7 []
+allowed state destinations CBBBB 8 []
+allowed state destinations CCCAA 8 []
+allowed state destinations EEE 10 [(1, 'DDDB', 10, 5), (2, 'CCCBB', 9, 2), (3, 'BBBBBB', 8, 1)]
+potential shifts 70 on 55 inputs
+orders.csv 2210 7d2910cef4ec4fade94cafe7bf8dfd7614267bd4903605747d95d79cf8ca74fd
+physical.csv.gz 1117741 f695a81ff7b77cc259a934b6594a92dfd66cd406ae923795676f06c0bd5d26b7
+levels.csv 1654 2946d34c5101a3c6ac113fd231f0fb01e12a65cea73a400b8a983ccb900f304a
+through 26 {'classical': 1527935, 'stable': 1526546, 'survivors': 1527935, 'inputs': 3073011, 'diagonal': 1525235, 'reduced': 1526546, 'Laurent_image': 1527857, 'Laurent_kernel': 1545154, 'simple': 1311, 'outside': 78}
+through 29 {'classical': 6360827, 'stable': 6353666, 'survivors': 6360827, 'inputs': 15428507, 'diagonal': 6347432, 'reduced': 6353666, 'Laurent_image': 6359852, 'Laurent_kernel': 9068655, 'simple': 6186, 'outside': 975}
+through 30 {'classical': 10140588, 'stable': 10127747, 'survivors': 10140586, 'inputs': 26258690, 'diagonal': 10116426, 'reduced': 10127746, 'Laurent_image': 10138873, 'Laurent_kernel': 16119817, 'simple': 11127, 'outside': 1713, 'd1_out': 1, 'd1_in': 1}
+through 31 {'classical': 16103640, 'stable': 16080725, 'survivors': 16103626, 'inputs': 44566382, 'diagonal': 16060032, 'reduced': 16080718, 'Laurent_image': 16100857, 'Laurent_kernel': 28465525, 'simple': 20139, 'outside': 2769, 'd1_out': 7, 'd1_in': 7}
+multiplicity outside [('CCCAA', 8, 1), ('CBBBB', 8, 1), ('DCCAA', 8, 1), ('DBBBB', 8, 1), ('CCCBA', 8, 1), ('CCCAAA', 8, 1), ('CCBBB', 8, 1), ('CBBBBA', 8, 1), ('DDCAA', 8, 1), ('DCCBA', 8, 1), ('DCCAAA', 8, 1), ('DCBBB', 8, 1), ('DBBBBA', 8, 1), ('CCCBB', 8, 2), ('CCCBAA', 8, 1), ('CCCAAAA', 8, 1), ('CCBBBA', 8, 1), ('ECCBA', 10, 1), ('DDDAA', 8, 1), ('DDCBA', 8, 1), ('DDCAAA', 8, 1)]

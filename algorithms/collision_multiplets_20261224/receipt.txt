@@ -1,0 +1,150 @@
+Multiplets, excited products and derivative quotient, 2026-12-24
+Registration 2ea27d67e7f550975c916562b61f3fde19686153
+Dotted registration 39aa7753f39a289b572815a704b268c0ad7f7b41
+Translation and spin registration 34f07962bfc5bd4edaf05aa5837ca87672eafa28
+Rank-two and higher root cases c65286b6628da21b151afde20d56f99906d9ac59
+Proof and checks 573bd6b3a2a17e49e56994d31b3dd8853fed57b1
+Block theorem lbotao399-stack/holomorphic-topological-feynman-diagrams 80e37571ef9e3e5f15d2292c3cfa5f3610c4165a, subject/physics/bps/tower/second.md
+Prior block check algorithms/su3_lower_20261224/receipt.txt. No external code run here.
+Python 3.13.2, python-flint 0.9.0, NumPy 2.3.2
+SHA-256 relative to repository root at proof revision:
+2170d0be8dfb2361ee8bb5e2049039e48ce778f6428e52b70ad98e08ecc56894  algorithms/centralizer_20261222/CHAIN.md
+8ac9cf92b2f3c2d5ddd77f2383e7c0118dc9269c1fc515d6f7741dfe4c783363  algorithms/centralizer_20261222/RANK.md
+2b54760cd6c74fabcf71e1d49b4edd51bb9b1dcb096abb264c3b401dc4e82d7b  algorithms/centralizer_20261222/VACUA.md
+ac3367497b7129b6ab8919aee63a17d22e24a10533198119bfd64df7e07694c6  algorithms/collision_multiplets_20261224/DERIVATIVE_TEST.md
+d3d2fc40e659a9b38805033d7a4520490bbd69637930e36eb1d2804c8846048b  algorithms/collision_multiplets_20261224/FLAVOUR.md
+5a6458cf6cfe124b41cc3c49ca95416a8f53b0d4770e53465eca07a7ec058358  algorithms/collision_multiplets_20261224/GROWTH.md
+c09a5e8d17aa16a891f3d90498701b324a92114e7a01d4d471c946db2d861f0b  algorithms/collision_multiplets_20261224/JETS.md
+89a46b2c439734b44a697bdcb44db5f45e11ae597e1e5d55e4858ddb39ebe848  algorithms/collision_multiplets_20261224/JET_TEST.md
+5c69403354c05293d9ad0309d13cafa9f70a5a4240df38df31b524f1f60e79c8  algorithms/collision_multiplets_20261224/ORIGIN.md
+8ebd3d2562edac23add5fd7ba2886b4a27b1eb248501d3cd0dc843c73ac7a14d  algorithms/collision_multiplets_20261224/PRODUCT.md
+6a562a9414d3404bbcfc7743b9101eb0b37997634732e2e66e2662decede7fec  algorithms/collision_multiplets_20261224/README.md
+4cd526893659f22a21ea16c5b2cc145d691cdb12a9106cb8b9a71841dc6e25fa  algorithms/collision_multiplets_20261224/TEST.md
+aaf85e65ba7c7cc7d3a1e174e193255d98d0feb75aaf80376368a9d73abd3fb2  algorithms/collision_multiplets_20261224/TRANSFER.md
+8d20d206b96cb9916a89c30f2827890a0259dac6edac1fa1d17a11ee8a76baec  algorithms/collision_multiplets_20261224/WALLS.md
+059776eb8daa5a9b3f7f8b8f912a56f0cc54f17e3aac117c86baf97de3d8f2d0  algorithms/collision_multiplets_20261224/check.py
+ece38f0191b271df205b718b69bf698b68b2d949ddf6b00e38b0370b2e1b522b  algorithms/collision_multiplets_20261224/flavour.py
+c8f3ee4cad36291da226f5617c168bb938e7cc6991650cf5db295988270df1dd  algorithms/collision_multiplets_20261224/frames.py
+3d745736cf7569f1e8dc0dd5c57028557b4964c39825f2c514838a191679443d  algorithms/collision_multiplets_20261224/graph.py
+b61bcd10e31659de6f1c5a80adfb787027c3b9563cdaf2a80075b23d0c3a785d  algorithms/collision_multiplets_20261224/jets.py
+8eb4670e32c7a6eb65fb0229609434171c0456a478d8f284f6ffd32489023e47  algorithms/collision_multiplets_20261224/levels.py
+2feb91404bf4958016e798028717e1f5f3d34228fbaeefc104ccb1c066a61e98  algorithms/collision_multiplets_20261224/origin.py
+e36fe40a9a52c10e29555d08a2558aa874b00bd1b0238501fea3445b828ccf01  algorithms/collision_multiplets_20261224/spin.py
+b3e916abe05d95dc89a3b12c72a1b0ee1d2e6ab08fb420d1af4f1ab34a5cbe91  algorithms/n4_d2_20261219/WARD.md
+035a179d3eadc8fe650f9b8a8c3d7893b6b44439ead9a91c4497d5d3cfeaab5e  algorithms/root_collision_20261224/DEGREES.md
+b051a322bbc7c7824353c69fbf6a7d0ad4b79b3fefc9d391eaeb58041185f2ef  algorithms/root_collision_20261224/ODD.md
+878ef001c8a3799b2f89bc64502d9b97dc44c72e6e83071e44bd955546308244  algorithms/root_collision_20261224/RANK_TWO.md
+a992174f920361aed695b6c90859c21f9226e1cb008ef9590324aa4c522f52cb  algorithms/root_collision_20261224/README.md
+cea8f486d72a199edcc347aab446f1076411015c8a1a033280b55b1871eabb0e  algorithms/root_collision_20261224/SLICE.md
+5493158c70c15320eacbf35c0fd2abbfb9012b61331737893b52cce9259d2abe  algorithms/root_collision_20261224/TEST.md
+138e57865937600d3e779b3b64d402cb0f860e2f0608e872f6818bc681af27ff  algorithms/root_collision_20261224/TRANSFER.md
+c9438e8b19e4e2f3a078a49221088888f7ffa8fd0453aea8d1c6b06900fc886c  algorithms/root_collision_20261224/TWO_STRATA.md
+5661583cddd8320eec5f47aab25894042d170a917a5922350422954089cee861  algorithms/root_collision_20261224/TWO_STRATA_TEST.md
+5f56c1336c70cf22dc37ea91acc89e68c70c5a19b754d7a134cd97d06e2b37ee  algorithms/root_collision_20261224/degrees.py
+7e3d1838a9565c2affd4959d8617b918c382014d078a526b67d42b9292b57d57  algorithms/root_collision_20261224/dihedral.py
+ee0297d7c46cfa5703adf63f12a6ef150b016955558fe94dda391bf070ea970c  algorithms/root_collision_20261224/receipt.txt
+652833d22317d9b2477e9c1ddb7c2ec14c0b4097bc45542558b528184888900a  algorithms/su3_collision_20261224/POLYNOMIAL.md
+2140b9b9ac64aad110c51559a9a7093d4405518431cc685adb69070d7dfac728  algorithms/su3_collision_20261224/README.md
+dee8398ec11ad1dbf0f04b3e8607ed171a29416235f5f0eaa11e7f4e9008a70b  algorithms/su3_collision_20261224/REVIEW.md
+82810db8e867f3ebb1e298739b55ca8274aeda527cdc90b9472242e9b272dd0a  algorithms/su3_collision_20261224/WALLS.md
+b41a1169ce33544a72ae8cf9429ec3886fcdf2aa5922accccccf82b4a08e3f9f  algorithms/su3_collision_20261224/inputs.sha256
+52e9befcf83b6d444b6f0ea0874809c0174bce32173d23060a73f30ece2c7b02  algorithms/su3_lower_20261224/DIRECT.md
+9fb6aa84dbf25bd7a96b67ecf0e9498d52feec52b2550c83d3231691ae3dbc24  algorithms/su3_lower_20261224/ORIGIN.md
+c5c2cde09feb890db605269a85c77741a28f145ffd1fdcb9b9a95197cee8129f  algorithms/su3_lower_20261224/README.md
+baa87a2c39dc6995dfa144b7d1ac36103ec9bb7ecdf738ed35df85bc90551cea  algorithms/su3_lower_20261224/WALLS.md
+d11fd469b092221698cac6035b2c369a989c3de716d70dce2bf60cd6f2079304  algorithms/su3_lower_20261224/receipt.txt
+99b02b993532a912713ddd577c6b6c3ccd35e8db16999896f305c57439d1a455  algorithms/su3_lower_20261224/walls.py
+e0f09e64bf02d2a335ec32d9df5d24730c5f43d27bdc1dbf52d3406412c45ca9  algorithms/su3_window_20261221/RANKS.md
+b15abc734115e04038782a130fea86779297d2c0cfe0ad4cace1d5309fc40d46  algorithms/su_quantum_20261221/SATURATION.md
+
+python3 -B algorithms/collision_multiplets_20261224/check.py
+exit 0
+stdout sha256 6548db7bb6ac0100ec636de46fa9bdb3e0917f04833909b80106af44dff444ac
+Coxeter number, dominant weights, shifted partition tests, with overflow: 3 665 39515 15540
+Coxeter number, starting linear weights, margins for undressed, source, first: 3 [[22, 19, 17], [30, 27, 25]] [0, 0, 1]
+Coxeter number, dominant weights, shifted partition tests, with overflow: 4 665 47285 15540
+Coxeter number, starting linear weights, margins for undressed, source, first: 4 [[28, 25, 22], [38, 35, 32]] [3, 3, 0]
+Coxeter number, dominant weights, shifted partition tests, with overflow: 6 341 41335 15234
+Coxeter number, starting linear weights, margins for undressed, source, first: 6 [[42, 37, 34], [56, 53, 48]] [5, 5, 0]
+Coxeter number, distinct projective walls, Hermite ranks: 3 3 3 6
+Coxeter number, distinct projective walls, Hermite ranks: 4 4 4 8
+Coxeter number, distinct projective walls, Hermite ranks: 6 6 6 12
+Extra pairs, lists, local assignments, profiles, local rank tests: False 726 18080 274 967
+Extra pairs, lists, local assignments, profiles, local rank tests: True 726 18080 278 979
+Coxeter number, excitation, length, simultaneous full row ranks in coroot frames: 3 1 23 [64, 112, 64]
+Coxeter number, excitation, length, simultaneous full row ranks in coroot frames: 3 2 29 [120, 216, 120]
+Coxeter number, excitation, length, simultaneous full row ranks in coroot frames: 4 1 32 [144, 448, 144]
+Coxeter number, excitation, length, simultaneous full row ranks in coroot frames: 4 2 40 [264, 864, 264]
+Coxeter number, excitation, length, simultaneous full row ranks in coroot frames: 6 1 48 [144, 448, 144]
+Coxeter number, excitation, length, simultaneous full row ranks in coroot frames: 6 2 60 [264, 864, 264]
+Six directions and all complementary translation pairings passed.
+Balanced SU(3) weight at j=78, coefficient matrix:
+[ 3,  6, 10,  6, 10, 10]
+[15, 16, 15, 20, 20, 25]
+[10,  6,  3, 10,  6, 10]
+[15, 20, 25, 16, 20, 15]
+[25, 20, 15, 20, 16, 15]
+[10, 10, 10,  6,  6,  3]
+Determinant: 11232
+Initial degree, size, ((block size, determinant), frequency): 11 630 [((1, 78), 3), ((2, -936), 6), ((3, -936), 36), ((4, 11232), 3), ((5, 11232), 33), ((6, 11232), 55)]
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 3 1 74 [105, 0, 0, 0] 105 105
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 3 1 76 [120, 315, 0, 0] 435 240
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 3 1 78 [630, 360, 315, 0] 1305 405
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 3 1 80 [720, 1890, 360, 105] 3075 561
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 3 1 82 [816, 2160, 1890, 120] 4986 630
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 3 1 84 [918, 2448, 2160, 630] 6156 703
+Initial degree, size, ((block size, determinant), frequency): 20 1656 [((1, 231), 3), ((2, -4851), 6), ((3, -4851), 63), ((4, 101871), 3), ((5, 101871), 60), ((6, 101871), 190)]
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 4 1 92 [552, 0, 0, 0] 552 276
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 4 1 94 [0, 1656, 0, 0] 1656 300
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 4 1 96 [3312, 0, 1656, 0] 4968 647
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 4 1 98 [0, 9936, 0, 552] 10488 627
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 4 1 100 [3900, 0, 9936, 0] 13836 753
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 4 1 102 [0, 11700, 0, 3312] 15012 731
+Initial degree, size, ((block size, determinant), frequency): 36 4680 [((1, 703), 3), ((2, -26011), 6), ((3, -26011), 111), ((4, 962407), 3), ((5, 962407), 108), ((6, 962407), 630)]
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 6 1 124 [1560, 0, 0, 0] 1560 780
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 6 1 126 [0, 4680, 0, 0] 4680 820
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 6 1 128 [9360, 0, 4680, 0] 14040 1719
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 6 1 130 [0, 28080, 0, 1560] 29640 1683
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 6 1 132 [10332, 0, 28080, 0] 38412 1889
+Coxeter number, m, level, by translation count, total, occupied source weights with length: 6 1 134 [0, 30996, 0, 9360] 40356 1851
+Polarization and weight tests passed.
+Example g,m,level,source triple,length,lower bound: 3 1 74 (13, 12, 12) 24 1
+Example g,m,level,source triple,length,lower bound: 3 1 78 (13, 13, 13) 26 6
+Example g,m,level,source triple,length,lower bound: 3 2 94 (27, 10, 10) 30 1
+Example g,m,level,source triple,length,lower bound: 3 2 102 (31, 10, 10) 34 1
+Example g,m,level,source triple,length,lower bound: 4 1 96 (16, 16, 16) 35 12
+Example g,m,level,source triple,length,lower bound: 6 1 128 (22, 21, 21) 51 12
+Excitations in grading check, possible shorter terms, all first-order or completed: 100 200
+Excitation, coefficient one, degree-five product pairing: 1 1981808640 160526499840
+Excitation, coefficient one, degree-five product pairing: 2 169869312000 13759414272000
+Coxeter number, first levels and total lower bounds: 3 [(74, 105), (76, 435), (78, 1305), (80, 3075), (82, 4986), (84, 6156)]
+Period in J, cubic coefficient on every residue: 10 156/125
+Coxeter number, first levels and total lower bounds: 4 [(92, 552), (94, 1656), (96, 4968), (98, 10488), (100, 13836), (102, 15012)]
+Period in J, cubic coefficient on every residue: 12 7/6
+Coxeter number, first levels and total lower bounds: 6 [(124, 1560), (126, 4680), (128, 14040), (130, 29640), (132, 38412), (134, 40356)]
+Period in J, cubic coefficient on every residue: 16 129/128
+Three-colour lower bounds at j=94,102,124,200: [10767, 22960, 66564, 537555]
+Divided-jet adjunction identities: 646
+k, translation columns, rank before and with the dotted singlet: 11 6 5 6
+k, Hessian singlet supports and Euler rank: 11 25 74 2
+k, translation columns, rank before and with the dotted singlet: 15 6 5 6
+k, Hessian singlet supports and Euler rank: 15 25 74 2
+k, translation columns, rank before and with the dotted singlet: 20 6 5 6
+k, Hessian singlet supports and Euler rank: 20 25 74 2
+k, translation columns, rank before and with the dotted singlet: 36 6 5 6
+k, Hessian singlet supports and Euler rank: 36 25 74 2
+L,s,D,SU(3) base level, W dimension, four counts: 1 2 4 114 6 [2, 4, 1, 3]
+L,s,D,SU(3) base level, W dimension, four counts: 2 5 13 192 120 [49, 336, 135, 184]
+L,s,D,SU(3) base level, W dimension, four counts: 3 9 29 320 8400 [55628, 421866, 162934, 218562]
+L,s,D,SU(3) base level, W dimension, four counts: 4 14 54 510 2116800 [1106564962, 8633536550, 3282867393, 4389432355]
+L,s,D,SU(3) base level, W dimension, four counts: 5 20 90 774 1955923200 [357475325324718, 2822191584544426, 1066127291237389, 1423602616562107]
+Spin character methods agree through L=8.
+No gaps in the four degree progressions through L=49.
+Base comparison: first image, all species at limiting lengths.
+u,h,Y; species lists, refined, extra, refined rows, largest entries, rational rows: 1 3 23 726 335 13 62440 1381452 1072
+u,h,Y; species lists, refined, extra, refined rows, largest entries, rational rows: 1 3 24 726 207 0 49186 1487028 0
+m,u,h,Y, sector; lists, refined matrices, independent rows: 4 1 3 32 0 726 138 40762
+m,u,h,Y, sector; lists, refined matrices, independent rows: 4 1 3 32 4 726 83 18288
+m,u,h,Y, sector; lists, refined matrices, independent rows: 6 1 3 48 0 726 132 40046
+m,u,h,Y, sector; lists, refined matrices, independent rows: 6 1 3 48 6 726 8 4156
+Multiplets, products and jet tests passed.

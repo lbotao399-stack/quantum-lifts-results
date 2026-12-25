@@ -1,0 +1,92 @@
+SU(3), j=30, chiral Ward current and independent scalar calculation
+Registration c308369c51d4b36fb974f50af6c484c712d8fe0c
+Physical input 299e58073a5ee74a4fb1752e7997328d4b61acf3
+Taylor targets ad9e2238152d6a9d0782c2e9962403b3685d42ee
+20 December 2026, Asia/Shanghai. macOS arm64 with Python 3.13.
+No remote computation. The two short commands use the standard library.
+
+python3 -B -S verify.py
+exact positive forms with both reductions {'BBBBB7': 1, 'EBBBB7': 1, 'EBBBB9': 8, 'FCCB9': 13, 'GDD10': 1}
+cochains, incident ranks, harmonic and lowest columns [(42725, 8251, 34206, 268, 1, 1), (100623, 34206, 65857, 560, 14, 13), (130080, 65857, 63579, 644, 8, 8)]
+flavour form factors [1, 3, 12, 36, 3, 6, 12, 12, 12, 36]
+matrix entries per flavour, all and lowest 150080 14
+matrix entries per flavour, all and lowest 360640 112
+derivative contacts removed through order nine 714
+finite parts of all 248 test derivatives match upper minus lower faces
+both size charts, full Jacobian and unit core density passed
+full bra/ket, bulk and current contacts cancel to the connection equation
+order 1 charge terms 3 marked 12 rightmost perturbative charge 2
+order 2 charge terms 7 marked 33 rightmost perturbative charge 4
+order 3 charge terms 15 marked 78 rightmost perturbative charge 8
+all inverse-vacuum and Gram terms through charge three verified
+negative tests detected missing bulk, weight, lower correction and one order of mixed product
+Exit status 0
+
+python3 -B -S review.py
+native compact and primary counts 30
+172270 native blocks 201 with excess 441
+highest (4, 4, 4) [[20, 0, 0], [27, 2, 1], [2, 0, 0]]
+highest (7, 4, 4) [[268, 1, 1], [560, 14, 13], [644, 8, 8]]
+dot pairs 0 torus-fixed 849076 all 17779456
+dot pairs 1 torus-fixed 18499040 all 369459968
+dot pairs 2 torus-fixed 56532284 all 1088511104
+dot pairs 3 torus-fixed 33952860 all 635562000
+dot pairs 4 torus-fixed 2848748 all 52167824
+ranks [849076, 18499040, 56532284, 33952860, 2848748] total 112682008 upper 563410040 degree 3380460240 independent if visible 563410041
+independent exclusion checks passed
+Exit status 0
+
+From ../su3_primary_20261220, using the complete scratch output of the primary
+packet as reproduced by its run.py. Reran the column check, not the solver.
+python3 -B -S checks/review.py SCRATCH
+BBBBB7
+862 terms, 42 zeros, 1 exact physical entries
+EBBBB7
+79271 terms, 489 zeros, 1 exact physical entries
+EBBBB9
+1746783 terms, 17472 zeros, 64 exact physical entries
+FCCB9
+5446384 terms, 53508 zeros, 169 exact physical entries
+GDD10
+403892 terms, 1073 zeros, 1 exact physical entries
+all 72584 orthogonalities and 236 form entries passed
+Exit status 0
+
+From ../frontier_20261220, rebuild from scratch. Final lines of the output.
+python3 -B -S targets.py
+SHA256 of Cartan parents a37aae0198b054b8edc4fc0b6093ad34d857dcfbf5cf3e0e08b79999136081e9
+((5, 2, 2, 2, 2), 9) Cartan rank 18
+((5, 3, 2, 2, 2), 9) Cartan rank 96
+((6, 2, 2, 2, 2), 9) Cartan rank 58
+((6, 2, 2, 2, 2), 10) Cartan rank 28
+ALL POSSIBLE PAGES PASSED
+Exit status 0
+
+The first scalar count inadvertently allowed repeated exterior flavours in
+one letter. This overcount gave an upper bound of 714494520. Restricting
+each of the two transverse flavour bits separately gives 563410040. The
+second weighted computation uses ordered matrix entries minus the trace,
+and checks all five ranks. Both computations share the native slot counts.
+The first lint run flagged import placement and two ambiguous names. The
+formatted sources pass ruff check. The independent physical exclusion uses
+the pre-existing primary packet but no marked current argument. The checks
+above verify finite arithmetic, not the physical assumptions or the analytic
+identities in the derivations.
+
+SHA256
+b6394490f4c34299a7e845c5b82755f310df830606872cea64d32d0b23fef22b  REGISTRATION.md
+82000cd6efd41923f5e0c8a455e5bbcc4d651484944faf1232da56aa8deaa12e  README.md
+746c82c18bf590508717a5bbbd0ada1a248e93f3f939c1f63a2e43117b247603  INSERTION.md
+73990160f987dd6f91dba950b1374a31ba22f1ad4b0f8bfce9bf87de19b58b9f  DRESSINGS.md
+024fab9a58cec8c0ede770da67d0481509c2805f6d967909931891f9eb711c79  verify.py
+35431356dcea5e7931bc145860550198286d841f4a719b53bd605b8ca2436cde  review.py
+096e595748711bf2a7dc2ce8c8cd6c56216db1dfd38c2b7916fbbd448d601385  ../su3_primary_20261220/radial.json
+0c32fbdaa6ce178e8bcba35838beaff49b0bc8497f635b7a074bc94672064ea3  ../su3_primary_20261220/census.json
+a65e9549d346e8a3b9e898b2587f17045ea424a844885943af1b299a870e9cfb  ../su3_primary_20261220/CHANNEL.md
+11e4584007258f276d917b66354bfb3775a21e5208b98d2fcc97a5492ca40602  ../su3_primary_20261220/RADIAL.md
+aa12e09ccf5bb7facf24c697b02ffdde039499ecb847affd4c0232b30c892444  ../su3_primary_20261220/WARD.md
+773e7793c076e7c3ae066fb31633500b945037ba8aa95e283843bdbfce7d72d0  ../su3_primary_20261220/checks/review.py
+9ce6ea15ac5dbcca6dc888d3d5c2354ed5c3434bbec559fa2a0c5681f59e9582  ../su3_primary_20261220/checks/review.cpp
+68721753ec73f186658e1f8d085c01c03cbf7b0737061d10299cb876899d7160  ../su3_primary_20261220/review.py
+bdaac1701b7d0c1b947e6e5fd518c97750de8fa9fa4216b7ee29de41a90ac704  ../frontier_20261220/targets.py
+9bc3dabd5a308324d0a49aa8e24798bc787f0ab70d2f35d76daebe428b505aaa  ../frontier_20261220/data/su3-32.json.gz

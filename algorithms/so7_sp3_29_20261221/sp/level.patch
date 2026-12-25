@@ -1,0 +1,98 @@
+--- rules.py
++++ rules.py
+@@ -34 +34 @@
+-        for i, j in product([0, 1, 3], repeat=2):
++        for i, j in product(range(4), repeat=2):
+--- dimensions.py
++++ dimensions.py
+@@ -16 +16 @@
+-LEVEL = 27
++LEVEL = 29
+@@ -70 +70 @@
+-    for d in range(14):
++    for d in range(15):
+@@ -74 +74 @@
+-    table = json.load(gzip.open(ROOT.parent / "so7_window_20261221/data/so7.json.gz"))
++    table = json.load(gzip.open(OLD.parent / "so7_window_20261221/data/so7.json.gz"))
+@@ -76 +76 @@
+-    assert set(old) == ADMITTED and len(table) == 275
++    assert set(old) < ADMITTED and len(table) == 275
+@@ -80,6 +80,7 @@
+-        assert C == old[t]["cover"]
+-        Z = old[t]["stable"]
+-        for y, z in enumerate(Z):
+-            assert z == sum(
+-                n * c.character(t, w) for w, n in sp.stable(y, sum(t) - y).items()
+-            )
++
++        Z = [
++            int(sum(n * c.character(t, w) for w, n in sp.stable(y, sum(t) - y).items()))
++            for y in range(sum(t) + 1)
++        ]
++        if t in old:
++            assert C == old[t]["cover"] and Z == old[t]["stable"]
+@@ -183 +184 @@
+-    for d in range(8, 14):
++    for d in range(8, 15):
+@@ -237 +238 @@
+-        for total in range(14 - sum(t)):
++        for total in range(15 - sum(t)):
+--- prepare.py
++++ prepare.py
+@@ -4 +4 @@
+-import shutil
++import shutil, os
+@@ -7 +7 @@
+-OLD = ROOT.parent / "so11_window_20261220"
++OLD = Path(os.environ["ALGORITHMS"]) / "so11_window_20261220"
+--- project.cpp
++++ project.cpp
+@@ -103,2 +103,2 @@
+-        // The only nonterminal correction has connected length two.
+-        assert(p == 1 || d - degree(r) == 3);
++        // Here one positive hook has connected length two or four.
++        assert(!Z.any() || d - degree(r) == 3 || d - degree(r) == 5);
+--- crossproof.py
++++ crossproof.py
+@@ -1 +1 @@
+-"""Check the connecting morphism on every endpoint representation up to 26 indices."""
++"""Check the connecting morphism on every endpoint representation up to 28 indices."""
+@@ -202,0 +203,2 @@
++        if tuple(sorted(t, reverse=True)) != t:
++            continue
+@@ -205,2 +207,2 @@
+-        need = mult(t, 2 * n + 2, 2)
+-        assert not mult(t, 2 * n + 3, 3)
++        need = mult(t, 2 * n + 1, 1) - mult(t, 2 * n, 0) - 1
++        assert need == sum((-1) ** i * mult(t, 2 * n + i, i) for i in range(2, len(t)))
+@@ -234 +236 @@
+-        verify(4, 13, p)
++        verify(4, 14, p)
+--- inter.cpp
++++ inter.cpp
+@@ -274,0 +275 @@
++  File("cross"+serial(t)+"-"+to_string(p),true).write(M);
+--- select.cpp
++++ select.cpp
+@@ -25 +25 @@
+-      if (u == part("FEDA") && w == part("EDDA"))
++      if (getenv("SKIP") && string(getenv("SKIP")).find(","+serial(w)+",")!=string::npos)
+@@ -116 +116 @@
+-    if (degree(t) == 14)
++    if (degree(t) == 12)
+--- transfer.cpp
++++ transfer.cpp
+@@ -262 +262 @@
+-      assert(legs(a) == 1 && opens(a) == 6 && basis(a, {t, 0}).n == pos.n);
++      assert(legs(a) == 1 && opens(a) == 5 && basis(a, {t, 0}).n == pos.n);
+@@ -310 +310 @@
+-  ncuts = 5;
++  ncuts = 4;
+--- quadratic.cpp
++++ quadratic.cpp
+@@ -15 +15 @@
+-    if (degree(t) == 12 || degree(t) == 14)
++    if (degree(t) == 12 || degree(t) == 10)
+@@ -18 +18 @@
+-  auto r = part("GBBB");
++  auto r = part("EBBB");

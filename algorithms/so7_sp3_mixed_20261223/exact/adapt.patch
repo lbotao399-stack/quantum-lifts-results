@@ -1,0 +1,608 @@
+--- angular.hpp
++++ angular.hpp
+@@ -5,9 +5,9 @@
+ vector<Vertex> nodes;
+ vector<vector<Local>> links;
+-int ntab(const Shape &t) {
+-  static map<Shape, int> memo;
++Q ntab(const Shape &t) {
++  static map<Shape, Q> memo;
+   if (!len(t))
+     return 1;
+-  int &q = memo[t];
++  Q &q = memo[t];
+   if (!q)
+     for (int i : corners(t))
+@@ -111,5 +111,6 @@
+ }
+ static map<tuple<Shape, Shape, int, int>, map<Shape, ScalarPair>> splits;
+-const map<Shape, ScalarPair> &split(const Shape &s, const Shape &t, int i, int j) {
++const map<Shape, ScalarPair> &split(const Shape &s, const Shape &t, int i,
++                                    int j) {
+   auto [it, added] = splits.try_emplace({s, t, i, j});
+   auto &out = it->second;
+@@ -137,5 +138,5 @@
+ }
+ static map<Shape, Q> move_blocks(const Shape &s, const Strip &input, int i,
+-                                   int j) {
++                                 int j) {
+   map<Shape, Q> v;
+   for (auto &[a, b] : input)
+@@ -179,5 +180,5 @@
+ static map<ExchangeKey, Q> exchanges;
+ Q exchange(const Shape &s, const Shape &u, const Shape &t, const Shape &r,
+-             int i, int j) {
++           int i, int j) {
+   auto key = ExchangeKey(s, u, t, r, i, j);
+   auto it = exchanges.find(key);
+@@ -194,5 +195,5 @@
+ static map<ExchangeKey, Q> sending;
+ Q transport(const Shape &s, const Shape &u, const Shape &t, const Shape &r,
+-              int i, int j) {
++            int i, int j) {
+   auto [it, added] = sending.try_emplace({s, u, t, r, i, j});
+   if (added) {
+--- append.hpp
++++ append.hpp
+@@ -9,5 +9,5 @@
+ }
+ void start(char **argv) {
+-  P = atoi(argv[2]);
++
+   readin(argv[1]);
+   for (auto &[y, v] : last)
+@@ -101,6 +101,6 @@
+   return r;
+ }
+-const map<Step, int> &extraSlots(const Step &p, const Shape &T, bool hook) {
+-  static map<tuple<Step, Shape, bool>, map<Step, int>> memo;
++const map<Step, Q> &extraSlots(const Step &p, const Shape &T, bool hook) {
++  static map<tuple<Step, Shape, bool>, map<Step, Q>> memo;
+   auto [it, fresh] = memo.try_emplace({p, T, hook});
+   auto &r = it->second;
+@@ -129,5 +129,6 @@
+         for (int i : {0, 1})
+           b.push_back(finish(b.back(), v.substr(i, 1)));
+-        int pos = 2, x = k;
++        int pos = 2;
++        Q x = k;
+         for (int j = 1; j < int(p.size()); j++) {
+           int h = degree(p[j]) - degree(p[j - 1]);
+@@ -194,18 +195,23 @@
+   assert(!z.any());
+ }
++#include "save.hpp"
+ Mat solve(View M, View y) {
+-  Factor F(tr(M));
+-  Mat x = F.dual(Mat(M.n - F.r, y.n), select_rows(y, F.cols));
++
++  Factor F{Mat(M)};
++  Vec rows(F.rows.begin(), F.rows.begin() + F.r);
++  auto A = select_cols(select_rows(M, rows), F.cols), b = select_rows(y, rows);
++  Mat rhs;
++  if (F.r < 75)
++    rhs = mm(F.minor_inverse(), b);
++  else {
++    qdump("minor.in", A);
++    qdump("rhs.in", b);
++    assert(!system("python3 -B ../minor.py"));
++    rhs = qload("minor.out");
++  }
++  Mat x(M.n, y.n);
++  for (int i = 0; i < F.r; i++)
++    x.row(F.cols[i], 1).assign(rhs.row(i, 1));
+   same(mm(M, x), y);
+-  return x;
+-}
+-Mat randomKer(View M, int n) {
+-  static mt19937 rng(19419);
+-  Factor F(tr(M));
+-  Mat s(M.n - F.r, n);
+-  for (auto &b : s.buf)
+-    b = centre(rng() % P);
+-  auto x = F.dual(s, Mat(F.r, n));
+-  assert(!mm(M, x).any());
+   return x;
+ }
+--- basis.cpp
++++ basis.cpp
+@@ -19,5 +19,5 @@
+ }
+ using Combo = pair<Step, Step>;
+-int change(const Step &t, const Step &u, bool anti) {
++Q change(const Step &t, const Step &u, bool anti) {
+   assert(t.size() == 3 && u.size() == 3 && t.back() == u.back() &&
+          t.front() == u.front());
+@@ -29,5 +29,5 @@
+ struct Form {
+   int offset, n;
+-  vector<Pair> mix;
++  vector<pair<int, Q>> mix;
+ };
+ struct Space {
+@@ -69,6 +69,6 @@
+           for (int i = 0; i < d; i++)
+             for (int j = 0; j < d; j++) {
+-              int x = change(g[i].first, g[j].first, true);
+-              int k = x * change(g[i].second, g[j].second, sp);
++              Q x = change(g[i].first, g[j].first, true);
++              Q k = x * change(g[i].second, g[j].second, sp);
+               Z[j][i] = centre((Z[j][i] - k) * inv(2));
+             }
+@@ -77,5 +77,5 @@
+         }
+         for (int i = 0; i < d; i++) {
+-          vector<Pair> a;
++          vector<pair<int, Q>> a;
+           for (int j = 0; j < Z.n; j++)
+             if (Z[i][j])
+--- colour.cpp
++++ colour.cpp
+@@ -38,6 +38,6 @@
+   return r->second;
+ }
+-int lineweight(const Shape &s, const Shape &p) {
+-  int z = 1;
++Q lineweight(const Shape &s, const Shape &p) {
++  Q z = 1;
+   Shape v = s;
+   for (int j : p) {
+@@ -56,6 +56,6 @@
+ }
+ struct Rec {
+-  map<Shape, int> lift, dual;
+-  int norm;
++  map<Shape, Q> lift, dual;
++  Q norm;
+ };
+ const Rec &canonical(const Shape &t) {
+@@ -83,5 +83,5 @@
+     auto l = reorder(s, {{q, 1}}, {2, 3, 0, 1});
+     auto u = reorder(s, {{p, 1}}, {2, 3, 0, 1});
+-    int A = canonical(a).lift.at(s), B = canonical(b).lift.at(s);
++    Q A = canonical(a).lift.at(s), B = canonical(b).lift.at(s);
+     r.lift[b] = centre(centre((1 - l[q]) * A) * inv(u[q] * B));
+   }
+@@ -101,8 +101,8 @@
+         assert(k == y[path]);
+     }
+-  int cnt = 0;
++  Q cnt = 0;
+   for (auto &s : v) {
+-    int x = centre(centre(canonical(s).norm * lineweight(s, edge(s, t))) *
+-                   r.lift.at(s));
++    Q x = centre(centre(canonical(s).norm * lineweight(s, edge(s, t))) *
++                 r.lift.at(s));
+     cnt = centre(cnt + x * r.lift.at(s));
+     r.dual[s] = x;
+@@ -111,18 +111,18 @@
+   r.norm = cnt;
+   for (auto &s : v) {
+-    int z = centre(ntab(t) * inv(centre((degree(t) - 1) * ntab(s))));
++    Q z = centre(ntab(t) * inv(centre((degree(t) - 1) * ntab(s))));
+     r.dual[s] = centre(r.dual[s] * centre(z * inv(cnt)));
+   }
+   return r;
+ }
+-const map<Shape, int> &open_edge(const Shape &s) {
+-  static map<Shape, map<Shape, int>> memo;
++const map<Shape, Q> &open_edge(const Shape &s) {
++  static map<Shape, map<Shape, Q>> memo;
+   auto [it, added] = memo.try_emplace(s);
+   auto &v = it->second;
+   if (added) {
+-    int h = 0, b = 0;
++    Q h = 0, b = 0;
+     for (auto &t : add(s)) {
+       auto &e = canonical(t);
+-      int z = e.lift.at(s), m = e.dual.at(s);
++      Q z = e.lift.at(s), m = e.dual.at(s);
+       v[t] = z;
+       h = centre(h + z * m);
+@@ -175,5 +175,5 @@
+       assert(edge(a, t) == q.substr(d - 2));
+       int c = width(a, q[d - 2]) - q[d - 2];
+-      int ef = centre(canonical(t).dual.at(a) * (sp ? c - 8 : c - 9));
++      Q ef = centre(canonical(t).dual.at(a) * (sp ? c - 6 : c - 7));
+       if (!ef)
+         continue;
+@@ -188,5 +188,5 @@
+   for (auto &[a, f] : z) {
+     f = reorder(s, f, back);
+-    if (a[0] < 10)
++    if (a[0] < 8 && t[0] >= 8)
+       for (auto &[b, r] : f)
+         assert(!r);
+--- field.hpp
++++ field.hpp
+@@ -1,17 +1,17 @@
+ #define OVER_RATIONALS
+ #pragma once
+-#include <gmpxx.h>
+-#include <fstream>
+-#include <iostream>
+-#include <vector>
+-#include <sys/mman.h>
+ #include <algorithm>
++#include <cassert>
+ #include <cmath>
+-#include <numeric>
+-#include <memory>
+-#include <utility>
+-#include <cassert>
+ #include <cstdint>
+ #include <cstdio>
++#include <fstream>
++#include <gmpxx.h>
++#include <iostream>
++#include <memory>
++#include <numeric>
++#include <sys/mman.h>
++#include <utility>
++#include <vector>
+ namespace prime {
+ #include "pivot/field.cpp"
+@@ -43,8 +43,11 @@
+ #include "small.hpp"
+
++#include "den.hpp"
+ void addmul(View c, View a, View b, const Q &f) {
+   assert(a.m == c.m && b.n == c.n && a.n == b.m);
+   if (f == 0)
+     return;
++  if (Int(a.m) * a.n * b.n > 9000 && a.n > 5)
++    return zprod(c, a, b, f);
+   for (int i = 0; i < a.m; i++)
+     for (int k = 0; k < a.n; k++)
+@@ -67,4 +70,25 @@
+   int n = a.n;
+   assert(a.m == n);
++  if (n >= 68) {
++    ofstream file("invert.in");
++    assert(file);
++    file << n << " " << n << "\n";
++    for (int i = 0; i < n; i++)
++      for (int j = 0; j < n; j++)
++        if (a[i][j] != 0)
++          file << i << " " << j << " " << a[i][j] << "\n";
++    file.close();
++    assert(file);
++    assert(!system("python3 -B ../minor.py invert"));
++    ifstream z("invert.out");
++    int m, l, i, j;
++    assert(z >> m >> l);
++    assert(m == n && l == n);
++    Mat q(n, n);
++    while (z >> i >> j)
++      assert(z >> q[i][j]);
++    assert(z.eof() && mm(q, a).view().isId());
++    return q;
++  }
+   Mat b = eye(n);
+   for (int j = 0; j < n; j++) {
+--- hook.hpp
++++ hook.hpp
+@@ -24,5 +24,5 @@
+     if (k) {
+       Step line{s};
+-      int h = k;
++      Q h = k;
+       for (int i = 0; i < d + 3;) {
+         auto w = a.substr(i, i == 0 ? 1 : 2);
+@@ -79,5 +79,5 @@
+             r.back() != u.back())
+           continue;
+-        int t = centre(change(q, p, true) * change(r, u, sp));
++        Q t = centre(change(q, p, true) * change(r, u, sp));
+         if (t)
+           v.view().plus(b, -centre(t * inv(2)));
+@@ -88,6 +88,6 @@
+   return reduceOutput(Y, raw, a.n);
+ }
+-map<Step, int> hookFirst(const Shape &c, const Shape &m, const Shape &t,
+-                         const Shape &T) {
++map<Step, Q> hookFirst(const Shape &c, const Shape &m, const Shape &t,
++                       const Shape &T) {
+   Line start;
+   for (auto &[v, g] : joined({c, m, t}, true))
+@@ -95,5 +95,5 @@
+       start[v + u] = centre(g.first * h.first);
+   auto rev = reorder(c, start, {3, 4, 0, 1, 2});
+-  map<Step, int> out;
++  map<Step, Q> out;
+   for (auto &[w, g] : rev)
+     if (g) {
+@@ -101,5 +101,5 @@
+       if (!horizontal(c, s) || !vertical(h, T))
+         continue;
+-      int v = centre(g * strip(c, s, false).at(w.substr(0, 2)).second);
++      Q v = centre(g * strip(c, s, false).at(w.substr(0, 2)).second);
+       auto &z = out[{s, h}];
+       z = centre(z + v * strip(h, T, true).at(w.substr(3, 2)).second);
+--- matrices.cpp
++++ matrices.cpp
+@@ -1,4 +1,4 @@
+ #include "basis.cpp"
+-using Kernel = map<Step, int>;
++using Kernel = map<Step, Q>;
+ Step readpath(const Shape &s, const Shape &path) {
+   Step z{s};
+@@ -15,5 +15,5 @@
+         if (k) {
+           auto z = readpath(s, p);
+-          int h = k;
++          Q h = k;
+           for (int i = 0; i + 1 < (int)z.size(); i++) {
+             if (!sub(z[i], z[i + 1], sp)) {
+@@ -71,10 +71,11 @@
+ }
+ // Project the ordered three-slot contraction onto the unique allowed tail.
+-int angular(const Step &p, const Step &q, Mode how, const Part &job,
+-            int surplus) {
+-  using Tag = tuple<Step, Step, int, int, int>;
+-  static map<Tag, int> memo;
+-  auto [it, fresh] = memo.try_emplace({p, q, how, job.kind, surplus});
+-  int &ans = it->second;
++Shape cutshape;
++Q angular(const Step &p, const Step &q, Mode how, const Part &job,
++          int surplus) {
++  using Tag = tuple<Step, Step, int, int, int, Shape>;
++  static map<Tag, Q> memo;
++  auto [it, fresh] = memo.try_emplace({p, q, how, job.kind, surplus, cutshape});
++  Q &ans = it->second;
+   if (!fresh)
+     return ans;
+@@ -94,4 +95,6 @@
+   for (int i = 0; i < 3; i++)
+     --r[i];
++  if (!cutshape.empty())
++    r = cutshape;
+   assert(horizontal(r, V) && vertical(r, T));
+   if (!inside(s, r))
+@@ -103,5 +106,5 @@
+       if (finish(s, w) != r)
+         continue;
+-      int f = centre(k * strip(r, T, true).at(a.substr(h)).second);
++      Q f = centre(k * strip(r, T, true).at(a.substr(h)).second);
+       for (auto &[b, l] : strip(r, V, false))
+         out[w + b] = centre(out[w + b] + f * l.first);
+@@ -114,5 +117,5 @@
+ }
+ int triple_sign = 1;
+-void enter(Mat &M, int h, const Form &input, const Form &output, const Mat &D,
++void enter(Mat &M, Q h, const Form &input, const Form &output, const Mat &D,
+            const Mat &E, bool transpose) {
+   if (!h)
+@@ -149,10 +152,10 @@
+           auto F = pulled(p, u, job.nin);
+           for (auto &[q, C] : O) {
+-            int v = angular(p, q, how, job, 0);
+-            int w = job.kind == 2 ? angular(p, q, how, job, 1) : 0;
++            Q v = angular(p, q, how, job, 0);
++            Q w = job.kind == 2 ? angular(p, q, how, job, 1) : 0;
+             if (!v && !w)
+               continue;
+             for (int k = 0; k <= (job.kind != 0); k++) {
+-              int f = v;
++              Q f = v;
+               if (job.kind == 1)
+                 f = centre(f * (k ? -8 : -4) * inv(3));
+--- open.hpp
++++ open.hpp
+@@ -30,5 +30,5 @@
+     auto A = one(s, a, j);
+     for (auto [c, g, r, n] : index1(p, a).choices) {
+-      const auto &t = links[c][b];
++      const auto &t = paircol(c, b);
+       int z = t.find(a, g, h);
+       for (int row = 0; row < t.T.m; row++) {
+@@ -59,9 +59,9 @@
+ static Queue pending;
+ size_t frame_cap = 0;
+-void trim_frames(size_t){}
+-static void save_frame(const Shape &t,int b,int j,Handle f){
+-  Label z(t,b,j);
++void trim_frames(size_t) {}
++static void save_frame(const Shape &t, int b, int j, Handle f) {
++  Label z(t, b, j);
+   assert(!frames.count(z));
+-  frames[z].item=f;
++  frames[z].item = f;
+ }
+ static void prepare(const Shape &t, int b) {
+@@ -109,11 +109,31 @@
+     for (int k = 0; k < n; k++)
+       X[k][k] = centre(X[k][k] - x);
+-    Factor L(std::move(X));
++    prime::Factor L(reduced(X));
+     assert(n - L.r == d);
+-    f->E = L.kernel();
+-    auto R = tr(L.dual(eye(d), Mat(L.r, d)));
+-    L = Factor();
+-    f->D = mm(invert(mm(R, f->E)), R);
+-    assert(mm(f->D, f->E).view().isId());
++    Mat D(d, n);
++    for (int k = 0; k < d; k++)
++      D[k][L.free[k]] = 1;
++    Vec active;
++    for (int r = 0; r <= len(s); r++)
++      if (r != i && (!r || width(s, r - 1) > width(s, r)))
++        active.push_back(width(s, r) - r);
++    auto R = Vec(L.rows.begin() + L.r, L.rows.end());
++    auto E = Mat(n, d);
++    for (int k = 0; k < d; k++)
++      E[R[k]][k] = 1;
++    for (int c : active) {
++      Q z = inv(c - content(s, j)) - x;
++      assert(z != 0);
++      auto b = mm(D, X);
++      D.view().plus(b, -inv(z));
++      auto a = mm(X, E);
++      E.view().plus(a, -inv(z));
++    }
++    assert(!mm(D, X).any() && !mm(X, E).any());
++    f->D = std::move(D);
++    auto base = invert(select_rows(E, L.free));
++    f->E = mm(E, base);
++    assert(select_rows(f->E, L.free).view().isId() &&
++           mm(f->D, f->E).view().isId());
+   }
+   save_frame(t, b, i, f);
+--- paths.cpp
++++ paths.cpp
+@@ -3,5 +3,5 @@
+ #include <iostream>
+ #include <sstream>
+-using Line = map<Shape, int>;
++using Line = map<Shape, Q>;
+ using Step = vector<Shape>;
+ using Letters = vector<Step>;
+@@ -134,5 +134,5 @@
+       for (int r = 0; r < k; r++)
+         d += (p[r] == j) - (p[r] == i);
+-      int q = inv(d);
++      Q q = inv(d);
+       w[p] = centre(w[p] + x * q);
+       if (abs(d) > 1) {
+--- paths.hpp
++++ paths.hpp
+@@ -127,11 +127,12 @@
+ inline int dim(const Shape &s, int a) { return info.at(s).mult[a]; }
+ inline int parent(int a, int parity) { return parity ? nodes[a].flip : a; }
+-int ntab(const Shape &t);
++Q ntab(const Shape &t);
+ const vector<Shape> &grow(const Shape &s, const Shape &t, int n);
+-const map<Shape, ScalarPair> &split(const Shape &s, const Shape &t, int i, int j);
++const map<Shape, ScalarPair> &split(const Shape &s, const Shape &t, int i,
++                                    int j);
+ Q exchange(const Shape &s, const Shape &u, const Shape &t, const Shape &r,
+-             int i, int j);
++           int i, int j);
+ Q transport(const Shape &s, const Shape &u, const Shape &t, const Shape &r,
+-              int i, int j);
++            int i, int j);
+ void flush_slots();
+
+--- routes.hpp
++++ routes.hpp
+@@ -10,8 +10,8 @@
+       if (horizontal(a, s) && horizontal(a, b)) {
+         auto c = move_blocks(a, lift(a, A.t, t, true, false), 3, 2);
+-        int pre = coeff(c, lift(a, s, t, false, true), false);
++        Q pre = coeff(c, lift(a, s, t, false, true), false);
+         auto g = move_blocks(a, lift(a, s, v, false, false), 2, 2);
+-        int post = coeff(g, lift(a, b, v, false, false), false);
+-        int h = centre(pre * post);
++        Q post = coeff(g, lift(a, b, v, false, false), false);
++        Q h = centre(pre * post);
+         if (!h)
+           continue;
+@@ -24,24 +24,36 @@
+           q = Mat(F.n, 1);
+         }
+-        addmul(z, action(A, U, FIRST), x, h);
+-        addmul(q, action(I, F, FIRST), d, h);
++        z.view().plus(on(A, U, FIRST, x), h);
++        q.view().plus(on(I, F, FIRST, d), h);
+       }
+     cutshape.clear();
+     if (!z.n)
+       continue;
+-    auto U = Space(b, 10), U0 = Space(b, 9), U1 = Space(b, 11);
++    auto U = Space(b, 10), U1 = Space(b, 11);
+     auto R = ideal(b, 10), F = ideal(b, 11);
+-    same(mm(action(U, U1, SPLIT), z), scale(insub(F, U1, q), -1));
++    auto test = action(U, U1, SPLIT);
++    same(mm(test, z), scale(insub(F, U1, q), -1));
+     auto r = action(R, F, SPLIT);
+-    auto left = ann(action(U0, U, SPLIT));
+-    Mat rhs = vstack(scale(Mat(q), -1), mm(left, z));
+-    auto M = vstack(r, mm(left, insub(R, U, eye(R.n))));
+-    cout << "section " << serial(b) << " " << rankOf(r) << " " << rankOf(left)
+-         << " " << rankOf(M) << endl;
+-    auto w = Factor(Mat(M)).kernel();
+-    auto in = action(ideal(b, 9), R, SPLIT);
+-    cout << "freedom " << serial(b) << " " << w.n << " " << rankOf(in) << " "
+-         << rankOf(hcat(w, in)) << endl;
++    auto meas = readsym(U, hcat(z, insub(R, U, eye(R.n))), "meas");
++    Mat rhs = vstack(scale(Mat(q), -1), meas.col(0, 1));
++    auto M = vstack(r, meas.col(1, R.n));
++    int u = rankOf(M) - rankOf(r), expected = b == shape("CBBBB") ? 1 : 4;
++    if (b == shape("CCBBA"))
++      expected = 1;
++    auto a = action(ideal(b, 9), R, SPLIT);
++    cout << "aug " << serial(b) << " " << u << " of "
++         << R.n - rankOf(r) - rankOf(a) << endl;
++    assert(!mm(M, a).any() && rankOf(M) + rankOf(a) == R.n);
++    if (u != expected) {
++      auto kernel = Factor(Mat(test)).kernel();
++      auto full = readsym(U, kernel, "check");
++      cout << "universal " << serial(b) << " " << rankOf(full) << " expected "
++           << expected << endl;
++      assert(rankOf(full) == expected);
++    }
++    // The measured ideal cycles give the other universal tests.
+     auto rr = solve(M, rhs);
++    assert(u == expected || b == shape("DBBBA"));
++    qdump("r-" + serial(t) + "-" + serial(b), rr);
+     cout << "residual " << serial(b) << " " << rankOf(q) << " " << rankOf(rr)
+          << endl;
+--- scalar.hpp
++++ scalar.hpp
+@@ -45,8 +45,8 @@
+   v = Mat(1, dim(t, c));
+   if (group(verts[c]))
+-    sequences(t, c, s, {}, [&](const Step &p, int a, const Mat &m, int z) {
++    sequences(t, c, s, {}, [&](const Step &p, int a, const Mat &m, Q z) {
+       if (!m.n)
+         return;
+-      int x = correlation(p, cyclic(k));
++      Q x = correlation(p, cyclic(k));
+       if (x)
+         addmul(v, profile(u, a), m, centre(x * z));
+@@ -96,4 +96,6 @@
+             continue;
+           Mat z = readBlock(*f, x);
++          if (!z.any())
++            continue;
+           if (k)
+             z = mm(pushed(p, b, k), z);
+--- sym.hpp
++++ sym.hpp
+@@ -2,10 +2,10 @@
+ // Rows on the kernel of finite evaluation in the matching basis.
+ // Retain a specified edge and the coefficient of its predecessor at each step.
+-int keepEdges(const Shape &a, const Shape &c, const Line &state) {
+-  int h = 0;
++Q keepEdges(const Shape &a, const Shape &c, const Line &state) {
++  Q h = 0;
+   for (auto &[path, k] : state)
+     if (k) {
+       Shape s = a;
+-      int z = k;
++      Q z = k;
+       for (int j = 0; j < len(path); j += 2) {
+         Shape t = finish(s, path.substr(j, 2));
+@@ -24,6 +24,6 @@
+   return h;
+ }
+-int correlation(const Step &p, const Vec &pattern) {
+-  static map<pair<Step, Vec>, int> seen;
++Q correlation(const Step &p, const Vec &pattern) {
++  static map<pair<Step, Vec>, Q> seen;
+   auto [it, first] = seen.try_emplace({p, pattern});
+   if (first) {
+@@ -70,5 +70,5 @@
+       if (!group(verts[a]))
+         return;
+-      int w = correlation({verts[a], verts[b], verts[c]}, {1, 2, 3, 0});
++      Q w = correlation({verts[a], verts[b], verts[c]}, {1, 2, 3, 0});
+       if (!w)
+         return;
+@@ -80,5 +80,5 @@
+   return out;
+ }
+-void fillrow(Mat &M, const Form &f, const Mat &v, int w) {
++void fillrow(Mat &M, const Form &f, const Mat &v, Q w) {
+   for (auto &[offset, m] : f.mix)
+     M.col(offset, f.n).plus(v, centre(w * m));

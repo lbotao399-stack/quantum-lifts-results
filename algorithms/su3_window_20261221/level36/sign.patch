@@ -1,0 +1,62 @@
+--- rank.hpp
++++ rank.hpp
+@@ -1,3 +1,3 @@
+ #pragma once
+-#include "tail.hpp"
++#include "endpoints.hpp"
+ using Mask = map<Shape, Vec>;
+--- products.cpp
++++ products.cpp
+@@ -1 +1 @@
+-#include "tail.hpp"
++#include "endpoints.hpp"
+--- endpoints.hpp
++++ endpoints.hpp
+@@ -35,2 +35,3 @@
+   int spare = 0;
++  bool factor_runs = false;
+   map<Key, unique_ptr<Paths>> factors;
+@@ -93 +94,2 @@
+               const Panel &input, int cols);
++void multiply(Paths &, Paths &, int, int, int, const Matrices &, Matrices &);
+--- endpoints.cpp
++++ endpoints.cpp
+@@ -185,3 +185,3 @@
+   }
+-  if (mult < len(w)) {
++  if (factor_runs && mult < len(w)) {
+     grouped_rest(*this, out, s, a, w, mult, off);
+--- supplement.cpp
++++ supplement.cpp
+@@ -2,3 +2,3 @@
+ // Every old column is rebuilt in the filtered 251 frames before use.
+-#include "../../frontier_20261220/generated.cpp"
++#include "generated.cpp"
+ // Renaming the unused old driver removes the implicit return of main.
+@@ -7,3 +7,3 @@
+ #define main signed_bound_main
+-#include "../flow.cpp"
++#include "bounds.cpp"
+ #undef main
+@@ -100,7 +100,7 @@
+   Shape t = diagram(in);
+-  int y, extra, count;
+-  assert(in >> y >> extra >> count);
+-  Paths p(t, 1);
++  int y, sign, extra, count;
++  assert(in >> y >> sign >> extra >> count);
++  Paths p(t, sign);
+   Splits op(p);
+-  op.bytes = size_t(160) << 20;
++  p.factor_runs = true;
+   int ncols = 0;
+@@ -113,3 +113,3 @@
+     if (j >= count - extra)
+-      assert((k == 2 || (k == 1 && g == h)) && low == s && n == 1 &&
++      assert((k == 2 || k == 3 || (k == 1 && g == h)) && low == s && n == 1 &&
+              s + 1 == h);
+@@ -131,2 +131,4 @@
+   closed(op, V, p.spaces(y + 1));
++  p.parts.clear();
++  op.doubles.clear();
+   Mask mask;

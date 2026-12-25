@@ -1,0 +1,32 @@
+SU(3) level 48, negative charge conjugation at HHH, field of 251 elements
+
+python3 -Bu algorithms/su_obstructions_20261223/transfer/hhh.py
+outside stable through 24 [('BBBBB', 7, 1)]
+signed table 39666f13b3dfac69bce0fc5f5e7cfe1f7e60fcb5105f3a08b033420e6c1d8251
+HHE 10 1572 129 1443 0
+HHF 11 9431 1242 8189 0
+HHG 13 78184 21419 56762 3
+HGF 13 117515 42283 75229 3
+HGG 13 74967 23977 50986 4
+HGE 13 100482 40042 60435 5
+HHH 13 34345 8302 26040 3
+HHH 14 79014 26040 52974 0
+source 69396fca04f5ce1d8299275b06bb62d147e6a013d2322f49643bbe3e3394cf0d verified on 79014 rows
+source and D fff406feda7d2a373c1fe8b89f7ef768e4935f0739ed3edc81b7ee4cb7cf9e79
+total 1526 + rank 8305 + free 3 = 9828 + 6 verified on 34345 rows
+D [[135, 88, 137], [97, 121, 144], [91, 211, 63]] rank 2 D^2 = 34 D
+kernel 48 -21 1
+432.52 real       383.28 user        23.30 sys
+524812288  maximum resident set size
+
+First map on all three source representatives
+Replay with python3 -Bu hhh.py --first
+casimir 8e8306a14a7bda6d088ee2a19a8ac4d873e804f7a17aca2e47d2e5015c20c450
+first.bin a279def97f8252de4695db5c73f250006ae87cb04051d3d146a3767a0fd030a4
+augmented.bin 8a061e8de8276725397d66a65a885517c64a7ac68993fd3f649477378c9cd097
+closure 79014 3461739
+total 209998 + rank 681933 + free 3 = 891928 + 6 verified on 2104471 rows
+D [[135, 88, 137], [97, 121, 144], [91, 211, 63]] rank 2 D^2 = 34 D
+kernel 48 -21 1
+GGGB 12 split rank 681930 cohomology 0
+d1 rank 3 kernel 0

@@ -1,0 +1,15 @@
+--- fan.hpp
++++ fan.hpp
+@@ -4,2 +4,2 @@
+-// Vertical triple to horizontal pair in the relative G2 complex.
+-// Only singles and pairs occur on the reduced length-ten witness.
++// Vertical triple to horizontal pair in the relative F4 complex.
++// The input has one pair. The output has only singles.
+@@ -65 +65 @@
+-    assert(cas[1] == 24);
++    assert(cas[1] == 36);
+@@ -77,2 +77,2 @@
+-      A[k][k] = centre(cas[get<0>(l.steps[k])] - cas[a] - 24);
+-      K[k][k] = centre(cas[c] - cas[a] - 48 - A[k][k]);
++      A[k][k] = centre(cas[get<0>(l.steps[k])] - cas[a] - 36);
++      K[k][k] = centre(cas[c] - cas[a] - 72 - A[k][k]);

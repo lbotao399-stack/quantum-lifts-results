@@ -1,0 +1,62 @@
+Classical lowest copies in SU(3), charge conjugation +1
+Search registration ca5d2fb95867e09e8c0ceba88f2061b63164e8de
+Source and inputs a72b2edec4c1f96b4872f54f50e5cafe4f53d063
+Python 3.13.2, python-flint 0.9.0, Apple Clang, Accelerate
+Repository root, assertions enabled
+python3 -Bu algorithms/su_obstructions_20261223/primaries/verify.py
+exit 0
+d8429c0fd2352910934e025827f27c3c1b2130e71e2fcc4d3c6bc0e59f16488f  SHA256 of stdout, excluding timing diagnostics on stderr
+
+through 36 b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98
+patching file bounds.cpp
+patching file endpoints.cpp
+patching file field.cpp
+patching file solve.cpp
+patching file bounds.cpp
+patching file rank.hpp
+patching file products.cpp
+patching file endpoints.hpp
+patching file endpoints.cpp
+patching file supplement.cpp
+2187 Cartan operator matrices
+Cartan 3cb7e5fc1758120ce88051232e088129d034d46cb47a8cd0240d1a867969c765
+DDD 9 last 5 relations 4 bound 1 diagonal 0
+EDD 9 last 13 relations 12 bound 1 diagonal 0
+EED 9 last 9 relations 7 bound 2 diagonal 1
+EEE 10 last 5 relations 4 bound 1 diagonal 0
+FEE 10 last 12 relations 10 bound 2 diagonal 1
+FFE 10 last 7 relations 5 bound 2 diagonal 1
+GFF 12 last 15 relations 14 bound 1 diagonal 0
+verified product spaces 244
+251 table fb75320b58c02769804241aebff4f687fdd3ee959f8131c9f60b056696aa34e4
+251 GFF 1 12 22645 8705 13938 2
+251 GGF 1 12 28033 9187 18844 2
+251 GGG 1 12 14502 4125 10374 3
+251 GGE 1 10 4655 743 3912 0
+251 GGG -1 11 5216 1096 4119 1
+239 table cb70c1b25cc93a9442d535f7cf74c5e3d10f5171e8ba67ef15fa5f6773d4c8a3
+239 GFF 1 12 22645 8705 13938 2
+239 GGF 1 12 28033 9187 18844 2
+239 GGG 1 12 14502 4125 10374 3
+239 GGE 1 10 4655 743 3912 0
+239 GGG -1 11 5216 1096 4119 1
+cubic parent instructions 97732cea4f264293c2bc49c0c2f25613d20d351b8e10145050b49de997cdb373
+GFF 8705 13938 2 1
+GFF projection 0 23 0 -88 0 24 0 -70
+GFF selected 1 4
+GFF checks 0 1 0 18 0 0 0 0
+GGF 9187 18844 2 0
+GGF projection -50 -16 76 -74
+GGF selected 0 1
+GGF checks 1 0 0 1
+GGG 4125 10374 3 1
+GGG projection 55 -99 93 83 33 -94
+GGG selected 0 1 2
+GGG checks 1 0 0 1 0 0
+46ce13a91e1609b961923ecdaaa00e68fe1c81299f1f8c7dc7ccb32427b16748 GFF.cycles
+6d1f392bee5ed76fae1e5daaac4c9f4532f5cc678b7a8c0dc0ac85417abc44ff GFF.dual
+cf3d730f586b58faaadb80101df8841f3d25df3059fda7e38c952992959bfb4a GGF.cycles
+2f3fe68c95cd95d0cb3b1c0378e8daad0f46343864b60bf4af49fe35aa03e989 GGF.dual
+a3cd51474b7bb03fbf38124f1703c51ceca34adaa39af3d00652a8a471b67eb5 GGG.cycles
+5eef8f32a2fe027764b1eefc783ee6d5691756496481ff17418e6f0b7f2278e3 GGG.dual
+lowest positive copies at length 12 in GFF, GGF, GGG 1 0 1

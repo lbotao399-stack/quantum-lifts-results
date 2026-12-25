@@ -1,0 +1,16 @@
+--- transpose.hpp
++++ transpose.hpp
+@@ -18,6 +18,13 @@
+     }
+     return out;
+   }
++  if(b.n<=112 && w.size()>=4){
++    for(auto &[r,z]:expose(w,t,i)){
++      auto u=z.D.m?mm(L,z.D):Mat(L.col(z.p,z.n));
++      if(u.any())out.emplace(r,std::move(u));
++    }
++    return out;
++  }
+   auto q = remove_one(w, j), v = remove_one(w, i);
+   for (auto &[u, z] : b.ranges) {
+     auto Y = b.D.m ? mm(L, b.D.col(z.x, z.n)) : Mat(L.col(z.x, z.n));

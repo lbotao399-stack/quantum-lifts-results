@@ -1,0 +1,448 @@
+SO(11), full jets, 20 December 2026, Asia/Shanghai
+Run from algorithms/so11_window_20261220, assertions enabled.
+Apple Accelerate, two vecLib threads at most. The run builds its own executables.
+Paths below are relative to algorithms. Checksums are SHA256.
+The scratch directory name is generic. All other scientific output is unchanged.
+The cold run was started before the downstream reporting scripts were finished.
+The initial file hashes were compared to the submitted files. No mismatch.
+The later source hashes follow the cold log. The final checks below run without --record.
+
+$ python3 -B -u run.py --scratch NEW_DIRECTORY --record
+Darwin arm64 3.13.2 0.9.0
+Apple clang version 17.0.0 (clang-1700.6.4.2)
+4b9dbfead72014a655b381cee7e8b515b7ba7d2c540e4dabeac26c0692be519d so11_window_20261220/alternate.hpp
+8dfb9c02646a7e48fdefd1f97d2399357eb6c158e5ba3b60d97dce039dff924c so11_window_20261220/base.cpp
+e6713637e9b506de3f9750608a01021dcc8f04e8aa6689e4a941289671fb9afa so11_window_20261220/core.hpp
+cbd2c41679b8e9216b7c15e1cbf53795c092517f7e40eb309efccc26a6b35a3b so11_window_20261220/deform.hpp
+78eb03283acbc9b482966decd74138f7156e330ee8873cbb1958ead86c9d7b8f so11_window_20261220/delete.cpp
+458898a2ed7f884e556833d3ed2cf58205e62fb767922d59d444f6461e64d6d1 so11_window_20261220/delete.hpp
+1f92e15a47063f61450410e00edf7f205c9a4b100a45eede977a6460a3a111c6 so11_window_20261220/disk.hpp
+ecfa60c9d4da9dfaf4d46ae90ef0f351cbc93827c05a7511b79e78f480227009 so11_window_20261220/endone.py
+7b7cf6cf99df9db0e03ba31070def2539731c3f8f13c2d9cf307eaa776653c54 so11_window_20261220/fast.cpp
+24e923c219c97e100433d5225f88075313f2a0d0d0fff1e231ebcd7e2c9faa1e so11_window_20261220/frame.hpp
+351c49a4addc094fa73a5a94776c0cb5388a257a881a8fa663f89455c930aa95 so11_window_20261220/gauge.py
+1c05454ab6a8654d445fbb97176f0ba92ab30d9e0f22398729310e3d32ca6c53 so11_window_20261220/hook.hpp
+05411696bdce60222c983f309814de13e3501088f4f4e83d2debd572120ef383 so11_window_20261220/ident.cpp
+992337d8ccb3a228249c48ed5d52430c55778f72b90e1d04a4350372a7c581c7 so11_window_20261220/insert.hpp
+cc7567b0e972dcb0206bc6236bdc9a5f3e47751c420c32998ebfe382722e4f64 so11_window_20261220/insert.py
+99c5ab5ace61e0ae9e6e405676e3dc0be4364a5005092d2fc84fff019a588bd3 so11_window_20261220/local.py
+ea6d03451a15a654bdeba0bdce4ae30ff1b6f2dfc39ebb9840682580d452b491 so11_window_20261220/loop.py
+ed3635eea85195dc651a90d0537ebbd8ef2b240bd9d0482c0fd0efce07557bf5 so11_window_20261220/quotient.cpp
+d8a05df04c8ac94bf4df43854ad7c23808437846b17721844689275a4d61d08d so11_window_20261220/rational.py
+cdf955122a1d14620e6ec1329df00221d321523df9dbf7ecaf380837a597eb1c so11_window_20261220/run.py
+5daa99d00edc93afcba7bca54e8e961cf6ad8940a3275562266d2f6dff6e4521 so11_window_20261220/scalar.cpp
+8f54d8fa1e7608b1781c9cc7854ce3d18ff16151efb630d540a1f650a911a886 so11_window_20261220/scalar.hpp
+b87f0c924633405fb1757f4f1c0ff1cafe7f7f0edfa2fac4b5edb21ef1e4568f so11_window_20261220/scope.csv.gz
+1243689d94085ed1d267fd2c1ff2ab237a60d0ed78c7a7a35712135a8ab6c2fe so11_window_20261220/scope.py
+0928cad71c8f8988838fc2234d2567a82eeddb9639ddde3863d74835f0cead97 so11_window_20261220/single.cpp
+1369e70a378fa7018dfa282916931afee3d7e7fe13e06f7080a38af3af53b60c so11_window_20261220/spectrum.py
+85121210ffaa9929473597ba3b32bc3889e216df8a1e9a3f9ce63aaa9e61a225 so11_window_20261220/spin.py
+79b0e2f4479c5f970d48c5ddf0fe53a0425ab880c38d9528d9c16dec7a43bdeb so11_window_20261220/splitflow.hpp
+5d217f60f120a3ba1c8dca34cc217fd22cc501cbd51b6de5ba070de665cbd2e3 so11_window_20261220/transpose.hpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce frontier_20261220/field.cpp
+3f04f3dc5a2a5b0050a253a8627188409975662c7a8484be0c036554d65b0e9f frontier_20261220/field.hpp
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 frontier_20261220/paths.hpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b frontier_20261220/slots.cpp
+af9c5580fd67863b283159f215448cf714c046023f747c2396eda17bf9a51ec4 frontier_20261220/arithmetic.cpp
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+7b0d4e899fb7a8199b8e3978a926d4fe154b18cc60265a90a7d950b3321ca4fe su_windows_20261220/aggregate.py
+7a8a97169ff04c535616ca6121fb8815c56eede3306df1bfa0d1510b11c8c9a5 su_windows_20261220/review.py
+15834 219464 4ee30ad73b4009c1904170675c1d6a876c48d6ff6afba54fbf3c864b24a92f7e
+scope CPU 0.183 child peak 48332800
+indices Counter({36: 4780, 34: 1633, 35: 1294, 32: 553, 33: 335, 30: 181, 31: 81, 28: 55, 29: 14, 26: 13, 24: 7, 27: 3}) negative [(-1, 17), (-2, 3), (-4, 1), (-3, 1)] zero 134 pos 357 total 8949
+12 0 0 7 7 (1, (12,)) 397885440
+13 0 0 21 25 (2, (9, 3, 1)) 398295040
+13 1 0 32 40 (2, (10, 2, 1)) 398589952
+14 0 0 54 258 (17, (8, 4, 2)) 399327232
+14 1 0 62 379 (16, (8, 4, 2)) 399572992
+14 2 0 49 202 (9, (7, 5, 2)) 400031744
+15 0 0 85 1168 (46, (7, 4, 3, 1)) 400883712
+15 0 1 55 76 (3, (8, 4, 2, 1)) 401031168
+15 1 0 97 3320 (120, (8, 4, 2, 1)) 401424384
+15 2 0 93 2735 (101, (8, 4, 2, 1)) 401948672
+15 3 0 83 828 (30, (8, 4, 2, 1)) 402620416
+16 0 0 108 7356 (224, (8, 5, 2, 1)) 402849792
+16 0 1 95 505 (18, (7, 5, 3, 1)) 402898944
+16 0 2 71 94 (3, (8, 4, 2, 1, 1)) 402898944
+16 1 0 118 21512 (703, (7, 5, 3, 1)) 403308544
+16 1 1 109 764 (24, (7, 5, 3, 1)) 403357696
+16 2 0 121 26003 (863, (7, 5, 3, 1)) 404127744
+16 3 0 123 13819 (421, (8, 5, 2, 1)) 405487616
+16 4 0 123 2830 (77, (8, 5, 2, 1)) 406454272
+17 0 0 84 25211 (997, (8, 5, 3, 1)) 406798336
+17 0 1 84 4210 (141, (8, 5, 3, 1)) 406798336
+17 0 2 67 434 (18, (7, 5, 3, 1, 1)) 406798336
+17 0 3 38 52 (3, (7, 5, 3, 1, 1)) 406798336
+17 1 0 85 103461 (3820, (8, 5, 3, 1)) 406798336
+17 1 1 84 6181 (217, (8, 5, 3, 1)) 406798336
+17 1 2 75 684 (25, (7, 5, 3, 1, 1)) 406798336
+17 2 0 85 154317 (5595, (8, 5, 3, 1)) 406798336
+17 2 1 80 3368 (117, (8, 5, 3, 1)) 406847488
+17 3 0 85 112732 (4040, (8, 5, 3, 1)) 408109056
+17 4 0 84 39568 (1368, (8, 5, 3, 1)) 411451392
+17 5 0 84 4962 (186, (8, 5, 2, 1, 1)) 412778496
+18 0 0 37 34151 (2384, (9, 6, 3)) 412794880
+18 0 1 35 3147 (276, (9, 6, 3)) 412794880
+18 0 2 31 626 (47, (9, 6, 3)) 412794880
+18 1 0 37 117838 (8964, (9, 6, 3)) 412794880
+18 1 1 36 9852 (784, (9, 6, 3)) 412794880
+18 1 2 27 559 (45, (9, 6, 3)) 412794880
+18 2 0 37 191157 (15061, (9, 6, 3)) 412794880
+18 2 1 36 7039 (554, (9, 6, 3)) 412794880
+18 2 2 24 245 (23, (8, 6, 4)) 412794880
+18 3 0 37 164291 (12996, (9, 6, 3)) 412794880
+18 3 1 35 1522 (126, (9, 6, 3)) 412811264
+18 4 0 37 73155 (5777, (9, 6, 3)) 415203328
+18 5 0 37 15394 (1227, (9, 6, 3)) 417955840
+18 6 0 34 1116 (92, (9, 6, 3)) 420249600
+count 448 1157193
+colour 0 1 1 0 4.799 420429824
+colour 1 0 0 0 4.83 420429824
+colour 2 1 1 0 4.83 420429824
+colour 3 1 1 0 4.83 420429824
+colour 4 6 6 0 4.831 420429824
+colour 5 22 22 0 4.832 420429824
+colour 6 130 130 0 4.834 420429824
+colour 7 822 822 0 4.836 420429824
+colour 8 6202 6202 0 4.843 420429824
+colour 9 52552 52552 0 4.849 420429824
+colour 10 499194 499194 0 4.865 420429824
+colour 11 5238370 5238370 0 4.88 420429824
+colour 12 60222844 60218631 4213 4.915 420429824
+colour 13 752587764 752295328 292436 4.947 420429824
+colour 14 10157945044 10144664127 13280917 5.021 420429824
+colour 15 147267180508 146769394114 497786394 5.09 420429824
+colour 16 2282355168060 2265547792695 16807375365 5.233 420446208
+colour 17 37655004171808 37121039284096 533964887712 5.368 420478976
+colour 18 658906772228668 642539858471527 16366913757141 5.646 420560896
+Taylor 0 1 5.648 420560896
+Taylor 1 2 5.648 420560896
+Taylor 2 4 5.648 420560896
+Taylor 3 7 5.648 420560896
+Taylor 4 12 5.649 420560896
+Taylor 5 19 5.649 420560896
+Taylor 6 30 5.65 420560896
+Taylor 7 45 5.653 420560896
+Taylor 8 67 5.661 420560896
+Taylor 9 97 5.673 420560896
+Taylor 10 139 5.695 420560896
+Taylor 11 195 5.736 420560896
+Taylor 12 271 5.792 420560896
+Taylor 13 370 5.885 420560896
+Taylor 14 496 6.065 420560896
+Taylor 15 632 6.357 420560896
+Taylor 16 755 6.775 420560896
+Taylor 17 840 7.337 420560896
+Taylor 18 877 8.13 420560896
+spectrum CPU 8.185 child peak 420560896
+12 7 7
+13 65 65
+14 839 839
+15 8051 8051
+16 71520 71520
+17 440251 440251
+18 597102 597102
+checked 1157193 including positive hooks
+spin CPU 1.879 child peak 420560896
+field CPU 0.719 child peak 420560896
+compile arithmetic CPU 0.457 child peak 420560896
+compile base CPU 2.139 child peak 420560896
+compile single CPU 2.197 child peak 420560896
+compile scalar CPU 2.414 child peak 420560896
+compile delete CPU 2.256 child peak 420560896
+compile ident CPU 2.308 child peak 420560896
+compile fast CPU 2.772 child peak 420560896
+compile quotient CPU 0.662 child peak 420560896
+251 field tests passed (54.997 Gflop)
+239 field tests passed (110.852 Gflop)
+field checks CPU 0.535 child peak 420560896
+local CPU 0.052 child peak 420560896
+loop CPU 0.019 child peak 420560896
+insert CPU 0.024 child peak 420560896
+base251 CPU 2042.613 child peak 2621816832
+hooks251 CPU 0.065 child peak 2621816832
+singleall251 CPU 7.62 child peak 2621816832
+scalarall251 CPU 51.697 child peak 2621816832
+deleteall251 CPU 0.823 child peak 2621816832
+evenall251 CPU 110.917 child peak 2621816832
+oddall251 CPU 6.017 child peak 2621816832
+fastcheck251 CPU 131.022 child peak 2621816832
+local CPU 0.049 child peak 2621816832
+loop CPU 0.018 child peak 2621816832
+insert CPU 0.023 child peak 2621816832
+base239 CPU 1688.798 child peak 2783002624
+hooks239 CPU 0.061 child peak 2783002624
+singleall239 CPU 8.33 child peak 2783002624
+scalarall239 CPU 53.236 child peak 2783002624
+deleteall239 CPU 0.843 child peak 2783002624
+evenall239 CPU 168.957 child peak 2783002624
+oddall239 CPU 7.26 child peak 2783002624
+fastcheck239 CPU 146.092 child peak 2783002624
+rational CPU 98.448 child peak 2783002624
+one leg EDCBAA
+endone CPU 0.119 child peak 2783002624
+gauge CPU 0.146 child peak 2783002624
+EDCBAA CPU 0.008 child peak 2783002624
+one leg EDCBB
+endone CPU 0.143 child peak 2783002624
+gauge CPU 0.165 child peak 2783002624
+EDCBB CPU 0.005 child peak 2783002624
+one leg EDDBA
+endone CPU 0.159 child peak 2783002624
+gauge CPU 0.202 child peak 2783002624
+EDDBA CPU 0.006 child peak 2783002624
+one leg EECBA
+endone CPU 0.177 child peak 2783002624
+gauge CPU 0.219 child peak 2783002624
+EECBA CPU 0.007 child peak 2783002624
+one leg EEDAA
+endone CPU 0.13 child peak 2783002624
+gauge CPU 0.148 child peak 2783002624
+EEDAA CPU 0.005 child peak 2783002624
+one leg EEDB
+endone CPU 0.171 child peak 2783002624
+gauge CPU 0.188 child peak 2783002624
+EEDB CPU 0.007 child peak 2783002624
+one leg EEEA
+endone CPU 0.107 child peak 2783002624
+gauge CPU 0.098 child peak 2783002624
+EEEA CPU 0.005 child peak 2783002624
+one leg FCCBAA
+endone CPU 0.105 child peak 2783002624
+gauge CPU 0.124 child peak 2783002624
+FCCBAA CPU 0.003 child peak 2783002624
+one leg FCCBB
+endone CPU 0.11 child peak 2783002624
+gauge CPU 0.134 child peak 2783002624
+FCCBB CPU 0.005 child peak 2783002624
+one leg FDCBA
+endone CPU 0.343 child peak 2783002624
+gauge CPU 0.488 child peak 2783002624
+FDCBA CPU 0.011 child peak 2783002624
+one leg FDDB
+endone CPU 0.278 child peak 2783002624
+gauge CPU 0.386 child peak 2783002624
+FDDB CPU 0.009 child peak 2783002624
+one leg FECAA
+endone CPU 0.337 child peak 2783002624
+gauge CPU 0.469 child peak 2783002624
+FECAA CPU 0.01 child peak 2783002624
+one leg FECB
+endone CPU 0.516 child peak 2783002624
+gauge CPU 0.64 child peak 2783002624
+FECB CPU 0.024 child peak 2783002624
+one leg FEDA
+endone CPU 0.43 child peak 2783002624
+gauge CPU 0.499 child peak 2783002624
+FEDA CPU 0.02 child peak 2783002624
+one leg FEE
+endone CPU 0.138 child peak 2783002624
+gauge CPU 0.128 child peak 2783002624
+FEE CPU 0.006 child peak 2783002624
+one leg FFCA
+endone CPU 0.331 child peak 2783002624
+gauge CPU 0.431 child peak 2783002624
+FFCA CPU 0.013 child peak 2783002624
+one leg FFD
+endone CPU 0.169 child peak 2783002624
+gauge CPU 0.174 child peak 2783002624
+FFD CPU 0.007 child peak 2783002624
+one leg GCCBA
+endone CPU 0.196 child peak 2783002624
+gauge CPU 0.246 child peak 2783002624
+GCCBA CPU 0.007 child peak 2783002624
+one leg GDCAA
+endone CPU 0.403 child peak 2783002624
+gauge CPU 0.626 child peak 2783002624
+GDCAA CPU 0.012 child peak 2783002624
+one leg GDCB
+endone CPU 0.616 child peak 2783002624
+gauge CPU 0.858 child peak 2783002624
+GDCB CPU 0.028 child peak 2783002624
+one leg GDDA
+endone CPU 0.41 child peak 2783002624
+gauge CPU 0.59 child peak 2783002624
+GDDA CPU 0.014 child peak 2783002624
+one leg GECA
+endone CPU 1.133 child peak 2783002624
+gauge CPU 1.311 child peak 2783002624
+GECA CPU 0.042 child peak 2783002624
+one leg GED
+endone CPU 0.371 child peak 2783002624
+gauge CPU 0.398 child peak 2783002624
+GED CPU 0.016 child peak 2783002624
+one leg GFC
+endone CPU 0.417 child peak 2783002624
+gauge CPU 0.457 child peak 2783002624
+GFC CPU 0.018 child peak 2783002624
+one leg GFE
+endone CPU 18.154 child peak 2783002624
+gauge CPU 21.305 child peak 2783002624
+GFE CPU 1.376 child peak 2783002624
+one leg GGD
+endone CPU 18.879 child peak 2783002624
+gauge CPU 22.749 child peak 2783002624
+GGD CPU 1.194 child peak 2783002624
+one leg HCCAA
+endone CPU 0.231 child peak 2783002624
+gauge CPU 0.278 child peak 2783002624
+HCCAA CPU 0.008 child peak 2783002624
+one leg HCCB
+endone CPU 0.286 child peak 2783002624
+gauge CPU 0.34 child peak 2783002624
+HCCB CPU 0.015 child peak 2783002624
+one leg HDCA
+endone CPU 1.003 child peak 2783002624
+gauge CPU 1.206 child peak 2783002624
+HDCA CPU 0.044 child peak 2783002624
+one leg HDD
+endone CPU 0.293 child peak 2783002624
+gauge CPU 0.346 child peak 2783002624
+HDD CPU 0.013 child peak 2783002624
+one leg HEC
+endone CPU 0.753 child peak 2783002624
+gauge CPU 0.83 child peak 2783002624
+HEC CPU 0.04 child peak 2783002624
+one leg HEE
+endone CPU 31.292 child peak 2783002624
+gauge CPU 37.953 child peak 2783002624
+HEE CPU 1.326 child peak 2783002624
+one leg HFD
+endone CPU 85.731 child peak 2783002624
+gauge CPU 91.092 child peak 2783002624
+HFD CPU 13.361 child peak 2783002624
+one leg HGC
+endone CPU 66.649 child peak 2783002624
+gauge CPU 71.081 child peak 2783002624
+HGC CPU 9.886 child peak 2783002624
+one leg ICCA
+endone CPU 0.343 child peak 2783002624
+gauge CPU 0.383 child peak 2783002624
+ICCA CPU 0.014 child peak 2783002624
+one leg IDC
+endone CPU 0.516 child peak 2783002624
+gauge CPU 0.574 child peak 2783002624
+IDC CPU 0.021 child peak 2783002624
+one leg IED
+endone CPU 92.946 child peak 2783002624
+gauge CPU 98.538 child peak 2783002624
+IED CPU 13.869 child peak 2783002624
+one leg IFC
+endone CPU 150.854 child peak 2783002624
+gauge CPU 148.81 child peak 2783002624
+IFC CPU 24.043 child peak 2783002624
+one leg JCC
+endone CPU 0.233 child peak 2783002624
+gauge CPU 0.238 child peak 2783002624
+JCC CPU 0.008 child peak 2783002624
+one leg JDD
+endone CPU 34.979 child peak 2783002624
+gauge CPU 40.11 child peak 2783002624
+JDD CPU 1.591 child peak 2783002624
+one leg JEC
+endone CPU 135.739 child peak 2783002624
+gauge CPU 133.081 child peak 2783002624
+JEC CPU 18.707 child peak 2783002624
+one leg KDC
+endone CPU 56.25 child peak 2783002624
+gauge CPU 55.769 child peak 2783002624
+KDC CPU 5.74 child peak 2783002624
+one leg LCC
+endone CPU 10.001 child peak 2783002624
+gauge CPU 9.978 child peak 2783002624
+LCC CPU 0.577 child peak 2783002624
+prime 251 shapes 448 marks 1496 operations 525 hook rank 9 ideal bound 9901
+prime 239 shapes 448 marks 1496 operations 525 hook rank 9 ideal bound 9901
+rational 29 42 one leg 43 137
+quadratic domain 373 product 324 kernel 49
+length 13 all 50 new by degree {13: 3, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0} mod products 50 roots [('ECCB', 1), ('EEC', 1), ('GCC', 1)]
+length 15 all 363 new by degree {15: 15, 16: 50, 17: 31, 18: 0} mod products 39 roots [('CCCBBB', 1), ('ECCBB', 1), ('EDCBB', 1), ('FCCBB', 1), ('FDCBA', 1), ('FECB', 1), ('FEDA', 1), ('GDCB', 1), ('GECA', 1), ('HCCB', 1), ('HEC', 1), ('ICCAA', 1)]
+length 17 all 63 new by degree {17: 24, 18: 24} mod products 0 roots []
+uncompressed so11.csv.gz 20004778 434bebfde9f1f7217860c9805f27b50de2c9c8e2e644307fffb8d630af0f8908
+uncompressed so11.json.gz 733646 ce669e769c3eb939ac047285f42b928d11e7c5f62ca40398f6fc018cdaa3c773
+uncompressed levels.csv 6212 6cb1b25e1b171018138602dffac9cc15d6eb519b0fb033a63613622529dce04b
+uncompressed summary.json 1606 2434e6dd12b38c9a1c24413099e6d098c0c5b0ed17b866649a8b005de4638847
+{"Q0_in": 387999986787, "Q0_out": 387999986787, "blocks": 219464, "charges": 15834, "classical": 593499017, "finite_cochains": 776593472591, "finite_identities": 1240360437, "ideal_H": 10449417, "ideal_Q0_out": 614955510, "nonzero_blocks": 55790, "nonzero_charges": 15783, "outside_products": 95934, "outside_products_and_translations": 26725, "outside_stable": 206479, "outside_stable_and_products": 53400, "outside_stable_products_and_translations": 24964, "primary_mod_stable_products": 8827, "proper_products": 593403083, "public_mod_stable_products": 25396, "public_with_factors_mod_stable_products": 41158, "quotient_by_known_and_products": 28004, "quotient_by_known_products_and_translations": 17238, "quotient_including_factors": 12242, "quotient_including_factors_and_translations": 11514, "stable_H": 603535476, "stable_Q0_out": 388615148776, "stable_cochains": 777833833028, "stable_image": 593292538, "stable_products": 593250004, "translated_products": 225944901, "translated_stable": 225964073, "translated_stable_products": 225923300, "translations": 226014110, "zero_cochains": 95342}
+manifest CPU 4.929 child peak 2783002624
+independent power-sum expansions 877 native connected 29519 604307456
+stable native product tests 29007
+native colour, derivatives, intersections, known and level checks 219464 passed 769130496
+review_native CPU 15.027 child peak 2783002624
+verified (6118.007337, 2783002624)
+Exit status 0
+
+Downstream sources at final readback and stored output bytes
+4ac4a9998092a6a5c80f24541b83aebfc459191eeacb4daba249d9ff3734cbd1 so11_window_20261220/OPERATIONS.md
+f41c899a2dbe8d4725bb27c130afb20cd5efa54710fdf16928b84400b934d1b7 so11_window_20261220/RANKS.md
+04474e2d442fc01be1025b066e122703492146f30bf2bbf3a177f0d98fc56ce3 so11_window_20261220/README.md
+675dc181db213f797b09ef87489b847661c6016699f3843a6d67fa369e350f8e so11_window_20261220/REGISTRATION.md
+d300af504cd9d9e8f8f9ecfba38330c21084212963ae36ec4d9ae4f9b6b61aa9 so11_window_20261220/RESOLUTION.md
+6cb1b25e1b171018138602dffac9cc15d6eb519b0fb033a63613622529dce04b so11_window_20261220/data/levels.csv
+c559cb9dc57e0bb241acb69873b4859a9b8f3cb694763e1d70a73188c7ca3b2e so11_window_20261220/data/so11.csv.gz
+9f3a0adb937b628ed22104a4fd9558d99309eb6e8d51fbee090a3f607c559b34 so11_window_20261220/data/so11.json.gz
+2434e6dd12b38c9a1c24413099e6d098c0c5b0ed17b866649a8b005de4638847 so11_window_20261220/data/summary.json
+507457e913eb26f20afce229b9b48292c034ed2d48b2e40b2b8b02df37c2caae so11_window_20261220/edges.py
+d2bb7a40dc5c21d52392b75c0069045b84b64e0f97edfa29ac31f8e3301e0e01 so11_window_20261220/manifest.py
+18f211b116aa4edf9184e08ee71d7e8d368ddf080853eedbab7d3150bfae90ca so11_window_20261220/pages.py
+3816d230cac9fb627be1c8a4afc8f83beb285e57bdaa5046502617d27b7ba479 so11_window_20261220/review_native.py
+0a2c35a4e28487ba9b442e2baaaccfb398e937f313f8dfc45d66ff9eb7162c1c so11_window_20261220/review_old.py
+
+Public archives as checked by review_old.py
+9f29652193fd410b6777289ecc7fe019ef69fb155ce84f2b64339af5491e7307 pro_discovery_20261211/registry-review.json
+cc3226e504eab9d91815ed36f59bed17980bfcd59a0f45fb5e72e8896a0cc084 orthogonal_first_relation_20261212/inventory.json
+Historical first.json read at 4b6590be4485232cae8ced807714595186894faf
+7ec88e3eadf901ee504f3551a3daca349dde5c3993d953fdc94c4901f4fa6f7b dual_singlets_20261118/orthogonal_glueballs/scalar_multipliers/first.json
+
+$ python3 -B -S scope.py
+15834 219464 4ee30ad73b4009c1904170675c1d6a876c48d6ff6afba54fbf3c864b24a92f7e
+Exit status 0
+
+$ python3 -B -S edges.py
+7 join identities, 112 double cuts and path commutators, 3 hook cuts
+re-expanded spin coefficients 52
+individual marked circles 42907
+Exit status 0
+
+$ cd NEW_DIRECTORY && python3 -B -u PATH_TO_SO11/manifest.py
+prime 251 shapes 448 marks 1496 operations 525 hook rank 9 ideal bound 9901
+prime 239 shapes 448 marks 1496 operations 525 hook rank 9 ideal bound 9901
+rational 29 42 one leg 43 137
+quadratic domain 373 product 324 kernel 49
+length 13 all 50 new by degree {13: 3, 14: 0, 15: 0, 16: 0, 17: 0, 18: 0} mod products 50 roots [('ECCB', 1), ('EEC', 1), ('GCC', 1)]
+length 15 all 363 new by degree {15: 15, 16: 50, 17: 31, 18: 0} mod products 39 roots [('CCCBBB', 1), ('ECCBB', 1), ('EDCBB', 1), ('FCCBB', 1), ('FDCBA', 1), ('FECB', 1), ('FEDA', 1), ('GDCB', 1), ('GECA', 1), ('HCCB', 1), ('HEC', 1), ('ICCAA', 1)]
+length 17 all 63 new by degree {17: 24, 18: 24} mod products 0 roots []
+uncompressed so11.csv.gz 20004778 434bebfde9f1f7217860c9805f27b50de2c9c8e2e644307fffb8d630af0f8908
+uncompressed so11.json.gz 733646 ce669e769c3eb939ac047285f42b928d11e7c5f62ca40398f6fc018cdaa3c773
+uncompressed levels.csv 6212 6cb1b25e1b171018138602dffac9cc15d6eb519b0fb033a63613622529dce04b
+uncompressed summary.json 1606 2434e6dd12b38c9a1c24413099e6d098c0c5b0ed17b866649a8b005de4638847
+{"Q0_in": 387999986787, "Q0_out": 387999986787, "blocks": 219464, "charges": 15834, "classical": 593499017, "finite_cochains": 776593472591, "finite_identities": 1240360437, "ideal_H": 10449417, "ideal_Q0_out": 614955510, "nonzero_blocks": 55790, "nonzero_charges": 15783, "outside_products": 95934, "outside_products_and_translations": 26725, "outside_stable": 206479, "outside_stable_and_products": 53400, "outside_stable_products_and_translations": 24964, "primary_mod_stable_products": 8827, "proper_products": 593403083, "public_mod_stable_products": 25396, "public_with_factors_mod_stable_products": 41158, "quotient_by_known_and_products": 28004, "quotient_by_known_products_and_translations": 17238, "quotient_including_factors": 12242, "quotient_including_factors_and_translations": 11514, "stable_H": 603535476, "stable_Q0_out": 388615148776, "stable_cochains": 777833833028, "stable_image": 593292538, "stable_products": 593250004, "translated_products": 225944901, "translated_stable": 225964073, "translated_stable_products": 225923300, "translations": 226014110, "zero_cochains": 95342}
+Exit status 0
+
+$ python3 -B -u review_native.py
+independent power-sum expansions 877 native connected 29519 604307456
+stable native product tests 29007
+native colour, derivatives, intersections, known and level checks 219464 passed 745504768
+Exit status 0
+
+$ python3 -B -S review_old.py
+public claims 247 evidence 191
+first det -144000
+threshold {'cohomology': 23, 'fortuitous_dimension': 1} singlet {'finite_predecessor': 4508, 'finite_terminal': 945, 'stable_predecessor': 4529, 'stable_terminal': 962}
+starting copies by length and degree [(12, 13, 'ECCB'), (12, 13, 'EEC'), (12, 13, 'GCC'), (14, 15, 'CCCBBB'), (14, 15, 'ECCBB'), (14, 16, 'EDCBB'), (14, 16, 'FCCBB'), (14, 16, 'FDCBA'), (14, 16, 'FECB'), (14, 16, 'FEDA'), (14, 16, 'GDCB'), (14, 16, 'GECA'), (14, 16, 'HCCB'), (14, 16, 'HEC'), (14, 17, 'ICCAA')]
+Exit status 0
+
+Checks and prior failures
+At 251 the endpoint solver uses four shifts. At 239 the calculation divides by U,
+solves three traceless shifts, reverses tensor order and factors the transpose.
+The cut formula and Young paths are common. The integer checks of local signs,
+the exact top and one-leg equations, and the native cycle and power-sum calculation
+test different steps. These are independent calculations by the same contributor.
+
+An initial slot insertion left a spectator before removing its exact part.
+The operation now includes the spectator correction in OPERATIONS.md. A first
+one-leg test did not zero-pad missing rows for a strip. The rational solves now
+check all rows. The historical 23 counts the highest type, with 1130 at its weight.
+The native hook power check needed the parity of the number of flavours. The
+independent native review needs python-flint, so an initial run with -S could
+not import it. The successful invocation above uses the installed package.
+No omitted diagrams, unverified matrix rows or timeouts in the final census.

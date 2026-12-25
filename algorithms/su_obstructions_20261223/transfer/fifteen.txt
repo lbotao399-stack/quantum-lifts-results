@@ -1,0 +1,34 @@
+SU(3) level 38, negative charge conjugation, field of 251 elements
+
+python3 -Bu algorithms/su_obstructions_20261223/transfer/fifteen.py
+through 36 b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98
+Cartan IEE 11 5
+Cartan IEE 13 2
+Cartan HDDB 11 296
+Cartan GCCBB 11 624
+table 155e33e6e0218e98436b8434e0475f76cb4ad0b08ba47cdf0d231e917dfaaee1
+casimir 87f90e12d7e3391e5f3f65818827ac1fedf56f2f0d66e6183045a5f018edb4b6
+GEE 10 1407 4079 1 10194
+HED 10 1206 4490 1 13258
+HEE 12 8520 12391 1 23894
+IED 12 7905 14369 2 29972
+IEE 12 7204 16123 5 37057
+IEE.seed 9c3da14be6b584cdd8d68ddcd2598d4523760883a56dbf576b2a9c21d2d78bca
+proper.bin a304da2b9726eda77be2be11b4f334690b7917351df01a7f8685d26d918e1b68
+first.bin 6fc207eac4900cb9c41e3a865c36008c0bc4e840b1b0662d269ea92c5eaaf1a6
+IEE total 1649 + rank 7209 + free 6 = 8858 + 6 verified 23332
+IEE successive ranks [1, 2, 3, 4, 4, 5]
+HDDB 12 138073 168290 3 294396
+HDDB total 65016 + rank 138073 + free 301 = 203385 + 5 verified 306366
+all five first images are boundaries modulo 251
+commuted 1315294
+HDDA total 17664 + rank 30983 + free 93 = 48734 + 6 verified 62869
+HDDA GDDA HDCA [155, 156, 175, 68, 1, 0]
+GDDB total 70405 + rank 93253 + free 180 = 163832 + 6 verified 168402
+GDDB GDCB GDDA [194, 114, 0, 203, 168, 1]
+two HDDA components independent, joint rank with GDDB 3
+row GCCBB 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 2417 4 22595 0 90973 306 179694 0 200534 624 elapsed 577.942 cpu 577.957 peak 1088077824
+row FBBBBB 1 0 0 0 0 0 0 0 0 0 0 0 0 513 0 5283 34 18479 0 35481 169 36118 0 elapsed 18.928 cpu 18.935 peak 271712256
+one generator in five copies, all three page tests passed
+1376.64 real      1562.63 user        84.88 sys
+1088077824  maximum resident set size

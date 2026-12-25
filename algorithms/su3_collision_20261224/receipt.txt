@@ -1,0 +1,70 @@
+SU(3) at a scalar collision. Polynomial proof and finite checks. 2026-12-24.
+Three-colour test 5c4e066ad68204a11787a1839bef1726d45598dd
+Code and proof 211408db0824b020a0b041132ce591d8019aa553
+Block input lbotao399-stack/holomorphic-topological-feynman-diagrams 80e37571ef9e3e5f15d2292c3cfa5f3610c4165a
+Use the subject/physics/bps directory at this input commit as $bps.
+Python 3.13.2, python-flint 0.9.0
+SHA-256 relative to this repository at the code revision:
+2170d0be8dfb2361ee8bb5e2049039e48ce778f6428e52b70ad98e08ecc56894  algorithms/centralizer_20261222/CHAIN.md
+8ac9cf92b2f3c2d5ddd77f2383e7c0118dc9269c1fc515d6f7741dfe4c783363  algorithms/centralizer_20261222/RANK.md
+b3e916abe05d95dc89a3b12c72a1b0ee1d2e6ab08fb420d1af4f1ab34a5cbe91  algorithms/n4_d2_20261219/WARD.md
+8a9aa06a50059c5c036298312e3bf7a9e1a70438aae38ac0ac478e90068684c9  algorithms/su3_collision_20261224/DIMENSIONS.md
+652833d22317d9b2477e9c1ddb7c2ec14c0b4097bc45542558b528184888900a  algorithms/su3_collision_20261224/POLYNOMIAL.md
+f118554e2d91c80aba1c97815702e6e41cdaf597c1260df953cce69635542d41  algorithms/su3_collision_20261224/RANK_TEST.md
+2140b9b9ac64aad110c51559a9a7093d4405518431cc685adb69070d7dfac728  algorithms/su3_collision_20261224/README.md
+dee8398ec11ad1dbf0f04b3e8607ed171a29416235f5f0eaa11e7f4e9008a70b  algorithms/su3_collision_20261224/REVIEW.md
+1f67d4d8b280b6e00c0f2607ad18f1268463eba1f34cc3d5f68f244ae440a74b  algorithms/su3_collision_20261224/TEST.md
+82810db8e867f3ebb1e298739b55ca8274aeda527cdc90b9472242e9b272dd0a  algorithms/su3_collision_20261224/WALLS.md
+6d43f051208d1fecc980d5579e5c4c3271f61a98f7ef2c3b387b3c15fee04216  algorithms/su3_collision_20261224/bounds.py
+a3d02909bedf3817fb836d3823abc45d22105c634e87ab43e46385291efc207d  algorithms/su3_collision_20261224/bridge.py
+38ec5e787a51382a14dc0d03425d14418bc5059c9c4a96985593275e0f43b505  algorithms/su3_collision_20261224/check.py
+a7c6a365352991e1d40156e54478c6b8965bd98cfc64d4773728c80545b36610  algorithms/su3_collision_20261224/counts.py
+203681f167919c45b675240d494c204a92bcfd3e004f30399750bf22af5507ef  algorithms/su3_collision_20261224/index_check.py
+b41a1169ce33544a72ae8cf9429ec3886fcdf2aa5922accccccf82b4a08e3f9f  algorithms/su3_collision_20261224/inputs.sha256
+0c091ddddb3ae9eba0fc320fd03246937a01f5d909caa4d53131e0cdb97ecdf0  algorithms/su3_collision_20261224/pairing.py
+e0f09e64bf02d2a335ec32d9df5d24730c5f43d27bdc1dbf52d3406412c45ca9  algorithms/su3_window_20261221/RANKS.md
+b15abc734115e04038782a130fea86779297d2c0cfe0ad4cace1d5309fc40d46  algorithms/su_quantum_20261221/SATURATION.md
+
+python3 -B algorithms/su3_collision_20261224/check.py
+exit 0
+stdout sha256 e7242a222348db4d257fd6c5baf14699f89c4a4cb36378ad1f7c7d787d941329
+Output below with the two input verification lines omitted.
+
+python3 -B algorithms/su3_collision_20261224/check.py --bps "$bps"
+exit 0
+stdout sha256 1e9a8382154f6579ead9828ca6da210a5a6671857461d42d7193c4bea2bff3b2
+two adjacent degrees: maximum weight bounds G, L, H against theta1+4
+base [(23, 16, 10), (24, 16, 10)] 26
+source [(29, 20, 12), (30, 20, 12)] 38
+first image [(33, 22, 13), (33, 22, 12)] 37
+first correction [(32, 22, 13), (33, 22, 13)] 37
+second image [(36, 24, 14), (36, 24, 13)] 36
+wall (b,u,h), n, Y, required: (8, 0, 2) 11 36 29
+wall (b,u,h), n, Y, required: (7, 1, 3) 12 36 32
+wall (b,u,h), n, Y, required: (6, 2, 3) 13 35 35
+wall (b,u,h), n, Y, required: (8, 0, 3) 11 37 29
+joint jet matrices, rows, largest matrix: 78 7836 (360, 493)
+odd block (m,r): [((0, 0), 20), ((0, 1), 28), ((0, 2), 27), ((0, 3), 14), ((0, 4), 1), ((1, 0), 19), ((1, 1), 14), ((1, 2), 1), ((2, 0), 1)]
+delayed restriction at k=24: (1, (2, 0, 0), (0, 0, 0), (24, 0, 0, 0, 0, 0, 0))
+k, three traces, W', W, even, odd, E1, E2, E3: 24 21200 0 -1 10600 3533 2619 125 2744 2710 2709
+k, three traces, W', W, even, odd, E1, E2, E3: 25 21960 0 3 10980 3661 2747 125 2872 2838 2837
+k, three traces, W', W, even, odd, E1, E2, E3: 26 22720 0 -2 11360 3786 2872 125 2997 2963 2962
+k, three traces, W', W, even, odd, E1, E2, E3: 27 23480 0 -1 11740 3913 2999 125 3124 3090 3089
+k=24 all lengths Y=34..50: [114, 544, 1418, 2744, 4400, 6227, 8086, 9828, 11290, 12310, 12738, 12425, 11208, 8914, 5642, 2378, 473]
+SU3 direct Weyl extraction, degrees [34, 35, 36, 37]
+Euler with h sign: [-1, 2, -2, -1]
+Euler with h sign and charge conjugation: [109039, -112798, 116562, -120319]
+published inputs verified, derivative support: [((1, 1), 47), ((1, 1, 1, 1), 63), ((1, 1, 2), 2)]
+nonzero rows after length cut: [((1, 1), 47), ((1, 1, 1, 1), 37), ((1, 1, 2), 1)]
+copies, terms, block coefficient: 0 1 1
+copies, terms, block coefficient: 1 13 324
+copies, terms, block coefficient: 2 44 104976
+fan 1 odd assignments, nonzero terms 64 64
+fan 2 odd assignments, nonzero terms 512 125
+fan 1 matrix-unit coefficients, ordered/native: 252 1/2
+fan 2 matrix-unit coefficients, ordered/native: 1296 1/8
+pulled rows, second residual: {('a', 'q1', 'c0', 'U'): 4}
+published A Q1 on translated block: -247726080
+published units, projected direct and iterated: 0 26005292974080
+native units, projected direct and iterated: 0 208042343792640
+finite identities verified

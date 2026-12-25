@@ -1,0 +1,44 @@
+SU(3), level 50, sign bit 0 positive, 1 negative
+
+python3 -Bu ihh.py  (251)
+table 8fc9fa43f9213cc38a70f6b3dc48fbbd1d8d8216039f42c29b77925df0900f0b
+HHF 1 11 9431 1242 8189 0
+IHE 1 11 7909 800 7109 0
+IHF 0 12 46729 7429 39300 0
+HHG 0 12 26901 5168 21732 1
+IHH 1 from 12 [(13102, 0), (52275, 3), (136919, 0)]
+IHH 0 from 12 [(12509, 0), (52191, 0), (138714, 8), (254094, 0)]
+total 52191 + rank 138714 + free 8 = 190913 + 0 verified 392808
+IHH.seed 866266edab0a615b774a66fa81d1dcdd0889fcc27b5abf65472d4e53f61aee5d
+augmented.bin 4bd35e375d2bbd22576c73da962d6ad40d2c3d4456f957dfd347271c912777e1
+marked.bin 9529d4d7fabddb1396ef4d2ec31f8701b03851584df3d7f2eddb66b3372f49ea
+plus.bin f5365db911f8eb8e24f3665866bb4de4018c74e6397f9689f2f822862d374e7c
+undotted threshold 30 last operations {1: ['HHH', 'IHG'], 2: ['HHG', 'IHF'], 3: ['HHF', 'IHE']}
+strip scalars {'IHG': 19, 'IGG': 36, 'HHH': 16, 'HHG': 34, 'HGG': 50}
+total 12509 + rank 52199 + free 9 = 64700 + 17 verified 190913
+D [[140, 183, 157, 129, 91, 40, 93, 243], [37, 144, 137, 108, 168, 226, 175, 239], [163, 234, 160, 113, 201, 204, 192, 155], [131, 157, 121, 44, 66, 153, 144, 208], [213, 148, 165, 246, 32, 225, 166, 10], [245, 7, 154, 2, 171, 232, 179, 127], [201, 219, 8, 33, 151, 95, 132, 105], [213, 192, 86, 125, 46, 203, 213, 80]]
+p [42, 10, 98, 105, 171, 215, 108, 157]
+ranks 6 7 2
+first projected cycle [244, 201, 38, 232, 138, 148, 56, 220] projected product [130, 129, 99, 167, 237, 26, 21, 162] minor 75
+
+python3 -Bu ihh_check.py  (239)
+table 8aaf48cb4780bb3827166514b2e928da46f955e976d719350be90c507686e3e1
+HHG 12 5168 21732 1 2447f1328b788b3b01c052e729dd91ecae0898c3e4d58ba592f866e7a9e0b76d
+IHG 14 106718 243864 6 a2954c38caf0ca1e43dc73424aa9629d1aeb4bc2afd93bece39a164b82c65e23
+IHH (52191, 0) (138714, 8)
+seven cycles 3d5cda6e79bc986c7c18e607c93cbdf6fe163111611759434ddf6f1305db8335 closed on 392808
+total 12509 + rank 52198 + free 0 = 64700 + 7 independent 7
+
+python3 -Bu ihh_stable.py --compare  (251)
+Cartan inputs 1393 34750 575
+Cartan operations 11352 b3a2f6cb90fc2a187cf4cb74b3343ab6d769f24ef23147af341f199e6b528fd8
+IGG 14 19 18 1 0
+IHG 14 12 11 1 0
+IHH 14 1 0 1 0
+FFFB 12 193 164 29 24
+GGFB 12 327 251 76 69
+GGGB 14 332 322 10 6
+HGGA 14 166 162 4 2
+HGFB 14 2175 1987 188 183
+HGGB 14 664 593 71 55
+presentation only, first routes 5 4 9 including all translated kernels 11 11 14

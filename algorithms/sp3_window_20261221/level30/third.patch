@@ -1,0 +1,205 @@
+--- identities.py
++++ identities.py
+@@ -10 +10 @@
+-BASE = Path(__file__).resolve().parents[2]
++BASE = Path(sys.argv.pop(1))
+@@ -91 +91 @@
+-            tuple(b for x in t for b in (x, x)) for t in partitions(y) if t[0] >= 10
++            tuple(b for x in t for b in (x, x)) for t in partitions(y) if t[0] >= 8
+@@ -93 +93 @@
+-    return [tuple(2 * b for b in t) for t in partitions(y) if 5 <= t[0] <= y // 2]
++    return [tuple(2 * b for b in t) for t in partitions(y) if 4 <= t[0] <= y // 2]
+@@ -119 +119 @@
+-            assert sum(t) - y <= 2
++            assert sum(t) - y <= 3
+--- colour.cpp
++++ colour.cpp
+@@ -177 +177 @@
+-      int ef = centre(canonical(t).dual.at(a) * (sp ? c - 8 : c - 9));
++      int ef = centre(canonical(t).dual.at(a) * (sp ? c - 6 : c - 7));
+@@ -190 +190 @@
+-    if (a[0] < 10)
++    if (a[0] < 8)
+--- basis.cpp
++++ basis.cpp
+@@ -31 +31 @@
+-  vector<Pair> mix;
++  vector<Pair> mix, extract;
+@@ -44,0 +45,4 @@
++    } else if (degree(t) - y == 3) {
++      stage(Shape(3, 2));
++      stage({2, 3});
++      stage({4});
+@@ -49,0 +54 @@
++  map<Shape, Pair> block;
+@@ -50,0 +56,2 @@
++    auto &slice = block[w];
++    slice.first = n;
+@@ -67,10 +74,41 @@
+-        Mat Z = eye(d);
+-        if (w == Shape(2, 2)) {
+-          for (int i = 0; i < d; i++)
+-            for (int j = 0; j < d; j++) {
+-              int x = change(g[i].first, g[j].first, true);
+-              int k = x * change(g[i].second, g[j].second, sp);
+-              Z[j][i] = centre((Z[j][i] - k) * inv(2));
+-            }
+-          assert(mm(Z, Z).buf == Z.buf);
+-          Z = select_cols(Z, Factor(Mat(Z)).cols);
++        Mat Z = eye(d), L = eye(d);
++        if (w == Shape(2, 2) || w == Shape(3, 2)) {
++          // Simultaneous exchange of two Taylor and colour blocks.
++          auto exchange = [&](int k) {
++            Mat T(d, d);
++            for (int i = 0; i < d; i++)
++              for (int j = 0; j < d; j++) {
++                auto step = [&](const Step &a, const Step &b, bool anti) {
++                  for (int h = 0; h < (int)a.size(); h++)
++                    if (h != k + 1 && a[h] != b[h])
++                      return 0;
++                  return change(Step(a.begin() + k, a.begin() + k + 3),
++                                Step(b.begin() + k, b.begin() + k + 3), anti);
++                };
++                T[j][i] = centre(step(g[i].first, g[j].first, true) *
++                                 step(g[i].second, g[j].second, sp));
++              }
++            assert(mm(T, T).view().isId());
++            return T;
++          };
++          auto X = exchange(0);
++          Z.view().plus(X, -1);
++          if (len(w) == 3) {
++            auto Y = exchange(1);
++            auto XY = mm(X, Y), YX = mm(Y, X), XYX = mm(XY, X);
++            assert(XYX.buf == mm(YX, Y).buf);
++            Z.view().plus(Y, -1);
++            Z.view().plus(XY, 1);
++            Z.view().plus(YX, 1);
++            Z.view().plus(XYX, -1);
++          }
++          auto Pi = scale(std::move(Z), inv(len(w) == 3 ? 6 : 2));
++          assert(mm(Pi, Pi).buf == Pi.buf);
++          // Coordinates for both input and output of this projection.
++          Factor Q{Mat(Pi)};
++          if (!Q.r)
++            continue;
++          Vec rows(Q.rows.begin(), Q.rows.begin() + Q.r);
++          Z = select_cols(Pi, Q.cols);
++          L = mm(invert(select_rows(Z, rows)), select_rows(Pi, rows));
++          assert(mm(Z, L).buf == Pi.buf && mm(L, Z).view().isId());
+@@ -79,2 +117,2 @@
+-          vector<Pair> a;
+-          for (int j = 0; j < Z.n; j++)
++          vector<Pair> a, h;
++          for (int j = 0; j < Z.n; j++) {
+@@ -83,2 +121,5 @@
+-          if (!a.empty())
+-            assert(terms.emplace(g[i], Form{n, m, a}).second);
++            if (L[j][i])
++              h.emplace_back(n + j * m, L[j][i]);
++          }
++          if (!a.empty() || !h.empty())
++            assert(terms.emplace(g[i], Form{n, m, a, h}).second);
+@@ -88,0 +130,3 @@
++    slice.second = n - slice.first;
++    cout << "space-block " << serial(t) << " " << y << " " << serial(w) << " "
++         << slice.second << endl;
+--- matrices.cpp
++++ matrices.cpp
+@@ -9,2 +9 @@
+-Kernel collect_colour(const Shape &s, const Bundle &v,
+-                      bool change_order = false) {
++Kernel collect_colour(const Shape &s, const Bundle &v, int move = 0) {
+@@ -30,3 +29,6 @@
+-    if (change_order)
+-      add(reorder(s, q, {2, 3, 0, 1}));
+-    else
++    if (move) {
++      auto z = series(degree(t) - degree(s));
++      swap(z[0], z[2]);
++      swap(z[1], z[3]);
++      add(reorder(s, q, z));
++    } else
+@@ -43,0 +46,12 @@
++  // At excess three SPLIT uses every summand. FIRST acts only
++  // on the three-pair summand used for the nonzero minor.
++  if (diff == 3) {
++    if (how == SPLIT)
++      return {{{2, 2, 2}, {2, 2}, 0, 2, 0, 3},
++              {{2, 3}, {3}, 0, 2, 0, 1},
++              {{2, 3}, {2, 2}, 0, 1, 3, 3},
++              {{4}, {3}, 0, 1, 0, 4},
++              {{4}, {2, 2}, 0, 0, 0, 3}};
++    return {{{2, 2, 2}, {2, 2}, 1, 2, 0, 3 * (y - 3)},
++            {{2, 2, 2}, {2, 2}, 0, 1, 1, 3}};
++  }
+@@ -65,3 +79,3 @@
+-    auto t = (how == SPLIT) ? insert(s, p, 0) : interact(s, p, 0);
+-    r.a = collect_colour(s, t);
+-    if (both)
++    auto t = (how == SPLIT) ? insert(s, p, both == 3) : interact(s, p, 0);
++    r.a = collect_colour(s, t, both == 3);
++    if (both && both != 3)
+@@ -84 +98,3 @@
+-  if (how == SPLIT)
++  if (how == SPLIT) {
++    if (job.kind == 3)
++      v = reorder(s, v, {2, 0, 1, 3, 4});
+@@ -85,0 +102 @@
++  }
+@@ -88,3 +105,10 @@
+-  assert(0 <= h && h <= 2);
+-  if (h == 2)
+-    v = reorder(s, v, {3, 4, 0, 1, 2});
++  assert(0 <= h && h <= 4);
++  // Move the active alternating triple past all spectator slots.
++  int keep = job.kind ? 1 : 0;
++  Vec order;
++  for (int i = 0; i < keep; i++)
++    order.push_back(i);
++  for (int i = keep + 3; i < h + 3; i++)
++    order.push_back(i);
++  for (int i = keep; i < keep + 3; i++)
++    order.push_back(i);
+@@ -92,0 +117 @@
++  v = reorder(s, v, order);
+@@ -109,4 +134,7 @@
+-  if (h == 2)
+-    out = reorder(s, out, {2, 3, 0, 1});
+-  if (h == 1)
+-    out = swaprow(s, out, 0);
++  Vec result{h};
++  if (keep)
++    result.push_back(0);
++  result.push_back(h + 1);
++  for (int i = keep; i < h; i++)
++    result.push_back(i);
++  out = reorder(s, out, result);
+@@ -120,2 +148,2 @@
+-  assert(output.mix.size() == 1 && output.mix.front().second == 1);
+-  int i = output.mix.front().first;
++  if (input.mix.empty() || output.extract.empty())
++    return;
+@@ -127,7 +155,8 @@
+-  if (transpose) {
+-    auto q = tr(v);
+-    for (auto &[j, b] : input.mix)
+-      M.sub(j, i, input.n, output.n).plus(q, h * b);
+-  } else
+-    for (auto &[j, b] : input.mix)
+-      M.sub(i, j, output.n, input.n).plus(v, h * b);
++  for (auto &[i, factor] : output.extract)
++    if (transpose) {
++      auto q = tr(v);
++      for (auto &[j, b] : input.mix)
++        M.sub(j, i, input.n, output.n).plus(q, centre(h * b) * factor);
++    } else
++      for (auto &[j, b] : input.mix)
++        M.sub(i, j, output.n, input.n).plus(v, centre(h * b) * factor);
+@@ -155 +184 @@
+-            for (int k = 0; k <= (job.kind != 0); k++) {
++            for (int k = 0; k <= (job.kind == 1 || job.kind == 2); k++) {
+@@ -168 +197,2 @@
+-                  pos->second = pushed(q, z, job.nout);
++                  pos->second =
++                      job.nout ? pushed(q, z, job.nout) : eye(ix->second->n);

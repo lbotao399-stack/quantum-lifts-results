@@ -1,0 +1,87 @@
+2026-12-23 Asia/Shanghai
+SU(3) positive-sign test through order two at j=38
+Prospective test and parent inputs 108b7c5d42298c2d9fc11c578e9ff8142c2b2ae4
+Darwin arm64, Apple clang 17.0.0, Accelerate, Python 3.13.2
+Run from the repository root. Both commands exited 0.
+
+Inputs and code 49a5f6a7ee9d39c047ecd9a53b449e467cd3a679
+5772c6ba736789c09dfc5afd418c7a122dd265c716c7f0ae0ba3100a95c9de76 TEST.md
+63140290d2e992c3eebca30dcbd6270e094436a29e9dfd89ec7a617852e74516 verify.py
+python3 -B algorithms/su_higher_20261223/verify.py --matrices
+stdout SHA-256 24c6c648db0ad2b220bfbebdda538933fd6cfe9786fab61d873d09013c7043eb
+screen 4 32 36 42 d049309bfa5a9f06008e0f7eaf9cf9e28862438c0ed75a62d79634e0e105fe2b
+screen 5 28 36 52 f6602139790c1162343c7681184246d6689f15f5bf3e3d7ac334ae5663b41259
+screen 3 37 39 44 37f9d7e09012c4799d98beb11a8673b1cc9476baf1ec7922102c5172e304a525
+patching file bounds.cpp
+patching file endpoints.cpp
+patching file field.cpp
+patching file solve.cpp
+patching file bounds.cpp
+patching file rank.hpp
+patching file products.cpp
+patching file endpoints.hpp
+patching file endpoints.cpp
+patching file supplement.cpp
+Chevalley frames SU3 38 251 1 nodes 40 two steps 514 diagrams 1094
+Chevalley frames SU3 38 239 1 nodes 40 two steps 514 diagrams 1094
+JDD + 13 lowering 0 0, class 1, proper 1, lowering after translation 8
+parent b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98
+minor profiles 251 8acfb592d1b6f08998f8722d625c9743b2d09fade8f0aa62dc5580a13a40b37f
+minor profiles 239 8acfb592d1b6f08998f8722d625c9743b2d09fade8f0aa62dc5580a13a40b37f
+KDD + 11 312 0 312 0 0
+KDD + 12 2811 312 2480 19 19
+KDD + 13 7995 2480 5514 1 0
+KDD + 14 12372 5514 6846 12 12
+JCCB + 10 1993 0 1982 11 11
+JCCB + 11 13705 1982 11723 0 0
+JCCB + 12 38594 11723 26571 300 300
+JCCB + 13 56417 26571 29846 0 0
+JCCB + 14 49278 29846 19345 87 87
+IBBBB + 10 7640 1017 6501 122 122
+IBBBB + 11 19101 6501 12600 0 0
+IBBBB + 12 25569 12600 12811 158 158
+IBBBB + 13 19890 12811 7079 0 0
+IBBBB + 14 9199 7079 2115 5 5
+Euler check 19+12-30=1
+positive-sign multiplicities after d1, source 1 target 158, induced rank 0 (see proof)
+
+Inputs and code 2ff9930738362a3037762195444071b5c349f8ef
+694355daec5f92e29007a21418ff6af915f210df44ea64b5a574d5a6d0dadddb ordered.py
+cae06e82c8d484ae92a4309e4c2855f6b7a17f5cde775667ca75fbc5ed054780 ordered.cpp
+93e25cb0045aee116b6751decf7d555b59c2f4e5019ad03bfd67afdc4ec430f1 dotted.hpp
+python3 -Bu algorithms/su_higher_20261223/ordered.py
+Omit only lines containing "cumulative CPU" from stdout.
+stdout SHA-256 976a9d2009869827f387c5c9c0063146aa9a67802f7d754b4e87920a1b5dcd1f
+angular 1 2 0 rows 6 coefficients 1
+angular 2 2 0 rows 36 coefficients -4/3 2/3
+angular 2 2 1 rows 36 coefficients -2/3 4/3
+angular 2 3 0 rows 90 coefficients 3/2 1 1/6
+angular 2 3 2 rows 90 coefficients 1/2 1 1/2
+Nondecreasing input sizes 34 active 16 labelled entries 82
+Colour difference, symmetric and antisymmetric dimensions {-18: (1, 0), -9: (8, 8), 0: (0, 20), 6: (27, 0)}
+Chevalley frames SU3 38 251 1 nodes 40 two steps 514 diagrams 1094
+Dims B 7995 2811 A 12372 7995
+signature BBBBBB 1947 ker 316 rank 2480
+signature BBBBC 6106 ker 1444 rank 2481
+selected 1414
+image BBBBB 18871
+image BBBC 28251
+Q1 squared BBC 8879 nonzero 8686 first 49
+anti BC 2511 2511 remaining 0
+251 table bd8173d9ecfddbffc3e2636f9553a23bfaf4725c0debab16c3d6b03234ad1823
+251 chosen.bin 744c9d692dec6b3baf5c98950fe57e4ec5b3d7b577f9a81a4bb25c155a42c31c
+251 image.bin 84268ef7a3eb55d04b0a8b14407cddcf77992df29379ecebd18d59938b7dec80
+251 projected.bin 2002dbb4bca6d321611d10f2cd766cccb86010fdd5a4a5fc7646c91d66fe57a3
+Chevalley frames SU3 38 239 1 nodes 40 two steps 514 diagrams 1094
+Dims B 7995 2811 A 12372 7995
+signature BBBBBB 1947 ker 316 rank 2480
+signature BBBBC 6106 ker 1444 rank 2481
+selected 1414
+image BBBBB 18871
+image BBBC 28251
+Q1 squared BBC 8879 nonzero 8691 first -41
+anti BC 2503 2503 remaining 0
+239 table 5d67b9604672e1fe83d198a2104f387fdbd807971a30ff85a91b95e6a8e80ebe
+239 chosen.bin d877010e025657fb362b8f63eff0ce0d5313f9aaf1a7c0d51d0280c4f27688d6
+239 image.bin 668efecc8f4bb2fbf98a794eb9eb8b1b225e8dd142b7f4905fe33cec9caa7eba
+239 projected.bin a65535ac2e0bfc5f01c9fcde972a2565368b3b95e2748d672f30513e89be02ee

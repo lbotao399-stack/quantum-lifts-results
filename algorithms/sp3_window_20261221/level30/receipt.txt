@@ -1,0 +1,623 @@
+Sp(3) through level 30. All checks use two residue fields. Full replays
+start with the public inputs. The two shorter verification commands compare
+the stored reports and expand every native row and physical charge. Timings
+are local and incidental. The augmented ranks for the three divided products
+are checked against the classical ideal dimensions.
+
+$ python3 -Bu verify.py
+diagrams 424 relations 2850859
+first page 29643
+First and second parts, crossing 1939 45 365
+Even kernels [(('CCCBB', 10), 1), (('DCBBB', 10), 1), (('DCBBB', 12), 1), (('EBBBAA', 10), 1), (('EBBBB', 12), 1), (('EDCB', 12), 1), (('EEBB', 12), 1), (('FCCB', 10), 1), (('FCCB', 12), 2), (('FDBB', 12), 2), (('GCBB', 12), 3), (('HBBB', 12), 1)]
+First and second parts, crossing 1939 45 365
+Even kernels [(('CCCBB', 10), 1), (('DCBBB', 10), 1), (('DCBBB', 12), 1), (('EBBBAA', 10), 1), (('EBBBB', 12), 1), (('EDCB', 12), 1), (('EEBB', 12), 1), (('FCCB', 10), 1), (('FCCB', 12), 2), (('FDBB', 12), 2), (('GCBB', 12), 3), (('HBBB', 12), 1)]
+EEBB at length eleven 1 products 0 lowest 1
+stable native product tests 12175
+complete {'charges': 7364, 'support': 7320, 'blocks': 86135, 'empty_cochains': 37852, 'nonzero': 22480, 'odd_length': 6383, 'stable_cochains': 5815140642, 'finite_cochains': 5012692884, 'finite_identities': 802447758, 'stable_Q0_out': 2894440976, 'ideal_Q0_out': 398399242, 'ideal_H': 5649274, 'stable_H': 26258690, 'Q0_in': 2496034901, 'Q0_out': 2496034901, 'classical': 20623082, 'stable_image': 20616249, 'proper_products': 20607057, 'stable_products': 20605414, 'translations': 7962042, 'translated_stable': 7960710, 'translated_products': 7950324, 'translated_stable_products': 7950324, 'outside_stable': 6833, 'outside_products': 16025, 'outside_products_and_translations': 4307, 'outside_stable_and_products': 5190, 'outside_stable_products_and_translations': 3858, 'seeds_mod_stable_products': 1217}
+unchanged native rows through 29 72265
+sp3.csv.gz 028635fc88a0c897cdfd017426a9ff4d68590d9609c8217df09a01b179ae2bbc 6456363
+sp3.json.gz a26f63c35258b8a21ab7a7d3886bad3f148ccac27b26c0739f4ce86e311e7309 302653
+sp3-levels.csv 3f438c719acb4bb198be6350472a755a58c1536d5754f9765eed5ca9e4791293 4271
+sp3-summary.json 9391e16828d3155d09da899f0da2177242d9f4bf8d620d3204cfe0d6e0592f59 1422
+
+$ python3 -Bu marked.py
+shift tests 41 input types 36
+orders.csv 8a588c9d8fd9c416ac71270cdc25fc442579c49cce962143f93d55aeaf31804c
+at 30 {'survivors': 8210142, 'inputs': 10830183, 'diagonal': 8205562, 'Sp3_leading': 8206605, 'Sp3_simple': 2988, 'Laurent_image': 8209593, 'Laurent_kernel': 2620590, 'outside': 549}
+through 30 [20623082, 26258690, 20614861, 20616249, 5963, 20622212, 5636478, 870] outside at 268 charges
+marked.csv.gz 38a77bddb55ff7af24d918db77d506f1fd8e1b38c77f8dc628f08c7bdf5fd88c
+marked-levels.csv be1c978baa4518e8fada32083c76c01103820928d2643986ecf25cb6511f56ed
+
+$ python3 -Bu replay.py
+da411d1350d58e3c34e8a86a5d4dce8450665ef00af9c42cb1252f283b229138 adrop.cpp
+9e12bff6c9aea6ff17033a5d28124b364f1a105028f08dccbd873e5a7693bf75 col.hpp
+1e7eba72a4e009df61ca7a77557a159cf87cf58862fa3aaa0d0696f7d60e40b3 conditions.hpp
+80155a72fad0e0512bf346cf82706a863950039d97973f1a1eda990249ec2f8e core.hpp
+8b844d96720da6971ef763704dee4f2beaba3338435726f8e3a96167b95434e6 cross.hpp
+6efe7e6205f80a62d361e6e55ad6176d483cfaf8af27c948f7de2579cd9119c4 crossproof.py
+31ea2765b125e2aec185c6837b8d2ed48840ebcb40c24b656514d6f53219c23c cut.cpp
+47b34ccae41c1b20812abdd8fe651ce30ce4566519f445b5c016dec3a9c0cedd deform.hpp
+08b893ec1e92e5d5cb77b791e46697a1a7f35fd9d646231169aa3a9227119200 delete.hpp
+7ff19976532f746187cb4a6a2b6911b4d5f938bbce97fb2bb4584c03dd34385f differentiate.hpp
+c8d5a563d243b5405eca19dd10d43fc62b58fa20fc7eabdcab277ba9a8725e64 dimensions.py
+1f92e15a47063f61450410e00edf7f205c9a4b100a45eede977a6460a3a111c6 disk.hpp
+eeebcc4b072949bcbb1024ed06774e6ad4e83f61deae0a42e06c72119e637289 hook.hpp
+c11df7d26d530d9ea1f10a858cd32140651c8b253a8c4499be05f5b9ece50f67 hterms.hpp
+7b7858c63347f9d40b2d0074322d103fd14a9d51635425cf6465c72797f7e620 insert.hpp
+eb8d4216f1750845222d78b9f13ca6e60a90692446b688e9d1540fa53e69c687 inter.cpp
+dfc06d1f5342f0072590b75d711c44c4e966077e7a2f6671278f62f5373b13a1 local.py
+ee0a04f78bc6a2332a3033a999b6ddb67573f9a748b5925e26ccd0cbbe94d780 native.py
+597e3eaadadffbadf72fe5d0d92e1d027c2b82cf3d514fd9eb33794aeeba90b3 ordinary.hpp
+467835670a7dc584d772e87c49f1a213650dc4b57e5e753023bac6301ddc47de prehook.cpp
+cfc0ad0000ee3a809e4b29f0ca5245d820978b79ed0ef64c4de3602b38a43368 prepare.py
+51b662f0a40f7d89d3a8993e0c7a2f512964b8b3f3717fde3c7fc1fe4b6d4bf6 products.cpp
+f55f9e021168af17fc45bd5afdf8d3e33abcb390f9a517b051cae5fd08819979 project.cpp
+17b9c3fc1b7cb1a85f1b1021d555c01f6e36fdabf28f903cdaea060a55938a62 quadratic.cpp
+0b9bb86baecc0792cf72720bfd9086d9cc9429e5762f274fc4db0f00da836107 reduction.py
+f961f8bdcc1c720f9bb1d5413c5d8eb58c6758e0ee4e7876697dda0e0d46c969 rules.py
+eb87136e59c00531ffca5a2cde1089b581b56cf121272de9060a040601e64039 scalar.py
+c56400bf7cd63f1f204d8c856e0455bf0a7a3236b5a4c35ae3a63ab4558e614a select.cpp
+4985f08e2c39defd334413bc21a07d845dfac6b1a5b2f6536d42482fdacdc9d7 source.cpp
+79b0e2f4479c5f970d48c5ddf0fe53a0425ab880c38d9528d9c16dec7a43bdeb splitflow.hpp
+a225bab8a390a09119a6bd91909b714e6b0dfc5bd53f68475abd54e6a2f7f912 transfer.cpp
+5f1c508ab62c598334c8587f0a4429d97d66290ecc323e23453ac27d3fd73f01 twice.cpp
+251 field tests passed (54.997 Gflop)
+239 field tests passed (110.852 Gflop)
+
+endpoint 251 4 14 targets 61 full minors by preceding rank [(0, 29), (1, 14), (2, 9), (3, 6), (4, 1), (5, 1), (6, 1)]
+endpoint 239 4 14 targets 61 full minors by preceding rank [(0, 29), (1, 14), (2, 9), (3, 6), (4, 1), (5, 1), (6, 1)]
+
+diagrams 424 relations 2850859
+first page 29643
+full chain 251 126 402684 entries
+field 251 initial 2304 410
+cross rank 365
+251
+raw10
+raw BBBBBB columns 5 closed 0 open 0 row upper 1
+raw BBBBBAA columns 8 closed 0 open 1 row upper 1
+251
+raw12
+raw HBBB columns 295 closed 1 open 15 row upper 17
+raw GCBB columns 618 closed 7 open 37 row upper 40
+raw FDBB columns 624 closed 6 open 42 row upper 46
+raw FCCB columns 438 closed 9 open 28 row upper 29
+raw EEBB columns 259 closed 7 open 17 row upper 17
+raw EDCB columns 442 closed 10 open 31 row upper 33
+raw DDDB columns 86 closed 1 open 6 row upper 8
+raw DDDAA columns 91 closed 4 open 5 row upper 5
+251
+cut
+nonzero BBBBA 0 1
+cut BBBBBB 10 1 1 1
+nonzero DCBB 0 1
+nonzero DDBA 0 1
+nonzero DDC 0 1
+nonzero DCB 0 1
+nonzero DDA 0 1
+cut DDDB 12 2 8 2
+251
+pre
+prehook FDD 14
+prehook EDDA 15
+prehook EDCB 27
+prehook FDBB 37
+prehook GCBB 28
+prehook HBBB 9
+prehook EEBB 14
+prehook FCCB 24
+251
+cross
+drop FDD n 14 ranks 6/4 9/5 5/4 7/2 kernel [ 1 1 1 1] detect DDC 0 EDC=85  detect EDB 0 EDC=85  failure 0 cross 2 raw 2 joint 3 rows 3
+drop EDDA n 15 ranks 2/0 4/0 3/0 4/0 kernel [ 1 0 0 0] [ 0 1 0 0] [ 0 0 1 0] [ 0 0 0 1] detect DDBA 0 DDCA=85  detect DDC 0 DDCA=85 EDC=-85  detect DDC 1 DDD=85 EDC=85  detect EDB 0 EDC=85  failure 0 cross 1 raw 2 joint 2 rows 2
+drop EDCB n 27 ranks 4/0 6/0 5/0 6/0 kernel [ 1 0 0 0] [ 0 1 0 0] [ 0 0 1 0] [ 0 0 0 1] detect DCBB 0 DCCB=85 ECBB=-85  detect DCBB 1 DDBB=85 ECBB=85  detect DDBA 0 DDBB=85 EDBA=-85  detect DDBA 1 DDCA=85 EDBA=85  detect DDC 0 DDCA=85  detect EBBB 0 ECBB=85  detect EDB 0 EDBA=85  failure 0 cross 1 raw 4 joint 2 rows 2
+drop FDBB n 37 ranks 12/7 19/10 13/11 16/6 kernel [ 1 1 1 1] detect DCBB 0 ECBB=85  detect DDBA 0 EDBA=85  detect EBBB 0 ECBB=85  detect ECBA 0 ECBB=85 FCBA=-85  detect ECBA 1 EDBA=85 FCBA=85  detect EDB 0 EDBA=85  detect FCB 0 FCBA=85  failure 0 cross 3 raw 5 joint 5 rows 5
+drop GCBB n 28 ranks 10/9 14/11 10/9 16/9 kernel [ 1 1 1 1] failure 0 cross 5 raw 7 joint 5 rows 5
+drop HBBB n 9 ranks 4/4 6/5 4/4 6/3 kernel [ 1 1 1 1] failure 0 cross 3 raw 1 joint 3 rows 3
+drop EEBB n 14 ranks 3/0 6/0 4/0 6/0 kernel [ 1 0 0 0] [ 0 1 0 0] [ 0 0 1 0] [ 0 0 0 1] failure 0 cross 3 raw 3 joint 3 rows 3
+drop FCCB n 24 ranks 6/2 8/3 7/5 10/4 kernel [ 1 1 1 1] failure 0 cross 1 raw 7 joint 1 rows 1
+251
+selection
+circle GDAAA FCAAA FCAA 1
+circle GDAAA FDAA FDA 6
+circle GDAAA FDAA FCAA 1
+circle GDAAA FDAA EDAA 1
+circle GDAAA FDAA FBA 1
+circle GDAAA FDAA DDA 1
+circle GDAAA GCAA GCA 5
+circle GDAAA GCAA GBAA 1
+circle GDAAA GCAA FCAA 1
+circle GDAAA GCAA FBA 1
+circle GDAAA GDA GD 6
+circle GDAAA GDA GCA 5
+circle GDAAA GDA FDA 6
+circle GDAAA GDA GB 1
+circle GDAAA GDA FC 1
+circle GDAAA GDA FBA 1
+circle GDAAA GDA ED 1
+circle GDAAA GDA DDA 1
+constrained GDAAA 41 40 0
+select GDAAA 122 41 40 8 8 74 3
+circle FEAAA EDAAA EDAA 1
+circle FEAAA EEAA EEA 1
+circle FEAAA EEAA EDAA 1
+circle FEAAA FDAA FDA 6
+circle FEAAA FDAA FCAA 1
+circle FEAAA FDAA EDAA 1
+circle FEAAA FDAA FBA 1
+circle FEAAA FDAA DDA 1
+circle FEAAA FEA FE 3
+circle FEAAA FEA FDA 6
+circle FEAAA FEA EEA 1
+circle FEAAA FEA FC 1
+circle FEAAA FEA FBA 1
+circle FEAAA FEA ED 1
+constrained FEAAA 26 26 0
+select FEAAA 80 26 26 5 5 49 2
+circle FDBAA EDAAA EDAA 1
+circle FDBAA FCAAA FCAA 1
+circle FDBAA FDAA FDA 6
+circle FDBAA FDAA FCAA 1
+circle FDBAA FDAA EDAA 1
+circle FDBAA FDAA FBA 1
+circle FDBAA FDAA DDA 1
+circle FDBAA FDB FDA 6
+circle FDBAA FDB FCB 6
+circle FDBAA FDB EDB 5
+circle FDBAA FDB FC 1
+circle FDBAA FDB FBA 1
+circle FDBAA FDB ED 1
+circle FDBAA FDB EBB 1
+circle FDBAA FDB DDA 1
+circle FDBAA FDB DCB 1
+constrained FDBAA 35 35 0
+select FDBAA 93 35 35 15 14 44 9
+circle EDCAA ECCA ECC 1
+circle EDCAA ECCA ECBA 3
+circle EDCAA ECCA DCB 1
+circle EDCAA EDC EDB 5
+circle EDCAA EDC ECC 1
+circle EDCAA EDC DDC 2
+circle EDCAA EDC ED 1
+circle EDCAA EDC DDA 1
+circle EDCAA EDC DCB 1
+constrained EDCAA 16 15 1
+select EDCAA 32 16 15 5 5 12 4
+circle DDDAA DDD DDC 2
+circle DDDAA DDD DDA 1
+constrained DDDAA 3 2 1
+select DDDAA 5 3 2 2 2 1 1
+251
+transfer
+transfer GDAAA 74 2 1 3 6 221
+transfer FEAAA 49 2 1 2 6 131
+transfer FDBAA 44 5 1 6 12 236
+transfer EDCAA 12 2 1 3 6 68
+transfer DDDAA 1 0 1 0 1 10
+251
+quadratic
+quadratic EBBBB 2 1 0 1
+quadratic DCBBB 1 1 0 1
+251
+products
+products GCBB 46 41 hooks 1 via ECBB 1 via FBBB 1 joint 3
+products HBBB 15 12 hooks 0 via FBBB 1 joint 1
+products EEBB 25 22 hooks 0 via ECBB 0 joint 0
+products FCCB 35 34 hooks 1 via ECBB 1 joint 2
+products EDCB 34 32 hooks 1 via ECBB 1 joint 1
+products FDBB 46 41 hooks 1 via ECBB 1 via FBBB 1 joint 2
+251 7289ac603b5e6138bdf74e14d1f4437a4fb26e0606ba35e2ce5833b09460d6f7 49155
+full chain 239 126 402684 entries
+field 239 initial 2304 410
+cross rank 365
+239
+raw10
+raw BBBBBB columns 5 closed 0 open 0 row upper 1
+raw BBBBBAA columns 8 closed 0 open 1 row upper 1
+239
+raw12
+raw HBBB columns 295 closed 1 open 15 row upper 17
+raw GCBB columns 618 closed 7 open 37 row upper 40
+raw FDBB columns 624 closed 6 open 42 row upper 46
+raw FCCB columns 438 closed 9 open 28 row upper 29
+raw EEBB columns 259 closed 7 open 17 row upper 17
+raw EDCB columns 442 closed 10 open 31 row upper 33
+raw DDDB columns 86 closed 1 open 6 row upper 8
+raw DDDAA columns 91 closed 4 open 5 row upper 5
+239
+cut
+nonzero BBBBA 0 1
+cut BBBBBB 10 1 1 1
+nonzero DCBB 0 1
+nonzero DDBA 0 1
+nonzero DDC 0 1
+nonzero DCB 0 1
+nonzero DDA 0 1
+cut DDDB 12 2 8 2
+239
+pre
+prehook FDD 14
+prehook EDDA 15
+prehook EDCB 27
+prehook FDBB 37
+prehook GCBB 28
+prehook HBBB 9
+prehook EEBB 14
+prehook FCCB 24
+239
+cross
+drop FDD n 14 ranks 6/4 9/5 5/4 7/2 kernel [ 1 1 1 1] detect DDC 0 EDC=81  detect EDB 0 EDC=81  failure 0 cross 2 raw 2 joint 3 rows 3
+drop EDDA n 15 ranks 2/0 4/0 3/0 4/0 kernel [ 1 0 0 0] [ 0 1 0 0] [ 0 0 1 0] [ 0 0 0 1] detect DDBA 0 DDCA=81  detect DDC 0 DDCA=81 EDC=-81  detect DDC 1 DDD=81 EDC=81  detect EDB 0 EDC=81  failure 0 cross 1 raw 2 joint 2 rows 2
+drop EDCB n 27 ranks 4/0 6/0 5/0 6/0 kernel [ 1 0 0 0] [ 0 1 0 0] [ 0 0 1 0] [ 0 0 0 1] detect DCBB 0 DCCB=81 ECBB=-81  detect DCBB 1 DDBB=81 ECBB=81  detect DDBA 0 DDBB=81 EDBA=-81  detect DDBA 1 DDCA=81 EDBA=81  detect DDC 0 DDCA=81  detect EBBB 0 ECBB=81  detect EDB 0 EDBA=81  failure 0 cross 1 raw 4 joint 2 rows 2
+drop FDBB n 37 ranks 12/7 19/10 13/11 16/6 kernel [ 1 1 1 1] detect DCBB 0 ECBB=81  detect DDBA 0 EDBA=81  detect EBBB 0 ECBB=81  detect ECBA 0 ECBB=81 FCBA=-81  detect ECBA 1 EDBA=81 FCBA=81  detect EDB 0 EDBA=81  detect FCB 0 FCBA=81  failure 0 cross 3 raw 5 joint 5 rows 5
+drop GCBB n 28 ranks 10/9 14/11 10/9 16/9 kernel [ 1 1 1 1] failure 0 cross 5 raw 7 joint 5 rows 5
+drop HBBB n 9 ranks 4/4 6/5 4/4 6/3 kernel [ 1 1 1 1] failure 0 cross 3 raw 1 joint 3 rows 3
+drop EEBB n 14 ranks 3/0 6/0 4/0 6/0 kernel [ 1 0 0 0] [ 0 1 0 0] [ 0 0 1 0] [ 0 0 0 1] failure 0 cross 3 raw 3 joint 3 rows 3
+drop FCCB n 24 ranks 6/2 8/3 7/5 10/4 kernel [ 1 1 1 1] failure 0 cross 1 raw 7 joint 1 rows 1
+239
+selection
+circle GDAAA FCAAA FCAA 1
+circle GDAAA FDAA FDA 6
+circle GDAAA FDAA FCAA 1
+circle GDAAA FDAA EDAA 1
+circle GDAAA FDAA FBA 1
+circle GDAAA FDAA DDA 1
+circle GDAAA GCAA GCA 5
+circle GDAAA GCAA GBAA 1
+circle GDAAA GCAA FCAA 1
+circle GDAAA GCAA FBA 1
+circle GDAAA GDA GD 6
+circle GDAAA GDA GCA 5
+circle GDAAA GDA FDA 6
+circle GDAAA GDA GB 1
+circle GDAAA GDA FC 1
+circle GDAAA GDA FBA 1
+circle GDAAA GDA ED 1
+circle GDAAA GDA DDA 1
+constrained GDAAA 41 40 0
+select GDAAA 122 41 40 8 8 74 3
+circle FEAAA EDAAA EDAA 1
+circle FEAAA EEAA EEA 1
+circle FEAAA EEAA EDAA 1
+circle FEAAA FDAA FDA 6
+circle FEAAA FDAA FCAA 1
+circle FEAAA FDAA EDAA 1
+circle FEAAA FDAA FBA 1
+circle FEAAA FDAA DDA 1
+circle FEAAA FEA FE 3
+circle FEAAA FEA FDA 6
+circle FEAAA FEA EEA 1
+circle FEAAA FEA FC 1
+circle FEAAA FEA FBA 1
+circle FEAAA FEA ED 1
+constrained FEAAA 26 26 0
+select FEAAA 80 26 26 5 5 49 2
+circle FDBAA EDAAA EDAA 1
+circle FDBAA FCAAA FCAA 1
+circle FDBAA FDAA FDA 6
+circle FDBAA FDAA FCAA 1
+circle FDBAA FDAA EDAA 1
+circle FDBAA FDAA FBA 1
+circle FDBAA FDAA DDA 1
+circle FDBAA FDB FDA 6
+circle FDBAA FDB FCB 6
+circle FDBAA FDB EDB 5
+circle FDBAA FDB FC 1
+circle FDBAA FDB FBA 1
+circle FDBAA FDB ED 1
+circle FDBAA FDB EBB 1
+circle FDBAA FDB DDA 1
+circle FDBAA FDB DCB 1
+constrained FDBAA 35 35 0
+select FDBAA 93 35 35 15 14 44 9
+circle EDCAA ECCA ECC 1
+circle EDCAA ECCA ECBA 3
+circle EDCAA ECCA DCB 1
+circle EDCAA EDC EDB 5
+circle EDCAA EDC ECC 1
+circle EDCAA EDC DDC 2
+circle EDCAA EDC ED 1
+circle EDCAA EDC DDA 1
+circle EDCAA EDC DCB 1
+constrained EDCAA 16 15 1
+select EDCAA 32 16 15 5 5 12 4
+circle DDDAA DDD DDC 2
+circle DDDAA DDD DDA 1
+constrained DDDAA 3 2 1
+select DDDAA 5 3 2 2 2 1 1
+239
+transfer
+transfer GDAAA 74 2 1 3 6 221
+transfer FEAAA 49 2 1 2 6 131
+transfer FDBAA 44 5 1 6 12 236
+transfer EDCAA 12 2 1 3 6 68
+transfer DDDAA 1 0 1 0 1 10
+239
+quadratic
+quadratic EBBBB 2 1 0 1
+quadratic DCBBB 1 1 0 1
+239
+products
+products GCBB 46 41 hooks 1 via ECBB 1 via FBBB 1 joint 3
+products HBBB 15 12 hooks 0 via FBBB 1 joint 1
+products EEBB 25 22 hooks 0 via ECBB 0 joint 0
+products FCCB 35 34 hooks 1 via ECBB 1 joint 2
+products EDCB 34 32 hooks 1 via ECBB 1 joint 1
+products FDBB 46 41 hooks 1 via ECBB 1 via FBBB 1 joint 2
+239 cddd0151f53fae52d87fb2b6b576ce2b3f6533881336dcb912549fd36dfb2693 49155
+
+$ python3 -Bu finite.py
+commuting 251 1103 baa516ad20a3d80e22b4740e5b3f1ba349a2955c49bdf7064b45e2894d652450
+commuting 239 1103 baa516ad20a3d80e22b4740e5b3f1ba349a2955c49bdf7064b45e2894d652450
+a003b61ed18de0f55f71aea23ad5b42e9ccc3d18e7cb1ce02ca040c778937b78 bounded.cpp
+41673d6f050c00aa1979a8d3b9deadb72df145248d36da4907cfe27f2c500a86 rank.cpp
+4e5f2166b37f178c7b3b8f46b827c37113cfe805ed4766d5cbff64e061b53ad5 rank.hpp
+9a4dedcc1686015c31fd4e61b2af7694586c30de2e3477f8bd045e682e912647 census.hpp
+C3 32 251 111 2817 13227 coupled 0.564236
+C3 32 251 542 shapes 1.3120749999999999
+d6fe4b08cdfd336659df4fc6232ef3bd00596cd4bd2b65eaa97c8a01360648b5 251
+251 CCCBB 9 18601 9302 9298 1
+251 FCCB 11 82957 47323 35632 2
+251 EDCB 11 127044 75260 51783 1
+C3 32 239 111 2817 13227 coupled 0.58134
+C3 32 239 542 shapes 1.381454
+48af57f314e62d5a7b0aef1f520fa568b41eb44cd7c693d6fdc21a57fd35a483 239
+239 CCCBB 9 18601 9302 9298 1
+239 FCCB 11 82957 47323 35632 2
+239 EDCB 11 127044 75260 51783 1
+
+$ python3 -Bu remainder.py
+521ed3aac441ed09b2283a3a9f9e492843b834330853420e3f24c4f09150d7d5 angular.hpp
+5067dae59bd33db817fb1333d1be7c08f82fcdb2ced4d9e90a620a249ac27382 basis.cpp
+f76195552f20045cfae4ffc7321b6469630d2ded186d16c5983325d94551f0d2 block.cpp
+4393f75090187bb2d01f96f6c6af17b16e05282eefe1b8941349c0e45073e264 colour.cpp
+9a16719d8fc2e93f9467ab311c595cc07198173b43e17218c51880938f867447 identities.py
+db0d3b2cb9bc837119bf803a8c559651941dafb717dbe6952eab44811739154a matrices.cpp
+2498b343b5f5b6e89c055c5e5a51ed8bac03fbb6066ca260ef79e0dff15406f6 open.hpp
+f2dfdfad4594aa067209675deca825f5c399da131cb65bbc328f4351c1f72bd3 paths.cpp
+f1468ad81d0ffcb7161f50604391997573b86ef73b6d70543b76afe2202fc1ec probe.cpp
+16b90142e050249e2e3416238d9b6e256e0d55fbfb2b405d66afb63eeef9d7ad remainder.cpp
+88fa35996115dad32ed70c642af2cfb8494380cea9ee48232ecdb4a48464ae6e tests.cpp
+739c86871b936285e01e5f1a039dc86f58b9cb51c0b62c201b77fec989c34db1 input
+prime 251
+vertices 1975 labels 12474 types 97
+space-block FFC 12 BBB 11833
+space-block FFC 12 BC 2751
+space-block FFC 12 D 0
+space FFC 12 14584
+space-block FFC 13 C 873
+space-block FFC 13 BB 13284
+space FFC 13 14157
+space-block FFC 14 B 7042
+space FFC 14 7042
+space-block EEBB 11 BBB 9323
+space-block EEBB 11 BC 3311
+space-block EEBB 11 D 91
+space EEBB 11 12725
+space-block EEBB 12 C 1096
+space-block EEBB 12 BB 11412
+space EEBB 12 12508
+space-block EEBB 13 B 6132
+space EEBB 13 6132
+terms BBB 0 3406201
+terms BC 0 24537
+terms BC 3 50971
+terms D 0 0
+terms D 0 0
+terms BB 0 148551
+terms C 0 1368
+X 8492 X2 5665 square 0
+terms BBB 0 3463765
+terms BC 0 48054
+terms BC 3 97679
+terms D 0 361
+terms D 0 561
+terms BB 0 165764
+terms C 0 1537
+Y 7527 W 4945 square 0
+terms BBB 0 210544140
+terms BBB 1 3781487
+terms BB 0 2167520
+terms BB 1 20056
+terms C 2 12722
+three-pair anticommutator 0
+kernel 4224 cokernel 4981
+rank 1
+minor 1724 1872 -11
+prime 239
+vertices 1975 labels 12474 types 97
+space-block FFC 12 BBB 11833
+space-block FFC 12 BC 2751
+space-block FFC 12 D 0
+space FFC 12 14584
+space-block FFC 13 C 873
+space-block FFC 13 BB 13284
+space FFC 13 14157
+space-block FFC 14 B 7042
+space FFC 14 7042
+space-block EEBB 11 BBB 9323
+space-block EEBB 11 BC 3311
+space-block EEBB 11 D 91
+space EEBB 11 12725
+space-block EEBB 12 C 1096
+space-block EEBB 12 BB 11412
+space EEBB 12 12508
+space-block EEBB 13 B 6132
+space EEBB 13 6132
+terms BBB 0 3406201
+terms BC 0 24537
+terms BC 3 50971
+terms D 0 0
+terms D 0 0
+terms BB 0 148551
+terms C 0 1368
+X 8492 X2 5665 square 0
+terms BBB 0 3463765
+terms BC 0 48054
+terms BC 3 97679
+terms D 0 361
+terms D 0 561
+terms BB 0 165764
+terms C 0 1537
+Y 7527 W 4945 square 0
+terms BBB 0 210570345
+terms BBB 1 3779991
+terms BB 0 2166461
+terms BB 1 20049
+terms C 2 12717
+three-pair anticommutator 0
+kernel 4224 cokernel 4981
+rank 1
+minor 1724 1872 116
+
+$ python3 -Bu relations.py
+8ebd0382d5b22013b15d1f1a98669fdcc3305dafc02084a5b597e977f41a7eaa so9_sp4_marked_20261221/ideal/basis.cpp
+f76195552f20045cfae4ffc7321b6469630d2ded186d16c5983325d94551f0d2 so9_sp4_marked_20261221/ideal/block.cpp
+d5486a9d55e98dda5e4a787f554892e1720e42ec8073a1d9402f7eb1d474f51b so9_sp4_marked_20261221/ideal/colour.cpp
+7bd3a285467f536a0bcd9cba1a870c1e6181827f2f95acf8213523f586639314 so9_sp4_marked_20261221/ideal/matrices.cpp
+f2dfdfad4594aa067209675deca825f5c399da131cb65bbc328f4351c1f72bd3 so9_sp4_marked_20261221/ideal/paths.cpp
+f1468ad81d0ffcb7161f50604391997573b86ef73b6d70543b76afe2202fc1ec so9_sp4_marked_20261221/ideal/probe.cpp
+88fa35996115dad32ed70c642af2cfb8494380cea9ee48232ecdb4a48464ae6e so9_sp4_marked_20261221/ideal/tests.cpp
+3a297c9902924e701e60712084c4e2465a490884cce62c226fa6fb3f8f0612f6 so9_sp4_marked_20261221/ideal/identities.py
+4f84014e2af24336175abc031d5de801eda6f9dccffc6b8c4a7461723a82d512 so9_sp4_marked_20261221/ideal/replay.py
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 frontier_20261220/paths.hpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b frontier_20261220/slots.cpp
+c9c1704b2976e4e96de26969fcb3d131404b6133de3d10f936baa191aab4c516 frontier_20261220/prefix.cpp
+3f04f3dc5a2a5b0050a253a8627188409975662c7a8484be0c036554d65b0e9f frontier_20261220/field.hpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce frontier_20261220/field.cpp
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 su_windows_20261220/characters.py
+fc1cd7440128fe4d09ee886e9067f255655416ffe048b280cdb885181fbb6b82 sp3_window_20261221/level30/data/sp3.json.gz
+C dc4e640e87ca87a5fd33f9748fe36caa7e1b4b2f83186b435ad25e5477e6fb8d
+C 251
+kernel EDCB rank 11701 nullity 18339
+cokernel DCBBB rank 1753 codim 420
+first EDCB DCBBB rank 1 on 420 by 18339 rows 406 cols 3265 minor -110
+kernel FCCB rank 8264 nullity 12318
+cokernel EBBBB rank 981 codim 198
+first FCCB EBBBB rank 1 on 198 by 12318 rows 194 cols 2810 minor -123
+classical EDCB 11701 DCBBB 415
+anticommutator 0
+classical FCCB 8264 EBBBB 193
+anticommutator 0
+C 239
+kernel EDCB rank 11701 nullity 18339
+cokernel DCBBB rank 1753 codim 420
+first EDCB DCBBB rank 1 on 420 by 18339 rows 406 cols 3265 minor -104
+kernel FCCB rank 8264 nullity 12318
+cokernel EBBBB rank 981 codim 198
+first FCCB EBBBB rank 1 on 198 by 12318 rows 194 cols 2810 minor 113
+classical EDCB 11701 DCBBB 415
+anticommutator 0
+classical FCCB 8264 EBBBB 193
+anticommutator 0
+
+$ python3 -Bu planes.py
+251 6 4512065fa350ed81fcb3d816e02a5bb1395e8b98eaed47d0aaaf0d0ce363197d 3ee89872f88333933d9cd05251bdd2179b2d6ef5c6b3012cb8209887eb86757a
+251 3 1b2d4150722ee6ddfa71eec224762ba5f7faad40276d6cc44537be998c3ff006 5e1226c40543a0fe0b8a3ab17e7324699344520f042433794146e983bab96ce4
+possible inputs 36 leading excess 12 simple 26
+DCCB-10 input 13 diagonal kernel 7 required 7 generated 7 with quartic 7
+FCC-10 input 30 diagonal kernel 10 required 9 generated 9 with quartic 9
+DCCBA-10 input 48 diagonal kernel 17 required 17 generated 17 with quartic 17
+DDCB-10 input 35 diagonal kernel 8 required 8 generated 8 with quartic 8
+DDDA-10 input 15 diagonal kernel 3 required 3 generated 3 with quartic 3
+ECCB-10 input 62 diagonal kernel 16 required 16 generated 16 with quartic 16
+EDD-10 input 16 diagonal kernel 3 required 3 generated 3 with quartic 3
+FCCA-10 input 111 diagonal kernel 21 required 20 generated 20 with quartic 20
+FDC-10 input 56 diagonal kernel 11 required 10 generated 10 with quartic 10
+GCC-10 input 46 diagonal kernel 10 required 9 generated 9 with quartic 9
+DDDAA-10 input 44 diagonal kernel 5 required 5 generated 5 with quartic 5
+DDDB-10 input 42 diagonal kernel 4 required 4 generated 4 with quartic 4
+EDCB-10 input 183 diagonal kernel 18 required 18 generated 18 with quartic 18
+EDCB-12 input 69 diagonal kernel 57 required 55 generated 55 with quartic 55
+EDDA-10 input 79 diagonal kernel 8 required 8 generated 8 with quartic 8
+EED-10 input 17 diagonal kernel 2 required 2 generated 2 with quartic 2
+EED-12 input 28 diagonal kernel 21 required 21 generated 20 with quartic 21
+FCCAA-10 input 295 diagonal kernel 31 required 30 generated 30 with quartic 30
+FCCB-12 input 77 diagonal kernel 59 required 57 generated 56 with quartic 57
+FDCA-10 input 241 diagonal kernel 22 required 21 generated 21 with quartic 21
+FDCA-12 input 161 diagonal kernel 107 required 105 generated 104 with quartic 105
+FDD-10 input 40 diagonal kernel 4 required 3 generated 3 with quartic 3
+GCCA-10 input 176 diagonal kernel 17 required 16 generated 16 with quartic 16
+GCCA-12 input 128 diagonal kernel 74 required 73 generated 72 with quartic 73
+GDC-10 input 72 diagonal kernel 6 required 5 generated 5 with quartic 5
+GDC-12 input 114 diagonal kernel 75 required 73 generated 73 with quartic 73
+HCC-12 input 95 diagonal kernel 55 required 53 generated 52 with quartic 53
+EEE-12 input 18 diagonal kernel 14 required 14 generated 14 with quartic 14
+FED-10 input 35 diagonal kernel 1 required 1 generated 1 with quartic 1
+FED-12 input 95 diagonal kernel 59 required 57 generated 57 with quartic 57
+FFC-12 input 85 diagonal kernel 45 required 44 generated 44 with quartic 44
+GDD-10 input 33 diagonal kernel 2 required 1 generated 1 with quartic 1
+GDD-12 input 103 diagonal kernel 52 required 49 generated 49 with quartic 49
+GEC-12 input 217 diagonal kernel 120 required 116 generated 116 with quartic 116
+HDC-12 input 227 diagonal kernel 106 required 101 generated 101 with quartic 101
+ICC-12 input 135 diagonal kernel 57 required 55 generated 55 with quartic 55
+239 6 c034a1fc66a8673691afd84c8ad5f1a493ab11ee6a169208ba5b6f0474ab37cb 8994a5666c1d4260103b6e67bef6e7e791baceb8851adfa0d76157380a7796ca
+239 3 5f98e930dc2fea96779bcef276c53d6a3db2ff6ffc585d151c66248b88b14af6 2b5816897ad8f5e303c3e05338dcab756f591349550612f625eba6965142050d
+possible inputs 36 leading excess 12 simple 26
+DCCB-10 input 13 diagonal kernel 7 required 7 generated 7 with quartic 7
+FCC-10 input 30 diagonal kernel 10 required 9 generated 9 with quartic 9
+DCCBA-10 input 48 diagonal kernel 17 required 17 generated 17 with quartic 17
+DDCB-10 input 35 diagonal kernel 8 required 8 generated 8 with quartic 8
+DDDA-10 input 15 diagonal kernel 3 required 3 generated 3 with quartic 3
+ECCB-10 input 62 diagonal kernel 16 required 16 generated 16 with quartic 16
+EDD-10 input 16 diagonal kernel 3 required 3 generated 3 with quartic 3
+FCCA-10 input 111 diagonal kernel 21 required 20 generated 20 with quartic 20
+FDC-10 input 56 diagonal kernel 11 required 10 generated 10 with quartic 10
+GCC-10 input 46 diagonal kernel 10 required 9 generated 9 with quartic 9
+DDDAA-10 input 44 diagonal kernel 5 required 5 generated 5 with quartic 5
+DDDB-10 input 42 diagonal kernel 4 required 4 generated 4 with quartic 4
+EDCB-10 input 183 diagonal kernel 18 required 18 generated 18 with quartic 18
+EDCB-12 input 69 diagonal kernel 57 required 55 generated 55 with quartic 55
+EDDA-10 input 79 diagonal kernel 8 required 8 generated 8 with quartic 8
+EED-10 input 17 diagonal kernel 2 required 2 generated 2 with quartic 2
+EED-12 input 28 diagonal kernel 21 required 21 generated 20 with quartic 21
+FCCAA-10 input 295 diagonal kernel 31 required 30 generated 30 with quartic 30
+FCCB-12 input 77 diagonal kernel 59 required 57 generated 56 with quartic 57
+FDCA-10 input 241 diagonal kernel 22 required 21 generated 21 with quartic 21
+FDCA-12 input 161 diagonal kernel 107 required 105 generated 104 with quartic 105
+FDD-10 input 40 diagonal kernel 4 required 3 generated 3 with quartic 3
+GCCA-10 input 176 diagonal kernel 17 required 16 generated 16 with quartic 16
+GCCA-12 input 128 diagonal kernel 74 required 73 generated 72 with quartic 73
+GDC-10 input 72 diagonal kernel 6 required 5 generated 5 with quartic 5
+GDC-12 input 114 diagonal kernel 75 required 73 generated 73 with quartic 73
+HCC-12 input 95 diagonal kernel 55 required 53 generated 52 with quartic 53
+EEE-12 input 18 diagonal kernel 14 required 14 generated 14 with quartic 14
+FED-10 input 35 diagonal kernel 1 required 1 generated 1 with quartic 1
+FED-12 input 95 diagonal kernel 59 required 57 generated 57 with quartic 57
+FFC-12 input 85 diagonal kernel 45 required 44 generated 44 with quartic 44
+GDD-10 input 33 diagonal kernel 2 required 1 generated 1 with quartic 1
+GDD-12 input 103 diagonal kernel 52 required 49 generated 49 with quartic 49
+GEC-12 input 217 diagonal kernel 120 required 116 generated 116 with quartic 116
+HDC-12 input 227 diagonal kernel 106 required 101 generated 101 with quartic 101
+ICC-12 input 135 diagonal kernel 57 required 55 generated 55 with quartic 55
+
+File SHA-256, compressed bytes for .gz files
+8fa54b376a052b2548f05c57348df7cfe22380785d92e8c774181b4b6f9bb34f  RANKS.md
+8e3da9ec8747f88f845cd29a81d00085d2671d96a1ce4913f349b01b8ab4d2f8  README.md
+7cd8f994d832099018228334aec31306eaa11c1f1e569c0e5d7566480a3fbbcf  RING.md
+1e7eba72a4e009df61ca7a77557a159cf87cf58862fa3aaa0d0696f7d60e40b3  conditions.hpp
+31ea2765b125e2aec185c6837b8d2ed48840ebcb40c24b656514d6f53219c23c  cut.cpp
+baa516ad20a3d80e22b4740e5b3f1ba349a2955c49bdf7064b45e2894d652450  data/cartan.txt
+641d7e4848d392c957d7c9fb122f468bb0497966177f2e2d4bcac34c78912313  data/finite.txt
+be1c978baa4518e8fada32083c76c01103820928d2643986ecf25cb6511f56ed  data/marked-levels.csv
+70a9fec2410b03ad308d5bbcf9c24bb82dc794fb70ae77e49df6e389e11af336  data/marked.csv.gz
+8a588c9d8fd9c416ac71270cdc25fc442579c49cce962143f93d55aeaf31804c  data/orders.csv
+88b880dac1e96bf254437c4c6a76a5c3c801a0650511fce5a8521089a5816455  data/reduction-239.json.gz
+7b76be3e84b65be3393de1ae088374e4f6b89a1dd5a57593ebc44858f9161502  data/reduction-251.json.gz
+3f438c719acb4bb198be6350472a755a58c1536d5754f9765eed5ca9e4791293  data/sp3-levels.csv
+9391e16828d3155d09da899f0da2177242d9f4bf8d620d3204cfe0d6e0592f59  data/sp3-summary.json
+9afdec11a5c69f1587e55a5e3a0d646225f739af6687fcb558c6238647ee4305  data/sp3.csv.gz
+fc1cd7440128fe4d09ee886e9067f255655416ffe048b280cdb885181fbb6b82  data/sp3.json.gz
+9324833b359d125f2f9c5d2d25713cf28016ff15963ab04862097fcdb1022cac  direct.cpp
+c448fc3b1d337c9eae13a1e1e1a7a3b01b544b58cadb0b1408620571e784a70e  finite.py
+fc4564661efb6dee3ec99c402aae57a9a1ce8d64080f9a93431848171c689fae  level.patch
+9fef3e239ddf4150d93d162afe565174d7bc3a56c0e46cfcf20869639b4727a6  marked.py
+ec65635c1502af7a0d49e9b1489d012050645cb66ffea7ce6ceae4313d54821a  planes.py
+51b662f0a40f7d89d3a8993e0c7a2f512964b8b3f3717fde3c7fc1fe4b6d4bf6  products.cpp
+5c9fce0b4334d0151ccf512e45d47a17fc342f8032ec99fdd8a5289dddec2335  relations.py
+16b90142e050249e2e3416238d9b6e256e0d55fbfb2b405d66afb63eeef9d7ad  remainder.cpp
+db71b93289189c969b23ae9a31e6c163840550f8c55dc0687d961241cdc992c2  remainder.py
+26d542c25532df188072756dd1b71fbeaab1e9559141ca210524e14b9d680b85  replay.py
+3052ac1d5a3e83d6367d992c7b3f49f11e1165a4a35c2a025e37de7ef8be32cf  span.py
+88203671db05a3ba10a65ee9355716fae253fb20d4f5753d184faa145f2c7a24  third.patch
+2ce7c47c697bc792ac67758b2eacb22f35edd7ba0b0defe06c0ceb1fa1e293b2  verify.py

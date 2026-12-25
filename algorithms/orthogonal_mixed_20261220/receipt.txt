@@ -1,0 +1,53 @@
+2026-12-20 UTC, macOS arm64
+CPython 3.13.2, python-flint 0.9.0, numpy 2.3.2, scipy 1.18.1
+Base a6665d5c13864e99540bf74c1def8651540f1fda
+Earlier inputs 6a6f5a708ab1f73f00f8baafd9a133e824fe8238
+21 blob IDs checked against the old tree and the actual bytes. See archive.json.
+
+From this directory
+python3 -B replay.py > rebuilt.json
+cmp rebuilt.json results.json
+Both exited 0.
+SHA256 results.json 3fb8d000f85132de60c66c5786b934dcfeba2df7db6c9629e5a019a64fc035bd
+For each of N=11,12,13,14
+3552 ordered words, 2676 native Q1d_multi evaluations
+Exact agreement with the shear recurrence and the two full trace columns.
+Grade-two upper and lower dimensions 2 2 1 2 1
+Unit leading coefficients 8640 64800 4320 146880 25920
+Single 51840 30240
+Quadratic determinant 639597772800
+
+The following jobs ran in the extracted tree. earlier.py restores the tree,
+sets N4_TRACE_RUNTIME and PYTHONPATH, and checks each stdout SHA256.
+All five final commands exited 0. Single and rooted rebuilds used two workers.
+
+python3 -B one_scalar/verify.py --rebuild --workers 2
+b78fa3ba5bd9fa105a925c125b814152417fd66de7dba9a9fb294ecf3f0677e2
+123 + 17 independent rows. Minors mod 1000003 are 797069 and 376015.
+Both exact adjusted residuals vanish. 55 + 2178 transposed columns per N.
+
+python3 -B quadratic_so13/replay.py --native --components sample --workers 1
+6525305e691c8196ba308b520470d8f4f73c8fff7718e9888fda69e56d127450
+20 pivots plus 46 discarded components by every rotation and reversal.
+
+python3 -B quadratic_so13/replay.py --rebuild --workers 2
+d40b215ff0ec6e524684df715c8a6b62d72f8ffe32b9cbf203dd1534f92097a7
+All 208 rooted rows, 20 unaugmented and 20 augmented.
+Both minor determinants
+-3475954280870510290785205566266857717366935580119019984415047618262534014429546378156007699251200000000
+
+python3 -B scalar_multipliers/verify.py
+7ec88e3eadf901ee504f3551a3daca349dde5c3993d953fdc94c4901f4fa6f7b
+Byte-identical first.json. Quadratic rows (-60,120,1080), (-30,60,540).
+
+python3 -B scalar_multipliers/raising.py
+e3491c244123c8e98722da79a6f2947ae668e9aacc2ffbf627c2a9412141eb3e
+34 letter tests, 290 ordered pair tests, double substitutions (2,1,0).
+Initial extraction lacked so8_level24_descendant.py and then
+gaugino_primary_order.py. Restored both pinned blobs and reran successfully.
+These are signed classical and ordered pair controls only.
+
+A partial-clone fetch failed at TLS negotiation. Imported the three
+already verified Git blobs into the local object database. The wrapper
+restored all 21 files from Git and repeated first and raising, both 0.
+The same two checks also passed with --archive.

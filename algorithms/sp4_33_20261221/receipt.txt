@@ -1,0 +1,110 @@
+run.py 3498fed9bf50f6583dc2c9a4f64d3b6dbdd86f697252b4b2f75d06943eb61323
+rank4.patch 8ceb06b7600a15a93e72b34207a58cc3d7ecd975370677835ca25f02a01c510c
+level33.patch 683c5484bce669c6858ef019cd656cbc6ca80d4e8476d64f808056082b5f364a
+verify_extra.py dd426c681a6bfc027760d6ab124662ef029e2493050b05e93df97b7f8b2335c8
+diagrams 600 relations 3567942
+first page 38112
+af9c5580fd67863b283159f215448cf714c046023f747c2396eda17bf9a51ec4 arithmetic.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+3f04f3dc5a2a5b0050a253a8627188409975662c7a8484be0c036554d65b0e9f field.hpp
+0c30552c72e6d2e10747454b1d86013baee853c526466e644ba3d479e8966003 paths.hpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+1369e70a378fa7018dfa282916931afee3d7e7fe13e06f7080a38af3af53b60c spectrum.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 characters.py
+d746bcd95d9e0a50c9c24eb3f3f462a6f4d43d89ce06c3c6f9101fdd943a80da audit.py
+6355cc18581385cd81edd5a3af35c29e0b70dc83a7bcc1518fe26d959ff27b9e crossproof.py
+8b6ccd29d2d2c203b09e79d8a695e0ff6fb0dac28bf49ec854a08531c7ceb08e dimensions.py
+0bad28ca02970940e761ef4bff773625a8990271941d026e887b45d562ed5b34 extra.py
+d0f8247638148479950962e3861b5b07b0a2bd82902ea5cab4dbf31bf25012d3 ledger.py
+dfc06d1f5342f0072590b75d711c44c4e966077e7a2f6671278f62f5373b13a1 local.py
+ced767e95e769d7917bf579cb9e480cfda48e335ce807b06ae0f84ac2362d390 prepare.py
+61454723e949898228e76b160b424221740cad50bf07d2450872c8511ccaef68 rules.py
+f4e1774d5c146e48458a0b4fa029ceb9ed72749fea78341e052483b50bbd9d30 run.py
+eb87136e59c00531ffca5a2cde1089b581b56cf121272de9060a040601e64039 scalar.py
+dd426c681a6bfc027760d6ab124662ef029e2493050b05e93df97b7f8b2335c8 verify_extra.py
+80155a72fad0e0512bf346cf82706a863950039d97973f1a1eda990249ec2f8e core.hpp
+4567e0450cd8d4d72907ec8e662cee1ca56a346eb63b1ff935f93824bf384c8e cross.hpp
+47b34ccae41c1b20812abdd8fe651ce30ce4566519f445b5c016dec3a9c0cedd deform.hpp
+08b893ec1e92e5d5cb77b791e46697a1a7f35fd9d646231169aa3a9227119200 delete.hpp
+7ff19976532f746187cb4a6a2b6911b4d5f938bbce97fb2bb4584c03dd34385f differentiate.hpp
+1f92e15a47063f61450410e00edf7f205c9a4b100a45eede977a6460a3a111c6 disk.hpp
+eeebcc4b072949bcbb1024ed06774e6ad4e83f61deae0a42e06c72119e637289 hook.hpp
+7b7858c63347f9d40b2d0074322d103fd14a9d51635425cf6465c72797f7e620 insert.hpp
+a6283011e5e7456d35c88b4f53385ada85e75dac06e4e6f9d71d8c25103da35d inter.cpp
+0a6c5faf311b6314b978f21cc9530bc1992ce3b284473fe6c91748e4791e5be7 ordinary.hpp
+8126f4799d3b3f3af70245ab9f7243b9bad45cf1e93060ad3d69a46798613fb9 project.cpp
+e74553e8feaec330eff2e398bb650e5861e2d0e21d19383b34afbae677e6e2cc quadratic.cpp
+14c74d766b7f96e74ff13bea991e4bad33a9ec2b706d9949e2d66785052c4417 select.cpp
+c1f63c216df1c5780d35d7701a1099a576903e5da10b5db2534cb9f215e9919f source.cpp
+79b0e2f4479c5f970d48c5ddf0fe53a0425ab880c38d9528d9c16dec7a43bdeb splitflow.hpp
+9d51ba97d50af8d1721b639ab4bd6f9a59be4e6b544a01621f72cadb49c6b33c transfer.cpp
+251 field tests passed (54.997 Gflop)
+239 field tests passed (110.852 Gflop)
+endpoint 251 5 16 targets 62 full minors by preceding rank [(0, 30), (1, 14), (2, 9), (3, 6), (4, 1), (5, 1), (6, 1)]
+endpoint 239 5 16 targets 62 full minors by preceding rank [(0, 30), (1, 14), (2, 9), (3, 6), (4, 1), (5, 1), (6, 1)]
+full chain 251 118 467645 entries
+field 251 initial 4395 397
+after crossing 4036 38 with positive hooks [((10, 0), 123), ((12, 0), 923), ((12, 1), 838), ((12, 2), 475), ((12, 3), 91), ((13, 0), 1), ((14, 0), 2276), ((14, 1), 2433), ((14, 2), 605), ((16, 0), 751)]
+diagonal lower bounds 1877 excess [(('EEEA', 14), 1), (('FEE', 14), 1)]
+251 transfer FEDA 222 62 62 26 26 134 18 0 1 unpermuted failure 0 tests 5 600
+251 transfer FEE 58 17 17 10 10 31 6 0 1 unpermuted failure 0 tests 4 71
+251 transfer FFCA 218 54 54 25 25 139 16 0 2 unpermuted failure 0 tests 5 411
+251 transfer GDDA 254 66 66 31 29 159 20 2 1 unpermuted failure 2 tests 12 599
+251 transfer GECA 536 138 138 56 55 343 33 6 2 unpermuted failure 6 tests 10 1482
+251 transfer GFBA 375 86 86 45 42 247 24 4 1 unpermuted failure 4 tests 12 961
+251 transfer GFC 224 56 56 33 31 137 20 3 1 unpermuted failure 3 tests 12 536
+251 transfer HDCA 545 126 126 63 61 358 35 11 2 unpermuted failure 13 tests 24 1439
+251 transfer HEBA 582 135 135 67 63 384 37 13 1 unpermuted failure 13 tests 24 1600
+251 transfer HEC 344 82 82 55 52 210 31 10 1 unpermuted failure 9 tests 24 856
+251 transfer HFAA 267 59 59 33 32 176 16 7 2 unpermuted failure 5 tests 20 494
+251 transfer ICCA 296 67 65 30 29 202 15 7 1 unpermuted failure 7 tests 20 524
+251 transfer IDBA 547 121 119 67 59 369 35 16 1 unpermuted failure 11 tests 24 1509
+251 transfer IDC 291 65 64 48 41 186 25 12 1 unpermuted failure 13 tests 24 643
+251 transfer IEAA 336 79 77 36 34 225 17 11 1 unpermuted failure 12 tests 20 630
+251 transfer JCC 148 34 32 28 24 92 14 10 1 unpermuted failure 11 tests 20 227
+251 transfer JDAA 297 69 65 37 34 198 17 13 1 unpermuted failure 14 tests 20 563
+verified 251 checks 13425 wrong-order failures 14
+251 quadratic GCBBA 14 14 13 1
+251 quadratic GDBB 28 26 25 1
+251 quadratic HBBBA 12 12 11 1
+251 quadratic HCBB 23 22 21 1
+251 quadratic IBBB 15 13 12 1
+one exterior pair 2988 3271 defects ['CBBBBB', 'EBBBB', 'EBBBBA', 'ECBBB', 'EDDB', 'EEBBA', 'FBBBB', 'FDBBA', 'FEBB', 'GBBB', 'GBBBA', 'GCBB', 'GCBBA', 'GCBBA', 'GCCB', 'GDBB', 'HBBB', 'HBBBA', 'HBBBA', 'HCBB', 'HCBB', 'IBBB']
+full chain 239 118 467645 entries
+field 239 initial 4395 397
+after crossing 4036 38 with positive hooks [((10, 0), 123), ((12, 0), 923), ((12, 1), 838), ((12, 2), 475), ((12, 3), 91), ((13, 0), 1), ((14, 0), 2276), ((14, 1), 2433), ((14, 2), 605), ((16, 0), 751)]
+diagonal lower bounds 1877 excess [(('EEEA', 14), 1), (('FEE', 14), 1)]
+239 transfer FEDA 222 62 62 26 26 134 18 0 1 unpermuted failure 0 tests 5 600
+239 transfer FEE 58 17 17 10 10 31 6 0 1 unpermuted failure 0 tests 4 71
+239 transfer FFCA 218 54 54 25 25 139 16 0 2 unpermuted failure 0 tests 5 411
+239 transfer GDDA 254 66 66 31 29 159 20 2 1 unpermuted failure 2 tests 12 599
+239 transfer GECA 536 138 138 56 55 343 33 6 2 unpermuted failure 6 tests 10 1482
+239 transfer GFBA 375 86 86 45 42 247 24 4 1 unpermuted failure 4 tests 12 961
+239 transfer GFC 224 56 56 33 31 137 20 3 1 unpermuted failure 3 tests 12 536
+239 transfer HDCA 545 126 126 63 61 358 35 11 2 unpermuted failure 13 tests 24 1439
+239 transfer HEBA 582 135 135 67 63 384 37 13 1 unpermuted failure 13 tests 24 1600
+239 transfer HEC 344 82 82 55 52 210 31 10 1 unpermuted failure 9 tests 24 856
+239 transfer HFAA 267 59 59 33 32 176 16 7 2 unpermuted failure 5 tests 20 494
+239 transfer ICCA 296 67 65 30 29 202 15 7 1 unpermuted failure 7 tests 20 524
+239 transfer IDBA 547 121 119 67 59 369 35 16 1 unpermuted failure 11 tests 24 1509
+239 transfer IDC 291 65 64 48 41 186 25 12 1 unpermuted failure 13 tests 24 643
+239 transfer IEAA 336 79 77 36 34 225 17 11 1 unpermuted failure 12 tests 20 630
+239 transfer JCC 148 34 32 28 24 92 14 10 1 unpermuted failure 11 tests 20 227
+239 transfer JDAA 297 69 65 37 34 198 17 13 1 unpermuted failure 14 tests 20 563
+verified 239 checks 13425 wrong-order failures 14
+239 quadratic GCBBA 14 14 13 1
+239 quadratic GDBB 28 26 25 1
+239 quadratic HBBBA 12 12 11 1
+239 quadratic HCBB 23 22 21 1
+239 quadratic IBBB 15 13 12 1
+one exterior pair 2988 3271 defects ['CBBBBB', 'EBBBB', 'EBBBBA', 'ECBBB', 'EDDB', 'EEBBA', 'FBBBB', 'FDBBA', 'FEBB', 'GBBB', 'GBBBA', 'GCBB', 'GCBBA', 'GCBBA', 'GCCB', 'GDBB', 'HBBB', 'HBBBA', 'HBBBA', 'HCBB', 'HCBB', 'IBBB']
+compact (2, 0, 8, 4, 0) ['IE', 'IDA', 'HEA', 'HDAA'] (1007, 641, 694)
+minor 131 0 12 3903 [(641, 360417), (694, 564145)]
+compact (0, 0, 8, 3, 3) ['HCC'] (311, 184, 195)
+minor 131 0 12 4661 [(184, 676755), (195, 876029)]
+complete {'charges': 10934, 'support': 10888, 'blocks': 139587, 'empty_cochains': 60836, 'nonzero': 36523, 'odd_length': 7402, 'stable_cochains': 67106957656, 'finite_cochains': 65796144794, 'finite_identities': 1310812862, 'stable_Q0_out': 33489806330, 'ideal_Q0_out': 651150624, 'ideal_H': 8511614, 'stable_H': 127344996, 'Q0_in': 32838647989, 'Q0_out': 32838647989, 'classical': 118848816, 'stable_image': 118841099, 'proper_products': 118819035, 'stable_products': 118818027, 'translations': 45047349, 'translated_stable': 45046279, 'translated_products': 45024168, 'translated_stable_products': 45024168, 'outside_stable': 7717, 'outside_products': 29781, 'outside_products_and_translations': 6600, 'outside_stable_and_products': 6709, 'outside_stable_products_and_translations': 5639, 'seeds_mod_stable_products': 2342}
+sp4.csv.gz 2e2ad74516ecda0b07973d9562daede6d4882bc20ef1342407e593ab59077c71
+sp4.json.gz 816ec33d55197d904d0c4f8974673be81f2532e07de234ff2a9c5715f0daff18
+levels.csv 367e777035cd68d94b024c4ed80e7337c4658241ae87392cac115da75ff49adc
+summary.json bab17dd10763f6bb22f6103c4e5a07b4a1e68bc530d7175b846d012e4e081e7f
+passed 225.2 child CPU seconds 348667904 max RSS

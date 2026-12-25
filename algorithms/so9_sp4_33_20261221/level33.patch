@@ -1,0 +1,181 @@
+--- compare.py
++++ compare.py
+@@ -13 +13,3 @@
+-ROOT = Path(__file__).resolve().parent
++import os
++
++ROOT = Path(os.environ["PAIR_ROOT"])
+@@ -15 +17 @@
+-SP = ROOT.parent / "sp4_window_20261221"
++SP = ROOT.parent / "sp4_33_20261221"
+@@ -65 +67 @@
+-        if 2 * sum(t) + sum(q[:2]) <= 31:
++        if 2 * sum(t) + sum(q[:2]) <= 33:
+@@ -70 +72 @@
+-def first():
++def first(record):
+@@ -75,2 +77,2 @@
+-    so = {t: r for t, r in so.items() if 2 * sum(t) + sum(t[3:]) <= 31}
+-    assert so.keys() == sp.keys() and len(so) == 466
++    so = {t: r for t, r in so.items() if 2 * sum(t) + sum(t[3:]) <= 33}
++    assert so.keys() == sp.keys() and len(so) == 600
+@@ -77,0 +80,7 @@
++    planes = Counter()
++    for line in (SP / "data/cartan.txt").read_text().splitlines():
++        t, y, h, n = line.split()
++        planes[shape(t), int(y)] = int(n)
++    # Every nonsurjective source must attain the full kernel at its destination.
++    exceptions = {}
++
+@@ -86,4 +95,6 @@
+-                if (code(t), y) == ("FCCB", 12):
+-                    assert h == 4 and so[dst]["H"][y] == k == 3 and t[2] == 3
+-                else:
+-                    assert h == k, (code(t), code(dst), y, h, k)
++                assert 0 < k <= h
++                target = so[dst]
++                if k < h:
++                    assert t[2] == 3 and target["H"][y] == target["stable_image"][y]
++                    assert target["H"][y] - planes[dst, y] == k
++                    exceptions[code(t), y] = (h, k)
+@@ -93 +104,25 @@
+-                assert y == 11 and t[2] == 2
++                for i in range(1, t[2] - 1):
++                    w = shifted(t, i)
++                    if not sp[w]["H"][y + 1 - i]:
++                        continue
++                    assert i == 1
++                    if code(t) == "GCCB":
++                        assert y == 11 and code(w) == "FBBBB"
++                    else:
++                        assert code(t) == "GCCAA" and y == 12
++                        assert sp[w]["H"][y] == planes[w, y]
++    assert exceptions == {
++        ("FCCB", 12): (4, 3),
++        ("FDCB", 12): (9, 8),
++        ("GCCAA", 12): (6, 5),
++        ("GCCB", 12): (4, 3),
++        ("DCCBB", 12): (3, 1),
++        ("CCCBBA", 12): (2, 1),
++        ("FCCBA", 12): (8, 7),
++    }
++    assert arrows[shape("EDDB"), 12] == 6
++    assert arrows[shape("DCCBB"), 12] == 1
++    for s, y in [("EDDB", 13), ("CBBBBB", 11)]:
++        z = sp[shape(s)]
++        assert z["H"][y] - z["stable_image"][y] == 1
++    print("partial sources", sorted(exceptions.items()))
+@@ -115,0 +151,3 @@
++    rows = io.StringIO()
++    table = csv.writer(rows, lineterminator="\n").writerow
++    table("source target length outside rank rank_in_native_weights".split())
+@@ -127 +165,11 @@
+-        print(code(t), code(s), y, n, n * sum(q.values()))
++        table(
++            [
++                code(t),
++                code(s),
++                y,
++                so[t]["H"][y] - so[t]["stable_image"][y],
++                n,
++                n * sum(q.values()),
++            ]
++        )
++    emit("first.csv", rows, record)
+@@ -129 +177 @@
+-    assert totals == {10: 8363, 12: 13546, 14: 238}
++    assert totals == {10: 14118, 12: 58276, 14: 3866}
+@@ -148 +196 @@
+-            if int(line["j"]) > 31:
++            if int(line["j"]) > 33:
+@@ -154 +202 @@
+-    left, right = first()
++    left, right = first(record)
+@@ -218,3 +266,3 @@
+-        59914,
+-        21267,
+-        2486,
++        79579,
++        28618,
++        4120,
+@@ -223,8 +271,8 @@
+-        42325682,
+-        42281388,
+-        22147,
+-        22147,
+-        42281388,
+-        42281388,
+-        70,
+-        1435,
++        119001336,
++        118848816,
++        76260,
++        76260,
++        118848816,
++        118848816,
++        1009,
++        7717,
+--- physical.py
++++ physical.py
+@@ -5 +5 @@
+-from saturation import compact_counts, output, read_diagonal
++from saturation import compact_counts, output
+@@ -12,2 +11,0 @@
+-    shape,
+-    code,
+@@ -15,16 +12,0 @@
+-
+-
+-def test_targets(so, R):
+-    index = defaultdict(set)
+-    for t, v in so.items():
+-        n = sum(t[3:])
+-        z = tuple(2 * i + n for i in (t + (0,) * 3)[:3]) + (t[3:].count(1),)
+-        for y in range(len(v["H"])):
+-            index[z, sum(t) - y].add((t, y))
+-    expected = {(shape("GDD"), 14), (shape("FCCB"), 13), (shape("EBBBB"), 12)}
+-    assert index[(14, 8, 8, 0), 1] == expected
+-    print("SO9 remaining compact partners")
+-    for t, y in sorted(expected):
+-        h = so[t]["H"][y] - 3 * int(t == shape("EBBBB"))
+-        assert h == R[t, y]
+-        print(code(t), y, h)
+@@ -36,2 +18,3 @@
+-    R = read_diagonal(sp)
+-    test_targets(so, R)
++    from channels import verify
++
++    verify(so, sp, record)
+@@ -70 +53 @@
+-            assert 0 <= u[t] <= v[t] <= z[t]
++            assert 0 <= u[t] <= z[t] and 0 <= v[t] <= z[t]
+@@ -99,0 +83,8 @@
++            for sector in [
++                (32, 14, 12, 6, 0),
++                (32, 16, 8, 8, 2),
++                (33, 11, 11, 11, 1),
++                (32, 12, 10, 10, 0),
++            ]:
++                print("compact", sector)
++                print(*[x for x in data if tuple(x[:5]) == sector], sep="\n")
+--- products.py
++++ products.py
+@@ -184 +184 @@
+-                        if J(s) <= 31 and (len(s) < 4 or s[3] <= 2):
++                        if J(s) <= 33 and (len(s) < 4 or s[3] <= 2):
+@@ -231 +231,2 @@
+-    for block in [X, Y, step(Y)]:
++    Z = step(Y)
++    for block in [X, Y, Z, step(Z)]:
+@@ -245,0 +247,11 @@
++    for s, n in {
++        "FBBBB": 1,
++        "GCCB": 1,
++        "HCBB": 2,
++        "IBBB": 1,
++        "GCBBA": 4,
++        "HBBBA": 4,
++        "FDBBA": 2,
++        "FCCBA": 1,
++    }.items():
++        counts[shp(s), 14] = n

@@ -1,0 +1,85 @@
+Root hyperplanes and two weak ends, 2026-12-24
+Registration 26111b782ace0820a59279f9b584e655f88a8cea
+Second registration e3c977a91f7d7445b7311fb7d4beea7b76daeb81
+Prior three-colour inputs 67692651c3251e6a096ed60990ec8f24f9468440
+Proof and checks fa7884e954ea121a3d3e76ff056f5ca33d374ded
+Block theorem lbotao399-stack/holomorphic-topological-feynman-diagrams 80e37571ef9e3e5f15d2292c3cfa5f3610c4165a, subject/physics/bps/tower/second.md
+Prior block check algorithms/su3_lower_20261224/receipt.txt. No external code run here.
+Python 3.13.2, python-flint 0.9.0, NumPy 2.3.2
+SHA-256 relative to repository root at proof revision:
+2170d0be8dfb2361ee8bb5e2049039e48ce778f6428e52b70ad98e08ecc56894  algorithms/centralizer_20261222/CHAIN.md
+8ac9cf92b2f3c2d5ddd77f2383e7c0118dc9269c1fc515d6f7741dfe4c783363  algorithms/centralizer_20261222/RANK.md
+2b54760cd6c74fabcf71e1d49b4edd51bb9b1dcb096abb264c3b401dc4e82d7b  algorithms/centralizer_20261222/VACUA.md
+035a179d3eadc8fe650f9b8a8c3d7893b6b44439ead9a91c4497d5d3cfeaab5e  algorithms/root_collision_20261224/DEGREES.md
+b051a322bbc7c7824353c69fbf6a7d0ad4b79b3fefc9d391eaeb58041185f2ef  algorithms/root_collision_20261224/ODD.md
+878ef001c8a3799b2f89bc64502d9b97dc44c72e6e83071e44bd955546308244  algorithms/root_collision_20261224/RANK_TWO.md
+a992174f920361aed695b6c90859c21f9226e1cb008ef9590324aa4c522f52cb  algorithms/root_collision_20261224/README.md
+cea8f486d72a199edcc347aab446f1076411015c8a1a033280b55b1871eabb0e  algorithms/root_collision_20261224/SLICE.md
+5493158c70c15320eacbf35c0fd2abbfb9012b61331737893b52cce9259d2abe  algorithms/root_collision_20261224/TEST.md
+138e57865937600d3e779b3b64d402cb0f860e2f0608e872f6818bc681af27ff  algorithms/root_collision_20261224/TRANSFER.md
+c9438e8b19e4e2f3a078a49221088888f7ffa8fd0453aea8d1c6b06900fc886c  algorithms/root_collision_20261224/TWO_STRATA.md
+5661583cddd8320eec5f47aab25894042d170a917a5922350422954089cee861  algorithms/root_collision_20261224/TWO_STRATA_TEST.md
+4d7fcd7a49ae237d9d8afc5e0a3d09e6a40657ec18558c5242796b076bcbd83c  algorithms/root_collision_20261224/check.py
+5f56c1336c70cf22dc37ea91acc89e68c70c5a19b754d7a134cd97d06e2b37ee  algorithms/root_collision_20261224/degrees.py
+7e3d1838a9565c2affd4959d8617b918c382014d078a526b67d42b9292b57d57  algorithms/root_collision_20261224/dihedral.py
+97b4c7af22645aad3521012434072a6b198973ef867c3c790ba3cfdcf126094b  algorithms/root_collision_20261224/roots.py
+652833d22317d9b2477e9c1ddb7c2ec14c0b4097bc45542558b528184888900a  algorithms/su3_collision_20261224/POLYNOMIAL.md
+2140b9b9ac64aad110c51559a9a7093d4405518431cc685adb69070d7dfac728  algorithms/su3_collision_20261224/README.md
+dee8398ec11ad1dbf0f04b3e8607ed171a29416235f5f0eaa11e7f4e9008a70b  algorithms/su3_collision_20261224/REVIEW.md
+82810db8e867f3ebb1e298739b55ca8274aeda527cdc90b9472242e9b272dd0a  algorithms/su3_collision_20261224/WALLS.md
+a3d02909bedf3817fb836d3823abc45d22105c634e87ab43e46385291efc207d  algorithms/su3_collision_20261224/bridge.py
+b41a1169ce33544a72ae8cf9429ec3886fcdf2aa5922accccccf82b4a08e3f9f  algorithms/su3_collision_20261224/inputs.sha256
+52e9befcf83b6d444b6f0ea0874809c0174bce32173d23060a73f30ece2c7b02  algorithms/su3_lower_20261224/DIRECT.md
+9fb6aa84dbf25bd7a96b67ecf0e9498d52feec52b2550c83d3231691ae3dbc24  algorithms/su3_lower_20261224/ORIGIN.md
+c5c2cde09feb890db605269a85c77741a28f145ffd1fdcb9b9a95197cee8129f  algorithms/su3_lower_20261224/README.md
+baa87a2c39dc6995dfa144b7d1ac36103ec9bb7ecdf738ed35df85bc90551cea  algorithms/su3_lower_20261224/WALLS.md
+c89d17905f0e5c4b4670b9abfb4f1d72097ed6d6ed63237bc00b0b953540425c  algorithms/su3_lower_20261224/direct.py
+d11fd469b092221698cac6035b2c369a989c3de716d70dce2bf60cd6f2079304  algorithms/su3_lower_20261224/receipt.txt
+99b02b993532a912713ddd577c6b6c3ccd35e8db16999896f305c57439d1a455  algorithms/su3_lower_20261224/walls.py
+e0f09e64bf02d2a335ec32d9df5d24730c5f43d27bdc1dbf52d3406412c45ca9  algorithms/su3_window_20261221/RANKS.md
+cb46460e3628343ef89a789cba99f1e859bb08e1ab0702f61d42cc22e13ef0f0  algorithms/su_collision_family_20261224/README.md
+
+python3 -B algorithms/root_collision_20261224/check.py
+exit 0
+stdout sha256 62641841d69cc290f6606b9e0e7f7006f2ce2ad28f89f63e93bb8422b790b598
+type and general shifts: E 6 [1400]
+type and general shifts: E 7 [2480]
+type and general shifts: E 8 [4760]
+type and general shifts: F 4 [1102, 1102]
+type and general shifts: G 2 [308, 308]
+root systems checked: 47
+rank, distinct codimension-two flats, two polynomial shifts: 3 13 376 388
+rank, distinct codimension-two flats, two polynomial shifts: 4 58 702 734
+rank, distinct codimension-two flats, two polynomial shifts: 5 170 1120 1180
+rank, distinct codimension-two flats, two polynomial shifts: 6 395 1630 1726
+rank, distinct codimension-two flats, two polynomial shifts: 7 791 2232 2372
+rank, distinct codimension-two flats, two polynomial shifts: 8 1428 2926 3118
+rank, distinct codimension-two flats, two polynomial shifts: 9 2388 3712 3964
+distinct rank-two flats checked: 5243
+Coxeter number, checked dominant root-lattice weights, height cap: 4 217 48
+m,b,u; linear shifts, incoming, h=1,2: 4 6 0 [28, 25, 22] 21 27 24
+m,b,u; linear shifts, incoming, h=1,2: 4 8 0 [36, 33, 30] 27 35 32
+m,b,u; linear shifts, incoming, h=1,2: 4 7 1 [38, 35, 32] 29 37 34
+m,b,u; linear shifts, incoming, h=1,2: 4 6 2 [40, 37, 34] 31 39 36
+k for positive even, exact even, zero odd: 20 24 23
+Coxeter number, checked dominant root-lattice weights, height cap: 6 238 80
+m,b,u; linear shifts, incoming, h=1,2: 6 6 0 [42, 37, 34] 30 41 36
+m,b,u; linear shifts, incoming, h=1,2: 6 8 0 [54, 49, 46] 38 53 48
+m,b,u; linear shifts, incoming, h=1,2: 6 7 1 [56, 53, 48] 41 55 52
+m,b,u; linear shifts, incoming, h=1,2: 6 6 2 [60, 55, 52] 44 59 54
+k for positive even, exact even, zero odd: 36 40 39
+m; coefficients and paired values before inherited form factors: 4 [16, 16] [507343011840, 507343011840]
+m,u,h,Y, sector; lists, refined matrices, independent rows: 4 0 2 32 0 12 3 318
+m,u,h,Y, sector; lists, refined matrices, independent rows: 4 0 2 32 4 12 1 36
+m,u,h,Y, sector; lists, refined matrices, independent rows: 4 1 3 32 0 726 138 40762
+m,u,h,Y, sector; lists, refined matrices, independent rows: 4 1 3 32 4 726 83 18288
+m; coefficients and paired values before inherited form factors: 6 [4, 324] [31708938240, 208042343792640]
+m,u,h,Y, sector; lists, refined matrices, independent rows: 6 0 2 48 0 12 3 318
+m,u,h,Y, sector; lists, refined matrices, independent rows: 6 0 2 48 6 12 0 0
+m,u,h,Y, sector; lists, refined matrices, independent rows: 6 1 3 48 0 726 132 40046
+m,u,h,Y, sector; lists, refined matrices, independent rows: 6 1 3 48 6 726 8 4156
+dressing coefficients and native pairing for degree five: 9 324 160526499840
+two gradient derivative ranks, traceless matrix units: 8 8
+cubic direct, two iterated path weights: -4 -4 -8
+polarization checks on all output colours, nonzero: 4592 2361
+Root hyperplanes: finite checks passed.

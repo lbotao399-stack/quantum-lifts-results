@@ -1,0 +1,389 @@
+--- results.py
++++ results.py
+@@ -4,2 +3,0 @@
+-import gzip
+-import hashlib
+@@ -9 +7 @@
+-from manifest import DATA, ROOT, save
++
+@@ -78,2 +76,2 @@
+-                            assert n in ((1, 2, 6) if group == "G2" else (1, 2, 3))
+-                            assert 0 <= k < (2 if n == 6 else 1)
++                            assert n in ((1, 2, 6) if group == "G2" else (1, 2, 3, 4))
++                            assert 0 <= k < (2 if n in (4, 6) else 1)
+@@ -81 +79 @@
+-                            assert 0 <= min(cols) <= max(cols) < out[a]["H"][m]
++                            assert 0 <= min(cols) <= max(cols) < out[a]["stable"][m]
+@@ -98 +96 @@
+-            basic = (2, 6) if group == "G2" else (2, 3)
++            basic = (2, 6) if group == "G2" else (2, 3, 4)
+@@ -129,54 +126,0 @@
+-
+-
+-def compare(a, b, group, record, cap):
+-    if group == "G2":
+-        assert a.keys() == b.keys() and G_EXTRA <= a.keys()
+-        previous = DATA / "g2-23.json.gz"
+-    else:
+-        previous = ROOT.parent / "su_windows_20261220/data/su3.json.gz"
+-    for t, v in b.items():
+-        r = a[t]
+-        assert all(v[k] == r[k] for k in ("H", "stable", "ranks")), (
+-            t,
+-            v["H"],
+-            r["H"],
+-            v["stable"],
+-            r["stable"],
+-        )
+-        assert v["C"] == (r["C"] if group == "G2" else list(map(sum, r["C"])))
+-    print(
+-        "Second prime",
+-        len(b),
+-        "full diagrams,",
+-        sum(len(r["H"]) for r in b.values()),
+-        "lengths passed",
+-    )
+-    prev = json.loads(gzip.decompress(previous.read_bytes()))
+-    for v in prev:
+-        r = a[tuple(v["t"])]
+-        assert all(v[k] == r[k] for k in ("C", "H", "stable", "products", "ranks"))
+-    print(
+-        "Matched all older",
+-        len(prev),
+-        "diagrams",
+-        sum(len(v["H"]) for v in prev),
+-        "lengths",
+-    )
+-    raw = (json.dumps(pack(b), separators=(",", ":"), sort_keys=True) + "\n").encode()
+-    path = DATA / f"{group.lower()}-{cap}-239.json"
+-    if record:
+-        path.write_bytes(raw)
+-    assert path.read_bytes() == raw
+-    print(path.name, hashlib.sha256(raw).hexdigest())
+-
+-
+-def generate(group, cap, primary, alternate, record):
+-    a = diagrams(primary, group, cap, group == "SU3", False)
+-    b = diagrams(alternate, group, cap, False, True)
+-    compare(a, b, group, record, cap)
+-    if group == "G2":
+-        save(group, cap, list(a.values()), record)
+-    else:
+-        from unitary import write
+-
+-        write(group, cap, list(a.values()), record)
+--- unitary.py
++++ unitary.py
+@@ -1 +1 @@
+-"""Restore SU(3) weights, finite colour relations, products and descendants."""
++"""Restore SU(4) weights, finite colour relations, products and descendants."""
+@@ -107 +107 @@
+-    assert group == "SU3"
++    assert group == "SU4"
+@@ -134 +134 @@
+-    prior = ROOT.parent / "su_windows_20261220/data/su3.csv.gz"
++    prior = ROOT / "old.csv.gz"
+@@ -192 +192 @@
+-                if j <= 30:
++                if j <= 28:
+@@ -215 +215 @@
+-        file = DATA / f"su3-{cap}{suffix}"
++        file = DATA / f"su4-{cap}{suffix}"
+@@ -232 +232 @@
+-    print("SU3 levels through", cap, "totals", totals)
++    print("SU4 levels through", cap, "totals", totals)
+@@ -234 +234 @@
+-        print("SU3 level", j, dict(sums[j]))
++        print("SU4 level", j, dict(sums[j]))
+--- audit.py
++++ audit.py
+@@ -43 +43 @@
+-        from verify_su import verify, finite
++        from four import verify, finite
+@@ -57 +57 @@
+-                assert (item["C"] if g2 else list(map(sum, item["C"]))) == other["C"]
++                assert (item["C"] if g2 else item["C"]) == other["C"]
+--- tables.py
++++ tables.py
+@@ -13 +13 @@
+-ROOT = Path(__file__).resolve().parent
++ROOT = Path(os.environ["FRONT"])
+@@ -36 +36 @@
+-    N = 3 if group == "SU3" else "G2"
++    N = 4
+@@ -38,2 +38,2 @@
+-    assert group in ("G2", "SU3") and prime in (251, 239)
+-    os.environ["WINDOW_COLOURS"] = "3"
++    assert group == "SU4" and prime in (251, 239)
++    os.environ["WINDOW_COLOURS"] = "4"
+@@ -58 +58 @@
+-                F[:, sel] += b.Fadj[1 - i] @ F[:, b.wd[x]] @ b.adj[d][3][i]
++                F[:, sel] += b.Fadj[2 - i] @ F[:, b.wd[x]] @ b.adj[d][3][i]
+@@ -61,2 +61,2 @@
+-    for i in range(2):
+-        assert not ((F @ b.Fadj[i] - b.Fadj[1 - i] @ F) % P).any()
++    for i in range(3):
++        assert not ((F @ b.Fadj[i] - b.Fadj[2 - i] @ F) % P).any()
+@@ -69 +69 @@
+-        return {0: 1}
++        return {(0, 0): 1}
+@@ -72,2 +72,25 @@
+-    weights = (
+-        ((-2, -1), (2, -1)) if k % 2 else ((-2, 1), (-1, 2), (0, 2), (1, 2), (2, 1))
++    weights = [(0, 0), (-k, 2 * k), (k, 0), (k, -2 * k), (-k, 0)]
++    if k % 2 == 0:
++        weights += 2 * [(0, 0), (k, -k), (-k, k), (0, k), (0, -k)]
++    for (i, j), v in twining(cycles[:-1]).items():
++        for x, y in weights:
++            out[i + x, j + y] += v
++    return out
++
++
++@cache
++def twined_irrep(cycles, a):
++    n = twining(cycles)
++    w = Counter({a: 1})
++    for x, y in [(-1, 2), (1, 0), (2, -2), (0, 2)]:
++        for (i, j), v in list(w.items()):
++            w[i + x, j + y] -= v
++    return sum(n.get(k, 0) * v for k, v in w.items())
++
++
++@cache
++def trace_flip(t, a):
++    n = sum(t)
++    v = sum(
++        c.character(t, z) * twined_irrep(z, a) * factorial(n) // c.cen(z)
++        for z in c.partitions(n)
+@@ -75,18 +97,0 @@
+-    for u, v in twining(cycles[:-1]).items():
+-        for x, f in weights:
+-            out[u + x * k] += f * v
+-    return out
+-
+-
+-@cache
+-def trace_flip(t, k):
+-    n = sum(t)
+-    v = 0
+-    for z in c.partitions(n):
+-        m = twining(z)
+-        v += (
+-            c.character(t, z)
+-            * (m.get(2 * k, 0) - m.get(2 * k + 4, 0))
+-            * factorial(n)
+-            // c.cen(z)
+-        )
+@@ -99 +104 @@
+-    assert not fold or N == 3
++    assert not fold or N == 4
+@@ -148 +153 @@
+-                    V[paths.index((a[::-1], x[::-1], m)), u] = -s * r * z
++                    V[paths.index((a[::-1], x[::-1], m)), u] = s * r * z
+@@ -228 +233 @@
+-        emit(d, P, int(fold), 0 if N == "G2" else 3, n)
++        emit(d, P, int(fold), 4, n)
+@@ -261 +266 @@
+-                        m += sign * trace_flip(t, a[0])
++                        m += sign * trace_flip(t, a[:2])
+@@ -267 +272 @@
+-            terminal = c.top(3, t) if N == 3 else -1
++            terminal = c.top(4, t)
+@@ -269 +274 @@
+-            assert sum(counts[-1]) == sum(multiplicities[: 1 + fold])
++            assert counts[-1] == multiplicities[:2], (t, counts[-1], multiplicities[:2])
+--- generated.cpp
++++ generated.cpp
+@@ -72 +72 @@
+-  if (top && (!independent || !unitary || d <= 3)) {
++  if (top && (!independent || !unitary || d <= 4)) {
+@@ -92 +92 @@
+-    if (n > 1 && (unitary ? (n > 3) : (n != 2 && n != 6)))
++    if (n > 1 && (unitary ? (n > 4) : (n != 2 && n != 6)))
+--- prefix.cpp
++++ prefix.cpp
+@@ -53,0 +54 @@
++static long long stamp = 0;
+@@ -54,0 +56,2 @@
++  long long seq;
++  size_t cost;
+@@ -79 +82 @@
+-  frames[z] = {f, pending.begin()};
++  frames[z] = {++stamp, n, f, pending.begin()};
+@@ -91 +94 @@
+-static void prepare(const Shape &t, int b) {
++static pair<int, int> choose_first(const Shape &t, int b) {
+@@ -104,9 +107,22 @@
+-  // Construct all parents before the large local exchanges.
+-  for (int j : choices) {
+-    auto s = drop(t, j);
+-    if (s.empty())
+-      continue;
+-    for (auto row : index1(s, b).choices)
+-      if (!frames.count({s, row.a, corners(s).front()}))
+-        prepare(s, row.a);
+-  }
++
++  return {i, n};
++}
++static int second(const Shape &s, int b) {
++  int j = -1;
++  int best = 0;
++  for (int q : corners(s)) {
++    int value = 0;
++    for (auto a : index1(s, b).choices)
++      value += index1(drop(s, q), a.a).size;
++    if (j < 0 || value < best) {
++      j = q;
++      best = value;
++    }
++  }
++  assert(j >= 0);
++
++  return j;
++}
++static void prepare(const Shape &t, int b, int wanted) {
++  int d = dim(t, b);
++  auto [i, n] = choose_first(t, b);
+@@ -113,0 +130,14 @@
++  if (i != wanted) {
++    auto f = one(t, b, i);
++    int j = wanted;
++    int x = inv(content(t, i) - content(t, j));
++    Shape u = drop(t, j), p = drop(s, j);
++    assert(p == drop(u, i));
++    auto g = make_shared<Frames>();
++    g->E = scale(mm(pair_matrix(s, u, p, b, i, j), f->E), inv(1 + x));
++    g->D = scale(mm(f->D, pair_matrix(u, s, p, b, j, i)), inv(1 - x));
++    assert(mm(g->D, g->E).view().isId());
++    save_frame(t, b, j, g);
++
++    return;
++  }
+@@ -119,12 +149 @@
+-    int j = -1;
+-    int best = 0;
+-    for (int q : corners(s)) {
+-      int value = 0;
+-      for (auto a : index1(s, b).choices)
+-        value += index1(drop(s, q), a.a).size;
+-      if (j < 0 || value < best) {
+-        j = q;
+-        best = value;
+-      }
+-    }
+-    assert(j >= 0);
++    int j = second(s, b);
+@@ -144,11 +162,0 @@
+-  for (int j : choices)
+-    if (i != j) {
+-      int x = inv(content(t, i) - content(t, j));
+-      Shape u = drop(t, j), p = drop(s, j);
+-      assert(p == drop(u, i));
+-      auto g = make_shared<Frames>();
+-      g->E = scale(mm(pair_matrix(s, u, p, b, i, j), f->E), inv(1 + x));
+-      g->D = scale(mm(f->D, pair_matrix(u, s, p, b, j, i)), inv(1 - x));
+-      assert(mm(g->D, g->E).view().isId());
+-      save_frame(t, b, j, g);
+-    }
+@@ -159 +167 @@
+-    prepare(t, b);
++    prepare(t, b, i);
+@@ -160,0 +169 @@
++  e.seq = ++stamp;
+@@ -193,0 +203,76 @@
++
++#ifdef BUDGET
++set<Label> wanted;
++long long total = 0, direct = 0;
++map<int, long long> sizes;
++void request(Shape t, int b, int j) {
++  if (!wanted.emplace(t, b, j).second)
++    return;
++  int d = dim(t, b);
++  assert(d);
++  long long cost = 2LL * d * index1(drop(t, j), b).size;
++  total += cost;
++  sizes[degree(t)] += cost;
++  auto [i, n] = choose_first(t, b);
++  Shape s = drop(t, i);
++  if (i == j) {
++    if (d == n)
++      return;
++    int q = second(s, b);
++    for (auto x : index1(s, b).choices)
++      request(s, x.a, q);
++  } else {
++    request(t, b, i);
++    for (auto x : index1(s, b).choices)
++      request(s, x.a, j);
++    Shape u = drop(t, j);
++    for (auto x : index1(u, b).choices)
++      request(u, x.a, i);
++  }
++}
++int main(int argc, char **argv) {
++  read_tables(argv[1]);
++  for (int i = 2; i < argc; i++) {
++    Shape t = argv[i];
++    for (auto &c : t)
++      c -= 64;
++    total = direct = 0;
++    sizes.clear();
++    wanted.clear();
++    for (auto &[s, z] : info)
++      if (inside(s, t) && s.size())
++        for (int b = 0; b < nodes.size(); ++b) {
++          if (!dim(s, b) || degree(s) + 2 * nodes[b].dist > degree(t) + 1 ||
++              degree(s) + nodes[b].dist > degree(t))
++            continue;
++          for (int j : corners(s)) {
++            direct += 2LL * dim(s, b) * index1(drop(s, j), b).size;
++            request(s, b, j);
++          }
++        }
++    printf("%s %lld %lld", argv[i], total >> 20, direct >> 20);
++    for (auto [s, v] : sizes)
++      if (v >> 20)
++        printf(" %d:%lld", s, v >> 20);
++    puts("");
++  }
++}
++#endif
++
++// Across one sign boundary retain up to 4 GiB of recently used frames.
++void release_large_frames() {
++  trim_frames(0);
++  vector<pair<long long, Label>> v;
++  for (auto &[k, q] : frames)
++    v.emplace_back(q.seq, k);
++  sort(v.rbegin(), v.rend());
++  size_t used = 0;
++  for (auto &[_, k] : v) {
++    if (used + frames[k].cost <= (4ull << 30)) {
++      used += frames[k].cost;
++      continue;
++    }
++    assert(remove(filename(k).c_str()) == 0);
++    frames.erase(k);
++  }
++}
+--- census.cpp
++++ census.cpp
+@@ -1,0 +2 @@
++void release_large_frames();
+@@ -24 +25 @@
+-    // For SU(3) the last split surjects when the scalar quotient
++    // For SU(4) the last split surjects when the scalar quotient
+@@ -106 +107 @@
+-  frame_cap = (unitary ? 192ull : 16ull) << 20;
++  frame_cap = (unitary ? 192ull : 128ull) << 20;
+@@ -108,0 +110,5 @@
++    int j = degree(t) * 2;
++    for (int r = 3; r < len(t); r++)
++      j += t[r];
++    if (j > atoi(getenv("LEVEL")))
++      continue;
+@@ -131,0 +138,2 @@
++      fflush(result);
++      release_large_frames();

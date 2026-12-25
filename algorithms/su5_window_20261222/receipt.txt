@@ -1,0 +1,106 @@
+SU(5) through level 27. The signed inputs were calculated by distributing
+diagrams and using the exact terminal scalar identity where needed. The two
+signed replays below compare direct positive terminal reductions and the
+analytic endpoint on the same seven diagrams. The other checks cover every
+signed row and all diagonal products. To regenerate all signed ranks use
+python3 -Bu replay.py signed. The second replay.py digest in each such run
+identifies ../su4_window_20261221/level30/replay.py. CPU in seconds, maximum
+child RSS in bytes.
+
+$ python3 -Bu verify.py
+40302938779516025e9a603cf6a0e6b3e71392db0f3e2ac2182123127432bdb0 colour_check.py
+2a90410c61cd6f9478b11437aad57919b800d7819c7f4c79b86394ac6a60ac5a permutations.py
+0877c094555d949dbf41d692c19a10e432f9e897151580db4df62a84817e0c1a replay.py
+241bead7fb9baf8ed4a0743b41251febc620a7a6b25f6d9f6c51bb78c7d630da verify.py
+d54d409e0c5faa123f83e0c4693688d2ea865e8baa8f8816794cf73fbda56085 cartan.txt
+ac5f68adf7c692a652bd0ea6077183e704cce1967abec32fe550793bc41f30cd ranks-239.txt
+ac5f68adf7c692a652bd0ea6077183e704cce1967abec32fe550793bc41f30cd ranks-251.txt
+All ordinary and transpose colour traces through 13
+Diagrams 275 signed multiplicity positions 5988
+native.csv.gz 5573210 845cf1ce0df395766d84b6edb6b27f794cc745ffd11625f7918556313ce39094
+diagrams.json.gz 106780 f1ca35adad26dfb4bb9e4517394765ea51718f2a05020ca7457cc64a64052ea6
+levels.json 15523 60a9bf5e73445d59567326bfb4e468834a94957f58fb226dba97b3dad7264e43
+SU5 level 26 {'charges': 615, 'finite_cochains': 279864681, 'incoming': 137880144, 'outgoing': 137880144, 'classical': 4104393, 'stable': 4104393, 'proper': 4103532, 'translations': 1354026, 'translation_stable': 1354026, 'translation_proper': 1353165, 'outside_stable': 0, 'outside_proper': 861, 'quotient': 0, 'stable_cochains': 322014597, 'relations': 42149916, 'survivors': 4104393, 'blocks': 15258, 'nonzero_cochain_blocks': 8457, 'nonzero_blocks': 3777, 'nonzero_charges': 615}
+SU5 level 27 {'charges': 660, 'finite_cochains': 629059524, 'incoming': 310933076, 'outgoing': 310933076, 'classical': 7193372, 'stable': 7193372, 'proper': 7192470, 'translations': 2404222, 'translation_stable': 2404222, 'translation_proper': 2403320, 'outside_stable': 0, 'outside_proper': 902, 'quotient': 0, 'stable_cochains': 739547396, 'relations': 110487872, 'survivors': 7193372, 'blocks': 16808, 'nonzero_cochain_blocks': 9544, 'nonzero_blocks': 4252, 'nonzero_charges': 658}
+SU5 through 27 {'charges': 4763, 'finite_cochains': 1131836641, 'classical': 16613879, 'stable': 16613879, 'outside_proper': 9438, 'quotient': 433, 'stable_cochains': 1309908957, 'survivors': 16613879, 'blocks': 100964, 'nonzero_cochain_blocks': 55373, 'nonzero_blocks': 25059, 'nonzero_charges': 4742, 'incoming': 557611381, 'outgoing': 557611381, 'translations': 5458242, 'translation_stable': 5458242, 'proper': 16604441, 'translation_proper': 5449237, 'relations': 178072316}
+
+$ python3 -Bu replay.py smoke
+0877c094555d949dbf41d692c19a10e432f9e897151580db4df62a84817e0c1a replay.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 characters.py
+3685636454699b0c1ee65f5644ad6539e9fb8c1aaded39aeff11d57cbb427168 fold.patch
+dbba3d2a3edba7d9c9491a4830894e7c8319668614ed8098489d00a7dcc5b35b terminal.patch
+9d45324138b3c7adb28731f5b6bd44445a001db04609bc3c57339aba0f7e651e replay.py
+542d261748dd4008f788366aa31c3aca529a225856fe3d3a00e9b9364f3a057c bounds.cpp
+c056fe5513f10bafef1e0e2accca9ead007929032276f88397d2b4c54fe59734 signed.cpp
+43e099a5b4ec4f6ee034deb5475f2d6afd3748ac5699a7c09c7987661693ae11 solve.cpp
+ef64c5b4a738d5dcd4af73938b34f0982d0781e426f2942b59f33eeb916cb1bd endpoints.cpp
+a003b61ed18de0f55f71aea23ad5b42e9ccc3d18e7cb1ce02ca040c778937b78 bounded.cpp
+19a00e29d5ddc227a3166c4439a501ac05996134769b3b80225682ede5c72bfb colour.py
+cc3d0518de27532e94b69cba1e1ad383d52d371e4195772197b9b47c1e4a4dac tables.py
+Chevalley frames SU5 28 251 1 nodes 106 two steps 2597 diagrams 325
+448c4ed255475f75f20a706b0ff067be289efaeec3f26a7e06995da4d485f568 m28-251
+matched 251 7 diagrams, both signs
+Chevalley frames SU5 28 239 1 nodes 106 two steps 2597 diagrams 325
+a39ed64db38330ba0e8059f5e9f8dc380f514c809423a86da98233db12bd26e2 m28-239
+matched 239 7 diagrams, both signs
+passed smoke CPU 27.32828 RSS 514342912
+
+$ python3 -Bu replay.py signed C E DAA CCB DCA EBA FBB
+0877c094555d949dbf41d692c19a10e432f9e897151580db4df62a84817e0c1a replay.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 characters.py
+3685636454699b0c1ee65f5644ad6539e9fb8c1aaded39aeff11d57cbb427168 fold.patch
+dbba3d2a3edba7d9c9491a4830894e7c8319668614ed8098489d00a7dcc5b35b terminal.patch
+9d45324138b3c7adb28731f5b6bd44445a001db04609bc3c57339aba0f7e651e replay.py
+13d98d36e7b420e56ea7d874167cec7fe327ae6f018d5fe448cf98e83766d424 bounds.cpp
+c056fe5513f10bafef1e0e2accca9ead007929032276f88397d2b4c54fe59734 signed.cpp
+43e099a5b4ec4f6ee034deb5475f2d6afd3748ac5699a7c09c7987661693ae11 solve.cpp
+ef64c5b4a738d5dcd4af73938b34f0982d0781e426f2942b59f33eeb916cb1bd endpoints.cpp
+a003b61ed18de0f55f71aea23ad5b42e9ccc3d18e7cb1ce02ca040c778937b78 bounded.cpp
+19a00e29d5ddc227a3166c4439a501ac05996134769b3b80225682ede5c72bfb colour.py
+cc3d0518de27532e94b69cba1e1ad383d52d371e4195772197b9b47c1e4a4dac tables.py
+Chevalley frames SU5 28 251 1 nodes 106 two steps 2597 diagrams 325
+448c4ed255475f75f20a706b0ff067be289efaeec3f26a7e06995da4d485f568 m28-251
+matched 251 7 diagrams, both signs
+Chevalley frames SU5 28 239 1 nodes 106 two steps 2597 diagrams 325
+a39ed64db38330ba0e8059f5e9f8dc380f514c809423a86da98233db12bd26e2 m28-239
+matched 239 7 diagrams, both signs
+passed signed CPU 28.932503 RSS 511967232
+
+$ python3 -Bu replay.py cartan
+0877c094555d949dbf41d692c19a10e432f9e897151580db4df62a84817e0c1a replay.py
+c430bfeabc0767ceb8f17b7a3d075d7c86f9b4dfd195566a844bb7805374b017 characters.py
+3685636454699b0c1ee65f5644ad6539e9fb8c1aaded39aeff11d57cbb427168 fold.patch
+dbba3d2a3edba7d9c9491a4830894e7c8319668614ed8098489d00a7dcc5b35b terminal.patch
+9d45324138b3c7adb28731f5b6bd44445a001db04609bc3c57339aba0f7e651e replay.py
+2a90410c61cd6f9478b11437aad57919b800d7819c7f4c79b86394ac6a60ac5a permutations.py
+bf10a0345485cc9660d8ba92352b1b58094c4c2041ba2c7dadbe9c248c488ff5 cart.cpp
+c9c1704b2976e4e96de26969fcb3d131404b6133de3d10f936baa191aab4c516 prefix.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 rank.cpp
+37dc7bf848c40d898d7d532c820cf532bc96dc4b329fa8ca8af15de81c3669eb diag251
+d54d409e0c5faa123f83e0c4693688d2ea865e8baa8f8816794cf73fbda56085 result
+all diagonal rows matched 251
+a41c834f47d1169356978c0e299125d2dcee8f429261987038dbcb3623869dae diag239
+d54d409e0c5faa123f83e0c4693688d2ea865e8baa8f8816794cf73fbda56085 result
+all diagonal rows matched 239
+passed cartan CPU 33.511078000000005 RSS 202375168
+
+File SHA-256, compressed bytes for .gz files
+69a89ddee9fb3d5c895440eb5f9be30f4acac6643c2ed5492a4bf6bc42eac6a3  README.md
+bf10a0345485cc9660d8ba92352b1b58094c4c2041ba2c7dadbe9c248c488ff5  cart.cpp
+40302938779516025e9a603cf6a0e6b3e71392db0f3e2ac2182123127432bdb0  colour_check.py
+d54d409e0c5faa123f83e0c4693688d2ea865e8baa8f8816794cf73fbda56085  data/cartan.txt
+911bb15b1a947c624705a0cf1c1d815ecbec613d6e8550a6dcb3a56dbdda1490  data/diagrams.json.gz
+60a9bf5e73445d59567326bfb4e468834a94957f58fb226dba97b3dad7264e43  data/levels.json
+d329f3ecb994944542f93b8ea93b7a38aafaaa53949c5f8f14933645450af80e  data/native.csv.gz
+ac5f68adf7c692a652bd0ea6077183e704cce1967abec32fe550793bc41f30cd  data/ranks-239.txt
+ac5f68adf7c692a652bd0ea6077183e704cce1967abec32fe550793bc41f30cd  data/ranks-251.txt
+3685636454699b0c1ee65f5644ad6539e9fb8c1aaded39aeff11d57cbb427168  fold.patch
+2a90410c61cd6f9478b11437aad57919b800d7819c7f4c79b86394ac6a60ac5a  permutations.py
+0877c094555d949dbf41d692c19a10e432f9e897151580db4df62a84817e0c1a  replay.py
+dbba3d2a3edba7d9c9491a4830894e7c8319668614ed8098489d00a7dcc5b35b  terminal.patch
+241bead7fb9baf8ed4a0743b41251febc620a7a6b25f6d9f6c51bb78c7d630da  verify.py

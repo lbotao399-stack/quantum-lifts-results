@@ -1,0 +1,41 @@
+Level 30 marked comparison · inputs and code f672c3cf5d67a407d83d1ab5e67e8af0fc909aee
+Commands from algorithms/so7_window_20261221/level30, each exit 0.
+The calculations use Python 3.13.2, python-flint 0.9.0, Apple Clang and Accelerate.
+The hashes below are SHA256. Timings and peak memory are excluded.
+
+Stored data controls. SHA256 of the final 16 lines for verify.py, full stdout for the next three.
+python3 -Bu verify.py
+fbc0dc79620562723411b12bb95981e71a8fabd36e96079272b13eba4ef56d19
+python3 -Bu duality.py
+f5ab5c5d026f95f1daaa973f0541e0d3ca8e9aa32799a8f269ddcd2d9f780626
+python3 -Bu physical.py
+d0c5b237c14af92e8cb66bb3d2cd9af34d9729b1069d96c5a5d4ee512c82eaa5
+python3 -Bu ../../sp3_window_20261221/level30/planes.py
+94a2cb7b9d4bb9a6f4394a57cf6e2054ddab01d7ae625d17d731e5a259c3f171
+
+Cold reconstruction. Each line identifies the output checked by the command.
+python3 -Bu replay.py
+7224282b91347c1c346203b10ae8e3e154fabc2ba60dc60f17814f40bf61c410  reported at both 251 and 239
+python3 -Bu remainder.py
+8242b2510ecb9efbcffb4a5a87260ff4b3fb50bd8959fb234aa96fa7ba326535  data/third.txt, 12 rows matched up to order
+python3 -Bu relations.py
+c5b50047d482fb20bbd7de1e2f6ed58aadc01c5304cab3681f7ee6faa4c5d86b  data/two.txt, 4 tests, all four anticommutators zero
+python3 -Bu finite.py
+0da36f088b24605f77d53a4d53953bfc3f7fcd1fc507768621f0bca755f2ee1a  data/finite.txt, all 28 rows identical
+
+Stored charge and rank files, hashed as stored including compression
+69e53b521c1dad0dd4a3153974f03a436cc7296e59e74c7a85461adee53b3ffa  data/arrows.csv
+ea82fe8327e957287614c0d1457f61340f674867f53df93e7e3685c939ad0352  data/levels.csv
+f07999114d6098d72a9897a1c621a05b4533d896fee6f09e41026adf142a6bfd  data/native.csv.gz
+6ba3cb77e9f955930918a17c32e251762e39591aff601a379b3e51981e822701  data/orders.csv
+65dfea9d4c83e53eea29365d062243a914cf53638c06a1693a5edc8b76df6ac2  data/outside.csv
+bf923f18b914e5d774714a4d33b939d3108dadc326fc828d08018158ba8ac424  data/partners.csv
+3c5cd7ccea8133e4feb780231b66b8d0af2ff110f36007ed1f895b85233ac25f  data/physical-compact.csv.gz
+15dcc1476280d7f107c06c940f25d2ec34e0ad2c24937d2a37e45e96c7dc3fa1  data/physical-magnetic.csv.gz
+38c5b94c4c346c29e68ef61ce68cfb75cf7a115bd1c3b749db1a78b723f4e518  data/physical.csv.gz
+fa2d7c6c0638c8eda1d5a25ca331174dc1b5531464576c4bbae3e682e58387e3  data/so7-levels.csv
+14c36f0e6ee5bbd92f3fb952180ad95d59fef9496644722867bad1ca45b2b227  data/so7-summary.json
+a77a5142200e211f5a1051392570827c241882e24fb0040ab60a4963054064ee  data/so7.csv.gz
+8973a50a531b09d4586937c5b6265f964d8d8701bccc746a8fb1dc75da78beb2  data/so7.json.gz
+
+cumulative {'SO7_classical': 20642218, 'Sp3_classical': 20623082, 'SO7_after': 20623082, 'Sp3_after': 20623082, 'inputs': 26258690, 'diagonal': 20614861, 'SO7_leading': 20620824, 'Sp3_leading': 20616249, 'Laurent_image': 20622212, 'charges': 51784, 'support': 18065, 'Laurent_kernel': 5636478, 'SO7_d1_out': 9568, 'SO7_d1_in': 9568, 'classical_differences': 1668, 'Sp3_outside_stable_after': 6833, 'Sp3_simple': 5963, 'leading_differences': 841, 'SO7_outside_stable_after': 2258, 'outside': 870, 'SO7_simple': 1388}

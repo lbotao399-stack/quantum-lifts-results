@@ -1,0 +1,337 @@
+SU(4) level 30. The signed input tables combine distributed runs and the analytic
+terminal step at GEC and HDC in the 239 table. RANKS.md gives the calculation.
+All four terminal ranks are checked against the direct 251 reduction. The commands
+below verify every recorded rank identity, regenerate two selected split profiles,
+and check the generators, finite columns and all last-operation bounds.
+Full regeneration of every distributed split is available via replay.py signed.
+CPU in seconds, maximum child RSS in bytes on macOS.
+
+$ python3 -Bu verify.py
+ranks-251.txt 43cc35d8e25d158f617ac0839b0148414652d2dfc575185dfcbc7f116840d0c9
+Independent finite image tests [('DDDB', 11), ('FDD', 11), ('FED', 11), ('GDD', 11), ('GDD', 12)]
+ranks-239.txt 43cc35d8e25d158f617ac0839b0148414652d2dfc575185dfcbc7f116840d0c9
+Independent finite image tests [('DDDB', 11), ('FDD', 11), ('FED', 11), ('GDD', 11), ('GDD', 12)]
+terminal GEC 0 14 7430 6345 1074 11 top 1074 0
+terminal GEC 1 14 7025 6124 901 0 top 902 1
+terminal HDC 0 14 5853 5037 803 13 top 803 0
+terminal HDC 1 14 5747 4898 849 0 top 850 1
+All signed cochain multiplicities and all scalar quotients agree
+DCBBB 9 translated from DBBBB
+EBBBB 9 translated from DBBBB
+Potential new leading images [('BBBBBB', 9, 2, 'DDDB', 11), ('DBBBB', 9, 2, 'FDD', 11), ('EBBBB', 10, 2, 'GDD', 12)]
+All possible last parents at BBBBBB [('BBBBB', 7, 0), ('BBBBBA', 9, 0)]
+Last columns EBBBB 10 62
+Last columns FDD 11 176
+Last columns DDDB 11 120
+Last columns GDD 11 310
+Last columns GDD 12 362
+su4-30.csv.gz 9784339 f021cfe0b44a9ee5321dd18cd46d88c31e2b4df17387b4a513ebc81dab95b431
+su4-30.json.gz 483962 26b1f8fde7d1f7158f9f146988161b3d2a616561fad9017c3eeb4238a28b27bf
+su4-30-summary.json 17957 4509d0e18d2833bd513e46620c1db2f9b09df7f4fd324e0948f192265af9d94e
+SU4 levels through 30 totals {'charges': 7364, 'finite_cochains': 7529646121, 'classical': 51790921, 'stable': 51790760, 'outside_proper': 7816, 'quotient': 394, 'stable_cochains': 15867717937, 'blocks': 172270, 'nonzero_cochain_blocks': 95434, 'nonzero_blocks': 42001, 'nonzero_charges': 7341, 'incoming': 3738927600, 'outgoing': 3738927600, 'translations': 19154313, 'translation_stable': 19154313, 'proper': 51783105, 'relations': 8338071816, 'translation_proper': 19146891, 'outside_stable': 161, 'outside_stable_and_translations': 161}
+SU4 level 29 {'charges': 840, 'finite_cochains': 1880392692, 'incoming': 933901920, 'outgoing': 933901920, 'classical': 12588852, 'stable': 12588816, 'proper': 12588204, 'translations': 4683798, 'translation_stable': 4683798, 'translation_proper': 4683186, 'outside_stable': 36, 'outside_proper': 648, 'quotient': 36, 'outside_stable_and_translations': 36, 'stable_cochains': 3900751722, 'relations': 2020359030, 'blocks': 22848, 'nonzero_cochain_blocks': 13014, 'nonzero_blocks': 5664, 'nonzero_charges': 840}
+SU4 level 30 {'charges': 981, 'finite_cochains': 4011680966, 'incoming': 1995285588, 'outgoing': 1995285588, 'classical': 21109790, 'stable': 21109671, 'proper': 21109063, 'translations': 7949202, 'translation_stable': 7949202, 'translation_proper': 7948594, 'outside_stable': 119, 'outside_proper': 727, 'quotient': 119, 'outside_stable_and_translations': 119, 'stable_cochains': 8958588361, 'relations': 4946907395, 'blocks': 27740, 'nonzero_cochain_blocks': 15519, 'nonzero_blocks': 6653, 'nonzero_charges': 979}
+Signed Euler tests 716
+Taylor and native SHA256 26b1f8fde7d1f7158f9f146988161b3d2a616561fad9017c3eeb4238a28b27bf f021cfe0b44a9ee5321dd18cd46d88c31e2b4df17387b4a513ebc81dab95b431
+Signed Euler tests 848
+SU4 424 diagrams 1288780 weight contributions 7364 charges 172270 blocks 51790921 classes
+NATIVE WEYL DENOMINATOR, WEIGHTS, RANKS AND QUOTIENTS PASSED
+4 28 DBBBB 9 -1 -2 FDD 12 0 0
+4 28 DBBBB 9 -1 -1 ECCB 11 10 10
+4 28 DBBBB 9 -1 0 DBBBB 10 0 0
+4 30 BBBBBB 9 -1 -3 EEE 13 2 2
+4 30 BBBBBB 9 -1 -2 DDDB 12 0 0
+4 30 BBBBBB 9 -1 -1 CCCBB 11 0 0
+4 30 BBBBBB 9 -1 0 BBBBBB 10 0 0
+4 30 DCBBB 9 -1 -2 FED 12 0 0
+4 30 DCBBB 9 -1 -1 EDCB 11 102 102
+4 30 DCBBB 9 -1 0 DCBBB 10 0 0
+4 30 EBBBB 9 -1 -2 GDD 12 0 0
+4 30 EBBBB 9 -1 -1 FCCB 11 112 112
+4 30 EBBBB 9 -1 0 EBBBB 10 0 0
+4 30 EBBBB 10 1 -2 GDD 13 0 0
+4 30 EBBBB 10 1 -1 FCCB 12 18 18
+4 30 EBBBB 10 1 0 EBBBB 11 0 0
+partners.csv a1a9a10ea5b7fecdfcc72927e77137e93bfa0212cf62a61c561616dd63c7254e
+physical-su4.csv.gz 10aebb4da9e72b89cb9fd9749f7a25b80bd6f18fdbe472295ddb1c1eba64a062
+SU 4 harmonic dimensions 51790921 native summands 42001
+magnetic nonzero spaces 35442 adjacent blocks 21102 rectangular entries 694305749071
+compact highest nonzero spaces 4488 adjacent blocks 2794 rectangular entries 524898400
+through 28 all original physical rows agree
+outside marked products [((28, 'DBBBB', 9), 6), ((29, 'DBBBB', 9), 36), ((30, 'BBBBBB', 9), 1), ((30, 'DBBBB', 9), 90), ((30, 'DCBBB', 9), 8), ((30, 'EBBBB', 9), 10), ((30, 'EBBBB', 10), 10)]
+SU4 partner tests passed through 30
+Signed native rows agree through 29
+
+$ python3 -Bu replay.py smoke
+9d45324138b3c7adb28731f5b6bd44445a001db04609bc3c57339aba0f7e651e replay.py
+d0ed3d20b046afacfb7c280e3e720e7722548a2fb690b899d47fe5c8e25edff2 cart.patch
+512b2e047b4cdeb912c966afd2be922c696e5714656d83f9705976263ea8b8e3 bounded.patch
+952dec42ff5be617e4437caef07afe7c7158178c2e8314200d4149f661f32ba4 images.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 rank.cpp
+a003b61ed18de0f55f71aea23ad5b42e9ccc3d18e7cb1ce02ca040c778937b78 bounded.cpp
+958e095d20f5aa4df1dc377076ad892dd9695e39c6871be1bb04fa786a263aec bounds.cpp
+ef64c5b4a738d5dcd4af73938b34f0982d0781e426f2942b59f33eeb916cb1bd endpoints.cpp
+c056fe5513f10bafef1e0e2accca9ead007929032276f88397d2b4c54fe59734 signed.cpp
+43e099a5b4ec4f6ee034deb5475f2d6afd3748ac5699a7c09c7987661693ae11 solve.cpp
+Chevalley frames SU4 30 251 1 nodes 71 two steps 1647 diagrams 424
+4bbb472acde8cccd940aca73771b2c1c1551115ae13987cbaa67aaff18a07d79 table251
+matched 251 EBBBB
+matched 251 BBBBBB
+Chevalley frames SU4 30 239 1 nodes 71 two steps 1647 diagrams 424
+845f146f6557e7d1b90a820792e7f6ba28337fc5cd0a17ae6fdc811f0d9db947 table239
+matched 239 EBBBB
+matched 239 BBBBBB
+passed smoke CPU 54.014168 RSS 260128768
+
+$ python3 -Bu replay.py generators
+9d45324138b3c7adb28731f5b6bd44445a001db04609bc3c57339aba0f7e651e replay.py
+d0ed3d20b046afacfb7c280e3e720e7722548a2fb690b899d47fe5c8e25edff2 cart.patch
+512b2e047b4cdeb912c966afd2be922c696e5714656d83f9705976263ea8b8e3 bounded.patch
+952dec42ff5be617e4437caef07afe7c7158178c2e8314200d4149f661f32ba4 images.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 rank.cpp
+a003b61ed18de0f55f71aea23ad5b42e9ccc3d18e7cb1ce02ca040c778937b78 bounded.cpp
+Chevalley frames SU4 30 251 1 nodes 71 two steps 1647 diagrams 424
+4bbb472acde8cccd940aca73771b2c1c1551115ae13987cbaa67aaff18a07d79 table251
+e8a6c5725f2c491ee807d1130f7b85cbc6f03a1df1a63bc1aa3e12673c257689 factors-251.txt
+c6bd644ccb3991699a89e52d77ed6a72288f6693a137bea7e0aed1d8a1e50cbc witness-251.txt
+251 EBBBB 10 12591 15013 7817 7837 20 cpu 10.6743 peak 536641536
+generator 251 BBBBBB 9 cochains 720 incoming 470 products 470 class 471 outgoing 249 pairing 1
+generator 251 EBBBB 10 cochains 12591 incoming 7817 products 7837 class 7838 outgoing 4753 pairing 1
+Chevalley frames SU4 30 239 1 nodes 71 two steps 1647 diagrams 424
+845f146f6557e7d1b90a820792e7f6ba28337fc5cd0a17ae6fdc811f0d9db947 table239
+d17d05e3166cf8da61c93d42eb3b86cba0e025de97bb19e62449b54852ca41d5 factors-239.txt
+f811fada73e2b7706399bebc3f2e551e314011e4ab9418b2ba75d8dcef548826 witness-239.txt
+239 EBBBB 10 12591 15013 7817 7837 20 cpu 10.6792 peak 544391168
+generator 239 BBBBBB 9 cochains 720 incoming 470 products 470 class 471 outgoing 249 pairing 1
+generator 239 EBBBB 10 cochains 12591 incoming 7817 products 7837 class 7838 outgoing 4753 pairing 1
+passed generators CPU 58.682179 RSS 709345280
+
+$ python3 -Bu replay.py columns
+9d45324138b3c7adb28731f5b6bd44445a001db04609bc3c57339aba0f7e651e replay.py
+d0ed3d20b046afacfb7c280e3e720e7722548a2fb690b899d47fe5c8e25edff2 cart.patch
+512b2e047b4cdeb912c966afd2be922c696e5714656d83f9705976263ea8b8e3 bounded.patch
+952dec42ff5be617e4437caef07afe7c7158178c2e8314200d4149f661f32ba4 images.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 rank.cpp
+a003b61ed18de0f55f71aea23ad5b42e9ccc3d18e7cb1ce02ca040c778937b78 bounded.cpp
+Chevalley frames SU4 30 251 1 nodes 71 two steps 1647 diagrams 424
+4bbb472acde8cccd940aca73771b2c1c1551115ae13987cbaa67aaff18a07d79 table251
+46eec0280a3d5b4e2ace5918256af515234a7e5a0c70eddace27d22eda0962ae products-251.txt
+251 DDDB 11 22789 29566 14582 14599 17 cpu 63.4915 peak 1747009536
+251 FDD 11 10027 9512 5641 5671 30 cpu 75.4585 peak 1747009536
+251 FED 11 35305 24747 16556 16622 66 cpu 146.184 peak 1900707840
+251 GDD 11 24984 15817 11211 11286 75 cpu 171.15 peak 1900707840
+251 GDD 12 23686 24321 13764 13816 52 cpu 276.16 peak 1900707840
+Chevalley frames SU4 30 239 1 nodes 71 two steps 1647 diagrams 424
+845f146f6557e7d1b90a820792e7f6ba28337fc5cd0a17ae6fdc811f0d9db947 table239
+d707bef9c8fcdac85c635508abdb3d19d6e8044e7b99d06df320aeed46476b30 products-239.txt
+239 DDDB 11 22789 29566 14582 14599 17 cpu 62.1254 peak 1582137344
+239 FDD 11 10027 9512 5641 5671 30 cpu 73.8176 peak 1582137344
+239 FED 11 35305 24747 16556 16622 66 cpu 139.476 peak 2055454720
+239 GDD 11 24984 15817 11211 11286 75 cpu 162.479 peak 2055454720
+239 GDD 12 23686 24321 13764 13816 52 cpu 263.928 peak 2055454720
+passed columns CPU 551.6977430000001 RSS 2055454720
+
+$ python3 -Bu replay.py products
+9d45324138b3c7adb28731f5b6bd44445a001db04609bc3c57339aba0f7e651e replay.py
+d0ed3d20b046afacfb7c280e3e720e7722548a2fb690b899d47fe5c8e25edff2 cart.patch
+512b2e047b4cdeb912c966afd2be922c696e5714656d83f9705976263ea8b8e3 bounded.patch
+952dec42ff5be617e4437caef07afe7c7158178c2e8314200d4149f661f32ba4 images.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 products.cpp
+77e581a9e88887e0b6ecc5d79dfd84354ed889c71b1d50243d91cf9787cd5984 rank.cpp
+34daeb929568a61fb48494b1a3e37b4a5f3077d4bfeaf624c9fae48bb9046c28 cart.cpp
+4a134ee2c30b15600e48c4b7357f4187602ea13b7d6132bb5de8aded0279a610 op.py
+95a472c2ec47ed5872b366957a1e4ee01f61f0b91ad7f96ba232b2d6fad69d9e operators.cpp
+6d0d4aa4e43c33c228cece9c803d1d4c823bd99abd051a3a09474dd6671228cc weights.py
+fb15ce769fd2289af72e636405f846b33aa2e9a2e46161e8cd7911443ccf5d94 relations.py
+e3bc866bcb1f12f64f7c1953015995a6cf283cc8f4c267e8d28ba850d463ae60 primary.py
+2684756163b43dce67af0a339f4761a0fbefcbcb4016b924dd7a744086cac2bd cartan.txt
+7c33bee70e126bbdb2e7df02ff6274d2d6eab6fb9e41cafecd7b41b64c4dab94 subset
+ad51a9d9a2b9b9e0993720bcfe5a595db19b8f3148bb95c78cb5933a17e195e8 table
+quartic slot 0
+nonzero 296 total 296
+887b679e9de98571e5624e7ddc059cd709023100b5415e1b1da543e77d4d0b8b op251
+nodes, nonempty maps, all maps 296 2160 2160
+EBBBB 10 diagonal 20 finite 20 columns 62
+  (1, 2) remaining 58
+  (2, 2) remaining 44
+  (1, 3) remaining 43
+  (2, 3) remaining 37
+  (3, 3) remaining 36
+  (2, 4) remaining 33
+  (1, 2, 2) remaining 25
+  (1, 2, 3) remaining 21
+  (1, 2, 4) remaining 20
+end EBBBB 10 columns, independent relations, finite, slack 62 42 20 0
+relation and quotient digests 25f66c1d5da8e940b7520befcb5fe0ac35c2ffec7dbbfe18082f5be976cfabbc 2bb4599c806c5d306bbabfcb65923a5c9c2edeffdceecf81780a7473dbeaff4b
+DDDB 11 diagonal 16 finite 17 columns 120
+  (1, 1) remaining 119
+  (1, 2) remaining 102
+  (2, 2) remaining 66
+  (1, 3) remaining 62
+  (2, 3) remaining 34
+  (3, 3) remaining 28
+  (2, 4) remaining 24
+  (3, 4) remaining 23
+  (1, 2, 3) remaining 20
+  (1, 2, 4) remaining 17
+end DDDB 11 columns, independent relations, finite, slack 120 103 17 0
+relation and quotient digests 7b5fdc35968c673217c425600ae6f4b07e0d8538c630e8d6d6c262132445af09 56729c9fe92877cf17b28e4a895e21adc3f0c5e61d869734313f2a010ead39ce
+FDD 11 diagonal 29 finite 30 columns 176
+  (1, 1) remaining 166
+  (1, 2) remaining 130
+  (2, 2) remaining 99
+  (1, 3) remaining 83
+  (2, 3) remaining 55
+  (3, 3) remaining 49
+  (1, 4) remaining 43
+  (2, 4) remaining 35
+  (3, 4) remaining 33
+  (1, 2, 3) remaining 32
+  (1, 2, 4) remaining 30
+end FDD 11 columns, independent relations, finite, slack 176 146 30 0
+relation and quotient digests bce9256e3d20a4c085218eba33a6ba2e470d7680ba6ea83f59625a0823c3fdd2 6672b0711596b1f4f3a0660729fe2e1e6b08c0c1cea0818143f56f68c777c3e4
+GDD 11 diagonal 74 finite 75 columns 310
+  (1, 1) remaining 253
+  (1, 2) remaining 184
+  (2, 2) remaining 157
+  (1, 3) remaining 123
+  (2, 3) remaining 104
+  (3, 3) remaining 103
+  (1, 4) remaining 92
+  (2, 4) remaining 89
+  (3, 4) remaining 88
+  (1, 2, 2) remaining 85
+  (1, 2, 3) remaining 78
+  (1, 2, 4) remaining 75
+end GDD 11 columns, independent relations, finite, slack 310 235 75 0
+relation and quotient digests 8893ecc7cc202de3fbe49b70fef4de45deafdc0579c967285158726852bc35ed 5419c5eced67f72e4d6c787e6e958909b278ea5eb4183b10438f146d5f79933c
+GDD 12 diagonal 51 finite 52 columns 362
+  (1, 1) remaining 347
+  (1, 2) remaining 283
+  (2, 2) remaining 215
+  (1, 3) remaining 174
+  (2, 3) remaining 110
+  (3, 3) remaining 102
+  (1, 4) remaining 86
+  (2, 4) remaining 58
+  (3, 4) remaining 53
+  (1, 2, 4) remaining 52
+end GDD 12 columns, independent relations, finite, slack 362 310 52 0
+relation and quotient digests c8d346970a86c52b6050e303fb492e9fb39e93afcfa5395a43c5ad3dfd72ae1f 3b49ed54113d08bda0c9a13b200431f18b0fd7755eea45100efd6d7aa42dddcf
+verified 251
+8df0c792ab47cd89e91a38dc84d0e49dd0ef346cbe4fa53c990d3d3e0f52bbb4 table
+quartic slot 1
+nonzero 296 total 296
+88afd414b99032ff75bbaf283c7e578c5f46e8dadd556da7df655bb43b5604c5 op239
+nodes, nonempty maps, all maps 296 2160 2160
+EBBBB 10 diagonal 20 finite 20 columns 62
+  (2, 4) remaining 59
+  (3, 3) remaining 58
+  (2, 3) remaining 52
+  (1, 3) remaining 51
+  (2, 2) remaining 37
+  (1, 2) remaining 33
+  (1, 4, 2) remaining 28
+  (1, 3, 3) remaining 24
+  (1, 3, 2) remaining 21
+  (1, 2, 2) remaining 20
+end EBBBB 10 columns, independent relations, finite, slack 62 42 20 0
+relation and quotient digests c1be11002871affd628c7c1d64e3acade0ddc2c0c142f9a61db74ba0f7a00882 31043580ef72289db83aa5161762294f3c4fe5cb3eeda2479455fa15f9474a97
+DDDB 11 diagonal 16 finite 17 columns 120
+  (3, 4) remaining 119
+  (2, 4) remaining 115
+  (3, 3) remaining 108
+  (2, 3) remaining 70
+  (1, 3) remaining 66
+  (2, 2) remaining 37
+  (1, 2) remaining 23
+  (1, 4, 3) remaining 18
+  (1, 4, 2) remaining 17
+end DDDB 11 columns, independent relations, finite, slack 120 103 17 0
+relation and quotient digests 1a5a141292424618dddafc8535335e175aac342b4ab7a28356a2721cf4920603 7fcbcb9fac95a04f750e9d1bdad5f742b4eab7a700a937512a474f71066e1598
+FDD 11 diagonal 29 finite 30 columns 176
+  (3, 4) remaining 174
+  (2, 4) remaining 166
+  (1, 4) remaining 159
+  (3, 3) remaining 153
+  (2, 3) remaining 112
+  (1, 3) remaining 92
+  (2, 2) remaining 61
+  (1, 2) remaining 33
+  (1, 4, 3) remaining 30
+end FDD 11 columns, independent relations, finite, slack 176 146 30 0
+relation and quotient digests affa5bb034b767ed6ac709908ecfcafd86497a5c1039a95a19ca1ac28e8ccded a0cdadab6eeee8a8746e6246bda4b81e59cbc601119bee5254e521582aff5084
+GDD 11 diagonal 74 finite 75 columns 310
+  (3, 4) remaining 309
+  (2, 4) remaining 306
+  (1, 4) remaining 289
+  (3, 3) remaining 288
+  (2, 3) remaining 260
+  (1, 3) remaining 210
+  (2, 2) remaining 179
+  (1, 2) remaining 88
+  (1, 4, 3) remaining 82
+  (1, 4, 2) remaining 78
+  (1, 3, 3) remaining 75
+end GDD 11 columns, independent relations, finite, slack 310 235 75 0
+relation and quotient digests d9f02ac229a54e9c5971fe0206b0386e9ccf31bd15765d08649119768943d01d 53f0fe1dc0f8d16d7739c08e48e2f3ceb7df034c3e976b1b895554e1574b8a0b
+GDD 12 diagonal 51 finite 52 columns 362
+  (4, 4) remaining 361
+  (3, 4) remaining 349
+  (2, 4) remaining 308
+  (1, 4) remaining 288
+  (3, 3) remaining 262
+  (2, 3) remaining 151
+  (1, 3) remaining 99
+  (2, 2) remaining 53
+  (1, 4, 4) remaining 52
+end GDD 12 columns, independent relations, finite, slack 362 310 52 0
+relation and quotient digests fdfadbfbe9086a9e12de8f22b11d7c278ce8e706f2dc3e627626bc450fea883f 6881d1eec1c3e0a0f1f6d7652dda350bf48bae62c2c7aca1ed3c17ba89dcbb41
+verified 239
+passed products CPU 370.765286 RSS 251199488
+
+File SHA-256, compressed bytes for .gz files
+86df4f0507ccd7544dc6b3034b7cb48d7d0a65489b092255491c8caa6e7ecc70  RANKS.md
+0cfec1f4959cd7a2594e6f3728fae2b2e6adfc99476a0228e535ac056a860b9d  README.md
+512b2e047b4cdeb912c966afd2be922c696e5714656d83f9705976263ea8b8e3  bounded.patch
+d0ed3d20b046afacfb7c280e3e720e7722548a2fb690b899d47fe5c8e25edff2  cart.patch
+2684756163b43dce67af0a339f4761a0fbefcbcb4016b924dd7a744086cac2bd  data/cartan.txt
+d17d05e3166cf8da61c93d42eb3b86cba0e025de97bb19e62449b54852ca41d5  data/factors-239.txt
+e8a6c5725f2c491ee807d1130f7b85cbc6f03a1df1a63bc1aa3e12673c257689  data/factors-251.txt
+a1a9a10ea5b7fecdfcc72927e77137e93bfa0212cf62a61c561616dd63c7254e  data/partners.csv
+3237aaaab36ffcd6169a3edd0a5f639ce0404fa038b90eb318554779f88efb5e  data/physical-su4.csv.gz
+d707bef9c8fcdac85c635508abdb3d19d6e8044e7b99d06df320aeed46476b30  data/products-239.txt
+46eec0280a3d5b4e2ace5918256af515234a7e5a0c70eddace27d22eda0962ae  data/products-251.txt
+43cc35d8e25d158f617ac0839b0148414652d2dfc575185dfcbc7f116840d0c9  data/ranks-239.txt
+43cc35d8e25d158f617ac0839b0148414652d2dfc575185dfcbc7f116840d0c9  data/ranks-251.txt
+bacfff228e1b5b92c49541858033e5a7ac45c36ccf92e9f6a90ef967040eaa49  data/su4-30-239.json
+4509d0e18d2833bd513e46620c1db2f9b09df7f4fd324e0948f192265af9d94e  data/su4-30-summary.json
+e1b7e35536155df84c3ab6769a379cbd4d4d3487d09a0309848e05793256c569  data/su4-30.csv.gz
+843e77762d5e139b597287a355698bd987253a6b8521b810f8755160494966f1  data/su4-30.json.gz
+f811fada73e2b7706399bebc3f2e551e314011e4ab9418b2ba75d8dcef548826  data/witness-239.txt
+c6bd644ccb3991699a89e52d77ed6a72288f6693a137bea7e0aed1d8a1e50cbc  data/witness-251.txt
+952dec42ff5be617e4437caef07afe7c7158178c2e8314200d4149f661f32ba4  images.cpp
+95a472c2ec47ed5872b366957a1e4ee01f61f0b91ad7f96ba232b2d6fad69d9e  operators.cpp
+e3bc866bcb1f12f64f7c1953015995a6cf283cc8f4c267e8d28ba850d463ae60  primary.py
+fb15ce769fd2289af72e636405f846b33aa2e9a2e46161e8cd7911443ccf5d94  relations.py
+9d45324138b3c7adb28731f5b6bd44445a001db04609bc3c57339aba0f7e651e  replay.py
+3522d691fed5ed372e374cf1e514106bd2efdf4b78cbae472fcfb41908ebc4e1  verify.py

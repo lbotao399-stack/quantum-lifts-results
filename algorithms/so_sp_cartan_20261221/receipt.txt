@@ -1,0 +1,38 @@
+2026-12-21 UTC
+Registration commit dc0f4c59abf466989c3e6a0cb770ae28b348d8ec
+Based on 0a9659b366c5ed557301461d3f78f48a7f99b03c
+
+From algorithms/so_sp_cartan_20261221
+    python3 -B verify.py
+
+Each two-direction line gives rank, powers, real and quaternionic
+conditional results, crossed real frames and projected complex frames.
+The three-direction tensor test covers all 90 permutations in each
+family. The rank columns are the reduced Gram systems at n=3,4,5,6,7
+for B,C and N=4,5,6,7 for A. The file includes all-rank formulas and
+the five explicit polynomials before and after projection.
+
+The first write and this read-only replay have identical result hashes.
+The SU(N) tensor test divides by (3!)^2 for double antisymmetrisation
+of both determinants. The first trial divided by 3! only and was high
+by a factor of six. The projection proof fixes the factor and the full
+independent Wick comparison now passes.
+
+Darwin arm64 3.13.2 python-flint 0.9.0 sympy 1.14.0
+1b24707f425af54c11465581f8315e1d782749fb498fcfd02cf06dbef3847b86 REGISTRATION.md
+3f2a6f3f192656c1e512cb930790d1a36b793359c9734913a87307f932ba1c31 angular.py
+a0d0dde944664f9ca2cbe849fc69cbf3af7381a76a5a391c774db6b59e5bfc1b conditional.py
+d895072481dc057eaf74ed78a1532d1142448b26d78d706cab7c6f3fda5ca401 frames.py
+e06f07b60d1a173625215f61ef1f69accd3f80922a0f83505cc56d960c02d0d9 radial.py
+1e2076feedb8e9eecfea71c1699a6c23bb1e9145e6c5fdde47fdeee675db2ef7 three.py
+990c6a4cd7e94088c72e6ad60e057f33270cda4731628936bd09b9c026426b18 verify.py
+two directions 3 4 4 116713/350350 116713/350350 116713/350350 116713/350350
+two directions 4 6 4 60941983/102918816 60941983/102918816 60941983/102918816 60941983/102918816
+two directions 5 6 6 444854004911/1398152115360 444854004911/1398152115360 444854004911/1398152115360 444854004911/1398152115360
+B angular 16/14553 ratio 99/56 ranks [11, 11, 11, 11, 11]
+C angular 59/51975 ratio 4950/2891 ranks [7, 9, 10, 11, 11]
+A angular 13/3150 ratio 84/65 ranks [9, 10, 11, 11]
+SO(7) / Sp(3) 413/400 SO - Sp 36*(n - 2)*(n - 1)*(2*n + 3)*(2*n + 5)*(4*n + 1)/(n**2*(2*n + 1)**2*(4*n**3 - 15*n + 1)*(2*n**3 + 3*n**2 - 6*n - 4))
+054d3aeb72bff4ad3c9de1fcb9c0d274b50875bb1694e7b6356bd673cbacd998 results.json
+       11.26 real        11.00 user         0.11 sys
+           474415104  maximum resident set size

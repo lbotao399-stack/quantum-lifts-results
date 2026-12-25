@@ -1,5 +1,275 @@
 # Roadmap history
 
+## 2026-12-25 — The relations between extending operators
+
+At four colours in the sum-of-cubes theory the [generalized Konishi calculation](../algorithms/quantum_fortuity_20261224/massey/ANOMALY.md) gives two independent relations lost at every higher colour dimension. [Secondary products](../algorithms/quantum_fortuity_20261224/massey/README.md) give 15 primitive singlets at level 14 and 11 doublets at level 15. The full counts in these charge sectors are 36 and 20 primitive fortuitous multiplets. At level 18 the [mixed first and second orders](../algorithms/quantum_fortuity_20261224/massey/SECOND.md) account for 16 of the known 105. Nine are detected on the leading row. Seven more appear after subtracting a product completion. [Input, output and colour checks](../algorithms/quantum_fortuity_20261224/massey/receipt.txt). Score unchanged.
+
+## 2026-12-25 — Matching coefficients with a higher-rank state
+
+The [coefficient theorem](../algorithms/quantum_fortuity_20261224/filtration/MATCH.md) separates the order at which a leading class loses every ancestor from the order at which its correction has to change. In the [four-colour calculation](../algorithms/quantum_fortuity_20261224/filtration/CHECKS.md) all 403 extending directions have regular ancestors. Of 394 fortuitous directions, 22 extend at tree level, 12 through one loop and none through two. An additional class multiplied by the loop parameter matches two coefficients by starting with an identity. [Two rank calculations](../algorithms/quantum_fortuity_20261224/filtration/receipt.txt). Score unchanged.
+
+## 2026-12-25 — Which state pairs at first order?
+
+In the four-colour sum-of-cubes theory the [complete first image on the correction row](../algorithms/quantum_fortuity_20261224/exchange/README.md) has rank 94. Removing classical products and translations leaves two directions. The [vacuum calculation](../algorithms/quantum_fortuity_20261224/exchange/VACUUM.md) detects their gauge terms using the two photons left by a noncommuting scalar block. Only the alternating test remains independent after subtracting the surviving product in the source. [Multiplet interpretation](../algorithms/quantum_fortuity_20261224/exchange/MULTIPLETS.md) · [Replay](../algorithms/quantum_fortuity_20261224/exchange/receipt.txt). Score unchanged.
+
+## 2026-12-25 — The Schur spectrum of orthogonal SQCD
+
+The [current and pole calculation](../algorithms/quantum_fortuity_20261224/tower/README.md) gives the minimum Schur weight at every abelian charge in interacting $SO(n)$ SQCD with $n-2$ flavours under the stated Schur inputs. The [orientation projection](../algorithms/quantum_fortuity_20261224/orient/README.md) removes the two fermions and keeps their first differentiated product as a bosonic generator in $O(n)$. [Affine and index checks](../algorithms/quantum_fortuity_20261224/tower/receipt.txt) · [Spin and reflection checks](../algorithms/quantum_fortuity_20261224/orient/receipt.txt). No score change.
+
+## 2026-12-24 — Dotted input lifts from the first excitation
+
+The [three-colour examples at 73 and 74](../algorithms/su3_shears_20261224/README.md) survive both total derivatives. The [colour three-form](../algorithms/su3_shears_20261224/DIRECT.md) forces the direct term on the six displayed singlet representatives in the balanced weight at 74. The [translation argument](../algorithms/su3_shears_20261224/QUOTIENT.md) and [counts](../algorithms/su3_shears_20261224/COUNTS.md) give 46592 components from the first 91, and eighteen independent images in one weight at 94 for each of the two isomorphic rank-two algebras. [Pins and replay](../algorithms/su3_shears_20261224/receipt.txt). No score change.
+
+## 2026-12-24 — Direct action on a product at level 72
+
+The [length-eight dressing](../algorithms/su3_edge_20261224/README.md) uses the [two lower scalar degrees](../algorithms/su3_edge_20261224/EXTENSION.md) to realize the same rank-one image. The [isolated cubic](../algorithms/su3_edge_20261224/CUBIC.md) proves $Q_0Q_2U=-Q_1^2U\ne0$ on the specified products at every positive excitation, including the first at level 72. The first image at [level 70](../algorithms/su3_edge_20261224/EARLIER.md) remains open. [Proof and replay hashes](../algorithms/su3_edge_20261224/receipt.txt). No score change.
+
+## 2026-12-24 — Three-colour lifts starting at level 72
+
+[The source residue](../algorithms/su3_residue_20261224/SOURCE.md) and [the remaining first obstruction](../algorithms/su3_residue_20261224/FIRST.md) give a two-graviton lift at $72+20(m-1)$ for each positive excitation $m$. At 72 the [opposite sign to length](../algorithms/su3_residue_20261224/RANK.md) has ranks 34 and 1. [A product at 80](../algorithms/su3_residue_20261224/README.md#a-product-requiring-the-direct-term-at-level-80) requires the direct term. [Proof and replay hashes](../algorithms/su3_residue_20261224/receipt.txt). The score and its evidence are unchanged.
+
+## 2026-12-24 — Excitations, independent flavour weights and total derivatives
+
+[Extending all positive excitations](../algorithms/collision_multiplets_20261224/ORIGIN.md) yields [products requiring the direct kernel](../algorithms/collision_multiplets_20261224/PRODUCT.md). [Flavour polarization](../algorithms/collision_multiplets_20261224/FLAVOUR.md) gives six independent images in a single balanced three-colour pair at 78. [Central jets](../algorithms/collision_multiplets_20261224/JETS.md) give independent maps after both total derivatives are removed and [two-sided bounds](../algorithms/collision_multiplets_20261224/GROWTH.md) on single-weight growth. [Replay](../algorithms/collision_multiplets_20261224/receipt.txt). The score and pinned evidence remain unchanged.
+
+## 2026-12-24 — Two independent lifts in one weight pair
+
+[Root restriction](../algorithms/root_collision_20261224/SLICE.md) and [polynomial transfer](../algorithms/root_collision_20261224/TRANSFER.md) give second images on each root type. At rank two the [even](../algorithms/root_collision_20261224/RANK_TWO.md) and [odd](../algorithms/root_collision_20261224/ODD.md) calculations give alternating exact ranks two and zero beyond the bounds. The [codimension-two comparison](../algorithms/root_collision_20261224/TWO_STRATA.md) implies eventual equality for the specified $SO(7),Sp(3)$ ranks. [Finite checks](../algorithms/root_collision_20261224/receipt.txt) include the pole estimates, character computations and simultaneous diagonal systems. Score and evidence unchanged.
+
+## 2026-12-24 — Lower three-colour lifts and a necessary direct term
+
+[Reducing the scalar fibre](../algorithms/su3_lower_20261224/ORIGIN.md) and [testing the smaller diagonal spaces](../algorithms/su3_lower_20261224/WALLS.md) lower the [sufficient levels](../algorithms/su3_lower_20261224/README.md) to 74 for a positive image and 86 for exact full rank. On [the product at 82](../algorithms/su3_lower_20261224/DIRECT.md) the separate terms fail classical closure and their sum defines the nonzero class. The [replay](../algorithms/su3_lower_20261224/receipt.txt) includes the two independent path calculations. The original score and evidence remain fixed.
+
+## 2026-12-24 — Polynomial second images at all higher unitary ranks
+
+The [generic repeated root](../algorithms/su_collision_family_20261224/README.md) contributes multiplicity one. A [polynomial transfer](../algorithms/su_collision_family_20261224/TRANSFER.md) gives nonzero images and a partition lower bound at every $N\ge4$. The [degree and resultant tests](../algorithms/su_collision_family_20261224/receipt.txt) cover ranks four through twelve. This extends the result beyond the scored example, with no further points.
+
+## 2026-12-24 — A rank-one second differential in three colours, 100/100
+
+The [prospective test](../algorithms/su3_collision_20261224/TEST.md) gives a [polynomial family](../algorithms/su3_collision_20261224/README.md) at every even level from 100. At level 100, among 2,744 source classes, 34 lift at first order and one more at second order. The [two-row test](../algorithms/su3_collision_20261224/REVIEW.md) detects the forced correction after eliminating every lower image. The [evidence commit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/dbfd9ff248f7eef72107d96e3a1a11d0c0d7dc5e) includes the [receipt](../algorithms/su3_collision_20261224/receipt.txt).
+
+[U1](README.md#u1) and [U2](README.md#u2) now use this same example as [U3](README.md#u3). Their 14 points are counted once. The positive rank adds the remaining 16. The previous [level-38 zero](../algorithms/su_higher_20261223/README.md), [original evidence](https://github.com/lbotao399-stack/quantum-lifts-results/commit/a09f70cf8cecad2c7bb3c0d793f6ff9f52729413) and [previous register](https://github.com/lbotao399-stack/quantum-lifts-results/blob/dbfd9ff248f7eef72107d96e3a1a11d0c0d7dc5e/research-roadmap/evidence.json) remain available. The tests and weights are unchanged. The result concerns the filtered supercharge under the stated formal hypotheses.
+
+## 2026-12-23 — One multiplication law through level 30, 84/100
+
+[M1](README.md#m1), [M2](README.md#m2) and [M3](README.md#m3) earn $8+8+14=30$. In the [paired calculation](../algorithms/so7_window_20261221/level30/README.md) there are 870 components outside the marked Laurent span at either end. The [18 first mixed products](../algorithms/so7_sp3_mixed_20261223/README.md) are independent within that span. One lift change matches both channels. This proves an isomorphism of the two truncated formal Laurent algebras. Physical S-duality remains open. The [prior test](../algorithms/so7_sp3_mixed_20261223/TEST.md), [rational reconstruction](../algorithms/so7_sp3_mixed_20261223/TENSOR.md), [independent checks](../algorithms/so7_sp3_mixed_20261223/REVIEW.md) and [receipts](../algorithms/so7_sp3_mixed_20261223/receipt.txt) are pinned at the [evidence commit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/f754db8e8db6e37d4e3661f39c55f8fdce11d999). The remaining 16 points require a [positive unitary second differential](README.md#u3).
+
+## 2026-12-23 — A unitary second-page zero on a nonempty target, 54/100
+
+[U1](README.md#u1) earns 6 points and [U2](README.md#u2) earns 8 for [one positive-sign source and 158 targets](../algorithms/su_higher_20261223/README.md) of $SU(3)$ at level 38. The [ordered calculation](../algorithms/su_higher_20261223/CLOSURE.md) detects a nonzero classical differential on each separate term for one representative. The sum is closed and represents zero by [two arguments](../algorithms/su_higher_20261223/REVIEW.md). This leaves U3 open. A positive result must supply the first two tests on the same new example, retaining [this evidence](https://github.com/lbotao399-stack/quantum-lifts-results/commit/a09f70cf8cecad2c7bb3c0d793f6ff9f52729413) and its [receipt](../algorithms/su_higher_20261223/receipt.txt).
+
+## 2026-12-23 — Full magnetic charges at all ranks, 40/100
+
+[T2](README.md#t2) earns 12 points for the [two order mechanisms and the new rank-six block](../algorithms/so_sp_magnetic_20261223/ORDERS.md). [T3](README.md#t3) earns 20 for the [family theorem](../algorithms/so_sp_magnetic_20261223/README.md) from rank three onward. The earlier compact family supplies the only simple symplectic division. At rank six the other summands contribute 70,710 survivors, five incoming and eight outgoing orthogonal first pairs. Both Laurent cokernels vanish. The [independent checks](../algorithms/so_sp_magnetic_20261223/REVIEW.md) and [clean two-field replay](../algorithms/so_sp_magnetic_20261223/receipt.txt) are pinned with the [proof](https://github.com/lbotao399-stack/quantum-lifts-results/commit/f8c27d578f0841265dd31bdbeb27b2a7021d5a2b). This closes the quantum fortuity track in the relative theory.
+
+## 2026-12-23 — First and second product divisions, 8/100
+
+[T1](README.md#t1) earns 8 points. The [identity criterion](../algorithms/relative_division_20261223/README.md) takes the incoming saturation before the three coefficient ranks. The [separate proof](../algorithms/relative_division_20261223/REVIEW.md) identifies the exact quotient removed by finite state torsion. [All 750 controls](../algorithms/relative_division_20261223/receipt.txt) agree with direct minors. Omitting the correction changes 403 answers. The [evidence commit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/e1e3dd5fa13b70a6f5f4264f8166bd98aff54608) follows the [prospective test](../algorithms/relative_division_20261223/TEST.md). The gauge-group applications remain separate tests.
+
+## 2026-12-22 — Three research goals, version 2.0
+
+The [same evidence at 2e0ac2c](https://github.com/lbotao399-stack/quantum-lifts-results/tree/2e0ac2cd5651e2ef7a943e1cf2fd8ed85d24c4ce) gives [95/100 under version 1.0](unified/SCORECARD.md) and [0/100 at the start of version 2.0](baseline-2026-12-22.json). The earlier benchmark is frozen at 62 of 67 gates. Its five open decisions remain open. No scientific credit was added or withdrawn.
+
+The [new tests](README.md) concern quantum fortuity at unbounded rank (40), the rank-three multiplication test through level 30 (30) and a positive second differential in a unitary group (30). Each question can progress independently. [Current score](SCORECARD.md) · [Evidence procedure](EVIDENCE.md) · [First calculation](CURRENT_STAGE.md)
+
+## 2026-12-22 — Two different fates of new classical generators
+
+At 147e22b817a0c517807892dce9b6c945e46daf02, the [symplectic calculation](../algorithms/sp3_window_20261221/level30/README.md) through 30 gives a ten-component lowest copy reached by one division. The [four-colour calculation](../algorithms/su4_window_20261221/level31/README.md) through 31 gives a twelve-component lowest copy with no remaining two-loop relation. Both survive the formal state calculation. The full classical denominator through 36 remains open.
+
+## 2026-12-22 — Three complete lower windows
+
+At 93b0c994597d1dfc11e06874e2b8f88c3d0d297c, [triality](../algorithms/so8_window_20261222/README.md) excludes the first proposed $SO(8)$ image at 18, followed by one pair at 24. The [$F_4$ map](../algorithms/f4_window_20261222/README.md) gives 105 pairs through 27. [The two-adjoint recurrence](../algorithms/adjoint_paths_20261222/README.md) supplies their colour matrices. All [$SU(5)$ components](../algorithms/su5_window_20261222/README.md) through 27 have closed protected representatives under the ordered product hypotheses. The level-36 denominators still require the higher rows.
+
+## 2026-12-22 — Two new four-colour generators
+
+At f1726056ff3dcfc3e52530e7c505521689f760e5, the [full signed calculation](../algorithms/su4_window_20261221/level30/README.md) through level 30 gives 51,790,921 formal survivors. The two lowest copies have eleven components. Both proposed second divisions have zero remaining relation rank. The [physical partner test](../algorithms/su4_window_20261221/level30/receipt.txt) uses the current and insertion hypotheses. The eleven-group census through 36 remains open.
+
+## 2026-12-22 — First image at length sixteen
+
+At 8ab26f274dd8da6f89483eb4cfcb5f81c5d935bf, the [source calculation](../algorithms/so9_odd_20261222/length16/RANKS.md) gives one orthogonal pair at length sixteen by polarizing a sextic on the ten-letter pair. The [compact comparison](../algorithms/so9_odd_20261222/length16/README.md) gives 6844 minus four orthogonal multiplicities, and 6838 plus two symplectic marked directions. All 6840 survivors are marked under the stated hypotheses. The level-36 census remains open.
+
+## 2026-12-22 — G₂ through level 31
+
+At `42a320224b2b80ccd4b1792f0b984c5b5100df4d` the [two new first images](../algorithms/g2_window_20261221/level31/README.md) and the higher weights of three earlier images give 720 pairs at level 31. The [replay](../algorithms/g2_window_20261221/level31/receipt.txt) checks 466 diagrams, 8,414 charges and the two complete incident ranks at each length. The eleven-group census remains open.
+
+## 2026-12-22 — Matching compact multiplicities at level 34
+
+The [two orthogonal predictions](../algorithms/so9_odd_20261222/TEST.md) pass in the [compact test](../algorithms/so9_odd_20261222/README.md) at `6e9071d9e951681a8f1203ab26de714001ef7d39`. The odd multiplicities one and two both come from simple product zeros. Nineteen unequal diagram contributions cancel across the physical representations. All ten spins match after 142 pairs, with [2,664 common constant relations](../algorithms/so9_odd_20261222/MARKED.md) and three copies outside every product on each side under the marked assumptions. The remaining representations and the eleven-group census are open.
+
+## 2026-12-22 — Two odd copies at Sp(4) level 34
+
+The [full computation](../algorithms/so9_odd_20261222/symplectic/README.md) at `f8b2e53746d8b25c898ab5092e910b19ac5b79fa` gives 198,308,979 formal survivors through 34. The [registered prediction](../algorithms/so9_odd_20261222/TEST.md) of one copy at `EDBBB` failed. Of two copies, one is independent modulo classical products and translations. [First coefficients](../algorithms/so9_odd_20261222/symplectic/receipt.txt) of rank two put both in the divided product span. The level-34 SO(9) comparison and the eleven-group census remain open.
+
+## 2026-12-22 — First common rank-two divisions
+
+The [two-prime projections](../algorithms/sp2_window_20261221/level32/divisors/receipt.txt) at `c03b32f8fd7c02c8e11490ff76729ba545ba530d` test 69 diagrams including the two translated first-image columns. The [Cartan bound](../algorithms/sp2_window_20261221/level32/divisors/README.md) forces three common multiplicities on `FFD` and `HDD` at length twelve, explaining the failed full-disjointness check. A separate character determinant gives 36 common components. The comparison is restricted to the saturated marked images through 32.
+
+## 2026-12-22 — Restriction to scalar centralizers and a regular ring obstruction
+
+The [filtered map](../algorithms/centralizer_20261222/README.md) and [power argument](../algorithms/centralizer_20261222/POWERS.md) at `82c99925b64412382e4230e34eb0aabfcf005f92` separate regular and Laurent statements at every rank. At a scalar orbit with at most two zero pairs the signed groups have isomorphic completed rings. At the origin from rank three the two regular graded rings differ on the unique gaugino trace line. The orthogonal twelfth power at rank ten has four positive annihilator orders on distinct scalar strata. [Two matrix evaluations](../algorithms/centralizer_20261222/receipt.txt) require a second correction to fluctuation restriction. Physical S-duality and the census prerequisite remain open.
+
+## 2026-12-22 — Rank-four rings and the quadratic restriction
+
+The [signed projection and first-order descent](../algorithms/so9_sp4_marked_20261221/common/README.md) at `8b9acf25e42bdfe19f133b8f50fa9ef8c5057e8d` fix the last relation at `FFCA`. The two leading kernels at `FEE` have dimension 30 and intersect in dimension 29. All 8,497,166 Laurent relations agree through 33. The 986 complementary components have no positive products in this truncation. The marked identification has determinant order 6,685 on the regular lattices. The physical dictionary and the prerequisite census remain open.
+
+## 2026-12-22 — All four-colour charges through 29
+
+The [signed calculation](../algorithms/su4_window_20261221/README.md) at `7e9b7beb10851aa2d6914e0813211c79a4f42b23` adds 5,664 nonempty blocks. All 30,681,131 dimensions survive in the relative theory. The 36 new components outside the marked algebra belong to the same Taylor type as the first six. The [physical tables](../algorithms/su4_window_20261221/data/physical-su4.csv.gz) keep both neighbours and the current hypotheses. The eleven-group census remains open.
+
+## 2026-12-22 — The translated rank-two pair and the Cartan quotient
+
+The [rank-two calculation through 32](../algorithms/sp2_window_20261221/level32/README.md) at `3aadd48a0e1746e20eb5708670136dfa73545d94` gives 25 first pairs and 25,476,343 formal survivors. The [common Laurent kernel](../algorithms/sp2_window_20261221/level32/PRODUCTS.md) has dimension 49,962,625. At [the new bottom](../algorithms/sp2_window_20261221/level32/CARTAN.md) restriction detects all 38 classes, including one outside the 37 proper products. The full eleven-group denominator remains open.
+
+## 2026-12-22 — Rank-two Laurent relations and the ordered second term
+
+The [two lowerings](../algorithms/sp2_window_20261221/boundary/README.md) at `bd7fcb92aad7ec65a9f52a39a4a8ccc839b0ef41` settle the last two rank-two relations through 31. In both harmonic presentations [the divided remainder](../algorithms/sp2_window_20261221/boundary/SECOND.md) is exact. Omitting $Q_2$ destroys closure on the tested cycle. This is a first-image boundary. L-F06 remains partial pending L-D10.
+
+## 2026-12-22 — Rank two through level 31
+
+The [full census](../algorithms/sp2_window_20261221/README.md) at `79e97a553b8c5cb99ca7bdc4286e52767829c4a0` gives 16,103,626 survivors after seven pairs. The [registered singlet](../algorithms/sp2_window_20261221/SINGLET.md) has first rank one. At level 24 a [new class survives on the Cartan](../algorithms/sp2_window_20261221/MIXED.md) outside all marked products. The two [defining-trace lattices](../algorithms/sp2_window_20261221/PRODUCTS.md) differ even though the Laurent kernels through 29 agree. The physical and mixed-product questions are separate. L-B10, L-D10 and L-F06 remain partial.
+
+## 2026-12-21 — SO(7) and Sp(3) product rings through level 29
+
+The [complete pair](../algorithms/so7_sp3_29_20261221/README.md) at `280942e0a9b206f7a4571da5f7a9be5685f0cdcd` gives 12,412,940 survivors at each end. The three [registered translates](../algorithms/so7_sp3_29_20261221/REGISTRATION.md) contribute 69 components, on top of 126 from the original family and 126 from a new common class. The [3,015,888 common relations](../algorithms/so7_sp3_29_20261221/RING.md) give a graded Laurent ring isomorphism in this truncation. The regular images have different elementary divisors. The [physical argument](../algorithms/so7_sp3_29_20261221/PHYSICAL.md) is conditional at weak coupling. L-B10, L-D10 and L-F06 remain partial.
+
+## 2026-12-21 — First differential at level 28 in G₂
+
+The [full calculation through 30](../algorithms/g2_window_20261221/README.md) at `f058554ba163ef193be3810125e4993c2f574c9c` gives 6,487,600 classical classes. The [registered first image](../algorithms/g2_window_20261221/REGISTRATION.md) and both translates pair 450 components and leave 6,486,700. The [second source test](../algorithms/g2_window_20261221/ARROW.md) and [product-rank proof](../algorithms/g2_window_20261221/RANKS.md) agree with the two-field computation. L-B10 and L-D10 require the other groups and higher levels. The score stays 95/100.
+
+## 2026-12-21 — Six pairs outside all products through level 33
+
+The [two divisions](../algorithms/so9_sp4_marked_20261221/REMAINDERS.md) and [quartic current](../algorithms/so9_sp4_marked_20261221/CURRENT.md) at `ace2044a0f6090a23ea9fced054875c9509a3ec6` give [986 components outside products](../algorithms/so9_sp4_marked_20261221/README.md) at both SO(9) and Sp(4). The [no-gain prediction](../algorithms/so9_sp4_33_20261221/REGISTRATION.md) at FEE fails on both sides. Both [later image predictions](../algorithms/so9_sp4_marked_20261221/REGISTRATION.md) hold. The full relation comparison remains open. L-F06 depends on L-D10. The score stays 95/100.
+
+## 2026-12-21 — Rank four through 33 and the first common even exception
+
+The [symplectic transfer](../algorithms/sp4_33_20261221/TRANSFER.md) at `6026aa3` reaches all 21 degree-sixteen directions. The [paired calculation](../algorithms/so9_sp4_33_20261221/README.md) at `71a16369c857d2ee7264b0b660695dc65d5763fa` gives 118,848,816 unsigned survivors on both sides. The [level-32 predictions](../algorithms/so9_sp4_window_20261221/REGISTRATION.md) hold. The extra even copy at GCCAA supplies 315 of the [965 components outside both product spans](../algorithms/so9_sp4_33_20261221/PRODUCTS.md). The [next tests](../algorithms/so9_sp4_33_20261221/REGISTRATION.md) at `0fb67b2` ask if division restores the reversed leading rank. The [physical partner test](../algorithms/so9_sp4_33_20261221/PHYSICAL.md) uses the stated weak-end assumptions. L-B10 and L-D10 remain partial at 95/100.
+
+## 2026-12-21 — The full SO(9) and Sp(4) comparison through level 31
+
+The [registered ranks](../algorithms/so9_sp4_window_20261221/REGISTRATION.md) at `02bc20e` are four and three. The [Sp(4) census](../algorithms/sp4_window_20261221/README.md) at `db1d64d` and the [paired calculation](../algorithms/so9_sp4_window_20261221/README.md) at `337d750db8032615063790646a23ddfa4b41130c` give 42,281,388 survivors on each side. Of 1,435 additional symplectic components, [1,365 enter the product span after division](../algorithms/so9_sp4_window_20261221/SATURATION.md). The [physical test](../algorithms/so9_sp4_window_20261221/PHYSICAL.md) covers both weak ends under its current and spectral hypotheses. The eleven-group denominator remains open. The score is 95/100.
+
+## 2026-12-21 — The full SO(7) and Sp(3) comparison through level 27
+
+[The prior tests](../algorithms/so7_sp3_window_20261221/REGISTRATION.md) at `1159256` fix the seven first ranks and a test of every physical position. The [two endpoint calculations](../algorithms/so7_sp3_window_20261221/README.md) at `cfec56540a43f3bfafe355f76018f82bb9431c41` leave 4,441,142 components per group. The [common product kernel](../algorithms/so7_sp3_window_20261221/SATURATION.md) gives 650 simple zeros on the symplectic side and a quotient of dimension 21 on both sides. The [physical calculation](../algorithms/so7_sp3_window_20261221/PHYSICAL.md) uses the current and separated Ward identities with the stated weak limits. The eleven-group census is incomplete. The score remains 95/100.
+
+## 2026-12-21 — All marked products and the rank-three window
+
+The [complete kernel](../algorithms/so_sp_product_map_20261221/README.md) at `5a5590ba93ab036c37ba1375db5c3fb0c22cf072` identifies every marked product in the level $4r+12$ spin sector for ranks from three. There are 16 independent relations at rank three and 17 thereafter. The [orthogonal table](../algorithms/so7_window_20261221/README.md) gives 4,444,514 classical components through 27. The [next tests](../algorithms/so7_sp3_window_20261221/REGISTRATION.md) concern a length-ten proper product at 26 and the complete paired window. The score remains 95/100.
+
+## 2026-12-21 — Two changes of product membership in three colours
+
+The [formal quantum product calculation](../algorithms/su_quantum_20261221/README.md) at `f6ce53a26304519fd8a98924865b6ea1d76a46b6` gives 13,739 independent classes modulo protected products at $SU(3)$ through 36 and six at $SU(4)$ through 28. At level 36 the negative first differential removes one stable class. At positive sign the [marked product](../algorithms/su_quantum_20261221/singlet/README.md) acquires one primitive after a single division. The [relation bound](../algorithms/su_quantum_20261221/RELATIONS.md) rules out further gains. The formal protected inputs are specified separately from the physical ring. The score remains 95/100.
+
+## 2026-12-21 — One matched sector at every rank from four
+
+The [SO(9) table](../algorithms/so9_window_20261221/README.md) at `a2da66e70bdb78bb5e2d1f4c5cebf35a0d8280ed` includes all levels through 33 and all Taylor degrees through 16 up to level 36. The first odd class is at level 34. The [rank-four product](../algorithms/sp4_product_20261221/README.md) at `6de9253d2b1799545410ed94220ee1e4e88abb5f` has coefficient $-960$ after one division at $Sp(4)$. At level 28 both groups give 11,046 surviving components in this block. The [rank derivative with both contact terms](../algorithms/sp_product_family_20261221/CONTACTS.md) at `c5689efe9db39214757590cbef330f363c481699` gives an [all-rank comparison](../algorithms/sp_product_family_20261221/README.md). The formal product quotients at the weak ends differ. The [physical result](../algorithms/sp_product_family_20261221/PHYSICAL.md) is conditional near those ends. L-B10, L-D10 and L-F06 remain partial.
+
+## 2026-12-21 — Two and three Cartan directions
+
+The [two-axis integral](../algorithms/so_sp_cartan_20261221/TWO.md) at `5885236ea0be59ab5a2ae7c3fc76c3437258eaee` gives an all-degree agreement of specified mixed moments at ranks three and higher. The [three-direction test](../algorithms/so_sp_cartan_20261221/THREE.md) finds the first moment difference at degree six. The [trace projection](../algorithms/so_sp_cartan_20261221/RADIAL.md) reproduces the normalised squared norm independently for the orthogonal, symplectic and special unitary families. The two weak limits require [coupling dependence if S-duality holds](../algorithms/so_sp_cartan_20261221/PHYSICAL.md). The scalar class survives in both groups. L-F06 still awaits L-D10. No further points.
+
+## 2026-12-21 — SU(3) through 36
+
+The [full calculation](../algorithms/su3_window_20261221/level36/README.md) at `62bf2599d2e5fdc4bf231d17162fe56d4ee17127` adds 89,635,544 classical dimensions, with 6,549 outside the stable image. The only pair lifts at first order. The sixteen nonempty second-order targets give zero. The [two-prime checks](../algorithms/su3_window_20261221/level36/receipt.txt) include every sign at all 118 new diagrams.
+
+The [physical transfer](../algorithms/su3_window_20261221/level36/PARTNERS.md) removes that pair before testing all 52,141 adjacent magnetic rectangles. Together with the earlier SU(4) and exceptional results this covers the charge-one window under the stated hypotheses. L-D10 still requires the full perturbative census, so L-E07 and L-E08 remain unscored. The unified score stays **95/100**.
+
+## 2026-12-21 — The free radial G2 singlet
+
+The [free Wick projection](../algorithms/g2_harmonic_20261221/README.md) at `6701ee2d6b108467ce3ea84225e259f007e8cb3b` gives a nonzero classical differential on the direct second-order term. A four-row colour determinant has residue 87 modulo 251. Every first correction supplies the opposite differential. This strengthens the existing level-36 result and leaves L-D10 partial at **95/100**.
+
+## 2026-12-21 — Full SU(3) through 35 and a singlet pair at 36
+
+The [level-34 calculation](../algorithms/su3_window_20261221/level34/README.md) at `7a6788b41d1734d657d490c93f2292479d707ebd` and [level-35 calculation](../algorithms/su3_window_20261221/level35/README.md) at `5af6e810a5307cd27557b1eaadcca23ad252d288` add 36,945,498 and 57,646,806 classical dimensions. All fifteen new second-order destinations are nonempty. Every corrected class vanishes in these channels. The [physical calculation](../algorithms/su3_window_20261221/level35/PARTNERS.md) extends the charge-one matrices under the stated assumptions.
+
+The [arbitrary-jet current](../algorithms/n4_current_20261221/README.md) at `78f805f18772b1c8a3ec3d541501a376563c9fd3` fixes the maximal shifts through the second kernel. At `2b75da8e06a9f49ef6d42756e2bed1a068eca748` the [level-36 singlet calculation](../algorithms/su3_d1_20261221/README.md) gives a rank-one first differential with source and target multiplicities two and eleven. The complete level-36 quotient and the rest of the census remain open. The score stays **95/100**.
+
+## 2026-12-21 — SU(3) level 33 and the physical SU(4) window
+
+At `0003c38b2b5690e5c77e47a6b19937b3166e0f15` the [signed rank proof](../algorithms/su3_window_20261221/RANKS.md) gives 23,589,724 additional classical dimensions and 886 outside the stable image. All 1,838 signed ranks at new diagrams agree at [two primes](../algorithms/su3_window_20261221/receipt.txt). The [physical partner calculation](../algorithms/su3_window_20261221/PHYSICAL.md) includes all 33,231 and 14,645 adjacent magnetic rectangles for SU(3) through 33 and SU(4) through 28 respectively. The charge-one maps vanish under the physical assumptions. L-B10, L-D10 and L-E07 remain partial. The unchanged score is 95/100.
+
+## 2026-12-20 — Exceptional physical partners and mixed orthogonal third maps
+
+At `90dc97c1f4d63accf2ed7c5eaaeb21025766453f` the [physical symmetry and finite ranks](../algorithms/exceptional_partners_20261220/README.md) give zero incoming and outgoing maps for the first Cartan-invisible powers $S^3$ of $G_2$ and $S^5$ of $F_4$ under the stated assumptions. The [radial projections](../algorithms/exceptional_partners_20261220/RADIAL.md) give $6552$ and $84736491840000/3719$ in the respective metrics. The [two colour calculations](../algorithms/exceptional_partners_20261220/receipt.txt) agree on all 534 tested length rows.
+
+At `77a5a0a6845f8c28a09c30bbb28af76a847f356d` the [third differential](../algorithms/orthogonal_mixed_20261220/README.md) hits the $SO(11)$ and $SO(13)$ one-scalar targets and has rank two on the $SO(13)$ quadratic classes. The [replay](../algorithms/orthogonal_mixed_20261220/receipt.txt) includes the $SO(14)$ power-eight coefficient $25920$. L-B10, L-D10 and L-E07 still require their full windows. No new gate is counted.
+
+## 2026-12-20 — Physical current on the second differential
+
+At `c8bcba04599833d7ef4f746b33a6806305764e6d` the [current calculation](../algorithms/g2_current_20261220/CURRENT.md) and [two jet tests](../algorithms/g2_current_20261220/JETS.md) fix the second obstruction on the $G_2$ singlet under the stated physical hypotheses. The [separation argument](../algorithms/g2_current_20261220/README.md#excluding-a-second-incoming-column) gives the first positive radial coefficient as an exact ratio of four free Gram determinants. The [receipt](../algorithms/g2_current_20261220/receipt.txt) includes the four duals, all ordered jet checks and the independent colour tests. The determinants remain unevaluated. F-E05 already counts the formal result. The score stays at **95/100**.
+
+## 2026-12-20 — Eigenvector statistics across six ranks give 95
+
+The [rank comparison](../algorithms/orthogonal_probes_20261220/REGISTRATION.md) at `48cd4227fa5e1bfe0801a149c23f67fd74ed86c9` and [corrected ordered bands](../algorithms/orthogonal_probes_20261220/CONTROL.md) at `2977a7b83775c1b9dc80616c1302c0872d793479` precede the full measurement in `e69be3b7c0aa80102d62757fdb8cd44116093296`. The [physical states](../algorithms/orthogonal_probes_20261220/BLOCKS.md), [marked correlators](../algorithms/orthogonal_probes_20261220/RESPONSE.md) and [matched inference](../algorithms/orthogonal_probes_20261220/TEST.md) resolve three charges at each of six ranks. The [independent checks](../algorithms/orthogonal_probes_20261220/receipt.txt) bound the family false-positive probability below one in ten million. The ordered reference has power one.
+
+[L-G05](unified/MILESTONES.md#l-g05) and [L-G06](unified/MILESTONES.md#l-g06) raise the unchanged score to **95/100**, with **62/67 gates met**. The orientation and population results concern the stated fixed-rank weak limits. The mixed spacing result at three colours remains unchanged.
+
+## 2026-12-20 — Three new physical rank transitions give 93
+
+The [registration](../algorithms/orthogonal_current_20261220/REGISTRATION.md) at `803a12603165b628020a1a043bce4daa2c99f1bf` preceded the held-out tests. Commit `c661932e26f2910288a0431e8b03c62ebe6cf4c7` derives the [finite identity quotient](../algorithms/orthogonal_current_20261220/IDENTITIES.md), [ordered contact](../algorithms/orthogonal_current_20261220/PAIR.md) and [physical and instanton decisions](../algorithms/orthogonal_current_20261220/PHYSICAL.md). The native coefficients at levels 86, 90 and 94 are -840, -1650 and -2604 in the first colours. Each vanishes one colour later, with a separate physical survival proof. The class is absent at one further colour. [Both computations](../algorithms/orthogonal_current_20261220/receipt.txt) give the registered results.
+
+[L-F08](unified/MILESTONES.md#l-f08) raises the unchanged score to **93/100**, with **60/67 gates met**. This result is confined to the stated domain with the fixed-rank weak-coupling limit taken first.
+
+## 2026-12-20 — Two physical calculations of the charge-one R-007 matrix raise the score to 92
+
+Commit `6b677a09c929df66d1c13eec0e5a7ea301d7c888` completes [L-E04](unified/MILESTONES.md#l-e04), [L-E05](unified/MILESTONES.md#l-e05) and [L-E06](unified/MILESTONES.md#l-e06). The [chiral mark on the microscopic current](../algorithms/instanton_current_20261220/INSERTION.md) treats the action, measure, size faces, current contacts and full endpoint mixing together under the stated physical assumptions. Both [matrices on perturbative cohomology](../algorithms/instanton_current_20261220/README.md) are zero. The [separate scalar calculation](../algorithms/instanton_current_20261220/DRESSINGS.md) uses a rank bound of 563410040. The [checks](../algorithms/instanton_current_20261220/receipt.txt) include the corrected exterior count, both weight computations and the radial and Cartan tests.
+
+The unchanged rubric gives **92/100**, with **59/67 gates met**. The all-order result on this channel carries no credit under L-E08 while L-E07 is open. No nonzero physical instanton lift is asserted.
+
+## 2026-12-20 — Two complete physical correlators and their matched 143-level test raise the score to 89
+
+Commit `6ce8f097b2b0c67a6551cd54dd6cdc9a27e5a533` completes [L-G03](unified/MILESTONES.md#l-g03) and [L-G04](unified/MILESTONES.md#l-g04) under the [prospective registration](../algorithms/physical_probes_20261220/REGISTRATION.md). The [physical block](../algorithms/physical_probes_20261220/PHYSICAL.md) has 145 multiplicities at SU(3) level 26, each with a flavour triplet. The [direct correlators](../algorithms/physical_probes_20261220/MARKS.md) retain the 142 stable and one additional direction together, with two separate singletons. The [eight comparisons](../algorithms/physical_probes_20261220/STATISTICS.md) give a mixed or inconclusive result in the weak limit. The local and long-range statistics reject different reference models. The [replay](../algorithms/physical_probes_20261220/receipt.txt) includes all published spectra and all 4096 control trials.
+
+The unchanged rubric gives **89/100**, with **56/67 gates met**. No scaling or strong-chaos conclusion is inferred.
+
+## 2026-12-20 — The complete physical R-007 channel raises the score to 87
+
+Scientific commit `299e58073a5ee74a4fb1752e7997328d4b61acf3` meets [L-E03](unified/MILESTONES.md#l-e03) on the [registered SU(3) channel](../algorithms/su3_primary_20261220/REGISTRATION.md). The [physical census](../algorithms/su3_primary_20261220/CHANNEL.md) gives survivor multiplicities 268, 560 and 644. The lowest multiplicities 1, 14 and 8 include all possible partners. The [five rational systems](../algorithms/su3_primary_20261220/RADIAL.md) give the complete forms and the length-seven descent from level 24. The [separated Ward identity](../algorithms/su3_primary_20261220/WARD.md) proves physical perturbative survival through 30 and fixes the renormalized continuation in the given metric frame. The [independent review](../algorithms/su3_primary_20261220/receipt.txt) confirms all 72584 orthogonality equations and 236 form entries.
+
+The unchanged rubric gives **87/100**, with **54/67 gates met**. The microscopic instanton calculation has separate requirements in L-E04 through L-E06.
+
+## 2026-12-20 — The complete SO(11) jet window reaches level 36 and raises the score to 86
+
+Scientific commit `b05127c29e966cec72d4ce2ed7450e73eef19850` meets [F-C05](unified/MILESTONES.md#f-c05) on the [registered SO(11) track](../algorithms/so11_window_20261220/REGISTRATION.md). The fixed level ratio is 36/24. The [resolution](../algorithms/so11_window_20261220/RESOLUTION.md) and [rational calculation](../algorithms/so11_window_20261220/RANKS.md) leave 9901 copies in the ideal of finite relations. The [native counts](../algorithms/so11_window_20261220/README.md) cover 15834 charges and 219464 blocks. Of the 593499017 classical dimensions, 53400 survive modulo stable classes and proper products. Removing the known families leaves 28004, or 12242 if their inferred factors are also counted. See the [cold run and independent checks](../algorithms/so11_window_20261220/receipt.txt).
+
+The unchanged rubric gives **86/100**, with **53/67 gates met**. This classical track lies outside the eleven groups of L-B10.
+
+## 2026-12-20 — Two complete levels in each of two groups raise the score to 85
+
+Scientific commit `ad9e2238152d6a9d0782c2e9962403b3685d42ee` completes [L-C10](unified/MILESTONES.md#l-c10) at the [registered levels](../algorithms/frontier_20261220/REGISTRATION.md). [SU(3)](../algorithms/frontier_20261220/SU3.md) reaches 32 in 2549.18 CPU seconds and 3839492096 peak resident bytes. [G₂](../algorithms/frontier_20261220/G2.md) reaches 25 in 39.27 seconds and 189972480 bytes. Each total includes the lower levels, compilation, proofs by exact bounds, independent ranks and native checks. See the [controls](../algorithms/frontier_20261220/BASELINE.md) and [replays](../algorithms/frontier_20261220/replay.txt).
+
+At three colours the 50th negative length-nine class on (4,3,3,2,2) is the product of the length-seven complement with the quadratic. The 143 stable parent operations have 94 independent relations. The G₂ excess at length nine contributes 18 and 108 native dimensions on the two new levels. The [SO(11) full-jet trial](../algorithms/so11_window_20261220/REGISTRATION.md) remains separate. The unchanged rubric gives **85/100**, with **52/67 gates met**.
+
+## 2026-12-20 — The orthogonal first-order rule raises the score to 84
+
+Scientific commit `6f30947896b998c2203d1250a064f833d1790062` proves [L-D09](unified/MILESTONES.md#l-d09). The [fixed-deficit theorem](../algorithms/power_rule_20261220/RULE.md) gives an exact univariate test for each order and a finite rule for the exceptional set at every deficit. The [marked determinant](../algorithms/power_rule_20261220/MARKED.md) and [independent replay](../algorithms/power_rule_20261220/receipt.txt) establish all three orders predicted in `c88b631de52dccebb61c0721303876af8136483a`. They also give closed first orders on three infinite ranges.
+
+The earlier odd-only proposal failed and its three upper bounds are excluded from credit. The unchanged rubric gives **84/100**, with **51/67 gates met**.
+
+## 2026-12-20 — The complete three- and four-colour census raises the score to 83
+
+Scientific commit `9c758df6a3c6fa7387c848e04d3b55734cdb25fe` completes [L-B06](unified/MILESTONES.md#l-b06). The [native census](../algorithms/su_windows_20261220/README.md) resolves all 172,270 three-colour blocks through level 30 and 121,682 four-colour blocks through 28. The [four-colour calculation](../algorithms/su_windows_20261220/FOUR.md) proves rank eight of the stable products in a nine-dimensional multiplicity space. Its six weights constitute one previously reported multiplet.
+
+The [replays](../algorithms/su_windows_20261220/receipt.txt) include the initial failures, all frozen charges and a second-prime calculation at the decisive diagrams. L-B10 and L-D10 still need their larger domains. The unchanged rubric gives **83/100**, with **50/67 gates met**.
+
+## 2026-12-20 — First incoming fourth differential raises the score to 82
+
+Scientific commit `4362451ed8f5f533d163c9520a8f08e6c1d16a35` completes [F-E06](unified/MILESTONES.md#f-e06). At SO(17) the [level-60 chain](../algorithms/so_d4_20261220/README.md) gives `-14400` times the tenth pure power. The [proof](../algorithms/so_d4_20261220/PROOF.md) keeps both independent earlier directions and every homogeneous correction. The [native and shear replays](../algorithms/so_d4_20261220/receipt.txt) agree on all fifteen rational entries. The result concerns the relative supercharge differential in undeformed N=4 SYM.
+
+The first order four holds for all defining dimensions at least 17 and powers seven below that dimension. The [prospective odd-only rule](../algorithms/orthogonal_descent_20261219/PREDICTIONS.md) is false. Commit `aa1ec69865f6b67c7f9da526424d70ea29109df4` proves a [uniform upper bound](../algorithms/orthogonal_descent_20261219/ALL_POWERS.md) with no first-hit credit for L-D09. The unchanged rubric gives **82/100**, with **49/67 gates met**. The old synthetic missing-receipt check only set this gate to met, which now does nothing. It now empties the receipt list on the damaged test copy. The old and new calculators give byte-identical ordinary output for this ledger. No validation rule, source test, threshold or score function changed.
+
+## 2026-12-20 — A positive second differential at G2 raises the score to 79
+
+Scientific commit `d46d3cafc1c8f05e549ddc0cae39520ad2a4c3f2` completes [F-E05](unified/MILESTONES.md#f-e05). At level 36 the [length-thirteen singlet](../algorithms/g2_d2_20261219/README.md) is nonzero on the second page and has nonzero second differential. The [kernel calculation](../algorithms/g2_d2_20261219/KERNEL.md) derives the relative coefficient `-672/5`. The [characteristic-zero proof](../algorithms/g2_d2_20261219/RANKS.md) eliminates all homogeneous choices and proves saturation of the classical target image. The weighted direct and iterated terms give `18 + 130 = 148` modulo 251 on the first rational dual. Both terms are essential. The separate length-eleven classical multiplicity is zero.
+
+Both [cold replays](../algorithms/g2_d2_20261219/receipt.txt) passed, including independent adjoint and tableau calculations and the transpose test of four duals on every correction column. The 64 components belong to one Taylor multiplet. No new energy, instanton or chaos claim is made. The unchanged rubric gives **79/100**, with **48/67 gates met**. The fourth-page and full-frontier requirements remain open.
+
+## 2026-12-20 — Three first incoming orders raise the unified score to 77
+
+Scientific commit `b3dac5fcf9642e7f2f3cc15493bd3e0b7223b106` completes [L-D05](unified/MILESTONES.md#l-d05). The [SO(19) calculation](../algorithms/orthogonal_descent_20261219/LOWER.md) gives order seven with coefficient `73741860864000/17`. The [SO(25) and SO(26) calculations](../algorithms/orthogonal_descent_20261219/NINTH.md) give order nine with coefficients `-2628159921192960000/31` and `-15768959527157760000`. The Taylor cutoffs are 7, 10 and 11. The [independent matrix review](../algorithms/orthogonal_descent_20261219/review_hits.py) reconstructed all three duals and rejected four altered copies. All six documented commands exited successfully. The [uniform existence proof](../algorithms/orthogonal_descent_20261219/FIRST_INVISIBLE.md) and [held-out registration](../algorithms/orthogonal_descent_20261219/PREDICTIONS.md) leave L-D09 partial.
+
+The [SU(N) control](../algorithms/n4_d2_20261219/README.md) demonstrates a necessary native three-input contribution. The corrected second differential vanishes. No positive second- or fourth-order certificate is inferred. The benchmark and score weights are unchanged. The new score is **77/100**, with **47/67 gates met**.
+
 ## 2026-12-13 — Explicit complete SU3 bases and native F4 marked factors; score 76 unchanged
 
 Scientific commit `910c2455d41af904f44f0ccdf0b2f8bbce7b78ac` publishes the complete two- and nineteen-dimensional SU3 target bases. Their integer Cartan minors have determinants `-663552` and `-84495767949234467194240606666752`. Both primes reproduce the complete native bounds. The old registered level-29 chain is fully zero; the twelve-slot native second Ward identity leaves five source orbits, with target lengths seven through ten still unresolved in this pinned packet. Failed and cancelled native attempts are retained.
@@ -28,19 +298,19 @@ The [SU3 routing calculation](../algorithms/performance_completion_20261212/SECO
 
 ## 2026-12-12 — Three new primitive discoveries under one frozen solver, 76/100
 
-The [three prospective discovery trials](algorithms/transfer_20261212/README.md) earn F-B07 (+1). A single frozen solver and three unseen tasks gave two inequivalent orthogonal channels at SO(50) and SO(82) with joint determinant $-1/28$, and one Sp(5) parent at $j=32$ with pairing $-792$. The Sp(5) highest multiplicity is exactly $69-19-49=1$. All three survive the complete formal perturbative order tests under the stated page hypotheses. The overall elapsed time was 79888582649 ns. This completes the five-point advance from 71 with unchanged tests and weights.
+The [three prospective discovery trials](../algorithms/transfer_20261212/README.md) earn F-B07 (+1). A single frozen solver and three unseen tasks gave two inequivalent orthogonal channels at SO(50) and SO(82) with joint determinant $-1/28$, and one Sp(5) parent at $j=32$ with pairing $-792$. The Sp(5) highest multiplicity is exactly $69-19-49=1$. All three survive the complete formal perturbative order tests under the stated page hypotheses. The overall elapsed time was 79888582649 ns. This completes the five-point advance from 71 with unchanged tests and weights.
 
 46/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
 
 ## 2026-12-12 — Measured three-task CPU and memory reductions, 75/100
 
-The [complete performance panel](algorithms/full_panel_evidence_20261212/README.md) earns F-B04 and F-B05 (+2). The fastest reference median CPU times in nanoseconds for Sp(3), SU(3) and SO(11) are 409140316000, 230469109000 and 901701123000. The improved medians are 720403000, 2088758000 and 3659752000. The corresponding ratios are at least 567, 110 and 246. The conservative peak memory ratios are at least 73, 44 and 11. The SO(11) source calculation still gives $-17280+25920=8640$. The proof file omission and the earlier candidate that missed the stricter memory test are both recorded.
+The [complete performance panel](../algorithms/full_panel_evidence_20261212/README.md) earns F-B04 and F-B05 (+2). The fastest reference median CPU times in nanoseconds for Sp(3), SU(3) and SO(11) are 409140316000, 230469109000 and 901701123000. The improved medians are 720403000, 2088758000 and 3659752000. The corresponding ratios are at least 567, 110 and 246. The conservative peak memory ratios are at least 73, 44 and 11. The SO(11) source calculation still gives $-17280+25920=8640$. The proof file omission and the earlier candidate that missed the stricter memory test are both recorded.
 
 45/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
 
 ## 2026-12-12 — F₄ seventh power survives the second differential, 73/100
 
-The [complete F₄ Ward extension](algorithms/f4_seventh_extension_20261212/README.md) proves that the incoming $d_2$ on $S^7$ at $j=42$ is zero. The full and restricted differentiated-scalar kernels have the same three-dimensional image on scalar brackets. The proof covers all 584301 singlet cycles before quotient and every one of the 20936 homogeneous correction directions. Orders three and four remain open. This earns L-D04 (+1). The [additional SU(3) audit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/334ec40ba806b9240245a2ce33330d4a8d799d0d) also verified all 300921 affine residuals, with no extra points.
+The [complete F₄ Ward extension](../algorithms/f4_seventh_extension_20261212/README.md) proves that the incoming $d_2$ on $S^7$ at $j=42$ is zero. The full and restricted differentiated-scalar kernels have the same three-dimensional image on scalar brackets. The proof covers all 584301 singlet cycles before quotient and every one of the 20936 homogeneous correction directions. Orders three and four remain open. This earns L-D04 (+1). The [additional SU(3) audit](https://github.com/lbotao399-stack/quantum-lifts-results/commit/334ec40ba806b9240245a2ce33330d4a8d799d0d) also verified all 300921 affine residuals, with no extra points.
 
 43/67 gates met. All original tests, prerequisites, weights and ceilings remain unchanged.
 

@@ -1,0 +1,88 @@
+--- bounds.cpp
++++ bounds.cpp
+@@ -1 +1,2 @@
++#include "solve.cpp"
+ #include "split.cpp"
+@@ -121,2 +122,3 @@
+ };
++#include "spill.inc"
+ struct Cut {
+@@ -200,3 +202,4 @@
+       int h = g.rows.size(), k = g.cols.size();
+-      if (k >= 256)
++      bool use=!need && k >= (getenv("STREAM")?atoi(getenv("STREAM")):24000);
++      if (!use && k >= 256)
+         shuffle(g.cols.begin(), g.cols.end(), rng);
+@@ -205,3 +208,3 @@
+           k + prior > 2000) {
+-        int t = min(h, k + 160 + k / 10 + prior);
++        int t = min(h, k + 160 + k / (use?25:10) + prior);
+         if (t < h) {
+@@ -218,2 +221,8 @@
+         ic[g.cols[j]] = j;
++      if(use){
++         int panel=getenv("CHUNK")?atoi(getenv("CHUNK")):1536;
++         int r=streamed(g,take,where,ir,ic,B,piv,loose,panel);
++         width+=k-r;
++         continue;
++      }
+       Mat M(h, k);
+@@ -418,2 +427,3 @@
+     for (int b = start; b <= fold; b++) {
++      if (getenv("SIGN_ONLY") && b != atoi(getenv("SIGN_ONLY"))) continue;
+       Shape t = argv[i];
+@@ -430,2 +440,3 @@
+         for (int y = 0; y <= degree(t); y++) {
++          if (getenv("LAST_Y") && y > atoi(getenv("LAST_Y"))) break;
+           if (fold && y == degree(t) - 1 && info.at(t).terminal == 0) {
+--- endpoints.cpp
++++ endpoints.cpp
+@@ -414,3 +414,5 @@
+ }
+-
++
++static int threshold=getenv("THRESH") ? atoi(getenv("THRESH")) : 850;
++
+ Panel expand_edge(Paths &p, const Shape &s, int a, const Shape &w, int j,
+@@ -421,2 +423,9 @@
+   int i = w.front();
++  if(i!=j && m.n<=threshold){
++     const auto &edges = p.edge(s,a,w,j,false);
++     for(auto &[key,z]:edges){
++        if(z.E.any())output[key]=mm(z.E,X);
++     }
++     return output;
++  }
+   Mat A = embed(m, X);
+@@ -478,2 +487,12 @@
+   int i = w.front();
++  if(i!=j && m.n<=threshold){
++     const auto &edges = p.edge(s,a,w,j,true);
++     Mat T(m.n,cols);
++     for(auto &[key,B]:input){
++        auto it=edges.find(key);
++        if(it!=edges.end()&&it->second.D.any())
++           addmul(T,it->second.D,B);
++     }
++     return T;
++  }
+   Mat A(rows(m), cols);
+--- field.cpp
++++ field.cpp
+@@ -34,9 +34,3 @@
+ }
+-void View::plus(View b, int q) const {
+-  assert(m == b.m && n == b.n);
+-  q = mod(q);
+-  for (int i = 0; i < m; i++)
+-    for (int j = 0; j < n; j++)
+-      (*this)[i][j] = centre((*this)[i][j] + q * b[i][j]);
+-}
++#include "arm.inc"
+ Mat tr(View a) {
+--- solve.cpp
++++ solve.cpp
+@@ -1,2 +1,2 @@
+-#include "../frontier_20261220/field.cpp"
++#include "signed.cpp"
+ // Column coordinates of the projection on the pivot columns, with the

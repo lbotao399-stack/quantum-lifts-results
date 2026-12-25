@@ -1,0 +1,215 @@
+--- audit.py
++++ audit.py
+@@ -7,0 +8 @@
++
+@@ -46 +47 @@
+-        assert t not in seen and 2 * d + sum(t[3:]) <= 31 and max(t[3:] or (0,)) <= 2
++        assert t not in seen and 2 * d + sum(t[3:]) <= 33 and max(t[3:] or (0,)) <= 2
+@@ -61,11 +62,14 @@
+-            odd_type = t in {
+-                (7, 2, 2, 2),
+-                (5, 2, 2, 2, 2),
+-                (8, 2, 2, 2),
+-                (7, 3, 2, 2),
+-                (7, 2, 2, 2, 1),
+-            }
+-            assert not (y % 2 and row["ideal_H"][y])
+-            assert a == row["stable"][y] - row["ideal_H"][y] + int(y == 12 and odd_type)
+-            outside = int(y == 11 and odd_type)
+-            assert row["H"][y] == a + outside
++            s = "".join(chr(i + 64) for i in t)
++            new = int(
++                (
++                    s
++                    in "GBBB EBBBB CBBBBB HBBB GCBB GBBBA FBBBB ECBBB EBBBBA HCBB GCCB HBBBA GCBBA".split()
++                    and y == 11
++                )
++                or (s == "GCCAA" and y == 12)
++                or (
++                    s in "IBBB HCBB HBBBA GCBBA GDBB FEBB FDBBA EEBBA EDDB".split()
++                    and y == 13
++                )
++            )
++            assert row["H"][y] == a + new
+@@ -73,3 +77,5 @@
+-                row["products"][y]
+-                == row["stable_products"][y]
+-                == a - int(not t or (y in (2, 4, 6, 8) and t == (y,) + (1,) * (d - y)))
++                a
++                == row["stable"][y]
++                - row["ideal_H"][y]
++                + row["H"][y - 1]
++                - row["stable_image"][y - 1]
+@@ -77 +83,7 @@
+-            assert row["seeds"][y] == int(bool(outside) and d == 13)
++            outside = new
++            prod = int(new and y == 13 and len(t) >= 4 and t[0] >= 7)
++            assert row["products"][y] == row["stable_products"][y] + prod
++            assert row["stable_products"][y] == a - int(
++                not t or (y in (2, 4, 6, 8) and t == (y,) + (1,) * (d - y))
++            )
++            assert row["seeds"][y] == int(new and not prod and (y != 11 or d == 13))
+@@ -83 +95 @@
+-                if 2 * d + sum(q[:2]) > 31:
++                if 2 * d + sum(q[:2]) > 33:
+@@ -88 +100,5 @@
+-    assert len(seen) == 466 and +components == {11: totals["odd_length"]}
++    assert (
++        len(seen) == 600
++        and components[11] + components[13] == totals["odd_length"]
++        and sum(components.values()) == 7717
++    )
+@@ -92,6 +108,6 @@
+-        for a in range(11)
+-        for b in range(11 - a)
+-        for x in range(16)
+-        for y in range(16 - x)
+-        for z in range(16 - x - y)
+-        if 3 * (a + b) + 2 * (x + y + z) <= 31
++        for a in range(12)
++        for b in range(12 - a)
++        for x in range(17)
++        for y in range(17 - x)
++        for z in range(17 - x - y)
++        if 3 * (a + b) + 2 * (x + y + z) <= 33
+--- crossproof.py
++++ crossproof.py
+@@ -1 +1 @@
+-"""Check the connecting morphism on every endpoint representation up to 30 indices."""
++"""Check the connecting morphism on every endpoint representation up to 32 indices."""
+@@ -206 +206,2 @@
+-        assert not mult(t, 2 * n + 3, 3)
++        need -= mult(t, 2 * n + 3, 3)
++        assert not mult(t, 2 * n + 4, 4)
+@@ -234 +235 @@
+-        verify(5, 15, p)
++        verify(5, 16, p)
+--- dimensions.py
++++ dimensions.py
+@@ -16 +16 @@
+-LEVEL = 31
++LEVEL = 33
+@@ -70 +70 @@
+-    for d in range(16):
++    for d in range(17):
+@@ -183 +183 @@
+-    for d in range(10, 16):
++    for d in range(10, 17):
+@@ -237 +237 @@
+-        for total in range(16 - sum(t)):
++        for total in range(17 - sum(t)):
+--- inter.cpp
++++ inter.cpp
+@@ -274,0 +275 @@
++  File("cross" + serial(t) + "-" + to_string(p), true).write(M);
+--- ledger.py
++++ ledger.py
+@@ -11 +11 @@
+-EXCEPTIONS = {"GBBB", "EBBBB", "HBBB", "GCBB", "GBBBA"}
++from verify_extra import kernel, seed, MULTIPLES
+@@ -29 +29 @@
+-        x = code(t) in EXCEPTIONS
++        x = code(t)
+@@ -33 +33 @@
+-            seeds=[int(y == 11 and code(t) in {"GBBB", "EBBBB"}) for y in range(n)],
++            seeds=[seed(x, y) for y in range(n)],
+@@ -37 +37 @@
+-        s = [v - ideal[t, y] + int(y == 12 and x) for y, v in enumerate(row["stable"])]
++        s = [v - ideal[t, y] + kernel(x, y) for y, v in enumerate(row["stable"])]
+@@ -43 +43 @@
+-        h = [v + int(y == 11 and x) for y, v in enumerate(s)]
++        h = [v + kernel(x, y + 1) for y, v in enumerate(s)]
+@@ -47 +47 @@
+-            products=m,
++            products=[v + int(y == 13 and x in MULTIPLES) for y, v in enumerate(m)],
+@@ -60 +60 @@
+-            if j(q) > 31:
++            if j(q) > 33:
+@@ -77 +77 @@
+-            if lvl > 31:
++            if lvl > 33:
+@@ -95,3 +95,5 @@
+-                0 <= b == v <= u <= r <= h
+-                and b <= m == c <= s <= h
+-                and u <= s
++                0 <= b <= v <= r <= h
++                and b <= c <= s <= h
++                and c <= m <= h
++                and b <= u <= s
++                and v <= m
+@@ -114,2 +116,2 @@
+-                h - s,
+-                h - s - r + u,
++                h - s - m + c,
++                h - s - m + c - r + u + v - b,
+@@ -152 +154 @@
+-    description = {"level": 31, "complete": total}
++    description = {"level": 33, "complete": total}
+--- project.cpp
++++ project.cpp
+@@ -103,2 +103,2 @@
+-        // The only nonterminal correction has connected length two.
+-        assert(p == 1 || d - degree(r) == 3);
++        // A nonterminal correction can now have length two or four.
++        assert(!Z.any() || d - degree(r) == 3 || d - degree(r) == 5);
+--- run.py
++++ run.py
+@@ -41,0 +42,11 @@
++    for name, stem in (("project", "ordinary"), ("inter", "cross")):
++        z = Path(name + ".cpp").read_text()
++        assert z.count("int main(") == 1
++        Path(stem + ".hpp").write_text(z.split("int main(")[0])
++    z = (OLD / "delete.hpp").read_text()
++    Path("differentiate.hpp").write_text(
++        z[z.index("map<Part, Poly> differentiate") : z.index("Mat rowstack")]
++    )
++    for name in ["select", "transfer", "quadratic"]:
++        shutil.copyfile(ROOT / (name + ".cpp"), name + ".cpp")
++        sources.append(name)
+@@ -156 +167 @@
+-        assert a[t, i + 1] == u and b[t, i] == w == r
++        assert a[t, i + 1] == u and b[t, i] == w >= r
+@@ -161 +172 @@
+-    assert all((sum(t) - i) % 2 == 0 for (t, i), n in b.items() if n)
++    assert (sum(a.values()), sum(b.values())) == (4036, 38)
+@@ -163 +174 @@
+-    assert +b == Counter(
++    predicted = Counter(
+@@ -166 +177,6 @@
+-    assert sum(b.values()) == 8
++    predicted[read("GCCAA"), 0] = 1
++    assert checks[read("GCCAA")]["cross"][0] == 0
++    assert (
++        Counter({k: n for k, n in b.items() if not (sum(k[0]) == 16 and k[1] == 0)})
++        == +predicted
++    )
+@@ -173 +189,3 @@
+-        assert length in (10, 12, 14)
++        assert length in (10, 12, 14, 16) or (
++            length == 13 and code(t) == "GCCAA" and not q and n == 1
++        )
+@@ -199,0 +218,2 @@
++    from verify_extra import KERNEL12, KERNEL14, bound, transfer
++
+@@ -202,2 +222,3 @@
+-            (t, sum(t) - 12): sum(vertical(s, t) for s in (read("GBBB"), read("EBBBB")))
+-            for t in REGION
++            (read(w), sum(read(w)) - y): 1
++            for y, group in [(12, KERNEL12), (14, KERNEL14)]
++            for w in group
+@@ -206,6 +226,0 @@
+-    assert +defect == Counter(
+-        {
+-            (read(w), sum(read(w)) - 12): 1
+-            for w in ["GBBB", "EBBBB", "HBBB", "GCBB", "GBBBA"]
+-        }
+-    )
+@@ -213,5 +228,3 @@
+-    for t, i in +defect:
+-        if i == 1 and code(t) == "EBBBB":
+-            assert D[t]["stable"][12] == ideal[t, 12] - 1 == 4
+-        if code(t) == "GBBB":
+-            assert D[t]["stable"][12] == 13 and ideal[t,12] == 6
++    assert len(defect) == 22
++    bound(D, ideal)
++    transfer(p, a, b, checks, process)

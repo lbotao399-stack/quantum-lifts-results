@@ -1,0 +1,78 @@
+python3 -BS verify.py audit
+a84e180ac6a12f46050d24c0e72bb415331e37627a8a5c194330f8d1fde1fa9b verify.py
+6841d8b3c4104c93a5beb399a63a3f3a509f913a11ab571c43b06d0b3e21e474 pages.patch
+47e56a62f99e02c2772a6fcc3e1d55208bf0648194016676f43a53fbd9ac03e9 g2-31-239.json
+96408f9f8334e8427785a03f61b6d54256ad35b83710baa8c69cba28982ec6df g2-31-summary.json
+22815cd740b6484b56be7dd5e295b35ed986807e262755c28dadf06bdbd94475 g2-31.csv.gz
+ad92da1f12130cfa14c034a57348382166d3cc27c90cf0c6d549be58d1b08c95 g2-31.json.gz
+09a10d6dcddf5af92f933a2c91d29351e9732ce718e57326046c482ba200e75e pages.csv.gz
+2737c6fc4948b21b8241c98eb4a9139dc58c0c1333d1115df058174f9eed7750 routes-239.json.gz
+Second prime 466 full diagrams, 5795 lengths passed
+Matched all older 207 diagrams 2092 lengths
+g2-31-239.json 47e56a62f99e02c2772a6fcc3e1d55208bf0648194016676f43a53fbd9ac03e9
+g2-31.csv.gz 4950644 6f1ba6c5b86a539dc756fd0146335758feab5fa8f0a86ec8a510ce1b2dde691b
+g2-31.json.gz 5114274 fa1528c51b1da2a5ffe668ae0bd256c647be7fa9f24d478deea52bca522058b3
+g2-31-summary.json 16644 96408f9f8334e8427785a03f61b6d54256ad35b83710baa8c69cba28982ec6df
+All incident ranks by length induction, excess copies [(9, 28), (10, 6), (11, 19)] nonzero targets {('ECCAA', 10, 1): 'DBBBAA', ('ECCAAA', 10, 1): 'DBBBAAA', ('ECCBA', 10, 1): 'DBBBBA', ('EDCAA', 10, 1): 'DCBBAA', ('FCCAA', 10, 1): 'EBBBAA'}
+ECCAA -> DBBBAA {28: 18, 29: 108, 30: 270, 31: 360}
+FCCAA -> EBBBAA {30: 30, 31: 180}
+EDCAA -> DCBBAA {30: 24, 31: 144}
+ECCBA -> DBBBBA {31: 12}
+ECCAAA -> DBBBAAA {31: 24}
+pages.csv.gz 8017f59c8aaf569a44d6d72644b5d5071ed84adcfde14056eddf5d76aa79b87f {'classical': 10230364, 'd1_in': 1170, 'd1_out': 1170, 'survivors': 10228024, 'leading_generated': 10213707, 'outside_leading': 14317} nonzero 25538
+G2 31 all diagrams 466 totals {'charges': 8414, 'finite_cochains': 3821724250, 'classical': 10230364, 'stable': 10214877, 'outside_proper': 20856, 'quotient': 8473, 'blocks': 101339, 'nonzero_cochain_blocks': 56927, 'nonzero_blocks': 25538, 'nonzero_charges': 8370, 'incoming': 1905746943, 'outgoing': 1905746943, 'translations': 4530185, 'translation_stable': 4525193, 'proper': 10209508, 'translation_proper': 4517802, 'outside_stable': 15487, 'outside_stable_and_translations': 10495}
+G2 level 30 {'charges': 981, 'finite_cochains': 955470615, 'incoming': 476540612, 'outgoing': 476540612, 'classical': 2389391, 'stable': 2385493, 'proper': 2385216, 'translations': 1065673, 'translation_stable': 1064251, 'translation_proper': 1063488, 'outside_stable': 3898, 'outside_proper': 4175, 'quotient': 1990, 'outside_stable_and_translations': 2476, 'blocks': 13870, 'nonzero_cochain_blocks': 7791, 'nonzero_blocks': 3643, 'nonzero_charges': 976}
+G2 level 31 {'charges': 1050, 'finite_cochains': 2001653844, 'incoming': 998955540, 'outgoing': 998955540, 'classical': 3742764, 'stable': 3736128, 'proper': 3737202, 'translations': 1685988, 'translation_stable': 1683318, 'translation_proper': 1682682, 'outside_stable': 6636, 'outside_proper': 5562, 'quotient': 2256, 'outside_stable_and_translations': 3966, 'blocks': 15204, 'nonzero_cochain_blocks': 8700, 'nonzero_blocks': 3972, 'nonzero_charges': 1050}
+Taylor and native SHA256 fa1528c51b1da2a5ffe668ae0bd256c647be7fa9f24d478deea52bca522058b3 6f1ba6c5b86a539dc756fd0146335758feab5fa8f0a86ec8a510ce1b2dde691b
+G2 466 diagrams 818608 weight contributions 8414 charges 101339 blocks 10230364 classes
+NATIVE WEYL DENOMINATOR, WEIGHTS, RANKS AND QUOTIENTS PASSED
+audit passed
+exit 0
+
+python3 -Bu verify.py decisive
+a84e180ac6a12f46050d24c0e72bb415331e37627a8a5c194330f8d1fde1fa9b verify.py
+6841d8b3c4104c93a5beb399a63a3f3a509f913a11ab571c43b06d0b3e21e474 pages.patch
+47e56a62f99e02c2772a6fcc3e1d55208bf0648194016676f43a53fbd9ac03e9 g2-31-239.json
+96408f9f8334e8427785a03f61b6d54256ad35b83710baa8c69cba28982ec6df g2-31-summary.json
+22815cd740b6484b56be7dd5e295b35ed986807e262755c28dadf06bdbd94475 g2-31.csv.gz
+ad92da1f12130cfa14c034a57348382166d3cc27c90cf0c6d549be58d1b08c95 g2-31.json.gz
+09a10d6dcddf5af92f933a2c91d29351e9732ce718e57326046c482ba200e75e pages.csv.gz
+2737c6fc4948b21b8241c98eb4a9139dc58c0c1333d1115df058174f9eed7750 routes-239.json.gz
+8494ea46a168a462619f166b01b98b2b8cd8cbf14e6db6ff06ca5d7b33d4afd7 census.cpp
+909926c65cc4ed24557de423fea9b359e4342da9dfb232fcc6d5ad498c3ae33e prefix.cpp
+41673d6f050c00aa1979a8d3b9deadb72df145248d36da4907cfe27f2c500a86 rank.cpp
+86368a23083de17c96aa428db0d6ff3239ec5f422b6f26da3b86033b0da514df generated.cpp
+4dc5d44db88a7a2c578ecc1363000803ab65e602466b0b3dba576ad580fed4ce field.cpp
+690c84e692f4774cc7cf85ad3d160be6d01cc064051cf0928dc51fa8dcaefabe tail.cpp
+e24d72e4031e735abc96ec1aec83e4fad875e04438c0d7461c77183e89ebb28e differential.cpp
+afeb1713a0c5665ed75a302cc775d361aeb06dbc4a14d79a0061324d72004dd1 products.cpp
+6038b5c17897b585e744229c282ce4a13a0b578e67f724238b44e9a5cb21a87b slots.cpp
+Chevalley frames G2 36 251 0 nodes 74 two steps 1546 diagrams 877
+table 251 b0b4a77741765a4a67bab65d0027b916441e8c28c25d8d7deef4ce0424c8fd00
+PASS 148 diagrams prime 251 in 1160.129 CPU seconds, 1559461888 bytes
+matched rebuilt lengths 251 1465
+Chevalley frames G2 36 239 0 nodes 74 two steps 1546 diagrams 877
+table 239 2904e189d8c50e8d7307df81e80d7f92221cc670209bfbc9ca59cd97943616dc
+PASS 148 diagrams prime 239 in 1154.291 CPU seconds, 1634189312 bytes
+matched rebuilt lengths 239 1465
+Second prime 466 full diagrams, 5795 lengths passed
+Matched all older 207 diagrams 2092 lengths
+g2-31-239.json 47e56a62f99e02c2772a6fcc3e1d55208bf0648194016676f43a53fbd9ac03e9
+g2-31.csv.gz 4950644 6f1ba6c5b86a539dc756fd0146335758feab5fa8f0a86ec8a510ce1b2dde691b
+g2-31.json.gz 5114274 fa1528c51b1da2a5ffe668ae0bd256c647be7fa9f24d478deea52bca522058b3
+g2-31-summary.json 16644 96408f9f8334e8427785a03f61b6d54256ad35b83710baa8c69cba28982ec6df
+G2 31 all diagrams 466 totals {'charges': 8414, 'finite_cochains': 3821724250, 'classical': 10230364, 'stable': 10214877, 'outside_proper': 20856, 'quotient': 8473, 'blocks': 101339, 'nonzero_cochain_blocks': 56927, 'nonzero_blocks': 25538, 'nonzero_charges': 8370, 'incoming': 1905746943, 'outgoing': 1905746943, 'translations': 4530185, 'translation_stable': 4525193, 'proper': 10209508, 'translation_proper': 4517802, 'outside_stable': 15487, 'outside_stable_and_translations': 10495}
+G2 level 30 {'charges': 981, 'finite_cochains': 955470615, 'incoming': 476540612, 'outgoing': 476540612, 'classical': 2389391, 'stable': 2385493, 'proper': 2385216, 'translations': 1065673, 'translation_stable': 1064251, 'translation_proper': 1063488, 'outside_stable': 3898, 'outside_proper': 4175, 'quotient': 1990, 'outside_stable_and_translations': 2476, 'blocks': 13870, 'nonzero_cochain_blocks': 7791, 'nonzero_blocks': 3643, 'nonzero_charges': 976}
+G2 level 31 {'charges': 1050, 'finite_cochains': 2001653844, 'incoming': 998955540, 'outgoing': 998955540, 'classical': 3742764, 'stable': 3736128, 'proper': 3737202, 'translations': 1685988, 'translation_stable': 1683318, 'translation_proper': 1682682, 'outside_stable': 6636, 'outside_proper': 5562, 'quotient': 2256, 'outside_stable_and_translations': 3966, 'blocks': 15204, 'nonzero_cochain_blocks': 8700, 'nonzero_blocks': 3972, 'nonzero_charges': 1050}
+Taylor and native SHA256 fa1528c51b1da2a5ffe668ae0bd256c647be7fa9f24d478deea52bca522058b3 6f1ba6c5b86a539dc756fd0146335758feab5fa8f0a86ec8a510ce1b2dde691b
+G2 466 diagrams 818608 weight contributions 8414 charges 101339 blocks 10230364 classes
+NATIVE WEYL DENOMINATOR, WEIGHTS, RANKS AND QUOTIENTS PASSED
+All incident ranks by length induction, excess copies [(9, 28), (10, 6), (11, 19)] nonzero targets {('ECCAA', 10, 1): 'DBBBAA', ('ECCAAA', 10, 1): 'DBBBAAA', ('ECCBA', 10, 1): 'DBBBBA', ('EDCAA', 10, 1): 'DCBBAA', ('FCCAA', 10, 1): 'EBBBAA'}
+ECCAA -> DBBBAA {28: 18, 29: 108, 30: 270, 31: 360}
+FCCAA -> EBBBAA {30: 30, 31: 180}
+EDCAA -> DCBBAA {30: 24, 31: 144}
+ECCBA -> DBBBBA {31: 12}
+ECCAAA -> DBBBAAA {31: 24}
+pages.csv.gz 8017f59c8aaf569a44d6d72644b5d5071ed84adcfde14056eddf5d76aa79b87f {'classical': 10230364, 'd1_in': 1170, 'd1_out': 1170, 'survivors': 10228024, 'leading_generated': 10213707, 'outside_leading': 14317} nonzero 25538
+decisive passed
+exit 0

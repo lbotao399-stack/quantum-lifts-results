@@ -1,0 +1,41 @@
+--- bounds.cpp
++++ bounds.cpp
+@@ -330,9 +330,33 @@
+       Mat B(m, h);
+       if (k) {
+-        Mat Y(m, k);
+-        for (auto &[a, J] : X)
+-          if (links[a].count(l))
+-            op.apply(a, l, J, Y, false);
+-        B.col(0, k).assign(Y);
++        // Accumulate right sides without a second full destination.
++        // tensor_add needs contiguous rows. When more columns follow
++        // the old ones, compute consecutive strips with their own stride.
++        for (auto it = X.begin(); it != X.end();) {
++          const auto &a = it->first;
++          auto &J = it->second;
++          auto &todo = links.at(a);
++          if (!todo.count(l)) {
++            ++it;
++            continue;
++          }
++          if (h == k) {
++            op.apply(a, l, J, B, false);
++          } else {
++            for (int first = 0; first < k; first += 384) {
++              int w = min(384, k - first);
++              Mat V(J.col(first, w)), Y(m, w);
++              op.apply(a, l, V, Y, false);
++              B.col(first, w).plus(Y);
++            }
++          }
++          if (!verify && todo.size() == 1)
++            it = X.erase(it);
++          else
++            ++it;
++          if (!verify && active_bytes > (3000ull << 20))
++            for (auto &[key, v] : p.parts)
++              v.tools.clear();
++        }
+       }
+       int offset = k;

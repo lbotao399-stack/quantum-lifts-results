@@ -1,0 +1,5 @@
+# Can the first three-colour example use fewer scalar spectators?
+
+Keep the [published two-graviton block input](../su3_residue_20261224/README.md), signs, full first-correction freedom and formal hypotheses. Test $k=9$ at $(19,8,8;0,0)_{22}$ in sign minus for the first excitation. The two tests are classical extension with zero block first image and vanishing of the global first obstruction. Compare the residual line and its neighbouring degrees with the level-30 three-colour seed. Retain all diagonal terms including nonscalar-count changes.
+
+Separately test whether the [degree-five product at level 80](../su3_residue_20261224/README.md#a-product-requiring-the-direct-term-at-level-80) can be shortened using the degree-two and degree-three translates, while retaining nonzero $Q_0Q_2$ on specified product representatives. A successful test requires both closure of the full first image and detection of the second class. These searches do not assume an absolute minimum or change the score.

@@ -1,0 +1,16 @@
+--- bounds.cpp
++++ bounds.cpp
+@@ -430,8 +430,10 @@
+         for (int y = 0; y <= degree(t); y++) {
+-          if (fold && y == degree(t) - 1 && info.at(t).terminal == 0) {
++          if (fold && y == degree(t) - 1) {
+             auto a = info.at(t).counts[y], z = info.at(t).counts[y + 1];
+-            int h = (b ? a.second : a.first) - (y ? v[v.size() - 2] : 0) -
++            int top = b == degree(t) % 2 ? info.at(t).terminal : 0;
++            assert(top >= 0 && (b ? z.second : z.first) >= top);
++            int h = top + (b ? a.second : a.first) - (y ? v[v.size() - 2] : 0) -
+                     (b ? z.second : z.first);
+             assert(h >= 0);
+-            v.insert(v.end(), {(b ? z.second : z.first), h, 0, 0});
++            v.insert(v.end(), {(b ? z.second : z.first) - top, h, 0, top});
+             break;

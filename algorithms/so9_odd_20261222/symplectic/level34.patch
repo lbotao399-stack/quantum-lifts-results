@@ -1,0 +1,300 @@
+--- audit.py
++++ audit.py
+@@ -10 +10 @@
+-DATA = ROOT / "data"
++DATA = Path(os.environ["WINDOW_OUTPUT"]) / "data"
+@@ -47 +47 @@
+-        assert t not in seen and 2 * d + sum(t[3:]) <= 33 and max(t[3:] or (0,)) <= 2
++        assert t not in seen and 2 * d + sum(t[3:]) <= 34 and max(t[3:] or (0,)) <= 2
+@@ -66 +66 @@
+-                    in "GBBB EBBBB CBBBBB HBBB GCBB GBBBA FBBBB ECBBB EBBBBA HCBB GCCB HBBBA GCBBA".split()
++                    in "GBBB EBBBB CBBBBB HBBB GCBB GBBBA FBBBB ECBBB EBBBBA HCBB GCCB HBBBA GCBBA DBBBBB CCBBBB GBBBAA FCBBB ECCBB HCCB".split()
+@@ -69 +69 @@
+-                or (s == "GCCAA" and y == 12)
++                or (s in ("GCCAA", "GDCAA", "HCCAA") and y == 12)
+@@ -71 +71,2 @@
+-                    s in "IBBB HCBB HBBBA GCBBA GDBB FEBB FDBBA EEBBA EDDB".split()
++                    s
++                    in "IBBB HCBB HBBBA GCBBA GDBB FEBB FDBBA EEBBA EDDB JBBB FFBB FECB FDDB EEDB".split()
+@@ -74,0 +76,5 @@
++            if y == 13:
++                if s in "GBBBB FCBBB EDBBB HCCB GDCB".split():
++                    new = 2
++                if s in "ICBB HDBB GEBB".split():
++                    new = 3
+@@ -84 +90,8 @@
+-            prod = int(new and y == 13 and len(t) >= 4 and t[0] >= 7)
++            prod = 0
++            if y == 13:
++                if s in "IBBB HCBB HBBBA GDBB GCBBA FCBBB EDBBB JBBB GEBB".split():
++                    prod = 1
++                if s in "GBBBB HCCB GDCB".split():
++                    prod = 2
++                if s in "ICBB HDBB".split():
++                    prod = 3
+@@ -89 +102,7 @@
+-            assert row["seeds"][y] == int(new and not prod and (y != 11 or d == 13))
++            assert row["seeds"][y] == int(
++                (new > prod and d == y + 2)
++                or s == "GCCAA"
++                and y == 12
++                or s == "GEBB"
++                and y == 13
++            )
+@@ -95 +114 @@
+-                if 2 * d + sum(q[:2]) > 33:
++                if 2 * d + sum(q[:2]) > 34:
+@@ -101 +120 @@
+-        len(seen) == 600
++        len(seen) == 692
+@@ -103 +122 @@
+-        and sum(components.values()) == 7717
++        and sum(components.values()) == totals["classical"] - totals["stable_image"]
+@@ -110,4 +129,4 @@
+-        for x in range(17)
+-        for y in range(17 - x)
+-        for z in range(17 - x - y)
+-        if 3 * (a + b) + 2 * (x + y + z) <= 33
++        for x in range(18)
++        for y in range(18 - x)
++        for z in range(18 - x - y)
++        if 3 * (a + b) + 2 * (x + y + z) <= 34
+--- crossproof.py
++++ crossproof.py
+@@ -1 +1 @@
+-"""Check the connecting morphism on every endpoint representation up to 32 indices."""
++"""Check the connecting morphism on every endpoint representation up to 34 indices."""
+@@ -202,0 +203,3 @@
++        if any(i < j for i, j in zip(t, t[1:])):
++            assert t == (11, 11, 12) and t[1] - 1 == t[2] - 2
++            continue
+@@ -220,0 +224 @@
++    assert ranks == {0: 44, 1: 20, 2: 20, 3: 11, 4: 3, 5: 3, 6: 4, 7: 2, 10: 1}
+@@ -235 +239 @@
+-        verify(5, 16, p)
++        verify(5, 17, p)
+--- dimensions.py
++++ dimensions.py
+@@ -16 +16 @@
+-LEVEL = 33
++LEVEL = 34
+@@ -70 +70 @@
+-    for d in range(17):
++    for d in range(18):
+@@ -76 +76 @@
+-    assert ADMITTED <= set(old)
++    assert set(old) >= {t for t in REGION if sum(t) < 17}
+@@ -80,2 +80,14 @@
+-        assert C == old[t]["cover"]
+-        Z = old[t]["stable"]
++        if t in old:
++            assert C == old[t]["cover"]
++            Z = old[t]["stable"]
++        else:
++            assert sum(t) == 17
++            Z = [
++                int(
++                    sum(
++                        n * c.character(t, w)
++                        for w, n in sp.stable(y, sum(t) - y).items()
++                    )
++                )
++                for y in range(sum(t) + 1)
++            ]
+@@ -183 +195 @@
+-    for d in range(10, 17):
++    for d in range(10, 18):
+@@ -237 +249 @@
+-        for total in range(17 - sum(t)):
++        for total in range(18 - sum(t)):
+--- ledger.py
++++ ledger.py
+@@ -11 +11 @@
+-from verify_extra import kernel, seed, MULTIPLES
++from whole import kernel, seed, mixed, DATA
+@@ -47 +47 @@
+-            products=[v + int(y == 13 and x in MULTIPLES) for y, v in enumerate(m)],
++            products=[v + mixed(x, y) for y, v in enumerate(m)],
+@@ -60 +60 @@
+-            if j(q) > 33:
++            if j(q) > 34:
+@@ -70 +70 @@
+-    with gzip.open(ROOT.parent / "so9_window_20261221/data/so9.csv.gz", "rt") as f:
++    with gzip.open(ROOT / "data/sp4.csv.gz", "rt") as f:
+@@ -74 +74,15 @@
+-        for line in it:
++
++        def lines():
++            yield from it
++            for x in range(12):
++                for z in range(12 - x):
++                    n = 34 - 3 * (x + z)
++                    if n % 2:
++                        continue
++                    n //= 2
++                    for i in range(n + 1):
++                        for k in range(n - i + 1):
++                            for y in range(n + x + z + 1):
++                                yield [34, x, z, i, k, n - i - k, y, 1]
++
++        for line in lines():
+@@ -77,2 +90,0 @@
+-            if lvl > 33:
+-                continue
+@@ -121,5 +133,2 @@
+-            assert list(map(int, line[8:9] + line[11:12] + line[14:15])) == [
+-                out[0],
+-                out[3],
+-                out[6],
+-            ]
++            if lvl <= 33:
++                assert list(map(int, line[8:])) == out
+@@ -154 +163 @@
+-    description = {"level": 33, "complete": total}
++    description = {"level": 34, "complete": total}
+@@ -157 +166 @@
+-        p = ROOT / "data" / name
++        p = DATA / "data" / name
+--- quadratic.cpp
++++ quadratic.cpp
+@@ -18 +18 @@
+-  auto r = part("GBBB");
++  auto r = part("EBBBB");
+@@ -32 +32 @@
+-    assert(!mm(X, W).any() && K.n == W.n + 1);
++    assert(!mm(X, W).any() && K.n == W.n + 2);
+--- run.py
++++ run.py
+@@ -1 +1 @@
+-"""Fresh replay of the C4 endpoint calculation and native ledger."""
++"""Fresh replay of the C4 endpoint calculation through degree seventeen."""
+@@ -51 +51 @@
+-        shutil.copyfile(ROOT / (name + ".cpp"), name + ".cpp")
++        shutil.copyfile(SOURCE / (name + ".cpp"), name + ".cpp")
+@@ -52,0 +53,6 @@
++    from hooks import prepare_hooks
++
++    prepare_hooks(SOURCE)
++    for name in ("products", "rotate"):
++        shutil.copyfile(SOURCE / (name + ".cpp"), name + ".cpp")
++    sources.extend(["products", "rotate", "mixed"])
+@@ -172,13 +178,5 @@
+-    assert (sum(a.values()), sum(b.values())) == (4036, 38)
+-    bottom = {read("HCC"), read("HDAA")}
+-    predicted = Counter(
+-        {(t, sum(t) - 14): sum(vertical(s, t) for s in bottom) for t in REGION}
+-    )
+-    predicted[read("GCCAA"), 0] = 1
+-    assert checks[read("GCCAA")]["cross"][0] == 0
+-    assert (
+-        Counter({k: n for k, n in b.items() if not (sum(k[0]) == 16 and k[1] == 0)})
+-        == +predicted
+-    )
+-    H = hooks(a)
+-    H.update(hooks({(t, i + 2): h for (t, i), h in b.items()}))
++    assert (len(joint), sum(tested.values())) == (174, 5793641)
++    assert (sum(a.values()), sum(b.values())) == (6907, 73)
++    from oddcheck import verify
++
++    _, H, *_ = verify(p, D, a, b, seq, checks, process)
+@@ -186 +183,0 @@
+-    extra = Counter()
+@@ -188,54 +185,7 @@
+-        length = sum(t) - i - q
+-        assert length in (10, 12, 14, 16) or (
+-            length == 13 and code(t) == "GCCAA" and not q and n == 1
+-        )
+-        ideal[t, length] += n
+-        extra[length, q] += n
+-    for t in REGION:
+-        d = sum(t)
+-        assert terminal(t) == D[t]["stable"][d] - ideal[t, d]
+-    print(
+-        "after crossing",
+-        sum(a.values()),
+-        sum(b.values()),
+-        "with positive hooks",
+-        sorted(extra.items()),
+-    )
+-    projection = process(["./project", "scalar.tab", "part1", *map(code, seq)])
+-    ranks = Counter()
+-    core = Counter()
+-    for v in projection.splitlines():
+-        z = v.split()
+-        assert z[0] == "op"
+-        t = read(z[1])
+-        i, h, k, u, r, n = map(int, z[2:])
+-        assert h >= a[t, i] >= k and u >= r == H[t, i - 1, 1]
+-        assert not (t, i) in ranks
+-        ranks[t, i] = k
+-        checks[t]["operation"][i] = [a[t, i], k, r, n]
+-        core[t, i] = r
+-    assert +core == Counter({(t, i + 1): h for (t, i, q), h in H.items() if q == 1})
+-    from verify_extra import KERNEL12, KERNEL14, bound, transfer
+-
+-    defect = Counter(
+-        {
+-            (read(w), sum(read(w)) - y): 1
+-            for y, group in [(12, KERNEL12), (14, KERNEL14)]
+-            for w in group
+-        }
+-    )
+-    assert Counter({k: n for k, n in a.items() if k[1]}) - ranks == +defect
+-    assert len(defect) == 22
+-    bound(D, ideal)
+-    transfer(p, a, b, checks, process)
+-    print(
+-        "one exterior pair",
+-        sum(ranks.values()),
+-        sum(core.values()),
+-        "defects",
+-        sorted(code(t) for t, i in +defect),
+-    )
+-    return ideal, checks
+-
+-
+-def main(record):
++        ideal[t, sum(t) - i - q] += n
++    from whole import verify as complete
++
++    return ideal, complete(p, D, ideal, a, b, checks, process)
++
++
++def main():
+@@ -243,0 +194,2 @@
++    assert len(D) == 692 and sum(sum(x["relations"]) for x in D.values()) == 10231107
++    assert sum(map(sum, (z.values() for z in first.values()))) == 105873
+@@ -244,0 +197,3 @@
++    from quartic import run
++
++    run()
+@@ -248,3 +202,0 @@
+-    from extra import test
+-
+-    test(a[0])
+@@ -253,9 +205,2 @@
+-    save(D, *a, record)
+-    z = resource.getrusage(resource.RUSAGE_CHILDREN)
+-    print(
+-        "passed",
+-        round(z.ru_utime + z.ru_stime, 2),
+-        "child CPU seconds",
+-        z.ru_maxrss,
+-        "max RSS",
+-    )
++    save(D, *a, "--record" in sys.argv)
++    print("Both fields agree in endpoint, crossing, substitution and product ranks.")
+@@ -266 +211 @@
+-        raise ValueError("run with assertions enabled, optionally with --record")
++        raise ValueError("run with assertions enabled")
+@@ -269 +214 @@
+-        main("--record" in sys.argv)
++        main()
+--- select.cpp
++++ select.cpp
+@@ -25 +25,4 @@
+-      if (u == part("FEDA") && w == part("EDDA"))
++      if ((u == part("FECB") && w == part("EDCB")) ||
++          (u == part("HCCB") && (w == part("GCBB") || w == part("HBBB"))) ||
++          (u == part("GDCB") && w == part("GCBB")) ||
++          (u == part("FDDAA") && w == part("EDDA")))

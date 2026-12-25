@@ -1,0 +1,76 @@
+SU(3) level 46, positive charge conjugation at IGG, field of 251 elements
+
+python3 -Bu algorithms/su_obstructions_20261223/transfer/igg.py
+through 36 b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98
+table 1ab04a40d3efce849ece8afd1177bf0ab83e23342e543baa37e983e4f7928a7f
+HFE total 5589 + rank 17448 + free 1 = 23038 + 0
+GGF total 2833 + rank 9392 + free 1 = 12226 + 0
+closed HFE 11 49174 x 1
+closed IFF 13 133330 x 1
+closed IGF 13 303759 x 1
+closed IGG 13 225569 x 1
+closed GGG 12 26648 x 3
+closed GGF 12 44319 x 2
+closed GGF 11 28129 x 1
+closed HGG 14 150418 x 2
+closed HGF 12 117388 x 2
+closed IGG 14 342983 x 8
+append.bin 4871fc58e93a7713501cdb082c079a107c7ecc6dfad1c379059e50458ba87b8b
+igs.bin a4c2b7f1e3994a0c6722ca65a7fbe58f6421b56be0045702b75798b5abb0aca0
+IGG [(0, (0, 0)), (1, (0, 0)), (2, (0, 0)), (3, (0, 0)), (4, (0, 0)), (5, (0, 0)), (6, (0, 0)), (7, (0, 0)), (8, (0, 0)), (9, (12, 0)), (10, (696, 0)), (11, (5850, 0)), (12, (26905, 0)), (13, (77906, 1)), (14, (147659, 4)), (15, (195324, 0))]
+total 5850 + rank 26906 + free 0 = 32755 + 1
+total 26905 + rank 77910 + free 5 = 104812 + 8
+length 14 in basis 0 1 2 4 [1, 0, 0, 0] [0, 1, 0, 0] [0, 0, 1, 0] [0, 0, 0, 0] [0, 0, 0, 1] [164, 200, 103, 143] [187, 0, 0, 0] [0, 187, 0, 96]
+2552.34 real      2954.82 user       158.49 sys
+664059904  maximum resident set size
+
+python3 -Bu algorithms/su_obstructions_20261223/transfer/iggparents.py
+symmetrizer 1/6 5/18 5/9 HGF 4/9
+through 36 b20545cc0a76850de5853b7a0cfe73e732172ce720a388e15c1deb985438ce98
+table 1ab04a40d3efce849ece8afd1177bf0ab83e23342e543baa37e983e4f7928a7f
+HGE 1 11 21085 4068 17014 3
+IGD 1 11 10685 1573 9110 2
+HGF 0 12 57466 15244 42219 3
+IGE 0 12 58592 12831 45751 10
+IGF 0 14 303759 115860 187898 1
+1883.90 real      2098.73 user       128.70 sys
+660373504  maximum resident set size
+
+python3 -Bu algorithms/su_obstructions_20261223/transfer/cubic.py --compare --previous
+Cartan inputs 1160 27405 575
+Cartan operations 10120 e9a12076c63a48193ac2249e13f14dcc02b10e7ed850151a2965dcc3e9950f6c
+HGE 11 16 13 3 3
+IGD 11 19 17 2 2
+HGF 12 13 11 2 1
+IGE 12 40 30 10 10
+IGF 14 76 75 1 1
+EEEB 11 138 127 11 9
+FFEB 11 342 256 86 82
+HEEB 14 1783 1744 39 39
+HFEB 14 3689 3519 170 170
+HFFB 14 1857 1787 70 70
+IGG 14 19 18 1 0
+two kernel columns EEEB HEEB image rank 0
+two kernel columns FEEB HFEB image rank 0
+two kernel columns FFEB HFFB image rank 0
+Cartan inputs 845 14030 334
+Cartan operations 6592 f030c7d6bfb09817632326c68bcc63e0c2685c8985cca4c797ba4cecef68711f
+signed stable presentations: diagram length inputs relations upper diagonal
+HFE 11 27 21 6 6
+HFE 13 95 94 1 1
+HFF 13 38 37 1 0
+GFF 11 6 5 1 0
+GGF 11 3 3 0 0
+HGE 11 16 13 3 3
+HGE 13 77 72 5 5
+HGF 13 31 29 2 1
+HGG 13 5 4 1 0
+GEEB 13 1116 1087 29 29
+GFEB 13 1841 1732 109 109
+GFFB 13 768 722 46 41
+diagonal HGE to HGF [128, 12, 0, 0, 169]
+presentation EEEB GEEB 2 0 0
+presentation FEEB GFEB 2 0 0
+presentation FFEB GFFB 2 2 1
+838.11 real       733.52 user        29.17 sys
+1166835712  maximum resident set size

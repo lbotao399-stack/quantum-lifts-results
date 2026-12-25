@@ -1,0 +1,33 @@
+2026-12-21 Asia/Shanghai
+Physical current through the maximal dotted shift, local normal-product frame
+Parent 7a6788b41d1734d657d490c93f2292479d707ebd
+Darwin arm64, Python 3.13.2, NumPy 2.3.2, python-flint 0.9.0
+
+From algorithms/n4_current_20261221
+  python3 -B verify.py
+Colour matrices use exact integers. The divided-letter tests use rational
+numbers and exact integer ranks. These finite tests support the steps of
+the induction. The unbounded assertion uses the proof and the stated
+physical hypotheses.
+
+matrix size 3 cyclic cuts [[0, 0, 1, 2, 1, 0], [-1, 0, 0, 0, 2, 1], [-1, 1, 0, 2, 2, -2], [-2, -2, -2, -2, 1, 1], [0, -4, -1, 1, -1, 1]] scalar tests [[1, -1, -1, 1], [8, 0, 0, 0], [1, 2, -4, -2], [-2, 1, -1, 2]] minors -11 -144
+matrix size 5 cyclic cuts [[0, 0, -2, -2, -2, -2], [0, -2, 0, 2, 0, 0], [0, 0, 2, 0, -2, 0], [2, 0, 0, 0, -2, 0], [0, 0, 2, 2, 0, 0]] scalar tests [[0, 0, 2, 0], [4, 2, -4, -2], [2, 2, -2, -2], [-2, 0, 0, 2]] minors 32 16
+ordered point split, bilinear, pair 1/32 1/16 -1/32
+two inputs, independent joins and trace splits 261 6989 6959
+algebra dimension 8 identical labels False rows 64 rank 8
+algebra dimension 8 identical labels True rows 28 rank 8
+algebra dimension 10 identical labels False rows 100 rank 10
+algebra dimension 10 identical labels True rows 45 rank 10
+shift 2 pair labels 5865 repeated split 512 equal outputs 12 colour dimensions 374928 585840
+shift 3 pair labels 8796 repeated split 0 equal outputs 15 colour dimensions 562404 878775
+shift 4 pair labels 12294 repeated split 0 equal outputs 18 colour dimensions 786168 1228410
+shift 5 pair labels 16359 repeated split 0 equal outputs 21 colour dimensions 1046220 1634745
+
+Input and test hashes relative to algorithms
+2252245186621b92a9d6874bee104e3d349ae1abd65e971b423f7c772b1744a4  n4_current_20261221/colour.py
+6df118a39613a3d3236811a066e69c13056de7c93ab177e11db99ca49fa46bad  n4_current_20261221/verify.py
+28bec6f7c8fcd6f38b2cd56f3884e0c65ab6c84878d4fb5e4095be30f951f3a9  g2_current_20261220/colour_test.py
+0f4a0ebb35ba4fe04ab69d09d5324cfaaa2bf07010294890ec455505dab64cc3  g2_current_20261220/ordered.py
+e7faadcb18445e551bf5c187a3dd8cbce848019ea17188acb25f37cfd94b0a03  g2_current_20261220/jets.py
+e9aa689039a0b18c84f34ceb8ca069f842183282cb0c5538c7d5b882c6e9d36f  g2_current_20261220/CURRENT.md
+b3e916abe05d95dc89a3b12c72a1b0ee1d2e6ab08fb420d1af4f1ab34a5cbe91  n4_d2_20261219/WARD.md

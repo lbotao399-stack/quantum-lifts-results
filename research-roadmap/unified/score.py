@@ -249,7 +249,9 @@ def self_test(data, tests, mapping, evidence, baseline):
     rejected = [
         rejects('changed weight', lambda d: d['gates'][0].update(points=99)),
         rejects('duplicate gate', lambda d: d['gates'][1].update(id=d['gates'][0]['id'])),
-        rejects('unsubstantiated d4 award', lambda d: next(x for x in d['gates'] if x['id']=='F-E06').update(status='met')),
+        # Once d4 has a certificate, setting its status alone is a no-op.
+        # Remove the evidence of execution only on the damaged test copy.
+        rejects('unsubstantiated d4 award', lambda d: next(x for x in d['gates'] if x['id']=='F-E06').update(status='met', receipts=[])),
         rejects('lost original test', lambda d: d['gates'][0]['source_tests'].pop()),
         rejects('silent budget relaxation', lambda d: d['protocols']['focused']['pro'].update(max_cpu_cores=400)),
         rejects('prerequisite cycle', lambda d: d['gates'][0].update(dependencies=['F-A02'])),

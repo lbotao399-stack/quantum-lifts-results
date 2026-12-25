@@ -1,0 +1,96 @@
+Darwin arm64 3.13.2 0.9.0 2.3.2 1.18.1
+d53501d957311ffca31fc52f2d8c74adaf89556875d24788a0101cb009f0ccf6  paths_local.py
+2c1be5b3d221f96889559a4ef3f05e8e5c1249590cf26b8c725a6d09a3a3def9  relations.py
+c1f9ed1a8b57f5ff0904142f82c1dc3e8b92432c68ae16363f46e3021cfb4f17  shear.py
+68f4c5a9ee1b743820ce0dca0cd0fc45aebb681f659d9ae6ed33760fa4416917  three.py
+three
+SO, stable, Sp, stable (0, 0, 6, 3, 3) [(0, 0, 0, 0), (21, 21, 20, 20), (0, 0, 0, 0)]
+SO, stable, Sp, stable (1, 1, 5, 2, 2) [(149, 149, 149, 149), (0, 0, 1, 0), (33, 33, 33, 33)]
+outside SO products (2, 2, 4, 1, 1) 8 [((4, 3, 3), 1)]
+SO, stable, Sp, stable (2, 2, 4, 1, 1) [(0, 0, 0, 0), (130, 129, 129, 129), (0, 0, 0, 0)]
+SO, stable, Sp, stable (3, 3, 3, 0, 0) [(16, 16, 16, 16), (0, 0, 0, 0), (7, 7, 6, 6)]
+quadratic product tests [['-27/4', '-27/2', '27/10'], ['225/4', '135', '-3/2']] det -1215/8 coordinates ['-34/15', '14/15']
+minor 17 0 8 97 [(16, 202267)]
+minor 17 0 9 1114 [(103, 961845)]
+minor 17 0 10 4250 [(150, 524429), (160, 999227)]
+minor 17 0 11 6410 [(41, 58473)]
+minor 17 1 8 1654 [(156, 944789), (157, 459783)]
+minor 17 1 9 7490 [(310, 39171)]
+minor 17 1 10 12693 [(149, 448226), (184, 647261)]
+minor 17 2 8 845 [(90, 496264), (97, 571565)]
+minor 17 2 9 1851 [(52, 665200)]
+minor 17 2 10 1123 [(3, 925350)]
+minor 17 3 8 12 [(1, 666668), (4, 333335)]
+minor 17 4 8 49 [(16, 163846)]
+minor 17 4 9 348 [(42, 162991)]
+minor 17 4 10 814 [(25, 200053), (33, 999020)]
+minor 17 5 8 363 [(58, 135613), (64, 154019)]
+minor 17 5 9 894 [(44, 792769)]
+minor 17 5 10 682 [(8, 301521)]
+Cartan lower bounds (0, 0, 6, 3, 3) (30, 20)
+Cartan lower bounds (1, 1, 5, 2, 2) (68, 33)
+Cartan lower bounds (2, 2, 4, 1, 1) (136, 129)
+Cartan lower bounds (3, 3, 3, 0, 0) (9, 6)
+Cartan lower bounds (0, 0, 6, 3, 2) (17, 9)
+       50.07 real        47.50 user         0.89 sys
+           720830464  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              159574  page reclaims
+                 783  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1088  voluntary context switches
+               47401  involuntary context switches
+        646979981872  instructions retired
+        148460436513  cycles elapsed
+           785335376  peak memory footprint
+relations
+scalar weights checked 19
+lower one-translation directions 17 image 9 kernel 8
+relations from scalar and one-translation rows 8 1 with audited product 10
+u v w and combination 143/60 143/60 17/20 8
+        3.56 real         3.32 user         0.08 sys
+           142475264  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               16677  page reclaims
+                  37  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 317  voluntary context switches
+                6254  involuntary context switches
+         41350268763  instructions retired
+         11577124139  cycles elapsed
+           121569856  peak memory footprint
+shear
+planes 3 input 129 plus 129 minus 129 largest support 1222
+planes 4 input 441 plus 441 minus 441 largest support 3874
+       15.06 real        14.28 user         0.21 sys
+           310149120  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               24925  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                  11  voluntary context switches
+               26132  involuntary context switches
+        166840632317  instructions retired
+         49207019800  cycles elapsed
+           289915552  peak memory footprint

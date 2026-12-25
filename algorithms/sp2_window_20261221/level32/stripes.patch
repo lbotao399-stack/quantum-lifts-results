@@ -1,0 +1,80 @@
+--- rank.cpp
++++ rank.cpp
+@@ -5,0 +6 @@
++  Disk() : f(tmpfile()) { assert(f); }
+@@ -101,0 +103 @@
++    map<Shape, shared_ptr<Disk>> blocks;
+@@ -105,0 +108,3 @@
++      if (verbose && size_t(image.at(a)) * n > (128ull << 20))
++        printf("   fill %s %d %d live %zu MB\n", serial(a).c_str(), image.at(a),
++               n, active_bytes >> 20);
+@@ -113,0 +119,2 @@
++      if (M.size() >= (72ull << 20))
++        park(M, blocks[a]);
+@@ -116,0 +124,2 @@
++    resume(A, blocks[l]);
++    blocks.erase(l);
+@@ -134,0 +144,3 @@
++    if (verbose)
++      printf("   factored %d by %d, rank %d live %zu MB\n", stage.factor.A.m,
++             stage.factor.A.n, stage.factor.r, active_bytes >> 20);
+@@ -149,0 +162,36 @@
++      if (blocks[a]) {
++        // Keep the restriction of the nonpivot rows in memory.
++        // Save their pivot columns in the same order for the transpose solve.
++        auto file = blocks[a]->f;
++        auto pivfile = make_shared<Disk>();
++        rewind(file);
++        bool used = false;
++        Mat next(M.m, stage.K.n);
++        const int step = 384;
++        for (int i = 0; i < M.m; i += step) {
++          int m = min(step, M.m - i);
++          Mat part(m, M.n), sub(m, piv.size());
++          assert(fread(part.buf.data(), 1, part.size(), file) == part.size());
++          for (int u = 0; u < m; u++)
++            for (int j = 0; j < (int)piv.size(); j++)
++              if (piv[j] < M.n)
++                sub[u][j] = part[u][piv[j]];
++          used = used || sub.any();
++          if (sub.n)
++            assert(fwrite(sub.buf.data(), 1, sub.size(), pivfile->f) ==
++                   sub.size());
++          addmul(next.row(i, m), part, stage.K.row(0, M.n));
++        }
++        assert(fgetc(file) == EOF && !ferror(file));
++        blocks.erase(a);
++        if (used) {
++          assert(!fflush(pivfile->f));
++          stage.parts[a] = pivfile;
++          auto &L = stage.below[a];
++          L.m = M.m;
++          L.n = piv.size();
++        }
++        M = std::move(next);
++        continue;
++      }
++
+@@ -220 +268,12 @@
+-      resume(M, it->parts.at(w));
++      if (auto disk = it->parts.at(w)) {
++        rewind(disk->f);
++        for (int j = 0; j < M.m; j += 384) {
++          int m = min(384, M.m - j);
++          Mat sub(m, M.n);
++          assert(fread(sub.buf.data(), 1, sub.size(), disk->f) == sub.size());
++          addmul(rhs, tr(sub), x.row(j, m), -1);
++        }
++        assert(fgetc(disk->f) == EOF && !ferror(disk->f));
++        continue;
++      }
++
+@@ -225 +283,0 @@
+-      discard(M, it->parts.at(w));
+--- native_counts.py
++++ native_counts.py
+@@ -121 +121,3 @@
+-            ) + (h - v if y >= 9 and t != (5, 5, 5) else 0)
++            ) + (h - v if y >= 9 else 0) - int(
++                y == 10 and t in ((5, 5, 5), (6, 5, 5), (5, 3, 2, 2, 2))
++            )

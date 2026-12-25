@@ -1,0 +1,585 @@
+--- characters.py
++++ characters.py
+@@ -39,2 +39,2 @@
+-    assert g == "G2"
+-    A = ((2, -1), (-3, 2))
++    assert g == "Sp2"
++    A = ((2, -1), (-2, 2))
+@@ -112 +112 @@
+-    return gauge("G2", c, w)
++    return gauge("Sp2", c, w)
+@@ -170 +170 @@
+-        x = gauge("G2", tuple(sorted(sum(op, ()), reverse=True)))
++        x = gauge("Sp2", tuple(sorted(sum(op, ()), reverse=True)))
+--- colour.py
++++ colour.py
+@@ -1 +1 @@
+-"""G2 contravariant forms, adjoint paths, exchanges and bracket transpose."""
++"""Sp2 contravariant forms, adjoint paths, exchanges and bracket transpose."""
+@@ -11,2 +11,2 @@
+-A = ((2, -1), (-3, 2))
+-J = (0, 1)
++A = ((2, -1), (-2, 2))
++J = (2, 0)
+@@ -24 +24 @@
+-    return (2 * y[0] - 3 * y[1], -y[0] + 2 * y[1])
++    return (2 * y[0] - 2 * y[1], -y[0] + 2 * y[1])
+@@ -28 +28,2 @@
+-    return (2 * y[0] + 3 * y[1], y[0] + 2 * y[1])
++    assert not y[0] % 2
++    return (y[0] + y[1], y[0] // 2 + y[1])
+@@ -170 +171 @@
+-def kostant(b, k=6):
++def kostant(b, k=4):
+@@ -175 +176 @@
+-    root = ((1, 0), (0, 1), (1, 1), (2, 1), (3, 1), (3, 2))[k - 1]
++    root = ((1, 0), (0, 1), (1, 1), (2, 1))[k - 1]
+@@ -186 +187 @@
+-assert sum(len(k[0]) for k in adj.values()) == 14
++assert sum(len(k[0]) for k in adj.values()) == 10
+@@ -192,2 +193,2 @@
+-Fadj = [z(14, 14) for _ in range(2)]
+-Gadj = z(14, 14)
++Fadj = [z(10, 10) for _ in range(2)]
++Gadj = z(10, 10)
+@@ -273 +274 @@
+-        sub(b, (1, 1)): k for b, k in moves("G2", add(a, (1, 1)), 1)
++        sub(b, (1, 1)): k for b, k in moves("Sp2", add(a, (1, 1)), 1)
+@@ -290 +291 @@
+-def lead(a, b, h, d):  # [14,dim(B_d)] first factor in V_a at top
++def lead(a, b, h, d):  # [10,dim(B_d)] first factor in V_a at top
+@@ -292 +293 @@
+-        return z(14, 0)
++        return z(10, 0)
+@@ -295 +296 @@
+-        R = z(14, 1)
++        R = z(10, 1)
+@@ -308 +309 @@
+-            r = z(14, 14)
++            r = z(10, 10)
+@@ -314 +315 @@
+-        return [], z(196, 0), z(0, 196)
++        return [], z(100, 0), z(0, 100)
+@@ -325,2 +326,2 @@
+-        return z(196, 0)
+-    out = z(196, len(wt(J, d)[0]))
++        return z(100, 0)
++    out = z(100, len(wt(J, d)[0]))
+@@ -330 +331 @@
+-            (np.kron(ident(14), Fadj[i]) + np.kron(Fadj[i], ident(14)))
++            (np.kron(ident(10), Fadj[i]) + np.kron(Fadj[i], ident(10)))
+@@ -339 +340 @@
+-    C = z(14, 14)
++    C = z(10, 10)
+@@ -343 +344 @@
+-    return C.reshape(196, 1)
++    return C.reshape(100, 1)
+@@ -348 +349 @@
+-    W = z(196, 14)
++    W = z(100, 10)
+@@ -357 +358 @@
+-    W = R.reshape(14, 14, -1).transpose(1, 0, 2).reshape(196, -1) if p else R
++    W = R.reshape(10, 10, -1).transpose(1, 0, 2).reshape(100, -1) if p else R
+@@ -365 +366 @@
+-        else z(14, 0)
++        else z(10, 0)
+--- tables.py
++++ tables.py
+@@ -13,2 +13,2 @@
+-ROOT = Path(__file__).resolve().parent
+-G = ROOT.parent / "g2_d2_20261219"
++ROOT = Path(os.environ["FRONT"])
++G = Path(__file__).resolve().parent
+@@ -36 +36 @@
+-    N = 3 if group == "SU3" else "G2"
++    N = 3 if group == "SU3" else "Sp2"
+@@ -38 +38 @@
+-    assert group in ("G2", "SU3") and prime in (251, 239)
++    assert group in ("Sp2", "SU3") and prime in (251, 239)
+@@ -41 +41 @@
+-    g = read("typeG", G / "characters.py") if N == "G2" else c
++    g = read("typeG", G / "characters.py") if N == "Sp2" else c
+@@ -43,2 +43,2 @@
+-    b = read("colour", (G if N == "G2" else A) / "colour.py", prime)
+-    if N == "G2":
++    b = read("colour", (G if N == "Sp2" else A) / "colour.py", prime)
++    if N == "Sp2":
+@@ -228 +228 @@
+-        emit(d, P, int(fold), 0 if N == "G2" else 3, n)
++        emit(d, P, int(fold), 0 if N == "Sp2" else 3, n)
+--- generated.cpp
++++ generated.cpp
+@@ -70,2 +70,2 @@
+-  // commuting quotient. For G2 start only at basic degrees 2 and 6.
+-  bool top = y == d && (unitary || (len(p.t) == 1 && (d == 2 || d == 6)));
++  // commuting quotient. For Sp2 start only at basic degrees 2 and 4.
++  bool top = y == d && (unitary || (len(p.t) == 1 && (d == 2 || d == 4)));
+@@ -92 +92 @@
+-    if (n > 1 && (unitary ? (n > 3) : (n != 2 && n != 6)))
++    if (n > 1 && (unitary ? (n > 3) : (n != 2 && n != 4)))
+--- census.cpp
++++ census.cpp
+@@ -24 +24 @@
+-    // For SU(3) the last split surjects when the scalar quotient
++    // In folded groups the last split surjects when the scalar quotient
+@@ -96,0 +97 @@
++void release_large_frames();
+@@ -106 +107 @@
+-  frame_cap = (unitary ? 192ull : 16ull) << 20;
++  frame_cap = 192ull << 20;
+@@ -108,0 +110,5 @@
++    int j = 2 * degree(t);
++    for (int i = 3; i < len(t); i++)
++      j += t[i];
++    if (j > atoi(getenv("MAX_J")))
++      continue;
+@@ -131,0 +138,2 @@
++      fflush(result);
++      release_large_frames();
+--- prefix.cpp
++++ prefix.cpp
+@@ -53,0 +54 @@
++static long long stamp = 0;
+@@ -54,0 +56,2 @@
++  long long seq;
++  size_t cost;
+@@ -79 +82 @@
+-  frames[z] = {f, pending.begin()};
++  frames[z] = {++stamp, n, f, pending.begin()};
+@@ -91 +94 @@
+-static void prepare(const Shape &t, int b) {
++static pair<int, int> choose_first(const Shape &t, int b) {
+@@ -104,9 +107,22 @@
+-  // Construct all parents before the large local exchanges.
+-  for (int j : choices) {
+-    auto s = drop(t, j);
+-    if (s.empty())
+-      continue;
+-    for (auto row : index1(s, b).choices)
+-      if (!frames.count({s, row.a, corners(s).front()}))
+-        prepare(s, row.a);
+-  }
++
++  return {i, n};
++}
++static int second(const Shape &s, int b) {
++  int j = -1;
++  int best = 0;
++  for (int q : corners(s)) {
++    int value = 0;
++    for (auto a : index1(s, b).choices)
++      value += index1(drop(s, q), a.a).size;
++    if (j < 0 || value < best) {
++      j = q;
++      best = value;
++    }
++  }
++  assert(j >= 0);
++
++  return j;
++}
++static void prepare(const Shape &t, int b, int wanted) {
++  int d = dim(t, b);
++  auto [i, n] = choose_first(t, b);
+@@ -113,0 +130,14 @@
++  if (i != wanted) {
++    auto f = one(t, b, i);
++    int j = wanted;
++    int x = inv(content(t, i) - content(t, j));
++    Shape u = drop(t, j), p = drop(s, j);
++    assert(p == drop(u, i));
++    auto g = make_shared<Frames>();
++    g->E = scale(mm(pair_matrix(s, u, p, b, i, j), f->E), inv(1 + x));
++    g->D = scale(mm(f->D, pair_matrix(u, s, p, b, j, i)), inv(1 - x));
++    assert(mm(g->D, g->E).view().isId());
++    save_frame(t, b, j, g);
++
++    return;
++  }
+@@ -119,12 +149 @@
+-    int j = -1;
+-    int best = 0;
+-    for (int q : corners(s)) {
+-      int value = 0;
+-      for (auto a : index1(s, b).choices)
+-        value += index1(drop(s, q), a.a).size;
+-      if (j < 0 || value < best) {
+-        j = q;
+-        best = value;
+-      }
+-    }
+-    assert(j >= 0);
++    int j = second(s, b);
+@@ -144,11 +162,0 @@
+-  for (int j : choices)
+-    if (i != j) {
+-      int x = inv(content(t, i) - content(t, j));
+-      Shape u = drop(t, j), p = drop(s, j);
+-      assert(p == drop(u, i));
+-      auto g = make_shared<Frames>();
+-      g->E = scale(mm(pair_matrix(s, u, p, b, i, j), f->E), inv(1 + x));
+-      g->D = scale(mm(f->D, pair_matrix(u, s, p, b, j, i)), inv(1 - x));
+-      assert(mm(g->D, g->E).view().isId());
+-      save_frame(t, b, j, g);
+-    }
+@@ -159 +167 @@
+-    prepare(t, b);
++    prepare(t, b, i);
+@@ -160,0 +169 @@
++  e.seq = ++stamp;
+@@ -193,0 +203,76 @@
++
++#ifdef BUDGET
++set<Label> wanted;
++long long total = 0, direct = 0;
++map<int, long long> sizes;
++void request(Shape t, int b, int j) {
++  if (!wanted.emplace(t, b, j).second)
++    return;
++  int d = dim(t, b);
++  assert(d);
++  long long cost = 2LL * d * index1(drop(t, j), b).size;
++  total += cost;
++  sizes[degree(t)] += cost;
++  auto [i, n] = choose_first(t, b);
++  Shape s = drop(t, i);
++  if (i == j) {
++    if (d == n)
++      return;
++    int q = second(s, b);
++    for (auto x : index1(s, b).choices)
++      request(s, x.a, q);
++  } else {
++    request(t, b, i);
++    for (auto x : index1(s, b).choices)
++      request(s, x.a, j);
++    Shape u = drop(t, j);
++    for (auto x : index1(u, b).choices)
++      request(u, x.a, i);
++  }
++}
++int main(int argc, char **argv) {
++  read_tables(argv[1]);
++  for (int i = 2; i < argc; i++) {
++    Shape t = argv[i];
++    for (auto &c : t)
++      c -= 64;
++    total = direct = 0;
++    sizes.clear();
++    wanted.clear();
++    for (auto &[s, z] : info)
++      if (inside(s, t) && s.size())
++        for (int b = 0; b < nodes.size(); ++b) {
++          if (!dim(s, b) || degree(s) + 2 * nodes[b].dist > degree(t) + 1 ||
++              degree(s) + nodes[b].dist > degree(t))
++            continue;
++          for (int j : corners(s)) {
++            direct += 2LL * dim(s, b) * index1(drop(s, j), b).size;
++            request(s, b, j);
++          }
++        }
++    printf("%s %lld %lld", argv[i], total >> 20, direct >> 20);
++    for (auto [s, v] : sizes)
++      if (v >> 20)
++        printf(" %d:%lld", s, v >> 20);
++    puts("");
++  }
++}
++#endif
++
++// Across one sign boundary retain up to 4 GiB of recently used frames.
++void release_large_frames() {
++  trim_frames(0);
++  vector<pair<long long, Label>> v;
++  for (auto &[k, q] : frames)
++    v.emplace_back(q.seq, k);
++  sort(v.rbegin(), v.rend());
++  size_t used = 0;
++  for (auto &[_, k] : v) {
++    if (used + frames[k].cost <= (4ull << 30)) {
++      used += frames[k].cost;
++      continue;
++    }
++    assert(remove(filename(k).c_str()) == 0);
++    frames.erase(k);
++  }
++}
+--- rank.cpp
++++ rank.cpp
+@@ -2,0 +3,32 @@
++// An immutable matrix saved between the forward pass and back substitution.
++struct Disk {
++  FILE *f;
++  Disk(View v) {
++    f = tmpfile();
++    assert(f);
++    for (int i = 0; i < v.m; i++)
++      assert(fwrite(v[i], 1, v.n, f) == size_t(v.n));
++    assert(!fflush(f));
++  }
++  void load(Mat &A) const {
++    rewind(f);
++    size_t n = size_t(A.m) * A.n;
++    A.buf.resize(n);
++    assert(fread(A.buf.data(), 1, n, f) == n && fgetc(f) == EOF);
++  }
++  ~Disk() { assert(!fclose(f)); }
++};
++static void park(Mat &a, shared_ptr<Disk> &z) {
++  if (a.size() < (12ull << 20))
++    return;
++  z = make_shared<Disk>(a.view());
++  Buffer<byte1>().swap(a.buf);
++}
++static void resume(Mat &a, const shared_ptr<Disk> &z) {
++  if (z)
++    z->load(a);
++}
++static void discard(Mat &a, const shared_ptr<Disk> &z) {
++  if (z)
++    Buffer<byte1>().swap(a.buf);
++}
+@@ -89,2 +121,11 @@
+-    if (n >= 1200)
+-      A = select_cols(A, v);
++    if (verbose && max(A.m, A.n) > 1000)
++      printf("  begin %d %s %d %d live %zu MB\n", y, serial(l).c_str(), A.m,
++             A.n, active_bytes >> 20);
++    if (n >= 1200) {
++      Buffer<byte1> row(n);
++      for (int i = 0; i < A.m; i++) {
++        for (int j = 0; j < n; j++)
++          row[j] = A[i][v[j]];
++        copy_n(row.begin(), n, A[i]);
++      }
++    }
+@@ -94,0 +136 @@
++    park(stage.factor.A, stage.saved);
+@@ -113 +155,2 @@
+-      if (L.any())
++      if (L.any()) {
++        park(L, stage.parts[a]);
+@@ -114,0 +158 @@
++      }
+@@ -122,0 +167 @@
++    park(stage.K, stage.saved_kernel);
+@@ -151,0 +197 @@
++    resume(r.K, r.saved_kernel);
+@@ -152,0 +199 @@
++    discard(r.K, r.saved_kernel);
+@@ -169 +216 @@
+-    for (const auto &[w, M] : it->below) {
++    for (auto &[w, M] : it->below) {
+@@ -172,0 +220 @@
++      resume(M, it->parts.at(w));
+@@ -176,0 +225 @@
++      discard(M, it->parts.at(w));
+@@ -179,0 +229 @@
++    resume(it->factor.A, it->saved);
+@@ -180,0 +231 @@
++    discard(it->factor.A, it->saved);
+@@ -186,0 +238 @@
++    s.saved_kernel.reset();
+--- rank.hpp
++++ rank.hpp
+@@ -5,0 +6 @@
++struct Disk;
+@@ -6,0 +8,2 @@
++  shared_ptr<Disk> saved, saved_kernel;
++  map<Shape, shared_ptr<Disk>> parts;
+@@ -8,3 +11,3 @@
+-  Factor factor;
+-  Matrices below;
+-  Mat K;
++  mutable Factor factor;
++  mutable Matrices below;
++  mutable Mat K;
+--- results.py
++++ results.py
+@@ -4,2 +3,0 @@
+-import gzip
+-import hashlib
+@@ -8,4 +5,0 @@
+-
+-from manifest import DATA, ROOT, save
+-
+-G_EXTRA = {(5, 2, 2, 2), (4, 3, 2, 2)}
+@@ -63,2 +57,2 @@
+-                        if group == "G2":
+-                            assert t == (y,) and y in (2, 6)
++                        if group == "Sp2":
++                            assert t == (y,) and y in (2, 4)
+@@ -78,2 +72,2 @@
+-                            assert n in ((1, 2, 6) if group == "G2" else (1, 2, 3))
+-                            assert 0 <= k < (2 if n == 6 else 1)
++                            assert n in ((1, 2, 4) if group == "Sp2" else (1, 2, 3))
++                            assert 0 <= k < (2 if n == 4 else 1)
+@@ -83,0 +78,8 @@
++                            )
++                            # The parent is either stable, already a product, or multiplied now.
++                            k0 = out[a]["stable"][m]
++                            if n == 1 and max(cols) >= k0:
++                                assert max(cols) < out[a]["products"][m]
++                            assert all(
++                                (i < k0) == (cnt + j < s[-1])
++                                for j, i in enumerate(cols)
+@@ -98 +100 @@
+-            basic = (2, 6) if group == "G2" else (2, 3)
++            basic = (2, 4) if group == "Sp2" else (2, 3)
+@@ -109,11 +110,0 @@
+-        if group == "G2":
+-            assert all(
+-                h - s == int(y == 9 and t in G_EXTRA)
+-                for y, (h, s) in enumerate(
+-                    zip(entry["H"], entry["stable"], strict=True)
+-                )
+-            )
+-            if t in G_EXTRA:
+-                assert entry["H"][7] == 0 and entry["H"][10] == 0
+-                assert entry["stable"][8] == entry["H"][8]
+-            assert all(not y % 2 or not s for y, s in enumerate(entry["stable"]))
+@@ -122,61 +112,0 @@
+-
+-
+-def pack(d):
+-    return [
+-        {k: v for k, v in row.items() if k in ("t", "H", "stable", "ranks", "C")}
+-        for row in d.values()
+-    ]
+-
+-
+-def compare(a, b, group, record, cap):
+-    if group == "G2":
+-        assert a.keys() == b.keys() and G_EXTRA <= a.keys()
+-        previous = DATA / "g2-23.json.gz"
+-    else:
+-        previous = ROOT.parent / "su_windows_20261220/data/su3.json.gz"
+-    for t, v in b.items():
+-        r = a[t]
+-        assert all(v[k] == r[k] for k in ("H", "stable", "ranks")), (
+-            t,
+-            v["H"],
+-            r["H"],
+-            v["stable"],
+-            r["stable"],
+-        )
+-        assert v["C"] == (r["C"] if group == "G2" else list(map(sum, r["C"])))
+-    print(
+-        "Second prime",
+-        len(b),
+-        "full diagrams,",
+-        sum(len(r["H"]) for r in b.values()),
+-        "lengths passed",
+-    )
+-    prev = json.loads(gzip.decompress(previous.read_bytes()))
+-    for v in prev:
+-        r = a[tuple(v["t"])]
+-        assert all(v[k] == r[k] for k in ("C", "H", "stable", "products", "ranks"))
+-    print(
+-        "Matched all older",
+-        len(prev),
+-        "diagrams",
+-        sum(len(v["H"]) for v in prev),
+-        "lengths",
+-    )
+-    raw = (json.dumps(pack(b), separators=(",", ":"), sort_keys=True) + "\n").encode()
+-    path = DATA / f"{group.lower()}-{cap}-239.json"
+-    if record:
+-        path.write_bytes(raw)
+-    assert path.read_bytes() == raw
+-    print(path.name, hashlib.sha256(raw).hexdigest())
+-
+-
+-def generate(group, cap, primary, alternate, record):
+-    a = diagrams(primary, group, cap, group == "SU3", False)
+-    b = diagrams(alternate, group, cap, False, True)
+-    compare(a, b, group, record, cap)
+-    if group == "G2":
+-        save(group, cap, list(a.values()), record)
+-    else:
+-        from unitary import write
+-
+-        write(group, cap, list(a.values()), record)
+--- manifest.py
++++ manifest.py
+@@ -46 +46 @@
+-    assert group in ("G2", "SU3")
++    assert group in ("Sp2", "SU3")
+@@ -55,2 +55,2 @@
+-            assert 0 <= proper <= stable <= cohomology
+-            if group == "G2":
++            assert 0 <= proper <= cohomology and 0 <= stable <= cohomology
++            if group == "Sp2":
+@@ -64 +64 @@
+-                assert c[0] >= c[1] >= c[2] >= c[3] >= 0
++                assert c[0] >= c[1] >= c[2] >= 0 and c[1] >= c[3] >= 0
+@@ -112 +112 @@
+-        for sign in (1,) if group == "G2" else (-1, 1):
++        for sign in (1,) if group == "Sp2" else (-1, 1):
+@@ -128 +128,2 @@
+-                    0 <= b <= a <= t <= h
++                    0 <= b <= t <= h
++                    and 0 <= a <= t
+--- native_counts.py
++++ native_counts.py
+@@ -1 +1 @@
+-"""Independent native-weight G2 check using the Weyl denominator in root coordinates."""
++"""Independent native-weight Sp2 check using the Weyl denominator in root coordinates."""
+@@ -12 +12 @@
+-import sys
++import os, sys
+@@ -16 +16 @@
+-sys.path.insert(0, str(ROOT.parent / "su_windows_20261220"))
++sys.path.insert(0, str(Path(os.environ["FRONT"]).parent / "su_windows_20261220"))
+@@ -19 +19 @@
+-ROOTS = ((1, 0), (0, 1), (1, 1), (2, 1), (3, 1), (3, 2))
++ROOTS = ((1, 0), (0, 1), (1, 1), (2, 1))
+@@ -39 +39 @@
+-        for k in range(7)
++        for k in range(5)
+@@ -80 +80 @@
+-    stem = "g2-" + str(cap)
++    stem = "sp2-" + str(cap)
+@@ -113 +113,6 @@
+-            assert r >= 0 and h == v and h == n - item["ranks"][y - 1] - r
++            assert (
++                r >= 0
++                and h == n - item["ranks"][y - 1] - r
++                and 0 <= v <= h
++                and 0 <= p <= h
++            )
+@@ -115,4 +120,3 @@
+-                not t or y in (2, 6) and t == (y,) + (1,) * (sum(t) - y)
+-            )
+-            if cap == 23:
+-                assert not y % 2 or not h
++                not t or y in (2, 4) and t == (y,) + (1,) * (sum(t) - y)
++            ) + (h - v if y >= 9 and t != (5, 5, 5) else 0)
++            assert not y % 2 or not v
+@@ -121 +125,3 @@
+-                    projections[q, y].update(finite=n * m, h=h * m, p=p * m)
++                    projections[q, y].update(
++                        finite=n * m, h=h * m, p=p * m, stable=v * m
++                    )
+@@ -148 +154,6 @@
+-        assert h == stable == n - r - s and h >= p >= 0 and min(r, s) >= 0
++        assert (
++            h == n - r - s
++            and stable == obj["stable"]
++            and h >= p >= 0
++            and min(r, s) >= 0
++        )
+@@ -155 +166 @@
+-        for key, val in [("h", t), ("p", tp)]:
++        for key, val in [("h", t), ("stable", ts), ("p", tp)]:
+@@ -162 +173,6 @@
+-        assert ts == t and ex == z == 0 and un == h - p and m == h - p - t + tp >= 0
++        assert (
++            ex == h - stable
++            and z == ex - t + ts >= 0
++            and un == h - p
++            and m == h - p - t + tp >= 0
++        )
+@@ -175 +191 @@
+-        "G2 through",
++        "Sp2 through",
