@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-25 — Which state pairs at first order?
+
+In the four-colour sum-of-cubes theory the [complete first image on the correction row](../algorithms/quantum_fortuity_20261224/exchange/README.md) has rank 94. Removing classical products and translations leaves two directions. The [vacuum calculation](../algorithms/quantum_fortuity_20261224/exchange/VACUUM.md) detects their gauge terms using the two photons left by a noncommuting scalar block. Only the alternating test remains independent after subtracting the surviving product in the source. [Multiplet interpretation](../algorithms/quantum_fortuity_20261224/exchange/MULTIPLETS.md) · [Replay](../algorithms/quantum_fortuity_20261224/exchange/receipt.txt). Score unchanged.
+
 ## 2026-12-25 — The Schur spectrum of orthogonal SQCD
 
 The [current and pole calculation](../algorithms/quantum_fortuity_20261224/tower/README.md) gives the minimum Schur weight at every abelian charge in interacting $SO(n)$ SQCD with $n-2$ flavours under the stated Schur inputs. The [orientation projection](../algorithms/quantum_fortuity_20261224/orient/README.md) removes the two fermions and keeps their first differentiated product as a bosonic generator in $O(n)$. [Affine and index checks](../algorithms/quantum_fortuity_20261224/tower/receipt.txt) · [Spin and reflection checks](../algorithms/quantum_fortuity_20261224/orient/receipt.txt). No score change.
