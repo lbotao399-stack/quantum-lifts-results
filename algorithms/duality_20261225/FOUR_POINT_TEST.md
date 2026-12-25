@@ -1,0 +1,7 @@
+# Test the one-instanton sector independently of product ranks
+
+[Physical limits](interior/README.md) · [Classical group formulas](https://arxiv.org/abs/2202.05784) · [All simple algebras](https://arxiv.org/abs/2308.15252)
+
+For the integrated stress-tensor four-point function in four-dimensional $\mathcal N=4$ super Yang–Mills compare the positive charge-one Fourier coefficient obtained from the proposed long-root mass derivative with the coefficient from the perturbative matrix model completed by the two lattices. Count the two signs of the integer divisor pair once each. Do not add the anti-instanton a second time. Check the zero Fourier coefficient, the action of root–coroot exchange and the strict need for nonzero Fourier modes. An analysis of the printed formulas has raised a sign question at $G_2$ and a scale and multiplicity question in the symplectic family. Keep all published factors in a separate test, including Coulomb variables and the mass continuation.
+
+Test the reduction to one coordinate per root by harmonicity of the Weyl discriminant and the odd Hermite components on a line. Seek an identity for each odd component, with no fit at weak coupling. Compare with direct charge-one instanton integrands in classical families. Distinguish a mathematical identity between two proposals, an independent instanton calculation and the full physical correlator. A nonzero coefficient of a correlation function does not determine a BPS differential.
