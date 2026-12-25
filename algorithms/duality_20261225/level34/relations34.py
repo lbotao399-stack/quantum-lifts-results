@@ -183,9 +183,57 @@ def build(r, goals=None, currents=None):
     return done, diag
 
 
+def mixed_changes(A, X, B, Y):
+    # Coordinates of the quadratic multiplication in the free recipe basis.
+    tag = "FECB-14"
+    t = diagram("FECB")
+    d = matrix("r7/" + tag)
+    m = columns(d, list(map(int, Path("pick", tag).read_text().split())))
+    pos = 0
+    for line in Path("source", tag).read_text().splitlines():
+        c, y, h = line.split()
+        k = len(Path("pick", c + "-" + y).read_text().split())
+        if (c, y, h) == ("FCCB", "12", "2"):
+            break
+        pos += k
+    else:
+        raise ValueError("missing quadratic")
+    W = m.solve(columns(d, range(pos, pos + k)))
+    U = B[t, 14]
+    K = Y[t, 14]
+
+    def project(T):
+        return kernel(T.transpose()).transpose()
+
+    v = W.rank(), (project(U) * W).rank(), (project(K) * W).rank()
+    assert v == (77, 65, 65)
+    assert not project(U) * W * Y[diagram("FCCB"), 12]
+    print("quadratic FCCB FECB", *v)
+    for label, y in (("FCCB", 12), ("FECB", 14)):
+        E = Y[diagram(label), y]
+        R = B[diagram(label), y]
+        full = []
+        for f in sorted(Path("del").glob(f"{label}-{y}-*")):
+            end = f.name.split("-")[-1]
+            key = diagram(end), y - 2
+            D = matrix(f)
+            Z = project(A[key]) * D
+            assert not project(X[key]) * D * E
+            assert not Z * R
+            cols = [(Z * E).rank()]
+            if label == "FECB":
+                cols.extend([(Z * W).rank(), (project(X[key]) * D * W).rank()])
+            print("change", label, end, *cols)
+            full.append(Z.transpose())
+        assert len(full) == (5 if label == "FCCB" else 8)
+        T = cat(E.nrows(), full).transpose()
+        print("stack", label, (T * E).rank(), T.rank())
+
+
 def projections():
     A, X = build(3)
     B, Y = build(4)
+    mixed_changes(A, X, B, Y)
     for a, n in EXTRA.items():
         t = diagram(a)
         assert Y[t, 14].ncols() - B[t, 14].ncols() == n
