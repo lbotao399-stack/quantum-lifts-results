@@ -102,7 +102,7 @@ $$
 $$
 precisely (10). The derivative is an identity after summing over each orbit. There is no assumption of exchange symmetry for a single signed root.
 
-By [divisibility](GRIDS.md#orbit-count-and-specialization) the coefficient of the logarithm at this order has no products of positive charges, or of positive and negative charges. The sphere Gaussian calculation [along each root](UNITARY.md#reduction-to-one-coordinate) with the [short-root rescaling](SHORT.md) gives the corresponding lattice mode for all $y=\pi\tau_2>0$. The lower half follows by conjugation. Together with the [zero mode](ZERO.md) this gives the duality transformation of this integrated observable in the localization prescription. The argument does not identify an instanton differential on local operators, and the higher-charge measure for exceptional groups is outside its scope.
+By [divisibility](GRIDS.md#orbit-count-and-specialization) the coefficient of the logarithm at this order has no products of positive charges, or of positive and negative charges. The sphere Gaussian calculation [along each root](UNITARY.md#reduction-to-one-coordinate) with the [short-root rescaling](SHORT.md) gives the corresponding lattice mode for all $y=\pi\tau_2>0$. The lower half follows by conjugation. Together with the [zero mode](ZERO.md) this gives the duality transformation of this integrated observable in the localization prescription. The argument does not identify an instanton differential on local operators, and the [exceptional geometric measure](GEOMETRY.md) is a separate construction.
 
 ## Checks
 

@@ -1,6 +1,6 @@
 # Long and short root contributions at higher charge
 
-[Question](../SHORT_TEST.md) · [Sphere integral](UNITARY.md) · [Symplectic test](SP.md) · [Code](signed.py)
+[Question](../SHORT_TEST.md) · [Sphere integral](UNITARY.md) · [Symplectic test](SP.md) · [Code](signed.py) · [Geometric derivation](GEOMETRY.md)
 
 Use the discriminant and coordinates of [the zero mode](ZERO.md) with $u=ia$. For each root $\alpha$, let $n_\alpha$ be the long squared length divided by its squared length. At instanton number $k$ the root contributes only if $n_\alpha$ divides $k$. For each unordered positive pair $p\le q$ with $pq=k/n_\alpha$ put $h=p+q$, $d=q-p$, $v=\alpha\cdot u$. The polynomial in $p$
 
