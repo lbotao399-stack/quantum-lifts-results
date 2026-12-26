@@ -4,6 +4,8 @@
 
 For rank $n$ the local comparison is between $SO(2n+1)$ and $Sp(n)=USp(2n)$. At ranks above two the proposed coupling map is $\tau\mapsto-1/(2\tau)$ for the complex Yang–Mills coupling $\tau$. Matching a protected subspace tests this proposal. The general identification of BPS operators at the two cusps remains open.
 
+[Which effects restore agreement?](../algorithms/duality_20261225/README.md) · [Index integrals](../algorithms/duality_20261225/interior/INDEX.md) · [Finite-coupling hypotheses](../algorithms/duality_20261225/interior/README.md) · [Integrated correlator at all instanton numbers](../algorithms/duality_20261225/fourpoint/README.md)
+
 ## All levels away from scalar collisions
 
 In the [relative cohomology calculation](../algorithms/so_sp_product_map_20261221/LOCALIZATION.md), invert the characteristic discriminant of one scalar. Every non-Cartan root then pairs by multiplication by its nonzero root value. The marked algebra of **all states**, with every derivative, becomes the same Weyl-invariant diagonal jet algebra for both groups. The result holds before division by the loop parameter.
@@ -74,6 +76,10 @@ $$
 The [map on protected products](../algorithms/so7_sp3_window_20261221/SATURATION.md) accounts for 4,441,121 components on either side. On the symplectic side 650 need division by the loop parameter once. A [rank-two deletion test](../algorithms/so7_sp3_window_20261221/products.txt) rules out the same mechanism for the last 21. At level 26 the orthogonal representative is a classical product with a lifting factor. Its symplectic partner is classically primitive. Neither survivor is a product in the Laurent theory. The [separated Ward tests](../algorithms/so7_sp3_window_20261221/PHYSICAL.md) address possible further lifts under the physical weak-coupling hypotheses. They leave the quotient map at dual couplings open.
 
 ## Rank four
+
+The [comparison through 34](../algorithms/duality_20261225/level34/README.md) includes 11,748 further charge positions. On the orthogonal side another 60,303 first pairs disappear. The two ends have 198,308,979 survivors each. After one and two divisions the protected trace expressions at each end have the same 16,121,453 independent relations. Of 2,645 components outside this span, [45 are products](../algorithms/duality_20261225/mixed/README.md) of the ten-component primitive with a quadratic scalar. The remaining 15 mixed products lie in the marked span. A [two-dimensional multiplicity space](../algorithms/duality_20261225/mixed/RIGID.md) controls their identification.
+
+### Through level 33
 
 The [full comparison through 33](../algorithms/so9_sp4_33_20261221/README.md) starts with 4,120 differences in 79,579 positions. The [first ranks](../algorithms/so9_sp4_33_20261221/FIRST.md) give
 

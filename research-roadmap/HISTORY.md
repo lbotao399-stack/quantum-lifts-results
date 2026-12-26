@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-26 — Local spectra and instantons
+
+The [rank-four calculation](../algorithms/duality_20261225/level34/README.md) gives agreement through level 34 at all 91,327 charge positions for states and for protected products after division. The [growing charge range](../algorithms/duality_20261225/window/README.md) gives one primitive at $4r+14$ and the [support calculation](../algorithms/duality_20261225/scalar/LOCUS.md) identifies the rank-four collision locus. [Two-loop tests in three colours](../algorithms/duality_20261225/finite/TWO.md) and the [connected cubic calculation](../algorithms/quantum_fortuity_20261224/connected/README.md) keep track of products and independent generators. The [integrated four-point calculation](../algorithms/duality_20261225/fourpoint/README.md) derives the classical-group lattice modes at every charge from the sphere measures. It leaves the nonperturbative supercharge open. Score unchanged.
+
 ## 2026-12-25 — The relations between extending operators
 
 At four colours in the sum-of-cubes theory the [generalized Konishi calculation](../algorithms/quantum_fortuity_20261224/massey/ANOMALY.md) gives two independent relations lost at every higher colour dimension. [Secondary products](../algorithms/quantum_fortuity_20261224/massey/README.md) give 15 primitive singlets at level 14 and 11 doublets at level 15. The full counts in these charge sectors are 36 and 20 primitive fortuitous multiplets. At level 18 the [mixed first and second orders](../algorithms/quantum_fortuity_20261224/massey/SECOND.md) account for 16 of the known 105. Nine are detected on the leading row. Seven more appear after subtracting a product completion. [Input, output and colour checks](../algorithms/quantum_fortuity_20261224/massey/receipt.txt). Score unchanged.
