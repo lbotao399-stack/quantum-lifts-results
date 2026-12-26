@@ -1,0 +1,7 @@
+# Screening and the contour for a non-minuscule magnetic line
+
+[Mass derivative test](DEFECT_TEST.md) · [Sphere formula](https://arxiv.org/abs/1105.2568) · [Fixed-point screening](https://arxiv.org/abs/1111.4221)
+
+Extend the defect test to a product of fundamental electric insertions at finite rank, with the magnetic charge resolved into elementary insertions before taking the coincident limit. At two factors compare with the independent screening terms (6.13) and (6.15) of Ito, Okuda and Taki including their continuation conventions. Determine both the zero-mass multiplicities and the contribution from differentiating the screening factor. Keep a tensor product and the projection onto an irreducible representation separate.
+
+An exploratory one-coordinate calculation raises a problem for three factors. The naive midpoint contour for a shift of three appears to miss a residue even with the correct screening weights. Test this in $SU(3)$ with the cube of the defining character. Keep the full spectator polynomials and all weights. Compare two prescriptions, one obtained by composition with one insertion at a time and the other using a common midpoint for the final charge without contour residues. Determine the exact difference, including the possibility that it cancels in the full integral. The test concerns the specified localization prescriptions. Agreement of the composed prescription with electric localization would not by itself derive the physical contour for a single singular line.
