@@ -29,7 +29,7 @@ $$
 $$
 Indeed in degree zero the symmetric cube embeds. At multiplier degree one the first two channels have dimensions $21,24$ by [polarization](README.md#a-single-trace-of-arbitrary-degree). Their sum is $45=3\binom62$. Multiplying by all higher even monomials now fills every subsequent component. The cokernel in the ambient grading therefore has three dimensions in degree zero and $18-10=8$ in degree one, for total length eleven. The first six dimensions $10,45,84,135,198,273$ are also checked by integer ranks.
 
-At rank four the **unprojected** answer has dimensions 10 and 45 at the first two degrees by [the quadratic calculation](../mixed/README.md). By [the localization argument](LOCUS.md) it agrees with $h_1(k)$ for all sufficiently large $k$. The argument leaves the intervening degrees open.
+At rank four the **unprojected** answer has dimensions 10 and 45 at the first two degrees by [the quadratic calculation](../mixed/README.md). By [the localization argument](LOCUS.md) it agrees with $h_1(k)$ for all sufficiently large $k$. The [degree-four test and induction](dressing/README.md) give equality in every degree for $Sp(4)$. At $SO(9)$ the [same current calculation](dressing/CURRENT.md) reduces the all-degree question to one relation at level 38.
 
 ## Two planes
 

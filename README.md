@@ -14,6 +14,8 @@ For a separate observable, the sphere localization measures yield the lattice su
 
 ## Quantum fortuity
 
+At $Sp(4)$ the [first ten components and all their scalar multiples](algorithms/duality_20261225/scalar/dressing/README.md) are detected by leaving three interacting planes and one free scalar triple. Their dimensions modulo protected products are $10,45,84,135,198,273$ at levels $30,34,38,42,46,50$. The result holds in all degrees.
+
 [Can a BPS state extend to arbitrarily large rank at the same charges?](algorithms/quantum_fortuity_20261224/README.md) In the three classical rank families studied here the [formal rank image](algorithms/quantum_fortuity_20261224/RANK.md) equals the protected product span after division by the loop parameter. At [$SO(9)$ level 32](algorithms/quantum_fortuity_20261224/ONE_STEP.md#the-double-zero) one of two missing directions returns after two divisions. The other remains fortuitous. [Radial interpretation](algorithms/quantum_fortuity_20261224/PHYSICAL.md) · [Conditional physical ranks](algorithms/quantum_fortuity_20261224/CUSP.md)
 
 The [$SU(2)$ threshold at level 24](algorithms/quantum_fortuity_20261224/CLOSURE.md) survives to all orders, yet every classical representative requires the direct two-loop term. Its graviton products need at most [five direct orders on the leading representative](algorithms/quantum_fortuity_20261224/HARMONIC.md). The [three-colour brane multiplet at level 30](algorithms/quantum_fortuity_20261224/THREE.md) and all its graviton products require $Q_2$ for every choice of leading representative. There are $80\binom{m+2}2$ independent directions at graviton degree $m$ counting all translations.

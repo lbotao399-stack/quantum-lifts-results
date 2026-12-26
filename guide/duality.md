@@ -79,6 +79,8 @@ The [map on protected products](../algorithms/so7_sp3_window_20261221/SATURATION
 
 The [comparison through 34](../algorithms/duality_20261225/level34/README.md) includes 11,748 further charge positions. On the orthogonal side another 60,303 first pairs disappear. The two ends have 198,308,979 survivors each. After one and two divisions the protected trace expressions at each end have the same 16,121,453 independent relations. Of 2,645 components outside this span, [45 are products](../algorithms/duality_20261225/mixed/README.md) of the ten-component primitive with a quadratic scalar. The remaining 15 mixed products lie in the marked span. In the [two-dimensional multiplicity space](../algorithms/duality_20261225/mixed/RIGID.md) they give the same line $(940,-609)$ by independent rational computations for [SO](../algorithms/duality_20261225/mixed/orthogonal/README.md) and [Sp](../algorithms/duality_20261225/mixed/symplectic/README.md). The full formal algebras therefore agree through 34 after inverting the loop parameter.
 
+At $Sp(4)$ a separate calculation gives [all scalar products of the first multiplet](../algorithms/duality_20261225/scalar/dressing/README.md) modulo marked expressions. At levels $30,34,38,42,46,50$ their dimensions are $10,45,84,135,198,273$. The level-38 test uses both the quartic trace and two quadratic traces. Three directions from a lower divided product are essential in the full classical calculation.
+
 ### Through level 33
 
 The [full comparison through 33](../algorithms/so9_sp4_33_20261221/README.md) starts with 4,120 differences in 79,579 positions. The [first ranks](../algorithms/so9_sp4_33_20261221/FIRST.md) give
