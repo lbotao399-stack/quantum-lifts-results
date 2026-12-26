@@ -1,6 +1,6 @@
 # Six contour variables at arbitrary classical rank
 
-[Root coefficient](SHORT.md) · [Contours](CHAMBERS.md) · [Which terms survive](CURVATURE.md) · [Moments](moments.txt) · [Equal rotations](regulator.txt) · [Independent calculation](direct3.txt)
+[All charges by another method](ALL.md) · [Root coefficient](SHORT.md) · [Contours](CHAMBERS.md) · [Which terms survive](CURVATURE.md) · [Moments](moments.txt) · [Equal rotations](regulator.txt) · [Independent calculation](direct3.txt)
 
 For the instanton measures specified in [the two-variable calculation](PINCH.md) and [the symplectic normalization](SP.md), the following table gives the **second physical mass derivative of the instanton coefficient minus the full sum of (10)**. The rank is $r$. The columns use the instanton numbers in their headings.
 
