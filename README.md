@@ -6,11 +6,13 @@ Which classical supersymmetric operators pair up when the coupling is turned on?
 
 ## What restores agreement under S-duality?
 
-[Local states and products](algorithms/duality_20261225/README.md) · [Integrated four-point function](algorithms/duality_20261225/fourpoint/README.md) · [Physical assumptions](algorithms/duality_20261225/interior/README.md)
+[Local states and products](algorithms/duality_20261225/README.md) · [Integrated four-point function](algorithms/duality_20261225/fourpoint/README.md) · [Lines and two mass insertions](algorithms/duality_20261225/defect/README.md) · [Physical assumptions](algorithms/duality_20261225/interior/README.md)
 
 Through level 34 at $SO(9)$ and $Sp(4)=USp(8)$ the [first state differential](algorithms/duality_20261225/level34/README.md) removes 136,563 orthogonal pairs. All 91,327 charge positions then agree. Dividing vanishing protected products once and twice takes the number of product-rank discrepancies from 1,542 to 47 to zero. Each end has 2,645 components outside that span, including descendants. The [full local algebras](algorithms/duality_20261225/mixed/orthogonal/README.md) are isomorphic through 34 over Laurent series in the loop parameter. The last fifteen products of the first unmarked multiplet select the same rational line $(940,-609)$ in a two-dimensional space. The [first unmarked multiplet at every signed rank](algorithms/duality_20261225/window/README.md) occurs at $4r+14$ in the indicated charge range.
 
 For a separate observable, the sphere localization measures yield the lattice sum of the integrated stress-tensor four-point function at [every unitary charge](algorithms/duality_20261225/fourpoint/UNITARY.md) and [every orthogonal and symplectic charge](algorithms/duality_20261225/fourpoint/ALL.md), at finite rank. Here the coupling transformation requires nonzero instanton sectors. The calculation leaves the instanton action on individual BPS operators open.
+
+For [every minuscule line at classical rank](algorithms/duality_20261225/defect/README.md), the electric and magnetic mass responses agree at inverse couplings after including all pole instantons and the magnetic equator. For products, [unitary fixed points](algorithms/duality_20261225/defect/FIXED.md) give the screened coefficients. [Three defining lines in three colours](algorithms/duality_20261225/defect/CUBIC.md) require a contour residue even with these coefficients. [Every nontrivial minuscule cube](algorithms/duality_20261225/defect/LIMIT.md) exhibits this effect at weak magnetic coupling.
 
 ## Quantum fortuity
 
