@@ -40,7 +40,7 @@ In Leigh–Strassler theory, a [four-colour trace identity](algorithms/quantum_f
 
 In [superconformal $SU(N)$ QCD](algorithms/quantum_fortuity_20261224/baryons/README.md), the baryon and antibaryon of two disjoint flavour blocks have a product that extends to all larger colour dimensions. Their relative derivative is neutral and fails to extend. In this sector extension is equivalent to the absence of poles with the baryon current. There is [one extra neutral primary at each positive derivative order](algorithms/quantum_fortuity_20261224/baryons/PRIMARY.md) in the determinant flavour. [Finite gauging](algorithms/quantum_fortuity_20261224/baryons/GAUGING.md) turns the first one into a generator.
 
-[Gauging octahedral rotations](algorithms/duality_20261225/finite/README.md) turns a parent composite into a primitive fortuitous operator at level 34. In a connected four-colour $\mathcal N=1$ theory [three nested sphere integrals](algorithms/quantum_fortuity_20261224/connected/README.md) give primitive fortuitous states under the specified weak-coupling hypotheses. The fourth integral extends to higher colour.
+[Gauging octahedral rotations](algorithms/duality_20261225/finite/README.md) gives three fortuitous generators from [the first scalar module](algorithms/duality_20261225/finite/generators/README.md) at levels 34, 38 and 42 on both sides. Icosahedral rotations give 38, 46 and 54. In a connected four-colour $\mathcal N=1$ theory [three nested sphere integrals](algorithms/quantum_fortuity_20261224/connected/README.md) give primitive fortuitous states under the specified weak-coupling hypotheses. The fourth integral extends to higher colour.
 
 ## Higher differentials
 

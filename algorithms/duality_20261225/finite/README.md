@@ -1,6 +1,6 @@
 # A composite becomes a generator after gauging rotations
 
-[Question](../FINITE_TEST.md) · [Parent spectrum](../level34/README.md) · [State lifts in three colours](TWO.md) · [All gaugings](data/overview.csv) · [By level](data/levels.csv) · [By spin](data/charges.csv.gz)
+[Question](../FINITE_TEST.md) · [Generators from all scalar degrees](generators/README.md) · [Parent spectrum](../level34/README.md) · [State lifts in three colours](TWO.md) · [All gaugings](data/overview.csv) · [By level](data/levels.csv) · [By spin](data/charges.csv.gz)
 
 Consider undeformed four-dimensional $\mathcal N=4$ Yang–Mills with $SO(9)$ and $Sp(4)=USp(8)$. Gauge the octahedral rotations of the three scalar flavours. This preserves $\mathcal N=1$. The ten components of the parent quantum fortuitous primitive at level 30 have **no invariant vector**. Precisely one linear combination of its 45 quotient products with a quadratic scalar survives. At
 $$

@@ -6,6 +6,8 @@ For rank $n$ the local comparison is between $SO(2n+1)$ and $Sp(n)=USp(2n)$. At 
 
 [Which effects restore agreement?](../algorithms/duality_20261225/README.md) · [Index integrals](../algorithms/duality_20261225/interior/INDEX.md) · [Finite-coupling hypotheses](../algorithms/duality_20261225/interior/README.md) · [Integrated correlator at all instanton numbers](../algorithms/duality_20261225/fourpoint/README.md)
 
+In the [finite flavour projections](../algorithms/duality_20261225/finite/generators/README.md) the scalar multiples of the first ten rank-four components give the same generators on both sides even after removing every local product in the daughter. The binary icosahedral gauging gives ten such directions, including two at level 86.
+
 ## All levels away from scalar collisions
 
 In the [relative cohomology calculation](../algorithms/so_sp_product_map_20261221/LOCALIZATION.md), invert the characteristic discriminant of one scalar. Every non-Cartan root then pairs by multiplication by its nonzero root value. The marked algebra of **all states**, with every derivative, becomes the same Weyl-invariant diagonal jet algebra for both groups. The result holds before division by the loop parameter.
