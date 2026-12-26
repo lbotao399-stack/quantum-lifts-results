@@ -1,6 +1,6 @@
 # Instantons in the integrated stress-tensor four-point function
 
-[All charges for SU(N)](UNITARY.md) · [All charges for SO and USp](ALL.md) · [All simple algebras on Uhlenbeck spaces](GEOMETRY.md) · [Question](../FOUR_POINT_TEST.md) · [Zero mode](ZERO.md) · [Charge one](ONE.md) · [Independent residues](CLASSICAL.md) · [Printed factors](SIGNS.md)
+[All charges for SU(N)](UNITARY.md) · [All charges for SO and USp](ALL.md) · [All simple algebras on Uhlenbeck spaces](GEOMETRY.md) · [Blowup equations](BLOWUP.md) · [Question](../FOUR_POINT_TEST.md) · [Zero mode](ZERO.md) · [Charge one](ONE.md) · [Independent residues](CLASSICAL.md) · [Printed factors](SIGNS.md)
 
 For the sphere observable of [Dorigoni and Vallarino, JHEP 09 (2023) 203](https://arxiv.org/abs/2308.15252), write $\tau=\tau_1+i\tau_2$, $y=\pi\tau_2>0$. We compare coefficients of $e^{2\pi i k\tau}$ at positive instanton number $k$ in $\frac14\Delta_\tau\partial_m^2\log Z_G|_{m=0}$, where $m$ is the physical sphere mass and $\Delta_\tau=\tau_2^2(\partial_{\tau_1}^2+\partial_{\tau_2}^2)$. The conjugate mode occurs separately.
 
@@ -12,6 +12,10 @@ For the sphere observable of [Dorigoni and Vallarino, JHEP 09 (2023) 203](https:
 * For the classical algebras an independent calculation from the one-instanton measure gives the continued formula up to constants annihilated by $\Delta_\tau$. The exceptional comparison uses a proposed instanton input. The sign discrepancy is internal to the displayed equations. It does not supply a counterexample to duality.
 
 For $SO(9)$ and $USp(8)$ the first nonzero coefficients after removing $e^{2\pi i\tau}$ are respectively $-135/256$ at power $y^0$ and $-945/1024$ at power $y^{-3}$. Equality at the same weak coupling is not the duality test. The two full lattices are exchanged by $\tau\mapsto-1/(2\tau)$. A perturbative function alone cannot meet this identity for varying $\tau_1$. It is independent of $\tau_1$ whereas the imaginary part of the dual coupling ranges over an interval. The weak-coupling coefficient of the zero mode is nonzero. Charge one detects a required nonperturbative effect on this observable. It gives no matrix element of the supercharge between BPS states.
+
+## Finite circle and dimensional reduction
+
+For the theory with an adjoint hypermultiplet the [unity blowup equation](BLOWUP.md) fixes two mass derivatives at every charge under the indicated pole and regularity hypotheses. The [coroot flux calculation](FLUX.md) yields the root selection rule independently of an extension over singularities. The second response agrees with a [finite-circle geometric calculation and all eleven charged sectors in a published $G_2$ spin table](CIRCLE.md). Dimensional reduction gives the same four-dimensional Coulomb terms. The proposed general blowup input and identification with the sphere measure are explicit assumptions.
 
 ## Framed bundles
 
