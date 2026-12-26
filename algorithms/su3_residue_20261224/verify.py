@@ -32,16 +32,16 @@ def rotate(n):
     return powers
 
 
-def invariant_test(data, dims, values):
+def invariant_test(data, dims, values, width=10):
     # Use actual integer arithmetic, including the determinant of each doubled
     # odd letter, which is one. Both rotations agree on the reflected rows.
-    v = np.zeros((dims[0] + 1, prod(i + 1 for i in dims[1:]), 10), dtype=object)
+    v = np.zeros((dims[0] + 1, prod(i + 1 for i in dims[1:]), width), dtype=object)
     needed = []
     for k, sign, i, j in data:
         if k in values:
             v[i, j] = sign * 3 ** (len(k[1]) // 2) * values[k].astype(object)
         needed.append((i, j))
-    tmp = v.reshape(tuple(i + 1 for i in dims) + (10,))
+    tmp = v.reshape(tuple(i + 1 for i in dims) + (width,))
     for axis, n in enumerate(dims):
         x = np.moveaxis(tmp, axis, 0)
         y = rotate(n) @ x.reshape(n + 1, -1)

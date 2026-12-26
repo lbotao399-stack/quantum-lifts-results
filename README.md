@@ -48,6 +48,8 @@ In [superconformal $SU(N)$ QCD](algorithms/quantum_fortuity_20261224/baryons/REA
 
 ## The two-loop lift
 
+At [level 70 in $SU(3)$](algorithms/duality_20261225/diagonal/README.md) the negative-sign source $(19,8,8;0,0)_{22}$ has first rank 34 and a nonzero second differential. Its flavour orbit gives 78 second images. The calculation uses the [first quantum Cartan restriction](algorithms/duality_20261225/diagonal/THRESHOLD.md) of a threshold class whose ordinary restriction is zero.
+
 At [level 72 in $SU(3)$](algorithms/su3_residue_20261224/README.md), the positive charge-conjugation sector at $(20,8,8;0,0)_{23}$ has [page dimensions $125\to91\to90$](algorithms/su3_residue_20261224/RANK.md). The [factored representative at 72](algorithms/su3_edge_20261224/README.md) needs the direct $Q_2$ term for closure. The [full rank including both signs](algorithms/quantum_fortuity_20261224/PAIR.md) is one in the specified pair at every even level from 72, improving the [previous bound of 86](algorithms/su3_lower_20261224/README.md).
 
 [Short and long roots](algorithms/root_collision_20261224/README.md) give two independent second images in one weight pair at level 92 for $SO(5),Sp(2)$ and 124 for $G_2$. The construction extends to [every simple algebra of rank at least two](algorithms/root_collision_20261224/TRANSFER.md). For $SO(7)$ and $Sp(3)$ the [full second ranks eventually agree](algorithms/root_collision_20261224/TWO_STRATA.md) in this family.

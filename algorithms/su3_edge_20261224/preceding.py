@@ -1,4 +1,4 @@
-"""Bound the unresolved preceding quotient at length 21 using finite minors."""
+"""Bound the preceding quotient at length 21 using finite minors."""
 
 from pathlib import Path
 import sys
@@ -48,8 +48,7 @@ def relations():
         yield p
 
 
-def run():
-    P = PRIME
+def eliminate(P=PRIME):
     bound = 68
     assert fmpz(P).is_prime()
     W = sorted((w[1:] for w in lists(8)), key=order, reverse=True)
@@ -101,12 +100,12 @@ def run():
             continue
         n = len(unknown)
         unpaired += n
-        A = columns(unknown + known, dims)
+        A = columns(unknown + known, dims, P)
         C = A[:, :n]
         if known:
             assert len(mat) * P**2 < 2**62
             C = np.concatenate([C, A[:, n:] @ np.array(mat)[:, :N] % P], axis=1)
-        M, piv = rref(C)
+        M, piv = rref(C, P)
         rank = sum(j < n for j in piv)
         new = n - rank
         for z in M[rank:]:
@@ -128,7 +127,7 @@ def run():
             if val.any():
                 assigned[unknown[j][0]] = val % P
         N += new
-    M, piv = rref(np.array(constraints)[:, :N])
+    M, piv = rref(np.array(constraints)[:, :N], P)
 
     assert N == 68 and len(piv) == 10
     print(
@@ -139,6 +138,13 @@ def run():
         N,
         len(piv),
     )
+    return assigned, constraints, M, piv
+
+
+def run():
+    P = PRIME
+    assigned, constraints, M, piv = eliminate()
+    N = bound = M.shape[1]
     before = N - len(piv)
     count = 0
     for p in relations():

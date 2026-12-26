@@ -2,7 +2,7 @@
 
 [Polynomial extension](EXTENSION.md) · [Direct cubic](CUBIC.md) · [Earlier candidate](EARLIER.md) · [Registered tests](TEST.md)
 
-For the [three-colour two-graviton lift](../su3_residue_20261224/README.md) one can require $Q_2$ for closure at the **same level as the first example**. The setting is the [ordered relative complex](../su3_window_20261221/RANKS.md#formal-differentials) in undeformed four-dimensional $\mathcal N=4$ $SU(3)$ Yang–Mills with the existing supercharge and marked product assumptions.
+For the [three-colour two-graviton lift](../su3_residue_20261224/README.md) one can require $Q_2$ for closure at level 72. The setting is the [ordered relative complex](../su3_window_20261221/RANKS.md#formal-differentials) in undeformed four-dimensional $\mathcal N=4$ $SU(3)$ Yang–Mills with the existing supercharge and marked product assumptions.
 
 In fundamental trace, at $j=72$ we obtain a polynomial product representative $U$ with
 $$
@@ -97,4 +97,4 @@ python3 -B algorithms/su3_edge_20261224/check.py
 
 [Extension checks](extension.py) · [Symbolic dressing and colour tests](dressing.py) · [Remaining lower-level bound](preceding.py) · [Prior exact rank and determinant receipt](../su3_residue_20261224/receipt.txt)
 
-The [level-70 first image](EARLIER.md) remains unresolved by these tests. The results concern the formal filtered supercharge. The calculation does not give a minimum over all operators, a primitive-generator count or a physical anomalous dimension.
+The [level-70 first image](EARLIER.md) vanishes by the [later corrected restriction calculation](../duality_20261225/diagonal/README.md). The results concern the formal filtered supercharge. The calculation does not give a minimum over all operators, a primitive-generator count or a physical anomalous dimension.

@@ -9,7 +9,7 @@ from verify import exact, matrices
 PRIME = 1000003
 
 
-def columns(block, dims):
+def columns(block, dims, prime=PRIME):
     """Weyl columns in cyclic eigenvectors, transposed for the dual system."""
     D, *d = dims
     vals, a = transform(tuple(d))
@@ -29,20 +29,20 @@ def columns(block, dims):
         [[coefficient(D, x, y) for x in range(D // 2 + 1)] for y in range(D + 1)],
         dtype=np.int64,
     )
-    scale = np.array([sg * pow(-3, -(len(k[1]) // 2), PRIME) for k, sg, r, s in block])
+    scale = np.array([sg * pow(-3, -(len(k[1]) // 2), prime) for k, sg, r, s in block])
     # Product of unscaled coefficients is bounded by 2^25.
     return (
         (B[y[:, None], x[None, :]] * a[il[:, None], ir[None, :]])
-        % PRIME
+        % prime
         * scale[:, None]
-        % PRIME
+        % prime
     ).T
 
 
-def rref(A):
+def rref(A, prime=PRIME):
     if not A.size:
         return np.zeros((0, A.shape[1]), dtype=np.int64), []
-    m, r = nmod_mat((A % PRIME).tolist(), PRIME).rref()
+    m, r = nmod_mat((A % prime).tolist(), prime).rref()
     M = np.array(m.tolist(), dtype=np.int64)[:r]
     return M, np.argmax(M != 0, axis=1).tolist()
 
