@@ -8,7 +8,7 @@ For $SU(N)$ this includes the usual smooth instanton resolution. For $SO$ and $U
 
 ## The measure
 
-Let $G$ be complex simple and simply connected. Work with the full affine Uhlenbeck space $X$ of charge $k>0$ on the plane, retaining the translations. We use its reduced variety. By [Braverman–Finkelberg–Gaitsgory, Theorem 7.2 and `7.9](https://arxiv.org/abs/math/0301176) the strata consist of
+Let $G$ be complex simple and simply connected. Work with the full affine Uhlenbeck space $X$ of charge $k>0$ on the plane, retaining the translations. We use its reduced variety. By [Braverman–Finkelberg–Gaitsgory, Theorem 7.2 and §7.9](https://arxiv.org/abs/math/0301176) the strata consist of
 
 * a $G$-bundle on the projective plane framed on the line at infinity, of charge $b$,
 * distinct points in the affine plane with multiplicities given by a partition $\lambda$ of $k-b$.
@@ -55,7 +55,7 @@ In particular $\varphi=1$ gives $C_k^\varphi=1/k$. The Gieseker choice gives $N\
 
 ## Why the translation factors survive compactification
 
-By [Finkelberg–Kubrak, `3.1, proof of Proposition 3.1](https://arxiv.org/abs/1212.3051) the diagonal strata of the full space are the symplectic leaves of its Poisson structure. We need two consequences.
+By [Finkelberg–Kubrak, §3.1, proof of Proposition 3.1](https://arxiv.org/abs/1212.3051) the diagonal strata of the full space are the symplectic leaves of its Poisson structure. We need two consequences.
 
 1. A local Euler obstruction of a leaf closure is constant along each leaf. Indeed local Hamiltonian flows give analytic isomorphisms of germs preserving the closures and act locally transitively along a leaf. In an affine embedding, lift the finitely many coordinate derivatives of a Hamiltonian field to obtain a local ambient flow preserving the variety. The obstruction is intrinsic and invariant under these isomorphisms. The matrix of obstructions against strata is triangular with diagonal one. Thus $\varphi$ is a linear combination of such obstructions.
 2. At any point of a leaf, every limiting tangent space to a larger leaf contains the tangent to the given leaf. For every local regular Hamiltonian its vector field is tangent along the larger leaf and continuous at the point. Its limiting value lies in each limiting tangent plane. These values span the tangent to the given leaf.
@@ -73,7 +73,7 @@ For the same reason, at a mixed orbit the localized class on the orbit has a fac
 
 ## Residues without smoothness of the compactification
 
-For a nonzero linear character $L$, localize the coefficient ring at the prime $(L)$ and set $H=(\ker L)^0$. Only $X^H$ is needed there. For clarity, the concentration argument of [Edidin–Graham, `3](https://arxiv.org/abs/alg-geom/9508001) works at this prime. Off $X^H$, stratify by stabilizer and trivialize the quotient torus torsors on successive dense opens. On each piece a character vanishing on the stabilizer but nontrivial on $H$ kills the equivariant Chow groups, including the higher groups. A multiple clears finite stabilizers. These characters are invertible at $(L)$. Localization and induction give the assertion. The same argument applies to the Nash spaces. After inverting all nonzero characters this also shows that possible denominator factors are linear.
+For a nonzero linear character $L$, localize the coefficient ring at the prime $(L)$ and set $H=(\ker L)^0$. Only $X^H$ is needed there. For clarity, the concentration argument of [Edidin–Graham, §3](https://arxiv.org/abs/alg-geom/9508001) works at this prime. Off $X^H$, stratify by stabilizer and trivialize the quotient torus torsors on successive dense opens. On each piece a character vanishing on the stabilizer but nontrivial on $H$ kills the equivariant Chow groups, including the higher groups. A multiple clears finite stabilizers. These characters are invertible at $(L)$. Localization and induction give the assertion. The same argument applies to the Nash spaces. After inverting all nonzero characters this also shows that possible denominator factors are linear.
 
 By the [fixed-locus calculation](ORBITS.md), for any prime involving framing parameters, $X^H$ off $o$ is either empty or one orbit with coordinate of actual weight
 $L=v+pE+qF$. The closure has finite equivariant normalization the line of weight $L$. Its cycle has localized integral $1/L$. Indeed the normalization has degree one on the orbit and its origin pushes to $[o]$. On the punctured orbit the coefficient ring is the localization modulo $L$, the fraction field of the character polynomial ring on $H$. This also holds with a finite component group in the stabilizer. Lift a coefficient of the orbit cycle to the local ring, subtract its multiple of the closure, and the remaining cycle comes from $o$ over the local ring. There is at most a simple pole. Its numerator modulo $L$ is the coefficient on the punctured orbit.

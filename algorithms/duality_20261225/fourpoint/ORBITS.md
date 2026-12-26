@@ -16,7 +16,7 @@ Here all loci can be taken reduced. The localizations use cycles.
 
 ## Framing invariance
 
-For a framing subtorus the smooth bundle reduces to its centralizer. We recall the proof of [Braverman–Finkelberg–Nakajima, `4.2](https://arxiv.org/abs/1406.2381) to keep track of the dependence on length. Each change of framing in the subtorus extends uniquely to a bundle automorphism. Indeed an automorphism trivial on the framed line is trivial, by using a faithful vector bundle and the successive negative twists along that line. Uniqueness gives a torus action on the bundle. The fibre homomorphisms are conjugate to that on the framed line, since their conjugacy type is locally constant. Frames identifying these homomorphisms give the centralizer reduction. In the reverse direction the reduced framing action extends tautologically. The quotient of a Levi by its derived group is a torus. Every framed torus bundle is trivial with its trivialization fixed by the framing, since restriction to the line is an isomorphism on the Picard group.
+For a framing subtorus the smooth bundle reduces to its centralizer. We recall the proof of [Braverman–Finkelberg–Nakajima, §4.2](https://arxiv.org/abs/1406.2381) to keep track of the dependence on length. Each change of framing in the subtorus extends uniquely to a bundle automorphism. Indeed an automorphism trivial on the framed line is trivial, by using a faithful vector bundle and the successive negative twists along that line. Uniqueness gives a torus action on the bundle. The fibre homomorphisms are conjugate to that on the framed line, since their conjugacy type is locally constant. Frames identifying these homomorphisms give the centralizer reduction. In the reverse direction the reduced framing action extends tautologically. The quotient of a Levi by its derived group is a torus. Every framed torus bundle is trivial with its trivialization fixed by the framing, since restriction to the line is an isomorphism on the Picard group.
 
 For the full framing torus there is only the trivial bundle. This proves the first assertion, including uniqueness of the full fixed point. In the second case take the identity component of the intersection of $H$ with the framing torus. Its codimension in the latter is one. Either its centralizer is the torus again or the vanishing roots are precisely a pair $\pm\alpha$. In the latter case the derived Levi is the root $SL(2)$ since $G$ is simply connected. The reduction above is canonical for framed objects. In particular no further normalizer quotient is taken. The framing torus acts on the reduced problem through its action on this root group, which can be written with two framing weights whose difference is $\alpha\cdot u$.
 
@@ -25,7 +25,7 @@ $$
  \frac{|\alpha^\vee|^2}{|\theta^\vee|^2}
  =\frac{|\theta|^2}{|\alpha|^2}=n_\alpha
 $$
-for any long root $\theta$. Indeed restriction of the invariant quadratic form to the diagonal coroot of the root group computes the embedding index. The long-root embedding has unit index. This is the ratio in [`2.1, (2.1.1)](https://arxiv.org/abs/1406.2381) expressed in the [root lengths used here](ZERO.md). The simply laced specialization of that reference is unnecessary for the centralizer argument and this ratio.
+for any long root $\theta$. Indeed restriction of the invariant quadratic form to the diagonal coroot of the root group computes the embedding index. The long-root embedding has unit index. This is the ratio in [§2.1, (2.1.1)](https://arxiv.org/abs/1406.2381) expressed in the [root lengths used here](ZERO.md). The simply laced specialization of that reference is unnecessary for the centralizer argument and this ratio.
 
 ## Stable and costable data
 
@@ -35,7 +35,7 @@ $$
  (B_1,B_2,I,J)\longmapsto
  (t_1 B_1,t_2 B_2,Ig^{-1},t_1t_2gJ).
 $$
-Here $t_1,t_2$ have characters $E,F$ in additive notation and $g$ is the framing matrix. See [Nakajima–Yoshioka, `3, proof of Theorem 3.7](https://arxiv.org/abs/math/0311058). Work modulo change of basis in $V$. Stability means the words in the matrices on the image of $I$ span $V$. Costability means the common kernel of $J$ applied after all words is zero. Both conditions hold on the smooth bundle locus.
+Here $t_1,t_2$ have characters $E,F$ in additive notation and $g$ is the framing matrix. See [Nakajima–Yoshioka, §3, proof of Theorem 3.7](https://arxiv.org/abs/math/0311058). Work modulo change of basis in $V$. Stability means the words in the matrices on the image of $I$ span $V$. Costability means the common kernel of $J$ applied after all words is zero. Both conditions hold on the smooth bundle locus.
 
 If $V\ne0$, at least one matrix entry of $J$ applied to a word on $I$ is nonzero. If the input weight is $x$ and the output weight is $x'$, the value transforms with character
 $$

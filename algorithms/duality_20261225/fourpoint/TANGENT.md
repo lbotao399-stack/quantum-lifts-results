@@ -15,7 +15,7 @@ $$
 $$
 In other words the fibre homomorphism at zero has torus parameter $u+s\alpha^\vee$ up to the root reflection. The common framing shift of the doublet is immaterial. On any representation of $G$ this computes the character by restriction to the root group and its commuting torus.
 
-The tangent space is $H^1$ of the adjoint bundle twisted by minus the line at infinity, with $H^0,H^2$ zero, as in [Braverman–Finkelberg–Nakajima, `2.2](https://arxiv.org/abs/1406.2381). Vanishing follows by restricting successive negative twists to the framed line and using Serre duality. Subtract the equivariant Euler characteristic of the trivial framed bundle with the same twist, which is zero. Contributions at infinity cancel by the framing and the twist has weight zero at the origin. Fixed point localization on the projective plane gives
+The tangent space is $H^1$ of the adjoint bundle twisted by minus the line at infinity, with $H^0,H^2$ zero, as in [Braverman–Finkelberg–Nakajima, §2.2](https://arxiv.org/abs/1406.2381). Vanishing follows by restricting successive negative twists to the framed line and using Serre duality. Subtract the equivariant Euler characteristic of the trivial framed bundle with the same twist, which is zero. Contributions at infinity cancel by the framing and the twist has weight zero at the origin. Fixed point localization on the projective plane gives
 $$
  \operatorname{ch}_H T X
  =

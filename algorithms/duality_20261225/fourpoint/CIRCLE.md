@@ -34,7 +34,7 @@ Finally the response is bounded at generic chamber infinity. Localize on the smo
 
 ## Ordinary spin trace for the exceptional adjoint theory
 
-The independent input is [Kim, Kim, Kim and Lee, (3.5), `5.1.10 and Table 24](https://arxiv.org/abs/2101.00023). The grading is instanton number $k$, electric degrees $(i,j)$ in the short and long simple roots respectively, and mass degree $d$. Use $A=e^{E/2}, B=e^{F/2}$. For spins $j_l,j_r$ the character of one state at positive mass degree, including its opposite, contributes at $\mu=(E-F)/2$
+The independent input is [Kim, Kim, Kim and Lee, (3.5), §5.1.10 and Table 24](https://arxiv.org/abs/2101.00023). The grading is instanton number $k$, electric degrees $(i,j)$ in the short and long simple roots respectively, and mass degree $d$. Use $A=e^{E/2}, B=e^{F/2}$. For spins $j_l,j_r$ the character of one state at positive mass degree, including its opposite, contributes at $\mu=(E-F)/2$
 $$
  \frac{(-1)^{2j_l+2j_r}
  \chi_{j_l}(A/B)\chi_{j_r}(AB)}

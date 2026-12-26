@@ -17,6 +17,8 @@ For $SO(9)$ and $USp(8)$ the first nonzero coefficients after removing $e^{2\pi 
 
 For the theory with an adjoint hypermultiplet the [unity blowup equation](BLOWUP.md) fixes two mass derivatives at every charge under the indicated pole and regularity hypotheses. The [coroot flux calculation](FLUX.md) yields the root selection rule independently of an extension over singularities. The second response agrees with a [finite-circle geometric calculation and all eleven charged sectors in a published $G_2$ spin table](CIRCLE.md). Dimensional reduction gives the same four-dimensional Coulomb terms. The proposed general blowup input and identification with the sphere measure are explicit assumptions.
 
+After restoring the perturbative factor, [two theta identities](STRINGS.md) give the special mass derivatives of every charged string. For [one string at each selected node](SUBSETS.md) the first mass derivative at $\mu=(E-F)/2$ vanishes whenever the subdiagram has two or more edges. An [independent Jacobi argument](JACOBI.md) identifies precisely which [extra information at the other cusp](TWINE.md) is used for non-simply-laced algebras.
+
 ## Framed bundles
 
 The [fixed loci](ORBITS.md) select the charge of each orbit by the root embedding index. The [normal weights](TANGENT.md) give the residues from the smooth bundle alone. [Translations at the singular strata](GEOMETRY.md#why-the-translation-factors-survive-compactification) force an extra mass zero for every mixed orbit. The [Cartesian calculation](EXCEPTIONAL.md#reproduction) checks the tangent characters and the first weak-coupling coefficients independently of the divided root product.

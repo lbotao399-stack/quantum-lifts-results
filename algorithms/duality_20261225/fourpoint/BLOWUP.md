@@ -17,7 +17,7 @@ $$
 \tag{32}
 $$
    It suffices to assume these conditions for the values and first derivatives at $M=0,-F$. Boundedness follows from an expansion in nonnegative simple-root degrees at the chosen chamber and Weyl invariance. The allowed walls have a geometric explanation in [the fixed-locus calculation](ORBITS.md) and [its circle version](CIRCLE.md). In particular equivariant indices pushed from a proper model over the framed instanton space have this restriction by torus concentration. An arbitrary proposed physical series must still meet the conditions.
-2. Use [Duan–Lee–Nahmgoong–Wang, `3, (3.10)–(3.18)](https://arxiv.org/abs/2103.06044) with zero background for the gauge group and flavour flux $-1/2$. Use the untwisted coroot sum in that equation, including for the non-simply-laced gauge algebras. We give the factors explicitly to disambiguate exponential signs. Only the equation and its first derivatives at the stated masses are needed.
+2. Use [Duan–Lee–Nahmgoong–Wang, §3, (3.10)–(3.18)](https://arxiv.org/abs/2103.06044) with zero background for the gauge group and flavour flux $-1/2$. Use the untwisted coroot sum in that equation, including for the non-simply-laced gauge algebras. We give the factors explicitly to disambiguate exponential signs. Only the equation and its first derivatives at the stated masses are needed.
 
 Let $\nu$ range over the coroot lattice, $\rho$ be half the positive-root sum, and $d(\nu)$ be the basic quadratic form on fluxes, with $d(\alpha^\vee)=n_\alpha$, the long squared length over the squared length of $\alpha$. In particular
 $$
