@@ -1,0 +1,9 @@
+# A defect test with two mass insertions
+
+[Bulk instanton inputs](fourpoint/README.md) · [Magnetic localization](https://arxiv.org/abs/1105.2568) · [Electric correlator](https://arxiv.org/abs/2409.12786) · [Magnetic predictions](https://arxiv.org/abs/2410.02377)
+
+In the unit-radius sphere prescription let $m$ be the real adjoint hypermultiplet mass. At $m=0$ the theory has $\mathcal N=4$ supersymmetry. Compare $\partial_m^2\log\langle W\rangle$ for a minuscule Wilson line with $\partial_m^2\log\langle T\rangle$ for the dual magnetic orbit, after normalizing each expectation by its own vacuum integral. Use the inverse coupling $-1/(n_{\mathfrak g}\tau)$, where $n_{\mathfrak g}$ is the root length squared ratio. Take global forms allowing the lines.
+
+The test is equality or an explicit defect for arbitrary coupling in every classical rank admitting such a line. Require both mass derivatives of the bulk pole factors, all instanton numbers including short roots, and the magnetic equator. Use the localization integrands independently. A line integral obtained by assuming duality does not count. Separate the effect of omitting the equator and the effect of suppressing pole instantons. Compare with the published three-colour asymptotic coefficients. This is a line observable. It does not count unpaired local operators.
+
+The proposed route, before numerical checks, is to apply a single Fourier comparison in each root direction. The two positive divisors of a given instanton number can be interchanged. Their average suggests a rectangular lattice weighted by $4(r^2-1)/(r^2+1)^2$ with positive aspect parameter $r$. The insertion acts on the smaller of the two absolute arguments. A signed Poisson sum introduces a product of cotangents. Test whether its double pole at $r=i$ yields exactly the magnetic equator, keeping the zero axes and boundary terms.
