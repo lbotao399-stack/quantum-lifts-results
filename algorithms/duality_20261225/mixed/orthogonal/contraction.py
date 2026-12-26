@@ -55,9 +55,9 @@ def applyJ(A):
     return clean(z)
 
 
-def telescoping():
+def telescoping(last=7):
     # H mu = 1 - Sym, followed by each possible cut of a tensor with distinct slots.
-    for n in range(2, 8):
+    for n in range(2, last + 1):
         w = tuple((i,) for i in range(n))
         R = Counter()
         for i in range(n - 1):
@@ -67,4 +67,4 @@ def telescoping():
             for a in combinations(w, i):
                 R[a, tuple(t for t in w if t not in a)] += F(1, comb(n, i))
         assert not clean(R)
-    print("bar contraction through seven singles")
+    print(f"bar contraction through { {7: 'seven', 8: 'eight'}[last] } singles")

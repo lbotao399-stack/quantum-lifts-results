@@ -1,6 +1,6 @@
 # The rank-four scalar module at eight symplectic colours
 
-[Question](../../DRESSING_TEST.md) · [Current and all-degree proof](CURRENT.md) · [Earlier support bound](../LOCUS.md) · [Replay](checks.txt)
+[Question](../../DRESSING_TEST.md) · [Companion proof for $SO(9)$](orthogonal/README.md) · [Current and all-degree proof](CURRENT.md) · [Earlier support bound](../LOCUS.md) · [Replay](checks.txt)
 
 In the ordered relative $\mathcal N=4$ theory of $Sp(4)=USp(8)$ take the ten components of the first primitive at level 30 and multiply by all scalar traces. Quotient by the linear span of products of protected traces and their translations, allowing Laurent coefficients in $\hbar$. The map to the [one-plane coefficient](../SERIES.md#one-plane) is injective on this module. There is no extra vector supported at the scalar origin. At scalar degree $2k$, hence level $30+4k$, its exact dimension is
 $$

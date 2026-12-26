@@ -1,6 +1,6 @@
 # A quartic current determines the scalar relations
 
-[Scalar module](../README.md) · [The fifteen relations](../../mixed/README.md) · [Exact linear algebra](relations.py) · [Degree four at eight symplectic colours](README.md)
+[Scalar module](../README.md) · [The fifteen relations](../../mixed/README.md) · [Exact linear algebra](relations.py) · [Degree four at eight symplectic colours](README.md) · [Degree four at nine orthogonal colours](orthogonal/README.md)
 
 Work in the same ordered relative theory, at either $SO(9)$ or $Sp(4)$. Use the quotient by the marked span over the Laurent field. Write $V$ for the space of the three scalar polarizations and $P_4(v^3)$ for the first primitive at level 30 with its common fourth determinant suppressed. For $v\in V$ write $X_v$ for the corresponding scalar. Use defining traces throughout.
 
@@ -65,7 +65,7 @@ The rank increases to 276. These 36 vectors lie in the detector kernel and span 
 
 ## From degree two to every degree
 
-Assume the answer in degree two is 84. Then every relation visible on one signed triple in that degree holds on the primitive in the quotient. In particular, writing $L_{uv}=\operatorname{Tr}(X_uX_v)$, we have on each primitive component
+The degree-two answer is 84 by the [symplectic calculation](README.md) and [orthogonal calculation](orthogonal/README.md). Then every relation visible on one signed triple in that degree holds on the primitive in the quotient. In particular, writing $L_{uv}=\operatorname{Tr}(X_uX_v)$, we have on each primitive component
 $$
  L_{uv}L_{wz}=L_{uw}L_{vz},\qquad
  \operatorname{Tr}X_v^4=\frac12 L_{vv}^2.

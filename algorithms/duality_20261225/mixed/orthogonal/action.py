@@ -27,7 +27,7 @@ from words import rec
 xcode = code("EDBBB")
 
 
-def allpairs(X):
+def allpairs(X, xcode=xcode):
     a = Counter()
 
     def plain(V):
@@ -89,7 +89,7 @@ def tensor(f, g):
         V = {
             r + (rec(a, u, b),): c * d / len(p)
             for r, c in V.items()
-            for a, b, d in exp(h, i)
+            for a, b, d in ([(-1, -1, F(1))] if h == "L" else exp(h, i))
             for u in p
         }
     return B.reduce(V)
@@ -119,7 +119,8 @@ def allshape(X):
     J = set()
     for w in X:
         a = tuple(sorted((k, len(t)) for k, i, t in w))
-        J.add(tuple(sorted(a + (("A", 1),) * (11 - len(a)))))
+        missing = 11 - sum(k != "L" for k, _ in a)
+        J.add(tuple(sorted(a + (("A", 1),) * missing)))
     return J
 
 
@@ -210,7 +211,7 @@ def kernel(a, k, b):
     z = Counter()
     g = ("a", "b", "c")
     u = tuple(t for t in k if t != g)
-    assert len(u) <= 4 and len(k) == len(u) + 1
+    assert len(u) <= 5 and len(k) == len(u) + 1
     for sel, d in coeffs0(len(u), k.index(g)).items():
         s = tuple(tuple(u[i] for i in f) for f in sel)
         for p in permutations(g):

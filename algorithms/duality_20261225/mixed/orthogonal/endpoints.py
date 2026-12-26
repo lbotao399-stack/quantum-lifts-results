@@ -185,7 +185,7 @@ def total(p):
     return combine([z, *R, L, C], [3, 2, 1, 1, 2, -1, 2, 3, -3, -3])
 
 
-def check():
+def check(letters=15):
     global B
     from words import Edge
 
@@ -194,13 +194,16 @@ def check():
     B.odd = lambda n: 0
     n = 0
     count = 0
-    for j in range(3):
-        for m in range(j * 2, 6):
+    from math import comb
+
+    profiles = {15: 16, 17: 45}[letters]
+    for j in range((letters - 10) // 2 + 1):
+        for m in range(j * 2, letters - 9):
             for r in part(m, j, m):
                 if r and r[-1] < 2:
                     continue
-                for seq in part(15 - m, 10, 15):
-                    names = tuple("defghijklmnopqr")
+                for seq in part(letters - m, 10, letters):
+                    names = tuple("defghijklmnopqrst"[:letters])
                     table = {}
                     cnt = 0
                     for f, h in combinations(names, 2):
@@ -249,8 +252,16 @@ def check():
                             )
                         cnt += sum(map(len, a.values()))
                         n += 1
-                    assert len(table) == 455
+                    assert len(table) == comb(letters, 3)
                     count += cnt
     B = B0
-    assert n == 1680
-    print("overlap", n, "spectator tests", 16 * 455, "ordered terms", count, flush=True)
+    assert n == profiles * comb(letters, 2)
+    print(
+        "overlap",
+        n,
+        "spectator tests",
+        profiles * comb(letters, 3),
+        "ordered terms",
+        count,
+        flush=True,
+    )

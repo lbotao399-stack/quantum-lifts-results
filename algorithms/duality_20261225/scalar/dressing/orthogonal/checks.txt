@@ -1,0 +1,69 @@
+ranks.py
+endpoint source set 8554eb58225a5451e58b5b2375af99c2a4b42c3aab4c7167fda06190ef394b29
+open JCCB 6277 37329 96477 hook coefficients [(('ECC', 6), 1), (('FCCA', 4), 1), (('GCC', 4), 1), (('HCCA', 2), 1), (('ICC', 2), 1)]
+open IBBBB 238 1915 4497 hook coefficients [(('FBBB', 4), 2), (('GBBA', 4), 1), (('GBBBA', 2), 2), (('HBBB', 2), 7), (('IBBA', 2), 4)]
+universal IBBBB at 16 35
+field 251 calibrations [55, 55, 0, 226, 168, 3] [799, 797, 2, 3987, 3188, 2]
+IBBBB [238, 238, 0, 1915, 1661, 16]
+terminal DDBB columns 3 restriction 2 vs 2 line 100 1  DBBB 0
+coefficient FBBB 0 29
+coefficient GBBA 0 31
+coefficient GBBBA 0 16
+coefficient HBBB 0 18
+coefficient IBBA 0 25
+dimensions 32 7 39
+joint 31 35
+restriction 31 / 32
+row 0 rank 1
+row 1 rank 1
+row 2 rank 1
+row 3 rank 2
+row 4 rank 2
+row 5 rank 3
+row 6 rank 4
+pair IBBBB 39 32 2 4
+JCCB [6277, 6266, 11, 37329, 31061, 2]
+folded hook test cross JCCB 66 5 2
+24 102 124 0 0
+120 87 109 0 0
+field 239 calibrations [55, 55, 0, 226, 168, 3] [799, 797, 2, 3987, 3188, 2]
+IBBBB [238, 238, 0, 1915, 1661, 16]
+terminal DDBB columns 3 restriction 2 vs 2 line 100 1  DBBB 0
+coefficient FBBB 0 29
+coefficient GBBA 0 31
+coefficient GBBBA 0 16
+coefficient HBBB 0 18
+coefficient IBBA 0 25
+dimensions 32 7 39
+joint 31 35
+restriction 31 / 32
+row 0 rank 1
+row 1 rank 1
+row 2 rank 1
+row 3 rank 2
+row 4 rank 2
+row 5 rank 3
+row 6 rank 4
+pair IBBBB 39 32 2 4
+JCCB [6277, 6266, 11, 37329, 31061, 2]
+folded hook test cross JCCB 66 5 2
+-49 -65 -47 0 0
+-66 61 43 0 0
+series.py
+row 1 terms 9906 ten marks 0 preimage 0 denominator 1 residual 0
+row 2 terms 15318 ten marks 0 preimage 0 denominator 1 residual 0
+row 3 terms 26012 ten marks 1304 preimage 540 denominator 5 residual 0
+row 4 terms 7202 ten marks 11700 preimage 2212 denominator 35 residual 0
+independent universal rows 4
+boundaries.py
+paths 11 profiles 71 raw 378091 after two roots 31210 residual 0
+paths 12 profiles 49 raw 121297 after two roots 11784 residual 0
+transfer.py
+source 20984 functional 59381
+one-hook inputs [18, 116, 56, 396, 250] rank 5 residual 0
+bar contraction through eight singles
+two cuts on 21 polarized blocks
+overlap 6120 spectator tests 30600 ordered terms 444528
+raw types 357 with triples 205 closed terms 12
+section types 285 selections 115142
+projected first image 211004 pairing 1 mod 251

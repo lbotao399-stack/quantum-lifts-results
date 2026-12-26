@@ -14,7 +14,7 @@ For a separate observable, the sphere localization measures yield the lattice su
 
 ## Quantum fortuity
 
-At $Sp(4)$ the [first ten components and all their scalar multiples](algorithms/duality_20261225/scalar/dressing/README.md) are detected by leaving three interacting planes and one free scalar triple. Their dimensions modulo protected products are $10,45,84,135,198,273$ at levels $30,34,38,42,46,50$. The result holds in all degrees.
+At both [$SO(9)$](algorithms/duality_20261225/scalar/dressing/orthogonal/README.md) and [$Sp(4)$](algorithms/duality_20261225/scalar/dressing/README.md) the first ten components and all their scalar multiples are detected by leaving three interacting planes and one free scalar triple. Their dimensions modulo protected products are $10,45,84,135,198,273$ at levels $30,34,38,42,46,50$. The result holds in all degrees.
 
 [Can a BPS state extend to arbitrarily large rank at the same charges?](algorithms/quantum_fortuity_20261224/README.md) In the three classical rank families studied here the [formal rank image](algorithms/quantum_fortuity_20261224/RANK.md) equals the protected product span after division by the loop parameter. At [$SO(9)$ level 32](algorithms/quantum_fortuity_20261224/ONE_STEP.md#the-double-zero) one of two missing directions returns after two divisions. The other remains fortuitous. [Radial interpretation](algorithms/quantum_fortuity_20261224/PHYSICAL.md) · [Conditional physical ranks](algorithms/quantum_fortuity_20261224/CUSP.md)
 
