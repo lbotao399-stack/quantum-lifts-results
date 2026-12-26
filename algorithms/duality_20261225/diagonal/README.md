@@ -1,6 +1,6 @@
 # Two-loop lifts at levels 68 and 70 in three colours
 
-[Formal setting](../README.md) · [Level 68](SHORT.md) · [Regular scalar slice](REGULAR.md) · [Both signs](ORDINARY.md) · [Scalar origin](ORIGIN.md) · [The fifteen-plet](FIFTEEN.md) · [Cartan test](THRESHOLD.md) · [Replay](#replay)
+[Formal setting](../README.md) · [Level 68](SHORT.md) · [Regular scalar slice](REGULAR.md) · [Both signs](ORDINARY.md) · [Scalar origin](ORIGIN.md) · [Least scalar power](RESIDUE.md) · [The fifteen-plet](FIFTEEN.md) · [Cartan test](THRESHOLD.md) · [Replay](#replay)
 
 In the [ordered relative complex](../../su3_window_20261221/RANKS.md#formal-differentials) of four-dimensional $\mathcal N=4$ $SU(3)$ Yang–Mills the following second differentials have rank one. The three flavour counts are followed by the two dotted orders, the subscript counts letters and $C$ acts by minus transpose. The level is $j=2(E+J_L)$ in [physical charges](../../../guide/duality.md).
 
@@ -34,7 +34,7 @@ $$
  j&=40+12m+2k=50+20m .
  \end{aligned}
 $$
-The [shorter extension](SHORT.md) with a threshold adjustment gives $48+20m$. For the pure restrictions here the levels are $70,90,110,\ldots$. No minimum over all operators is inferred. The [direct cubic at 72](../../su3_edge_20261224/CUBIC.md) tests the additional assertion $Q_0Q_2U\ne0$ on specified factored representatives. The argument here detects the sum of the direct and iterated terms.
+The [shorter extension](SHORT.md) with a threshold adjustment gives $48+20m$. The [exact residue formula](RESIDUE.md) gives the adjustment at every excitation and proves that the pure restriction needs the additional scalar. For the pure restrictions here the levels are $70,90,110,\ldots$. No minimum over all operators is inferred. The [direct cubic at 72](../../su3_edge_20261224/CUBIC.md) tests the additional assertion $Q_0Q_2U\ne0$ on specified factored representatives. The argument here detects the sum of the direct and iterated terms.
 
 ## Polarization
 
@@ -59,6 +59,11 @@ python3 -Bu check.py
 python3 -Bu cone.py
 set -eo pipefail
 python3 -Bu regular.py | diff -u regular.txt -
+for name in insertion graphs residue
+do
+    echo "$name.py"
+    python3 -Bu "$name.py"
+done | diff -u residues.txt -
 for name in origin products fifteen
 do
     echo "$name.py"

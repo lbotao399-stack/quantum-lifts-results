@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-26 — Exact scalar power for the three-colour tower
+
+The [companion-matrix residue](../algorithms/duality_20261225/diagonal/RESIDUE.md) fixes the classical threshold admixture for all excitations and graviton powers. At level 68 the coefficient is $-11/729$. The pure restriction needs one more central scalar. [Graph ranks, insertion and residue checks](../algorithms/duality_20261225/diagonal/residues.txt). Score unchanged.
+
 ## 2026-12-26 — The second image at 68 in three colours
 
 The [classical correction](../algorithms/duality_20261225/diagonal/REGULAR.md) absorbs a term that no product of translated quadratics can absorb. This gives [$716\to682\to681$](../algorithms/duality_20261225/diagonal/SHORT.md) on the specified undotted source across both signs. The same argument gives a second image for every positive excitation at $48+20m$, with 66 flavour components at 68 and 396 at 72 before odd translations. [Replay](../algorithms/duality_20261225/diagonal/regular.txt). Score unchanged.

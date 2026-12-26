@@ -33,7 +33,7 @@ Let $b=6+2m,\ k=2b-8$ with $m\ge1$. The [classical extension theorem](../../su3_
 $$
  \rho[U]=t^k w^2 O_m+c\,t^2(\rho D_3)^{b-4}O_0 .
 $$
-Both summands are flavour highest. An equivariant section on the image gives a highest source. The constant $c$ can be arbitrary for the following obstruction argument.
+Both summands are flavour highest. An equivariant section on the image gives a highest source. The [scalar residue](RESIDUE.md) forces $c=-11/729$ at $m=1$ and gives a nonzero coefficient for every $m$. The following first-obstruction argument works independently of its value.
 
 * The added term has zero comparison because the level-68 value just computed is multiplied by the ordinary diagonal of $D_3^{b-8}$. This polynomial is Weyl invariant and a classical block restriction, so it preserves both denominator spaces.
 * For $t^k w^2 O_m$ the [block primitive and lowerings](BLOCK.md#undoing-the-odd-translations) give zero modulo classical restrictions at $m\ge2$. At $m=1$ the remaining terms have three gravitons and two translations on the threshold and are covered by the same 90 columns.
