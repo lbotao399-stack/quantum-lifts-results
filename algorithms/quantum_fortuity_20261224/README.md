@@ -85,6 +85,7 @@ Here $j=2(E+J_L)$ uses radial energy $E$ and left spin weight $J_L$. The second 
 | [Leigh–Strassler $SU(6)$, $j=22$](SIX.md) | Twelve primitive directions first fail to extend at second order. | The exchange-even and exchange-odd tests give the same two linear combinations. |
 | [Leigh–Strassler $SU(8)$, $j=26$](EIGHT.md) | Three primitive directions first fail to extend at second order. | A third-order equation fixes the relative coefficient on each line. |
 | [$SO(9)$, $j=32$](ONE_STEP.md#the-double-zero) | In one multiplicity space 10 states survive, 8 are leading products, 1 more is obtained after two divisions and 1 stays outside. | A product gains a direction. All ten states remain on the bound in the formal calculation. |
+| [$SU(3)$, $j=70$](../duality_20261225/diagonal/ORDINARY.md) | The undotted source has $844\to810\to809$ classes including both signs. The final 809 have 719 stable dimensions and 90 independent cosets in this projection. | One pair is removed at the second differential. |
 | [$SU(3)$, $j=72$](PAIR.md) | The zero-dotted source has $972\to938\to937$ classes including both signs. The 937 split into 847 stable dimensions and 90 independent cosets in this projection. | A state pair is removed. The direct two-loop action is needed for closure. |
 | [Leigh–Strassler $SU(3)$, $j=14$](RELATION.md) | For generic couplings the primary product $3A-B$ is hit by $d_2$ and the total derivative $A+B$ survives. | A product is lost. Here the direct action vanishes and the first correction supplies the second obstruction. |
 
