@@ -50,7 +50,9 @@ In [superconformal $SU(N)$ QCD](algorithms/quantum_fortuity_20261224/baryons/REA
 
 ## The two-loop lift
 
-At [level 70 in $SU(3)$](algorithms/duality_20261225/diagonal/README.md) the negative-sign source $(19,8,8;0,0)_{22}$ has first rank 34 and a nonzero second differential. Its flavour orbit gives 78 second images. The calculation uses the [first quantum Cartan restriction](algorithms/duality_20261225/diagonal/THRESHOLD.md) of a threshold class whose ordinary restriction is zero.
+At [level 70 in $SU(3)$](algorithms/duality_20261225/diagonal/README.md) the full negative-sign source $(19,8,8;0,0)_{22}$ has dimensions $125\to91\to90$. The [90 survivors](algorithms/duality_20261225/diagonal/PRODUCTS.md) lift to all formal orders. The rank-one second differential gives 78 images under flavour rotations. The calculation uses the [first quantum Cartan restriction](algorithms/duality_20261225/diagonal/THRESHOLD.md) of a threshold class whose ordinary restriction is zero.
+
+At [level 68](algorithms/duality_20261225/diagonal/ORIGIN.md) exactly 124 of the 125 positive-sign block directions extend to polynomial classes. The [level-38 fifteen-plet](algorithms/duality_20261225/diagonal/FIFTEEN.md) supplies the last of 89 threshold survivors. Its fixed generator has classical scalar discriminant exponent two, reduced to one by a change of representative modulo products.
 
 At [level 72 in $SU(3)$](algorithms/su3_residue_20261224/README.md), the positive charge-conjugation sector at $(20,8,8;0,0)_{23}$ has [page dimensions $125\to91\to90$](algorithms/su3_residue_20261224/RANK.md). The [factored representative at 72](algorithms/su3_edge_20261224/README.md) needs the direct $Q_2$ term for closure. The [full rank including both signs](algorithms/quantum_fortuity_20261224/PAIR.md) is one in the specified pair at every even level from 72, improving the [previous bound of 86](algorithms/su3_lower_20261224/README.md).
 

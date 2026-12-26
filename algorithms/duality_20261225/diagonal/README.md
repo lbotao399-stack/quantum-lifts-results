@@ -1,13 +1,15 @@
 # A two-loop lift at level 70 in three colours
 
-[Formal setting](../README.md) · [First-image comparison](DESCENT.md) · [Two-root calculation](BLOCK.md) · [Cartan test of quantum fortuity](THRESHOLD.md) · [Replay](checks.txt)
+[Formal setting](../README.md) · [Scalar origin](ORIGIN.md) · [Exact second rank](PRODUCTS.md) · [The fifteen-plet](FIFTEEN.md) · [First-image comparison](DESCENT.md) · [Two-root calculation](BLOCK.md) · [Cartan test of quantum fortuity](THRESHOLD.md) · [Replay](checks.txt)
 
 In the [ordered relative complex](../../su3_window_20261221/RANKS.md#formal-differentials) of four-dimensional $\mathcal N=4$ $SU(3)$ Yang–Mills, the [open pair](../../su3_edge_20261224/EARLIER.md) has a nonzero second differential
 $$
  (19,8,8;0,0)_{22}\ \xrightarrow{\ d_2\ }\ (17,6,6;2,2)_{21},
  \qquad C=-1,\qquad j=70 .
 $$
-Here the three flavour counts are followed by the two dotted orders, the subscript counts letters and $C$ acts by minus transpose. The level is $j=2(E+J_L)$ in [physical charges](../../../guide/duality.md). The **entire first rank** out of this negative-sign source is 34. The second rank is at least one. The first lift removes a pair on classical cohomology. The second removes a pair after taking the cohomology of the first.
+Here the three flavour counts are followed by the two dotted orders, the subscript counts letters and $C$ acts by minus transpose. The level is $j=2(E+J_L)$ in [physical charges](../../../guide/duality.md). The **entire negative-sign source** has ranks 34 and 1 at the first two orders. Its dimensions are $125,91,90$ on the first three pages. All 90 threshold products survive to every order by the [product calculation](PRODUCTS.md). The first lift removes a pair on classical cohomology. The second removes a pair after taking the cohomology of the first.
+
+At level 68 the [scalar-origin calculation](ORIGIN.md) gives a 124-dimensional positive-sign source, one short of the unrestricted block. The [level-38 fifteen-plet](FIFTEEN.md) supplies the last of 89 polynomial threshold survivors.
 
 ## The source and its obstruction
 
@@ -54,6 +56,12 @@ Run with Python 3.11 or later, NumPy, python-flint and assertions enabled from t
 ~~~sh
 python3 -Bu check.py
 python3 -Bu cone.py
+set -eo pipefail
+for name in origin products fifteen
+do
+    echo "$name.py"
+    python3 -Bu "$name.py"
+done | diff -u endpoint.txt -
 ~~~
 
-[check.py](check.py) uses only the standard library and [the component rules](components.py). [cone.py](cone.py) regenerates the three-colour matrices. [checks.txt](checks.txt) gives their deterministic output. The optional [readback](extract.py) compares the supplied diagonal polynomial with the pinned diagram calculation using that repository's dependencies. The second differential and the existence of the block primitive use the linked tower theorems.
+[check.py](check.py) uses only the standard library and [the component rules](components.py). [cone.py](cone.py) regenerates the three-colour matrices. [checks.txt](checks.txt) gives their deterministic output. The [additional output](endpoint.txt) checks both source dimensions, the products and the discriminant. The optional [readback](extract.py) compares the supplied diagonal polynomial with the pinned diagram calculation using that repository's dependencies. The second differential and the existence of the block primitive use the linked tower theorems.
