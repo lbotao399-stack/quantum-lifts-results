@@ -44,7 +44,7 @@ For [the three-colour lift at level 72](../algorithms/su3_residue_20261224/READM
 python3 -B algorithms/su3_residue_20261224/check.py
 ~~~
 
-For the [short product at the same level](../algorithms/su3_edge_20261224/README.md), add SymPy. The [pinned replay](../algorithms/su3_edge_20261224/receipt.txt) checks the polynomial extension, the length-eight restriction, the cubic on field strengths and the bound of three on the [unresolved quotient at level 70](../algorithms/su3_edge_20261224/EARLIER.md).
+For the [short product at the same level](../algorithms/su3_edge_20261224/README.md), add SymPy. The [pinned replay](../algorithms/su3_edge_20261224/receipt.txt) checks the polynomial extension, the length-eight restriction, the cubic on field strengths and the [original bound at level 70](../algorithms/su3_edge_20261224/EARLIER.md). The [new replay at 68 and 70](../algorithms/duality_20261225/diagonal/README.md#replay) includes the first correction and exact second ranks.
 
 ~~~sh
 python3 -B algorithms/su3_edge_20261224/check.py

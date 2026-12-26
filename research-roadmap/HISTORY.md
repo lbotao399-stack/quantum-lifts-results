@@ -1,5 +1,9 @@
 # Roadmap history
 
+## 2026-12-26 — The second image at 68 in three colours
+
+The [classical correction](../algorithms/duality_20261225/diagonal/REGULAR.md) absorbs a term that no product of translated quadratics can absorb. This gives [$716\to682\to681$](../algorithms/duality_20261225/diagonal/SHORT.md) on the specified undotted source across both signs. The same argument gives a second image for every positive excitation at $48+20m$, with 66 flavour components at 68 and 396 at 72 before odd translations. [Replay](../algorithms/duality_20261225/diagonal/regular.txt). Score unchanged.
+
 ## 2026-12-26 — Local spectra and instantons
 
 The [rank-four calculation](../algorithms/duality_20261225/level34/README.md) gives agreement through level 34 at all 91,327 charge positions for states and for protected products after division. The [growing charge range](../algorithms/duality_20261225/window/README.md) gives one primitive at $4r+14$ and the [support calculation](../algorithms/duality_20261225/scalar/LOCUS.md) identifies the rank-four collision locus. [Two-loop tests in three colours](../algorithms/duality_20261225/finite/TWO.md) and the [connected cubic calculation](../algorithms/quantum_fortuity_20261224/connected/README.md) keep track of products and independent generators. The [integrated four-point calculation](../algorithms/duality_20261225/fourpoint/README.md) derives the classical-group lattice modes at every charge from the sphere measures. It leaves the nonperturbative supercharge open. Score unchanged.

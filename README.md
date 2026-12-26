@@ -50,7 +50,7 @@ In [superconformal $SU(N)$ QCD](algorithms/quantum_fortuity_20261224/baryons/REA
 
 ## The two-loop lift
 
-At [level 70 in $SU(3)$](algorithms/duality_20261225/diagonal/README.md) the full negative-sign source $(19,8,8;0,0)_{22}$ has dimensions $125\to91\to90$. The [90 survivors](algorithms/duality_20261225/diagonal/PRODUCTS.md) lift to all formal orders. The rank-one second differential gives 78 images under flavour rotations. The calculation uses the [first quantum Cartan restriction](algorithms/duality_20261225/diagonal/THRESHOLD.md) of a threshold class whose ordinary restriction is zero.
+In [$SU(3)$ at 68 and 70](algorithms/duality_20261225/diagonal/README.md) two source weights have dimensions $716\to682\to681$ and $844\to810\to809$ across both signs. Flavour rotations give 66 and 78 second images respectively. The [level-68 proof](algorithms/duality_20261225/diagonal/SHORT.md) uses a [classical correction outside translated quadratic products](algorithms/duality_20261225/diagonal/REGULAR.md).
 
 At [level 68](algorithms/duality_20261225/diagonal/ORIGIN.md) exactly 124 of the 125 positive-sign block directions extend to polynomial classes. The [level-38 fifteen-plet](algorithms/duality_20261225/diagonal/FIFTEEN.md) supplies the last of 89 threshold survivors. Its fixed generator has classical scalar discriminant exponent two, reduced to one by a change of representative modulo products.
 

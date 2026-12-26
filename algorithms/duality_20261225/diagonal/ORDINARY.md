@@ -10,8 +10,8 @@ Use the [ordered relative complex](../../su3_window_20261221/RANKS.md#formal-dif
 | 70 | 19 | $-$ | 125 | 91 | 90 | 0 |
 | 70 | 19 | Both | 844 | 810 | 809 | 719 |
 | 68 | 18 | $-$ | 592 | 592 | 592 | 592 |
-| 68 | 18 | $+$ | 124 | 89 or 90 | 89 | 0 |
-| 68 | 18 | Both | 716 | 681 or 682 | 681 | 592 |
+| 68 | 18 | $+$ | 124 | 90 | 89 | 0 |
+| 68 | 18 | Both | 716 | 682 | 681 | 592 |
 
 The [projection](../../quantum_fortuity_20261224/THRESHOLD.md#what-the-projection-measures) keeps the zero-dot leading terms. Higher dotted leading terms at the same physical charges are outside this count. In particular the 89 and 90 are dimensions modulo stable products, including products of lower fortuitous classes and their translates.
 
@@ -72,7 +72,7 @@ $$
 $$
 Both dimensions are attained by the [listed products](ordinary.json.gz) of translated polarized quadratic and cubic traces. The [replay](ordinary.py) constructs their exterior polynomials in the cyclic frame over $1\,000\,003$ and reverses the order and uses both split coordinates over $1\,000\,033$. A full modular minor suffices in either calculation. Every product has a closed marked lift, with no incoming differential at zero dots.
 
-The other sign at 70 follows from the [threshold construction](PRODUCTS.md). At 68 the [polynomial source](ORIGIN.md) has dimension 124 with 89 [completed threshold directions](FIFTEEN.md). The 34 first images remain independent under restriction, and the last possible class restricts to $t^8 w^2 O_1$ up to threshold terms. If this class survives the first differential, the [two-graviton detector](../../collision_multiplets_20261224/PRODUCT.md#direct-contribution-and-numerical-detector) on its pure spectator coefficient gives a nonzero second differential. The added term $t^2(\rho D_3)^4 O_0$ has pure scalar degree at most six. This proves the final counts even before deciding the order of the last image.
+The other sign at 70 follows from the [threshold construction](PRODUCTS.md). At 68 the [polynomial source](ORIGIN.md) has dimension 124 with 89 [completed threshold directions](FIFTEEN.md). The 34 first images remain independent under restriction, and the last possible class restricts to $t^8 w^2 O_1$ up to threshold terms. The [regular scalar slice and the 90-column calculation](SHORT.md) prove first closure. The [two-graviton detector](../../collision_multiplets_20261224/PRODUCT.md#direct-contribution-and-numerical-detector) on its pure spectator coefficient gives a nonzero second differential. The added term $t^2(\rho D_3)^4 O_0$ has pure scalar degree at most six.
 
 ## Reproduction
 
