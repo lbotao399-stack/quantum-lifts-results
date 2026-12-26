@@ -1,0 +1,34 @@
+# What restores agreement under S-duality?
+
+[Calculation catalogue](../README.md) · [Charge conventions](../../guide/duality.md) · [State tables](level34/CHECKS.md#tables) · [Instanton calculation](fourpoint/README.md)
+
+In four-dimensional $\mathcal N=4$ Yang–Mills there are three different comparisons. The supercharge can remove pairs of classical states. Products of protected traces can vanish to positive order and become independent after division. Instantons contribute Fourier modes of correlation functions. The following calculations separate these effects.
+
+## Local operators
+
+Take $Sp(r)=USp(2r)$ and compare it with $SO(2r+1)$. Use level $j=2(E+J_L)$, with radial energy $E$ and left spin weight $J_L$. In the [ordered relative complex](../n4_d2_20261219/WARD.md) retain every allowed derivative and homogeneous correction. Mark the defining protected traces, their simultaneous translations and all their products. Remove state torsion and allow division by the formal loop parameter $\hbar$.
+
+| All physical charges through the stated level | Charge positions | Survivors at either end | Marked at either end | Outside |
+|---|---:|---:|---:|---:|
+| [Rank three through 30](../so7_sp3_mixed_20261223/README.md) | 51,784 | 20,623,082 | 20,622,212 | 870 |
+| [Rank four through 34](level34/README.md) | 91,327 | 198,308,979 | 198,306,334 | 2,645 |
+
+At rank four the first state differential removes $136\,563$ pairs on the orthogonal side. The number of unequal state dimensions goes from $5\,188$ to zero. On the surviving states there are $1\,542$ mismatches of leading product rank. [Simple zeros](level34/MARKED.md) leave 47, and double zeros remove the last 47. These counts refer to charge positions. The dimensions in the table count components including descendants. Neither count measures the number of generators.
+
+The two marked algebras have the same $16\,121\,453$ relations through 34. Of the 60 products of the first unmarked multiplet with the six quadratic scalars, [45 survive outside](mixed/README.md), and 15 lie inside the marked algebra. The [extension criterion](mixed/RIGID.md) reduces the full algebra comparison to one line in a two-dimensional multiplicity space. The [two direct calculations](mixed/line/README.md) give the same line at seven primes. Equality of the lines over the rationals remains open. At rank three [both multiplication tensors](../so7_sp3_mixed_20261223/TENSOR.md) are known over the rationals.
+
+## Beyond a fixed level
+
+* At every $r\ge3$, let $(a,b,c)$ be the decreasing compact highest triple of the three $R_i+J_L$, where $R_i$ are internal charges. Through $4r+14$ with $b+c\le8$, the [all-spin calculation](window/README.md) gives equal state dimensions and equal marked kernels after division. Only one unmarked multiplet occurs. Its top has $(a,b,c)=(2r-1,4,4)$, $J_L=1$ and right spin zero. Its dimension is $(r-2)(2r-3)$. [Earlier boundary at $4r+12$](FAMILY.md) · [Reproduction](window/CHECKS.md).
+* Its [Cartan restriction](support/README.md) can be set to zero to every order. [Removing one plane](descent/README.md) recovers the previous rank. At four the scalar module modulo marked products is [supported on three zero triples](scalar/LOCUS.md). From rank six on, [all polynomial dressings by the quadratics](scalar/README.md) are independent in this quotient.
+* For $SU(3)$ the [two-loop construction](finite/TWO.md) starts at level 72. At 76 a second independently polarized scalar gives a space of 546 products on which the induced second differential is injective. The direct $Q_2$ term is required for closure even when a detector kills its contribution separately.
+
+## Nonperturbative comparison
+
+[57 index tests](interior/INDEX.md) compare the alternating counts with direct gauge integrals. Opposite signs can cancel. To draw conclusions about the **unsigned** spectrum at real couplings see the [weak-ray conditions](level34/WEAK.md) and the additional [analytic assumptions for generic inverse couplings](interior/README.md). They allow jumps at special interior points.
+
+For an independent physical observable use the [integrated stress-tensor four-point function](fourpoint/README.md). Starting with the sphere localization measures, the [unitary residue argument](fourpoint/UNITARY.md) and [orthogonal and symplectic contours](fourpoint/ALL.md) give the root lattice sum at every finite classical rank and instanton number. The sums exchange under root–coroot duality. The perturbative zero mode alone fails the coupling transformation. For exceptional algebras the [zero mode](fourpoint/ZERO.md) and a [conditional all-charge comparison](fourpoint/GEOMETRY.md) are available. This observable gives no instanton matrix element of the local supercharge.
+
+## Less supersymmetry
+
+An [octahedral flavour gauging](finite/README.md) removes the primitive at level 30 and leaves one of its products at level 34 as a generator in each daughter. In a separate, connected $\mathcal N=1$ four-colour theory with three adjoints and a sum-of-cubes potential, [three nested integrals](../quantum_fortuity_20261224/connected/README.md) detect primitive states outside the higher-colour image under the stated weak-cusp hypotheses. A fourth extends.

@@ -1,6 +1,6 @@
 # The mixed line cannot be moved by changing the ten generators
 
-[Questions](../LINE_TEST.md) · [Input changes](../MIXED_LIFT_TEST.md) · [Products](README.md) · [Common algebra](../level34/MARKED.md) · [Checks](rigid.txt)
+[Questions](../LINE_TEST.md) · [Input changes](../MIXED_LIFT_TEST.md) · [Products](README.md) · [Common algebra](../level34/MARKED.md) · [Checks](rigid.txt) · [Direct coefficient tests](line/README.md)
 
 Work through level 34 with the defining traces and all their translations fixed, over the Laurent field in the formal loop parameter $\hbar$. At rank four take the [zero-Cartan lifts](../support/README.md) of the two first primitive multiplets. In the three-dimensional flavour space $V$ these are copies of $S^3V$, with the common determinant factor suppressed. Write $L$ for the quadratic in $S^2 V$ and use the [mixed map](README.md#the-three-tests) modulo the marked span. Its kernel is the fifteen-dimensional representation with rows $(3,2)$.
 
