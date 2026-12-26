@@ -1,0 +1,39 @@
+SO7 base DCCB 10 26 family 420 DCCB=171 DCCBA=42 DDCB=66 DDDB=1 ECCB=132 EDCB=8
+SO7 base ECCAA 10 28 family 450 ECCAA=396 EDCAA=24 FCCAA=30
+SO7 EDCB 10 1 -1 FED 12 translated
+SO7 EDCB 10 1 0 EDCB 11 translated
+SO7 EDCB 11 1 0 EDCB 12 divided
+SO7 EDCB 11 1 1 DCBBB 11 divided
+SO7 FCCB 11 1 0 FCCB 12 divided
+SO7 FCCB 11 1 1 EBBBB 11 divided
+SO7 tests 49 nonempty 22 {'translated': 2, 'divided': 4}
+SO7 inputs to DCCB 10 [('DCCB', 10, 13, 7)]
+SO7 inputs to ECCAA 10 [('ECCAA', 10, 87, 16)]
+SO7 states, pairs, final, leading, simple, outside 20642218 9568 20623082 20620824 1388 870
+Sp3 base CBBBB 9 26 family 420 CBBBB=171 CBBBBA=42 CCBBB=66 CCCBB=1 DBBBB=132 DCBBB=8
+Sp3 base ECCAA 10 28 family 450 ECCAA=396 EDCAA=24 FCCAA=30
+Sp3 DCBBB 9 1 -2 FED 12 translated
+Sp3 DCBBB 9 1 -1 EDCB 11 translated
+Sp3 ECCB 9 1 1 DBBBB 9 divided
+Sp3 EDCB 11 1 0 EDCB 12 divided
+Sp3 EDCB 11 1 1 DCBBB 11 divided
+Sp3 FCCB 11 2 0 FCCB 12 divided
+Sp3 FCCB 11 2 1 EBBBB 11 divided
+Sp3 tests 75 nonempty 33 {'translated': 2, 'divided': 5}
+Sp3 inputs to CBBBB 9 [('DCCB', 10, 13, 7)]
+Sp3 inputs to ECCAA 10 [('ECCAA', 10, 87, 16)]
+Sp3 states, pairs, final, leading, simple, outside 20623082 0 20623082 20616249 5963 870
+EDCB nonzero coordinates -2048/105 -11773411328/13365
+FCCB nonzero coordinates -2048/105 -11773411328/13365
+251 6 b8915786464fcff5b8f59ef9f07c7defd5e889b5a5c108f15faafcf71545c3e3 3ee89872f88333933d9cd05251bdd2179b2d6ef5c6b3012cb8209887eb86757a
+251 3 05af48c9dd20dc9a1bc50acc8ad0815838ec9556867e91e1eee0b596b6a6197a 5e1226c40543a0fe0b8a3ab17e7324699344520f042433794146e983bab96ce4
+251 DCCB-10 large, diagonal, translations, products, joint (13, 6, 5, 3, 7)
+parents [('CCBB', 8, 1, 1), ('DCBA', 8, 1, 1), ('DCBB', 10, 4, 4), ('DCC', 8, 1, 1), ('DCCA', 10, 1, 1)]
+251 ECCAA-10 large, diagonal, translations, products, joint (87, 71, 14, 3, 16)
+parents [('DCBAA', 8, 1, 1), ('DCCA', 8, 1, 1), ('DCCAA', 10, 3, 3), ('ECBA', 8, 1, 1), ('ECBAA', 10, 9, 9), ('ECCA', 10, 9, 9)]
+239 6 df3f09d1c2d0c3b211c2d324611371ec1f2cd274a91982f6faba59308caf711e 8994a5666c1d4260103b6e67bef6e7e791baceb8851adfa0d76157380a7796ca
+239 3 814e4f80266c2d0727f3a213c0cd4a6d5e0f89eb61c560e669f908d6b41a2f4a 2b5816897ad8f5e303c3e05338dcab756f591349550612f625eba6965142050d
+239 DCCB-10 large, diagonal, translations, products, joint (13, 6, 5, 3, 7)
+parents [('CCBB', 8, 1, 1), ('DCBA', 8, 1, 1), ('DCBB', 10, 4, 4), ('DCC', 8, 1, 1), ('DCCA', 10, 1, 1)]
+239 ECCAA-10 large, diagonal, translations, products, joint (87, 71, 14, 3, 16)
+parents [('DCBAA', 8, 1, 1), ('DCCA', 8, 1, 1), ('DCCAA', 10, 3, 3), ('ECBA', 8, 1, 1), ('ECBAA', 10, 9, 9), ('ECCA', 10, 9, 9)]

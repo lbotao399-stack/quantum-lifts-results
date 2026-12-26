@@ -1,0 +1,107 @@
+1 B 0 1 vertices 2 types [((2, 0, 0), 2)] profiles 2 terms 2 degree 0
+(-2,) 2
+(2,) -2
+1 B 0 0 vertices 2 types [((1, 0, 0), 2)] profiles 1 terms 1 degree 0
+(1,) 0,2
+B 1 rank -2 constant 3/4 axial groups 1 ok
+1 C 0 0 vertices 2 types [((1, 0, 0), 2)] profiles 1 terms 1 degree 0
+(1,) 0,-2
+C 2 rank -2 constant -3/4 axial groups 1 ok
+1 D 0 0 vertices 2 types [((1, 0, 0), 2)] profiles 1 terms 1 degree 0
+(1,) 0,2
+D 1 rank -2 constant -1/4 axial groups 1 ok
+1 C 1 0 vertices 6 types [((1, 0, 0), 4)] profiles 1 terms 1 degree 0
+(2,) 0,2
+C 3 rank 0 constant -4/3 axial groups 1 ok
+2 B 0 1 vertices 19 types [((1, 0, 0), 8)] profiles 2 terms 2 degree 0
+(-4, -2) 0,4,0
+(2, 4) 0,0,4
+2 B 0 0 vertices 27 types [((1, 0, 0), 6), ((2, 0, 0), 5)] profiles 2 terms 9 degree 1
+(0, 2) -1/2
+(1, 3) 0,-4,-12
+B 2 rank -3 constant 1/8 axial groups 2 ok
+2 C 0 0 vertices 27 types [((1, 0, 0), 6), ((2, 0, 0), 6)] profiles 2 terms 10 degree 2
+(1, 3) 0,4,12
+C 4 rank -3 constant -5/8 axial groups 2 ok
+2 D 0 0 vertices 27 types [((1, 0, 0), 10)] profiles 2 terms 6 degree 1
+(1, 3) 0,-4,-12
+D 2 rank -3 constant -3/8 axial groups 2 ok
+2 C 1 0 vertices 73 types [((1, 0, 0), 12), ((2, 0, 0), 8)] profiles 2 terms 8 degree 1
+(2, 4) 0,-4,-8
+C 5 rank 0 constant -6/5 axial groups 1 ok
+3 B 0 1 vertices 208 types [((1, 0, 0), 24), ((2, 0, 0), 14)] profiles 3 terms 16 degree 1
+(-6, -4, -2) 0,16,8,0
+(2, 4, 6) 0,0,8,16
+3 B 0 0 vertices 331 types [((1, 0, 0), 56)] profiles 2 terms 53 degree 4
+(1, 1, 3) 0,64,0,32
+(1, 3, 5) 0,-8,-24,-40
+B 3 rank -8/3 constant 1 axial groups 2 ok
+3 C 0 0 vertices 331 types [((1, 0, 0), 56)] profiles 2 terms 53 degree 4
+(1, 1, 3) 0,-64,0,-32
+(1, 3, 5) 0,8,24,40
+C 6 rank -8/3 constant -1 axial groups 2 ok
+3 D 0 0 vertices 331 types [((1, 0, 0), 56), ((2, 0, 0), 16)] profiles 4 terms 53 degree 4
+(1, 1, 3) 0,64,0,32
+(1, 3, 5) 0,-8,-24,-40
+D 3 rank -8/3 constant -1/3 axial groups 2 ok
+3 C 1 0 vertices 867 types [((1, 0, 0), 36), ((2, 0, 0), 48)] profiles 3 terms 33 degree 2
+(2, 4, 6) 0,-8,-16,-24
+C 7 rank 0 constant -8/7 axial groups 1 ok
+4 B 0 1 vertices 2319 types [((1, 0, 0), 72), ((2, 0, 0), 144)] profiles 6 terms 86 degree 2
+(-8, -6, -4, -2) 0,48,32,16,0
+(-6, -4, -4, -2) 32
+(2, 4, 4, 6) -32
+(2, 4, 6, 8) 0,0,16,32,48
+4 B 0 0 vertices 3777 types [((1, 0, 0), 154), ((2, 0, 0), 98)] profiles 3 terms 190 degree 6
+(0, 2, 2, 4) 0,0,-2,0,-1
+(1, 3, 5, 7) 0,-16,-48,-80,-112
+B 4 rank -7/2 constant -3/16 axial groups 2 ok
+4 C 0 0 vertices 3777 types [((1, 0, 0), 154), ((1, 1, 0), 4), ((2, 0, 0), 98)] profiles 3 terms 185 degree 7
+(1, 3, 5, 7) 0,16,48,80,112
+C 8 rank -7/2 constant -9/16 axial groups 2 ok
+4 D 0 0 vertices 3777 types [((1, 0, 0), 138), ((2, 0, 0), 146)] profiles 5 terms 183 degree 6
+(1, 3, 5, 7) 0,-16,-48,-80,-112
+D 4 rank -7/2 constant -7/16 axial groups 2 ok
+4 C 1 0 vertices 10218 types [((1, 0, 0), 108), ((2, 0, 0), 662), ((2, 1, 0), 4)] profiles 6 terms 227 degree 13
+(0, 2, 2, 4) 3
+(2, 4, 6, 8) 0,-16,-32,-48,-64
+C 9 rank 0 constant -13/9 axial groups 2 ok
+5 B 0 1 vertices 26110 types [((1, 0, 0), 216), ((2, 0, 0), 378)] profiles 5 terms 190 degree 2
+(-10, -8, -6, -4, -2) 0,128,96,64,32,0
+(2, 4, 6, 8, 10) 0,0,32,64,96,128
+5 B 0 0 vertices 43654 types [((1, 0, 0), 758), ((1, 1, 0), 20), ((2, 0, 0), 752)] profiles 5 terms 1298 degree 23
+(1, 1, 3, 3, 5) 0,-256,0,-768,0,-384
+(1, 3, 5, 7, 9) 0,-32,-96,-160,-224,-288
+B 5 rank -12/5 constant 9/10 axial groups 2 ok
+5 C 0 0 vertices 43654 types [((1, 0, 0), 758), ((1, 1, 0), 20), ((2, 0, 0), 762), ((2, 1, 0), 16)] profiles 5 terms 1296 degree 22
+(1, 1, 3, 3, 5) 0,256,0,768,0,384
+(1, 3, 5, 7, 9) 0,32,96,160,224,288
+C 10 rank -12/5 constant -9/10 axial groups 2 ok
+5 D 0 0 vertices 43654 types [((1, 0, 0), 758), ((1, 1, 0), 20), ((2, 0, 0), 974)] profiles 8 terms 1286 degree 23
+(1, 1, 3, 3, 5) 0,-256,0,-768,0,-384
+(1, 3, 5, 7, 9) 0,-32,-96,-160,-224,-288
+D 5 rank -12/5 constant -3/10 axial groups 2 ok
+5 C 1 0 vertices 121515 types [((1, 0, 0), 324), ((2, 0, 0), 1736)] profiles 7 terms 328 degree 7
+(2, 4, 6, 8, 10) 0,-32,-64,-96,-128,-160
+C 11 rank 0 constant -12/11 axial groups 1 ok
+6 B 0 1 vertices 296720 types [((1, 0, 0), 1872), ((1, 1, 0), 8), ((2, 0, 0), 3160), ((2, 1, 0), 40)] profiles 10 terms 2360 degree 15
+(-12, -10, -8, -6, -4, -2) 0,320,256,192,128,64,0
+(-8, -6, -6, -4, -4, -2) 0,-64,-128,0,0,0,0
+(2, 4, 4, 6, 6, 8) 0,0,0,0,-128,0,-64
+(2, 4, 6, 8, 10, 12) 0,0,64,128,192,256,320
+6 B 0 0 vertices 509947 types [((1, 0, 0), 5852), ((1, 0, 1), 44), ((1, 1, 0), 236), ((1, 2, 0), 16), ((2, 0, 0), 4598), ((2, 1, 0), 56)] profiles 8 terms 13096 degree 44
+(0, 2, 2, 4, 4, 6) 0,0,-8,0,-16,0,-8
+(1, 1, 1, 3, 3, 5) 0,3072,0,0,2048,0,1024
+(1, 3, 5, 7, 9, 11) 0,-64,-192,-320,-448,-576,-704
+B 6 rank -4 constant 1/6 axial groups 3 ok
+6 C 0 0 vertices 509947 types [((1, 0, 0), 5972), ((1, 0, 1), 52), ((1, 1, 0), 336), ((1, 2, 0), 16), ((2, 0, 0), 4644), ((2, 1, 0), 104)] profiles 8 terms 13552 degree 42
+(1, 1, 1, 3, 3, 5) 0,-3072,0,0,-2048,0,-1024
+(1, 3, 5, 7, 9, 11) 0,64,192,320,448,576,704
+C 12 rank -4 constant -5/6 axial groups 3 ok
+6 D 0 0 vertices 509947 types [((1, 0, 0), 5632), ((1, 0, 1), 44), ((1, 1, 0), 232), ((1, 2, 0), 16), ((2, 0, 0), 6368), ((2, 0, 1), 16), ((2, 1, 0), 96)] profiles 11 terms 13458 degree 44
+(1, 1, 1, 3, 3, 5) 0,3072,0,0,2048,0,1024
+(1, 3, 5, 7, 9, 11) 0,-64,-192,-320,-448,-576,-704
+D 6 rank -4 constant -1/2 axial groups 3 ok
+6 C 1 0 vertices 1453382 types [((1, 0, 0), 972), ((2, 0, 0), 8564), ((2, 1, 0), 88)] profiles 9 terms 786 degree 16
+(2, 4, 6, 8, 10, 12) 0,-64,-128,-192,-256,-320,-384
+C 13 rank 0 constant -14/13 axial groups 1 ok

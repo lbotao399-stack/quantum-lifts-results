@@ -2,6 +2,8 @@
 
 [Product at 72](README.md) · [Extension](EXTENSION.md) · [Remaining diagonal test](preceding.py) · [Explicit extra relations](lowerings.tsv)
 
+The [corrected Cartan calculation](../duality_20261225/diagonal/README.md) resolves this test and proves a nonzero second image. The original upper bound follows.
+
 The first row of the extension theorem with $B=8$ gives a classical class with
 $$
  (19,8,8;0,0)_{22},\qquad C=-1,\qquad \rho[U]=t^9 w^2 O_1.
@@ -14,4 +16,4 @@ $$
 $$
 In the file the letter labels are those of [the earlier word order](../su3_residue_20261224/DIAGONAL.md#word-order-and-quadratic-products). An arrow replaces its first slot by its second, with the graded Leibniz sign. A swap adds the image of the indicated word under interchanging the two dots or flavours two and three. These sums are orthogonal to the desired class. A spin singlet at dotted weight $(1,1)$ has exchange eigenvalue minus, as does a flavour singlet on slots two and three at weight $(7,7)$ by the seventh determinant power. The additional columns thus use only the annihilations from [the highest-vector proof](../su3_residue_20261224/FIRST.md#which-part-of-the-first-target-is-needed).
 
-The three dimensions are an upper bound. The calculation has established neither that these directions are polynomial classes nor that the actual first image pairs with any of them. If the first equation can be solved, the block detector already forces a nonzero second differential to $(17,6,6;2,2)_{21}$. This conditional pair is excluded from the counts.
+The three dimensions are an upper bound. The upper bound alone establishes neither that these directions are polynomial classes nor that the actual first image pairs with any of them. If the first equation can be solved, the block detector already forces a nonzero second differential to $(17,6,6;2,2)_{21}$. This conditional pair is excluded from the counts.

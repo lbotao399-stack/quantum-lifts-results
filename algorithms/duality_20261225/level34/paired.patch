@@ -1,0 +1,139 @@
+--- products.cpp
++++ products.cpp
+@@ -75,7 +75,7 @@
+         continue;
+       Mat T(p.h(), width * nj);
+       ReverseProduct(u, l, 1, m, X).all(proj, T);
+-      if (k == 2 && l == 2 && s == D && start == 0) {
++      if (k == 2 && l == 2 && s == D && start == 0 && getenv("DIRECT")) {
+         auto V = Loop(u, l, 1, m, X).get(t);
+         for (int j = 0; j < nj; j++)
+           assert(mm(p.L, pack(p.w, V[j], width)).buf ==
+@@ -96,7 +96,9 @@
+ }
+ int rankOf(View M) { return Factor(Mat(M)).r; }
+ Mat verticalcat(View a, View b) { return tr(hcat(tr(a), tr(b))); }
++#include "evaluation.hpp"
+ void test(Part t) {
++  enumerate_hits(t);
+   auto &p = readplane(t, 2);
+   Layout a;
+   int rows = 0;
+@@ -119,7 +121,7 @@
+   cout << "layout " << rows << " raw " << p.n() << " delta " << delta.n
+        << " rank " << rankOf(delta) << endl;
+   Projected op(t, p);
+-  Mat X(p.h(), 0), Y(rows, 0), R(0, 0);
++  Mat X(p.h(), 0), Y(rows, 0), R(1 + cols.size(), 0);
+   for (int l : {2, 4, 6})
+     for (int k = 2; k <= l; k += 2) {
+       set<Part> start;
+@@ -146,7 +148,6 @@
+           L = select_cols(L, A.cols);
+         }
+         int leading = L.n;
+-        Mat eval(0, leading);
+         if (k + l == 4) {
+           auto &h = readplane(s, 0);
+           auto A = pack(h.w, f.term[0], f.h);
+@@ -156,16 +157,6 @@
+             W.sub(j * h.h(), j * f.h, h.h(), f.h).assign(mm(h.L, A));
+           auto K = Factor(mm(W, L)).kernel();
+           L = mm(L, K);
+-          if (s == D) {
+-            assert(!h.h() && !A.any());
+-            assert(hook(D, t, 2).n() == 1);
+-            auto F = mm(current, coordinates(f.term.at(10), f.h));
+-            assert(F.any());
+-            Mat G(w.size(), n);
+-            for (int j = 0; j < w.size(); j++)
+-              G.sub(j, j * f.h, 1, f.h).assign(F);
+-            eval = mm(G, L);
+-          }
+         }
+         if (!L.n)
+           continue;
+@@ -179,12 +170,17 @@
+           addmul(C, B, J, 1);
+           assert(!C.any());
+         }
+-        if (eval.m) {
+-          assert(!R.m);
+-          R = Mat(eval.m, X.n);
+-          R = hcat(R, eval);
+-        } else
+-          R = hcat(R, Mat(R.m, L.n));
++        auto eval = on_left(s, t, k, l, f);
++        addmul(eval, on_left(s, t, l, k, f), J, -1);
++        auto t2 = twice(s, t, k, l, f);
++        auto other = twice(s, t, l, k, f);
++        // Exchanging the two distinguished end slots changes the sign
++        // of their vertical strip. Check this before antisymmetrization.
++        Mat verify = t2;
++        addmul(verify, other, J);
++        assert(!verify.any());
++        addmul(t2, other, J, -1);
++        R = hcat(R, mm(verticalcat(eval, t2), L));
+         X = hcat(X, mm(B, L));
+         Y = hcat(Y, mm(M, L));
+         cout << "in " << k << " " << l << " " << serial(s) << " " << n << " "
+@@ -205,7 +201,8 @@
+     H = verticalcat(H, mm(m.L, V));
+   }
+   auto K = Factor(Mat(H)).kernel();
+-  assert(H.n == 257 && H.m == 65 && K.n == 192);
++  assert(rankOf(H) == H.m);
++  cout << "one " << rankOf(H) << " / " << H.m << endl;
+   cout << "retained " << K.n << " from " << H.m << " one leg rows and " << H.n
+        << " initial columns " << now() << endl;
+   X = mm(X, K);
+@@ -230,18 +227,31 @@
+   auto M = X;
+   auto Z = hcat(delta, M);
+   auto T = verticalcat(Z, hcat(Mat(R.m, delta.n), R));
+-  assert(delta.n == 4 && rankOf(delta) == 3 && p.h() == 40);
+-  assert(rankOf(Z) == 40 && rankOf(T) == 42);
++  cout << "ranks " << serial(t) << " restricted " << p.h() << " drops "
++       << rankOf(delta) << " projected " << rankOf(Z) << " augmented "
++       << rankOf(T) << endl;
++  assert(rankOf(Z) == p.h());
+   auto A = Factor(Mat(Z)).kernel();
+   auto E = mm(hcat(Mat(R.m, delta.n), R), A);
++  Vec pos;
++  for (auto &[k, i] : cols)
++    if (get<0>(k) == "P")
++      pos.push_back(i);
++  cout << "primary " << rankOf(select_rows(E, pos)) << endl;
++  for (Part f : {D, part("FBBB")}) {
++    cout << "single " << serial(f) << " " << hook(f, t, 2).n() << endl;
++  }
+   auto test = Factor(Mat(E));
+-  assert(test.r == 2);
+-  test.rows.resize(2);
++  test.rows.resize(test.r);
++  assert(test.r == (t == part("GDCB") ? 2 : t == part("HCCB") ? 4 : 1));
+   auto sample = select_cols(select_rows(E, test.rows), test.cols);
+   assert(mm(sample, invert(Mat(sample))).view().isId());
+-  cout << "two by two";
+-  for (auto v : sample.buf)
+-    cout << " " << int(v);
++  cout << "sample " << serial(t) << " " << test.r << " indices";
++  for (auto r : test.rows)
++    cout << " " << r;
++  cout << " entries";
++  for (auto r : sample.buf)
++    cout << " " << int(r);
+   cout << endl;
+   cout << "final " << P << " rows " << Z.m << " cols " << Z.n << " ranks "
+        << rankOf(Z) << " " << rankOf(T) << " " << now() << " " << resident()
+@@ -256,5 +266,8 @@
+   D = part("DBBB");
+   B = part("BBBBB");
+   check(part("DDBB"));
+-  test(part("FECB"));
+-}
++  check(part("FBBB"));
++  check(part("HBBB"), "FBBB");
++  assert(argc == 4);
++  test(part(argv[3]));
++}

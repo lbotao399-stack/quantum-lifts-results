@@ -7,7 +7,7 @@ $$
 [\Delta x]\ne0,\qquad
 \min\{k\geq 0:[\Delta^k x]=0\}\geq 2 .
 $$
-The minimum exists. Its exact value remains open. This statement concerns the chosen class. The calculation leaves open what happens after adding arbitrary proper products.
+The [later block calculation](../../duality_20261225/diagonal/FIFTEEN.md) proves that the minimum is two for the saved class and can be reduced to one by adding proper products.
 
 ## Two injections at level 50
 

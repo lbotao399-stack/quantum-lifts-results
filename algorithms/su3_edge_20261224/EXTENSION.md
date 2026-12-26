@@ -11,7 +11,7 @@ At the following first counts a block class with zero diagonal in this sign exte
 | $3B-5$ | none |
 | $3B-6$ | a scalar multiple of $(\rho D_3)^{B-4}t^2 O_0$ |
 
-The coordinate $t$ multiplies $\operatorname{diag}(1,1,-2)$ in the first scalar. The [threshold primary](https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams/blob/80e37571ef9e3e5f15d2292c3cfa5f3610c4165a/subject/physics/bps/tower/README.md#the-primary) is $O_0$. The possible addition is harmless for the two-graviton test. The proof permits a vanishing coefficient.
+The coordinate $t$ multiplies $\operatorname{diag}(1,1,-2)$ in the first scalar. The [threshold primary](https://github.com/lbotao399-stack/holomorphic-topological-feynman-diagrams/blob/80e37571ef9e3e5f15d2292c3cfa5f3610c4165a/subject/physics/bps/tower/README.md#the-primary) is $O_0$. The possible addition is harmless for the two-graviton test. The proof permits a vanishing coefficient. For $B=8$ the [later residue test](../duality_20261225/diagonal/ORIGIN.md) proves uniqueness of the coefficient for every block input.
 
 ## Reduction to four residual units
 

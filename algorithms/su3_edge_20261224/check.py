@@ -19,7 +19,9 @@ def run():
     dressing.run()
     direct.run()
     preceding.run()
-    print("Short product checks passed. Level 70 first image remains open.")
+    print(
+        "Short product checks passed. See duality_20261225/diagonal for the level 70 first image."
+    )
 
 
 if __name__ == "__main__":

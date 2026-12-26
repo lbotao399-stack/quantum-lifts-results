@@ -1,0 +1,9 @@
+# Gauging a finite flavour group before removing products
+
+[Earlier sign projection](../quantum_fortuity_20261224/GAUGING.md) · [Mixed products](mixed/README.md) · [Interior question](INTERIOR_TEST.md)
+
+Test the signed pair at rank four through level 34, now with finite gaugings inside the three-flavour symmetry that fixes the chosen supercharge. Use local operators on a linking three-sphere and the inherited invariant rank image. Include nonabelian groups with a two-dimensional determinant-one representation and a trivial line, and groups with an irreducible real rotation triplet. Check the anomaly condition before using each gauging. The target is a set of interacting examples with eight or four real Poincaré supercharges. These comparisons descend from the parent and do not assume or establish a duality for extended defects.
+
+First compute all surviving dimensions, the leading ranks, the two valuations and the components outside the invariant rank image. Compare two independent character calculations and check explicitly whether any double product zero remains. For a nontrivial test of the algebra, distinguish the projection of the parent proper-product span from the span of products of invariant lower local states. In particular the first mixed map on the quotient has parent domain of dimension 60 and a 15-dimensional kernel. At its invariant part compute the actual image of the two invariant factors, and compare with all invariant outputs of the parent multiplication. A strict difference can give new generators even though projection is exact as a functor of vector spaces. Account for lower translations when making a generator claim.
+
+An interior extension may use the separately stated analytic hypotheses. Product ranks of charged composites cannot be inferred from their survival alone.

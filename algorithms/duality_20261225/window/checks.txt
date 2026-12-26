@@ -1,0 +1,718 @@
+python3 -B window/charges.py
+sha256 af2e955c80bb159a7d6e764919e4330c8bd90a985d3a5abe72c628570acc1748
+3672 skew comparisons through rank 43
+magnetic diagrams 25 50 59 40 13
+magnetic copies 55 360 435 175 17
+proper-factor test 25 50 64
+B 5 265 base diagrams
+C 4 239 base diagrams
+additional changing diagrams 351
+B 6 0 15 NE NDA MF MEA MDB MCC LG LFA LEB LDC KH KGA KFB KEC KDD
+B 6 1 20 LDAA KEAA KDBA KDAAA KCCA KCBB KCBAA JH JGA JFB JFAA JEC JEBA JEAAA JDD JDCA JDBB JDBAA JCCB JCCAA
+B 6 2 16 IH IGA IFB IFAA IEC IEBA IEAAA IDD IDCA IDBB IDBAA IDAAAA ICCB ICCAA ICBBA ICBAAA
+B 6 3 14 JF IG IFA HH HGA HFB HFAA HEC HEBA HEAAA HDD HDCA HDBB HDBAA
+B 6 4 7 HG HFA GGA GFB GFAA GEC GEBA
+B 7 0 11 OF OEA NG NFA NEB NDC MH MGA MFB MEC MDD
+B 7 1 12 MEAA LH LGA LFB LFAA LEC LEBA LEAAA LDD LDCA LDBB LDBAA
+B 7 2 7 KH KGA KFB KFAA KEC KEBA KEAAA
+B 7 3 5 KG JH JGA JFB JFAA
+B 7 4 2 IH IGA
+B 8 0 6 PG PFA OH OGA OFB OEC
+B 8 1 4 NH NGA NFB NFAA
+B 8 2 2 MH MGA
+B 8 3 1 LH
+B 9 0 2 QH QGA
+B 9 1 1 PH
+C 5 0 18 MD MCA LE LDA LCB KF KEA KDB KCC JG JFA JEB JDC IH IGA IFB IEC IDD
+C 5 1 25 KCAA JDAA JCBA JCAAA JBBB JBBAA IEAA IDBA IDAAA ICCA ICBB ICBAA HH HGA HFB HFAA HEC HEBA HEAAA HDD HDCA HDBB HDBAA HCCB HCCAA
+C 5 2 22 HCAAAA HBBBA HBBAAA GGA GFB GFAA GEC GEBA GEAAA GDD GDCA GDBB GDBAA GDAAAA GCCB GCCAA GCBBA GCBAAA GCAAAAA GBBBB GBBBAA GBBAAAA
+C 5 3 19 HF GG GFA FFB FFAA FEC FEBA FEAAA FDD FDCA FDBB FDBAA FDAAAA FCCB FCCAA FCBBA FCBAAA FBBBB FBBBAA
+C 5 4 17 GF GEA FFA FEB FEAA FDC FDBA EEC EEBA EEAAA EDD EDCA EDBB EDBAA EDAAAA ECCB ECBBA
+C 6 0 15 NE NDA MF MEA MDB MCC LG LFA LEB LDC KH KGA KFB KEC KDD
+C 6 1 20 LDAA KEAA KDBA KDAAA KCCA KCBB KCBAA JH JGA JFB JFAA JEC JEBA JEAAA JDD JDCA JDBB JDBAA JCCB JCCAA
+C 6 2 16 IH IGA IFB IFAA IEC IEBA IEAAA IDD IDCA IDBB IDBAA IDAAAA ICCB ICCAA ICBBA ICBAAA
+C 6 3 14 JF IG IFA HH HGA HFB HFAA HEC HEBA HEAAA HDD HDCA HDBB HDBAA
+C 6 4 7 HG HFA GGA GFB GFAA GEC GEBA
+C 7 0 11 OF OEA NG NFA NEB NDC MH MGA MFB MEC MDD
+C 7 1 12 MEAA LH LGA LFB LFAA LEC LEBA LEAAA LDD LDCA LDBB LDBAA
+C 7 2 7 KH KGA KFB KFAA KEC KEBA KEAAA
+C 7 3 5 KG JH JGA JFB JFAA
+C 7 4 2 IH IGA
+C 8 0 6 PG PFA OH OGA OFB OEC
+C 8 1 4 NH NGA NFB NFAA
+C 8 2 2 MH MGA
+C 8 3 1 LH
+C 9 0 2 QH QGA
+C 9 1 1 PH
+
+python3 -B window/resolution.py
+sha256 5fc5ae4ee28e37e232d831000ed82551ed13162cb5033132f5946e1bbcf2a5a8
+3672 skew comparisons through rank 43
+magnetic diagrams 25 50 59 40 13
+magnetic copies 55 360 435 175 17
+proper-factor test 25 50 64
+B 5 265 base diagrams
+C 4 239 base diagrams
+additional changing diagrams 351
+rank 5 B losses and additions at excess 3,2,1 [84, 5, 439, 10, 1447, 10]
+rank 6 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1464, 10]
+rank 7 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1465, 10]
+rank 8 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1465, 10]
+rank 4 C losses and additions at excess 3,2,1 [84, 0, 426, 1, 1349, 0]
+rank 5 C losses and additions at excess 3,2,1 [84, 0, 445, 1, 1457, 0]
+rank 6 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1474, 0]
+rank 7 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1475, 0]
+rank 8 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1475, 0]
+changed diagrams 95 {'symbols': 190, 'increment': 1317}
+rank six rows 814 1958385c9e4274099a167ca20bb3925c30af74447918ad94dfa115e1ef731471
+sources {'base': 504, 'first': 185, 'minors': 1361, 'changed': 351, 'unchanged': 1043, 'earlier': 1053}
+lower 5 GGA 121 2 2 2
+lower 5 HG 35 3 4 4
+lower 5 NA 0 2 3 3
+5 B ranks from 4,3,2,1 7 38 107 38 C gains 9 3 {'lower': 78, 'lower hits': 5}
+lower 6 IGA 135 5 6 7
+lower 6 IH 43 3 4 4
+lower 6 JG 36 4 6 7
+lower 6 PA 0 2 3 3
+6 B ranks from 4,3,2,1 7 38 111 43 C gains 9 3 {'lower': 85, 'lower hits': 5}
+lower 7 KGA 140 5 8 9
+lower 7 KH 44 4 6 7
+lower 7 LG 36 4 7 8
+lower 7 RA 0 2 3 3
+7 B ranks from 4,3,2,1 7 38 111 44 C gains 9 3 {'lower': 86, 'lower hits': 5}
+lower 8 MGA 141 5 8 9
+lower 8 MH 44 4 7 8
+lower 8 NG 36 4 7 8
+lower 8 TA 0 2 3 3
+8 B ranks from 4,3,2,1 7 38 111 44 C gains 9 3 {'lower': 86, 'lower hits': 5}
+lower 9 OGA 141 5 8 9
+lower 9 OH 44 4 7 8
+lower 9 PG 36 4 7 8
+lower 9 VA 0 2 3 3
+9 B ranks from 4,3,2,1 7 38 111 44 C gains 9 3 {'lower': 86, 'lower hits': 5}
+lengths.csv 4845 f0078fe34ea3648c10f95a59a506ff3d435e91390815e48855b2d27766b050fb
+
+python3 -B window/forcing.py
+sha256 9ed145efa2ba914d5a3ca9b0992c1f753c8ef8c109faeb562886f98dbfcbb488
+rank 5 B losses and additions at excess 3,2,1 [84, 5, 439, 10, 1447, 10]
+rank 6 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1464, 10]
+rank 7 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1465, 10]
+rank 8 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1465, 10]
+rank 4 C losses and additions at excess 3,2,1 [84, 0, 426, 1, 1349, 0]
+rank 5 C losses and additions at excess 3,2,1 [84, 0, 445, 1, 1457, 0]
+rank 6 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1474, 0]
+rank 7 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1475, 0]
+rank 8 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1475, 0]
+changed diagrams 95 {'symbols': 190, 'increment': 1317}
+rank six rows 814 1958385c9e4274099a167ca20bb3925c30af74447918ad94dfa115e1ef731471
+sources {'base': 504, 'first': 185, 'minors': 1361, 'changed': 351, 'unchanged': 1043, 'earlier': 1053}
+lower 5 GGA 121 2 2 2
+lower 5 HG 35 3 4 4
+lower 5 NA 0 2 3 3
+5 B ranks from 4,3,2,1 7 38 107 38 C gains 9 3 {'lower': 78, 'lower hits': 5}
+forced 5 436 even tests C outside GBBBB IBBB ICBB JBBB
+lower 6 IGA 135 5 6 7
+lower 6 IH 43 3 4 4
+lower 6 JG 36 4 6 7
+lower 6 PA 0 2 3 3
+6 B ranks from 4,3,2,1 7 38 111 43 C gains 9 3 {'lower': 85, 'lower hits': 5}
+forced 6 436 even tests C outside IBBBB KBBB KCBB LBBB
+lower 7 KGA 140 5 8 9
+lower 7 KH 44 4 6 7
+lower 7 LG 36 4 7 8
+lower 7 RA 0 2 3 3
+7 B ranks from 4,3,2,1 7 38 111 44 C gains 9 3 {'lower': 86, 'lower hits': 5}
+forced 7 436 even tests C outside KBBBB MBBB MCBB NBBB
+lower 8 MGA 141 5 8 9
+lower 8 MH 44 4 7 8
+lower 8 NG 36 4 7 8
+lower 8 TA 0 2 3 3
+8 B ranks from 4,3,2,1 7 38 111 44 C gains 9 3 {'lower': 86, 'lower hits': 5}
+forced 8 436 even tests C outside MBBBB OBBB OCBB PBBB
+lower 9 OGA 141 5 8 9
+lower 9 OH 44 4 7 8
+lower 9 PG 36 4 7 8
+lower 9 VA 0 2 3 3
+9 B ranks from 4,3,2,1 7 38 111 44 C gains 9 3 {'lower': 86, 'lower hits': 5}
+forced 9 436 even tests C outside OBBBB QBBB QCBB RBBB
+
+python3 -B window/spectrum.py
+sha256 de6ae6ae413a3abebc626fe539cfc5f69d96bc341061fb7e35607184f49a5c79
+rank 5 B losses and additions at excess 3,2,1 [84, 5, 439, 10, 1447, 10]
+rank 6 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1464, 10]
+rank 7 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1465, 10]
+rank 8 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1465, 10]
+rank 4 C losses and additions at excess 3,2,1 [84, 0, 426, 1, 1349, 0]
+rank 5 C losses and additions at excess 3,2,1 [84, 0, 445, 1, 1457, 0]
+rank 6 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1474, 0]
+rank 7 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1475, 0]
+rank 8 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1475, 0]
+changed diagrams 95 {'symbols': 190, 'increment': 1317}
+rank six rows 814 1958385c9e4274099a167ca20bb3925c30af74447918ad94dfa115e1ef731471
+sources {'base': 504, 'first': 185, 'minors': 1361, 'changed': 351, 'unchanged': 1043, 'earlier': 1053}
+lower 5 GGA 121 2 2 2
+lower 5 HG 35 3 4 4
+lower 5 NA 0 2 3 3
+5 B ranks from 4,3,2,1 7 38 107 38 C gains 9 3 {'lower': 78, 'lower hits': 5}
+lower 6 IGA 135 5 6 7
+lower 6 IH 43 3 4 4
+lower 6 JG 36 4 6 7
+lower 6 PA 0 2 3 3
+6 B ranks from 4,3,2,1 7 38 111 43 C gains 9 3 {'lower': 85, 'lower hits': 5}
+lower 7 KGA 140 5 8 9
+lower 7 KH 44 4 6 7
+lower 7 LG 36 4 7 8
+lower 7 RA 0 2 3 3
+7 B ranks from 4,3,2,1 7 38 111 44 C gains 9 3 {'lower': 86, 'lower hits': 5}
+lower 8 MGA 141 5 8 9
+lower 8 MH 44 4 7 8
+lower 8 NG 36 4 7 8
+lower 8 TA 0 2 3 3
+8 B ranks from 4,3,2,1 7 38 111 44 C gains 9 3 {'lower': 86, 'lower hits': 5}
+lower 9 OGA 141 5 8 9
+lower 9 OH 44 4 7 8
+lower 9 PG 36 4 7 8
+lower 9 VA 0 2 3 3
+9 B ranks from 4,3,2,1 7 38 111 44 C gains 9 3 {'lower': 86, 'lower hits': 5}
+lengths.csv 4845 f0078fe34ea3648c10f95a59a506ff3d435e91390815e48855b2d27766b050fb
+direct product agrees 4 4 4 0
+direct product agrees 5 5 3 2
+direct product agrees 6 6 2 1
+direct product agrees 5 4 4 4
+magnetic 3 ranks 7 20 10 0
+weight 3 3 10652 10268 7 20 10241 3 0
+weight 3 2 12235 9396 20 10 9366 9 1
+weight 3 1 4694 2546 10 0 2536 0 0
+top 3 3 3 0 3 0 1 0
+top 3 3 3 1 2 0 1 0
+top 3 4 2 0 2 0 1 0
+top 3 4 3 0 2 1 1 0
+top 3 4 3 0 3 2 1 0
+top 3 4 3 1 2 1 1 0
+top 3 4 3 1 3 1 0 0
+top 3 4 4 0 2 3 1 1
+top 3 4 4 0 3 4 0 0
+top 3 4 4 0 4 1 0 0
+top 3 4 4 1 2 3 0 0
+top 3 4 4 1 3 4 0 0
+top 3 4 4 1 4 3 0 0
+top 3 4 4 2 3 2 0 0
+top 3 5 3 0 3 1 0 0
+top 3 5 3 0 4 2 0 0
+top 3 5 3 1 3 3 0 0
+top 3 5 3 1 4 1 0 0
+sum 3 1289499 1078395 369 369 1077657 180 3
+magnetic 4 ranks 7 35 74 20
+weight 4 3 45856 45393 7 35 45351 3 0
+weight 4 2 43410 39581 35 74 39472 9 1
+weight 4 1 16136 12800 74 20 12706 0 0
+top 4 3 3 0 1 2 0 0
+top 4 3 3 0 3 0 1 0
+top 4 3 3 1 2 1 1 0
+top 4 4 2 0 2 1 1 0
+top 4 4 3 0 1 2 0 0
+top 4 4 3 0 2 6 1 0
+top 4 4 3 0 3 4 1 0
+top 4 4 3 1 1 2 0 0
+top 4 4 3 1 2 6 1 0
+top 4 4 3 1 3 1 0 0
+top 4 4 4 0 1 1 0 0
+top 4 4 4 0 2 16 1 1
+top 4 4 4 0 3 9 0 0
+top 4 4 4 0 4 1 0 0
+top 4 4 4 1 1 4 0 0
+top 4 4 4 1 2 12 0 0
+top 4 4 4 1 3 5 0 0
+top 4 4 4 1 4 3 0 0
+top 4 4 4 2 1 1 0 0
+top 4 4 4 2 3 2 0 0
+top 4 5 2 0 2 2 0 0
+top 4 5 3 0 1 3 0 0
+top 4 5 3 0 2 7 0 0
+top 4 5 3 0 3 5 0 0
+top 4 5 3 0 4 2 0 0
+top 4 5 3 1 1 1 0 0
+top 4 5 3 1 2 6 0 0
+top 4 5 3 1 3 4 0 0
+top 4 5 3 1 4 1 0 0
+top 4 6 2 0 2 1 0 0
+sum 4 10141418 9584987 4320 4320 9576347 378 10
+magnetic 5 ranks 7 38 107 38
+weight 5 3 145644 145164 7 38 145119 3 0
+weight 5 2 122938 118789 38 107 118644 9 1
+weight 5 1 44978 41095 107 38 40950 0 0
+top 5 3 3 0 1 3 0 0
+top 5 3 3 0 3 0 1 0
+top 5 3 3 1 2 1 1 0
+top 5 4 2 0 2 1 1 0
+top 5 4 3 0 1 4 0 0
+top 5 4 3 0 2 7 1 0
+top 5 4 3 0 3 4 1 0
+top 5 4 3 1 1 2 0 0
+top 5 4 3 1 2 7 1 0
+top 5 4 3 1 3 1 0 0
+top 5 4 4 0 1 3 0 0
+top 5 4 4 0 2 23 1 1
+top 5 4 4 0 3 10 0 0
+top 5 4 4 0 4 1 0 0
+top 5 4 4 1 1 7 0 0
+top 5 4 4 1 2 16 0 0
+top 5 4 4 1 3 5 0 0
+top 5 4 4 1 4 3 0 0
+top 5 4 4 2 1 1 0 0
+top 5 4 4 2 3 2 0 0
+top 5 5 2 0 2 3 0 0
+top 5 5 3 0 1 9 0 0
+top 5 5 3 0 2 14 0 0
+top 5 5 3 0 3 7 0 0
+top 5 5 3 0 4 2 0 0
+top 5 5 3 1 1 3 0 0
+top 5 5 3 1 2 12 0 0
+top 5 5 3 1 3 4 0 0
+top 5 5 3 1 4 1 0 0
+top 5 6 2 0 2 4 0 0
+sum 5 59502753 58372407 12522 12522 58347363 648 21
+magnetic 6 ranks 7 38 111 43
+weight 6 3 386510 386027 7 38 385982 3 0
+weight 6 2 301944 297734 38 111 297585 9 1
+weight 6 1 109458 105400 111 43 105246 0 0
+top 6 3 3 0 1 3 0 0
+top 6 3 3 0 3 0 1 0
+top 6 3 3 1 2 1 1 0
+top 6 4 2 0 2 1 1 0
+top 6 4 3 0 1 5 0 0
+top 6 4 3 0 2 7 1 0
+top 6 4 3 0 3 4 1 0
+top 6 4 3 1 1 2 0 0
+top 6 4 3 1 2 7 1 0
+top 6 4 3 1 3 1 0 0
+top 6 4 4 0 1 3 0 0
+top 6 4 4 0 2 24 1 1
+top 6 4 4 0 3 10 0 0
+top 6 4 4 0 4 1 0 0
+top 6 4 4 1 1 7 0 0
+top 6 4 4 1 2 16 0 0
+top 6 4 4 1 3 5 0 0
+top 6 4 4 1 4 3 0 0
+top 6 4 4 2 1 1 0 0
+top 6 4 4 2 3 2 0 0
+top 6 5 2 0 2 3 0 0
+top 6 5 3 0 1 12 0 0
+top 6 5 3 0 2 15 0 0
+top 6 5 3 0 3 7 0 0
+top 6 5 3 0 4 2 0 0
+top 6 5 3 1 1 3 0 0
+top 6 5 3 1 2 13 0 0
+top 6 5 3 1 3 4 0 0
+top 6 5 3 1 4 1 0 0
+top 6 6 2 0 2 5 0 0
+sum 6 263475177 261599793 22197 22197 261555399 990 36
+magnetic 7 ranks 7 38 111 44
+weight 7 3 909756 909273 7 38 909228 3 0
+weight 7 2 671211 666996 38 111 666847 9 1
+weight 7 1 241864 237761 111 44 237606 0 0
+top 7 3 3 0 1 3 0 0
+top 7 3 3 0 3 0 1 0
+top 7 3 3 1 2 1 1 0
+top 7 4 2 0 2 1 1 0
+top 7 4 3 0 1 5 0 0
+top 7 4 3 0 2 7 1 0
+top 7 4 3 0 3 4 1 0
+top 7 4 3 1 1 2 0 0
+top 7 4 3 1 2 7 1 0
+top 7 4 3 1 3 1 0 0
+top 7 4 4 0 1 3 0 0
+top 7 4 4 0 2 24 1 1
+top 7 4 4 0 3 10 0 0
+top 7 4 4 0 4 1 0 0
+top 7 4 4 1 1 7 0 0
+top 7 4 4 1 2 16 0 0
+top 7 4 4 1 3 5 0 0
+top 7 4 4 1 4 3 0 0
+top 7 4 4 2 1 1 0 0
+top 7 4 4 2 3 2 0 0
+top 7 5 2 0 2 3 0 0
+top 7 5 3 0 1 13 0 0
+top 7 5 3 0 2 15 0 0
+top 7 5 3 0 3 7 0 0
+top 7 5 3 0 4 2 0 0
+top 7 5 3 1 1 3 0 0
+top 7 5 3 1 2 13 0 0
+top 7 5 3 1 3 4 0 0
+top 7 5 3 1 4 1 0 0
+top 7 6 2 0 2 5 0 0
+sum 7 947406987 944650250 33764 33764 944582722 1404 55
+magnetic 8 ranks 7 38 111 44
+weight 8 3 1961812 1961329 7 38 1961284 3 0
+weight 8 2 1384875 1380660 38 111 1380511 9 1
+weight 8 1 496932 492820 111 44 492665 0 0
+top 8 3 3 0 1 3 0 0
+top 8 3 3 0 3 0 1 0
+top 8 3 3 1 2 1 1 0
+top 8 4 2 0 2 1 1 0
+top 8 4 3 0 1 5 0 0
+top 8 4 3 0 2 7 1 0
+top 8 4 3 0 3 4 1 0
+top 8 4 3 1 1 2 0 0
+top 8 4 3 1 2 7 1 0
+top 8 4 3 1 3 1 0 0
+top 8 4 4 0 1 3 0 0
+top 8 4 4 0 2 24 1 1
+top 8 4 4 0 3 10 0 0
+top 8 4 4 0 4 1 0 0
+top 8 4 4 1 1 7 0 0
+top 8 4 4 1 2 16 0 0
+top 8 4 4 1 3 5 0 0
+top 8 4 4 1 4 3 0 0
+top 8 4 4 2 1 1 0 0
+top 8 4 4 2 3 2 0 0
+top 8 5 2 0 2 3 0 0
+top 8 5 3 0 1 13 0 0
+top 8 5 3 0 2 15 0 0
+top 8 5 3 0 3 7 0 0
+top 8 5 3 0 4 2 0 0
+top 8 5 3 1 1 3 0 0
+top 8 5 3 1 2 13 0 0
+top 8 5 3 1 3 4 0 0
+top 8 5 3 1 4 1 0 0
+top 8 6 2 0 2 5 0 0
+sum 8 2921489949 2917712097 47562 47562 2917616973 1890 78
+magnetic 9 ranks 7 38 111 44
+weight 9 3 3957034 3956551 7 38 3956506 3 0
+weight 9 2 2695685 2691470 38 111 2691321 9 1
+weight 9 1 964288 960175 111 44 960020 0 0
+top 9 3 3 0 1 3 0 0
+top 9 3 3 0 3 0 1 0
+top 9 3 3 1 2 1 1 0
+top 9 4 2 0 2 1 1 0
+top 9 4 3 0 1 5 0 0
+top 9 4 3 0 2 7 1 0
+top 9 4 3 0 3 4 1 0
+top 9 4 3 1 1 2 0 0
+top 9 4 3 1 2 7 1 0
+top 9 4 3 1 3 1 0 0
+top 9 4 4 0 1 3 0 0
+top 9 4 4 0 2 24 1 1
+top 9 4 4 0 3 10 0 0
+top 9 4 4 0 4 1 0 0
+top 9 4 4 1 1 7 0 0
+top 9 4 4 1 2 16 0 0
+top 9 4 4 1 3 5 0 0
+top 9 4 4 1 4 3 0 0
+top 9 4 4 2 1 1 0 0
+top 9 4 4 2 3 2 0 0
+top 9 5 2 0 2 3 0 0
+top 9 5 3 0 1 13 0 0
+top 9 5 3 0 2 15 0 0
+top 9 5 3 0 3 7 0 0
+top 9 5 3 0 4 2 0 0
+top 9 5 3 1 1 3 0 0
+top 9 5 3 1 2 13 0 0
+top 9 5 3 1 3 4 0 0
+top 9 5 3 1 4 1 0 0
+top 9 6 2 0 2 5 0 0
+sum 9 8017892460 8012945067 63696 63696 8012817675 2448 105
+spins.csv 6786 6e57bc9c9848de7e706895a556532c75d23f51fe8445092fa9bffac63e21abcf
+
+python3 -B window/range_check.py
+sha256 ab53473a8f8a712385ef4a2adaabd1c1ee27b3a8fb68e4f160df2af45d286e83
+rank 5 B losses and additions at excess 3,2,1 [84, 5, 439, 10, 1447, 10]
+rank 6 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1464, 10]
+rank 7 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1465, 10]
+rank 8 B losses and additions at excess 3,2,1 [84, 5, 442, 10, 1465, 10]
+rank 4 C losses and additions at excess 3,2,1 [84, 0, 426, 1, 1349, 0]
+rank 5 C losses and additions at excess 3,2,1 [84, 0, 445, 1, 1457, 0]
+rank 6 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1474, 0]
+rank 7 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1475, 0]
+rank 8 C losses and additions at excess 3,2,1 [84, 0, 448, 1, 1475, 0]
+changed diagrams 95 {'symbols': 190, 'increment': 1317}
+rank six rows 814 1958385c9e4274099a167ca20bb3925c30af74447918ad94dfa115e1ef731471
+sources {'base': 504, 'first': 185, 'minors': 1361, 'changed': 351, 'unchanged': 1043, 'earlier': 1053}
+range 3 16 5022 4896 0 0 4896 0 0
+range 3 17 8820 8484 0 0 8484 0 0
+range 3 18 15516 14824 1 1 14822 0 0
+range 3 19 27390 25986 6 6 25974 0 0
+range 3 20 48264 45054 18 18 45018 0 0
+range 3 21 84048 77332 40 40 77252 0 0
+range 3 22 145944 132354 75 75 132204 0 0
+range 3 23 252972 225180 120 120 224940 0 0
+range 3 24 437294 380815 171 171 380473 10 0
+range 3 25 752064 641814 240 240 641334 60 0
+range 3 26 1289499 1078395 369 369 1077657 180 3
+through 3 3073011 2641312 1040 1040 2639232 250 3
+range 4 20 48264 48012 0 0 48012 0 0
+range 4 21 84048 83292 0 0 83292 0 0
+range 4 22 145944 144312 6 6 144300 0 0
+range 4 23 252972 249648 36 36 249576 0 0
+range 4 24 437294 429731 109 109 429513 0 0
+range 4 25 752064 735648 246 246 735156 0 0
+range 4 26 1289499 1255203 483 483 1254237 0 0
+range 4 27 2200804 2129566 856 856 2127854 0 0
+range 4 28 3721152 3574791 1455 1455 3571881 21 0
+range 4 29 6198942 5909562 2520 2520 5904522 126 0
+range 4 30 10141418 9584987 4320 4320 9576347 378 10
+through 4 25335327 24207678 10031 10031 24187616 525 10
+products 5 FCCB.2=1 GCC.1=1 GCCA.2=1 HCC.2=1 via HCBB
+diagrams 5 25 50 63 65 62 58
+range 5 24 437294 436832 0 0 436832 0 0
+range 5 25 752064 750552 0 0 750552 0 0
+range 5 26 1289499 1286118 21 21 1286076 0 0
+range 5 27 2200804 2193910 126 126 2193658 0 0
+range 5 28 3721152 3705531 372 372 3704787 0 0
+range 5 29 6198942 6164166 786 786 6162594 0 0
+range 5 30 10141418 10067470 1454 1454 10064562 0 0
+range 5 31 16264710 16111776 2562 2562 16106652 0 0
+range 5 32 25558698 25249323 4488 4488 25240347 36 0
+range 5 33 39368904 38767712 7738 7738 38752236 216 0
+range 5 34 59502753 58372407 12522 12522 58347363 648 21
+through 5 166030392 163699951 30069 30069 163639813 900 21
+products 6 HCCB.2=1 ICC.1=1 ICCA.2=1 JCC.2=1 via JCBB
+diagrams 6 25 50 64 67 66 65
+range 6 28 3721152 3720360 0 0 3720360 0 0
+range 6 29 6198942 6196176 0 0 6196176 0 0
+range 6 30 10141418 10135128 55 55 10135018 0 0
+range 6 31 16264710 16252038 300 300 16251438 0 0
+range 6 32 25558698 25530255 804 804 25528647 0 0
+range 6 33 39368904 39305238 1586 1586 39302066 0 0
+range 6 34 59502753 59368620 2859 2859 59362902 0 0
+range 6 35 88358616 88087770 5022 5022 88077726 0 0
+range 6 36 129072896 128538643 8612 8612 128521419 55 0
+range 6 37 185701410 184684188 14214 14214 184655760 330 0
+range 6 38 263475177 261599793 22197 22197 261555399 990 36
+through 6 832638491 828692024 55649 55649 828580726 1375 36
+products 7 JCCB.2=1 KCC.1=1 KCCA.2=1 LCC.2=1 via LCBB
+diagrams 7 25 50 64 67 67 67
+range 7 32 25558698 25557417 0 0 25557417 0 0
+range 7 33 39368904 39364278 0 0 39364278 0 0
+range 7 34 59502753 59492415 105 105 59492205 0 0
+range 7 35 88358616 88338222 546 546 88337130 0 0
+range 7 36 129072896 129027583 1396 1396 129024791 0 0
+range 7 37 185701410 185600394 2658 2658 185595078 0 0
+range 7 38 263475177 263265312 4677 4677 263255958 0 0
+range 7 39 369041896 368626646 8054 8054 368610538 0 0
+range 7 40 510791823 509985972 13551 13551 509958870 78 0
+range 7 41 699226422 697711296 21942 21942 697667412 468 0
+range 7 42 947406987 944650250 33764 33764 944582722 1404 55
+through 7 3359105619 3353219822 86693 86693 3353046436 1950 55
+products 8 LCCB.2=1 MCC.1=1 MCCA.2=1 NCC.2=1 via NCBB
+diagrams 8 25 50 64 67 67 67
+range 8 36 129072896 129070950 0 0 129070950 0 0
+range 8 37 185701410 185694444 0 0 185694444 0 0
+range 8 38 263475177 263459835 171 171 263459493 0 0
+range 8 39 369041896 369012068 864 864 369010340 0 0
+range 8 40 510791823 510725988 2148 2148 510721692 0 0
+range 8 41 699226422 699080760 4002 4002 699072756 0 0
+range 8 42 947406987 947107740 6935 6935 947093870 0 0
+range 8 43 1271525040 1270939854 11790 11790 1270916274 0 0
+range 8 44 1691472357 1690347615 19590 19590 1690308435 105 0
+range 8 45 2231559542 2229463284 31318 31318 2229400648 630 0
+range 8 46 2921489949 2917712097 47562 47562 2917616973 1890 78
+through 8 11475152507 11467003643 124380 124380 11466754883 2625 78
+products 9 NCCB.2=1 OCC.1=1 OCCA.2=1 PCC.2=1 via PCBB
+diagrams 9 25 50 64 67 67 67
+range 9 40 510791823 510789072 0 0 510789072 0 0
+range 9 41 699226422 699216636 0 0 699216636 0 0
+range 9 42 947406987 947385657 253 253 947385151 0 0
+range 9 43 1271525040 1271483994 1254 1254 1271481486 0 0
+range 9 44 1691472357 1691382426 3060 3060 1691376306 0 0
+range 9 45 2231559542 2231361690 5618 5618 2231350454 0 0
+range 9 46 2921489949 2921086284 9633 9633 2921067018 0 0
+range 9 47 3797211774 3796428612 16230 16230 3796396152 0 0
+range 9 48 4902098078 4900603758 26729 26729 4900550300 136 0
+range 9 49 6288233646 6285468588 42342 42342 6285383904 816 0
+range 9 50 8017892460 8012945067 63696 63696 8012817675 2448 105
+through 9 34480588465 34469832171 168815 168815 34469494541 3400 105
+common compact entries 3393
+rank 5 differences from rank nine 194 18 18 197 0 0
+rank 6 differences from rank nine 85 1 1 85 0 0
+rank 7 differences from rank nine 24 0 0 24 0 0
+rank 8 differences from rank nine 4 0 0 4 0 0
+polynomials | 4 | 0 | 70*x^2 + (-385)*x + 546 | 0 | 0
+polynomials | 5 | 0 | 240*x^2 + (-1260)*x + 1686 | 0 | 0
+polynomials | 6 | 8*x^2 + (-54)*x + 91 | 508*x^2 + (-2484)*x + 3044 | 0 | 0
+polynomials | 7 | 36*x^2 + (-222)*x + 336 | 964*x^2 + (-4390)*x + 4980 | 0 | 0
+polynomials | 8 | 80*x^2 + (-448)*x + 612 | 2028*x^2 + (-8556)*x + 8787 | 0 | 0
+polynomials | 9 | 136*x^2 + (-696)*x + 866 | 4236*x^2 + (-16590)*x + 15282 | 0 | 0
+polynomials | 10 | 220*x^2 + (-1042)*x + 1191 | 8180*x^2 + (-29246)*x + 23565 | 0 | 0
+polynomials | 11 | 352*x^2 + (-1544)*x + 1614 | 14984*x^2 + (-47872)*x + 32766 | 0 | 0
+polynomials | 12 | 550*x^2 + (-2211)*x + 2078 | 27000*x^2 + (-75648)*x + 41610 | 2*x^2 + (-3)*x + 1 | 0
+polynomials | 13 | 824*x^2 + (-2984)*x + 2454 | 47296*x^2 + (-114208)*x + 46638 | 12*x^2 + (-18)*x + 6 | 0
+polynomials | 14 | 1168*x^2 + (-3722)*x + 2586 | 80166*x^2 + (-162129)*x + 40500 | 36*x^2 + (-54)*x + 18 | 2*x^2 + (-7)*x + 6
+sum polynomials | 3374*x^2 + (-12923)*x + 11828 | 185672*x^2 + (-462768)*x + 219404 | 50*x^2 + (-75)*x + 25 | 2*x^2 + (-7)*x + 6
+lower.csv 14155 d493e1a796f1140d94fe620cacf2729a81c591c175b4f3afba60fb73648edc25
+
+python3 -B window/positions.py
+sha256 acd0854fe15e0acb0e1994edfe6c2949c7e1d939fbf3b39d72b9e82cdcd31566
+rank | changing positions: states, products, quotient | components in these positions | all selected compact components: deficit, pairs, gains, quotient
+3 | 543 118 3 | 2080 250 3 | 433779 1040 250 3
+4 | 1501 162 3 | 11360 327 3 | 1147711 10031 525 10
+5 | 1779 162 3 | 16080 327 3 | 2390579 30069 900 21
+6 | 1803 162 3 | 16686 327 3 | 4057765 55649 1375 36
+7 | 1803 162 3 | 16704 327 3 | 6059183 86693 1950 55
+8 | 1803 162 3 | 16704 327 3 | 8397624 124380 2625 78
+9 | 1803 162 3 | 16704 327 3 | 11093924 168815 3400 105
+
+python3 -B window/scalars.py
+sha256 9fc74c29ef89407f32553dbc0026a25b9aff5bbb8bd0168ab0e1b0209636c223
+5 N 2 2 1 0 0
+5 MA 3 1 0 -1 -1
+5 LB 6 3 1 0 0
+5 KC 8 2 1 2 2
+5 KBA 13 1 0 -1 -1
+5 JD 12 4 2 2 2
+5 JCA 20 1 0 -1 -1
+5 JBB 27 3 1 0 0
+5 IE 14 2 1 2 2
+5 IDA 28 2 1 2 2
+5 ICB 40 2 1 2 2
+5 IBBA 73 1 0 -1 -1
+5 HF 17 3 1 0 0
+5 HEA 35 2 1 2 2
+5 HDB 58 5 2 2 2
+5 HCBA 117 1 0 -1 -1
+5 HBBB 156 3 1 1 1
+5 GFA 39 1 0 -1 -1
+5 GEB 68 2 1 2 2
+5 GDC 86 2 1 2 2
+5 GDBA 161 2 1 2 2
+5 GCBB 242 2 1 2 2
+5 GBBBA 483 1 0 -1 -1
+5 FFB 75 3 1 0 0
+5 FEC 100 1 0 -1 -1
+5 FEBA 188 1 0 -1 -1
+5 FDD 116 3 1 0 0
+5 FDCA 245 1 0 -1 -1
+5 FDBB 327 4 1 1 1
+5 FCBBA 756 1 0 -1 -1
+5 FBBBB 1015 3 1 2 2
+5 P 4 4 1 0 0
+5 OA 7 3 0 -1 -1
+5 NB 15 8 1 0 0
+5 MC 22 7 1 2 2
+5 MBA 37 4 0 -1 -1
+5 LD 35 13 2 2 2
+5 LCA 62 5 0 -1 -1
+5 LBB 83 9 1 0 0
+5 KE 44 9 1 2 2
+5 KDA 94 10 1 2 2
+5 KCB 136 9 1 2 2
+5 KCAA 196 1 0 -1 -1
+5 KBBA 255 4 0 -1 -1
+5 JF 57 13 2 2 2
+5 JEA 126 10 0 -1 -1
+5 JDB 211 20 2 2 2
+5 JDAA 301 1 0 -1 -1
+5 JCC 233 1 0 -1 -1
+5 JCBA 446 6 0 -1 -1
+5 JBBB 591 9 1 1 1
+5 IG 61 4 0 -1 -1
+5 IFA 153 10 1 2 2
+5 IEB 271 14 1 2 2
+5 IEAA 397 3 0 -1 -1
+5 IDC 347 11 1 2 2
+5 IDBA 671 11 0 -1 -1
+5 ICCA 771 2 0 -1 -1
+5 ICBB 1014 8 0 -1 -1
+5 ICBAA 1566 1 0 -1 -1
+5 HH 67 6 2 4 4
+5 HGA 168 5 0 -1 -1
+5 HFB 327 18 1 0 0
+5 HFAA 473 1 0 -1 -1
+5 HEC 445 9 0 -1 -1
+5 HEBA 867 10 0 -1 -1
+5 HDD 512 13 1 0 0
+5 HDCA 1136 7 0 -1 -1
+5 HDBB 1505 17 0 -1 -1
+5 HDBAA 2321 1 0 -1 -1
+5 HCCB 1734 1 0 -1 -1
+5 HCCAA 2712 1 0 -1 -1
+6 JF 18 4 2 2 2
+6 IG 19 1 0 -1 -1
+6 IFA 43 2 1 2 2
+6 IEB 73 3 2 2 2
+6 HH 21 2 1 0 0
+6 HGA 47 1 0 -1 -1
+6 HFB 88 5 2 2 2
+6 HEC 115 2 1 2 2
+6 HEBA 215 2 1 2 2
+6 HDD 132 4 2 2 2
+6 HDBB 365 5 2 2 2
+6 ME 45 10 2 4 4
+6 LF 60 15 3 4 4
+6 LEA 131 11 1 2 2
+6 LDB 217 21 3 4 4
+6 KG 68 8 1 2 2
+6 KFA 167 13 2 4 4
+6 KEB 292 18 3 4 4
+6 KDC 370 12 2 4 4
+6 KDBA 711 12 1 2 2
+6 KCBB 1066 9 1 2 2
+6 JH 78 10 2 4 4
+6 JGA 195 10 1 2 2
+6 JFB 374 26 3 2 2
+6 JFAA 541 2 0 -1 -1
+6 JEC 504 13 1 2 2
+6 JEBA 978 14 1 2 2
+6 JDD 576 16 3 4 4
+6 JDCA 1269 9 1 4 4
+6 JDBB 1676 21 2 2 2
+7 KG 20 2 1 2 2
+7 JH 23 3 1 0 0
+7 JGA 51 2 1 2 2
+7 JFB 93 6 3 2 2
+7 NF 61 16 4 4 4
+7 MG 71 10 2 4 4
+7 MFA 172 14 3 4 4
+7 MEB 298 19 4 4 4
+7 LH 85 14 3 4 4
+7 LGA 209 13 2 4 4
+7 LFB 395 30 6 4 4
+7 LEC 527 14 2 4 4
+7 LEBA 1018 15 2 4 4
+7 LDD 600 17 4 4 4
+7 LDBB 1729 22 3 4 4
+8 LH 24 4 2 2 2
+8 OG 72 11 3 4 4
+8 NH 88 16 4 4 4
+8 NGA 214 14 3 4 4
+8 NFB 401 31 7 4 4
+9 PH 89 17 5 4 4
+
+python3 -B window/primitive.py
+sha256 2dd71a7b99fc5a450c032a28193e476ee46a4aa0901275ef8a6daf75b2f80308
+mixed 4 -30 144 55296
+mixed 5 -42 4320 1658880
+mixed 6 -54 387072 148635648
+mixed 7 -66 72161280 27709931520
+mixed 8 -78 23123460096 8879408676864
+mixed 9 -90 11303741030400 4340636555673600
+mixed 10 -102 7797001420800000 2994048545587200000
+row 1 -a*(a + 2)/(2*(a - 1)*(a + 4)) a*(a + 2)/(2*(a - 1)*(a + 4)) a*(3*a + 10)/((a - 1)*(a + 3)) 0
+row 2 -(a + 5)**2/(a + 4)**2 -(a + 5)*(a**2 + 4*a + 1)/(a + 4)**2 -2*(a + 5)**2/((a + 3)*(a + 4)) 0
+row 3 5*(a + 5)/(4*(a - 1)*(a + 4)) -5*(2*a**2 + 5*a - 1)/(4*(a - 1)*(a + 4)) 5*(a + 5)/(2*(a - 1)*(a + 3)) 0
+row 4 0 0 0 4*a/(a - 1)
+det 60*a**3*(a + 3)*(a + 5)**2/((a - 1)**3*(a + 4)**3)
+both seminormal conventions, ranks 5 through 15, product ranks 1 3 4
+
+python3 -B window/collision.py
+sha256 a345eba7f130f4898f78b1db34211c886a251beb2489bd540e873cbc61b67b86
+five-row collision 5 1 1 4 24
+five-row collision 6 1 1 4 48
+five-row collision 7 1 1 4 144
+five-row collision 8 1 1 4 576
+five-row collision 9 1 1 4 2880
+five-row collision 10 1 1 4 17280
+
+python3 -B window/four_rows.py
+sha256 620e09741e55a0b61f37c866fc57d20d40035cc5e8defe1e5295fd8e2af88990
+5 lowerings, products, with translations, with variation 304 10 13 14
+6 lowerings, products, with translations, with variation 304 10 13 14
+7 lowerings, products, with translations, with variation 304 10 13 14
+8 lowerings, products, with translations, with variation 304 10 13 14
+9 lowerings, products, with translations, with variation 304 10 13 14
+C 5 251 JDAA 606 392 15 41e3404b7228aa5e3e0735bf2fbd5e968c7870d3780f1e6f9d56d1bf26768532
+C 5 239 JDAA 606 392 15 20e2e4a2ba3bba2b0b6fb8a591ec839d911eaea172a21b0c5727c8774f6f22eb
+B 6 251 LDAA 597 387 15 6609b65395f8579f8d59d1aae93e5b57601ef7b9b753a2cd4c0905f97ebcbf61
+B 6 239 LDAA 597 387 15 78f02eca2b8a9425170e7c1003bce037f6d717223c2beb50de4359436e9877f1
+C 6 251 LDAA 607 393 15 5403c15c95def5371036e72a3aa2265cc2c00b20fdc534b2bc95f370ceee8693
+C 6 239 LDAA 607 393 15 85680c725d5f3231e1f826cd8b976e44bc7036751063025be3941459302360a9

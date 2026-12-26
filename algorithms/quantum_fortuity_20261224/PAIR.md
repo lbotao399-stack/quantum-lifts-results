@@ -2,6 +2,8 @@
 
 [Extension criterion](RANK.md) · [A survivor requiring the direct term](CLOSURE.md) · [The product zero at 32](ONE_STEP.md#the-double-zero) · [Radial energy](PHYSICAL.md) · [Scalar actions](pairs.py) · [Cartan tests](cartans.py) · [Run record](receipt.txt)
 
+The [later calculation at levels 68 and 70](../duality_20261225/diagonal/ORDINARY.md) extends the rank-one result to 70, with $844\to810\to809$ including both signs.
+
 ## Both signs at level 72
 
 In the full three-colour complex consider the first nonzero terms with **zero dotted orders** at the following charges. Use $k\ge10$, level $j=52+2k$, and letter count as subscript. The two-loop arrow is
