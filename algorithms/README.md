@@ -12,7 +12,7 @@ Each folder appears once. Dates come from the directory names. Links open the ma
 
 | Calculation | Folder date |
 |---|---|
-| [Duality tests](duality_20261225/README.md) · [Every signed rank](duality_20261225/window/README.md) · [All rank-four charges through 34](duality_20261225/level34/README.md) · [Mixed multiplication](duality_20261225/mixed/RIGID.md) · [Two-loop tests](duality_20261225/finite/TWO.md) · [Instantons at all classical ranks](duality_20261225/fourpoint/README.md) | 2026-12-25 |
+| [Duality tests](duality_20261225/README.md) · [Every signed rank](duality_20261225/window/README.md) · [All rank-four charges through 34](duality_20261225/level34/README.md) · [Full rank-four algebra](duality_20261225/mixed/orthogonal/README.md) · [Two-loop tests](duality_20261225/finite/TWO.md) · [Instantons at all classical ranks](duality_20261225/fourpoint/README.md) | 2026-12-25 |
 | [Lifts on every root type](root_collision_20261224/README.md) · [Two simultaneous images](root_collision_20261224/RANK_TWO.md) · [Comparing the actual ranks](root_collision_20261224/TWO_STRATA.md) · [Checks](root_collision_20261224/receipt.txt) | 2026-12-24 |
 | [All 18 mixed products and a single isomorphism](so7_sp3_mixed_20261223/README.md) · [Rational coordinates](so7_sp3_mixed_20261223/TENSOR.md) · [Independent checks](so7_sp3_mixed_20261223/REVIEW.md) | 2026-12-23 |
 | [SO(7) and Sp(3) at 51,784 charge positions](so7_window_20261221/level30/README.md) · [Marked algebra](so7_window_20261221/level30/RING.md) | 2026-12-23 |

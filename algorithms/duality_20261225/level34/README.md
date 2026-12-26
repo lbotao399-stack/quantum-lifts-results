@@ -44,7 +44,7 @@ $$
 $$
 The first 45 components survive outside all marked products. They are composites. All fifteen in the last channel are nonzero inside the marked algebra on each side. The other 1,614 unmarked components at level 34 come from lower multiplets. **No new independent generator** is required at this level. The 2,600 in the last row count components with descendants retained.
 
-The [common kernel](MARKED.md) of the marked products has dimension $214\,427\,787-198\,306\,334=16\,121\,453$. Sending the same trace expressions to one another compares the two Laurent marked algebras. On their regular lattices the determinant order of this comparison is $14\,546-2(89)=14\,368$. The [mixed product test](../mixed/README.md) leaves a question about the line occupied by the last fifteen inside the common algebra. Equal dimensions alone do not answer it.
+The [common kernel](MARKED.md) of the marked products has dimension $214\,427\,787-198\,306\,334=16\,121\,453$. Sending the same trace expressions to one another compares the two Laurent marked algebras. On their regular lattices the determinant order of this comparison is $14\,546-2(89)=14\,368$. The fifteen mixed products select the same rational line $(940,-609)$ in the common algebra. The [orthogonal](../mixed/orthogonal/README.md) and [symplectic](../mixed/symplectic/README.md) calculations and the [extension criterion](../mixed/RIGID.md) identify all products of the two Laurent algebras through 34.
 
 ## Where to look
 

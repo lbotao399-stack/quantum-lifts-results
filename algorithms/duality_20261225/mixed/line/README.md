@@ -14,7 +14,7 @@ In the ordered relative complex, take the fifteen-dimensional channel of the fir
 | 223 | (1,57) | (161,34) | 0 |
 | 211 | (26,112) | (59,173) | 0 |
 
-Every displayed column $(x,y)$ is nonzero and satisfies $609x+940y=0$ in the given field. These computations suggest the rational line $(940,-609)$. Their product of primes is $34\,188\,197\,278\,538\,263$. There is no height bound here to turn these congruences into a proof of equality over the rationals. The [symplectic line](../symplectic/README.md) is now proved independently by a rational calculation.
+Every displayed column $(x,y)$ is nonzero and satisfies $609x+940y=0$ in the given field. These computations suggest the rational line $(940,-609)$. Their product of primes is $34\,188\,197\,278\,538\,263$. There is no height bound here to turn these congruences into a proof of equality over the rationals. Independent rational calculations prove the line for [both the orthogonal](../orthogonal/README.md) and [the symplectic group](../symplectic/README.md).
 
 ## Two tests on universal traces
 

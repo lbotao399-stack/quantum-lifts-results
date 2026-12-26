@@ -77,7 +77,7 @@ The [map on protected products](../algorithms/so7_sp3_window_20261221/SATURATION
 
 ## Rank four
 
-The [comparison through 34](../algorithms/duality_20261225/level34/README.md) includes 11,748 further charge positions. On the orthogonal side another 60,303 first pairs disappear. The two ends have 198,308,979 survivors each. After one and two divisions the protected trace expressions at each end have the same 16,121,453 independent relations. Of 2,645 components outside this span, [45 are products](../algorithms/duality_20261225/mixed/README.md) of the ten-component primitive with a quadratic scalar. The remaining 15 mixed products lie in the marked span. A [two-dimensional multiplicity space](../algorithms/duality_20261225/mixed/RIGID.md) controls their identification.
+The [comparison through 34](../algorithms/duality_20261225/level34/README.md) includes 11,748 further charge positions. On the orthogonal side another 60,303 first pairs disappear. The two ends have 198,308,979 survivors each. After one and two divisions the protected trace expressions at each end have the same 16,121,453 independent relations. Of 2,645 components outside this span, [45 are products](../algorithms/duality_20261225/mixed/README.md) of the ten-component primitive with a quadratic scalar. The remaining 15 mixed products lie in the marked span. In the [two-dimensional multiplicity space](../algorithms/duality_20261225/mixed/RIGID.md) they give the same line $(940,-609)$ by independent rational computations for [SO](../algorithms/duality_20261225/mixed/orthogonal/README.md) and [Sp](../algorithms/duality_20261225/mixed/symplectic/README.md). The full formal algebras therefore agree through 34 after inverting the loop parameter.
 
 ### Through level 33
 
