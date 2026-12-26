@@ -53,6 +53,10 @@ $$
                  \longrightarrow (V\otimes S^4V)^\Gamma\big).
 $$
 
+## The local product constraint
+
+The [parent isomorphism](../mixed/orthogonal/README.md) through level 34 restricts to every ordinary finite gauging here. Among all nontrivial finite subgroups of the flavour triplet only the [involution](line/README.md) retains a kernel for the product of two invariant factors modulo marked expressions. Its one relation forces a [simple zero on three primitive components](line/ORDERS.md) of the comparison, even allowing arbitrary marked changes of lift.
+
 ## Results
 
 The following are cumulative through 34 including descendants and the unit. $B$ denotes $SO(9)$ and $C$ denotes $Sp(4)$. An order counts independent directions first recovered at that order of product division. Both groups have the same survivors, the same marked rank and the same quotient. The last three columns refer to the 45-dimensional parent product in that quotient at level 34.

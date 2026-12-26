@@ -31,4 +31,6 @@ For an independent physical observable use the [integrated stress-tensor four-po
 
 ## Less supersymmetry
 
+The full local isomorphism restricts to the ordinary anomaly-free finite flavour gaugings. Only the [involution](finite/line/README.md) among nontrivial finite groups retains a constraint on the product line from invariant factors. It forces a [simple zero](finite/line/ORDERS.md) on three invariant primitive components, compared with ten in the parent.
+
 An [octahedral flavour gauging](finite/README.md) removes the primitive at level 30 and leaves one of its products at level 34 as a generator in each daughter. In a separate, connected $\mathcal N=1$ four-colour theory with three adjoints and a sum-of-cubes potential, [three nested integrals](../quantum_fortuity_20261224/connected/README.md) detect primitive states outside the higher-colour image under the stated weak-cusp hypotheses. A fourth extends.
